@@ -2572,7 +2572,6 @@ export const ko: Partial<Record<MessageKey, string>> & Partial<Record<PersonName
   "person.name.austen-henry-layard": "오스틴 헨리 레이어드",
   "person.name.cesar-pelli": "시저 펠리",
   "person.name.claudio-monteverdi": "클라우디오 몬테베르디",
-  "person.name.david-unaipon": "데이비드 우나이폰",
   "person.name.florence-r-sabin": "플로렌스 R. 세이빈",
   "person.name.ignacy-lukasiewicz": "이그나치 루카시에비치",
   "person.name.juan-luna": "후안 루나",

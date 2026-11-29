@@ -1,6 +1,6 @@
 /**
  * Roster70 audit (skeleton created by `wireRoster.ts`; REVIEW before merging -- see "Review checklist").
- * Table-driven candidate<->production equality for the 28 promoted people; the 2 frozen
+ * Table-driven candidate<->production equality for the 27 promoted people; the 3 frozen
  * hold(s) stay unpromoted.
  *
  * It deliberately does NOT assert that every addition is non-match-eligible: eligibility is whatever each
@@ -34,7 +34,6 @@ const TARGETS = [
   "austen-henry-layard",
   "cesar-pelli",
   "claudio-monteverdi",
-  "david-unaipon",
   "florence-r-sabin",
   "ignacy-lukasiewicz",
   "juan-luna",
@@ -61,6 +60,7 @@ const TARGETS = [
 // Frozen candidates held this cycle (researched and kept, NOT promoted).
 const HELD: readonly string[] = [
   "candido-rondon",
+  "david-unaipon",
   "joaquin-torres-garcia",
 ];
 
@@ -270,13 +270,16 @@ describe("Roster70: Juan Luna's 1892 killings are on the profile", () => {
 
 describe("Roster70: portraits settled at the final pre-merge rights review", () => {
   // Pins the review outcomes (docs/checkpoints/roster70.md) against a later re-wiring or candidate edit.
-  it("David Unaipon uses the State Library Victoria booklet cover, not the withdrawn manuscript print", () => {
-    const portrait = production["david-unaipon"].portrait!;
-    expect(portrait.url).toBe("/portraits/david-unaipon-native-legends-slv.jpg");
-    expect(portrait.attributionUrl).toBe("https://handle.slv.vic.gov.au/10381/243650");
-    expect(portrait.attribution).toContain("State Library Victoria");
-    expect(existsSync(join(process.cwd(), "public", portrait.url))).toBe(true);
-    expect(existsSync(join(process.cwd(), "public/portraits/david-unaipon-unknown-1925.jpg"))).toBe(false);
+  it("David Unaipon is held on cultural permission: unpublished, no portrait file shipped, research kept", () => {
+    expect(SEED_PEOPLE.some((p) => p.slug === "david-unaipon")).toBe(false);
+    const candidate = loadCandidate("david-unaipon");
+    expect(candidate.portrait?.status).toBe("held");
+    expect(candidate.portrait?.url).toBeUndefined();
+    expect(candidate.portrait?.reason).toMatch(/cultural permission/i);
+    expect(Object.keys(candidate.rows ?? {}).length).toBeGreaterThan(0);
+    for (const file of ["david-unaipon-unknown-1925.jpg", "david-unaipon-native-legends-slv.jpg"]) {
+      expect(existsSync(join(process.cwd(), "public/portraits", file)), file).toBe(false);
+    }
   });
 
   it("Nazim Hikmet carries the holder's copyright notice, record address, change notice and CC BY-SA 4.0 link", () => {

@@ -6,7 +6,7 @@ export const PERSON_INDEX_VERSION = "person_index_v1";
 
 /** Compact, client-safe projection of SEED_PEOPLE — see
  *  src/core/people/personIndex.ts for what's included/excluded and why.
- *  898 entries. */
+ *  897 entries. */
 export const PEOPLE_INDEX: readonly PersonIndexEntry[] = [
   {
     id: "p_leonardo_da_vinci",
@@ -18285,27 +18285,6 @@ export const PEOPLE_INDEX: readonly PersonIndexEntry[] = [
     overallProfileConfidence: 0.49076923076923085,
     attributes: [["creative_originality", 76, 0.6, "advantage"], ["experimentation", 66, 0.5, "advantage"], ["aesthetic_sensitivity", 70, 0.54, "advantage"], ["adaptability", 68, 0.52, "advantage"], ["persistence", 68, 0.56, "advantage"], ["proactive_agency", 66, 0.52, "advantage"], ["social_assertiveness", 60, 0.44, "dual_edged"], ["conflict_tolerance", 58, 0.46, "dual_edged"], ["autonomy_need", 58, 0.42, "dual_edged"], ["leadership_drive", 60, 0.46, "advantage"], ["collaboration", 60, 0.48, "advantage"], ["mastery_orientation", 62, 0.48, "advantage"], ["detail_orientation", 58, 0.4, "advantage"]],
     portraitUrl: "/portraits/claudio-monteverdi-unknown-engraver-1644.jpg",
-  },
-  {
-    id: "p_david_unaipon",
-    slug: "david-unaipon",
-    canonicalName: "David Unaipon",
-    aliases: ["David Ngunaitponi","Ngunaitponi","Unaipon"],
-    birthYear: 1872,
-    deathYear: 1967,
-    isLiving: false,
-    era: "20th_century",
-    regionCode: "western_europe",
-    occupationIds: ["inventor","writer"],
-    fieldIds: ["technology","literature"],
-    impactDomains: ["technological","literary","cultural","innovation"],
-    tagIds: ["self_taught","communicator","cross_disciplinary","overcame_adversity"],
-    archetypeIds: ["technical_innovator","cross_disciplinary_generalist"],
-    isMatchEligible: false,
-    isDirectoryVisible: true,
-    overallProfileConfidence: 0.47800000000000004,
-    attributes: [["persistence", 72, 0.54, "dual_edged"], ["curiosity", 70, 0.52, "advantage"], ["cross_domain_range", 72, 0.54, "advantage"], ["creative_originality", 58, 0.4, "advantage"], ["proactive_agency", 72, 0.56, "advantage"], ["persuasiveness", 70, 0.5, "advantage"], ["resourcefulness", 64, 0.46, "advantage"], ["impact_motivation", 62, 0.42, "advantage"], ["aesthetic_sensitivity", 60, 0.42, "advantage"], ["adaptability", 60, 0.42, "advantage"]],
-    portraitUrl: "/portraits/david-unaipon-native-legends-slv.jpg",
   },
   {
     id: "p_florence_r_sabin",

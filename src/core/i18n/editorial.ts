@@ -15257,24 +15257,6 @@ export const EDITORIAL_EN: Record<string, string> = {
     "On 29 July 1612, five months after Duke Vincenzo's death, his successor Francesco discharged Monteverdi and his brother Giulio Cesare from Mantuan service. Monteverdi went back to Cremona, and in August 1613, after an audition, the procurators of St Mark's appointed him maestro di cappella in Venice, where he stayed for the rest of his life.",
   "claudio-monteverdi.interpretation.turning_point.1":
     "Carter lists several possible readings of the dismissal: court cuts, rivals' manoeuvres, his own presumption, or a release he had sought; the move to Venice is consistent with an ability to rebuild a career after losing a patron, but it was helped by luck, as the St Mark's post had fallen vacant only weeks earlier, after Giulio Cesare Martinengo's death in July 1613.",
-  "david-unaipon.achievement.1":
-    "He is described as the first Aboriginal writer to be published in Australia: articles in the Sydney Daily Telegraph from 1924, a story in The Home in 1925, and the booklets Hungarrda, Kinie Ger and Native Legends in 1927 to 1929. The collection of legends he gathered in 1924 and 1925 was published in 1930 under William Ramsay Smith's name without acknowledgment, and appeared under Unaipon's own name only in 2001.",
-  "david-unaipon.achievement.2":
-    "By 1909 he had patented a modified handpiece for mechanical sheep shearing that converted circular motion into straight-line motion. Between 1909 and 1944 he applied for patents on further inventions, among them a centrifugal motor, a multi-radial wheel and a mechanical propulsion device, but they lapsed because he could not fund them, and sources say he received no credit or payment for the shearing design.",
-  "david-unaipon.achievement.3":
-    "For about fifty years from 1913 he travelled south-eastern Australia as a subscription collector for the Aborigines' Friends' Association, lecturing, preaching and speaking on Aboriginal legends, customs and prospects. He gave evidence to royal commissions in 1913 and 1926 and assisted the 1928 to 1929 Bleakley inquiry, and by the late 1920s he was accepted as his people's best-known public spokesman.",
-  "david-unaipon.moment.1":
-    "A 1919 newspaper report says he had worked on the problem of perpetual motion for many years and that 'disappointments innumerable' had not stopped him; the Australian Dictionary of Biography has him still convinced, in his nineties, that he was close to the secret. No working device is recorded.",
-  "david-unaipon.interpretation.moment.1":
-    "This is consistent with persistence over several decades on a problem that never produced a result; the 1919 account is largely his own claim.",
-  "david-unaipon.moment.2":
-    "In 1919 he began a lecturing campaign across South Australia to raise money for a patent on a device he said harnessed gravitation. Asked whether he had shown it to anyone, he said he had not, because a public demonstration would make it free for anyone to use before he could patent it.",
-  "david-unaipon.interpretation.moment.2":
-    "This is consistent with raising money himself when no backer was available; the device's claimed performance was never verified.",
-  "david-unaipon.turning_point.1":
-    "After the 1924 to 1925 collecting tour under a contract with Angus & Robertson, communication with the publisher broke down in August 1925, and in 1930 the collection appeared under William Ramsay Smith's name with Unaipon's voice and interpretations largely removed. His authorship was restored only in 2001, when the editors returned to the manuscript in the State Library of New South Wales.",
-  "david-unaipon.interpretation.turning_point.1":
-    "Starting the project and touring to gather the stories is consistent with proactive agency; how the book was published was decided by others and says little about his own choices.",
   "florence-r-sabin.achievement.1":
     "At Johns Hopkins from 1902, Sabin showed by injecting colored material into the vessels of embryonic pigs, and by serial sections, that the lymphatic system arises as buds from the veins and that its vessel ends are closed, the opposite of what other anatomists predicted. She later watched red and white blood cells arise from the lining of vessels in living chick-embryo cultures and perfected supravital staining of living cells. A modern review names her a major advocate of the venous-origin view, which later work supports as the main source though not the only one.",
   "florence-r-sabin.achievement.2":
@@ -30761,24 +30743,6 @@ export const EDITORIAL_KO: Record<string, string> = {
     "빈첸초 공작이 세상을 떠난 지 다섯 달 뒤인 1612년 7월 29일, 후임 공작 프란체스코는 몬테베르디와 그의 형제 줄리오 체사레를 만토바 궁정에서 해임했다. 몬테베르디는 크레모나로 돌아갔고, 1613년 8월 오디션을 거쳐 산마르코 성당 재무관들이 그를 베네치아의 악장으로 임명했으며, 그는 여생을 그곳에서 보냈다.",
   "claudio-monteverdi.interpretation.turning_point.1":
     "카터는 이 해임에 대해 궁정의 긴축, 경쟁자들의 책동, 그 자신의 지나친 자신감, 스스로 바라던 해방 등 여러 가능한 해석을 나열한다. 베네치아로의 이동은 후원자를 잃은 뒤 경력을 다시 세우는 능력과 부합하지만, 산마르코 악장 자리가 1613년 7월 줄리오 체사레 마르티넨고의 사망으로 불과 몇 주 전에 비었다는 행운의 도움도 있었다.",
-  "david-unaipon.achievement.1":
-    "그는 호주에서 작품이 출판된 최초의 원주민 작가로 일컬어진다. 1924년부터 시드니 《데일리 텔레그래프》에 글을 실었고, 1925년에는 《더 홈》에 이야기를 발표했으며, 1927년부터 1929년 사이에 『훙가르다』, 『키니 게르』, 『원주민 전설』 소책자를 냈다. 그가 1924~1925년에 모은 전설집은 1930년 윌리엄 램지 스미스의 이름으로 저자 표기 없이 출간되었고, 우나이폰의 이름으로 나온 것은 2001년이 되어서였다.",
-  "david-unaipon.achievement.2":
-    "그는 1909년까지 원운동을 직선운동으로 바꾸는, 기계식 양털 깎기용 개량 핸드피스의 특허를 받았다. 1909년부터 1944년 사이에는 원심 모터, 다중 방사형 바퀴, 기계식 추진 장치 등 다른 발명품의 특허도 출원했으나 비용을 대지 못해 모두 소멸되었고, 양털 깎기 설계에 대해서도 인정이나 대가를 받지 못했다는 설명이 있다.",
-  "david-unaipon.achievement.3":
-    "그는 1913년부터 약 50년 동안 원주민친우협회의 회비 모금원으로 호주 남동부를 돌아다니며 강연하고 설교했고, 원주민의 전설과 관습, 앞날에 대해 이야기했다. 1913년과 1926년에는 왕립위원회에서 증언했고 1928~1929년 블리클리 조사를 도왔으며, 1920년대 말에는 원주민을 대표하는 가장 이름난 공적 대변인으로 받아들여졌다.",
-  "david-unaipon.moment.1":
-    "1919년의 한 신문 보도는 그가 여러 해 동안 영구기관 문제를 연구해 왔으며 '셀 수 없는 실망'에도 포기하지 않았다고 전한다. 『호주인명사전』은 그가 아흔 살이 넘어서도 비밀에 거의 다가섰다고 확신했다고 기록한다. 실제로 작동한 장치는 기록에 없다.",
-  "david-unaipon.interpretation.moment.1":
-    "이는 결과가 나오지 않은 문제를 수십 년 동안 붙들고 있었다는 점에서 끈기와 맞아떨어지지만, 1919년의 설명은 대체로 그 자신의 주장에 의존한다.",
-  "david-unaipon.moment.2":
-    "1919년 그는 중력을 이용한다고 주장한 장치의 특허 비용을 마련하려고 남호주 곳곳에서 강연 활동을 시작했다. 누구에게 시연한 적이 있느냐는 질문에, 공개 시연을 하면 특허를 받기 전에 누구나 쓸 수 있게 되기 때문에 하지 않았다고 답했다.",
-  "david-unaipon.interpretation.moment.2":
-    "이는 후원자가 없을 때 스스로 자금을 마련하려 했다는 점과 맞아떨어지며, 장치의 주장된 성능은 확인된 적이 없다.",
-  "david-unaipon.turning_point.1":
-    "1924~1925년 앵거스 앤드 로버트슨과의 계약에 따라 전설을 수집하는 여행을 마친 뒤, 1925년 8월 출판사와의 연락이 끊겼고, 1930년 이 전집은 윌리엄 램지 스미스의 이름으로 나왔으며 우나이폰의 목소리와 해석은 대부분 지워졌다. 그의 저자 자격은 편집자들이 뉴사우스웨일스 주립도서관의 원고로 돌아간 2001년에야 회복되었다.",
-  "david-unaipon.interpretation.turning_point.1":
-    "프로젝트를 스스로 시작하고 여행하며 이야기를 모은 것은 주도적 행동력과 맞아떨어지지만, 책이 어떻게 출판되었는지는 다른 사람들이 결정한 일이어서 그 자신의 선택에 대해서는 말해 주는 바가 적다.",
   "florence-r-sabin.achievement.1":
     "1902년부터 존스홉킨스에서 세이빈은 돼지 배아의 혈관에 색소를 주입하고 연속 절편을 만들어, 림프계가 정맥에서 싹처럼 돋아나 생기며 그 관의 끝이 닫혀 있음을 보였다. 이는 다른 해부학자들의 예측과 반대였다. 그는 이후 살아 있는 닭 배아 배양에서 혈관 안쪽 벽으로부터 적혈구와 백혈구가 생기는 것을 관찰했고, 살아 있는 세포의 생체 염색법을 다듬었다. 최근의 한 종설은 그를 정맥 기원설의 주요 옹호자로 꼽으며, 이후의 연구는 이 견해를 주된 기원으로는 뒷받침하지만 유일한 기원으로 보지는 않는다.",
   "florence-r-sabin.achievement.2":

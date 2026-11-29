@@ -14,7 +14,6 @@ const ROSTER_70_SLUGS = [
   "austen-henry-layard",
   "cesar-pelli",
   "claudio-monteverdi",
-  "david-unaipon",
   "florence-r-sabin",
   "ignacy-lukasiewicz",
   "juan-luna",

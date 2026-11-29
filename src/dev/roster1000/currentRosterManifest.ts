@@ -21,9 +21,9 @@ export const CURRENT_ROSTER_MANIFEST = {
   /** Highest roster number registered in `SEED_PEOPLE` (the `rosterN` label in the lineage registry). */
   latestRoster: 70,
   /** `SEED_PEOPLE.length` and `PEOPLE_INDEX.length`. */
-  production: 898,
+  production: 897,
   /** People with `isDirectoryVisible` (the Directory's default "N people" count). */
-  directoryVisible: 897,
+  directoryVisible: 896,
   /** People with `isMatchEligible`. */
   matchEligible: 114,
   /** `data-pipeline/candidates/*.json` files (shipped, held and backlog candidates). */

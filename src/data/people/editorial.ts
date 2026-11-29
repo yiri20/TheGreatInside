@@ -16005,20 +16005,6 @@ export const PERSON_EDITORIAL: Record<string, PersonEditorial> = {
       { id: "claudio-monteverdi-turning-point-1", textKey: "claudio-monteverdi.turning_point.1", interpretationKey: "claudio-monteverdi.interpretation.turning_point.1", attributeId: "adaptability", sourceIds: ["src_monteverdi_carter_essay", "src_monteverdi_carter_chronology", "src_monteverdi_beeks"] },
     ],
   },
-  "david-unaipon": {
-    achievements: [
-      { id: "david-unaipon-achievement-1", textKey: "david-unaipon.achievement.1", sourceIds: ["src_unaipon_adb", "src_unaipon_britannica", "src_unaipon_griffiths", "src_unaipon_rba"] },
-      { id: "david-unaipon-achievement-2", textKey: "david-unaipon.achievement.2", sourceIds: ["src_unaipon_adb", "src_unaipon_britannica", "src_unaipon_rba", "src_unaipon_griffiths"] },
-      { id: "david-unaipon-achievement-3", textKey: "david-unaipon.achievement.3", sourceIds: ["src_unaipon_adb", "src_unaipon_rba", "src_unaipon_awm", "src_unaipon_eoas"] },
-    ],
-    moments: [
-      { id: "david-unaipon-moment-1", textKey: "david-unaipon.moment.1", interpretationKey: "david-unaipon.interpretation.moment.1", attributeId: "persistence", sourceIds: ["src_unaipon_adb", "src_unaipon_press1919"] },
-      { id: "david-unaipon-moment-2", textKey: "david-unaipon.moment.2", interpretationKey: "david-unaipon.interpretation.moment.2", attributeId: "resourcefulness", sourceIds: ["src_unaipon_press1919", "src_unaipon_rba"] },
-    ],
-    turningPoints: [
-      { id: "david-unaipon-turning-point-1", textKey: "david-unaipon.turning_point.1", interpretationKey: "david-unaipon.interpretation.turning_point.1", attributeId: "proactive_agency", sourceIds: ["src_unaipon_griffiths", "src_unaipon_adb", "src_unaipon_britannica"] },
-    ],
-  },
   "florence-r-sabin": {
     achievements: [
       { id: "florence-r-sabin-achievement-1", textKey: "florence-r-sabin.achievement.1", sourceIds: ["src_sabin_nlm", "src_sabin_weinstein", "src_sabin_nas"] },
