@@ -18305,7 +18305,7 @@ export const PEOPLE_INDEX: readonly PersonIndexEntry[] = [
     isDirectoryVisible: true,
     overallProfileConfidence: 0.47800000000000004,
     attributes: [["persistence", 72, 0.54, "dual_edged"], ["curiosity", 70, 0.52, "advantage"], ["cross_domain_range", 72, 0.54, "advantage"], ["creative_originality", 58, 0.4, "advantage"], ["proactive_agency", 72, 0.56, "advantage"], ["persuasiveness", 70, 0.5, "advantage"], ["resourcefulness", 64, 0.46, "advantage"], ["impact_motivation", 62, 0.42, "advantage"], ["aesthetic_sensitivity", 60, 0.42, "advantage"], ["adaptability", 60, 0.42, "advantage"]],
-    portraitUrl: "/portraits/david-unaipon-unknown-1925.jpg",
+    portraitUrl: "/portraits/david-unaipon-native-legends-slv.jpg",
   },
   {
     id: "p_florence_r_sabin",

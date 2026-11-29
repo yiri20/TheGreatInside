@@ -14,7 +14,7 @@
  * the ACTUAL blocker type of each hold (portrait rights -> portrait held; evidence/attribution -> status held);
  * the editorial-significance test is STRUCTURAL only, historical significance is a human review gate.
  */
-import { readFileSync } from "node:fs";
+import { existsSync, readFileSync } from "node:fs";
 import { join } from "node:path";
 import { describe, expect, it } from "vitest";
 import { SEED_PEOPLE } from "../../../data/people/seed.js";
@@ -253,8 +253,53 @@ describe("Roster70: Juan Luna's 1892 killings are on the profile", () => {
     for (const id of item.sourceIds ?? []) expect(sourceIds.has(id), id).toBe(true);
     expect(item.attributeId).toBeUndefined();
     expect(item.interpretationKey).toBeUndefined();
-    expect(editorialText("en-US", item.textKey)).toContain("Juliana Gorricho");
-    expect(editorialText("ko-KR", item.textKey)).toContain("훌리아나 고리초");
+    const en = editorialText("en-US", item.textKey)!;
+    const ko = editorialText("ko-KR", item.textKey)!;
+    // Both victims, the wounded brother, and both named accounts of the verdict, which disagree.
+    for (const part of ["Paz Pardo de Tavera", "Juliana Gorricho", "Félix", "violence", "VERA Files", "Matibag", "acquitted", "crime of passion", "40-franc fine", "leave Paris"]) {
+      expect(en).toContain(part);
+    }
+    for (const part of ["파스 파르도 데 타베라", "훌리아나 고리초", "펠릭스", "폭력", "VERA Files", "마티박", "무죄", "격정에 의한 범죄", "40프랑", "파리를 떠나라는"]) {
+      expect(ko).toContain(part);
+    }
+    // Deliberately absent: the disputed affair allegation and the mental-state ground one account mentions.
+    expect(en).not.toMatch(/affair|infidelity|adulter|Dussaq|insanity|insane/i);
+    expect(ko).not.toMatch(/불륜|외도|간통|정신|광기/);
+  });
+});
+
+describe("Roster70: portraits settled at the final pre-merge rights review", () => {
+  // Pins the review outcomes (docs/checkpoints/roster70.md) against a later re-wiring or candidate edit.
+  it("David Unaipon uses the State Library Victoria booklet cover, not the withdrawn manuscript print", () => {
+    const portrait = production["david-unaipon"].portrait!;
+    expect(portrait.url).toBe("/portraits/david-unaipon-native-legends-slv.jpg");
+    expect(portrait.attributionUrl).toBe("https://handle.slv.vic.gov.au/10381/243650");
+    expect(portrait.attribution).toContain("State Library Victoria");
+    expect(existsSync(join(process.cwd(), "public", portrait.url))).toBe(true);
+    expect(existsSync(join(process.cwd(), "public/portraits/david-unaipon-unknown-1925.jpg"))).toBe(false);
+  });
+
+  it("Nazim Hikmet carries the holder's copyright notice, record address, change notice and CC BY-SA 4.0 link", () => {
+    const portrait = production["nazim-hikmet"].portrait!;
+    expect(portrait.source).toContain("© Deutsche Fotothek / Hans-Joachim Koch");
+    expect(portrait.source).toContain("deutschefotothek.de/documents/obj/90080184");
+    expect(portrait.source).toContain("Resized");
+    expect(portrait.license).toBe("CC BY-SA 4.0");
+    expect(portrait.licenseUrl).toBe("https://creativecommons.org/licenses/by-sa/4.0/");
+  });
+
+  it("César Pelli is credited under the licence that covers a 2010 Casa Rosada photograph", () => {
+    const portrait = production["cesar-pelli"].portrait!;
+    expect(portrait.license).toBe("CC BY-SA 2.0");
+    expect(portrait.licenseUrl).toBe("https://creativecommons.org/licenses/by-sa/2.0/");
+    expect(portrait.source).toContain("Cropped");
+  });
+
+  it("Yoshida Shoin links to the holder's item page and states the holder and the change", () => {
+    const portrait = production["yoshida-shoin"].portrait!;
+    expect(portrait.licenseUrl).toBe("https://rmda.kulib.kyoto-u.ac.jp/en/item/rb00014105");
+    expect(portrait.source).toContain("Main Library, Kyoto University");
+    expect(portrait.source).toContain("Adapted");
   });
 });
 

@@ -15330,7 +15330,7 @@ export const EDITORIAL_EN: Record<string, string> = {
   "juan-luna.interpretation.turning_point.1":
     "The sequence of recognition, a change of base and a shift toward commissioned portraits is consistent with a painter who kept working at the conventions of the Salon and the market, although the sources differ on how far this reflected ambition and how far money pressure.",
   "juan-luna.complexities.1":
-    "In September 1892 in Paris, Luna shot and killed his wife, Paz Pardo de Tavera, and her mother, Juliana Gorricho, and wounded Paz's brother Félix; Juliana died at once and Paz some two weeks later. Accounts of the case also record his violence toward Paz before the shooting. In February 1893 the court let him go free, but accounts differ on the verdict: one reports an acquittal on all charges, another a finding of a \"crime of passion\" punished only with a 40-franc fine and an order to leave Paris.",
+    "In September 1892 in Paris, Luna shot and killed his wife, Paz Pardo de Tavera, and her mother, Juliana Gorricho, and wounded Paz's brother Félix; Juliana died at once and Paz some two weeks later. VERA Files and the scholar Eugenio Matibag both record violence by Luna toward Paz before the shooting. He went free in February 1893, but the two disagree on the verdict. VERA Files reports that the Seine Assize Court acquitted him of all charges on 8 February. Matibag reports that on 7 February he was found guilty of a \"crime of passion\" and punished only with a 40-franc fine and an order to leave Paris.",
   "kang-youwei.achievement.1":
     "In 1895 Kang Youwei mobilised provincial graduates in Beijing against the peace terms with Japan and founded the Society for the Study of National Strengthening, which was suppressed in 1896. In 1898 he pressed a reform programme through memorials and books passed up to the Guangxu Emperor, and Mao Haijian counts 8 of that year's 27 reform items as proposed by his group. The reforms were annulled in September 1898; historians still dispute how large his own role was.",
   "kang-youwei.achievement.2":
@@ -30834,7 +30834,7 @@ export const EDITORIAL_KO: Record<string, string> = {
   "juan-luna.interpretation.turning_point.1":
     "인정을 받고 활동 근거지를 옮기고 주문 초상화 쪽으로 기운 이 흐름은 살롱과 시장의 관습을 계속 다듬어 간 화가의 모습과 부합한다. 다만 이것이 어디까지 야망이고 어디까지 돈의 압박이었는지는 자료마다 다르게 본다.",
   "juan-luna.complexities.1":
-    "1892년 9월 루나는 파리에서 아내 파스 파르도 데 타베라와 장모 훌리아나 고리초를 총으로 쏘아 숨지게 하고, 파스의 형제 펠릭스에게 부상을 입혔다. 훌리아나는 그 자리에서 숨졌고 파스는 약 2주 뒤에 사망했다. 이 사건을 다룬 글들은 총격 이전에도 그가 파스에게 폭력을 행사했다고 전한다. 1893년 2월 법원은 그를 풀어 주었으나 판결 내용은 자료마다 다르다. 한 자료는 모든 혐의에 대해 무죄가 선고되었다고 전하고, 다른 자료는 '격정에 의한 범죄'로 인정되었으나 처벌은 40프랑의 벌금과 파리를 떠나라는 명령에 그쳤다고 전한다.",
+    "1892년 9월 루나는 파리에서 아내 파스 파르도 데 타베라와 장모 훌리아나 고리초를 총으로 쏘아 숨지게 하고, 파스의 형제 펠릭스에게 부상을 입혔다. 훌리아나는 그 자리에서 숨졌고 파스는 약 2주 뒤에 사망했다. 필리핀 매체 VERA Files와 연구자 에우헤니오 마티박(Eugenio Matibag)은 모두 총격 이전에도 루나가 파스에게 폭력을 행사했다고 전한다. 그는 1893년 2월 풀려났으나, 판결 내용은 두 자료가 다르게 전한다. VERA Files는 센 중죄법원이 2월 8일 모든 혐의에 대해 무죄를 선고했다고 전한다. 마티박에 따르면 그는 2월 7일 '격정에 의한 범죄'로 유죄 판결을 받았으나, 처벌은 40프랑의 벌금과 파리를 떠나라는 명령에 그쳤다.",
   "kang-youwei.achievement.1":
     "1895년 캉유웨이는 일본과의 강화 조건에 반대하는 베이징의 각 성 거인(擧人)들을 규합했고, 강학회(强學會)를 세웠으나 이 모임은 1896년에 금지되었다. 1898년에는 광서제에게 올린 상소와 저서를 통해 개혁안을 밀어붙였고, 마오하이젠은 그해의 개혁 27개 항목 가운데 8개를 그의 그룹이 제안한 것으로 센다. 개혁은 1898년 9월에 무효화되었으며, 그의 역할이 얼마나 컸는지에 대해서는 지금도 역사가들의 의견이 갈린다.",
   "kang-youwei.achievement.2":
