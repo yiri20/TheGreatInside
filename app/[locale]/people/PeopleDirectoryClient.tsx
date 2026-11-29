@@ -138,7 +138,8 @@ export function PeopleDirectoryClient({ locale }: { locale: Locale }) {
   // PersonCard `name` prop below) — sorting must use that same resolved
   // string, never the hidden `canonicalName`, or a Korean-locale Directory
   // would visually show Korean names ordered by their invisible English
-  // identity. See explorer.ts's `NameSortContext` doc comment.
+  // identity. Search matches the same resolved name, so typing what a card
+  // shows finds it. See explorer.ts's `NameSortContext` doc comment.
   const nameSort = useMemo(
     () => ({ locale, displayNameFor: (person: (typeof people)[number]) => personDisplayName(locale, person) }),
     [locale],

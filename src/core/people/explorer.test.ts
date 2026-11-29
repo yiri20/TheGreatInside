@@ -49,6 +49,79 @@ describe("searchPeople", () => {
   });
 });
 
+/**
+ * Regression coverage: Korean display names live in the i18n bundle
+ * (`person.name.<slug>`), not in `Person.aliases`, so a ko-KR Directory used
+ * to return nothing for the very name printed on the card. Search takes the
+ * same caller-supplied resolver name sorting already uses.
+ */
+describe("search by localized display name", () => {
+  type Seed = (typeof SEED_PEOPLE)[number];
+  const koName = (p: Seed) => personDisplayName("ko-KR", p);
+  const enName = (p: Seed) => personDisplayName("en-US", p);
+  /** The exact call shape `PeopleDirectoryClient` uses. */
+  const directorySearch = (locale: "en-US" | "ko-KR", query: string) =>
+    explorePeople(SEED_PEOPLE, {
+      query,
+      filter: { matchEligibleOnly: false },
+      nameSort: { locale, displayNameFor: (p) => personDisplayName(locale, p) },
+    }).map((p) => p.slug);
+
+  it("fixture sanity: Anagarika Dharmapala has a Korean display name and no Hangul alias", () => {
+    const person = SEED_PEOPLE.find((p) => p.slug === "anagarika-dharmapala")!;
+    expect(koName(person)).toBe("아나가리카 다르마팔라");
+    expect(person.aliases.some((a) => /[가-힣]/.test(a))).toBe(false);
+  });
+
+  it("ko-KR: finds a person by their full or partial Korean display name", () => {
+    expect(directorySearch("ko-KR", "아나가리카 다르마팔라")).toEqual(["anagarika-dharmapala"]);
+    expect(directorySearch("ko-KR", "다르마팔라")).toContain("anagarika-dharmapala");
+    expect(directorySearch("ko-KR", "  아나가리카  ")).toContain("anagarika-dharmapala");
+  });
+
+  it("ko-KR: canonical-name and native-script alias search still work", () => {
+    expect(directorySearch("ko-KR", "Anagarika Dharmapala")).toContain("anagarika-dharmapala");
+    expect(directorySearch("ko-KR", "이순신")).toContain("yi-sun-sin");
+    expect(directorySearch("ko-KR", "李舜臣")).toContain("yi-sun-sin");
+    expect(directorySearch("ko-KR", "yi sun-sin")).toContain("yi-sun-sin");
+  });
+
+  it("ko-KR: only widens results — every match without the resolver is still a match with it", () => {
+    for (const query of ["leonardo", "self taught", "science", "이", "a"]) {
+      const withoutResolver = searchPeople(SEED_PEOPLE, query);
+      const withResolver = new Set(searchPeople(SEED_PEOPLE, query, koName));
+      expect(withoutResolver.filter((p) => !withResolver.has(p)), query).toEqual([]);
+    }
+  });
+
+  it("mechanical whole-roster guard: everyone is findable by their ko-KR display name", () => {
+    // One-person lists keep this linear as the roster grows.
+    const unfindable = SEED_PEOPLE.filter((p) => searchPeople([p], koName(p), koName).length === 0).map((p) => p.slug);
+    expect(unfindable).toEqual([]);
+  });
+
+  it("en-US: results are unchanged by the display-name resolver", () => {
+    for (const query of ["leonardo", "self taught", "science", "이순신", "a", "아나가리카"]) {
+      expect(searchPeople(SEED_PEOPLE, query, enName), query).toEqual(searchPeople(SEED_PEOPLE, query));
+    }
+    expect(directorySearch("en-US", "아나가리카 다르마팔라")).toEqual([]);
+  });
+
+  it("without a resolver, core search has no locale of its own", () => {
+    expect(searchPeople(SEED_PEOPLE, "아나가리카 다르마팔라")).toEqual([]);
+  });
+
+  it("finds the same person whatever the sort key is", () => {
+    const result = explorePeople(SEED_PEOPLE, {
+      query: "아나가리카",
+      filter: { matchEligibleOnly: false },
+      sort: "birth_year_desc",
+      nameSort: { locale: "ko-KR", displayNameFor: koName },
+    });
+    expect(result.map((p) => p.slug)).toEqual(["anagarika-dharmapala"]);
+  });
+});
+
 describe("filterPeople", () => {
   it("defaults to match-eligible people only", () => {
     const result = filterPeople(SEED_PEOPLE, {});

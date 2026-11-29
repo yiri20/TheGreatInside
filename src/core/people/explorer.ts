@@ -5,12 +5,11 @@
  * no React, no randomness — this runs identically whether it backs a static
  * directory page today or a paginated database query later.
  *
- * SCOPE NOTE: search matches `canonicalName`, `tagIds`, `occupationIds` and
- * `fieldIds` only. Alias / native-script / romanised-name search (item 46 of
- * the product spec — "이순신" / "Yi Sun-sin" / "李舜臣" resolving to one
- * entity) belongs to `person_translations.aliases` in the DB layer
- * (db/schema.sql) and is Phase 8 work; this module has no localised name data
- * to search yet.
+ * SCOPE NOTE: search matches `canonicalName`, `aliases`, `tagIds`,
+ * `occupationIds` and `fieldIds`, plus the localised display name when the
+ * caller supplies a resolver for it (see `searchPeople`). This module never
+ * looks a localised name up itself — which locale is on screen is the
+ * caller's knowledge.
  *
  * FACETING RULE: values *within* one filter field are OR'd (era: ["ancient",
  * "medieval"] means either), values *across* fields are AND'd (era AND
@@ -71,10 +70,11 @@ function normalise(text: string): string {
   return text.toLowerCase().trim();
 }
 
-function personSearchHaystack(person: ExplorablePerson): string {
+function personSearchHaystack(person: ExplorablePerson, displayName: string | undefined): string {
   return normalise(
     [
       person.canonicalName,
+      ...(displayName !== undefined && displayName !== person.canonicalName ? [displayName] : []),
       // Alternate names/spellings/native-script forms — e.g. "이순신" should
       // find Yi Sun-sin regardless of the current UI locale, per product spec
       // item 46. `aliases` is presentation/search metadata; it never touches
@@ -87,11 +87,22 @@ function personSearchHaystack(person: ExplorablePerson): string {
   );
 }
 
-/** Case-insensitive substring search. Empty/whitespace query matches everyone. */
-export function searchPeople<T extends ExplorablePerson>(people: readonly T[], query: string): T[] {
+/**
+ * Case-insensitive substring search. Empty/whitespace query matches everyone.
+ *
+ * `displayNameFor` resolves the name actually shown to the user (e.g. the
+ * Korean one from `personDisplayName()`, `core/i18n/index.ts`), so typing
+ * what is on screen finds it. It only adds a way to match: canonical-name and
+ * alias search work with or without it.
+ */
+export function searchPeople<T extends ExplorablePerson>(
+  people: readonly T[],
+  query: string,
+  displayNameFor?: (person: T) => string,
+): T[] {
   const q = normalise(query);
   if (q === "") return [...people];
-  return people.filter((p) => personSearchHaystack(p).includes(q));
+  return people.filter((p) => personSearchHaystack(p, displayNameFor?.(p)).includes(q));
 }
 
 /* ----------------------------------------------------------------- filter */
@@ -228,20 +239,22 @@ export type PeopleSortKey =
   | "confidence_desc";
 
 /**
- * Optional context for name-based sorting. `explorer.ts` has no i18n
- * dependency of its own and must not hardcode any one locale's name lookup
- * — the caller (e.g. `PeopleDirectoryClient`) is the one that knows the
- * current UI locale and how to resolve a person's actually-DISPLAYED name
- * (`personDisplayName()`, `core/i18n/index.ts`). Omitting this preserves
- * every existing caller's exact prior behavior: sort by `canonicalName`
- * under the runtime's default locale.
+ * Optional context for name-based sorting (`explorePeople` also hands its
+ * `displayNameFor` to search). `explorer.ts` does no name lookup of its own
+ * and must not hardcode any one locale's — the caller (e.g.
+ * `PeopleDirectoryClient`) is the one that knows the current UI locale and
+ * how to resolve a person's actually-DISPLAYED name (`personDisplayName()`,
+ * `core/i18n/index.ts`). Omitting this preserves every existing caller's
+ * exact prior behavior: sort by `canonicalName` under the runtime's default
+ * locale, search without a localised name.
  */
 export interface NameSortContext<T extends ExplorablePerson = ExplorablePerson> {
   /** BCP-47 tag driving collation order, e.g. "ko-KR" for 가나다 order. */
   locale?: string;
   /** Resolves the name actually shown to the user. Sorting must always
    *  agree with what's rendered — never sort by an invisible alternative
-   *  name. Defaults to `canonicalName`. */
+   *  name. Defaults to `canonicalName`. Search matches this name in
+   *  addition to `canonicalName` and aliases. */
   displayNameFor?: (person: T) => string;
 }
 
@@ -286,7 +299,7 @@ export function explorePeople<T extends ExplorablePerson>(
   people: readonly T[],
   { query = "", filter = {}, sort = "name_asc", nameSort }: ExplorePeopleOptions<T> = {},
 ): T[] {
-  const searched = searchPeople(people, query);
+  const searched = searchPeople(people, query, nameSort?.displayNameFor);
   const filtered = filterPeople(searched, filter);
   return sortPeople(filtered, sort, nameSort);
 }
