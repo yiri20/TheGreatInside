@@ -87,9 +87,10 @@ Roster69: 26 shipped / 4 holds / 10 replacements. Both Roster70 holds had their 
   strong_inference: award-body and obituary concentration, priority shared with Goldstone), logged in the candidate. Metadata: Besant and
   Slessor region -> `western_europe` (born in Britain; Matteo Ricci birthplace precedent); 2 hold statuses set to the repository convention
   (`evidence_approved`, `portrait.status: held`). Theiler stays `sub_saharan_africa` (birthplace precedent).
-* **Not independently re-verified by the lead**: the lead did not re-open sources or holder records; row-level and rights claims rest on the
+* **Not independently re-verified by the lead** (at cycle close): the lead did not re-open scoring sources; row-level claims rest on the
   research agents' handbacks, plus mechanical checks (source ids, source kinds, raw ids, editorial attribute ids) and a visual contact sheet
-  of the 28 shipped portraits.
+  of the 28 shipped portraits. Holder records for Unaipon, Hikmet, Burle Marx, Pelli and Yoshida were re-examined at the final pre-merge
+  review (below); the other 23 portraits' rights still rest on the handbacks.
 * **Achievement gate**: passed at agent level for every candidate; every first Achievement card rendered in QA.
 * **Korean display names (30 frozen)**: 2 established, 23 authoritative-label, **5 reasoned transliterations** (Layard, Burle Marx,
   Torres Garcia [held], Unaipon, Slessor). Lead change: Burle Marx `호베르투 불리 마르크스` -> `호베르투 부를리 마르크스` (the
@@ -104,27 +105,94 @@ Roster69: 26 shipped / 4 holds / 10 replacements. Both Roster70 holds had their 
 
 The research scored no trait row from the killings and left the publication question to the lead. At PR review the repository owner decided the
 profile should mention them. One `complexities` entry (EN + KO), citing `src_luna_matibag` and `src_luna_vera`, was added by hand to the two
-editorial files, because the wiring tool writes only the three core sections; `roster70.test.ts` pins it. The lead read the relevant passages
-of both sources (the researcher's saved copies) before writing it. It states the shootings, the recorded earlier violence toward Paz Pardo de
-Tavera and the release in February 1893, and **both accounts of the verdict, which disagree**: VERA Files (summarising Ruby Paredes) reports an
-acquittal on all charges on 8 February; Matibag reports a finding of a "crime of passion" on 7 February with a 40-franc fine and an order to
-leave Paris. Earlier wording in this record and the first PR description ("acquitted") reflected only the first. Deliberately left out: the
-affair allegation (the sources dispute it), the insanity ground one account mentions (no mental-health claim is made) and motive. No trait,
-interpretation, score or eligibility change.
+editorial files, because the wiring tool writes only the three core sections; `roster70.test.ts` pins it. The final pre-merge review re-read
+the relevant passages (the researcher's saved copies, not re-fetched) and reworded the entry to **name both accounts**. It names Paz Pardo de
+Tavera and Juliana Gorricho, records the wounding of Félix and the violence toward Paz that both accounts report, and sets out the
+**disagreement on the verdict**: VERA Files (R. C. Ladrido) reports an acquittal on all charges on 8 February 1893; Eugenio Matibag reports
+that on 7 February Luna was found guilty of a "crime of passion", fined 40 francs and ordered to leave Paris. Deliberately left out: the affair
+allegation (disputed), the insanity ground Matibag also mentions (no mental-health claim is made) and motive. No trait, interpretation, score or
+eligibility change.
 
-## Portrait caveats (accepted, recorded)
+## Final pre-merge portrait review (2026-11-29)
 
-* **Unaipon**: the State Library of NSW released this print on Flickr Commons with "no known copyright restrictions", and it is out of
-  copyright by age, but the Library's copyright notice says it may restrict culturally sensitive public-domain items and may require cultural
-  clearances for some Aboriginal material; item pages were bot-walled. A courtesy check with SLNSW Indigenous engagement or the family is
-  recommended.
-* **Burle Marx**: rests on Arquivo Nacional's Public Domain Mark on its official Flickr (a 1961 photograph, not expired by age); the
-  institution's FAQ separately requires a signed term for its own reproduction service.
-* **Hikmet**: item-level CC BY-SA 4.0 (Koch / Deutsche Fotothek); the Fotothek terms (archived copy) name version 3.0, allow CC BY-SA use of
-  reduced-quality files, and ask that online uses be reported by email. **That report has not been sent.**
-* **Yoshida Shoin**: Kyoto University licence allows free reuse with credit and link-back but neither names nor excludes commercial use;
-  also public domain by age.
-* **Pelli**: the holder's current site says CC BY 2.5 Argentina; Commons records CC BY-SA 2.0. Unresolved version discrepancy.
+Pages behind a bot check (Trove/NLA, Deutsche Fotothek and Deutsche Digitale Bibliothek live pages, AIATSIS) were not bypassed. Nothing was
+sent to any holder, family or institution, and no clearance is claimed from anyone.
+
+| Person | Disposition | Basis |
+|---|---|---|
+| David Unaipon | **Portrait replaced** | State Library Victoria's own item statement: out of copyright, any use including commercial |
+| Nâzım Hikmet | Retained, credit completed | holder's item record: CC BY-SA 4.0 for this exact photograph |
+| Roberto Burle Marx | Retained, unchanged | Arquivo Nacional's Public Domain Mark on the item |
+| César Pelli | Retained, **licence corrected** to CC BY-SA 2.0 | the licence Commons documents for 2010 Casa Rosada files, permission on file |
+| Yoshida Shoin | Retained, link and credit fixed | Kyoto University free licence (web publication expressly allowed); old by age |
+
+### David Unaipon
+
+**Withdrawn print** (State Library of NSW, manuscript A 1929, frontispiece):
+* Australia: out of copyright (photograph taken before 1955; the Library's copyright page says so).
+* United States: **not established**. It is the frontispiece of a 1924-25 manuscript that was not published then, and no publication of that
+  print before 1978 was found in a bounded search (Trove could not be searched). Australian expiry does not settle it: an unpublished or
+  late-published work has its own US term.
+* Holder permission: **none usable**. Flickr Commons says "no known copyright restrictions", but the Encyclopedia of Australian Science and
+  Innovation transcribes the Library's collection record for A 1929, portrait included, as *In copyright*, holder Ms Judy Kropinyieri, with the
+  Library authorised to approve publication. The Library's own record pages returned HTTP 403, so the transcription was not checked against them.
+
+**Replacement** (a different photograph, front cover of Unaipon's booklet *Native Legends*; State Library Victoria entity IE4110952):
+* Australia: out of copyright (a photograph taken before 1955).
+* United States: public domain. Published abroad in the booklet (catalogued [1929?] by the National Library of Australia, [1932?] by State
+  Library Victoria), with no copyright notice on the scanned cover, title page or final page, and out of copyright in Australia on 1 January
+  1996. Under the Cornell term chart that is public domain whether the printing is before 1931 or from 1931 to 1977.
+* Holder statement, read on the item: "This work is out of copyright" and "There are no copyright restrictions on this work. You can use this
+  work for any purpose, including commercial uses, however State Library Victoria does not endorse or support any derogatory uses of this
+  work", acknowledging creator, title and the Library.
+* Cultural clearance: **recommended as a courtesy, not found to be required.** No holder term or law requiring it for this item was found in this
+  review. State Library of NSW guidance says to consult the local community and Elders about images of Aboriginal people from its collections.
+  A courtesy approach to Ngarrindjeri representatives or the family has **not** been made.
+* File: crop of the 1390 x 2295 master scan to the printed photograph, resized to 713 x 1000 (halftone print, visible screen).
+
+### Nâzım Hikmet
+
+* The holder's item record for object 90080184 (Internet Archive snapshot, 4 September 2025) reads "© Deutsche Fotothek / Hans-Joachim Koch"
+  and CC BY-SA 4.0. Commons records the same and cites that object; the holder's mid-size image is the same photograph. The Deutsche Digitale
+  Bibliothek record was read at preflight and could not be re-read now.
+* The SLUB fee schedule (snapshot 9 June 2026) still names CC BY-SA **3.0** for Fotothek digital objects. It is general text; the item
+  statement was followed.
+* Licence conditions, now all on the person page: creator, copyright notice, record address, licence name and link, and the resizing. The
+  downscale is treated as a technical modification (BY-SA 4.0 section 2(a)(4)), so no adapted material is created; the credit says what changed.
+* **Not a licence condition, still open:** the fee schedule says the address of an online use "is to be sent to" the Fotothek. **It has not been
+  sent.** Draft for the owner to send after deployment (the printed address, `fothothek@slub-dresden`, looks mistyped; confirm it first):
+
+> **Subject:** Online use of Deutsche Fotothek photograph, record 90080184 (Hans-Joachim Koch)
+>
+> Dear Deutsche Fotothek team, your fee schedule asks for the address of online uses. We show "Porträt Nazim Hikmet" (Hans-Joachim Koch,
+> January 1956, record 90080184), licensed CC BY-SA 4.0, at https://thegreatinside.com/en-US/people/nazim-hikmet and
+> https://thegreatinside.com/ko-KR/people/nazim-hikmet. We resized it to 707 x 1000 pixels and made no other changes. The pages credit
+> © Deutsche Fotothek / Hans-Joachim Koch, link the licence and give your record address. Please tell us if you want the credit worded differently.
+
+### Roberto Burle Marx
+
+* The Arquivo Nacional's official Flickr marks this item with the Public Domain Mark (re-read).
+* Its FAQ requires a signed responsibility term and payment for reproductions it supplies. That is a general rule of its reproduction service,
+  not a statement about this release (unlike the Rondon hold, which had no item-level open statement).
+* Possible additional basis, **not established**: Brazil's 1916 Civil Code art. 662 and Law 5.988/1973 art. 46 gave government works 15 years,
+  while art. 45 of that law gave photographs 60. Whether the short term applied to this Agência Nacional photograph depends on facts not
+  verified. The research record had treated the photograph as still in term.
+
+### César Pelli
+
+* Not a conflict between licences: Commons' template documentation assigns CC BY-SA 2.0 to Presidency works published 27 October 2009 to
+  8 December 2015 (VRT ticket 2007042610015988) and the 2.5 Argentina version only to later ones. The earlier credit led with 2.5 AR; corrected.
+* The holder's 2010 item page (snapshot) names Pelli in its caption and shows no licence wording.
+
+### Yoshida Shoin
+
+* The Japanese licence text expressly allows publication on websites, free and without application, with holder credit, a link to the archive,
+  a statement of changes, and download from the archive. Purpose is not limited, so silence on commercial use is not a conflict.
+* The person page renders only the licence link, so that link now goes to the item page and the holder credit is in the visible text.
+* Independent basis: an 1859 scroll, out of copyright by age.
+
+## Portrait caveats still recorded (not re-opened)
+
 * **Kim Jeong-hui**: a Heo Ryeon copy-portrait from the Korea Copyright Commission portal ("free use, expired"); owner of the original not
   named, one colophon writer's death year not established.
 * **Age-based or terms-unread**: Cabral (1817 engraving, Internet Archive scan, terms unread), Slessor (1915 frontispiece, Internet Archive
@@ -132,6 +200,8 @@ interpretation, score or eligibility change.
   partly legible imprint; no Gallica file shipped because Gallica charges for commercial reuse), Lukasiewicz (1884 oil, no current holder,
   356 x 486), Nazrul (1923 weekly, 376 x 492), Sabin (c1922 photogravure, LOC states it does not own rights), Uchimura (NDL statement plus
   age), Theiler (Wellcome's own Public Domain Mark on a studio photograph).
+* **Site-wide, not changed here:** the person page cuts the attribution line to one line and does not render `attributionUrl`, so required
+  credit must be carried in `source` and `license`. Done for the entries reviewed above.
 
 ## Category accounting (canonical `categoryCounts.ts`, after the final edit)
 
@@ -159,17 +229,22 @@ or candidate sources and rationales with the generated module.
 
 ## Validation
 
-All on the final code (after the staleness fix and the Juan Luna entry): `tsc --noEmit` clean; `validateCandidates` 0 errors / 0 warnings
-(candidate files unchanged by the Luna entry); **full Vitest 9956 / 9956 (103 files)**; **final build 1820 / 1820 = 2 x 898 + 24**; **focused Playwright 142 / 142** (Person, Editorial, Directory,
-Compare, Trait Explanation; the full suite was not run); **scoring lock** 1087 committed / 1087 on disk / 1087 checked, 0 flagged, legacy 22
-covered / 0 flagged. Calibration was run twice before the text-only fix, identical output (`meanSd` 11.704, eligible set unchanged;
-`dispersion.generated.ts` identical to HEAD apart from line endings); the fix changed no score, confidence or evidence type.
+All re-run on the final code after the last user-visible change of the pre-merge review: `tsc --noEmit` clean; `validateCandidates` 0 errors /
+0 warnings; Roster70 audit, editorial raw-id ratchet, directory taxonomy and current-roster-state tests 434 / 434; **full Vitest 9960 / 9960
+(103 files)**; **clean build 1820 / 1820 = 2 x 898 + 24**; **focused Playwright 142 / 142** (Person, Editorial, Directory, Compare, Trait
+Explanation; the full suite was not run). **Calibration not re-run, because no scoring data changed**: `dispersion.generated.ts` is the same
+blob as on `main` (`73e03834`), and the `rows` of all 1087 candidate files hash identically to the pre-review head
+(sha256 `12e2a53a...fe9b36`). The two calibration runs at cycle close were identical (`meanSd` 11.704, eligible set unchanged). **Scoring
+lock** after the review commit: see the PR description.
 
-**Mobile QA** (production server, 28 shipped x EN/KO, real navigation at 375 x 812, 56 pages): 200 on every route, 0 horizontal overflow,
-0 broken images after scrolling, 0 raw underscore attribute ids, expected name, portrait, credit text and the first Achievement card on every
-page, 0 console/page errors, 0 failed requests; **28/28 portraits 200**; both holds 404 in both locales. Build, Playwright (142/142) and this QA were re-run after the Juan Luna entry, and that note was checked on screen in EN and KO.
+**Mobile QA** (production server, 375 x 812): 28 shipped x EN/KO page loads, 56 pages with 0 problems, 28/28 portraits 200, both holds 404;
+plus in-app navigation (Directory search, tap, profile) for Unaipon, Hikmet, Pelli, Yoshida, Burle Marx and Luna in both locales, 12 pages
+with 0 problems, credit text and licence link as recorded, no horizontal overflow; the withdrawn Unaipon file returns 404. That navigation
+searched by English name in both locales: **Directory search does not match most Korean display names** (only 7 of 898 people have a Hangul
+alias). That predates this cycle and was not changed.
 
-**Source-link sweep** (269 shipped source/portrait URLs, final candidate files): 242 x 200, 26 x 403 (bot walls), 1 x 202/203, **0 x 404**.
+**Source links**: the changed credit links (State Library Victoria item and handle, Creative Commons 2.0 and 4.0, Kyoto item page) return 200.
+The full sweep at cycle close (269 URLs: 242 x 200, 26 x 403 bot walls, 1 x 202/203, 0 x 404) was not repeated.
 
 ## Holds (frozen, preserved)
 
