@@ -103,6 +103,30 @@ test("people directory: heading hierarchy still holds on the empty-results state
 });
 
 /**
+ * Search must find a person by the name actually printed on the card. Korean
+ * display names live in the i18n bundle, not in `aliases` (Anagarika
+ * Dharmapala has no Hangul alias), so ko-KR search used to come up empty.
+ */
+for (const query of ["아나가리카 다르마팔라", "Anagarika Dharmapala"]) {
+  test(`people directory ko-KR: searching "${query}" finds the card by its Korean name`, async ({ page }) => {
+    await page.goto("/ko-KR/people", { waitUntil: "networkidle" });
+    await page.getByRole("searchbox", { name: "이름 또는 직업으로 검색" }).fill(query);
+    await expect(page.locator(".tgi-personcard__name")).toHaveText(["아나가리카 다르마팔라"]);
+  });
+}
+
+test("people directory en-US: search finds the English name and does not match Korean display names", async ({
+  page,
+}) => {
+  await page.goto("/en-US/people", { waitUntil: "networkidle" });
+  const search = page.getByPlaceholder(/search/i);
+  await search.fill("Anagarika Dharmapala");
+  await expect(page.locator(".tgi-personcard__name")).toHaveText(["Anagarika Dharmapala"]);
+  await search.fill("아나가리카 다르마팔라");
+  await expect(page.getByText(/no one matches/i)).toBeVisible();
+});
+
+/**
  * 95-person launch-readiness pass (2026-08): the directory's full-roster
  * grid never got the mobile discovery-grid density treatment Results/Saved
  * Result/Person's Similar People already had (Phase 10D-3/Stage 5) — at 94
