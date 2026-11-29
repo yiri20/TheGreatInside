@@ -240,6 +240,24 @@ describe("Roster70: Major Achievement structural checks", () => {
   });
 });
 
+describe("Roster70: Juan Luna's 1892 killings are on the profile", () => {
+  // Hand-added after wiring (the wiring tool writes only Achievements, Moments and Turning Points), so this pins it
+  // against being dropped by a future re-wiring: factual, sourced, locale-complete, and attached to no trait.
+  it("carries one Complexities entry citing both accounts, in EN and KO, with no trait interpretation", () => {
+    const person = production["juan-luna"];
+    const items = person.editorial?.complexities ?? [];
+    expect(items).toHaveLength(1);
+    const item = items[0]!;
+    expect([...(item.sourceIds ?? [])]).toEqual(["src_luna_matibag", "src_luna_vera"]);
+    const sourceIds = new Set(person.sources.map((s) => s.id));
+    for (const id of item.sourceIds ?? []) expect(sourceIds.has(id), id).toBe(true);
+    expect(item.attributeId).toBeUndefined();
+    expect(item.interpretationKey).toBeUndefined();
+    expect(editorialText("en-US", item.textKey)).toContain("Juliana Gorricho");
+    expect(editorialText("ko-KR", item.textKey)).toContain("훌리아나 고리초");
+  });
+});
+
 describe("Roster70: fresh-roster identity integrity (no target is already another production person)", () => {
   const all = SEED_PEOPLE as unknown as Parameters<typeof findProductionMatches>[0];
   it.each(TARGETS)("%s does not match any other production person by name, alias, slug or QID", (slug) => {

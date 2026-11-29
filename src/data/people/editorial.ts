@@ -16060,6 +16060,11 @@ export const PERSON_EDITORIAL: Record<string, PersonEditorial> = {
     turningPoints: [
       { id: "juan-luna-turning-point-1", textKey: "juan-luna.turning_point.1", interpretationKey: "juan-luna.interpretation.turning_point.1", attributeId: "mastery_orientation", sourceIds: ["src_luna_matibag", "src_luna_sierra"] },
     ],
+    // Added by hand after Roster70 wiring (user decision at PR review): the wiring tool writes only the three core
+    // sections. Deliberately factual, with no trait or interpretation attached; the two sources disagree on the verdict.
+    complexities: [
+      { id: "juan-luna-complexities-1", textKey: "juan-luna.complexities.1", sourceIds: ["src_luna_matibag", "src_luna_vera"] },
+    ],
   },
   "kang-youwei": {
     achievements: [

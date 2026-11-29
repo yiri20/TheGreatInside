@@ -100,12 +100,17 @@ Roster69: 26 shipped / 4 holds / 10 replacements. Both Roster70 holds had their 
   high-confidence average 0 / 0.54 / 0.594. No rescue.
 * **Taxonomy**: no addition needed. **Portraits**: 22 `likeness`, 6 `historical_depiction`.
 
-## Editorial decision left open: Juan Luna
+## Juan Luna: the 1892 killings (decided at PR review: on the profile)
 
-In 1892 in Paris Luna shot and killed his wife and mother-in-law and wounded his brother-in-law; he was acquitted in 1893. The researcher
-scored no row from it and supplied a sourced neutral note (`src_luna_matibag`, `src_luna_vera`). **The published profile does not mention
-it**: the wiring tool writes only Achievements, Moments and Turning Points, and adding a Complexities entry about a killing is a product
-decision. It should be decided at PR review (the sources are in the candidate record).
+The research scored no trait row from the killings and left the publication question to the lead. At PR review the repository owner decided the
+profile should mention them. One `complexities` entry (EN + KO), citing `src_luna_matibag` and `src_luna_vera`, was added by hand to the two
+editorial files, because the wiring tool writes only the three core sections; `roster70.test.ts` pins it. The lead read the relevant passages
+of both sources (the researcher's saved copies) before writing it. It states the shootings, the recorded earlier violence toward Paz Pardo de
+Tavera and the release in February 1893, and **both accounts of the verdict, which disagree**: VERA Files (summarising Ruby Paredes) reports an
+acquittal on all charges on 8 February; Matibag reports a finding of a "crime of passion" on 7 February with a 40-franc fine and an order to
+leave Paris. Earlier wording in this record and the first PR description ("acquitted") reflected only the first. Deliberately left out: the
+affair allegation (the sources dispute it), the insanity ground one account mentions (no mental-health claim is made) and motive. No trait,
+interpretation, score or eligibility change.
 
 ## Portrait caveats (accepted, recorded)
 
@@ -154,15 +159,15 @@ or candidate sources and rationales with the generated module.
 
 ## Validation
 
-All on the final code (after the staleness fix): `tsc --noEmit` clean; `validateCandidates` 0 errors / 0 warnings; **full Vitest
-9955 / 9955 (103 files)**; **final build 1820 / 1820 = 2 x 898 + 24**; **focused Playwright 142 / 142** (Person, Editorial, Directory,
+All on the final code (after the staleness fix and the Juan Luna entry): `tsc --noEmit` clean; `validateCandidates` 0 errors / 0 warnings
+(candidate files unchanged by the Luna entry); **full Vitest 9956 / 9956 (103 files)**; **final build 1820 / 1820 = 2 x 898 + 24**; **focused Playwright 142 / 142** (Person, Editorial, Directory,
 Compare, Trait Explanation; the full suite was not run); **scoring lock** 1087 committed / 1087 on disk / 1087 checked, 0 flagged, legacy 22
 covered / 0 flagged. Calibration was run twice before the text-only fix, identical output (`meanSd` 11.704, eligible set unchanged;
 `dispersion.generated.ts` identical to HEAD apart from line endings); the fix changed no score, confidence or evidence type.
 
 **Mobile QA** (production server, 28 shipped x EN/KO, real navigation at 375 x 812, 56 pages): 200 on every route, 0 horizontal overflow,
 0 broken images after scrolling, 0 raw underscore attribute ids, expected name, portrait, credit text and the first Achievement card on every
-page, 0 console/page errors, 0 failed requests; **28/28 portraits 200**; both holds 404 in both locales.
+page, 0 console/page errors, 0 failed requests; **28/28 portraits 200**; both holds 404 in both locales. Build, Playwright (142/142) and this QA were re-run after the Juan Luna entry, and that note was checked on screen in EN and KO.
 
 **Source-link sweep** (269 shipped source/portrait URLs, final candidate files): 242 x 200, 26 x 403 (bot walls), 1 x 202/203, **0 x 404**.
 
