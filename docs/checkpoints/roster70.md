@@ -8,13 +8,14 @@ Branch `feat/roster70`. `ROSTER70_BASE_SHA` = `a8c7b6315f0285026e8d79aef66de6a4d
 
 | | Before (main) | After (this branch) |
 |---|---|---|
-| Production | 870 | **898** (+28) |
-| Directory-visible | 869 | **897** |
-| Match-eligible | 114 | **114** (0 of 28 eligible) |
+| Production | 870 | **897** (+27) |
+| Directory-visible | 869 | **896** |
+| Match-eligible | 114 | **114** (0 of 27 eligible) |
 | Candidate JSON | 1057 | **1087** (+30) |
-| Distance to 1000 | 130 | **102** |
+| Distance to 1000 | 130 | **103** |
 
-30 frozen, **28 shipped, 2 held** (both portrait-rights holds). Cumulative Roster33-70: **673 shipped, 0 eligible**. No scale checkpoint
+30 frozen, **27 shipped, 3 held** (two portrait-rights holds; David Unaipon on Indigenous cultural permission, decided at the final
+pre-merge review). Cumulative Roster33-70: **672 shipped, 0 eligible**. No scale checkpoint
 (the maximum reachable was 900); the ~750 classification stands. No Legacy Batch 6. Roster71 not started.
 
 **Instruction note.** The cycle prompt arrived truncated inside section 2 (it ended at "Check `CURRENT_ROSTER_MANIFEST"). The stage order
@@ -59,7 +60,7 @@ and portrait 200; Mboya, E. W. Roebling, Visvesvaraya and Fanny Mendelssohn 404 
   downgraded by the terms rule. Three Roster69 `plausible` preflights (Monteverdi, Sabin, Bassi) were reused.
 * **`ROSTER70_FROZEN_30`** (immutable): 7 building / 8 arts / 7 science / 8 leadership; **strong 10 / plausible 20 / risky 0**. Holder terms
   in the frozen set: 11 read-open, 7 ambiguous, 3 unread, 3 bot-walled, 6 not applicable.
-* **Regions: 19 of 30 frozen and 17 of 28 shipped are from outside Europe and North America** (Roster69: 6 of 30). Final region codes
+* **Regions: 19 of 30 frozen and 16 of 27 shipped are from outside Europe and North America** (Roster69: 6 of 30). Final region codes
   (frozen): east_asia 9, western_europe 5 (includes Unaipon, Australasian precedent), southern_europe 5, latin_america 4, south_asia 3,
   central_europe 1, west_asia 1, sub_saharan_africa 1, north_america 1. Africa and West/Central Asia remain thin: their leads mostly failed
   on unknown creator or publication chain.
@@ -71,10 +72,11 @@ and portrait 200; Mboya, E. W. Roebling, Visvesvaraya and Fanny Mendelssohn 404 
 | Stage B grade | Frozen | Shipped | Held | Initial lead survived (shipped) | Replacement shipped |
 |---|---|---|---|---|---|
 | strong | 10 | 10 | 0 | 10 | 0 |
-| plausible | 20 | 18 | 2 (Rondon, Torres Garcia) | 8 | 10 |
-| **total** | 30 | **28** | **2** | **18** | **10** |
+| plausible | 20 | 17 | 3 (Rondon, Torres Garcia, Unaipon) | 8 | 9 |
+| **total** | 30 | **27** | **3** | **18** | **9** |
 
-Roster69: 26 shipped / 4 holds / 10 replacements. Both Roster70 holds had their blocker named at Stage B. No strong grade held.
+Roster69: 26 shipped / 4 holds / 10 replacements. The Rondon and Torres Garcia blockers were named at Stage B; Unaipon's
+cultural-permission blocker was settled only at the final review. No strong grade held.
 
 ## Research, scoring, review
 
@@ -89,17 +91,17 @@ Roster69: 26 shipped / 4 holds / 10 replacements. Both Roster70 holds had their 
   (`evidence_approved`, `portrait.status: held`). Theiler stays `sub_saharan_africa` (birthplace precedent).
 * **Not independently re-verified by the lead** (at cycle close): the lead did not re-open scoring sources; row-level claims rest on the
   research agents' handbacks, plus mechanical checks (source ids, source kinds, raw ids, editorial attribute ids) and a visual contact sheet
-  of the 28 shipped portraits. Holder records for Unaipon, Hikmet, Burle Marx, Pelli and Yoshida were re-examined at the final pre-merge
+  of the 28 portraits then shipped. Holder records for Unaipon, Hikmet, Burle Marx, Pelli and Yoshida were re-examined at the final pre-merge
   review (below); the other 23 portraits' rights still rest on the handbacks.
 * **Achievement gate**: passed at agent level for every candidate; every first Achievement card rendered in QA.
 * **Korean display names (30 frozen)**: 2 established, 23 authoritative-label, **5 reasoned transliterations** (Layard, Burle Marx,
-  Torres Garcia [held], Unaipon, Slessor). Lead change: Burle Marx `호베르투 불리 마르크스` -> `호베르투 부를리 마르크스` (the
+  Torres Garcia [held], Unaipon [held], Slessor). Lead change: Burle Marx `호베르투 불리 마르크스` -> `호베르투 부를리 마르크스` (the
   first form dropped the r of "Burle"); a search found no established Korean usage, so it stays a transliteration. Unaipon's pronunciation
   could not be confirmed. Rondon's label `칸지두 혼동` reads like the Korean word for "confusion": review before that hold is ever lifted.
   Rong Hong keeps that production name (editorial prose opens "known in the West as Yung Wing"; "Yung Wing" is an indexed alias).
-* **Eligibility**: **0 of 28**. Scored rows min 4 / median 10 / max 14; coverage 0.117 / 0.293 / 0.425; high-confidence count 0 / 6 / 10;
+* **Eligibility**: **0 of 27**. Scored rows min 4 / median 10 / max 14; coverage 0.117 / 0.292 / 0.425; high-confidence count 0 / 6 / 10;
   high-confidence average 0 / 0.54 / 0.594. No rescue.
-* **Taxonomy**: no addition needed. **Portraits**: 22 `likeness`, 6 `historical_depiction`.
+* **Taxonomy**: no addition needed. **Portraits**: 21 `likeness`, 6 `historical_depiction`.
 
 ## Juan Luna: the 1892 killings (decided at PR review: on the profile)
 
@@ -120,35 +122,51 @@ sent to any holder, family or institution, and no clearance is claimed from anyo
 
 | Person | Disposition | Basis |
 |---|---|---|
-| David Unaipon | **Portrait replaced** | State Library Victoria's own item statement: out of copyright, any use including commercial |
+| David Unaipon | **Held: not published** | copyright cleared for a replacement image, but the holder's cultural-permission rule is unresolved |
 | Nâzım Hikmet | Retained, credit completed | holder's item record: CC BY-SA 4.0 for this exact photograph |
 | Roberto Burle Marx | Retained, unchanged | Arquivo Nacional's Public Domain Mark on the item |
 | César Pelli | Retained, **licence corrected** to CC BY-SA 2.0 | the licence Commons documents for 2010 Casa Rosada files, permission on file |
 | Yoshida Shoin | Retained, link and credit fixed | Kyoto University free licence (web publication expressly allowed); old by age |
 
-### David Unaipon
+### David Unaipon: portrait hold
 
-**Withdrawn print** (State Library of NSW, manuscript A 1929, frontispiece):
+**State Library of NSW print** (manuscript A 1929, frontispiece), the portrait first wired: **not usable**.
 * Australia: out of copyright (photograph taken before 1955; the Library's copyright page says so).
 * United States: **not established**. It is the frontispiece of a 1924-25 manuscript that was not published then, and no publication of that
-  print before 1978 was found in a bounded search (Trove could not be searched). Australian expiry does not settle it: an unpublished or
-  late-published work has its own US term.
+  print before 1978 was found in a bounded search (Trove could not be searched). Australian expiry does not settle it.
 * Holder permission: **none usable**. Flickr Commons says "no known copyright restrictions", but the Encyclopedia of Australian Science and
   Innovation transcribes the Library's collection record for A 1929, portrait included, as *In copyright*, holder Ms Judy Kropinyieri, with the
   Library authorised to approve publication. The Library's own record pages returned HTTP 403, so the transcription was not checked against them.
 
-**Replacement** (a different photograph, front cover of Unaipon's booklet *Native Legends*; State Library Victoria entity IE4110952):
+**Prepared replacement** (a different photograph, front cover of Unaipon's booklet *Native Legends*; State Library Victoria entity IE4110952):
 * Australia: out of copyright (a photograph taken before 1955).
 * United States: public domain. Published abroad in the booklet (catalogued [1929?] by the National Library of Australia, [1932?] by State
   Library Victoria), with no copyright notice on the scanned cover, title page or final page, and out of copyright in Australia on 1 January
   1996. Under the Cornell term chart that is public domain whether the printing is before 1931 or from 1931 to 1977.
-* Holder statement, read on the item: "This work is out of copyright" and "There are no copyright restrictions on this work. You can use this
-  work for any purpose, including commercial uses, however State Library Victoria does not endorse or support any derogatory uses of this
-  work", acknowledging creator, title and the Library.
-* Cultural clearance: **recommended as a courtesy, not found to be required.** No holder term or law requiring it for this item was found in this
-  review. State Library of NSW guidance says to consult the local community and Elders about images of Aboriginal people from its collections.
-  A courtesy approach to Ngarrindjeri representatives or the family has **not** been made.
-* File: crop of the 1390 x 2295 master scan to the printed photograph, resized to 713 x 1000 (halftone print, visible screen).
+* Holder statement: the catalogue record says "No copyright restrictions apply"; the viewer allows use "for any purpose, including commercial
+  uses", without endorsing derogatory uses, with creator, title and Library acknowledged. Neither mentions cultural permission.
+* **Cultural permission: unresolved, and the reason for the hold.** The same Library's page on ordering copies says that for works with
+  Indigenous content there is a need to consult the community and to obtain and record permission for the specific uses, and that its Koori
+  liaison officer advises requesters on permission that may be required. Its Cultural Permissions Program lets descendant groups approve or
+  refuse uses. Whether that reaches a freely downloadable, out-of-copyright booklet is not stated. State Library of NSW guidance likewise says
+  to consult about images of Aboriginal people from its collections. No law requiring clearance was found. **No permission has been sought or
+  given, by anyone.**
+* An earlier state of this review (commits `fa51683`, `1ed224e`) shipped the replacement and called clearance recommended rather than required.
+  That was written before the Library's Indigenous-content rules had been read, and is withdrawn.
+* Other photographs of Unaipon are held by libraries or institutes with their own Indigenous-material rules, and the question attaches to the
+  likeness, so no independently clear alternative was found. Research, rows, status `evidence_approved` and the editorial drafts (in git
+  history at `1ed224e`) are kept; the prepared 713 x 1000 crop is in `fa51683`.
+
+**To lift the hold**, State Library Victoria needs to confirm that no cultural permission is needed for this use, or the appropriate
+descendants need to give it. Draft for the owner to send through the Library's Ask a Librarian service (**not sent**):
+
+> **Subject:** Cultural permission question: cover portrait of *Native Legends* (IE4110952)
+>
+> Hello, we run The Great Inside (thegreatinside.com), which compares quiz results with profiles of historical people. We would like to show,
+> on a profile of David Unaipon, a crop of the photograph on the cover of his booklet *Native Legends* from your digitised copy
+> (https://handle.slv.vic.gov.au/10381/243650). Your record says no copyright restrictions apply. Your guidance on works with Indigenous
+> content asks for community consultation and permission. Does that apply to this use? If so, how do we apply through the Cultural Permissions
+> Program? We have not published the image.
 
 ### Nâzım Hikmet
 
@@ -208,11 +226,11 @@ sent to any holder, family or institution, and no clearance is claimed from anyo
 | | Production before -> after | Visible before -> after |
 |---|---|---|
 | science_knowledge | 362 -> 372 (+10) | 362 -> 372 |
-| arts_culture | 327 -> 337 (+10) | 327 -> 337 |
+| arts_culture | 327 -> 336 (+9) | 327 -> 336 |
 | leadership_society | 178 -> 189 (+11) | 177 -> 188 |
-| building_discovery | 273 -> 279 (+6) | 272 -> 278 |
+| building_discovery | 273 -> 278 (+5) | 272 -> 277 |
 
-Deltas sum to 37 memberships for 28 people (categories are not exclusive). The Zheng He visible gap is unchanged.
+Deltas sum to 35 memberships for 27 people (categories are not exclusive). The Zheng He visible gap is unchanged.
 
 ## Tooling, third cycle
 
@@ -229,31 +247,31 @@ or candidate sources and rationales with the generated module.
 
 ## Validation
 
-All re-run on the final code after the last user-visible change of the pre-merge review: `tsc --noEmit` clean; `validateCandidates` 0 errors /
-0 warnings; Roster70 audit, editorial raw-id ratchet, directory taxonomy and current-roster-state tests 434 / 434; **full Vitest 9960 / 9960
-(103 files)**; **clean build 1820 / 1820 = 2 x 898 + 24**; **focused Playwright 142 / 142** (Person, Editorial, Directory, Compare, Trait
-Explanation; the full suite was not run). **Calibration not re-run, because no scoring data changed**: `dispersion.generated.ts` is the same
-blob as on `main` (`73e03834`), and the `rows` of all 1087 candidate files hash identically to the pre-review head
-(sha256 `12e2a53a...fe9b36`). The two calibration runs at cycle close were identical (`meanSd` 11.704, eligible set unchanged). **Scoring
-lock** after the review commit: see the PR description.
+All re-run on the final code, after the Unaipon hold: `tsc --noEmit` clean; `validateCandidates` 0 errors / 0 warnings; `wireRoster.ts` dry
+run for 27 shipped / 3 held all no-op; Roster70 audit, editorial raw-id ratchet, directory taxonomy and current-roster-state tests 424 / 424;
+**full Vitest 9950 / 9950 (103 files)**; **clean build 1818 / 1818 = 2 x 897 + 24**; **focused Playwright 142 / 142** (Person, Editorial,
+Directory, Compare, Trait Explanation; the full suite was not run). **Calibration** re-run once because the roster changed: output identical to
+the cycle's (`meanSd` 11.704), `dispersion.generated.ts` the same blob as on `main` (`73e03834`); no score, confidence or evidence type
+changed. **Scoring lock** after the final commit: see the PR description.
 
-**Mobile QA** (production server, 375 x 812): 28 shipped x EN/KO page loads, 56 pages with 0 problems, 28/28 portraits 200, both holds 404;
-plus in-app navigation (Directory search, tap, profile) for Unaipon, Hikmet, Pelli, Yoshida, Burle Marx and Luna in both locales, 12 pages
-with 0 problems, credit text and licence link as recorded, no horizontal overflow; the withdrawn Unaipon file returns 404. That navigation
-searched by English name in both locales: **Directory search does not match most Korean display names** (only 7 of 898 people have a Hangul
-alias). That predates this cycle and was not changed.
+**Mobile QA** (production server, 375 x 812): 27 shipped x EN/KO page loads, 54 pages with 0 problems, 27/27 portraits 200, all three holds
+404 in both locales; in-app navigation (Directory search, tap, profile) for Hikmet, Pelli, Yoshida, Burle Marx and Luna in both locales,
+10 pages with 0 problems, credit text and licence link as recorded, no horizontal overflow; the Directory shows 896 people with no Unaipon
+result and both Unaipon image files return 404. That navigation searched by English name in both locales: **Directory search does not match
+most Korean display names** (7 of 898 people had a Hangul alias when counted). That predates this cycle and was not changed.
 
-**Source links**: the changed credit links (State Library Victoria item and handle, Creative Commons 2.0 and 4.0, Kyoto item page) return 200.
-The full sweep at cycle close (269 URLs: 242 x 200, 26 x 403 bot walls, 1 x 202/203, 0 x 404) was not repeated.
+**Source links**: the changed credit links (Creative Commons 2.0 and 4.0, Kyoto item page) return 200. A full sweep during the review, before
+the hold, covered 267 URLs: 0 x 404 (238 x 200, 27 x 403 bot walls, 1 x 429 rate limit, 1 x 202/203). The hold only removes URLs.
 
 ## Holds (frozen, preserved)
 
 | Slug | Type | Exact blocker | Next step |
 |---|---|---|---|
 | `candido-rondon` | portrait rights | Arquivo Nacional terms bar passing reproductions to third parties, no item-level open statement, item records bot-walled; open alternatives have faces too small or no creator chain | permission or an open statement from Arquivo Nacional, or a captioned pre-1931 solo portrait |
+| `david-unaipon` | Indigenous cultural permission | State Library Victoria asks for community permission for works with Indigenous content and has not said whether that covers its open booklet scan; the manuscript print's US status is not established | the Library's confirmation, or permission from the appropriate descendants (draft above) |
 | `joaquin-torres-garcia` | portrait rights | MNAC drawing: site terms CC BY-NC-SA / NC conflict with the "public domain" item field; Girona photo: halftone, sitter by catalogue heading only, no holder terms | MNAC permission, or verify the Girona sitter against a captioned print |
 
-Candidate JSON, research, rows and editorial drafts are kept (status `evidence_approved`, `portrait.status: held`).
+Candidate JSON, research, rows and editorial drafts are kept for all three (status `evidence_approved`, `portrait.status: held`).
 
 ## Not done
 
