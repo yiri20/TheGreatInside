@@ -9,7 +9,13 @@ import { personDisplayName, t, type MessageKey } from "@core/i18n/index";
 // See src/core/people/personIndex.ts for the full architectural reasoning.
 import { PEOPLE_INDEX } from "@data/people/peopleIndex.generated";
 import { expandPeopleIndex } from "@core/people/personIndex";
-import { availableFilterOptions, explorePeople, type PeopleFilter, type PeopleSortKey } from "@core/people/explorer";
+import {
+  availableFilterOptions,
+  countDirectoryListable,
+  explorePeople,
+  type PeopleFilter,
+  type PeopleSortKey,
+} from "@core/people/explorer";
 import {
   DIRECTORY_TRAIT_MIN_CONFIDENCE,
   DIRECTORY_TRAIT_MIN_Z,
@@ -91,6 +97,9 @@ export function PeopleDirectoryClient({ locale }: { locale: Locale }) {
   const people = useMemo(() => expandPeopleIndex(PEOPLE_INDEX), []);
 
   const options = useMemo(() => availableFilterOptions(people), [people]);
+  // The index carries every production person, including ones the Directory
+  // never lists, so `people.length` is not the total to count results out of.
+  const listableTotal = useMemo(() => countDirectoryListable(people), [people]);
 
   // Selected personality chips OR within the facet they belong to, AND
   // across different facets: partition the flat selection by
@@ -360,7 +369,7 @@ export function PeopleDirectoryClient({ locale }: { locale: Locale }) {
 
           <Text tone="secondary" className="tgi-directory-count">
             {isFiltered
-              ? t(locale, "people.directory.count_filtered", { count: results.length, total: people.length })
+              ? t(locale, "people.directory.count_filtered", { count: results.length, total: listableTotal })
               : t(locale, "people.directory.count", { count: results.length })}
           </Text>
         </Stack>

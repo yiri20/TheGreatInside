@@ -2,8 +2,12 @@ import { describe, expect, it } from "vitest";
 import type { AttributeId } from "../attributes/attributes.js";
 import { SEED_PEOPLE } from "../../data/people/seed.js";
 import { personDisplayName } from "../i18n/index.js";
+import { PEOPLE_INDEX } from "../../data/people/peopleIndex.generated.js";
+import { CURRENT_ROSTER_MANIFEST } from "../../dev/roster1000/currentRosterManifest.js";
+import { expandPeopleIndex } from "./personIndex.js";
 import {
   availableFilterOptions,
+  countDirectoryListable,
   explorePeople,
   filterPeople,
   missingImpactDomainCoverage,
@@ -119,6 +123,209 @@ describe("search by localized display name", () => {
       nameSort: { locale: "ko-KR", displayNameFor: koName },
     });
     expect(result.map((p) => p.slug)).toEqual(["anagarika-dharmapala"]);
+  });
+});
+
+/**
+ * Canonically equivalent text must match. A name copied from a source that
+ * stores Hangul as separate jamo (NFD) looks identical to the precomposed one.
+ */
+describe("search: Unicode normalisation", () => {
+  const koName = (p: (typeof SEED_PEOPLE)[number]) => personDisplayName("ko-KR", p);
+  const slugs = (people: readonly { slug: string }[]) => people.map((p) => p.slug);
+  const decomposed = "볼프강 아마데우스 모차르트".normalize("NFD");
+
+  it("fixture sanity: the decomposed query is genuinely different code points", () => {
+    expect(decomposed).not.toBe("볼프강 아마데우스 모차르트");
+    expect(decomposed.length).toBeGreaterThan("볼프강 아마데우스 모차르트".length);
+    expect(/[\u1100-\u11ff]/.test(decomposed)).toBe(true);
+    expect(/[가-힣]/.test(decomposed)).toBe(false);
+  });
+
+  it("finds a Korean display name typed as decomposed Hangul", () => {
+    expect(slugs(searchPeople(SEED_PEOPLE, decomposed, koName))).toEqual(["wolfgang-amadeus-mozart"]);
+  });
+
+  it("finds a stored Hangul alias typed as decomposed Hangul, with no display-name resolver", () => {
+    expect(slugs(searchPeople(SEED_PEOPLE, "이순신".normalize("NFD")))).toContain("yi-sun-sin");
+  });
+
+  it("matches a decomposed stored name against a precomposed query", () => {
+    const person = { ...SEED_PEOPLE[0]!, aliases: ["가나다 라마바".normalize("NFD")] };
+    expect(searchPeople([person], "가나다 라마바")).toHaveLength(1);
+  });
+
+  it("treats a decomposed Latin diacritic like the precomposed one, still case-insensitively", () => {
+    expect(slugs(searchPeople(SEED_PEOPLE, "SIMÓN BOLÍVAR".normalize("NFD")))).toContain("simon-bolivar");
+  });
+
+  it("does not strip diacritics: an unaccented spelling is not canonically equivalent", () => {
+    const person = { ...SEED_PEOPLE[0]!, canonicalName: "Zoë Qxyz", aliases: [] };
+    expect(searchPeople([person], "zoe qxyz")).toEqual([]);
+  });
+});
+
+/**
+ * Names may be typed without their separators. This is a second matching path
+ * for names only (canonical, displayed, aliases), one name at a time, starting
+ * at the start of one of that name's words.
+ */
+describe("search: separator-insensitive names", () => {
+  type Seed = (typeof SEED_PEOPLE)[number];
+  const koName = (p: Seed) => personDisplayName("ko-KR", p);
+  const enName = (p: Seed) => personDisplayName("en-US", p);
+  const slugs = (people: readonly { slug: string }[]) => people.map((p) => p.slug);
+  const synthetic = (canonicalName: string, aliases: string[] = []): Seed => ({
+    ...SEED_PEOPLE[0]!,
+    canonicalName,
+    aliases,
+    tagIds: [],
+    occupationIds: [],
+    fieldIds: [],
+  });
+
+  it.each([
+    ["볼프강아마데우스모차르트", "wolfgang-amadeus-mozart"],
+    ["아마데우스모차르트", "wolfgang-amadeus-mozart"],
+    ["볼프강    아마데우스     모차르트", "wolfgang-amadeus-mozart"],
+    ["아나가리카다르마팔라", "anagarika-dharmapala"],
+    ["BR암베드카르", "br-ambedkar"],
+    ["이 순신", "yi-sun-sin"],
+  ])("ko-KR: %s finds %s", (query, slug) => {
+    expect(slugs(searchPeople(SEED_PEOPLE, query, koName))).toContain(slug);
+  });
+
+  it.each([
+    ["leonardodavinci", "leonardo-da-vinci"],
+    ["BR Ambedkar", "br-ambedkar"],
+    ["b.r.ambedkar", "br-ambedkar"],
+    ["Martin-Luther-King", "martin-luther-king-jr"],
+    ["martin luther king jr.", "martin-luther-king-jr"],
+    ["yi sunsin", "yi-sun-sin"],
+    ["Yi Sun Sin", "yi-sun-sin"],
+    ["yi sun\u2011sin", "yi-sun-sin"],
+    ["Bhimrao-Ramji", "br-ambedkar"],
+    ["bhimraoramji", "br-ambedkar"],
+    ["Skłodowska Curie", "marie-curie"],
+  ])("en-US: %s finds %s", (query, slug) => {
+    expect(slugs(searchPeople(SEED_PEOPLE, query, enName))).toContain(slug);
+  });
+
+  it("mechanical whole-roster guard: everyone is findable by their ko-KR display name typed without separators", () => {
+    const unfindable = SEED_PEOPLE.filter(
+      (p) => searchPeople([p], koName(p).replace(/[\s.-]/g, ""), koName).length === 0,
+    ).map((p) => p.slug);
+    expect(unfindable).toEqual([]);
+  });
+
+  it("keeps the locale scope: a Korean display name does not match through the en-US resolver or none", () => {
+    for (const query of ["볼프강아마데우스모차르트", "볼프강 아마데우스 모차르트".normalize("NFD")]) {
+      expect(searchPeople(SEED_PEOPLE, query, enName), query).toEqual([]);
+      expect(searchPeople(SEED_PEOPLE, query), query).toEqual([]);
+    }
+  });
+
+  it("matches a stored Korean alias separator-insensitively on en-US too", () => {
+    expect(slugs(searchPeople(SEED_PEOPLE, "이 순신", enName))).toContain("yi-sun-sin");
+  });
+
+  it("empty and whitespace-only queries still return everyone", () => {
+    for (const query of ["", "   ", "\t\n"]) {
+      expect(searchPeople(SEED_PEOPLE, query, koName)).toHaveLength(SEED_PEOPLE.length);
+    }
+  });
+
+  it("a separator-only query gets no separator-insensitive matching", () => {
+    const person = synthetic("Ann Lee");
+    for (const query of [".", "-", " - ", ". ."]) expect(searchPeople([person], query), query).toEqual([]);
+  });
+
+  it("one letter plus a separator does not widen to every word starting with that letter", () => {
+    const person = synthetic("Abe Lee");
+    for (const query of ["a.", "a-", "L."]) expect(searchPeople([person], query), query).toEqual([]);
+  });
+
+  it("starts at a word boundary: a run beginning mid-word does not match", () => {
+    const person = synthetic("Dan Kim");
+    expect(searchPeople([person], "dank")).toHaveLength(1);
+    expect(searchPeople([person], "ankim")).toEqual([]);
+  });
+
+  it("never joins separate names, fields or people into a match", () => {
+    const person = { ...synthetic("Ada Quill", ["Byron Pike"]), tagIds: ["self_taught"], fieldIds: ["music"] };
+    const other = synthetic("Noor Vale");
+    const display = () => "가나다 라마";
+    for (const query of ["quillbyron", "pikeself", "selftaught", "quill가나다", "valeada", "taughtmusic"]) {
+      expect(searchPeople([person, other], query, display), query).toEqual([]);
+    }
+    expect(searchPeople([person], "가나다라마", display)).toHaveLength(1);
+    expect(searchPeople([person], "byronpike", display)).toHaveLength(1);
+  });
+
+  it("does not guess: typos, reordered words and apostrophes are not matched", () => {
+    const person = synthetic("Georgia O'Keeffe");
+    for (const query of ["georgiaokeefe", "okeeffegeorgia", "georgiaokeeffe"]) {
+      expect(searchPeople([person], query), query).toEqual([]);
+    }
+  });
+
+  it("nonmatching queries stay nonmatching", () => {
+    for (const query of ["xyzzy no such person", "없는사람이름", "qq.zz-qq"]) {
+      expect(searchPeople(SEED_PEOPLE, query, koName), query).toEqual([]);
+    }
+  });
+
+  it("treats regular-expression characters in a query as plain text", () => {
+    const person = synthetic("Ann Lee");
+    for (const query of [".*", "a.*", "a(", "[an]", "an+", "a|l", "^an", "\\w+", "an?"]) {
+      expect(searchPeople([person], query), query).toEqual([]);
+    }
+    expect(searchPeople([synthetic("Qa (Zed)")], "qa(zed)")).toHaveLength(1);
+  });
+
+  it("keeps the input order of the people it returns", () => {
+    const result = searchPeople(SEED_PEOPLE, "볼프강", koName);
+    expect(result).toEqual(SEED_PEOPLE.filter((p) => result.includes(p)));
+    expect(result.length).toBeGreaterThan(1);
+  });
+
+  it("never makes a hidden profile Directory-visible", () => {
+    const hidden = SEED_PEOPLE.filter((p) => !p.isDirectoryVisible);
+    expect(hidden.length).toBeGreaterThan(0);
+    for (const person of hidden) {
+      for (const query of [koName(person), person.canonicalName.replace(/ /g, "")]) {
+        const listed = explorePeople(SEED_PEOPLE, {
+          query,
+          filter: { matchEligibleOnly: false },
+          nameSort: { locale: "ko-KR", displayNameFor: koName },
+        });
+        expect(searchPeople(SEED_PEOPLE, query, koName), query).toContain(person);
+        expect(listed, query).not.toContain(person);
+      }
+    }
+  });
+});
+
+describe("countDirectoryListable", () => {
+  const person = (isDirectoryVisible: boolean, isMatchEligible: boolean) => ({
+    ...SEED_PEOPLE[0]!,
+    isDirectoryVisible,
+    isMatchEligible,
+  });
+
+  it("counts Directory-visible people only, whatever their match eligibility", () => {
+    const people = [person(true, true), person(true, false), person(false, true), person(false, false)];
+    expect(countDirectoryListable(people)).toBe(2);
+  });
+
+  it("one hidden person does not inflate the total", () => {
+    expect(countDirectoryListable([person(true, false), person(false, false)])).toBe(1);
+  });
+
+  it("equals the live Directory-visible total on the shipped index", () => {
+    const people = expandPeopleIndex(PEOPLE_INDEX);
+    expect(people).toHaveLength(CURRENT_ROSTER_MANIFEST.production);
+    expect(countDirectoryListable(people)).toBe(CURRENT_ROSTER_MANIFEST.directoryVisible);
   });
 });
 

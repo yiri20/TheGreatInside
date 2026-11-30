@@ -27,10 +27,12 @@ export function TargetSwitcher({
   const [query, setQuery] = useState("");
   const results = useMemo(() => {
     if (query.trim() === "") return [];
-    return searchPeople(people, query)
+    // Same search as the Directory: the name each result is shown under below
+    // is one of the names it can be found by.
+    return searchPeople(people, query, (p) => personDisplayName(locale, p))
       .filter((p) => p.isMatchEligible && p.slug !== currentSlug)
       .slice(0, 6);
-  }, [query, people, currentSlug]);
+  }, [query, people, currentSlug, locale]);
 
   return (
     <Card variant="sunken">

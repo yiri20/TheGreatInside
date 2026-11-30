@@ -7,7 +7,8 @@
  *
  * SCOPE NOTE: search matches `canonicalName`, `aliases`, `tagIds`,
  * `occupationIds` and `fieldIds`, plus the localised display name when the
- * caller supplies a resolver for it (see `searchPeople`). This module never
+ * caller supplies a resolver for it (see `searchPeople`, also for the
+ * separator-insensitive matching applied to names only). This module never
  * looks a localised name up itself — which locale is on screen is the
  * caller's knowledge.
  *
@@ -66,29 +67,60 @@ export interface ExplorablePerson {
 
 /* ------------------------------------------------------------------ search */
 
+/** Lower-cased, trimmed and in Unicode NFC, so canonically equivalent text
+ *  (e.g. precomposed and decomposed Hangul) compares equal. Composed after
+ *  lower-casing because some letters only have a precomposed lower-case form. */
 function normalise(text: string): string {
-  return text.toLowerCase().trim();
+  return text.toLowerCase().normalize("NFC").trim();
 }
 
-function personSearchHaystack(person: ExplorablePerson, displayName: string | undefined): string {
-  return normalise(
-    [
-      person.canonicalName,
-      ...(displayName !== undefined && displayName !== person.canonicalName ? [displayName] : []),
-      // Alternate names/spellings/native-script forms — e.g. "이순신" should
-      // find Yi Sun-sin regardless of the current UI locale, per product spec
-      // item 46. `aliases` is presentation/search metadata; it never touches
-      // matching (see the "metadata must never influence matching" tests).
-      ...person.aliases,
-      ...person.tagIds.map((t) => t.replace(/_/g, " ")),
-      ...person.occupationIds.map((o) => o.replace(/_/g, " ")),
-      ...person.fieldIds.map((f) => f.replace(/_/g, " ")),
-    ].join(" · "),
-  );
+/** What may be left out of, or swapped inside, a typed name: whitespace,
+ *  periods, and hyphens/dashes (U+002D, U+2010 to U+2013). Nothing else, so
+ *  apostrophes, commas and brackets still have to be typed. */
+const NAME_SEPARATORS = /[\s.\-\u2010-\u2013]+/;
+
+/** A single remaining character is too little to match on without its
+ *  separators: "a." would otherwise find every word starting with "a". */
+const MIN_JOINED_QUERY_LENGTH = 2;
+
+/** The person's own names, each one separate. */
+function personNames(person: ExplorablePerson, displayName: string | undefined): string[] {
+  return [
+    person.canonicalName,
+    ...(displayName !== undefined && displayName !== person.canonicalName ? [displayName] : []),
+    // Alternate names/spellings/native-script forms — e.g. "이순신" should
+    // find Yi Sun-sin regardless of the current UI locale, per product spec
+    // item 46. `aliases` is presentation/search metadata; it never touches
+    // matching (see the "metadata must never influence matching" tests).
+    ...person.aliases,
+  ];
+}
+
+/** `names` must already be normalised; the ids are ASCII, so lower-casing is
+ *  all they need. */
+function personSearchHaystack(person: ExplorablePerson, names: readonly string[]): string {
+  const ids = [...person.tagIds, ...person.occupationIds, ...person.fieldIds];
+  const idText = ids.join(" · ").replace(/_/g, " ").toLowerCase();
+  return [...names, ...(idText === "" ? [] : [idText])].join(" · ");
+}
+
+/** A pattern for one normalised name: `joinedQuery` (a query with its
+ *  separators removed) starting at a word, reading on across any separators.
+ *  One native regular expression per search keeps typing responsive. */
+function joinedNamePattern(joinedQuery: string): RegExp {
+  const characters = [...joinedQuery].map((c) => c.replace(/[.*+?^${}()|[\]\\]/g, "\\$&"));
+  const separators = NAME_SEPARATORS.source;
+  return new RegExp(`(?:^|${separators})${characters.join(`(?:${separators})?`)}`);
 }
 
 /**
- * Case-insensitive substring search. Empty/whitespace query matches everyone.
+ * Case-insensitive search. Empty/whitespace query matches everyone.
+ *
+ * A person matches when the query is a substring of their names, tags,
+ * occupations or fields. Failing that, their names alone are also compared
+ * with separators ignored on both sides ("leonardodavinci", "BR Ambedkar"),
+ * one name at a time and starting at a word, so nothing is matched across two
+ * names or from the middle of a word. No fuzzy or romanised matching.
  *
  * `displayNameFor` resolves the name actually shown to the user (e.g. the
  * Korean one from `personDisplayName()`, `core/i18n/index.ts`), so typing
@@ -102,7 +134,14 @@ export function searchPeople<T extends ExplorablePerson>(
 ): T[] {
   const q = normalise(query);
   if (q === "") return [...people];
-  return people.filter((p) => personSearchHaystack(p, displayNameFor?.(p)).includes(q));
+  const joinedQuery = q.split(NAME_SEPARATORS).join("");
+  const joinedPattern = joinedQuery.length >= MIN_JOINED_QUERY_LENGTH ? joinedNamePattern(joinedQuery) : undefined;
+  return people.filter((p) => {
+    // Normalised once and used by both comparisons: this runs on every keystroke.
+    const names = personNames(p, displayNameFor?.(p)).map(normalise);
+    if (personSearchHaystack(p, names).includes(q)) return true;
+    return joinedPattern !== undefined && names.some((name) => joinedPattern.test(name));
+  });
 }
 
 /* ----------------------------------------------------------------- filter */
@@ -227,6 +266,12 @@ export function filterPeople<T extends ExplorablePerson>(people: readonly T[], f
     if (!passesTraitScoreGroups(p, filter.traitScoreGroups)) return false;
     return true;
   });
+}
+
+/** Everyone the Directory can list before any search or filter: the "M" in
+ *  its "N of M people". Visibility only; match eligibility plays no part. */
+export function countDirectoryListable(people: readonly ExplorablePerson[]): number {
+  return filterPeople(people, { matchEligibleOnly: false }).length;
 }
 
 /* ------------------------------------------------------------------- sort */
