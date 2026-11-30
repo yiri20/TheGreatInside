@@ -127,6 +127,120 @@ test("people directory en-US: search finds the English name and does not match K
 });
 
 /**
+ * Names typed without their separators or as decomposed Hangul, and the "N of M"
+ * summary, where M is everyone the Directory can list (not the production total,
+ * which also counts hidden profiles).
+ */
+const SEARCH_LABEL = { "en-US": "Search by name or occupation", "ko-KR": "이름 또는 직업으로 검색" } as const;
+
+function filteredCount(locale: (typeof LOCALES)[number], shown: number): string {
+  const total = CURRENT_ROSTER_MANIFEST.directoryVisible;
+  return locale === "en-US" ? `${shown} of ${total} people` : `전체 ${total}명 중 ${shown}명`;
+}
+
+const SPELLING_CASES = [
+  ["ko-KR", "a Korean name without spaces", "아나가리카다르마팔라", "아나가리카 다르마팔라"],
+  ["ko-KR", "decomposed Hangul", "아나가리카 다르마팔라".normalize("NFD"), "아나가리카 다르마팔라"],
+  ["ko-KR", "a partial Korean name", "다르마팔라", "아나가리카 다르마팔라"],
+  ["ko-KR", "initials without periods", "BR암베드카르", "B. R. 암베드카르"],
+  ["ko-KR", "a hyphenated name written loosely", "yi sunsin", "이순신"],
+  ["en-US", "a name without spaces", "anagarikadharmapala", "Anagarika Dharmapala"],
+  ["en-US", "initials without spaces", "B.R.Ambedkar", "B. R. Ambedkar"],
+  ["en-US", "hyphens for spaces", "martin-luther-king", "Martin Luther King Jr."],
+  ["en-US", "a stored alias with a hyphen", "Bhimrao-Ramji", "B. R. Ambedkar"],
+  ["en-US", "a decomposed Hangul alias", "이순신".normalize("NFD"), "Yi Sun-sin"],
+] as const;
+
+for (const [locale, label, query, expected] of SPELLING_CASES) {
+  test(`people directory ${locale}: search accepts ${label}`, async ({ page }) => {
+    await page.goto(`/${locale}/people`, { waitUntil: "networkidle" });
+    await page.getByRole("searchbox", { name: SEARCH_LABEL[locale] }).pressSequentially(query);
+    await expect(page.locator(".tgi-personcard__name")).toHaveText([expected]);
+    await expect(page.locator(".tgi-directory-count")).toHaveText(filteredCount(locale, 1));
+  });
+}
+
+const FILTER_LABELS = {
+  "en-US": {
+    profession: "Profession & Activity",
+    personality: "Personality & Traits",
+    music: "Music",
+    sport: "Sport",
+    curiosity: "Curiosity",
+    clearAll: "Clear all",
+    query: "wolfgangamadeusmozart",
+    name: "Wolfgang Amadeus Mozart",
+  },
+  "ko-KR": {
+    profession: "직업과 활동 분야",
+    personality: "성격과 성향",
+    music: "음악",
+    sport: "스포츠",
+    curiosity: "호기심",
+    clearAll: "전체 해제",
+    query: "볼프강아마데우스모차르트",
+    name: "볼프강 아마데우스 모차르트",
+  },
+} as const;
+
+for (const locale of LOCALES) {
+  test(`people directory ${locale}: search composes with profession and personality filters, then clears`, async ({
+    page,
+  }) => {
+    const labels = FILTER_LABELS[locale];
+    const total = CURRENT_ROSTER_MANIFEST.directoryVisible;
+    await page.goto(`/${locale}/people`, { waitUntil: "networkidle" });
+    const box = page.getByRole("searchbox", { name: SEARCH_LABEL[locale] });
+    const names = page.locator(".tgi-personcard__name");
+    const count = page.locator(".tgi-directory-count");
+
+    await box.fill(labels.query);
+    await openSection(page, labels.profession);
+    await page.getByRole("checkbox", { name: labels.music, exact: true }).check();
+    await expect(names).toHaveText([labels.name]);
+    await expect(count).toHaveText(filteredCount(locale, 1));
+
+    await openSection(page, labels.personality);
+    await page.getByRole("checkbox", { name: labels.curiosity, exact: true }).check();
+    await expect(names).toHaveText([labels.name]);
+    await expect(count).toHaveText(filteredCount(locale, 1));
+
+    await page.getByRole("checkbox", { name: labels.sport, exact: true }).check();
+    await page.getByRole("checkbox", { name: labels.music, exact: true }).uncheck();
+    await expect(names).toHaveCount(0);
+    await expect(count).toHaveText(filteredCount(locale, 0));
+
+    await page.getByRole("button", { name: labels.clearAll }).click();
+    await expect(box).toHaveValue("");
+    await expect(names).toHaveCount(total);
+    await expect(count).toHaveText(locale === "en-US" ? `${total} people` : `${total}명`);
+  });
+
+  test(`people directory ${locale}: a filter-only view counts out of the Directory-visible total`, async ({ page }) => {
+    const labels = FILTER_LABELS[locale];
+    await page.goto(`/${locale}/people`, { waitUntil: "networkidle" });
+    await openSection(page, labels.profession);
+    await page.getByRole("checkbox", { name: labels.music, exact: true }).check();
+    const shown = await page.locator(".tgi-personcard").count();
+    expect(shown).toBeGreaterThan(0);
+    await expect(page.locator(".tgi-directory-count")).toHaveText(filteredCount(locale, shown));
+  });
+}
+
+for (const [locale, query] of [
+  ["en-US", "Zheng He"],
+  ["en-US", "zhenghe"],
+  ["ko-KR", "정화"],
+] as const) {
+  test(`people directory ${locale}: searching "${query}" never lists the hidden profile`, async ({ page }) => {
+    await page.goto(`/${locale}/people`, { waitUntil: "networkidle" });
+    await page.getByRole("searchbox", { name: SEARCH_LABEL[locale] }).fill(query);
+    await expect(page.locator(".tgi-directory-count")).toHaveText(filteredCount(locale, 0));
+    await expect(page.locator(".tgi-personcard")).toHaveCount(0);
+  });
+}
+
+/**
  * 95-person launch-readiness pass (2026-08): the directory's full-roster
  * grid never got the mobile discovery-grid density treatment Results/Saved
  * Result/Person's Similar People already had (Phase 10D-3/Stage 5) — at 94
@@ -702,7 +816,9 @@ test("people directory ko-KR: cross-facet personality AND gives the same result 
   // Roster64 (2026-11-05, docs/checkpoints/roster64.md): the cross-facet count moved 16->17 because Denis
   // Diderot (curiosity 76, collaboration 74, both with confidence >= 0.5) newly crosses BOTH thresholds; the
   // other 23 shipped Roster64 people do not. Verified on the rendered Directory result list.
-  expect(bodyText).toMatch(new RegExp(`전체\\s*${CURRENT_ROSTER_MANIFEST.production}명\\s*중\\s*17명`));
+  // The "out of N" total is the Directory-visible count, so the history above that
+  // speaks of the production total no longer moves this assertion.
+  expect(bodyText).toMatch(new RegExp(`전체\\s*${CURRENT_ROSTER_MANIFEST.directoryVisible}명\\s*중\\s*17명`));
   expect(bodyText).toContain("드니 디드로");
   expect(bodyText).toContain("제니퍼 다우드나");
   expect(bodyText).toContain("리타 레비몬탈치니");

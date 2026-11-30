@@ -241,6 +241,111 @@ test("compare: TargetSwitcher search still works and produces correct comparison
   expect(href).toContain("r=");
 });
 
+/**
+ * The switcher shares the Directory's search: the locale's displayed name,
+ * canonical name and aliases, with or without separators. It only ever offers
+ * match-eligible people other than the current target.
+ */
+const SWITCHER_TEXT = {
+  "en-US": { placeholder: "Search for another person", empty: "No one matches that search." },
+  "ko-KR": { placeholder: "비교할 다른 인물 검색", empty: "검색 결과와 일치하는 인물이 없습니다." },
+} as const;
+
+async function openSwitcher(page: import("@playwright/test").Page, locale: (typeof LOCALES)[number]) {
+  await page.goto(url(locale, FIXTURES.closeFranklin), { waitUntil: "networkidle" });
+  const input = page.getByPlaceholder(SWITCHER_TEXT[locale].placeholder);
+  const card = page.locator(".tgi-card", { has: input });
+  return { input, links: card.locator("li a"), empty: card.getByText(SWITCHER_TEXT[locale].empty) };
+}
+
+const SWITCHER_FINDS = {
+  "en-US": [
+    ["Wolfgang Amadeus Mozart", "Wolfgang Amadeus Mozart"],
+    ["wolfgangamadeusmozart", "Wolfgang Amadeus Mozart"],
+    ["Cassius Clay", "Muhammad Ali"],
+    ["이순신", "Yi Sun-sin"],
+  ],
+  "ko-KR": [
+    ["볼프강 아마데우스 모차르트", "볼프강 아마데우스 모차르트"],
+    ["볼프강아마데우스모차르트", "볼프강 아마데우스 모차르트"],
+    ["볼프강 아마데우스 모차르트".normalize("NFD"), "볼프강 아마데우스 모차르트"],
+    ["Wolfgang Amadeus Mozart", "볼프강 아마데우스 모차르트"],
+    ["Bhimrao Ramji", "B. R. 암베드카르"],
+    ["BR암베드카르", "B. R. 암베드카르"],
+  ],
+} as const;
+
+/** Unrelated text, a published but not match-eligible person, the current
+ *  target, and (en-US only) a name that is only displayed in Korean. */
+const SWITCHER_REJECTS = {
+  "en-US": [
+    "xyzzy no such person",
+    "Anagarika Dharmapala",
+    "Benjamin Franklin",
+    "benjaminfranklin",
+    "볼프강 아마데우스 모차르트",
+  ],
+  "ko-KR": [
+    "없는사람이름",
+    "아나가리카 다르마팔라",
+    "아나가리카다르마팔라",
+    "Anagarika Dharmapala",
+    "벤저민 프랭클린",
+    "벤저민프랭클린",
+  ],
+} as const;
+
+for (const locale of LOCALES) {
+  for (const [query, expected] of SWITCHER_FINDS[locale]) {
+    const form = query === query.normalize("NFC") ? "" : " (decomposed)";
+    test(`compare ${locale}: TargetSwitcher finds ${expected} by "${query}"${form}`, async ({ page }) => {
+      const switcher = await openSwitcher(page, locale);
+      await switcher.input.pressSequentially(query);
+      await expect(switcher.links).toHaveText([expected]);
+    });
+  }
+
+  test(`compare ${locale}: TargetSwitcher offers no result for unrelated, ineligible or current-target queries`, async ({
+    page,
+  }) => {
+    const switcher = await openSwitcher(page, locale);
+    for (const query of SWITCHER_REJECTS[locale]) {
+      await switcher.input.fill(query);
+      await expect(switcher.empty, query).toBeVisible();
+      await expect(switcher.links, query).toHaveCount(0);
+    }
+    await switcher.input.fill("   ");
+    await expect(switcher.empty).toHaveCount(0);
+    await expect(switcher.links).toHaveCount(0);
+  });
+
+  test(`compare ${locale}: TargetSwitcher still caps its results at six`, async ({ page }) => {
+    const switcher = await openSwitcher(page, locale);
+    await switcher.input.fill("a");
+    await expect(switcher.links).toHaveCount(6);
+    await expect(switcher.links.and(page.locator('a[href*="/compare/benjamin-franklin"]'))).toHaveCount(0);
+  });
+
+  test(`compare ${locale} @ 375px: choosing a result switches the target and keeps the quiz token`, async ({ page }) => {
+    const console_ = captureConsole(page);
+    await page.setViewportSize({ width: 375, height: 812 });
+    const switcher = await openSwitcher(page, locale);
+    const [query, name] = SWITCHER_FINDS[locale][1]!;
+    await switcher.input.pressSequentially(query);
+    await expect(switcher.links).toHaveAttribute(
+      "href",
+      `/${locale}/compare/wolfgang-amadeus-mozart?r=${encodeURIComponent(CLOSE_TOKEN)}`,
+    );
+    await switcher.links.click();
+    await page.waitForURL(`**/${locale}/compare/wolfgang-amadeus-mozart?r=**`);
+    expect(new URL(page.url()).searchParams.get("r")).toBe(CLOSE_TOKEN);
+    await expect(page.locator("h1.tgi-person-name")).toHaveText(name);
+    await assertNoHorizontalOverflow(page);
+    expect(console_.errors, `console errors: ${JSON.stringify(console_.errors)}`).toEqual([]);
+    expect(console_.pageErrors, `page errors: ${JSON.stringify(console_.pageErrors)}`).toEqual([]);
+  });
+}
+
 test("compare: footer CTAs point to the correct profile and results links", async ({ page }) => {
   await page.goto(url("en-US", FIXTURES.closeFranklin));
   const viewProfile = page.locator("a", { hasText: "View Profile" });
