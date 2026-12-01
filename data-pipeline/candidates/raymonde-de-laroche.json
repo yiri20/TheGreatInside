@@ -1,0 +1,164 @@
+{
+  "schemaVersion": "candidate_v1",
+  "processingVersion": "scoring_rubric_v1",
+  "slug": "raymonde-de-laroche",
+  "status": "evidence_approved",
+  "identity": {
+    "canonicalName": "Raymonde de Laroche",
+    "aliases": [
+      "Élisa Deroche",
+      "Elise Deroche",
+      "Élisa Léontine Deroche",
+      "Elise Raymonde Deroche",
+      "Baronne de Laroche",
+      "Baroness de la Roche"
+    ],
+    "wikidataId": "Q255315",
+    "birthYear": 1882,
+    "deathYear": 1919,
+    "isLiving": false,
+    "era": "20th_century",
+    "nationalityCodes": [
+      "FR"
+    ],
+    "regionCode": "western_europe"
+  },
+  "classification": {
+    "occupationIds": [
+      "aviator",
+      "actor"
+    ],
+    "fieldIds": [
+      "aviation"
+    ],
+    "impactDomains": [
+      "historical",
+      "social"
+    ],
+    "tagIds": [
+      "overcame_adversity",
+      "nonconformist"
+    ],
+    "archetypeIds": [],
+    "newTagProposals": []
+  },
+  "sources": [
+    {
+      "id": "src_laroche_wikidata",
+      "kind": "wikidata",
+      "title": "Raymonde de Laroche (Q255315), checked through the Wikidata API (2026-11-30): a human, French label Élisa Deroche, English label Raymonde de Laroche, described as a French pilot and the first woman to receive an aeroplane pilot's licence, born 22 August 1882, died 18 July 1919, citizen of France; no Korean label. Orientation only; not used as support for any row.",
+      "url": "https://www.wikidata.org/wiki/Q255315"
+    },
+    {
+      "id": "src_laroche_aerophile1910",
+      "kind": "press",
+      "title": "L'Aérophile, 1910 volume, journal carrying the official bulletin of the Aéro-Club de France (Smithsonian copy on the Internet Archive; the passages on her were searched and read, the crash report also on the page image, p. 315). CANONICAL SIGNIFICANCE SOURCE: calls her the first woman to have won a pilot-aviator licence, issued on 8 March 1910 (this report prints number 35, other accounts give 36). Also records her 1 January 7-minute flight counting toward the licence, her 4 January collision with poplars on a wide turn, the licence tests and a daily distance prize at Heliopolis in February, later meetings, and the 8 July fall at Reims with fractures of the arm, leg, thigh and pelvis; it states that the suspicion that another pilot had caused the accident was shown to be unfounded. Its report prints her birth year as 1884.",
+      "url": "https://archive.org/details/larophile18besa"
+    },
+    {
+      "id": "src_laroche_aerophile1909",
+      "kind": "press",
+      "title": "L'Aérophile, 1909 volume (Internet Archive scan; the passages naming her were searched and read in the scanned text): an early-1909 list of known orders to the Voisin workshops includes a light aeroplane for the 'Baronne de Laroche', to be tried at Mourmelon; later reports record her solo flight of about 200 metres at the Châlons camp on 22 October, two laps of about 6 kilometres the next day, handled with remarkable dexterity, and further flights with the Voisin instructor Château in November.",
+      "url": "https://archive.org/details/larophile17besa"
+    },
+    {
+      "id": "src_laroche_lavie1913",
+      "kind": "press",
+      "title": "La Vie au Grand Air, number 794, 6 December 1913, illustrated sports weekly (Internet Archive scan, the caption on her read in the scanned text): reports that the first woman aviator, who had suffered a terrible fall at Reims in 1910, had just beaten the women's distance and duration record, flying 323.5 kilometres from Mourmelon on a Farman biplane on 25 November to take the Coupe Femina; the earlier mark flown by Mlle Pallier on 10 November was 280 kilometres.",
+      "url": "https://archive.org/details/la-vie-au-grand-air/794"
+    },
+    {
+      "id": "src_laroche_colliers1911",
+      "kind": "archive",
+      "title": "Baroness de Laroche, 'Flying in Presence of the Czar', Collier's, 30 September 1911 (her own signed account in an American weekly, read in the Internet Archive scan). SELF-ACCOUNT: breaking an arm in a fall while practising at Mourmelon, obtaining her certificate at Heliopolis, flying at St Petersburg from a small ground ringed by factory chimneys although none of the aviators wished to fly, gliding down with the motor stopped before the Czar, a 37-minute flight at Budapest and a storm landing at Rouen.",
+      "url": "https://archive.org/details/sim_colliers-the-national-weekly_1911-09-30_48_2"
+    },
+    {
+      "id": "src_laroche_turner1912",
+      "kind": "biography",
+      "title": "Charles C. Turner, The Romance of Aeronautics (1912), a contemporary British history of flight (Internet Archive scan, the passage on her read): names her as the first woman certificated aeroplane pilot, who learned at Bouy on a Voisin biplane in late 1909; says she was badly injured at Reims when caught in the down-draught of another aeroplane, recovered well and was not deterred from flying again. It misdates her certificate to January, and its account of the cause differs from L'Aérophile.",
+      "url": "https://archive.org/details/romanceofaeronau00turn"
+    },
+    {
+      "id": "src_laroche_historynet",
+      "kind": "press",
+      "title": "Debra Ann Pawlak, 'Raymonde de Laroche: France's Baroness of Flight', HistoryNet (from Aviation History magazine, July 2008; read in full): the stage career, her request that Charles Voisin teach her, an early unplanned take-off told from a reporter's account, the January and July 1910 crashes, the 1912 road collision that killed Voisin and injured her, the 1913 Coupe Femina flight, driving during the First World War, the June 1919 altitude flights, her aim of becoming a test pilot and the fatal flight at Le Crotoy. It gives 1886 as her birth year.",
+      "url": "https://historynet.com/the-baroness-of-flight/"
+    },
+    {
+      "id": "src_laroche_swopes",
+      "kind": "biography",
+      "title": "Bryan R. Swopes, This Day in Aviation, entries on Élise Léontine Deroche for 8 March 1910 and 18 July 1919 (read): born in Paris on 22 August 1882, stage name Raymonde de Laroche, first solo on 22 October 1909, licence number 36 as the first woman licensed aeroplane pilot, the four-hour flight of November 1913 and the Coupe Femina, war service as a military driver and death at Le Crotoy while co-piloting an experimental Caudron. It notes that women's altitude records reported for 1919 were not officially recognised by the international federation at that time.",
+      "url": "https://thisdayinaviation.com/tag/elise-raymonde-deroche"
+    },
+    {
+      "id": "src_laroche_historicwings",
+      "kind": "press",
+      "title": "Thomas Van Hare, 'The Baroness of Flight', Historic Wings, 8 March 2013 (read): quotes the Flight magazine report of 30 October 1909 on her first flights at Châlons, including two circuits in gusty wind; says Léon Delagrange introduced her to Charles Voisin; recounts the 1910 Reims crash, the long recovery, the September 1912 road collision that killed Voisin, the 1913 Coupe Femina, war work as a driver and the 1919 test flight. One date in it for the licence is misprinted as 1909.",
+      "url": "https://fly.historicwings.com/2013/03/the-baroness-of-flight/"
+    }
+  ],
+  "rows": {
+    "risk_tolerance": {
+      "score": 78,
+      "confidence": 0.64,
+      "evidenceType": "documented",
+      "impact": "dual_edged",
+      "rationale": "[src_laroche_aerophile1910, src_laroche_turner1912, src_laroche_lavie1913, src_laroche_historynet, src_laroche_swopes | 1910-1919 | contemporary aviation journal, 1912 aviation history, contemporary illustrated weekly, modern magazine biography, aviation-history article] She struck trees while training in January 1910 and was flying the licence tests at Heliopolis the following month; she suffered multiple fractures in a fall at Reims in July 1910, returned to competitive flying, and was killed in July 1919 on a flight in an experimental aircraft. Contemporary and later accounts agree on this repeated exposure and return, and the cost was severe. None records how she weighed the danger, and early flying was hazardous for everyone who practised it. SELF-CALIBRATION (agent): lowered from 80 / 0.68 to 78 / 0.64 for that reason and because accounts do not describe her role on the fatal flight in the same way."
+    },
+    "persistence": {
+      "score": 74,
+      "confidence": 0.6,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_laroche_aerophile1910, src_laroche_turner1912, src_laroche_lavie1913, src_laroche_historynet, src_laroche_historicwings | 1910-1913 | contemporary aviation journal, 1912 aviation history, contemporary illustrated weekly, modern magazine biography, aviation-history article] Separate setbacks were each followed by renewed flying: the January 1910 training crash preceded her licence the same winter, and after the grave injuries of July 1910 and a 1912 road collision that injured her and killed Charles Voisin, she flew again and in November 1913 took the Coupe Femina. A 1912 history says the Reims crash did not keep her from the air. SELF-CALIBRATION (agent): lowered from 78 / 0.66 to 74 / 0.60 because the same episodes also carry the risk row and accounts differ on how long the recovery took."
+    },
+    "achievement_drive": {
+      "score": 66,
+      "confidence": 0.5,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_laroche_lavie1913, src_laroche_historynet, src_laroche_swopes | 1913-1919 | contemporary illustrated weekly, modern magazine biography, aviation-history article] In November 1913 she flew 323.5 kilometres for the women's Coupe Femina, past the 280 kilometres flown by Mlle Pallier earlier that month, and in June 1919 she made further women's altitude flights. The flights are reported, but what she was aiming at is largely the biographers' reading, the 1919 figures differ between accounts and were not officially recognised. SELF-CALIBRATION (agent): lowered from 70 / 0.54 to 66 / 0.50 because the account of what she was pursuing in 1919 leans on one modern magazine biography."
+    },
+    "proactive_agency": {
+      "score": 68,
+      "confidence": 0.5,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_laroche_aerophile1909, src_laroche_historynet, src_laroche_historicwings | 1909-1919 | contemporary aviation journal, modern magazine biography, aviation-history article] An early-1909 list of Voisin orders already records a light aeroplane for her, to be tried at Mourmelon, months before her first solo flight; the magazine biography says she asked Charles Voisin to teach her and, after the war, set out to become a test pilot. SELF-CALIBRATION (agent): lowered from 70 / 0.52 to 68 / 0.50 because another account says Léon Delagrange introduced her to Voisin, so the first step may not have been hers alone. The often-retold story of an unauthorised first take-off is not relied on here."
+    },
+    "cross_domain_range": {
+      "score": 56,
+      "confidence": 0.32,
+      "evidenceType": "inference",
+      "impact": "neutral",
+      "rationale": "[src_laroche_historynet, src_laroche_swopes | 1900s-1918 | modern magazine biography, aviation-history article] The magazine biography describes success on the stage before flying, the second source gives Raymonde de Laroche as her stage name, and both record war service as a driver; the magazine biography adds that she claimed to be a painter, sculptor, balloonist, cyclist and racing driver. The wider list rests on claims of her own as retold, and no source describes substantial work in those other pursuits. SELF-CALIBRATION (agent): lowered from 60 / 0.38 to 56 / 0.32 for that dependence."
+    }
+  },
+  "localization": {
+    "displayNames": {
+      "ko-KR": "레몽드 드 라로슈"
+    }
+  },
+  "portrait": {
+    "status": "found",
+    "url": "/portraits/raymonde-de-laroche-unknown-1910.jpg",
+    "width": 440,
+    "height": 550,
+    "source": "Photograph in a round frame captioned 'Mme Raymonde de Laroche', printed in L'Aérophile (Paris), 15 July 1910, p. 315, beside the report of her crash at the Reims meeting; Smithsonian Libraries and Archives scan of volume 18 (Internet Archive larophile18besa, page image 2058 x 3141 pixels). Cropped inside the round frame to head and shoulders (440 x 550) in greyscale, with no upscaling and no retouching.",
+    "license": "Public domain by age: printed in Paris in 1910 (before 1931) with no photographer named; the Smithsonian Libraries and Archives record for this volume carries CC0 and 'No Copyright - United States'.",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "attribution": "Unnamed photographer, 'Mme Raymonde de Laroche', L'Aérophile, 15 July 1910, p. 315. Courtesy of the Smithsonian Libraries and Archives; via Internet Archive (cropped).",
+    "attributionUrl": "https://library.si.edu/digital-library/book/larophile18besa",
+    "creator": "Unknown photographer (published in L'Aérophile)",
+    "date": "Printed 15 July 1910, during the sitter's lifetime (date of the sitting not recorded)",
+    "kind": "likeness",
+    "sourcePageUrl": "https://archive.org/details/larophile18besa/page/n596/mode/1up"
+  },
+  "provenance": {
+    "createdAt": "2026-11-30T00:00:00Z",
+    "updatedAt": "2026-11-30T00:00:00Z",
+    "processedBy": "agent",
+    "notes": "portrait_preflight: PLAUSIBLE (stage B) / initial lead (Schlesinger Library captioned postcard, Commons id.31869755) was first replaced by the Library of Congress Bain negative LC-DIG-ggbain-20940, which has no documented publication; on a bounded retry that image was REPLACED by a captioned portrait printed in L'Aérophile, 15 July 1910, p. 315 ('Mme Raymonde de Laroche'), page image viewed. Holder record read: Smithsonian Libraries and Archives, L'Aérophile v. 18, CC0 and 'No Copyright - United States', reuse without contacting the Smithsonian, attribution asked on its copyright page; the linked Smithsonian terms page returned 403 and was not read. Caveats: photographer not named; halftone with a visible screen pattern; the crop is 440 pixels wide and the face itself about 180 pixels wide at native size, not upscaled; slivers of the round frame remain in the top corners. The volume record dates the series from 1893; the page itself is dated 15 July 1910. IDENTITY: QID Q255315 verified live 2026-11-30 (human, born 1882-08-22, died 1919-07-18). Birth year is given as 1882 (Wikidata, This Day in Aviation), 1884 (L'Aérophile 1910), 1886 (HistoryNet) and 1889 (an encyclopaedia entry not cited); 1882 is used. The licence number is 36 in the later accounts and 35 in the L'Aérophile crash report; no number is carded. 'Baronne' was a self-chosen style, not a verified title (it already appears in L'Aérophile in early 1909, before the Flight article later credited with it). REGION western_europe, nationality FR, era 20th_century. ATTRIBUTION: attributable (dated contemporary flight reports). CANONICAL SIGNIFICANCE SOURCE: L'Aérophile 1910. Contradictions: cause of the 8 July 1910 fall (L'Aérophile says the suspicion of another pilot was unfounded; Turner and Pawlak attribute it to another aeroplane; another report mentions possible engine trouble); recovery length; 1919 altitude figures. Her stage years and personal life are not scored. Not opened: the full Flight 1909 issue, Lebow's Before Amelia (lending restricted), Musée de l'Air archives; fai.org returned 403."
+  }
+}

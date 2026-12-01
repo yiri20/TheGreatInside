@@ -1,0 +1,179 @@
+{
+  "schemaVersion": "candidate_v1",
+  "processingVersion": "scoring_rubric_v1",
+  "slug": "helene-schjerfbeck",
+  "status": "evidence_approved",
+  "identity": {
+    "canonicalName": "Helene Schjerfbeck",
+    "aliases": [
+      "Helena Schjerfbeck",
+      "Helene Sofia Schjerfbeck"
+    ],
+    "wikidataId": "Q236985",
+    "birthYear": 1862,
+    "deathYear": 1946,
+    "isLiving": false,
+    "era": "20th_century",
+    "nationalityCodes": [
+      "FI"
+    ],
+    "regionCode": "western_europe"
+  },
+  "classification": {
+    "occupationIds": [
+      "painter",
+      "teacher"
+    ],
+    "fieldIds": [
+      "art"
+    ],
+    "impactDomains": [
+      "artistic",
+      "cultural"
+    ],
+    "tagIds": [
+      "innovator",
+      "independent",
+      "late_recognition"
+    ],
+    "archetypeIds": [
+      "creative_creator",
+      "independent_creator"
+    ],
+    "newTagProposals": []
+  },
+  "sources": [
+    {
+      "id": "src_schjerfbeck_wikidata",
+      "kind": "wikidata",
+      "title": "Helene Schjerfbeck (Q236985), checked live through the Wikidata API (2026-11-30): human, English description 'swedish-speaking painter of Finland (1862-1946)', born 10 July 1862, died 23 January 1946. Orientation only; not used as support for any row.",
+      "url": "https://www.wikidata.org/wiki/Q236985"
+    },
+    {
+      "id": "src_schjerfbeck_lex",
+      "kind": "biography",
+      "title": "Gry Hedin, 'Helene Schjerfbeck', Lex (the Danish national encyclopaedia; read in full, in Danish). Canonical significance: one of Finland's most important artists, who developed a distinctive simplified modernist style after bringing a French-inspired naturalism to Finland; training in Helsinki and Paris, the 1888 painting The Convalescent and its bronze medal at the 1889 Paris World Exhibition, drawing teacher from 1892, withdrawal to Hyvinkää with her mother in 1902, inspiration from Japanese woodcuts and El Greco, and the 1917 solo exhibition arranged by the dealer Gösta Stenman that became her breakthrough.",
+      "url": "https://lex.dk/Helene_Schjerfbeck"
+    },
+    {
+      "id": "src_schjerfbeck_snl",
+      "kind": "biography",
+      "title": "Trond Fagernes, 'Helene Schjerfbeck', Store norske leksikon (Norwegian encyclopaedia; read, in Norwegian): ranks her among the most prominent modern painters of the Nordic countries despite modest success in her lifetime; traces the path from naturalism to a quiet, distinctive form of expressionism, teaching in Helsinki until 1902, then a secluded life in small Finnish towns, and dates her decisive breakthrough to a Stockholm exhibition in 1937 (other accounts point to 1917).",
+      "url": "https://snl.no/Helene_Schjerfbeck"
+    },
+    {
+      "id": "src_schjerfbeck_bonsdorff",
+      "kind": "institution",
+      "title": "Anna-Maria von Bonsdorff (Ateneum curator), 'Through My Travels I Found Myself: Helene Schjerfbeck with Maria Wiik and Ellen Thesleff', Bulletin of the National Museum of Western Art, Tokyo, no. 24 (2020), pp. 21-31 (English text read in full): childhood and training, study trips and copying of old masters, resignation from the drawing school and move to Hyvinkää in 1902, near-daily painting, forceful reworking of canvases, reading of international periodicals and artists' biographies, correspondence, the 1915 commissioned self-portrait, the 1917 exhibition and the late work.",
+      "url": "https://nmwa.repo.nii.ac.jp/records/775"
+    },
+    {
+      "id": "src_schjerfbeck_artnews",
+      "kind": "press",
+      "title": "The Art Newspaper, 'In Pictures: Helene Schjerfbeck's self-portraits and the evolution of her singular style', 15 July 2019, with commentary by Rebecca Bray, assistant curator of the Royal Academy exhibition (read): the break of 1902, the 1914 self-portrait commission from the Finnish Art Society, experiment late in life including lithography, a preference for work over visitors and fame, and the self-portraits of her last two years.",
+      "url": "https://www.theartnewspaper.com/2019/07/15/in-pictures-helene-schjerfbecks-self-portraits-and-the-evolution-of-her-singular-style"
+    },
+    {
+      "id": "src_schjerfbeck_apollo",
+      "kind": "press",
+      "title": "Laura Gascoigne, 'Face masks: the enigmatic art of Helene Schjerfbeck', Apollo, 25 July 2019, review of the Royal Academy exhibition (read): early determination to make her way as a woman artist, independence from modern movements, copying old masters for the Finnish Art Society, teaching that left little time to paint, ill health, life with her mother after 1902, a friend's advice to explain more that she rejected, and a close interest in Paris fashion.",
+      "url": "https://apollo-magazine.com/helene-schjerfbeck-royal-academy-review/"
+    },
+    {
+      "id": "src_schjerfbeck_studio",
+      "kind": "press",
+      "title": "Anna McNay, 'Helene Schjerfbeck', Studio International, 2019, review of the Royal Academy exhibition (read): leaving the teaching post and moving to Hyvinkää in 1902, contact with the art world kept by letter, no further Paris Salon submissions or catering to buyers' tastes, the scraping back and repainting of surfaces, and the late self-portraits.",
+      "url": "https://www.studiointernational.com/helene-schjerfbeck-review-royal-academy-london"
+    },
+    {
+      "id": "src_schjerfbeck_brooklyn",
+      "kind": "press",
+      "title": "Amanda Millet-Sorsa, 'Seeing Silence: The Paintings of Helene Schjerfbeck', The Brooklyn Rail, 2026, review of the Metropolitan Museum of Art exhibition (read): study years abroad, giving up the drawing-school post at about forty for health reasons, scraping paint away with a palette knife, the portraits and self-portraits, and sales through the dealer Gösta Stenman.",
+      "url": "https://brooklynrail.org/2026/03/artseen/seeing-silence-the-paintings-of-helene-schjerfbeck/"
+    }
+  ],
+  "rows": {
+    "experimentation": {
+      "score": 76,
+      "confidence": 0.6,
+      "evidenceType": "documented",
+      "impact": "advantage",
+      "rationale": "[src_schjerfbeck_bonsdorff, src_schjerfbeck_studio, src_schjerfbeck_brooklyn, src_schjerfbeck_artnews | 1880s-1930s | curator essay, exhibition reviews, press feature] The curator's essay says she was always willing to try new techniques, at times reworking canvases ruthlessly with brush, palette knife, cloth and even sandpaper, and experimenting with media while looking for her own style; two exhibition reviews describe paint scraped back and applied again, and a press feature records that she took up lithography in her mid-seventies at her dealer's suggestion. Much of this comes from exhibition scholarship that studies the same surviving works. Lead review lowered this row: the curator essay and the exhibition reviews belong to one exhibition family, so they are not independent."
+    },
+    "persistence": {
+      "score": 74,
+      "confidence": 0.62,
+      "evidenceType": "documented",
+      "impact": "advantage",
+      "rationale": "[src_schjerfbeck_bonsdorff, src_schjerfbeck_artnews, src_schjerfbeck_apollo | 1873-1946 | curator essay, press feature, exhibition review] The curator's essay says she painted almost every day over a career running from the 1870s to the 1940s and produced a remarkable number of works in her last years despite age and poor health; the press feature reports more than twenty self-portraits in the final two years, and the review shows her painting alongside household duties and nursing her mother after 1902. The daily-painting statement rests on one curator."
+    },
+    "independent_thinking": {
+      "score": 72,
+      "confidence": 0.56,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_schjerfbeck_apollo, src_schjerfbeck_lex, src_schjerfbeck_studio | 1880s-1920s | exhibition review, national encyclopaedia, exhibition review] One review says she stayed independent of modern movements and rejected a friend's advice to explain more in her pictures; the encyclopaedia says the naturalism she brought home was not fully accepted in Finland and that she went on to a form of her own; another review says that after 1902 she no longer sent work to the Paris Salon or shaped it to buyers' tastes. These are art-historical readings of her choices."
+    },
+    "creative_originality": {
+      "score": 72,
+      "confidence": 0.55,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_schjerfbeck_lex, src_schjerfbeck_bonsdorff, src_schjerfbeck_snl | 1902-1945 | national encyclopaedias, curator essay] Both encyclopaedias and the curator describe a move from French-influenced naturalism to an increasingly pared-down modernism recognisably her own, which the curator says she reached ahead of many contemporaries. These are later, largely admiring assessments of the work, and the same sources stress debts to old masters, fresco painting and Japanese prints."
+    },
+    "curiosity": {
+      "score": 70,
+      "confidence": 0.56,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_schjerfbeck_bonsdorff, src_schjerfbeck_lex, src_schjerfbeck_apollo | 1894-1930s | curator essay, national encyclopaedia, exhibition review] After she stopped travelling abroad she kept following international art through periodicals, mainly French ones, read artists' lives, corresponded widely and later subscribed to French fashion magazines; the other sources name Japanese woodcuts, El Greco and Paris fashion among the interests that fed her painting. The reading habits are reported mainly by the curator."
+    },
+    "mastery_orientation": {
+      "score": 68,
+      "confidence": 0.5,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_schjerfbeck_bonsdorff, src_schjerfbeck_apollo | 1880-1915 | curator essay, exhibition review] On study trips she copied old masters such as Holbein, Velázquez and Frans Hals and studied Renaissance frescoes, some copies being made for the Finnish Art Society, and after 1902 she worked toward what she later called the path to the synthetic. The commissioned copying was also paid work, and the account of her aims comes largely from one curator."
+    },
+    "autonomy_need": {
+      "score": 64,
+      "confidence": 0.46,
+      "evidenceType": "strong_inference",
+      "impact": "dual_edged",
+      "rationale": "[src_schjerfbeck_bonsdorff, src_schjerfbeck_brooklyn, src_schjerfbeck_artnews, src_schjerfbeck_studio | 1902-1930s | curator essay, exhibition reviews, press feature] In 1902 she gave up her drawing-school post and moved with her mother to Hyvinkää, which the curator links to devoting herself fully to art while a review gives health reasons; the press feature says she avoided visitors and fame, though the curator says she often received artists and acquaintances. Her mother's pension made the move possible, so the picture is mixed."
+    },
+    "achievement_drive": {
+      "score": 62,
+      "confidence": 0.44,
+      "evidenceType": "inference",
+      "impact": "advantage",
+      "rationale": "[src_schjerfbeck_bonsdorff, src_schjerfbeck_apollo, src_schjerfbeck_artnews | 1873-1915 | curator essay, exhibition review, press feature] As a young painter she took on large historical subjects favoured by the art salons and then thought suitable only for men, which the curator reads as ambition; a review speaks of determination to make her way as a woman artist, and the press feature says the 1914 self-portrait commission felt like vindication. These are later writers' interpretations."
+    }
+  },
+  "localization": {
+    "displayNames": {
+      "ko-KR": "헬레네 셰르프베크"
+    }
+  },
+  "portrait": {
+    "status": "found",
+    "url": "/portraits/helene-schjerfbeck-schjerfbeck-1915.jpg",
+    "width": 781,
+    "height": 1000,
+    "source": "Helene Schjerfbeck, Self-Portrait, Black Background, 1915, oil on canvas, 45.5 x 36 cm, Finnish National Gallery Collection / Ateneum Art Museum, Herman and Elisabeth Hallonblad collection (A II 1065); her name is lettered across the top of the painting. The file is the holder's own 1000 x 1281 pixel image, downscaled to 781 x 1000 with no cropping and no upscaling.",
+    "license": "CC0 1.0 (Finnish National Gallery image marked 'Copyright Free'); the painter died in 1946",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "attribution": "Helene Schjerfbeck, Self-Portrait, Black Background, 1915, oil on canvas, 45.5 x 36 cm. Finnish National Gallery Collection / Ateneum Art Museum, Herman and Elisabeth Hallonblad collection. Photo: Finnish National Gallery / Hannu Aaltonen. CC0; downscaled.",
+    "attributionUrl": "https://kokoelma.kansallisgalleria.fi/en/object/399658",
+    "creator": "Helene Schjerfbeck (1862-1946); photograph by Hannu Aaltonen, Finnish National Gallery",
+    "date": "1915",
+    "kind": "likeness",
+    "sourcePageUrl": "https://kokoelma.kansallisgalleria.fi/en/object/399658"
+  },
+  "provenance": {
+    "createdAt": "2026-11-30T00:00:00Z",
+    "updatedAt": "2026-12-01T00:00:00Z",
+    "processedBy": "agent",
+    "notes": "portrait_preflight: STRONG (Stage B) / lead SURVIVED. Holder item page opened in a browser (2026-11-30): artist Helene Schjerfbeck (born 10 July 1862, died 23 January 1946), 'Self-Portrait, Black Background', 1915, oil on canvas, 45.5 x 36 cm, purchase 24 September 1915, A II 1065, owner the Finnish state, labelled 'Copyright Free' (the page code names this tag the CC0 licence tag, and the holder says it has released its copyright-free images under CC0), photo Finnish National Gallery / Hannu Aaltonen. Holder photographic-service page read: Copyright Free images may be downloaded and used free of charge; credit line requested and given; the paid order terms apply to ordered images. Age basis: Finland life plus 70 expired at the end of 2016. United States: a 1915 painting bought for a public collection and shown since 1915; a pre-1931 printed reproduction of this particular painting was NOT located in a short search, so the US conclusion carries a small stated residual risk. Kind likeness: a self-portrait, deliberately simplified. Evidence caveats: much recent scholarship is tied to the 2019 Royal Academy and 2025-26 Metropolitan Museum exhibitions; sources differ on why she left teaching in 1902 and on when her breakthrough came (1917 or 1937); health and private relationships are not scored. Eight rows by design. | lead 2026-12-01: RUBRIC_CORRECTION experimentation lowered; the curator essay and the exhibition reviews belong to one exhibition family, so they are not independent."
+  }
+}

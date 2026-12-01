@@ -1,0 +1,223 @@
+{
+  "schemaVersion": "candidate_v1",
+  "processingVersion": "scoring_rubric_v1",
+  "slug": "ahn-chang-ho",
+  "status": "evidence_approved",
+  "identity": {
+    "canonicalName": "Ahn Chang-ho",
+    "aliases": [
+      "Ahn Changho",
+      "Ahn Chang Ho",
+      "An Chang-ho",
+      "An Changho",
+      "Dosan",
+      "도산 안창호",
+      "安昌浩"
+    ],
+    "wikidataId": "Q488735",
+    "birthYear": 1878,
+    "deathYear": 1938,
+    "isLiving": false,
+    "era": "20th_century",
+    "nationalityCodes": [
+      "KR"
+    ],
+    "regionCode": "east_asia"
+  },
+  "classification": {
+    "occupationIds": [
+      "political_activist",
+      "educator"
+    ],
+    "fieldIds": [
+      "politics",
+      "education",
+      "social_reform"
+    ],
+    "impactDomains": [
+      "historical",
+      "social",
+      "educational"
+    ],
+    "tagIds": [
+      "founder",
+      "organizer",
+      "leader",
+      "endured_imprisonment"
+    ],
+    "archetypeIds": [
+      "organizational_leader",
+      "institution_builder"
+    ],
+    "newTagProposals": []
+  },
+  "sources": [
+    {
+      "id": "src_ahn_wikidata",
+      "kind": "wikidata",
+      "title": "Ahn Chang-ho (Q488735), checked live through the Wikidata API (2026-11-30): English label 'Ahn Chang-ho', description 'Korean independence activist (1878-1938)', Korean label 안창호, human, born 9 November 1878, died 10 March 1938. Orientation only; not used as support for any row.",
+      "url": "https://www.wikidata.org/wiki/Q488735"
+    },
+    {
+      "id": "src_ahn_ency",
+      "kind": "institution",
+      "title": "Encyclopedia of Korean Culture (Academy of Korean Studies), entry '안창호' by Son In-su (written 1995, revised 2022; read in full, in Korean). CANONICAL SIGNIFICANCE SOURCE: educator and independence activist who spoke out against officials in Pyongyang in 1897, founded the Jeomjin and Daeseong schools, formed the Cooperative Association in San Francisco (1905), joined in founding the secret New People's Association (1907), created the Young Korean Academy (1913), served in the Shanghai provisional government from 1919 and resigned in 1921, formed the Korean Independence Party (1930), was imprisoned after 1932 and again in 1937, and died in 1938 after release on bail for illness. Institutional reference article, admiring in tone.",
+      "url": "https://encykorea.aks.ac.kr/Article/E0035050"
+    },
+    {
+      "id": "src_ahn_pak",
+      "kind": "institution",
+      "title": "Jacqueline Pak, 'The Ahn Changho Controversy: Rescuing a Patriot from Colonial and Postcolonial Myths', Journal of Northeast Asian History 9(2), 2012, pages 181-227 (read). Archive-based and openly revisionist article by a Cornell scholar who is writing his biography: draws on his private papers for constitutions he drafted for successive organisations, a handwritten staged plan for independence, his 1920-21 Shanghai diary and military planning, and his acceptance of a minor post while unifying the provisional government; disputes earlier readings of him as a gradualist or even a passive collaborationist. Argues a strong case and is strongly favourable.",
+      "url": "https://www.accesson.kr/jnah/assets/pdf/56865/journal-9-2-181.pdf"
+    },
+    {
+      "id": "src_ahn_lee2007",
+      "kind": "institution",
+      "title": "Lee Hyeon-ju, 'Changes in the political forces and power structure in the Provisional Assembly, 1919-1925' (임시의정원 내 정치세력의 추이와 권력구도 변화), Korean Studies Quarterly 30(3), 2007 (read in Korean): Ahn did not intend to move or dissolve the Shanghai assembly during the 1919 unification; the reform faction consulted him closely at key points; in a January 1925 letter he left institutional design to the majority, urged informal reconciliation among leaders of all camps including Syngman Rhee, and firmly declined the leadership offered, a response the author says could be seen as avoiding responsibility.",
+      "url": "https://www.accesson.kr/ksq/assets/pdf/40599/journal-30-3-173.pdf"
+    },
+    {
+      "id": "src_ahn_lee2003",
+      "kind": "institution",
+      "title": "Lee Hyeon-ju, 'The Suyang Donguhoe's line in the national movement and the Singanhoe under Japanese rule' (일제하 수양동우회의 민족운동론과 신간회), Korean Studies Quarterly 26(3), 2003 (relevant sections read in Korean): Ahn urged the merger of two self-cultivation societies in Korea in the mid-1920s and, when members moved to turn the combined body into a political organisation, opposed it firmly, calling members to Shanghai and arguing that a unified independence party should be organised separately.",
+      "url": "https://www.accesson.kr/ksq/assets/pdf/40423/journal-26-3-185.pdf"
+    },
+    {
+      "id": "src_ahn_lee2006",
+      "kind": "institution",
+      "title": "Lee Seung-hyun, 'The state-building thought of the New People's Association: towards a republic' (신민회의 국가건설사상), Korean Studies Quarterly 29(1), 2006 (relevant sections read in Korean): Ahn, among the association's leading figures, traced the national crisis to old autocratic institutions and habits and sought a renewed citizenry and a republic through schools such as his Daeseong School and through support for national industry, an economic effort the author judges largely unsuccessful.",
+      "url": "https://www.accesson.kr/ksq/assets/pdf/40524/journal-29-1-55.pdf"
+    },
+    {
+      "id": "src_ahn_seoul",
+      "kind": "press",
+      "title": "Ryu Ji-young, Seoul Shinmun series on the centenary of the Korean Provisional Government, article on the 1919 merger of the Russian, Shanghai and Seoul governments, 3 January 2019 (read in Korean): Ahn led the merger talks, proposed that the Shanghai and Russian bodies both dissolve and regroup under the Seoul government, and later persuaded Yi Dong-hwi to take office as premier; because the Shanghai assembly and cabinet were not in fact dissolved, some leaders said they had been deceived and refused to join. Quotes a participant's testimony and a historian's view that Shanghai was protecting its own dominance.",
+      "url": "https://www.seoul.co.kr/news/plan/newyear2019/2019/01/04/20190104004002"
+    },
+    {
+      "id": "src_ahn_pachappa",
+      "kind": "institution",
+      "title": "Young Oak Kim Center for Korean American Studies, University of California, Riverside, Pachappa Camp 'History and Timeline' page (read): after arriving in Riverside in 1904 Ahn set up a Korean labor bureau to find workers jobs, with a 1,500 dollar loan from a citrus grower impressed by his work, and founded the Korean settlement that grew around it. Research-centre page from the project that rediscovered the settlement.",
+      "url": "https://pachappacamp.ucr.edu/history-timeline/"
+    }
+  ],
+  "rows": {
+    "leadership_drive": {
+      "score": 76,
+      "confidence": 0.66,
+      "evidenceType": "documented",
+      "impact": "advantage",
+      "rationale": "[src_ahn_ency, src_ahn_lee2007, src_ahn_pachappa, src_ahn_pak | 1904-1932 | reference encyclopedia, journal articles, research-centre page] He founded or headed a succession of bodies in California, Korea and China, held senior office in the Shanghai provisional government, and was the figure the reform faction consulted at key moments. In 1925 he firmly declined the leadership offered to him."
+    },
+    "proactive_agency": {
+      "score": 76,
+      "confidence": 0.64,
+      "evidenceType": "documented",
+      "impact": "advantage",
+      "rationale": "[src_ahn_ency, src_ahn_pachappa, src_ahn_lee2006, src_ahn_pak | 1899-1930 | reference encyclopedia, research-centre page, journal articles] He opened a school in his home district in 1899, set up a labor bureau and community association soon after reaching California, and started further schools, societies and a political party as circumstances changed."
+    },
+    "persistence": {
+      "score": 78,
+      "confidence": 0.64,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_ahn_ency, src_ahn_pak, src_ahn_lee2003 | 1897-1938 | reference encyclopedia, journal articles] Over four decades, through exile, the break-up of organisations, a failed unity conference and repeated imprisonment under Japanese rule, he kept returning to organising work for Korean independence."
+    },
+    "impact_motivation": {
+      "score": 74,
+      "confidence": 0.58,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_ahn_ency, src_ahn_pak, src_ahn_lee2006 | 1897-1938 | reference encyclopedia, journal articles] His schools, societies and government work were directed at national renewal and independence across his adult life. The accounts of personal selflessness come mainly from admiring writers."
+    },
+    "collaboration": {
+      "score": 66,
+      "confidence": 0.5,
+      "evidenceType": "strong_inference",
+      "impact": "dual_edged",
+      "rationale": "[src_ahn_seoul, src_ahn_lee2007, src_ahn_pak | 1919-1925 | newspaper history series, journal articles] He negotiated the merger of rival provisional governments, persuaded a reluctant premier to take office, accepted a minor post and later urged reconciliation among all camps. The same merger left some partners saying they had been deceived, and he was linked with one regional faction."
+    },
+    "persuasiveness": {
+      "score": 70,
+      "confidence": 0.52,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_ahn_ency, src_ahn_seoul, src_ahn_pak | 1897-1919 | reference encyclopedia, newspaper history series, journal article] An 1897 speech criticising officials before the governor and a large crowd made his name, and in 1919 he talked a withdrawn colleague back into the unified government. He did not win over everyone in the same negotiations."
+    },
+    "planning_orientation": {
+      "score": 72,
+      "confidence": 0.56,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_ahn_pak, src_ahn_lee2003, src_ahn_lee2006 | 1907-1930 | journal articles] A handwritten staged plan from about 1914, military and policy programmes in 1919-20, and his insistence that a training society and a political party be built as separate bodies show forward design. The private plan is reported by a single scholar."
+    },
+    "systems_abstraction": {
+      "score": 66,
+      "confidence": 0.48,
+      "evidenceType": "inference",
+      "impact": "advantage",
+      "rationale": "[src_ahn_pak, src_ahn_lee2003, src_ahn_lee2006 | 1905-1930 | journal articles] He drafted founding rules for several organisations, including divided powers and elected offices, and thought of schools, industry and political bodies as linked parts of national renewal. The constitutional drafting is documented chiefly by one scholar."
+    },
+    "resourcefulness": {
+      "score": 64,
+      "confidence": 0.44,
+      "evidenceType": "inference",
+      "impact": "advantage",
+      "rationale": "[src_ahn_pachappa, src_ahn_ency, src_ahn_pak | 1904-1919 | research-centre page, reference encyclopedia, journal article] With a borrowed sum he built an employment service for Korean workers, and in Shanghai he secured government premises with money raised through his organisations overseas."
+    },
+    "adaptability": {
+      "score": 62,
+      "confidence": 0.4,
+      "evidenceType": "inference",
+      "impact": "advantage",
+      "rationale": "[src_ahn_ency, src_ahn_pak | 1902-1931 | reference encyclopedia, journal article] He rebuilt his work in California, Korea, Russia and China, and after the Japanese invasion of Manchuria gave up a settlement plan there and bought land near Nanjing instead. Much of the movement was forced by exile."
+    },
+    "conflict_tolerance": {
+      "score": 60,
+      "confidence": 0.4,
+      "evidenceType": "inference",
+      "impact": "dual_edged",
+      "rationale": "[src_ahn_ency, src_ahn_lee2003, src_ahn_lee2007 | 1897-1930 | reference encyclopedia, journal articles] He criticised officials in public as a young man, opposed members of his own society over its direction and was central to the faction that removed the provisional president, yet also sought reconciliation."
+    },
+    "independent_thinking": {
+      "score": 58,
+      "confidence": 0.36,
+      "evidenceType": "inference",
+      "impact": "advantage",
+      "rationale": "[src_ahn_lee2003, src_ahn_lee2006 | 1907-1930 | journal articles] He rejected old monarchical habits in favour of a republic with others in his circle and held his own view on keeping self-cultivation apart from party politics against members who disagreed."
+    },
+    "discipline": {
+      "score": 60,
+      "confidence": 0.36,
+      "evidenceType": "inference",
+      "impact": "advantage",
+      "rationale": "[src_ahn_pak, src_ahn_ency | 1913-1921 | journal article, reference encyclopedia] He kept a detailed daily diary in Shanghai and made self-training central to his organisations. Teaching self-discipline is weaker evidence than observed conduct."
+    }
+  },
+  "localization": {
+    "displayNames": {
+      "ko-KR": "안창호"
+    }
+  },
+  "portrait": {
+    "status": "found",
+    "url": "/portraits/ahn-chang-ho-unknown-1921.jpg",
+    "width": 847,
+    "height": 1000,
+    "source": "Halftone portrait captioned 'Ahn Chang Ho.' on the two-portrait plate 'Two Prominent Leaders in the Independence Movement' in Henry Chung, The Case of Korea (New York, Fleming H. Revell, copyright 1921); Library of Congress digitised copy, lccn 21012244, image 223. The sideways plate was rotated upright, the right-hand portrait cropped inside its printed frame (the other portrait shows Lee Dong Whee) and downscaled from about 1084 x 1280 to 847 x 1000, greyscale; nothing upscaled.",
+    "license": "Public domain (published in the United States in 1921; Library of Congress item record: the books in this collection are in the public domain and are free to use and reuse)",
+    "licenseUrl": "https://www.loc.gov/item/21012244/",
+    "attribution": "Photographer not credited; portrait 'Ahn Chang Ho' in Henry Chung, The Case of Korea (New York: Fleming H. Revell, 1921). Library of Congress. Rotated, cropped and downscaled.",
+    "attributionUrl": "https://www.loc.gov/item/21012244/",
+    "creator": "Unknown photographer (reproduced in Henry Chung's book)",
+    "date": "Published 1921; date of the sitting not recorded",
+    "kind": "likeness",
+    "sourcePageUrl": "https://www.loc.gov/item/21012244/"
+  },
+  "provenance": {
+    "createdAt": "2026-11-30T00:00:00Z",
+    "updatedAt": "2026-11-30T00:00:00Z",
+    "processedBy": "agent",
+    "notes": "Portrait preflight grade STRONG; the lead survived (same 1921 plate), taken from the Library of Congress's own digital copy (lccn 21012244, image 223), whose item record states the books are in the public domain and free to use and reuse; Internet Archive files and terms are not relied on. The printed caption 'Ahn Chang Ho.' stands under the right-hand portrait (viewed); the left-hand sitter is Lee Dong Whee and was cropped away. Photographer unknown. Wikidata Q488735 checked live 2026-11-30. Evidence caveats: several accounts are admiring and draw on disciples' biographies and collected papers; Pak is a revisionist advocate; the two Lee Hyeon-ju articles are one source family; Pak's statement that he died in prison conflicts with the encyclopedia (death in hospital after release on bail) and is not used. Confidence kept at or below 0.66. | lead 2026-12-01: impact domain 'political' does not exist in the taxonomy; replaced by 'social' (repository precedent for political leaders)."
+  }
+}

@@ -1,0 +1,196 @@
+{
+  "schemaVersion": "candidate_v1",
+  "processingVersion": "scoring_rubric_v1",
+  "slug": "kawanabe-kyosai",
+  "status": "evidence_approved",
+  "identity": {
+    "canonicalName": "Kawanabe Kyōsai",
+    "aliases": [
+      "Kawanabe Kyosai",
+      "Kyōsai Kawanabe",
+      "Kawanabe Gyōsai",
+      "河鍋暁斎"
+    ],
+    "wikidataId": "Q2838030",
+    "birthYear": 1831,
+    "deathYear": 1889,
+    "isLiving": false,
+    "era": "19th_century",
+    "nationalityCodes": [
+      "JP"
+    ],
+    "regionCode": "east_asia"
+  },
+  "classification": {
+    "occupationIds": [
+      "painter",
+      "artist"
+    ],
+    "fieldIds": [
+      "art"
+    ],
+    "impactDomains": [
+      "artistic",
+      "cultural"
+    ],
+    "tagIds": [
+      "craft_focused",
+      "prolific",
+      "nonconformist"
+    ],
+    "archetypeIds": [
+      "creative_creator",
+      "independent_creator"
+    ],
+    "newTagProposals": []
+  },
+  "sources": [
+    {
+      "id": "src_kyosai_wikidata",
+      "kind": "wikidata",
+      "title": "Kawanabe Kyōsai (Q2838030), checked live through the Wikidata API (30 November 2026): English label 'Kawanabe Kyōsai', description 'Japanese artist (1831–1889)', human, born 18 May 1831, died 26 April 1889, citizen of Japan, Korean label 가와나베 교사이. Used only to confirm identity.",
+      "url": "https://www.wikidata.org/wiki/Q2838030"
+    },
+    {
+      "id": "src_kyosai_ra",
+      "kind": "press",
+      "title": "Christopher Harding, 'Kawanabe Kyōsai: the demon with a brush', RA Magazine, Royal Academy of Arts (2 March 2022). Historian's introduction to the exhibition of the Israel Goldman Collection: training with Utagawa Kuniyoshi and in the Kano school, the independent career in comic and traditional painting, his 1870 arrest over a picture painted at a drinking party, the 1881 exposition prize for a painting of a crow, and his teaching.",
+      "url": "https://www.royalacademy.org.uk/article/kyosai-ra-magazine"
+    },
+    {
+      "id": "src_kyosai_ndl",
+      "kind": "institution",
+      "title": "National Diet Library, Japan, 'KAWANABE Kyosai', Portraits of Modern Japanese Historical Figures (Japanese and English entries): entered Utagawa Kuniyoshi's studio at six, later trained in the Kano school and qualified at nineteen, was jailed after caricaturing government figures at a drinking party and then changed the characters of his name, and counted the architect Josiah Conder among his pupils.",
+      "url": "https://www.ndl.go.jp/portrait/e/datas/6620"
+    },
+    {
+      "id": "src_kyosai_conder",
+      "kind": "biography",
+      "title": "Josiah Conder, Paintings and Studies by Kawanabé Kyōsai (Tokyo: Maruzen, 1911), preface and 'Life of the Painter' (Internet Archive scan). Written by a British architect who studied painting under him for several years in the 1880s: first-hand observation of his working methods and memory, plus episodes taken from the painter's own illustrated autobiography and conversation. An admiring pupil's account, so partly the painter's self-report.",
+      "url": "https://archive.org/details/paintingsstudie00cond"
+    },
+    {
+      "id": "src_kyosai_menpes",
+      "kind": "archive",
+      "title": "Mortimer Menpes, Japan: A Record in Colour, transcribed by Dorothy Menpes (London: A. and C. Black, 1901), chapter on painters and their methods (Internet Archive scan). A British painter's recollection of a day watching him work at a host's house in the late 1880s and of a party where he painted under protest, with some stories heard from others. Written years later in an admiring travel-book voice.",
+      "url": "https://archive.org/details/japanrecordincol00menpuoft"
+    },
+    {
+      "id": "src_kyosai_guimet",
+      "kind": "archive",
+      "title": "Émile Guimet, Promenades japonaises: Tokio-Nikko, with drawings by Félix Régamey (Paris: Charpentier, 1880), chapters on Kyōsai and the 'duel' of portraits (in French, Internet Archive scan). Two French visitors' account of meeting him in the 1870s: his arrests for satirical pictures as told to them, his surprise counter-portrait of Régamey, and a painting made for Guimet.",
+      "url": "https://archive.org/details/promenadesjapona00guim"
+    },
+    {
+      "id": "src_kyosai_smith",
+      "kind": "institution",
+      "title": "Henry D. Smith II, 'The Stuff of Dreams: Kawanabe Kyōsai's Nirvana Painting of Matsuura Takeshirō', Impressions 35 (2014), author's copy hosted by Columbia University (read in full). Documents, from the painter's picture diary and a written pledge, a commission begun in the early 1880s and finished in 1886: his reputation for late delivery, work with two assistants, study of earlier styles and his collecting of old paintings.",
+      "url": "https://www.columbia.edu/~hds2/pdf/2014_The_Stuff_of_Dreams.pdf"
+    }
+  ],
+  "rows": {
+    "execution_speed": {
+      "score": 82,
+      "confidence": 0.7,
+      "evidenceType": "documented",
+      "impact": "advantage",
+      "rationale": "[src_kyosai_conder, src_kyosai_menpes, src_kyosai_guimet, src_kyosai_smith | 1870s-1889 | pupil's account, painter's eyewitness recollection, visitors' account, art-historical study] Three observers saw rapid, assured work: Conder watched him dash off several paintings at a sitting and outline a huge Daruma in an afternoon, Menpes watched four pictures each finished in about seven to ten minutes, and Guimet describes him producing a counter-portrait while Régamey drew him and painting a fan in a few strokes. The same sources and Smith show that commissions could wait for years, so this concerns the speed of execution, not of delivery."
+    },
+    "mastery_orientation": {
+      "score": 80,
+      "confidence": 0.66,
+      "evidenceType": "documented",
+      "impact": "advantage",
+      "rationale": "[src_kyosai_conder, src_kyosai_menpes, src_kyosai_ra, src_kyosai_smith | 1840s-1889 | pupil's account, eyewitness recollection, magazine essay, art-historical study] He spent many years in formal training, kept studying and copying old masters as a mature painter (Conder saw him do so on sketching excursions; Smith calls him a careful student of past styles) and in the 1880s spent about six months of concentrated work on one screen. His accounts of night-time study of old paintings and of training his visual memory (relayed by Conder and Menpes) are self-report."
+    },
+    "curiosity": {
+      "score": 78,
+      "confidence": 0.64,
+      "evidenceType": "documented",
+      "impact": "advantage",
+      "rationale": "[src_kyosai_menpes, src_kyosai_conder, src_kyosai_ra | 1840s-1889 | eyewitness recollection, pupil's account, magazine essay] Menpes found him eager to learn about English painters, putting many questions; Conder reports his great reading in history, poetry and legend and a profound respect for Western knowledge of anatomy and perspective; stories of the boy sketching a severed head found in a river and a great fire come from his own autobiography as retold."
+    },
+    "creative_originality": {
+      "score": 78,
+      "confidence": 0.62,
+      "evidenceType": "documented",
+      "impact": "advantage",
+      "rationale": "[src_kyosai_conder, src_kyosai_smith, src_kyosai_menpes, src_kyosai_ra | 1860s-1889 | pupil's account, art-historical study, eyewitness recollection, magazine essay] Conder describes him presenting long-used serious subjects in new and comic ways with his own interpretation; Smith shows him turning the traditional death-of-the-Buddha format into a witty portrait of a living patron; Menpes says he did not repeat himself. He also worked within inherited school methods, and much of the praise is interpretive."
+    },
+    "detail_orientation": {
+      "score": 76,
+      "confidence": 0.62,
+      "evidenceType": "documented",
+      "impact": "advantage",
+      "rationale": "[src_kyosai_conder, src_kyosai_menpes, src_kyosai_smith | 1854-1889 | pupil's account, eyewitness recollection, art-historical study] Conder praises his chronologically correct costume and ornament, recalls memory for minute detail in old works and tells of him following noble ladies to record one antique pattern; Menpes noted scrupulously clean materials and planned lines; Smith describes the painstaking, densely detailed nirvana painting. The pattern story is an anecdote and Conder is the main witness."
+    },
+    "conflict_tolerance": {
+      "score": 66,
+      "confidence": 0.5,
+      "evidenceType": "strong_inference",
+      "impact": "dual_edged",
+      "rationale": "[src_kyosai_conder, src_kyosai_menpes, src_kyosai_ra, src_kyosai_ndl | 1850s-1889 | pupil's account, eyewitness recollection, magazine essay, national library biography] He defended a high price for a crow painting to exhibition judges and walked out of a patron's house rather than endorse a doubtful old painting (both apparently from his own telling, in Conder), and Menpes saw him leave a party in anger after painting under pressure. His 1870 jailing followed a satirical picture made while drinking, which one account says he could not recall, so the arrest itself is not read as a chosen confrontation."
+    },
+    "autonomy_need": {
+      "score": 70,
+      "confidence": 0.5,
+      "evidenceType": "strong_inference",
+      "impact": "dual_edged",
+      "rationale": "[src_kyosai_conder, src_kyosai_menpes, src_kyosai_ra | 1850s-1889 | pupil's account, eyewitness recollection, magazine essay] He left the Kano school connection for an independent career, preferred clients who left him free, declined to send work to exhibitions run by officials he distrusted (Conder) and struck Menpes as very independent about the market; the magazine says he cut ties with an adoptive painter family in 1852 amid rumours about his conduct. Several of these reasons come from the painter's own telling, and he accepted many paid commissions."
+    },
+    "aesthetic_sensitivity": {
+      "score": 72,
+      "confidence": 0.5,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_kyosai_smith, src_kyosai_conder, src_kyosai_menpes | 1850s-1889 | art-historical study, pupil's account, eyewitness recollection] Smith calls him a voracious collector of old paintings and shows him taking four of them as part of a fee; Conder describes his reverence for old masters and the way he sought out their techniques; Menpes recorded his care over one very old ink stick and the many gradations of black. Scored from collecting and attention to quality, not from his occupation."
+    },
+    "deep_focus": {
+      "score": 68,
+      "confidence": 0.46,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_kyosai_conder | 1846-1889 | pupil's account] Conder, from first-hand observation, says one decorated screen took about six months of concentrated labour and that delicate works needed months of close application; he also retells the painter's own story of being so absorbed in sketching a fire at fifteen that he was of little help. Both episodes come through one author."
+    },
+    "discipline": {
+      "score": 56,
+      "confidence": 0.46,
+      "evidenceType": "strong_inference",
+      "impact": "dual_edged",
+      "rationale": "[src_kyosai_smith, src_kyosai_conder, src_kyosai_menpes | 1860s-1889 | art-historical study, pupil's account, eyewitness recollection] Evidence points both ways: he kept a picture diary for much of his life, Conder says he was rarely idle and reports a self-described daily practice of devotional painting, but Smith calls him notoriously unreliable about finishing on time (a patron made him sign a pledge), Conder says moods governed which commissions he did and Menpes repeats a story of panels left blank for years."
+    },
+    "cross_domain_range": {
+      "score": 60,
+      "confidence": 0.42,
+      "evidenceType": "inference",
+      "impact": "advantage",
+      "rationale": "[src_kyosai_conder, src_kyosai_ra | 1850s-1889 | pupil's account, magazine essay] His output ran from comic and political pictures to Buddhist, classical, falconry and book-illustration work, and as a young man he studied and performed a Noh dance. Nearly all of this lies within picture-making, and the performance episode rests on one account."
+    }
+  },
+  "localization": {
+    "displayNames": {
+      "ko-KR": "가와나베 교사이"
+    }
+  },
+  "portrait": {
+    "status": "found",
+    "url": "/portraits/kawanabe-kyosai-unknown-1969.jpg",
+    "width": 807,
+    "height": 935,
+    "source": "Photograph of Kawanabe Kyōsai, head and shoulders (photographer and sitting date not recorded), as shown in the National Diet Library, Japan, digital exhibition Portraits of Modern Japanese Historical Figures, entry 6620, first image; the library names its source as Fukutomi Tarō, Shōjō Kyōsai den: Nippon no gaki (Gabundō, 1969). The library's 807 x 935 file is used unaltered: not cropped, not resized and not upscaled.",
+    "license": "Public domain: the National Diet Library states that the copyright term has expired for the portrait images in this exhibition and that they may be reused, including commercially, without application, with the source credited",
+    "licenseUrl": "https://www.ndl.go.jp/portrait/about/",
+    "attribution": "Photographer unknown, photograph of Kawanabe Kyōsai (taken before 1889). Source: National Diet Library, Japan, Portraits of Modern Japanese Historical Figures.",
+    "attributionUrl": "https://www.ndl.go.jp/portrait/datas/6620/",
+    "creator": "Unknown photographer",
+    "date": "Not recorded; during the sitter's lifetime (before 1889), reproduced 1969",
+    "kind": "likeness",
+    "sourcePageUrl": "https://www.ndl.go.jp/portrait/datas/6620/"
+  },
+  "provenance": {
+    "createdAt": "2026-11-30T00:00:00Z",
+    "updatedAt": "2026-11-30T00:00:00Z",
+    "processedBy": "agent",
+    "notes": "Portrait preflight (Stage B): strong. The lead (National Diet Library portrait exhibition entry 6620, first image, 807 x 935) survived and is shipped unaltered. Holder source line, shown only in the entry's enlarged view, is Fukutomi Taro, Shojo Kyosai den (Gabundo, 1969); all three images on the entry carry that source. Terms: the exhibition usage page states the copyright term of its portrait images has expired and allows reuse including commercial use without application, with credit; the NDL reproduction page lists this exhibition as free to use. Rights by age: Japan, a photograph taken before the sitter's death in 1889, term long expired; United States, reproduced in Japan in 1969 at the latest known date and not restored because the Japanese term had expired before 1996; earliest publication not documented. Photographer and sitting date unknown. The Kawanabe Kyosai Memorial Museum website could not be reached (connection timeout), so nothing from it is used. Identity: library name entry and source biography of the sitter; the picture itself carries no lettering. Key caveats: many early-life episodes in Conder (and some in Menpes) are the painter's own telling; Menpes writes years later; RA repeats Menpes and Conder in places and is not counted as independent for those; sources differ on the date and reason of the name change (1870 arrest per the library; about 1874, reason unknown, per Conder) and on the year of the crow exhibit (1881 per RA, 1877 in Conder; 1881 used). Heavy drinking appears in the sources and is not scored. Self-calibration: 11 initial rows, all 11 lowered, none removed or raised."
+  }
+}

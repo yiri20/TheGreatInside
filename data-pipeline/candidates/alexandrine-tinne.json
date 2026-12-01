@@ -1,0 +1,180 @@
+{
+  "schemaVersion": "candidate_v1",
+  "processingVersion": "scoring_rubric_v1",
+  "slug": "alexandrine-tinne",
+  "status": "evidence_approved",
+  "identity": {
+    "canonicalName": "Alexandrine Tinne",
+    "aliases": [
+      "Alexine Tinne",
+      "Alexandrine Tinné",
+      "Alexandrine Pieternella Françoise Tinne"
+    ],
+    "wikidataId": "Q255347",
+    "birthYear": 1835,
+    "deathYear": 1869,
+    "isLiving": false,
+    "era": "19th_century",
+    "nationalityCodes": [
+      "NL"
+    ],
+    "regionCode": "western_europe"
+  },
+  "classification": {
+    "occupationIds": [
+      "explorer",
+      "photographer"
+    ],
+    "fieldIds": [
+      "exploration",
+      "art"
+    ],
+    "impactDomains": [
+      "historical",
+      "artistic"
+    ],
+    "tagIds": [
+      "explorer",
+      "nonconformist",
+      "innovator"
+    ],
+    "archetypeIds": [
+      "independent_creator"
+    ],
+    "newTagProposals": []
+  },
+  "sources": [
+    {
+      "id": "src_tinne_wikidata",
+      "kind": "wikidata",
+      "title": "Alexine Tinne (Q255347), checked live through the Wikidata API (2026-11-30): description 'Dutch explorer in Africa and photographer (1835-1869)', a human, born 17 October 1835 in The Hague, died August 1869; no Korean label. Orientation only; not used as support for any row.",
+      "url": "https://www.wikidata.org/wiki/Q255347"
+    },
+    {
+      "id": "src_tinne_dvn",
+      "kind": "biography",
+      "title": "Astrid de Beer, 'Tinne, Alexandrine Pieternella Francoise', Digitaal Vrouwenlexicon van Nederland (Huygens Institute; last changed 2014; read in full, in Dutch). Canonical significance source: traveller and pioneer of photography; unconventional conduct in The Hague, journeys with her mother from 1854, the 1862 voyage to Gondokoro, the disastrous 1863-1864 Gazelle River expedition and its scientific yield, the Sahara journeys and her killing in 1869. It warns that much about her is second or third hand and that a great deal of nonsense has been written.",
+      "url": "https://resources.huygens.knaw.nl/vrouwenlexicon/lemmata/data/Tinne"
+    },
+    {
+      "id": "src_tinne_adb",
+      "kind": "biography",
+      "title": "Friedrich Ratzel, 'Tinne, Alexandrine (Alexine)', Allgemeine Deutsche Biographie 38 (1894), pp. 359-360 (Deutsche Biographie online, read in full, in German). Older biography by a geographer, quoting her letter of 1868 and the judgements of the travellers Heuglin and Nachtigal: boldness, energy and endurance, but also that she did not master the situation and the people around her.",
+      "url": "https://www.deutsche-biographie.de/gnd119180626.html#adbcontent"
+    },
+    {
+      "id": "src_tinne_ubl",
+      "kind": "institution",
+      "title": "Leiden University Libraries, digital exhibition 'Alexine Tinne, Fotograaf - Haar wereldbeeld' (guest curator Maartje van den Heuvel, 2022; the introduction and the pages on her photography, The Hague views, North Africa, Europe and the Levant and portraits read, in Dutch). Her quick mastery of photography, early experiments, large glass negatives and city views, the North African journeys, and portraits of her travelling companions.",
+      "url": "https://webpresentations.universiteitleiden.nl/s/tinne/page/fotograaf"
+    },
+    {
+      "id": "src_tinne_wbooks",
+      "kind": "biography",
+      "title": "'Alexine Tinne, photographer - Her worldview' (WBOOKS with The Hague Historical Museum, 2021; texts by Lisette van Haersma Buma, Elwin Hendrikse, Maartje van den Heuvel, Robert van Lit and Fiepke van Niel), publisher's preview pages read, Dutch and English. Photography experiments, equestrian portraits, the family background and the Sahara caravans. Same research project as the Leiden exhibition, so not an independent second voice.",
+      "url": "https://download.boekhuis.nl/9789462584716_fragm-docb.pdf"
+    },
+    {
+      "id": "src_tinne_leiden",
+      "kind": "institution",
+      "title": "Leiden University, news article on the acquisition of Alexine Tinne's photographs from Gondokoro (February 2024, read in full). Her interest in travel books and maps, the 1861-1862 Nile expedition, and the surviving photographs of 1862.",
+      "url": "https://www.universiteitleiden.nl/en/news/2024/02/acquisition-of-early-african-photographs-by-explorer-and-photography-pioneer-alexine-tinne"
+    },
+    {
+      "id": "src_tinne_lindahall",
+      "kind": "institution",
+      "title": "William B. Ashworth Jr., 'Alexine Tinne', Scientist of the Day, Linda Hall Library (read in full). Historian of science: preparation of the larger Nile venture, the renting of a steamer and hiring of German scientists, the plant book that followed, and the sceptical view that she was probably not a scientist but understood how scientific aims could legitimise an expedition.",
+      "url": "https://www.lindahall.org/about/news/scientist-of-the-day/alexine-tinne/"
+    },
+    {
+      "id": "src_tinne_vpro",
+      "kind": "press",
+      "title": "VPRO (Dutch public broadcaster), 'Ondernemende freule', background article for the television series O'Hanlon's heroes (read in full, in Dutch). Popular account quoting family letters: her drive to explore unknown places but little sign of scientific interest in her correspondence, the very large caravan, her aunt's criticism, and her own letter from a year before her death on the risk of being killed.",
+      "url": "https://www.vpro.nl/ohanlons-helden/artikelen/ondernemende-freule"
+    }
+  ],
+  "rows": {
+    "curiosity": {
+      "score": 72,
+      "confidence": 0.56,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_tinne_dvn, src_tinne_leiden, src_tinne_adb, src_tinne_vpro | 1850s-1869 | lexicon biography, university article, older reference biography, broadcaster article] As a young woman in The Hague she was strongly interested in geography and ethnology and pored over travel books and atlases, and Ratzel quotes her 1868 letter about the blank patch in the middle of the map of Africa that she had always wished to reach. VPRO sees an unusual urge to explore unknown places but little scientific interest in her letters, which keeps the score moderate."
+    },
+    "risk_tolerance": {
+      "score": 78,
+      "confidence": 0.62,
+      "evidenceType": "strong_inference",
+      "impact": "dual_edged",
+      "rationale": "[src_tinne_adb, src_tinne_dvn, src_tinne_ubl, src_tinne_vpro | 1855-1869 | older reference biography, lexicon biography, exhibition text, broadcaster article] She repeatedly travelled where risk was high: Syria and Palestine, the Gazelle River country in 1863-1864 and the Sahara in 1867-1869. Ratzel records great proofs of boldness, and a year before her death she wrote to her half-brother that being killed was quite possible and did not frighten her. She also turned back more than once and travelled with large escorts, and the cost to her and to companions was severe."
+    },
+    "persistence": {
+      "score": 70,
+      "confidence": 0.54,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_tinne_adb, src_tinne_dvn, src_tinne_ubl, src_tinne_lindahall | 1857-1869 | older reference biography, lexicon biography, exhibition text, historian's note] After an attempt to reach Khartoum failed in 1856-1857 she returned in 1861 with a larger venture, launched a new expedition in 1863 when the 1862 voyage had stalled, and after the deaths of that journey did not return to the Netherlands but turned later to the Sahara. Ratzel reports Heuglin's praise of her astonishing endurance. She also abandoned some routes and river exploration itself, so the pattern is not uniform."
+    },
+    "proactive_agency": {
+      "score": 74,
+      "confidence": 0.58,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_tinne_adb, src_tinne_dvn, src_tinne_lindahall, src_tinne_vpro | 1861-1869 | older reference biography, lexicon biography, historian's note, broadcaster article] She was a driving force of the journeys: Ratzel says her mother and aunt seemed to follow the enterprising, energetic young woman almost without a will of their own, Ashworth describes her renting a steamer and engaging German scientists at Khartoum (the lexicon says they joined the party), and she later mounted her own Sahara caravans. Her mother shared the earlier travels, and great wealth made the undertakings possible."
+    },
+    "experimentation": {
+      "score": 72,
+      "confidence": 0.5,
+      "evidenceType": "documented",
+      "impact": "advantage",
+      "rationale": "[src_tinne_ubl, src_tinne_wbooks, src_tinne_leiden | 1859-1862 | exhibition text, exhibition book preview, university article] Taking up photography around 1860, she mastered it quickly and experimented from the start, with unusually large glass negatives of about 40 by 50 centimetres, a carriage tried as a travelling darkroom, interior views and joined collages, and photographs made on the Nile in 1862. She probably had help from servants and worked with the photographer Robert Bingham, and the detailed account comes largely from one Leiden-led research project."
+    },
+    "aesthetic_sensitivity": {
+      "score": 66,
+      "confidence": 0.46,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_tinne_ubl, src_tinne_wbooks, src_tinne_dvn | 1860-1861 | exhibition text, exhibition book preview, lexicon biography] The exhibition researchers describe a keen eye for composition and light and a preference, in her views of The Hague, for urban space, rhythm and strong shadow; the lexicon notes that she drew fairly well and played the piano. The judgement of her photographic eye rests mainly on one research team."
+    },
+    "independent_thinking": {
+      "score": 64,
+      "confidence": 0.48,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_tinne_dvn, src_tinne_ubl, src_tinne_lindahall | 1850s-1868 | lexicon biography, exhibition text, historian's note] In The Hague she drew attention for unconventional conduct, and she claimed pursuits then treated as male; exhibition researchers read her later family-style portraits of companions of different origins as running against Orientalist convention. That reading is one team's interpretation, and unusual manners are only indirect evidence of independent judgement."
+    },
+    "autonomy_need": {
+      "score": 68,
+      "confidence": 0.48,
+      "evidenceType": "inference",
+      "impact": "advantage",
+      "rationale": "[src_tinne_dvn, src_tinne_wbooks, src_tinne_leiden | 1857-1869 | lexicon biography, exhibition book preview, university article] She gave up genteel life in The Hague for years of travel, refused her half-brother's effort to bring her back after 1864, and lived in her own style with a mixed household she gathered on the road. A preference for self-direction is inferred from these choices."
+    }
+  },
+  "localization": {
+    "displayNames": {
+      "ko-KR": "알렉산드린 티네"
+    }
+  },
+  "portrait": {
+    "status": "found",
+    "url": "/portraits/alexandrine-tinne-greiner-1860.jpg",
+    "width": 800,
+    "height": 1000,
+    "source": "Carte-de-visite photograph catalogued by the Amsterdam Museum as 'Freule Alexandrine Pieternella Francoise Tinne (1835-1869), Nederlands ontdekkingsreizigster', studio card of Albert Greiner, Amsterdam (Willet-Holthuysen collection, bequest 1895, inventory FA 1446.2). The museum states that Greiner's photograph goes back to an earlier print, possibly by Robert J. Bingham. Cropped from the 1562 x 2481 Wikimedia Commons copy of the museum's image (820 x 1025) and downscaled to 800 x 1000; no upscaling.",
+    "license": "Public Domain Mark 1.0, as stated on the Amsterdam Museum item record",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "attribution": "Albert Greiner (studio), after an earlier photograph possibly by Robert J. Bingham; Alexandrine Tinne, carte-de-visite, 1860-1890 (museum date range); Amsterdam Museum, FA 1446.2 (cropped and downscaled).",
+    "attributionUrl": "http://hdl.handle.net/11259/collection.101519",
+    "creator": "Albert Greiner (1833-1889), after an earlier photograph possibly by Robert J. Bingham",
+    "date": "card dated 1860-1890 by the museum; reprint of an earlier photograph taken during the sitter's lifetime",
+    "kind": "likeness",
+    "sourcePageUrl": "http://hdl.handle.net/11259/collection.101519"
+  },
+  "provenance": {
+    "createdAt": "2026-11-30T00:00:00Z",
+    "updatedAt": "2026-11-30T00:00:00Z",
+    "processedBy": "agent",
+    "notes": "PORTRAIT: Stage B preflight grade STRONG; the lead (Amsterdam Museum FA 1446.2, A. Greiner carte-de-visite) SURVIVED with a creator correction. The holder record (am.adlibhosting.com, permanent link hdl 11259/collection.101519, read 2026-11-30) names the sitter, gives 1860-1890, links the Public Domain Mark 1.0 and says Greiner's photograph goes back to an earlier print, possibly by Robert J. Bingham; the card itself reads 'A.GREINER AMSTERDAM'. The museum's general terms allow reuse only with permission unless an item states otherwise (for example an open licence), which this item does. The same pose appears in Commons files captioned as Tinne by Bingham (citing RKD), seen for corroboration only. Shipped crop 800 x 1000 from the 1562 x 2481 Commons copy (holder's own image service gives 629 x 999). IDENTITY: Q255347 verified live (human, The Hague 17 October 1835, died August 1869). Canonical name follows the slug; 'Alexine Tinne' is the Wikidata label and a very common form. KO NAME 알렉산드린 티네 is a transliteration (no Korean usage found): flagged for lead review. ATTRIBUTION: limited but usable: the Dutch lexicon warns that much about her is second or third hand and that much nonsense has been written. CANONICAL SIGNIFICANCE SOURCE: Digitaal Vrouwenlexicon van Nederland (de Beer). SOURCES READ: that entry, Ratzel in Allgemeine Deutsche Biographie, Leiden digital exhibition pages, WBOOKS publisher preview, Leiden University news, Linda Hall Library, VPRO. Not opened: Willink, Kikkert, Gladstone, Heuglin's own account, the PhotoLexicon article (connection failed). LIMITS: older references give 1839 as birth year (not used); death date 1 or 2 August 1869; the extent of the 1862 voyage differs between accounts; photography evidence comes largely from one research project. UNSCORED: planning and command of large caravans (mixed evidence); an adaptability row was removed in calibration as too weak. CALIBRATION: 9 initial rows, 8 final, all retained rows lowered; nothing raised."
+  }
+}

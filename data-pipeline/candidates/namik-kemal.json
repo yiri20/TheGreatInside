@@ -1,0 +1,230 @@
+{
+  "schemaVersion": "candidate_v1",
+  "processingVersion": "scoring_rubric_v1",
+  "slug": "namik-kemal",
+  "status": "evidence_approved",
+  "identity": {
+    "canonicalName": "Namık Kemal",
+    "aliases": [
+      "Mehmed Namık Kemal",
+      "Nâmık Kemal",
+      "Namik Kemal"
+    ],
+    "wikidataId": "Q337500",
+    "birthYear": 1840,
+    "deathYear": 1888,
+    "isLiving": false,
+    "era": "19th_century",
+    "nationalityCodes": [
+      "TR"
+    ],
+    "regionCode": "west_asia"
+  },
+  "classification": {
+    "occupationIds": [
+      "writer",
+      "poet",
+      "editor"
+    ],
+    "fieldIds": [
+      "literature",
+      "journalism",
+      "politics"
+    ],
+    "impactDomains": [
+      "literary",
+      "cultural",
+      "historical",
+      "social"
+    ],
+    "tagIds": [
+      "innovator",
+      "communicator",
+      "advocate",
+      "endured_imprisonment",
+      "prolific"
+    ],
+    "archetypeIds": [
+      "creative_creator",
+      "social_influencer"
+    ],
+    "newTagProposals": []
+  },
+  "sources": [
+    {
+      "id": "src_namik_wikidata",
+      "kind": "wikidata",
+      "title": "Namık Kemal (Q337500), checked live through the Wikidata API (2026-11-30): English label 'Nâmık Kemâl', description 'Ottoman writer (1840-1888)', a human, born 21 December 1840, died 2 December 1888; no Korean label. Orientation and identity only; not used as support for any row.",
+      "url": "https://www.wikidata.org/wiki/Q337500"
+    },
+    {
+      "id": "src_namik_tdv",
+      "kind": "biography",
+      "title": "Ömer Faruk Akün, 'Nâmık Kemal', TDV İslâm Ansiklopedisi (long scholarly reference biography in Turkish; life narrative read in full, work survey and bibliography note consulted). CANONICAL SIGNIFICANCE SOURCE: poet, newspaper writer, playwright, novelist and historian who made homeland and liberty the axis of his writing and is treated as the real founder of patriotic literature in Turkish. Records the Young Ottoman exile, the London newspaper Hürriyet, İbret, the 1873 premiere of Vatan yahud Silistre and the exile to Famagusta, work on the 1876 constitution, and island governorships. The author warns that much writing about Kemal is merely celebratory, and states limits of his history writing and his constitutional positions.",
+      "url": "https://islamansiklopedisi.org.tr/namik-kemal"
+    },
+    {
+      "id": "src_namik_britannica",
+      "kind": "biography",
+      "title": "Encyclopaedia Britannica, 'Namık Kemal' (short reference article, read): prose writer and poet who influenced the Young Turk and Turkish nationalist movements and the westernisation of Turkish literature; editor of Tasvir-i Efkâr in 1865, flight to Europe in 1867, Hürriyet, İbret, the play Vatan yahut Silistre and imprisonment on Cyprus (1873-76); popularised the ideas of fatherland and liberty. Its dates for the return from Europe and the Chios governorship differ from the TDV article.",
+      "url": "https://www.britannica.com/biography/Namik-Kemal"
+    },
+    {
+      "id": "src_namik_ebuzziya",
+      "kind": "institution",
+      "title": "Abdulhakim Tuğluk, 'Ebüzziya Tevfik'in Merhûm Nâmık Kemâl Bey adlı eseri (inceleme-metin)', Türkiyat Mecmuası 28/1 (2018), pp. 179-199 (analysis and Latin-script transcription read). Reproduces the short life written just after Kemal's death by his friend, pupil and publishing partner Ebüzziya Tevfik, who recalls taking down one of Kemal's treatises by dictation. A first-hand but openly admiring account.",
+      "url": "https://dergipark.org.tr/en/download/article-file/495840"
+    },
+    {
+      "id": "src_namik_degirmenci",
+      "kind": "institution",
+      "title": "Hakan Değirmenci, 'Namık Kemal'in siyasî paradigmasında meşveret kavramı ve meclis düşüncesi', Osmanlı Medeniyeti Araştırmaları Dergisi 17 (2023), pp. 181-202 (abstract, discussion passages and conclusion read). Describes him as largely self-taught, argues that he grounded the demand for a parliament in Islamic ideas of consultation, and adds a critical view: he was a campaigner and polemicist more than an original political theorist, and his ideas had clear limits.",
+      "url": "https://dergipark.org.tr/tr/download/article-file/3107109"
+    },
+    {
+      "id": "src_namik_chios",
+      "kind": "institution",
+      "title": "Arzu Baykara Taşkaya, 'Sakız Adası'nda ahalinin zararına bir işletme: Sakız Liman ve Rıhtım Şirketi', Takvim-i Vekayi 11/1 (2023), pp. 27-80 (abstract and the passages on Kemal read). Study based on Ottoman archive records and published letters: as district governor on Chios he wanted the state itself to repair and clean the harbour and opposed granting the concession to foreigners.",
+      "url": "https://dergipark.org.tr/tr/download/article-file/3025400"
+    },
+    {
+      "id": "src_namik_ktb",
+      "kind": "institution",
+      "title": "Republic of Türkiye Ministry of Culture and Tourism, 'Namık Kemal' (English biography page, read): summary of his schooling, the Translation Office, Tasvir-i Efkâr, the 1867 flight, Hürriyet, the leasing of İbret, the Famagusta exile and his writings. A general official summary, used only to corroborate events.",
+      "url": "https://www.ktb.gov.tr/EN-119434/namik-kemal.html"
+    }
+  ],
+  "rows": {
+    "conflict_tolerance": {
+      "score": 76,
+      "confidence": 0.66,
+      "evidenceType": "documented",
+      "impact": "dual_edged",
+      "rationale": "[src_namik_tdv, src_namik_britannica, src_namik_ebuzziya, src_namik_degirmenci | 1866-1884 | reference biography, reference article, friend's biography, scholarly article] Documented confrontations recur across two decades: he answered an official warning about his newspaper articles, ran an opposition paper from London, returned to attack governments in İbret until it was closed, and as district governor in Gallipoli pursued irregularities by officials and local notables. Britannica records the trouble his political publishing caused, and a scholar calls him a polemicist. The same disposition was followed by closures, exile, arrest and dismissals."
+    },
+    "persistence": {
+      "score": 72,
+      "confidence": 0.6,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_namik_tdv, src_namik_ebuzziya, src_namik_britannica | 1867-1888 | reference biography, friend's biography, reference article] He kept writing through flight, bans and confinement: after İbret was suspended it resumed with him, in Famagusta he published unsigned or under other names and produced most of his plays, a friend recalls him composing from the night he was put in the cell, and on Chios he went on with his Ottoman history in poor health."
+    },
+    "cross_domain_range": {
+      "score": 76,
+      "confidence": 0.62,
+      "evidenceType": "documented",
+      "impact": "advantage",
+      "rationale": "[src_namik_tdv, src_namik_britannica, src_namik_ebuzziya | 1862-1888 | reference biography, reference article, friend's biography] He did sustained work in poetry, newspaper commentary, plays, novels, literary criticism, history and political and legal writing, and also served as a district governor and on the body preparing the 1876 constitution. The sources differ on the quality of the parts, and the TDV article judges the history writing weak as scholarship."
+    },
+    "impact_motivation": {
+      "score": 76,
+      "confidence": 0.62,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_namik_tdv, src_namik_degirmenci, src_namik_britannica | 1862-1884 | reference biography, scholarly article, reference article] His newspaper work returned repeatedly to schooling, women's education, city fire safety, finance and representative government; he taught without pay for an educational society, defined theatre by its power to change society, and as governor had schools opened. His aims are partly known from his own writing, which limits the certainty."
+    },
+    "proactive_agency": {
+      "score": 72,
+      "confidence": 0.58,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_namik_tdv, src_namik_ktb | 1865-1884 | reference biography, ministry biography] He joined a secret constitutional society, took on a newspaper after its founder left, leased İbret with friends to start publishing again, took up writing the first of his plays for a new theatre committee, and as island governor started school and building projects. Most of the detail comes from one reference biography."
+    },
+    "creative_originality": {
+      "score": 68,
+      "confidence": 0.54,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_namik_tdv, src_namik_britannica, src_namik_ebuzziya, src_namik_degirmenci | 1862-1884 | reference biography, reference article, friend's biography, scholarly article] He gave the words for fatherland and liberty a new political meaning in Turkish, wrote what the TDV article calls the first theoretical statement on theatre in the language, and helped shape a new prose. A scholarly counter-view holds that his political programme largely followed earlier reformers, so the score stays moderate."
+    },
+    "persuasiveness": {
+      "score": 70,
+      "confidence": 0.55,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_namik_tdv, src_namik_ebuzziya, src_namik_britannica, src_namik_degirmenci | 1868-1873 | reference biography, friend's biography, reference article, scholarly article] Under his management Hürriyet became a forceful opposition paper, his leading articles made İbret a paper of ideas, and the first performances of his patriotic play drew public demonstrations. These show reach and rhetorical force; how many minds he changed is harder to measure, and the praise of his style comes partly from a close friend."
+    },
+    "curiosity": {
+      "score": 68,
+      "confidence": 0.54,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_namik_tdv, src_namik_degirmenci, src_namik_britannica, src_namik_ebuzziya | 1855-1870 | reference biography, scholarly article, reference article, friend's biography] With little regular schooling he studied languages and logic with private teachers in Sofia, widened his reading among Istanbul poets, took French lessons from a senior colleague at the government translation office (Britannica places his French in earlier private study), and in Europe followed the theatre and took up law and political economy. His friend's claims about the size of his memorised repertoire are not relied on."
+    },
+    "risk_tolerance": {
+      "score": 66,
+      "confidence": 0.5,
+      "evidenceType": "strong_inference",
+      "impact": "dual_edged",
+      "rationale": "[src_namik_tdv, src_namik_britannica | 1865-1877 | reference biography, reference article] He joined a secret society, delayed leaving for an official posting and then fled to Europe to publish, and later kept up contacts around the heir to the throne that the TDV article regards as the real cause of his 1873 exile. The flight was made on a wealthy patron's invitation, and the sources record the costs: exile and arrest."
+    },
+    "adaptability": {
+      "score": 66,
+      "confidence": 0.48,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_namik_tdv, src_namik_ebuzziya | 1862-1879 | reference biography, friend's biography] After meeting the editor Şinasi he moved from classical verse and office prose to journalism, which his friend presents as a deliberate turn from poetry; exile turned him to plays and novels; and he took up district administration without earlier experience."
+    },
+    "execution_speed": {
+      "score": 66,
+      "confidence": 0.48,
+      "evidenceType": "strong_inference",
+      "impact": "dual_edged",
+      "rationale": "[src_namik_ebuzziya, src_namik_tdv | 1862-1866 | friend's biography, reference biography] Two separate early works are recorded as very fast: a short treatise on the conquest of Istanbul written in a day, which the TDV article rates as having no value in content, and a historical essay that Ebüzziya Tevfik says was dictated to him in one night. Both are early cases, so they say little about his whole working life."
+    },
+    "resourcefulness": {
+      "score": 62,
+      "confidence": 0.45,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_namik_tdv | 1872-1876 | reference biography] When a permit for a new newspaper was refused, his group leased an existing humour and news paper and relaunched it; when he was forbidden to publish from exile, his work appeared unsigned or under other people's names. Both episodes come from one source, and the first was a group effort."
+    },
+    "independent_thinking": {
+      "score": 60,
+      "confidence": 0.45,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_namik_degirmenci, src_namik_tdv | 1867-1877 | scholarly article, reference biography] He defended representative government on Islamic grounds against objections, held to a constitutional monarchy where an ally argued for more, and wrote to the sultan against changes made to the constitutional draft. A scholarly assessment also places his ideas within an existing reform line, so the score is modest."
+    },
+    "planning_orientation": {
+      "score": 60,
+      "confidence": 0.45,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_namik_tdv, src_namik_chios | 1879-1888 | reference biography, archive-based study] The TDV article reads his official papers from the island posts as detailed reform programmes and mentions a planned twelve-volume history; an archive-based study records his plan that the state, not foreign concession holders, should repair the Chios harbour. Follow-through varied, and the history was left unfinished."
+    },
+    "collaboration": {
+      "score": 54,
+      "confidence": 0.44,
+      "evidenceType": "strong_inference",
+      "impact": "neutral",
+      "rationale": "[src_namik_tdv, src_namik_degirmenci | 1861-1874 | reference biography, scholarly article] He composed verse jointly with fellow poets and ran newspapers with close companions, yet the Young Ottomans' time abroad was marked by quarrels, a break with one colleague's newspaper, differences with Ziya Pasha and later a sharp critical attack on that former partner's anthology. The record points both ways."
+    }
+  },
+  "localization": {
+    "displayNames": {
+      "ko-KR": "나미크 케말"
+    }
+  },
+  "provenance": {
+    "createdAt": "2026-11-30T00:00:00Z",
+    "updatedAt": "2026-11-30T00:00:00Z",
+    "processedBy": "agent",
+    "notes": "portrait_preflight: PLAUSIBLE (lead) / lead DID NOT SURVIVE; replacement found. The Stage B lead (Getty Research Institute, de Gigord collection, Abdullah Freres cabinet card) was not used: the holder item has no open-content label and Getty wording is hedged; the Commons file cited as lead (4.2B) is the card's printed back, the sitter side being 4.2A. Replacement: portrait printed on the 1909 title page of Ebuzziya Tevfik's booklet (University of Toronto copy on Internet Archive). Sitter named by the title lettering on the same page; face compared by eye with the Getty cabinet card front and consistent (curly hair, beard), which is supporting only. Holder terms checked: item metadata carries no rights field; University of Toronto Libraries FAQ (archived 2025-12-15; the live address now redirects) says its Internet Archive digitisations are believed public domain and free to use including commercially; Internet Archive Terms of Use (31 Dec 2014 text, archived) grant access for scholarship and research and require non-infringing use. Kind historical_depiction because it is a posthumous print whose underlying image is not identified. Quality caveat: coarse printing and a diagonal crease; the blue-wrapper printing of the same portrait (page image 0030) has no crease but much lower contrast. IDENTITY: Q337500 verified live 2026-11-30 (human, born 1840-12-21, died 1888-12-02). Region west_asia, era 19th_century, nationality TR (Ottoman subject; repo precedent). Korean name 나미크 케말: established Korean usage (글로벌 세계 대백과사전 Turkish literature entry on Korean Wikisource and Korean Wikipedia text); the standard transliteration 나므크 케말 is a variant. KEY CAVEATS: the TDV article by Akun carries most behavioural detail (single scholar); Ebuzziya was a close friend and admirer; sources conflict on the 1873 exile cause (play versus contacts with the heir) and on some dates (Britannica birth day and Chios appointment year; the TDV text prints 1877 where its own sequence requires 1887), none of which is carded as a date. Family, drinking and illness not used. | lead 2026-12-01: portrait image changed from the inner title page, which has a diagonal paper crease across the face, to the same booklet portrait on the cover, which has none; same publication, holder and rights basis; brightness and contrast raised."
+  },
+  "portrait": {
+    "status": "found",
+    "url": "/portraits/namik-kemal-unknown-1909.jpg",
+    "width": 765,
+    "height": 1000,
+    "source": "Printed oval portrait on the paper cover of Ebüzziya Tevfik's booklet 'Merhum Namık Kemal Bey' (Istanbul, 1327/1909), under the title lettering that names him; University of Toronto Robarts Library copy digitised by Internet Archive (item merhumnamikkemal00ebuoft, page image n29, 1773 x 2642). Cropped to the portrait, converted to greyscale, brightness and contrast raised, lightly smoothed against the print grain, and downscaled; not upscaled or retouched.",
+    "license": "Public domain by age: printed in Istanbul in 1909 (before 1931, so out of copyright in the United States); the artist or photographer is not named, and the booklet's author-publisher Ebüzziya Tevfik died in 1913. The University of Toronto Libraries state that their Internet Archive digitisations are, to the best of their knowledge, public domain and free to use, including commercially.",
+    "licenseUrl": "https://web.archive.org/web/20251215211650/https://onesearch.library.utoronto.ca/faq?page=1",
+    "attribution": "Unknown artist or photographer; printed in Ebüzziya Tevfik, Merhum Namık Kemal Bey (Istanbul, 1909), published after Namık Kemal's death; a later printed depiction, not a lifetime print. University of Toronto, Robarts Library, via Internet Archive.",
+    "attributionUrl": "https://archive.org/details/merhumnamikkemal00ebuoft",
+    "creator": "Unknown (not named in the booklet)",
+    "date": "1909",
+    "kind": "historical_depiction",
+    "sourcePageUrl": "https://archive.org/details/merhumnamikkemal00ebuoft"
+  }
+}

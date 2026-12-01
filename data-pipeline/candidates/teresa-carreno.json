@@ -1,0 +1,172 @@
+{
+  "schemaVersion": "candidate_v1",
+  "processingVersion": "scoring_rubric_v1",
+  "slug": "teresa-carreno",
+  "status": "evidence_approved",
+  "identity": {
+    "canonicalName": "Teresa Carreño",
+    "aliases": [
+      "Teresa Carreno",
+      "María Teresa Carreño"
+    ],
+    "wikidataId": "Q241494",
+    "birthYear": 1853,
+    "deathYear": 1917,
+    "isLiving": false,
+    "era": "19th_century",
+    "nationalityCodes": [
+      "VE"
+    ],
+    "regionCode": "latin_america"
+  },
+  "classification": {
+    "occupationIds": [
+      "musician",
+      "composer",
+      "singer"
+    ],
+    "fieldIds": [
+      "music"
+    ],
+    "impactDomains": [
+      "artistic",
+      "cultural"
+    ],
+    "tagIds": [
+      "prodigy",
+      "sustained_excellence"
+    ],
+    "archetypeIds": [
+      "creative_creator"
+    ],
+    "newTagProposals": []
+  },
+  "sources": [
+    {
+      "id": "src_carreno_wikidata",
+      "kind": "wikidata",
+      "title": "Teresa Carreño (Q241494), checked via the Wikidata API (2026-11-30): human, described as a Venezuelan classical pianist, born 22 December 1853, died 12 June 1917. Orientation only; not used as support for any row.",
+      "url": "https://www.wikidata.org/wiki/Q241494"
+    },
+    {
+      "id": "src_carreno_vassar",
+      "kind": "institution",
+      "title": "Vassar College Archives and Special Collections, exhibit essay 'Teresa Carreño: Walküre of the Piano' (read): childhood in Caracas, New York debut in 1862, composing, singing, the 1885-86 return to Venezuela, the 1889 move to Europe to renew her career and playing, Berlin years, late world tours and death.",
+      "url": "https://specialcollections.vassar.edu/exhibit-highlights/2001-2005/carreno/"
+    },
+    {
+      "id": "src_carreno_stevenson",
+      "kind": "institution",
+      "title": "Robert Stevenson, 'Teresa Carreño (1853-1917): Remembered on Her 150th Anniversary', Latin American Music Review 25, no. 2 (2004), pp. 163-179 (read in full): tours and press reviews, her 1882 plan for a Caracas conservatory, the 1887 opera season she organised and its collapse, the 1889 Berlin debut and later concert tours.",
+      "url": "https://www.jstor.org/stable/3598726"
+    },
+    {
+      "id": "src_carreno_kijas",
+      "kind": "institution",
+      "title": "Anna E. Kijas, 'A Suitable Soloist for My Piano Concerto: Teresa Carreño as a Promoter of Edvard Grieg's Music', Notes 70, no. 1 (September 2013) (read): from correspondence, programmes and reviews, her American touring years, early performances of Grieg from the 1880s, heavy European seasons, and both Grieg's preference for her and his objection to her tempo changes.",
+      "url": "https://muse.jhu.edu/article/517720"
+    },
+    {
+      "id": "src_carreno_olivera",
+      "kind": "institution",
+      "title": "Claudio Olivera, 'Teresa Carreño: Pianist, Composer and Pedagogue', doctoral dissertation, University of South Carolina, 2016 (biography, reception and teaching chapters read; draws largely on Marta Milinowski's 1940 biography and other published studies): the concert and opera companies she founded, the 1887 Caracas venture, the loan-backed move to Germany, critics' views of her playing and her teaching.",
+      "url": "https://scholarcommons.sc.edu/etd/3394"
+    },
+    {
+      "id": "src_carreno_wwh",
+      "kind": "biography",
+      "title": "'Carreño, Teresa (1853-1917)', Women in World History: A Biographical Encyclopedia (reproduced on Encyclopedia.com; read): the stand-in operatic debut, singing and conducting, support for Edward MacDowell's music, interpretive liberties, family life and later career. Contains some internal date inconsistencies.",
+      "url": "https://encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/carreno-teresa-1853-1917"
+    },
+    {
+      "id": "src_carreno_britannica",
+      "kind": "biography",
+      "title": "Encyclopaedia Britannica, 'Teresa Carreño' (read): Venezuelan pianist of great power and spirit; studies in New York and Paris; compositions; opera singing; the Caracas opera company organised and directed with Giovanni Tagliapietra; Edward MacDowell as her best-known student.",
+      "url": "https://www.britannica.com/biography/Teresa-Carreno"
+    }
+  ],
+  "rows": {
+    "persistence": {
+      "score": 74,
+      "confidence": 0.58,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_carreno_stevenson, src_carreno_vassar, src_carreno_kijas, src_carreno_olivera | 1874-1917 | journal articles, archive essay, dissertation] Through money trouble, personal loss and a failed 1887 opera season she kept working as a performer, rebuilt her career in Europe from 1889 and was still performing shortly before her death in 1917. Concert counts reported for some periods are not treated as evidence by themselves, and earning a living made continuing a necessity as well as a choice."
+    },
+    "proactive_agency": {
+      "score": 70,
+      "confidence": 0.56,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_carreno_stevenson, src_carreno_olivera, src_carreno_vassar | 1872-1889 | journal article, dissertation, archive essay] She formed concert and opera troupes, wrote to the Venezuelan president in 1882 with a plan for a music school, and moved to Europe in 1889 to renew her career. Accounts of that move credit friends or a student's father with urging and financing it, and the troupes are reported mainly through one earlier biography."
+    },
+    "resourcefulness": {
+      "score": 68,
+      "confidence": 0.52,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_carreno_stevenson, src_carreno_wwh, src_carreno_olivera | 1872-1887 | journal article, reference biography, dissertation] In 1872 she stepped into an opera role in place of an unavailable singer, and in the troubled 1887 Caracas season she took over conducting herself and filled intervals with piano showpieces. These are two episodes; the accounts differ on which role she sang, and the season still ended badly."
+    },
+    "cross_domain_range": {
+      "score": 64,
+      "confidence": 0.56,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_carreno_vassar, src_carreno_stevenson, src_carreno_britannica, src_carreno_olivera | 1862-1917 | archive essay, journal article, reference article, dissertation] Besides playing the piano she composed, sang in opera, organised and at times conducted a company, taught, and was writing on pedalling at her death. All of this lies within music, so the breadth is across musical roles rather than separate fields."
+    },
+    "independent_thinking": {
+      "score": 66,
+      "confidence": 0.5,
+      "evidenceType": "strong_inference",
+      "impact": "dual_edged",
+      "rationale": "[src_carreno_kijas, src_carreno_olivera, src_carreno_stevenson, src_carreno_wwh | 1870s-1895 | journal articles, dissertation, reference biography] Reviewers and Grieg, in an 1895 private letter, recorded that she set her own tempos and altered passages, drawing both praise for independence of interpretation and sharp objection. Taking such liberties was also common among virtuosos of her time."
+    },
+    "leadership_drive": {
+      "score": 62,
+      "confidence": 0.48,
+      "evidenceType": "inference",
+      "impact": "advantage",
+      "rationale": "[src_carreno_stevenson, src_carreno_olivera, src_carreno_britannica | 1882-1887 | journal article, dissertation, reference article] She proposed a Caracas music school that she would direct and led an opera season there, recruiting performers abroad. The company was run with her husband and backed by the government, and the references mostly retell the same venture."
+    },
+    "curiosity": {
+      "score": 62,
+      "confidence": 0.44,
+      "evidenceType": "inference",
+      "impact": "advantage",
+      "rationale": "[src_carreno_kijas, src_carreno_stevenson, src_carreno_wwh | 1880-1909 | journal articles, reference biography] She repeatedly took up recent music, including Grieg from the early 1880s and works by MacDowell, and went on adding large works in later decades. Friendship, family pressure from the MacDowells and programme demand are also plausible reasons."
+    },
+    "risk_tolerance": {
+      "score": 60,
+      "confidence": 0.4,
+      "evidenceType": "inference",
+      "impact": "dual_edged",
+      "rationale": "[src_carreno_stevenson, src_carreno_olivera | 1887-1889 | journal article, dissertation] She took on an opera season in a politically unsettled Caracas that ended in loss, and two years later staked her career on a German venture paid for with borrowed money. Others shared or encouraged both decisions, and how she weighed the risk is not described."
+    }
+  },
+  "localization": {
+    "displayNames": {
+      "ko-KR": "테레사 카레뇨"
+    }
+  },
+  "portrait": {
+    "status": "found",
+    "url": "/portraits/teresa-carreno-presser-1917.jpg",
+    "width": 620,
+    "height": 1000,
+    "source": "Photographic portrait plate captioned 'TERESA CARRENO' in James Francis Cooke, Great Pianists on Piano Playing, Philadelphia, Theodore Presser Co. (copyright 1913 and 1917); University of Toronto scan at the Internet Archive (greatpianistsonp00cookuoft), page image n124 (1724 x 2866) cropped to the oval portrait and downscaled to 620 x 1000 with no upscaling. The photographer is not credited.",
+    "license": "Public domain in the United States by age: published in Philadelphia in a book of 1917 (before 1931); photographer uncredited; the Internet Archive item is marked NOT_IN_COPYRIGHT",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "attribution": "Unnamed photographer, portrait of Teresa Carreño, in J. F. Cooke, Great Pianists on Piano Playing, Theodore Presser Co., 1917 (University of Toronto scan, Internet Archive; cropped and downscaled).",
+    "attributionUrl": "https://archive.org/details/greatpianistsonp00cookuoft",
+    "creator": "Unnamed photographer (published by Theodore Presser Co., Philadelphia)",
+    "date": "published 1917 (photograph undated)",
+    "kind": "likeness",
+    "sourcePageUrl": "https://archive.org/details/greatpianistsonp00cookuoft"
+  },
+  "provenance": {
+    "createdAt": "2026-11-30T00:00:00Z",
+    "updatedAt": "2026-11-30T00:00:00Z",
+    "processedBy": "agent",
+    "notes": "Portrait preflight grade: strong. Lead survived: captioned photographic plate 'TERESA CARRENO' (page image n124 viewed) in J. F. Cooke, Great Pianists on Piano Playing, Presser, copyright 1913 and 1917; Internet Archive item metadata NOT_IN_COPYRIGHT, no licence or rights text; basis is United States publication before 1931; photographer uncredited; whether the plate also appears in the 1913 edition was not checked. HOLDER TERMS CAVEAT for lead: Internet Archive Terms of Use dated 31 Dec 2014 (read in an archived copy because the live page needs scripting) say access is granted for scholarship and research purposes only and that use be noninfringing; no item-level restriction. Ready alternative if that is judged restrictive: National Portrait Gallery negatives NPG.81.M531 or M532, Mathew Brady Studio, c. 1862 (childhood), CC0 on the holder's Smithsonian Open Access records. QID Q241494 verified live 2026-11-30. Region latin_america. Attribution: attributable. SOURCES: Stevenson 2004 was read in a JSTOR copy posted on a City University of New York course site and is cited by its JSTOR stable address. Olivera 2016 and parts of other references lean on Milinowski's 1940 biography, which was not opened and whose reliability a later musicologist (Milanca Guzman, as reported by Kijas) disputes. Source conflicts: role sung in Les Huguenots in 1872; Sauret marriage year; Women in World History misdates the d'Albert marriage; Stevenson appears to misattribute MacDowell premiere and dedication details, which are not used. Domestic abuse reported by Kijas and the placing of her first daughter for adoption (Vassar) are private matters and are not scored. SELF-CALIBRATION: eight rows initially scored, none removed, all eight lowered, none raised."
+  }
+}

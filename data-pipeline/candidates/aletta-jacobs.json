@@ -1,0 +1,191 @@
+{
+  "schemaVersion": "candidate_v1",
+  "processingVersion": "scoring_rubric_v1",
+  "slug": "aletta-jacobs",
+  "status": "evidence_approved",
+  "identity": {
+    "canonicalName": "Aletta Jacobs",
+    "aliases": [
+      "Aletta Henriëtte Jacobs",
+      "Aletta H. Jacobs",
+      "Aletta Henriette Jacobs"
+    ],
+    "wikidataId": "Q463478",
+    "birthYear": 1854,
+    "deathYear": 1929,
+    "isLiving": false,
+    "era": "20th_century",
+    "nationalityCodes": [
+      "NL"
+    ],
+    "regionCode": "western_europe"
+  },
+  "classification": {
+    "occupationIds": [
+      "physician",
+      "activist"
+    ],
+    "fieldIds": [
+      "medicine",
+      "civil_rights",
+      "social_reform"
+    ],
+    "impactDomains": [
+      "medical",
+      "social",
+      "historical"
+    ],
+    "tagIds": [
+      "advocate",
+      "organizer",
+      "leader",
+      "overcame_adversity"
+    ],
+    "archetypeIds": [
+      "social_influencer",
+      "organizational_leader"
+    ],
+    "newTagProposals": []
+  },
+  "sources": [
+    {
+      "id": "src_jacobs_wikidata",
+      "kind": "wikidata",
+      "title": "Aletta Jacobs (Q463478), verified live via the Wikidata API (2026-11-30): English label 'Aletta Jacobs', description 'Dutch physician and feminist, editor (1854–1929)', human, born 9 February 1854 in Sappemeer, died 10 August 1929 in Baarn. Orientation only; not used as support for any row.",
+      "url": "https://www.wikidata.org/wiki/Q463478"
+    },
+    {
+      "id": "src_jacobs_dvn",
+      "kind": "biography",
+      "title": "Mineke Bosch, 'Jacobs, Aletta Henriëtte (1854-1929)', Digitaal Vrouwenlexicon van Nederland, Huygens Institute (updated 2018; read in full, in Dutch). CANONICAL SIGNIFICANCE SOURCE: first woman student and doctor in the Netherlands, advocate of birth control, early public opponent of state-regulated prostitution and above all long-serving president of the women's suffrage association, internationally known for organising the 1915 women's congress at The Hague. Entry by the author of the scholarly biography, with her assessment of limits as well as strengths.",
+      "url": "https://resources.huygens.knaw.nl/vrouwenlexicon/lemmata/data/Jacobs"
+    },
+    {
+      "id": "src_jacobs_york",
+      "kind": "biography",
+      "title": "Laura York, 'Jacobs, Aletta (1854-1929)', Women in World History: A Biographical Encyclopedia (Gale, reproduced on Encyclopedia.com; read in full): schooling, university admission, hostility during study, Amsterdam practice and free clinic, contraception, shop assistants, prostitution law, suffrage, travel and peace work. Admiring reference biography relying partly on her memoir; some dates and details differ from other accounts.",
+      "url": "https://www.encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/jacobs-aletta-1854-1929"
+    },
+    {
+      "id": "src_jacobs_jwa",
+      "kind": "biography",
+      "title": "Harriet Feinberg, 'Aletta Henriette Jacobs', Shalvi/Hyman Encyclopedia of Jewish Women, Jewish Women's Archive (read in full, with bibliography): medical study, the pessary against colleagues' opposition, free clinic, suffrage leadership from 1903, the 1908 and 1915 congresses and the 1911-1912 journey. Short scholarly entry by the editor of the English translation of her memoir.",
+      "url": "https://jwa.org/encyclopedia/article/jacobs-aletta-henriette"
+    },
+    {
+      "id": "src_jacobs_atria",
+      "kind": "institution",
+      "title": "Atria, Institute on Gender Equality and Women's History, 'A portrait of Aletta Jacobs: one of the Netherlands' most prominent feminists' (2025, read in full): admission, medical practice and free consulting hours, contraception, prostitution debate, suffrage, and a section on the limits of her outlook in the colonies. Institute that holds her archive; admiring, with a critical section.",
+      "url": "https://atria.nl/en/kennis/portretten/een-portret-van-aletta-jacobs-een-van-nederlands-meest-prominente-feministen"
+    },
+    {
+      "id": "src_jacobs_berman",
+      "kind": "press",
+      "title": "Mireille Berman, 'Een feministische radicaal met belangstelling voor mannenpolitiek' (review of Mineke Bosch's 2005 biography), Biografie Bulletin 15, 2005, pp. 60-65 (DBNL; read in full, in Dutch): reports that the biography disputes parts of Jacobs's memoir, places her at the edge of the organised women's movement in the 1890s, and suspects she later worked systematically toward leading the suffrage association. Critical review relaying the biographer's findings.",
+      "url": "https://www.dbnl.org/tekst/_bio001200501_01/_bio001200501_01_0049.php"
+    },
+    {
+      "id": "src_jacobs_aerts",
+      "kind": "institution",
+      "title": "Mieke Aerts, ''Hollandsche vecht-suffragettes'? Een kwestie uit de geschiedenis van het Nederlandse feminisme', BMGN - Low Countries Historical Review 124 no. 4 (2009), pp. 599-617 (passages on the 1907 split and its aftermath read, in Dutch): the long rivalry over the association presidency, the 1907 walk-out and founding of a rival league, and Jacobs's cautious line on British militant tactics. Independent peer-reviewed history.",
+      "url": "https://bmgn-lchr.nl/article/view/URN%3ANBN%3ANL%3AUI%3A10-1-108044"
+    },
+    {
+      "id": "src_jacobs_jansen",
+      "kind": "institution",
+      "title": "Ena Jansen, article on Aletta Jacobs's travel letters from South Africa and the Dutch East Indies (first published in LOVER 1997, English translation 'The colonial voice of Aletta Jacobs', Atria, 2018; read): finds a forceful, authoritarian manner and a colonial outlook in the letters of 1911-1912. Critical scholarly reading.",
+      "url": "https://atria.nl/en/kennis/blogs/de-koloniale-stem-van-aletta-jacobs"
+    }
+  ],
+  "rows": {
+    "proactive_agency": {
+      "score": 78,
+      "confidence": 0.64,
+      "evidenceType": "documented",
+      "impact": "advantage",
+      "rationale": "[src_jacobs_dvn, src_jacobs_atria, src_jacobs_york | 1871-1883 | biographer's lexicon entry, institute portrait, reference biography] Her biographer reports that in early 1871, without telling anyone, she wrote to the statesman Thorbecke asking to be excused the university entrance examination and allowed to enrol; one reference biography says instead that her father wrote. Soon after opening her Amsterdam practice she started free consultations for poor women, and in 1883 she applied to be placed on the Amsterdam electoral list and pursued the refusal up to the Supreme Court. Lead review lowered this row: the sources disagree on whether Jacobs or the father wrote the 1871 request that is central to the row."
+    },
+    "persistence": {
+      "score": 80,
+      "confidence": 0.64,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_jacobs_dvn, src_jacobs_york, src_jacobs_jwa, src_jacobs_atria, src_jacobs_berman | 1871-1919 | biographer's lexicon entry, reference biography, scholarly encyclopedia, institute portrait, review] She carried on medical study through press attacks, family disapproval and serious illness, kept advising on contraception while much of the profession attacked it, and led the suffrage association from 1903 until women gained the vote in 1919, a claim she had first pressed in 1883. The effort was not unbroken: the review notes she stood largely outside the organised women's movement for much of the 1890s."
+    },
+    "impact_motivation": {
+      "score": 80,
+      "confidence": 0.64,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_jacobs_dvn, src_jacobs_jwa, src_jacobs_york, src_jacobs_atria, src_jacobs_jansen, src_jacobs_berman | 1880-1919 | biographer's lexicon entry, scholarly encyclopedia, reference biography, institute portrait, critical article, review] Alongside paid practice she held free consultations for poor women for years, campaigned over shop assistants' working conditions and against state regulation of prostitution, and then left practice to work for women's suffrage and, in the First World War, peace. Her biographer names a sense of justice as the thread through her work, while the review reports the same scholar's finding that the shop assistants' campaign was smaller than Jacobs later remembered. Her travel letters show that this concern did not extend equally to everyone."
+    },
+    "conflict_tolerance": {
+      "score": 74,
+      "confidence": 0.58,
+      "evidenceType": "strong_inference",
+      "impact": "dual_edged",
+      "rationale": "[src_jacobs_jwa, src_jacobs_york, src_jacobs_dvn, src_jacobs_aerts | 1882-1907 | scholarly encyclopedia, reference biography, biographer's lexicon entry, journal article] She introduced a contraceptive pessary despite strong opposition from male colleagues, lived for some years in a free union in protest against marriage law, and headed an association in which a long rivalry over the presidency preceded a split in 1907. The journal article treats that split as a domestic power struggle among several people in which personal and political quarrels were mixed."
+    },
+    "leadership_drive": {
+      "score": 72,
+      "confidence": 0.56,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_jacobs_dvn, src_jacobs_berman, src_jacobs_jwa, src_jacobs_york | 1894-1915 | biographer's lexicon entry, review, scholarly encyclopedia, reference biography] She was elected president of the suffrage association in 1903 and kept the office until 1919, hosted the 1908 international suffrage congress in Amsterdam and was a main organiser of the 1915 women's congress at The Hague. The review relays her biographer's suspicion that she worked deliberately toward the presidency, but also that earlier she was absent from the founding meeting and soon gave up a branch presidency."
+    },
+    "social_assertiveness": {
+      "score": 68,
+      "confidence": 0.5,
+      "evidenceType": "strong_inference",
+      "impact": "dual_edged",
+      "rationale": "[src_jacobs_jansen, src_jacobs_york, src_jacobs_atria | 1879-1912 | critical article, reference biography, institute portrait] A scholar reading her travel letters describes a confident, forceful and sometimes bossy manner that had also marked her feminist work. Reference accounts report that she refused colleagues' advice to charge less than male doctors and answered back sharply when a patient's husband disputed her bill; those anecdotes appear to go back to her own recollections."
+    },
+    "independent_thinking": {
+      "score": 70,
+      "confidence": 0.5,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_jacobs_dvn, src_jacobs_atria, src_jacobs_jwa, src_jacobs_jansen | 1882-1912 | biographer's lexicon entry, institute portrait, scholarly encyclopedia, critical article] She adopted a contraceptive method against prevailing medical and moral opinion, chose a free union and, once married, kept her own name and separate rooms. The claim is limited: the critical reading of her travel letters shows that on colonial rule and race she largely shared the assumptions of her time."
+    },
+    "planning_orientation": {
+      "score": 68,
+      "confidence": 0.5,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_jacobs_dvn, src_jacobs_berman | 1899-1919 | biographer's lexicon entry, review] Her biographer writes that for practical and strategic reasons she put her public effort into winning the vote, as the best basis for later gains, and therefore said little in public about birth control or free love; the review relays the same scholar's view that her rise to the presidency looks systematically prepared. Both rest on one author's research."
+    },
+    "opportunity_sensing": {
+      "score": 55,
+      "confidence": 0.4,
+      "evidenceType": "inference",
+      "impact": "advantage",
+      "rationale": "[src_jacobs_dvn | 1870-1879 | biographer's lexicon entry] When news came that a young woman had passed the examination for apothecary's assistant, she saw an opening and prepared for it by self-study; in 1879 she used favourable press attention around a medical congress in Amsterdam to set up there as a doctor at once. Two episodes reported by a single author, so the reading is held in the unremarkable middle band."
+    }
+  },
+  "localization": {
+    "displayNames": {
+      "ko-KR": "알레타 야콥스"
+    }
+  },
+  "provenance": {
+    "createdAt": "2026-11-30T00:00:00Z",
+    "updatedAt": "2026-12-01T00:00:00Z",
+    "processedBy": "agent",
+    "notes": "portrait_preflight: Stage B grade PLAUSIBLE; initial lead did NOT survive. The Stage B lead (Groninger Archieven photograph by Max Büttinghausen) has a holder record behind a bot wall and unread reuse terms, so it was not used. REPLACEMENT: signed studio photograph by Julius Oppenheim, Amsterdam Museum inv. 1443. Item record read: photograph, Julius Oppenheim (photographer), The Hague, signed, Public Domain Mark 1.0 link, download offered. The museum's collection-site terms read: images are free to use under the Creative Commons statement named with each object, which does not apply to works of living makers or those dead less than 70 years. Wikidata Q60242686 gives the photographer Julius Oppenheim as 1884-1951 (cited to RKDartists 465045; the RKD page itself could not be read), so the Dutch term ran out at the end of 2021. Autograph of the sitter and the photographer's signature are visible. Image cropped from the Wikimedia Commons copy (1776 x 2667) of the same museum reproduction, which the museum site serves at 665 x 999; downscaled only. EVIDENCE CAVEATS: several anecdotes go back to her own memoir, parts of which her biographer disputes; the critical review relays that biographer and is not an independent family. Source conflicts not carded: who wrote to Thorbecke (she, per the biographer; her father, per a reference biography); formal admission 1871 or 1872; whether she took part in founding the suffrage association in 1894 (the institute portrait says she co-founded it; the biographer's entry says illness kept her from the founding meeting, which the review confirms). Her colonial and racial outlook in the 1911-1912 travel letters is noted by two sources and left to the lead. SELF-CALIBRATION (agent): all nine initial rows lowered, none raised, none removed; a second pass before approval made rubric corrections to three of them (confidence and score bands) (see handback). KOREAN NAME 알레타 야콥스 follows usage in Korean Wikipedia articles; no Korean article or Wikidata label of her own. REGION western_europe; ERA 20th_century. | lead 2026-12-01: RUBRIC_CORRECTION proactive agency lowered; the sources disagree on whether Jacobs or the father wrote the 1871 request that is central to the row."
+  },
+  "portrait": {
+    "status": "found",
+    "url": "/portraits/aletta-jacobs-oppenheim-1920.jpg",
+    "width": 671,
+    "height": 1000,
+    "source": "Signed studio photograph of Aletta Jacobs by Julius Oppenheim, The Hague, dated 1900-1920 by the holder (Amsterdam Museum, inventory number 1443; gift of 2015), bearing the sitter's autograph. Cropped to the photographic print (944 x 1406 pixels of the 1776 x 2667 Wikimedia Commons copy of the museum reproduction, excluding frame and mount) and downscaled to 671 x 1000; not upscaled.",
+    "license": "Public Domain Mark 1.0 on the Amsterdam Museum item record",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "attribution": "Julius Oppenheim, portrait of Aletta Jacobs; Amsterdam Museum, inv. 1443 (public domain); via Wikimedia Commons.",
+    "attributionUrl": "http://hdl.handle.net/11259/collection.102879",
+    "creator": "Julius Oppenheim",
+    "date": "1900-1920 (holder's dating)",
+    "kind": "likeness",
+    "sourcePageUrl": "http://hdl.handle.net/11259/collection.102879"
+  }
+}

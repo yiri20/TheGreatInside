@@ -1,0 +1,190 @@
+{
+  "schemaVersion": "candidate_v1",
+  "processingVersion": "scoring_rubric_v1",
+  "slug": "edmonia-lewis",
+  "status": "evidence_approved",
+  "identity": {
+    "canonicalName": "Edmonia Lewis",
+    "aliases": [
+      "Mary Edmonia Lewis"
+    ],
+    "wikidataId": "Q512065",
+    "birthYear": 1844,
+    "deathYear": 1907,
+    "isLiving": false,
+    "era": "19th_century",
+    "nationalityCodes": [
+      "US"
+    ],
+    "regionCode": "north_america"
+  },
+  "classification": {
+    "occupationIds": [
+      "artist"
+    ],
+    "fieldIds": [
+      "art"
+    ],
+    "impactDomains": [
+      "artistic",
+      "cultural"
+    ],
+    "tagIds": [
+      "craft_focused",
+      "independent",
+      "overcame_adversity"
+    ],
+    "archetypeIds": [
+      "creative_creator",
+      "independent_creator"
+    ],
+    "newTagProposals": []
+  },
+  "sources": [
+    {
+      "id": "src_lewis_wikidata",
+      "kind": "wikidata",
+      "title": "Edmonia Lewis (Q512065), checked via the Wikidata API (2026-11-30): human, described as an African American sculptor (1844-1907), Korean label 에드모니아 루이스, preferred birth date 4 July 1844, died 17 September 1907. Orientation only; not used as support for any row.",
+      "url": "https://www.wikidata.org/wiki/Q512065"
+    },
+    {
+      "id": "src_lewis_saam",
+      "kind": "institution",
+      "title": "Smithsonian American Art Museum, artist biography of Edmonia Lewis (read): the first sculptor of African American and Native American (Mississauga) descent to achieve international recognition; trained in Boston, moved to Rome in 1865, worked in marble and did her own stonework so that the work would be accepted as original; portraits, biblical scenes and figural works on Native American heritage and the oppression of Black people.",
+      "url": "https://americanart.si.edu/artist/edmonia-lewis-2914"
+    },
+    {
+      "id": "src_lewis_panorama",
+      "kind": "institution",
+      "title": "Julia A. Sienkewicz, 'Encountering Edmonia Lewis in the Correspondence of Florence Freeman', Panorama: Journal of the Association of Historians of American Art 11, no. 1 (Spring 2025), open-access scholarly article (read): transcribes private letters of a fellow sculptor in Rome from 1865-1866 describing Lewis's arrival, studio, work habits and social life, and notes that Lydia Maria Child and others in Boston thought she should have refined her art longer before producing marbles for sale.",
+      "url": "https://journalpanorama.org/wp-content/uploads/2025/06/Sienkewicz-Encountering-Edominia-Lewis.pdf"
+    },
+    {
+      "id": "src_lewis_stanford",
+      "kind": "institution",
+      "title": "Edmonia Lewis: Indelible Impressions, exhibition booklet, Cantor Arts Center, Stanford University, 2025, with essays by Jennifer DeVere Brody, Tiya Miles, Gloria Bell, Caitlin Meehye Beach, Kirsten Pai Buick and Gwendolyn DuBois Shaw (read): her self-promotion and travel to sell work, the 1873 California exhibitions, debts linked to carving before securing buyers and to supply and shipping costs, and the critical reception of her sculpture.",
+      "url": "https://web.stanford.edu/dept/suma/news_room/documents/photos/X-No_longer_on_view/Edmonia%20Lewis/Booklet/Edmonia%20Lewis%20Indelible%20Impressions.pdf"
+    },
+    {
+      "id": "src_lewis_ewb",
+      "kind": "biography",
+      "title": "Encyclopedia of World Biography, 'Edmonia Lewis' (reproduced on Encyclopedia.com; read): the Oberlin accusation and dismissal, training in Boston, sale of copies of her bust of Robert Gould Shaw to pay for Rome, work made without commissions and Lydia Maria Child's rebuke, paid exhibition of Hagar in Chicago, and The Death of Cleopatra. Gives an earlier birth range than most recent sources.",
+      "url": "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/lewis-edmonia-0"
+    },
+    {
+      "id": "src_lewis_smithmag",
+      "kind": "press",
+      "title": "Alice George, 'Sculptor Edmonia Lewis Shattered Gender and Race Expectations in 19th-Century America', Smithsonian Magazine, 22 August 2019 (read), drawing on interviews with a Smithsonian American Art Museum curator: how Lewis shaped her life story for different audiences, carved most of her figures when money was short, and spent more than four years on The Death of Cleopatra.",
+      "url": "https://www.smithsonianmag.com/smithsonian-institution/sculptor-edmonia-lewis-shattered-gender-race-expectations-19th-century-america-180972934/"
+    },
+    {
+      "id": "src_lewis_artsy",
+      "kind": "press",
+      "title": "Karen Chernick, article on Edmonia Lewis's success, Artsy, 1 February 2018 (read), with comments from art historian Kirsten Pai Buick and a Metropolitan Museum of Art curator: the unannounced shipment of Forever Free to the Boston lawyer Samuel Sewall with an 800 dollar bill, its 1869 dedication to Leonard Grimes, and how Lewis found patronage among different audiences.",
+      "url": "https://www.artsy.net/article/artsy-editorial-success-edmonia-lewis-black-sculptor-19th-century-america"
+    },
+    {
+      "id": "src_lewis_britannica",
+      "kind": "biography",
+      "title": "Encyclopaedia Britannica, 'Edmonia Lewis' (read): birth in Greenbush, New York, about 1844; Oberlin; the John Brown medallion and Shaw bust; sales that allowed her to sail to Rome in 1865; refusal to have Italian carvers cut her marbles; Forever Free, the Hiawatha groups, Hagar and The Death of Cleopatra at the 1876 Centennial; death in London in 1907.",
+      "url": "https://www.britannica.com/biography/Edmonia-Lewis"
+    },
+    {
+      "id": "src_lewis_natgeo",
+      "kind": "press",
+      "title": "Katy Kelleher, 'Edmonia Lewis confronted American slavery in her sculptures. Then history forgot her.', National Geographic, 15 June 2026 (read), on the travelling retrospective Edmonia Lewis: Said in Stone: studio visitors in Rome, Lewis letting the public see her carve while delegating some heavy work, and the reception and fate of The Death of Cleopatra.",
+      "url": "https://www.nationalgeographic.com/history/article/edmonia-lewis-exhibition-revives-american-artist"
+    }
+  ],
+  "rows": {
+    "proactive_agency": {
+      "score": 80,
+      "confidence": 0.68,
+      "evidenceType": "documented",
+      "impact": "advantage",
+      "rationale": "[src_lewis_britannica, src_lewis_ewb, src_lewis_stanford, src_lewis_smithmag | 1864-1876 | reference biography, reference biography, exhibition essays, magazine article] Several separate episodes show her making her own openings: she sold copies of her Shaw bust to help pay her way to Rome, returned to the United States to exhibit and sell work, charged admission to show Hagar in Chicago, took five marbles to California in 1873, and carried The Death of Cleopatra to Philadelphia for the Centennial selection."
+    },
+    "persistence": {
+      "score": 76,
+      "confidence": 0.62,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_lewis_panorama, src_lewis_smithmag, src_lewis_stanford | 1865-1876 | scholarly article quoting private letters, magazine article, exhibition essays] A fellow sculptor wrote in 1866 that Lewis had great perseverance and application. She worked on The Death of Cleopatra for more than four years, at times short of money and returning to the United States to sell smaller pieces, and an art historian reads her California works as showing persistence in the face of critics."
+    },
+    "risk_tolerance": {
+      "score": 74,
+      "confidence": 0.62,
+      "evidenceType": "documented",
+      "impact": "dual_edged",
+      "rationale": "[src_lewis_stanford, src_lewis_artsy, src_lewis_ewb | 1867-1873 | exhibition essays, art magazine, reference biography] She repeatedly committed marble and money before a sale was assured: Forever Free reached a Boston lawyer unannounced with a bill, Hagar was made without a commission, and the historian Tiya Miles links a heavy debt to this habit and to overspending on supplies and shipping. Speculative work was also part of earning a living as a sculptor, which limits how far the pattern can be read."
+    },
+    "resourcefulness": {
+      "score": 72,
+      "confidence": 0.56,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_lewis_britannica, src_lewis_ewb, src_lewis_smithmag, src_lewis_stanford | 1864-1876 | reference biographies, magazine article, exhibition essays] With limited means she funded her move with plaster copies, did much of her own carving when she could not pay for help, raised money from smaller works to finish a large one, and used paid exhibitions and raffles to sell. The Shaw bust story recurs across sources and counts as one episode, and the reason she carved herself is also given as proof of authorship."
+    },
+    "autonomy_need": {
+      "score": 64,
+      "confidence": 0.48,
+      "evidenceType": "inference",
+      "impact": "dual_edged",
+      "rationale": "[src_lewis_saam, src_lewis_britannica, src_lewis_natgeo, src_lewis_ewb, src_lewis_panorama | 1865-1870s | museum biography, reference biographies, magazine article, scholarly article] She kept unusually close control of her carving, although one account says she delegated some heavy work, and she went on producing marbles despite criticism from her Boston supporter Lydia Maria Child. Sources tie the carving to the need to prove authorship and to cost, so a wish for independence is only one reading."
+    },
+    "opportunity_sensing": {
+      "score": 64,
+      "confidence": 0.5,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_lewis_stanford, src_lewis_artsy, src_lewis_ewb | 1864-1873 | exhibition essays, art magazine, reference biography] She sought buyers where interest existed: abolitionist circles in Boston, subjects drawn from a popular poem about Native American characters, and California, which an exhibition curator suggests she may have been the first American sculptor based in Italy to approach. Other artists used similar subjects, and an art historian stresses that this was usual practice."
+    },
+    "achievement_drive": {
+      "score": 68,
+      "confidence": 0.48,
+      "evidenceType": "inference",
+      "impact": "advantage",
+      "rationale": "[src_lewis_stanford, src_lewis_smithmag | 1870s | exhibition essays, magazine article] Essayists describe strong ambition, and she gave more than four years to her largest work and sought a place for it at the 1876 Centennial. The description of her ambition is mainly a later interpretation by two writers in one booklet, so this is held moderate."
+    },
+    "persuasiveness": {
+      "score": 62,
+      "confidence": 0.44,
+      "evidenceType": "inference",
+      "impact": "dual_edged",
+      "rationale": "[src_lewis_smithmag, src_lewis_ewb, src_lewis_stanford | 1864-1878 | magazine article, reference biography, exhibition essays] Writers report that she shaped and varied her life story to win support from the press, patrons and the art world, and promoted her work through pamphlets, interviews and advertisements. The effect on audiences is inferred from continued patronage, and the same self-fashioning leaves parts of her biography uncertain."
+    },
+    "creative_originality": {
+      "score": 62,
+      "confidence": 0.46,
+      "evidenceType": "inference",
+      "impact": "advantage",
+      "rationale": "[src_lewis_stanford, src_lewis_smithmag, src_lewis_ewb | 1866-1876 | exhibition essays, magazine article, reference biography] She treated emancipation subjects in marble early and showed Cleopatra already dead where other sculptors showed her before or during death, a choice that drew both admiration and objection. She worked within a conventional neoclassical style, and subjects such as the Hiawatha story were widely used by others."
+    }
+  },
+  "localization": {
+    "displayNames": {
+      "ko-KR": "에드모니아 루이스"
+    }
+  },
+  "portrait": {
+    "status": "found",
+    "url": "/portraits/edmonia-lewis-rocher-1870.jpg",
+    "width": 831,
+    "height": 1000,
+    "source": "Albumen silver print (carte de visite) of Edmonia Lewis by Henry Rocher, about 1870, National Portrait Gallery, Smithsonian Institution, object number NPG.94.95; the holder's Open Access image (2491 x 4000 pixels) cropped to the upper figure and downscaled to 831 x 1000 with no upscaling.",
+    "license": "CC0 (Smithsonian Open Access designation on the National Portrait Gallery record NPG.94.95)",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "attribution": "Henry Rocher, Edmonia Lewis, about 1870. National Portrait Gallery, Smithsonian Institution (NPG.94.95), CC0; cropped and downscaled.",
+    "attributionUrl": "https://npg.si.edu/object/npg_NPG.94.95",
+    "creator": "Henry Rocher",
+    "date": "c. 1870",
+    "kind": "likeness",
+    "sourcePageUrl": "https://npg.si.edu/object/npg_NPG.94.95"
+  },
+  "provenance": {
+    "createdAt": "2026-11-30T00:00:00Z",
+    "updatedAt": "2026-11-30T00:00:00Z",
+    "processedBy": "agent",
+    "notes": "Portrait preflight grade: strong. Lead (New York Public Library item for a Henry Rocher studio portrait) did not survive re-verification: the item page returned a bot-protection script to automated reading and was not bypassed. Shipped the preflight fallback instead, verified at the holder through the official Smithsonian Open Access metadata for National Portrait Gallery NPG.94.95 (sitter Edmonia Lewis, artist Henry Rocher, c. 1870, rights CC0, media access CC0); the gallery web page itself returned a request-verification page. Open Access terms read at si.edu/openaccess/faq. Photograph from life: likeness. QID Q512065 verified live 2026-11-30. Region north_america. Attribution: attributable. Key caveats: birth year and place vary between sources (1844 used); Lewis shaped her own life story and left few letters; her carving without assistants is reported with differing motives, and one account says she delegated some heavy work. The 1862 Oberlin accusation and the assault on her were done to or alleged against her, were not proven, and are not scored. Canonical significance source: Smithsonian American Art Museum biography. Smarthistory and Art UK returned 403 and are not cited; Buick's Child of the Fire not opened. SELF-CALIBRATION: nine rows initially scored, none removed, all nine lowered, none raised."
+  }
+}

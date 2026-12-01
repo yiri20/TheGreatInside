@@ -1,0 +1,185 @@
+{
+  "schemaVersion": "candidate_v1",
+  "processingVersion": "scoring_rubric_v1",
+  "slug": "maria-konopnicka",
+  "status": "evidence_approved",
+  "identity": {
+    "canonicalName": "Maria Konopnicka",
+    "aliases": [
+      "Marya Konopnicka",
+      "Maria Wasiłowska",
+      "Jan Sawa"
+    ],
+    "wikidataId": "Q257852",
+    "birthYear": 1842,
+    "deathYear": 1910,
+    "isLiving": false,
+    "era": "19th_century",
+    "nationalityCodes": [
+      "PL"
+    ],
+    "regionCode": "central_europe"
+  },
+  "classification": {
+    "occupationIds": [
+      "poet",
+      "writer",
+      "editor"
+    ],
+    "fieldIds": [
+      "literature",
+      "journalism",
+      "social_reform"
+    ],
+    "impactDomains": [
+      "literary",
+      "cultural",
+      "social"
+    ],
+    "tagIds": [
+      "advocate",
+      "self_taught",
+      "prolific"
+    ],
+    "archetypeIds": [
+      "creative_creator",
+      "social_influencer"
+    ],
+    "newTagProposals": []
+  },
+  "sources": [
+    {
+      "id": "src_konopnicka_wikidata",
+      "kind": "wikidata",
+      "title": "Maria Konopnicka (Q257852), checked live through the Wikidata API (2026-11-30): human, English description 'Polish writer and activist (1842-1910)', born 23 May 1842, died 8 October 1910, Korean label 마리아 코노프니츠카. Orientation only; not used as support for any row.",
+      "url": "https://www.wikidata.org/wiki/Q257852"
+    },
+    {
+      "id": "src_konopnicka_britannica",
+      "kind": "biography",
+      "title": "Encyclopaedia Britannica, 'Maria Konopnicka' (read). Canonical significance: an author of short stories and one of the representative Positivist poets of Polish literature; notes the cycle Italia (1901), the near-epic Pan Balcer w Brazylii (1910) on Polish emigrants in South America, the stories 'Niemczaki' and 'Nasza szkapa', writing for children, translations from Heine, Hauptmann, De Amicis, D'Annunzio and Rostand, sympathy with the poor and the peasants (often, it says, sentimentally expressed), and that she rebelled against her much older husband and moved to Warsaw.",
+      "url": "https://www.britannica.com/biography/Maria-Konopnicka"
+    },
+    {
+      "id": "src_konopnicka_wiwh",
+      "kind": "biography",
+      "title": "John Haag, 'Konopnicka, Maria (1842-1910)', Women in World History: A Biographical Encyclopedia (Gale, reproduced on Encyclopedia.com; read in full). Self-taught reading on the rural estate; separation and move to Warsaw, living as a private tutor; underground and official aid to prisoners and work for working-class education; censorship and attacks from conservatives and clergy; editorship of the women's magazine Świt; protest over Września in 1901-1902; the 1897 story 'Mendel Gdański'; Pan Balcer w Brazylii (1892-1906, complete edition 1910), judged today of more historical than literary interest.",
+      "url": "https://www.encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/konopnicka-maria-1842-1910"
+    },
+    {
+      "id": "src_konopnicka_ossolineum",
+      "kind": "institution",
+      "title": "Natalia Szumna (Ossoliński National Institute), 'Konopnicka - Much More Than The Oath', online exhibition on Google Arts & Culture (read in full): marriage in which her husband did not support her writing, move to Warsaw to live by writing, tutoring, three series of poems (1881, 1883, 1887), editing Dawn (Świt), criticism for anticlericalism, stories on poverty, social exclusion and antisemitism, illustrated children's books praised for humour, the 1903 gift of a house at Żarnowiec, and the patriotic poem Rota.",
+      "url": "https://artsandculture.google.com/story/FAWxoLwC1NJAMQ"
+    },
+    {
+      "id": "src_konopnicka_sikorska",
+      "kind": "biography",
+      "title": "Aleksandra Sikorska-Krystek, Nauka i empatia: Społeczne konteksty twórczości Marii Konopnickiej (Poznań: Poznańskie Studia Polonistyczne, Adam Mickiewicz University, 2024; open-access monograph in Polish, introduction, the passages on the Warsaw reportage, censorship, relief work, the women's movement and the English summary read). Uses press, letters and manuscripts: visits to Warsaw charities and prisons published in Świt in 1885-1886, lectures stopped by censorship, relief work in 1905-1906, a stated non-party position, and joint work with Maria Dulębianka. Also cautions that earlier biographies repeat unverified stories.",
+      "url": "https://psp.amu.edu.pl/asset/public/1750/Nauka%20i%20empatia.pdf"
+    },
+    {
+      "id": "src_konopnicka_fita",
+      "kind": "institution",
+      "title": "Stanisław Fita (ed.), 'Nieznane listy Marii Konopnickiej i Marii Dulębianki do Stefanii Wekslerowej, 1908-1910', Pamiętnik Literacki 91, no. 2 (2000), scholarly edition in Polish, digitised by RCIN (editor's introduction read): says that in autumn 1901, while in Italy, Konopnicka initiated an international protest against the persecution of Polish children in Września, answered in Lviv by a Women's Committee that organised support actions and aid for the parents.",
+      "url": "https://rcin.org.pl/ibl//Content/70346/PDF/WA248_86059_P-I-30_fita-nieznane_o.pdf"
+    },
+    {
+      "id": "src_konopnicka_dzieje",
+      "kind": "press",
+      "title": "dzieje.pl (Polish Press Agency history portal), 'Maria Konopnicka (1842-1910)', published 2011, updated 2021 (read in full, in Polish): leaving an unhappy marriage with six children and living by tutoring, co-organising the international protest over Września, work for women's rights and aid to prisoners, the Catholic review that called her first book godless and blasphemous, travels from 1890, partnership with Maria Dulębianka, and leaving the 1907 women's congress she chaired.",
+      "url": "https://dzieje.pl/postacie/maria-konopnicka-1842-1910"
+    }
+  ],
+  "rows": {
+    "impact_motivation": {
+      "score": 76,
+      "confidence": 0.68,
+      "evidenceType": "documented",
+      "impact": "advantage",
+      "rationale": "[src_konopnicka_sikorska, src_konopnicka_wiwh, src_konopnicka_dzieje, src_konopnicka_fita | 1880-1908 | scholarly monograph, reference biography, press agency biography, scholarly edition] Repeated, separately dated actions aimed at others: help to political and criminal prisoners and support for a society for young offenders in the early 1880s; reportage in a women's magazine meant to draw women into social work; work for the education of working-class adults; the 1901 protest over the treatment of Polish schoolchildren in Września; and in 1906 passing a relief fund raised by Polish women in America to relief committees and a newspaper for the hungry of Warsaw. Reference summaries are admiring and may share an older biographical tradition, so confidence stays moderate."
+    },
+    "proactive_agency": {
+      "score": 74,
+      "confidence": 0.66,
+      "evidenceType": "documented",
+      "impact": "advantage",
+      "rationale": "[src_konopnicka_fita, src_konopnicka_dzieje, src_konopnicka_ossolineum, src_konopnicka_wiwh | 1877-1903 | scholarly edition, press agency biography, institutional exhibition, reference biography] In the late 1870s she left an unhappy marriage and moved to Warsaw with her children to earn a living by writing and tutoring, and in autumn 1901, while in Italy, she began an international protest over the Września schoolchildren. A women's committee in Lviv and others carried the campaign with her (one source says she co-organised it), so the initiative is credited to her but not the whole movement."
+    },
+    "curiosity": {
+      "score": 66,
+      "confidence": 0.52,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_konopnicka_wiwh, src_konopnicka_sikorska | 1862-1886 | reference biography, scholarly monograph] The reference biography describes her as self-taught, reading Montaigne, John Stuart Mill and Polish Positivist writers on her husband's estate; the monograph quotes her own 1879 letter on turning to social-science books (noting that the story of finding them in an attic is treated by researchers as partly a biographical legend) and shows her in the mid-1880s going to see a children's hospital, a sewing school, an institute for deaf and blind pupils, a shelter and women's prisons before writing about them. Early reading rests largely on her own account."
+    },
+    "independent_thinking": {
+      "score": 68,
+      "confidence": 0.54,
+      "evidenceType": "strong_inference",
+      "impact": "dual_edged",
+      "rationale": "[src_konopnicka_wiwh, src_konopnicka_sikorska, src_konopnicka_ossolineum | 1880-1906 | reference biography, scholarly monograph, institutional exhibition] The reference biography says she blamed Poland's poverty not only on the occupying powers but also on the indifference of the gentry and the stance of the Catholic Church, and criticism for anticlericalism followed; in 1903 she wrote that her position was and would remain outside any party, which the monograph reads together with her distance from party quarrels in 1905-1906. The second point rests on her own letters as presented by one scholar."
+    },
+    "persistence": {
+      "score": 66,
+      "confidence": 0.52,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_konopnicka_wiwh, src_konopnicka_sikorska | 1882-1910 | reference biography, scholarly monograph] She worked on the long poem about Polish peasant emigrants from 1892 until its complete edition in 1910, still writing it in poor health in 1908-1909 when, according to her companion's notes printed in the monograph, there was fear she would not finish; after a censor stopped one planned charity lecture in the early 1880s and a second talk was prevented in 1883, she read in public again in 1884. The long span was shared with much other writing, so continuity of effort is inferred rather than measured."
+    },
+    "creative_originality": {
+      "score": 64,
+      "confidence": 0.46,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_konopnicka_sikorska, src_konopnicka_ossolineum | 1885-1905 | scholarly monograph, institutional exhibition] The monograph argues that her mid-1880s reportage on Warsaw's charities and prisons was early in its subjects for Polish social reporting, while also showing its debts to journalists of the day; the exhibition says her illustrated poems for children brought humour that was then unusual and avoided heavy moralising. Both are later assessments, and her long epic openly followed an older national model."
+    },
+    "conflict_tolerance": {
+      "score": 62,
+      "confidence": 0.48,
+      "evidenceType": "strong_inference",
+      "impact": "dual_edged",
+      "rationale": "[src_konopnicka_dzieje, src_konopnicka_wiwh, src_konopnicka_ossolineum, src_konopnicka_sikorska | 1881-1907 | press agency biography, reference biography, institutional exhibition, scholarly monograph] A Catholic review called her early dramatic book godless and blasphemous, and later works also drew charges of anticlericalism; the reference biography says she kept publishing despite censors and conservative critics. The picture is mixed: she is also reported to have walked out of the 1907 women's congress she chaired, with accounts differing on the cause, and in 1903 she described herself as far removed from any agitation."
+    },
+    "autonomy_need": {
+      "score": 62,
+      "confidence": 0.45,
+      "evidenceType": "inference",
+      "impact": "dual_edged",
+      "rationale": "[src_konopnicka_ossolineum, src_konopnicka_dzieje, src_konopnicka_sikorska | 1877-1903 | institutional exhibition, press agency biography, scholarly monograph] Leaving a marriage in which her writing was not supported to live independently in Warsaw, and later declining to tie herself to any political party, are consistent with a wish to keep control of her own work. The separation is one episode retold by several accounts and had causes beyond work, so this is read as an inference."
+    },
+    "collaboration": {
+      "score": 58,
+      "confidence": 0.46,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_konopnicka_sikorska, src_konopnicka_fita | 1884-1908 | scholarly monograph, scholarly edition] As literary editor she sought a chosen circle of contributors for the women's weekly; in the 1880s she visited prisons together with Wanda Umińska; the Września protest worked through women's committees; and from the 1890s she took part in women's-movement initiatives alongside Maria Dulębianka. Most of the detail comes from one monograph and says little about how work was divided."
+    }
+  },
+  "localization": {
+    "displayNames": {
+      "ko-KR": "마리아 코노프니츠카"
+    }
+  },
+  "portrait": {
+    "status": "found",
+    "url": "/portraits/maria-konopnicka-bude-1897.jpg",
+    "width": 721,
+    "height": 1000,
+    "source": "Albumen cabinet photograph of Maria Konopnicka by Leopold Bude (Graz), National Library of Poland, shelfmark F.122415/G, shown in the Polona digital library (title assigned by the cataloguer, about 1897; a dedication signed by the sitter is on the back). The file is the library scan as uploaded to Wikimedia Commons, cropped to the head-and-shoulders photograph (card mount removed) and downscaled to 721 x 1000 with no upscaling.",
+    "license": "Public domain (National Library of Poland item statement 'Domena Publiczna', commercial reuse allowed without permission; photographer died 1907)",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "attribution": "Leopold Bude, portrait of Maria Konopnicka, about 1897. National Library of Poland (Polona), F.122415/G. Public domain; cropped and downscaled.",
+    "attributionUrl": "https://polona.pl/preview/d64b959a-f340-4d9b-ab12-82369f67fe66",
+    "creator": "Leopold Bude (1840-1907)",
+    "date": "about 1897",
+    "kind": "likeness",
+    "sourcePageUrl": "https://polona.pl/preview/d64b959a-f340-4d9b-ab12-82369f67fe66"
+  },
+  "provenance": {
+    "createdAt": "2026-11-30T00:00:00Z",
+    "updatedAt": "2026-11-30T00:00:00Z",
+    "processedBy": "agent",
+    "notes": "portrait_preflight: STRONG (Stage B) / lead SURVIVED. Holder record opened in a browser (2026-11-30): author Bude, Leopold (1840-1907), date [ca 1897], albumen print, subject Konopnicka, Maria (1842-1910), reverse carries an autograph dedication, shelfmark F.122415/G, rights 'Domena Publiczna' with commercial use allowed without permission and a request to respect the creator's moral rights; Polona service rules read, no reuse restriction on public-domain objects. The reverse was viewed: the handwritten dedication is signed 'Marya Konopnicka'; its date was not legible enough to rely on. Age basis: Poland and Austria life plus 70 expired; United States: the 2019 upload and library release rest on age, first publication of this print is not documented. Evidence caveats: the main behavioural monograph is one author (a 2024 university-press study that tends to present her as measured and discreet); her own letters appear only as quoted by scholars; private relationships and family matters are not scored. Nine rows by design."
+  }
+}

@@ -1,0 +1,186 @@
+{
+  "schemaVersion": "candidate_v1",
+  "processingVersion": "scoring_rubric_v1",
+  "slug": "florence-bascom",
+  "status": "evidence_approved",
+  "identity": {
+    "canonicalName": "Florence Bascom",
+    "aliases": [
+      "F. Bascom"
+    ],
+    "wikidataId": "Q453196",
+    "birthYear": 1862,
+    "deathYear": 1945,
+    "isLiving": false,
+    "era": "20th_century",
+    "nationalityCodes": [
+      "US"
+    ],
+    "regionCode": "north_america"
+  },
+  "classification": {
+    "occupationIds": [
+      "scientist",
+      "teacher"
+    ],
+    "fieldIds": [
+      "natural_science",
+      "education"
+    ],
+    "impactDomains": [
+      "scientific",
+      "educational"
+    ],
+    "tagIds": [
+      "field_researcher",
+      "founder",
+      "mentor",
+      "overcame_adversity"
+    ],
+    "archetypeIds": [
+      "scientific_explorer",
+      "scholarly_specialist"
+    ],
+    "newTagProposals": []
+  },
+  "sources": [
+    {
+      "id": "src_bascom_wikidata",
+      "kind": "wikidata",
+      "title": "Florence Bascom (Q453196), verified live via the Wikidata API (2026-11-30): English label 'Florence Bascom', description 'American geologist (1862–1945)', human, born 14 July 1862 in Williamstown, died 18 June 1945, citizen of the United States. Orientation only; not used as support for any row.",
+      "url": "https://www.wikidata.org/wiki/Q453196"
+    },
+    {
+      "id": "src_bascom_schneiderman",
+      "kind": "institution",
+      "title": "Jill S. Schneiderman, 'A Life of Firsts: Florence Bascom', GSA Today, July 1997, pp. 8-9 (Geological Society of America, read in full). CANONICAL SIGNIFICANCE SOURCE: expert on the crystalline rocks of the Appalachian Piedmont with more than 40 research papers, first woman hired by the U.S. Geological Survey (1896), founder of the Bryn Mawr College geology department that trained many of the leading women geologists of the early twentieth century; her dissertation showed that rocks thought to be sediments were metamorphosed lava flows; she began in storage space and built a mineral, rock and fossil collection over two years; quotes Ida Ogilvie's 1945 remark on her difficulties and a 1931 letter about her pride in her students. A professional-society profile, admiring.",
+      "url": "https://rock.geosociety.org/net/gsatoday/archive/8/7/pdf/i1052-5173-8-7-8.pdf"
+    },
+    {
+      "id": "src_bascom_knopf",
+      "kind": "biography",
+      "title": "Eleanora Bliss Knopf, 'Memorial of Florence Bascom', American Mineralogist vol. 31 (1946), pp. 168-172, with bibliography (Mineralogical Society of America copy, read in full). By a former student and Survey colleague: doctoral work under George H. Williams, the Bryn Mawr department from 1895, appointment to the U.S. Geological Survey in 1896 and the mapping of the crystalline schists, the 1907 leave at Heidelberg, her forceful and at times caustic manner, and a first-hand recollection of her field hours. A memorial tribute, so favourable, but with eyewitness detail.",
+      "url": "http://www.minsocam.org/ammin/AM31/AM31_168.pdf"
+    },
+    {
+      "id": "src_bascom_schafer",
+      "kind": "biography",
+      "title": "Elizabeth D. Schafer, 'Bascom, Florence (1862-1945)', Women in World History: A Biographical Encyclopedia (Gale, reproduced on Encyclopedia.com; read in full, with its source list including Isabel F. Smith's 1981 memoir and Lois Arnold's work). Detailed reference biography: admission to Johns Hopkins, the building of the Bryn Mawr department, disputes with President M. Carey Thomas, Survey fieldwork, mentoring and later life. Some dates differ from other accounts.",
+      "url": "https://www.encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/bascom-florence-1862-1945"
+    },
+    {
+      "id": "src_bascom_jhu",
+      "kind": "press",
+      "title": "Brennen Jensen, 'Trailblazing geologist Florence Bascom's stony path to becoming the first woman to receive her PhD from Johns Hopkins', Johns Hopkins Magazine, Summer 2024 (read in full): quotes her letter asking to be admitted, describes her provisional standing, her 1893 doctorate and later career, quotes geologist Bruce Marsh on the lasting value of her descriptions, and reports a Hopkins archivist's doubt that she was made to sit behind a screen. University magazine.",
+      "url": "https://hub.jhu.edu/magazine/2024/summer/florence-bascom-biography/"
+    },
+    {
+      "id": "src_bascom_usgs",
+      "kind": "institution",
+      "title": "U.S. Geological Survey, 'Florence Bascom, Trailblazer of the U.S. Geological Survey' (Office of Communications, 1 March 2023; read in full): education, the Johns Hopkins doctorate, the Bryn Mawr department, Survey appointment in 1896, summers of fieldwork followed by analysis, maps and reports, and more than forty articles. Agency feature on its own employee, admiring.",
+      "url": "https://www.usgs.gov/news/featured-story/florence-bascom-trailblazer-us-geological-survey"
+    },
+    {
+      "id": "src_bascom_clary",
+      "kind": "institution",
+      "title": "Renee M. Clary and James H. Wandersee, 'The Wissahickon Controversy: Florence Bascom's Educational Triumph', Geological Society of America 2006 Annual Meeting abstract (read in full): describes her as territorial about her research area, reports that former students Eleanora Bliss and Anna Jonas Stose challenged her reading of the Wissahickon schist, and that she answered briefly and with relatively little heat. Short historians' abstract, with a stated interpretive thesis.",
+      "url": "https://gsa.confex.com/gsa/2006AM/webprogram/Paper114300.html"
+    },
+    {
+      "id": "src_bascom_nps",
+      "kind": "institution",
+      "title": "U.S. National Park Service, 'The Stone Lady, Florence Bascom' (read in full): Johns Hopkins admission, the Bryn Mawr programme and friction with President M. Carey Thomas over field classes (quoting a letter from Thomas), Survey work including the 1919 report on Mount Desert Island, mentoring, and her own words on what a woman geologist needs. Short public-history biography.",
+      "url": "https://www.nps.gov/people/the-stone-lady-florence-bascom.htm"
+    },
+    {
+      "id": "src_bascom_bulletin",
+      "kind": "archive",
+      "title": "Florence Bascom, 'The Ancient Volcanic Rocks of South Mountain, Pennsylvania', U.S. Geological Survey Bulletin 136, 1896 (transmittal letter, introduction and opening chapters read): states that a December 1892 preliminary description, resting on field work by George H. Williams in the north and by Bascom in the south, announced the rocks as ancient volcanics, and that the bulletin sets out to substantiate that identification in detail. Her own work, used for what it set out to do and for shared credit.",
+      "url": "https://pubs.usgs.gov/bul/0136/report.pdf"
+    }
+  ],
+  "rows": {
+    "analytical_rigor": {
+      "score": 76,
+      "confidence": 0.64,
+      "evidenceType": "documented",
+      "impact": "advantage",
+      "rationale": "[src_bascom_bulletin, src_bascom_knopf, src_bascom_schneiderman, src_bascom_jhu | 1892-1896 | own survey bulletin, former student's memorial, society profile, university magazine] Her 1896 bulletin set out to prove in detail, from field work and microscope study, an identification of South Mountain rocks as ancient volcanics, and to show how later changes had disguised them. A former student calls the dissertation behind it brilliant work on barely recognisable lava flows, and a geologist quoted in 2024 judges her descriptions careful and still useful. The first announcement of the volcanic identification in 1892 rested on work by George H. Williams as well as her own, so priority is shared."
+    },
+    "discipline": {
+      "score": 76,
+      "confidence": 0.62,
+      "evidenceType": "documented",
+      "impact": "advantage",
+      "rationale": "[src_bascom_knopf, src_bascom_usgs, src_bascom_jhu | 1896-1930s | former student's memorial, agency feature, university magazine] A former student who mapped under her recalls that a field day ran from seven in the morning to about six, followed by drafting and map work, and that Bascom firmly rejected a half-hour later start. The memorial calls her an untiring and conscientious worker who combined teaching with Survey field and laboratory work for many years, and the other accounts describe summers in the field and the rest of the year on samples, maps and reports. The most specific detail comes from one eyewitness."
+    },
+    "persistence": {
+      "score": 76,
+      "confidence": 0.62,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_bascom_jhu, src_bascom_schafer, src_bascom_schneiderman, src_bascom_usgs | 1890-1930s | university magazine, reference biography, society profile, agency feature] She carried doctoral work through at Johns Hopkins under a provisional standing with restrictions and no assured degree. At Bryn Mawr she built up geology although a new president showed little support and space was poor; a 1945 notice by a former student, quoted in the society profile, says she reached her purpose little by little. Survey mapping and reporting then continued over several decades."
+    },
+    "proactive_agency": {
+      "score": 74,
+      "confidence": 0.62,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_bascom_jhu, src_bascom_schafer, src_bascom_schneiderman | 1890-1903 | university magazine, reference biography, society profile] She wrote to the president of Johns Hopkins asking to be admitted to a university that did not ordinarily take women, explaining that petrographic study was too limited elsewhere. At Bryn Mawr she began with a single class, assembled a library, equipment and a mineral, rock and fossil collection, then proposed an undergraduate major and brought in a second geology teacher by 1903."
+    },
+    "mastery_orientation": {
+      "score": 74,
+      "confidence": 0.58,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_bascom_jhu, src_bascom_knopf, src_bascom_schafer | 1890-1907 | university magazine, former student's memorial, reference biography] Already holding a master's degree and a teaching post, she sought further training specifically in microscopic rock study, and as an established Bryn Mawr teacher took a leave around 1906-1907 to study advanced crystallography in Victor Goldschmidt's Heidelberg laboratory. Accounts differ by a year on the date of the leave."
+    },
+    "conflict_tolerance": {
+      "score": 68,
+      "confidence": 0.52,
+      "evidenceType": "strong_inference",
+      "impact": "dual_edged",
+      "rationale": "[src_bascom_schafer, src_bascom_nps, src_bascom_knopf, src_bascom_clary | 1895-1935 | reference biography, park service biography, former student's memorial, conference abstract] The reference biography reports that she resigned when President M. Carey Thomas demoted the geology course, returning after the trustees restored it, and that she pressed for raises and refused some protocol demands; the park service says her stress on field work often brought friction with Thomas, and a former student calls her talk forceful and at times caustic. In a published scientific disagreement with former students she is described as brief and fairly dispassionate. The resignation episode rests mainly on one account."
+    },
+    "impact_motivation": {
+      "score": 64,
+      "confidence": 0.46,
+      "evidenceType": "inference",
+      "impact": "advantage",
+      "rationale": "[src_bascom_schneiderman, src_bascom_schafer, src_bascom_nps | 1895-1937 | society profile, reference biography, park service biography] She supported talented students toward geological careers and was consulted about openings for women, and a 1931 letter quoted in the society profile says there was no merit in being the only one of a kind and takes pride in her students' work. The wish for wider effect is read from mentoring accounts and her own words."
+    },
+    "resourcefulness": {
+      "score": 64,
+      "confidence": 0.44,
+      "evidenceType": "inference",
+      "impact": "advantage",
+      "rationale": "[src_bascom_schneiderman, src_bascom_schafer | 1895-1897 | society profile, reference biography] Starting in storage space in a science building shared out to other departments, with limited supplies and support, she made use of what she was given and within about two years had a substantial teaching collection. Both accounts appear to draw on the same college memoir and describe one episode."
+    }
+  },
+  "localization": {
+    "displayNames": {
+      "ko-KR": "플로렌스 배스컴"
+    }
+  },
+  "provenance": {
+    "createdAt": "2026-11-30T00:00:00Z",
+    "updatedAt": "2026-11-30T00:00:00Z",
+    "processedBy": "agent",
+    "notes": "Portrait preflight grade (Stage B): STRONG; the lead (USGS CC0 Flickr item) SURVIVED and is now anchored to the authoritative holder record: ScienceBase item 51dda28de4b0f72b4471df7f (photo library id port0684, photo print, Portrait Collection, date taken 1893, public-domain rights statement), whose file has the same SHA-1 as the Commons copy of the CC0 Flickr file. CAVEATS: photographer unnamed; the 1893 date is the holder's and the sitter looks older than 31 to the researcher, so it is labelled unconfirmed; the age-based route is therefore not relied on (pre-1931 publication not documented). The USGS copyright page also notes that personnel likenesses may carry publicity rights for commercial use (general notice, flagged for lead; the sitter died in 1945). IDENTITY: QID Q453196 verified live 2026-11-30 (human, born 14 July 1862, died 18 June 1945, United States). REGION north_america; ERA 20th_century (career 1893-1930s). KOREAN NAME: transliteration, flagged for lead. SOURCES READ: Schneiderman GSA Today 1997 (canonical significance), Knopf 1946 memorial (former student, non-self behavioural source), Women in World History entry, Johns Hopkins Magazine 2024, USGS 2023 feature, Clary and Wandersee 2006 abstract, National Park Service biography, USGS Bulletin 136 (opening sections). TriCollege archive record returned 403 and was not bypassed; Arnold 1983/1999 and Ogilvie 1945 full texts not read. SHARED CREDIT: the 1892 identification of the South Mountain rocks as volcanic rested on field work by G. H. Williams and Bascom. CONFLICTS NOT CARDED: retirement years, Rockford teaching dates, Hopkins application year and department founding year differ between accounts; the lecture-room screen story is doubted by a Hopkins archivist and is not used. Sparse 8-row profile; social-assertiveness, autonomy and independent-thinking rows were deliberately not added because they would reuse the same episodes."
+  },
+  "portrait": {
+    "status": "found",
+    "url": "/portraits/florence-bascom-unknown-1893.jpg",
+    "width": 679,
+    "height": 1000,
+    "source": "Photographic portrait of Florence Bascom (oval print; photographer not named) from the U.S. Geological Survey Denver Library photographic collection, portrait collection item 684, as held in the Survey's ScienceBase catalogue and captioned with her name in USGS Circular 1443, page 2. The 4031 x 5935 holder file (identical to the Wikimedia Commons copy of the USGS Flickr item) was downscaled to 679 x 1000 without cropping or upscaling.",
+    "license": "Public domain: the holder's item record states that the USGS product is considered to be in the U.S. public domain, and the Survey's Flickr copy carries a CC0 dedication",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "attribution": "Photographer unknown; U.S. Geological Survey photographic collection (portrait 684). Credit: U.S. Geological Survey.",
+    "attributionUrl": "https://www.sciencebase.gov/catalog/item/51dda28de4b0f72b4471df7f",
+    "creator": "Unknown photographer",
+    "date": "1893 (date given by the holder; not independently confirmed)",
+    "kind": "likeness",
+    "sourcePageUrl": "https://www.sciencebase.gov/catalog/item/51dda28de4b0f72b4471df7f"
+  }
+}

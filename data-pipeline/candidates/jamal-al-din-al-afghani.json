@@ -1,0 +1,219 @@
+{
+  "schemaVersion": "candidate_v1",
+  "processingVersion": "scoring_rubric_v1",
+  "slug": "jamal-al-din-al-afghani",
+  "status": "evidence_approved",
+  "identity": {
+    "canonicalName": "Jamal al-Din al-Afghani",
+    "aliases": [
+      "Sayyid Jamal al-Din al-Afghani",
+      "Jamal al-Din Asadabadi",
+      "Jamāl al-Dīn al-Afghānī",
+      "Jamaluddin al-Afghani",
+      "جمال الدين الأفغاني",
+      "سید جمال‌الدین اسدآبادی"
+    ],
+    "wikidataId": "Q298434",
+    "birthYear": 1838,
+    "deathYear": 1897,
+    "isLiving": false,
+    "era": "19th_century",
+    "nationalityCodes": [
+      "IR"
+    ],
+    "regionCode": "west_asia"
+  },
+  "classification": {
+    "occupationIds": [
+      "political_activist",
+      "philosopher",
+      "teacher"
+    ],
+    "fieldIds": [
+      "politics",
+      "philosophy",
+      "religion",
+      "journalism"
+    ],
+    "impactDomains": [
+      "cultural",
+      "historical",
+      "educational",
+      "social"
+    ],
+    "tagIds": [
+      "advocate",
+      "communicator",
+      "mentor",
+      "nonconformist"
+    ],
+    "archetypeIds": [
+      "social_influencer",
+      "visionary_pioneer"
+    ],
+    "newTagProposals": []
+  },
+  "sources": [
+    {
+      "id": "src_afg_wikidata",
+      "kind": "wikidata",
+      "title": "Jamal al-Din al-Afghani (Q298434), checked live through the Wikidata API (2026-11-30): human; English label 'Jamal al-Din al-Afghani', description 'Political activist and Islamic ideologist (1838-1897)', birth 1838 or 1839, death 9 March 1897, Korean label 자말 압딘 알아프가니. Its citizenship statement (Afghanistan) is not followed. Orientation only; not used as support for any row.",
+      "url": "https://www.wikidata.org/wiki/Q298434"
+    },
+    {
+      "id": "src_afg_iranica",
+      "kind": "biography",
+      "title": "Nikki R. Keddie, 'Afghani, Jamal-al-Din', Encyclopaedia Iranica, vol. I, fasc. 5 (published 1983, updated online 2018; read in full). CANONICAL SIGNIFICANCE SOURCE: calls him an outstanding ideologist and political activist of the late nineteenth-century Muslim world; shows from documents that he was born and raised in Iran despite claiming Afghan origin; follows his advising, teaching, newspaper and agitation work in Afghanistan, Istanbul, Egypt, India, Paris, London, Russia and Iran; reports his encouragement of the man who killed Nasir al-Din Shah; and weighs how far later movements overstate his influence. Scholarly and critical.",
+      "url": "https://www.iranicaonline.org/articles/afgani-jamal-al-din/"
+    },
+    {
+      "id": "src_afg_kudsi",
+      "kind": "institution",
+      "title": "A. Albert Kudsi-Zadeh, 'Afghani and Freemasonry in Egypt', Journal of the American Oriental Society 92, no. 1 (1972), pp. 25-35 (relevant pages read from a university-hosted copy). Independent document-based study: his use of Masonic lodges for political mobilization, his election to head a lodge, the dispute and break, his speeches, the British consul's assessment, plotting talk against the Khedive Ismail and the circumstances of the 1879 expulsion.",
+      "url": "https://blogs.fu-berlin.de/islamrevival/files/2011/02/599645.pdf"
+    },
+    {
+      "id": "src_afg_blunt_history",
+      "kind": "biography",
+      "title": "Wilfrid Scawen Blunt, Secret History of the English Occupation of Egypt (Internet Archive scan of a later printing; passages on al-Afghani and Muhammad Abduh's 1903 account in the appendix read). Contemporary account by a sympathetic British acquaintance; the Istanbul and early Cairo episodes are second-hand, from al-Afghani's Egyptian circle.",
+      "url": "https://archive.org/details/secrethistoryofe00blunuoft"
+    },
+    {
+      "id": "src_afg_blunt_gordon",
+      "kind": "archive",
+      "title": "Wilfrid Scawen Blunt, Gordon at Khartoum, being a personal narrative of events (1911; Internet Archive scan; diary entries of 1883-1885 on al-Afghani read). First-hand diary of the Paris newspaper, the talks about the Sudan, al-Afghani's meetings with British officials in London and the quarrel that ended his stay in Blunt's house.",
+      "url": "https://archive.org/details/gordonatkhartoum00blunuoft"
+    },
+    {
+      "id": "src_afg_browne",
+      "kind": "biography",
+      "title": "Edward G. Browne, The Persian Revolution of 1905-1909 (Cambridge University Press, 1910; Internet Archive scan; the opening chapter on al-Afghani and the passage on the author's 1891 meeting with him read). Admiring contemporary scholar; its sketch of personal habits is abridged from an Arabic biography rather than observed by Browne.",
+      "url": "https://archive.org/details/persianrevolutio00browuoft"
+    },
+    {
+      "id": "src_afg_kemper",
+      "kind": "institution",
+      "title": "Michael Kemper, 'From Regional Islamic Reform to Global Anti-colonialism? Jamaladdin al-Afghani and Russia's Muslims', Journal of Central Asian History 3 (2024), pp. 296-326, open access (relevant sections read). Independent recent study: the 1887-88 stay in Russia, his press campaign there, shifting statements to different audiences and the way admirers later smoothed his image.",
+      "url": "https://pure.uva.nl/ws/files/211129176/jcah-article-p296_7.pdf"
+    }
+  ],
+  "rows": {
+    "persuasiveness": {
+      "score": 78,
+      "confidence": 0.64,
+      "evidenceType": "documented",
+      "impact": "advantage",
+      "rationale": "[src_afg_iranica, src_afg_kudsi, src_afg_blunt_history, src_afg_browne | 1871-1879 | scholarly encyclopedia entry, journal article, contemporary memoir, contemporary history] Keddie records a mass following won through public speeches in Egypt and a lasting circle of disciples; Kudsi-Zadeh quotes the British consul-general, no admirer, calling him an orator of great power whose influence was becoming dangerous; Blunt reports that his reforming ideas spread among students at al-Azhar and Browne repeats an Arabic biographer's praise of his public speaking. Friendly and hostile observers converge. SELF-CALIBRATION (agent): lowered from 80 / 0.68 to 78 / 0.64. Part of the praise comes from admirers and the mass following is stated by one scholar."
+    },
+    "conflict_tolerance": {
+      "score": 80,
+      "confidence": 0.66,
+      "evidenceType": "documented",
+      "impact": "dual_edged",
+      "rationale": "[src_afg_iranica, src_afg_kudsi, src_afg_blunt_history, src_afg_browne | 1870-1896 | scholarly encyclopedia entry, journal article, contemporary memoir, contemporary history] He continued public attacks on the British and French in Egypt until expelled in 1879 (Keddie, Kudsi-Zadeh), is reported to have broken with fellow Freemasons over political action (Kudsi-Zadeh), gave offence to the Ottoman religious leadership and, by Blunt's account, asked to answer his accusers in public, and from London in 1891-92 attacked the Shah of Iran in speeches and open letters (Keddie, Browne). The pattern recurs across countries and repeatedly cost him his position. SELF-CALIBRATION (agent): lowered from 82 / 0.68 to 80 / 0.66. The Istanbul demand and the lodge break are later or second-hand reports."
+    },
+    "social_assertiveness": {
+      "score": 72,
+      "confidence": 0.52,
+      "evidenceType": "documented",
+      "impact": "dual_edged",
+      "rationale": "[src_afg_blunt_gordon, src_afg_blunt_history, src_afg_browne | 1869-1891 | first-hand diary, contemporary memoir, contemporary history] Blunt's diary records him telling a British Secretary of State face to face in 1885 that Britain had destroyed the Delhi empire and invaded Muslim lands; Blunt's earlier book describes a marked independence toward the head of the Ottoman religious hierarchy, and Browne repeats an Arabic biographer who calls him independent in dealing with the great. Only the 1885 exchange is observed first-hand in detail. CONCENTRATION CHECK (agent): lowered from 76 / 0.60 to 72 / 0.52. Only Blunt observed him directly; the other support is a biographer relayed by Browne."
+    },
+    "proactive_agency": {
+      "score": 76,
+      "confidence": 0.64,
+      "evidenceType": "documented",
+      "impact": "advantage",
+      "rationale": "[src_afg_kudsi, src_afg_iranica, src_afg_blunt_gordon | 1875-1892 | journal article, scholarly encyclopedia entry, first-hand diary] In Egypt he sought admission to a Masonic lodge to use it politically and encouraged disciples to start newspapers (Kudsi-Zadeh, Keddie); in Paris in 1884 he ran an anti-colonial journal with Muhammad Abduh (Keddie, Blunt); during exile in Iraq he wrote to a leading cleric against the tobacco concession (Keddie). He repeatedly created the occasion for action himself. SELF-CALIBRATION (agent): lowered from 78 / 0.66 to 76 / 0.64. The newspapers and journal were shared work with disciples and Abduh."
+    },
+    "persistence": {
+      "score": 76,
+      "confidence": 0.62,
+      "evidenceType": "strong_inference",
+      "impact": "dual_edged",
+      "rationale": "[src_afg_iranica, src_afg_browne, src_afg_kudsi, src_afg_blunt_gordon | 1869-1896 | scholarly encyclopedia entry, contemporary history, journal article, first-hand diary] After removal from Afghanistan, Istanbul, Egypt and Iran he resumed political campaigning in the next place, against British power above all in Egypt, India, Paris, London and Russia, and against the Shah after 1891 (Keddie, Browne, Kudsi-Zadeh, Blunt). The aim shifted in form, and several campaigns produced no result."
+    },
+    "impact_motivation": {
+      "score": 74,
+      "confidence": 0.56,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_afg_iranica, src_afg_browne, src_afg_blunt_gordon | 1878-1892 | scholarly encyclopedia entry, contemporary history, first-hand diary] Keddie finds his interests from the first appearance in Afghanistan to his death far more political than religious, centred on resisting European power and strengthening Muslim societies; Browne reports a single guiding goal of Muslim unity; Blunt's diary shows him pressing that agenda on British officials. Keddie also records a personal grudge against the Shah alongside the political aims. CONCENTRATION CHECK (agent): lowered from 76 / 0.60 to 74 / 0.56. The unifying aim is chiefly Keddie's reading; the other two accounts come from sympathisers."
+    },
+    "leadership_drive": {
+      "score": 70,
+      "confidence": 0.54,
+      "evidenceType": "strong_inference",
+      "impact": "dual_edged",
+      "rationale": "[src_afg_kudsi, src_afg_iranica, src_afg_blunt_history | 1871-1892 | journal article, scholarly encyclopedia entry, contemporary memoir] He was elected to head the Eastern Star lodge for 1878 and, after a break, is reported to have led a new lodge of his own (Kudsi-Zadeh); he gathered young disciples in Egypt and a band of nationalists in Iran and directed a letter-writing circle in Istanbul (Keddie, Blunt). His leadership worked through circles and followers, not public office. CONCENTRATION CHECK (agent): lowered from 72 / 0.58 to 70 / 0.54. The lodge leadership rests on one article using later Arabic recollections, alongside Keddie."
+    },
+    "independent_thinking": {
+      "score": 72,
+      "confidence": 0.56,
+      "evidenceType": "strong_inference",
+      "impact": "dual_edged",
+      "rationale": "[src_afg_iranica, src_afg_blunt_history, src_afg_kemper | 1870-1884 | scholarly encyclopedia entry, contemporary memoir, journal article] His 1870 Istanbul lecture set philosophy beside prophecy in a way that led to expulsion; he was among the first to bring Muslim philosophy back into teaching in Egypt and answered Renan in 1883 with an instrumental view of religion (Keddie); Blunt credits him with an original argument for rethinking Islamic law, and Kemper notes that admirers later played down his equivocal positions. CONCENTRATION CHECK (agent): lowered from 74 / 0.60 to 72 / 0.56. The specific episodes come chiefly from Keddie; Blunt reports the early period second-hand."
+    },
+    "risk_tolerance": {
+      "score": 72,
+      "confidence": 0.52,
+      "evidenceType": "strong_inference",
+      "impact": "dual_edged",
+      "rationale": "[src_afg_iranica, src_afg_kudsi, src_afg_browne | 1870-1891 | scholarly encyclopedia entry, journal article, contemporary history] He spoke openly against rulers and foreign powers in Egypt until deported (Kudsi-Zadeh, Keddie), and in Iran in 1890 carried on opposition from a shrine sanctuary until it was violated and he was marched out of the country (Keddie, Browne). He also took precautions, including guarded statements of his views. SELF-CALIBRATION (agent): lowered from 74 / 0.56 to 72 / 0.52. The sources do not show how he weighed danger, and he also took precautions."
+    },
+    "adaptability": {
+      "score": 68,
+      "confidence": 0.5,
+      "evidenceType": "strong_inference",
+      "impact": "dual_edged",
+      "rationale": "[src_afg_iranica, src_afg_kemper, src_afg_blunt_gordon | 1880-1888 | scholarly encyclopedia entry, journal article, first-hand diary] Keddie shows him urging Hindu-Muslim national unity in India and Muslim religious unity in Europe a few years later, and adjusting teaching to the listener; Blunt records him in 1885 offering an understanding with a Britain he had long opposed, then turning to Russia; Kemper stresses contradictory statements to different audiences. The flexibility also damaged trust. CONCENTRATION CHECK (agent): lowered from 70 / 0.52 to 68 / 0.50. The account of shifting positions rests mainly on Keddie, and the recent article leans on the same research for these facts."
+    },
+    "opportunity_sensing": {
+      "score": 66,
+      "confidence": 0.46,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_afg_kudsi, src_afg_iranica, src_afg_blunt_gordon | 1875-1891 | journal article, scholarly encyclopedia entry, first-hand diary] He used Masonic lodges as ready-made vehicles for agitation (Kudsi-Zadeh), turned to the tobacco dispute with a letter to a leading cleric (Keddie) and used Blunt's connections to reach British ministers (Blunt). Several openings he pursued, notably in Russia, came to nothing. SELF-CALIBRATION (agent): lowered from 70 / 0.50 to 66 / 0.46. Several openings failed and the reading is partly retrospective."
+    },
+    "curiosity": {
+      "score": 58,
+      "confidence": 0.36,
+      "evidenceType": "inference",
+      "impact": "neutral",
+      "rationale": "[src_afg_browne, src_afg_iranica | 1860s-1891 | contemporary history, scholarly encyclopedia entry] Keddie notes books and annotated philosophy texts that he kept and taught from; Browne, who found him well informed about an Iranian religious movement when they met in 1891, repeats an Arabic biographer's picture of a voracious reader and quick language learner. Little shows open-ended inquiry apart from political and scholarly purpose. CONCENTRATION CHECK (agent): lowered from 62 / 0.42 to 58 / 0.36. The vivid description is a biography relayed by Browne."
+    },
+    "collaboration": {
+      "score": 56,
+      "confidence": 0.44,
+      "evidenceType": "strong_inference",
+      "impact": "dual_edged",
+      "rationale": "[src_afg_iranica, src_afg_blunt_gordon, src_afg_kudsi | 1878-1892 | scholarly encyclopedia entry, first-hand diary, journal article] He produced the Paris journal with Abduh and campaigned in London with Malkom Khan (Keddie, Blunt); he also left a Masonic lodge after dispute (Kudsi-Zadeh) and in 1885 left Blunt's house after Blunt turned out two quarrelling friends of his and suggested he lodge elsewhere, leaving England angry partly over a failed diplomatic plan (Blunt). Close partnerships and sharp ruptures both appear."
+    }
+  },
+  "localization": {
+    "displayNames": {
+      "ko-KR": "자말 앗딘 알아프가니"
+    }
+  },
+  "portrait": {
+    "status": "found",
+    "url": "/portraits/jamal-al-din-al-afghani-unknown-1910.jpg",
+    "width": 735,
+    "height": 1000,
+    "source": "Photograph of al-Afghani (photographer not named) printed as the frontispiece, captioned 'Sayyid Jamalu'd-Din \"al-Afghan\" (died March 9, 1897)', of Edward G. Browne, The Persian Revolution of 1905-1909 (Cambridge University Press, 1910); scan of the Cornell University Library copy at the Internet Archive (cu31924028636797). Cropped to the photograph (1000 x 1361 pixels) and downscaled to 735 x 1000; no upscaling.",
+    "license": "Public domain by age: published in the United Kingdom in 1910 (before 1931 for the United States); photographer not named, taken before the sitter's death in 1897. Cornell University Library states no known United States copyright restrictions on the book text and that public domain material may be used without permission",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "attribution": "Photographer unknown; frontispiece of E. G. Browne, The Persian Revolution of 1905-1909 (1910); Cornell University Library copy via Internet Archive (cropped and downscaled).",
+    "attributionUrl": "https://archive.org/details/cu31924028636797",
+    "creator": "Unknown photographer",
+    "date": "before 1897 (published 1910)",
+    "kind": "likeness",
+    "sourcePageUrl": "https://archive.org/details/cu31924028636797"
+  },
+  "provenance": {
+    "createdAt": "2026-11-30T00:00:00Z",
+    "updatedAt": "2026-11-30T00:00:00Z",
+    "processedBy": "agent",
+    "notes": "portrait_preflight: plausible (Stage B) / lead SURVIVED in the same 1910 frontispiece, taken from the Cornell copy instead of the Toronto copy because Cornell's reuse policy could be read. Printed caption names the sitter. Caveats: photographer and sitting date unknown; the 1883 date and author name on the Wikimedia Commons file are not supported by the book and are not used. ATTRIBUTION attributable. QID Q298434 verified live 2026-11-30. nationalityCodes IR follows Keddie's documentary finding of Iranian birth (Wikidata lists Afghanistan); region west_asia; birth year 1838 (1838 or 1839). KOREAN NAME uses the Korean Wikipedia lead spelling; the page title spelling differs. Source limits: Keddie carries many episodes; Browne's personal sketch is abridged from an Arabic biography; Blunt was a sympathetic associate. Violence-related facts are not scored. CONCENTRATION CHECK lowered 6 rows; SELF-CALIBRATION lowered 5 further rows; nothing raised. | lead 2026-12-01: impact domain 'political' does not exist in the taxonomy; replaced by 'social' (repository precedent for political leaders)."
+  }
+}

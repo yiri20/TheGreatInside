@@ -1,0 +1,191 @@
+{
+  "schemaVersion": "candidate_v1",
+  "processingVersion": "scoring_rubric_v1",
+  "slug": "andres-manuel-del-rio",
+  "status": "evidence_approved",
+  "identity": {
+    "canonicalName": "Andrés Manuel del Río",
+    "aliases": [
+      "Andrés Manuel del Río Fernández",
+      "Andres Manuel del Rio",
+      "Andrés del Río"
+    ],
+    "wikidataId": "Q524465",
+    "birthYear": 1764,
+    "deathYear": 1849,
+    "isLiving": false,
+    "era": "19th_century",
+    "nationalityCodes": [
+      "ES",
+      "MX"
+    ],
+    "regionCode": "latin_america"
+  },
+  "classification": {
+    "occupationIds": [
+      "scientist",
+      "chemist",
+      "engineer",
+      "professor"
+    ],
+    "fieldIds": [
+      "natural_science",
+      "chemistry",
+      "engineering",
+      "education"
+    ],
+    "impactDomains": [
+      "scientific",
+      "engineering",
+      "educational"
+    ],
+    "tagIds": [
+      "field_researcher",
+      "mentor",
+      "cross_disciplinary"
+    ],
+    "archetypeIds": [
+      "scholarly_specialist",
+      "technical_innovator"
+    ],
+    "newTagProposals": []
+  },
+  "sources": [
+    {
+      "id": "src_delrio_wikidata",
+      "kind": "wikidata",
+      "title": "Andrés Manuel del Río (Q524465), checked live through the Wikidata API (30 November 2026): human; English description 'Spanish scientist (1764-1849)'; born 10 November 1764 in Madrid, died 1849 (23 March recorded) in Mexico City; citizenships include Spain and Mexico; no Korean label. Orientation and identity only; not used as support for any row.",
+      "url": "https://www.wikidata.org/wiki/Q524465"
+    },
+    {
+      "id": "src_delrio_dsb",
+      "kind": "biography",
+      "title": "'Río, Andrés Manuel del', Dictionary of Scientific Biography entry (read in full on Encyclopedia.com). Reference biography and CANONICAL SIGNIFICANCE SOURCE: professor of mineralogy at the Mexico City mining college from 1795, author of the first mineralogy textbook published in the Americas, introducer of modern science and engineering methods into Mexican mining and discoverer in 1801 of the element now called vanadium; he accepted a mistaken French verdict that it was chromium and later resented the lost priority; other new minerals he described did not stand; he chose exile in Philadelphia although exempted from the 1829 expulsion, returned to a decayed college, kept teaching, analysing and revising, criticised works by leading authorities and died poor. It gives 23 May 1849 as the death date, which differs from other accounts (23 March).",
+      "url": "https://www.encyclopedia.com/science/dictionaries-thesauruses-pictures-and-press-releases/rio-andr"
+    },
+    {
+      "id": "src_delrio_pinto",
+      "kind": "institution",
+      "title": "Gabriel Pinto and Gabriel Cuevas, 'Vida y obra de Andrés Manuel del Río, el científico hispanomexicano que descubrió el vanadio', Anales de Química (Royal Spanish Society of Chemistry), vol. 121, no. 3, 2025, pp. 188-196 (read substantially in Spanish). Modern review: state-funded studies in Madrid, Almadén, Paris, Freiberg and Schemnitz and mining visits in Britain; drainage works, the 1801 analysis, the Coalcomán ironworks with its rains, shortages and labour problems, extra teaching and civic posts, a translation of Berzelius's chemical classification, voluntary exile to the United States, friction with a college director, unpaid salary and his own sharp published remarks. An admiring commemorative article that quotes his own words at length.",
+      "url": "https://doi.org/10.62534/rseq.aq.2062"
+    },
+    {
+      "id": "src_delrio_uribe_letras",
+      "kind": "institution",
+      "title": "José Alfredo Uribe Salas, 'Intencionalidad y destino en la historia de la ciencia', Letras Históricas, no. 24, 2021, pp. 183-202 (read substantially in Spanish). History of the 1801 'erythronium' case: after long experiments he announced a new metal, gave Humboldt his account and samples for the French chemists, revised his own view in print in 1804 after reading Fourcroy, saw the claim rejected in Paris (the account was lost at sea), wrote to Humboldt in complaint and published a statement on the matter in 1831, when the element was found again in Sweden.",
+      "url": "https://letrashistoricas.cucsh.udg.mx/index.php/LH/article/download/7304/6654"
+    },
+    {
+      "id": "src_delrio_uribe_indias",
+      "kind": "institution",
+      "title": "José Alfredo Uribe Salas and María Teresa Cortés Zavala, 'Andrés del Río, Antonio del Castillo y José G. Aguilera en el desarrollo de la ciencia mexicana del siglo XIX', Revista de Indias, vol. 66, no. 237, 2006, pp. 491-518 (passages on del Río read in Spanish). Institutional history: he began the first mineralogy course in New Spain in 1795, trained many later Mexican scientists, built a drainage machine for the Morán mines and an ironworks at Coalcomán, and was followed in the chair from 1847 by a pupil who then broke with his teacher's theoretical framework. Shares its lead author with the 2021 article.",
+      "url": "https://revistadeindias.revistas.csic.es/index.php/revistadeindias/article/download/347/409/826"
+    },
+    {
+      "id": "src_delrio_sanchez",
+      "kind": "institution",
+      "title": "Gerardo Sánchez Díaz, 'Los orígenes de la industria siderúrgica mexicana. Continuidades y cambios tecnológicos en el siglo XIX', Tzintzun, Revista de Estudios Históricos, no. 50, 2009 (Coalcomán section read in Spanish). Based on mining-tribunal archive letters, del Río's own 1810 address and Santiago Ramírez's admiring nineteenth-century biography: sent to build an ironworks, he met shortages and obstructive local officials, surveyed ore deposits, chose a water channel through soft soil, raised the water-powered blast chambers and set his own furnace measurements after those of a French manual failed, produced first iron in April 1807, was later cleared of a smith's accusations to the tribunal, fell ill and left in 1809.",
+      "url": "https://tzintzun.umich.mx/index.php/TZN/article/download/1087/1127/1926"
+    },
+    {
+      "id": "src_delrio_marshall",
+      "kind": "press",
+      "title": "James L. Marshall and Virginia R. Marshall, 'Rediscovery of the Elements: Vanadium', The Hexagon (chemistry fraternity magazine), Winter 2003 (read, passages on del Río). Independent English account by two chemists: his analysis of the Zimapán lead ore, the claim sent to France, the lost paper, the weight he placed on Humboldt carrying specimens to Paris, and the three decades before even partial credit.",
+      "url": "https://sites.chemistry.unt.edu/~jimm/REDISCOVERY%207-09-2018/Hexagon%20Articles/Vanadium%20I.pdf"
+    }
+  ],
+  "rows": {
+    "experimentation": {
+      "score": 76,
+      "confidence": 0.58,
+      "evidenceType": "documented",
+      "impact": "advantage",
+      "rationale": "[src_delrio_sanchez, src_delrio_uribe_letras | 1801-1807 | archive-based journal article, history-of-science article] At the Coalcomán ironworks he raised the water-powered blast chambers to suit the thinner air, replaced a French manual's furnace measurements with his own when they failed, tried joining the blast of two furnaces, then reduced it when slag came through with the metal, and reported what each change did; earlier he named a new metal only after prolonged laboratory tests. The ironworks detail comes largely from his own 1810 account and an admiring biography as quoted by one historian."
+    },
+    "resourcefulness": {
+      "score": 70,
+      "confidence": 0.52,
+      "evidenceType": "documented",
+      "impact": "advantage",
+      "rationale": "[src_delrio_sanchez, src_delrio_dsb | 1805-1847 | archive-based journal article, reference biography] Sent to a remote district with few supplies and obstructive local officials, he surveyed ore deposits, picked a water channel through soft ground over a shorter one in hard rock, built furnaces and hammers and produced iron within about a year and a half; in later decades he kept teaching and analysing in a run-down college. The ironworks episode rests on one historian working partly from his own reports."
+    },
+    "persistence": {
+      "score": 76,
+      "confidence": 0.64,
+      "evidenceType": "documented",
+      "impact": "advantage",
+      "rationale": "[src_delrio_dsb, src_delrio_pinto, src_delrio_sanchez | 1805-1848 | reference biography, review article, archive-based journal article] He carried the ironworks through rains, shortages, labour trouble and illness to regular output, and after returning from exile went on teaching a few students, analysing minerals, publishing and revising his textbook amid a decayed college, political upheaval and unpaid salary, with additions printed in 1848."
+    },
+    "analytical_rigor": {
+      "score": 64,
+      "confidence": 0.48,
+      "evidenceType": "strong_inference",
+      "impact": "dual_edged",
+      "rationale": "[src_delrio_dsb, src_delrio_uribe_letras, src_delrio_marshall | 1801-1831 | reference biography, history-of-science article, magazine article] His analysis of the Zimapán lead ore separated out a metal later confirmed as vanadium and rightly held that the ore was not the phosphate it had been taken for. He then accepted a mistaken identification with chromium, and the reference biography says his other proposed new minerals were already known, compound or unconfirmed, so the score stays moderate."
+    },
+    "belief_updating": {
+      "score": 64,
+      "confidence": 0.48,
+      "evidenceType": "documented",
+      "impact": "dual_edged",
+      "rationale": "[src_delrio_uribe_letras, src_delrio_pinto | 1804-1840 | history-of-science article, review article] He revised positions in print: in 1804, after reading Fourcroy, he wrote that his metal was probably chromium after all; his 1832 textbook edition took in Berzelius's chemical system beside the principles of his teacher Werner; and in 1840 he wrote that he had attacked Humboldt too hard. The first revision gave up a correct finding, so openness to revise did not always serve him."
+    },
+    "conflict_tolerance": {
+      "score": 64,
+      "confidence": 0.52,
+      "evidenceType": "documented",
+      "impact": "dual_edged",
+      "rationale": "[src_delrio_dsb, src_delrio_pinto, src_delrio_uribe_letras | 1810s-1840s | reference biography, review article, history-of-science article] He reproached Humboldt in a letter and in print over the lost priority, saw the friendship cool, published critical remarks on leading mineralogists and chemists, answered scorn for the natural sciences sharply and had frictions with a college director. The sources describe open argument more than sustained confrontation."
+    },
+    "adaptability": {
+      "score": 66,
+      "confidence": 0.46,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_delrio_sanchez, src_delrio_pinto, src_delrio_dsb | 1805-1835 | archive-based journal article, review article, reference biography] He reworked a European ironmaking manual to suit local altitude and ore, moved among teaching, field engineering and public posts, and worked within scientific societies in the United States during his exile. The strongest instance is the single ironworks episode."
+    },
+    "curiosity": {
+      "score": 68,
+      "confidence": 0.48,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_delrio_pinto, src_delrio_dsb, src_delrio_uribe_letras | 1781-1843 | review article, reference biography, history-of-science article] He added courses in natural history and anatomy to his chemistry in Paris, visited British mining districts, kept studying new work from Europe, joined scientific meetings in Philadelphia and as late as 1843 co-wrote a report on Puebla porcelain. Much of his early travel followed a state study programme, which limits what it shows about his own drive."
+    },
+    "cross_domain_range": {
+      "score": 64,
+      "confidence": 0.48,
+      "evidenceType": "strong_inference",
+      "impact": "neutral",
+      "rationale": "[src_delrio_pinto, src_delrio_uribe_indias, src_delrio_dsb | 1799-1843 | review article, journal article, reference biography] His documented work covers mineralogy, chemical analysis, geology, mine drainage machinery, ironmaking, translation and civic and parliamentary duties. Several extra posts, including language teaching, supplemented a small salary, so the breadth is read as a moderate lean."
+    },
+    "independent_thinking": {
+      "score": 62,
+      "confidence": 0.42,
+      "evidenceType": "strong_inference",
+      "impact": "dual_edged",
+      "rationale": "[src_delrio_sanchez, src_delrio_dsb | 1805-1840s | archive-based journal article, reference biography] He judged an authoritative French ironmaking manual against his own trials and published critical comments on leading authorities. In the best known case he nevertheless deferred to Humboldt and a French chemist against his own result."
+    },
+    "impact_motivation": {
+      "score": 58,
+      "confidence": 0.38,
+      "evidenceType": "inference",
+      "impact": "advantage",
+      "rationale": "[src_delrio_pinto, src_delrio_dsb | 1803-1847 | review article, reference biography] He wrote that all should aim to be useful citizens and spent decades teaching and bringing modern methods into Mexican mining, including years when conditions were poor. The statement of purpose is his own, and the long service was also his paid profession, so this is a weak inference."
+    }
+  },
+  "localization": {
+    "displayNames": {
+      "ko-KR": "안드레스 마누엘 델 리오"
+    }
+  },
+  "provenance": {
+    "createdAt": "2026-11-30T00:00:00Z",
+    "updatedAt": "2026-12-01T00:00:00Z",
+    "processedBy": "agent",
+    "notes": "portrait_preflight: PLAUSIBLE (lead: Commons file of the 1825 Ximeno y Planes oil credited to the UNAM Facultad de Ingeniería collection). Lead did not survive: HOLD (portrait). The Mexican monuments law's commercial-reproduction permit rule appears to apply to the oil; an 1891 printed lithograph after it was located and a crop prepared in scratch, but the scanning university's reuse terms could not be read and the heritage-rule question needs the lead's judgment. Evidence is complete and approved for research purposes; only the portrait blocks. Identity: Q524465 verified live (born 10 November 1764; one reference dictionary gives 23 May 1849 for death against 23 March elsewhere; not carded). Korean name is a transliteration (no established Korean usage found). Evidence caveats: two sources share a lead author; the ironworks detail rests mainly on one historian quoting his own 1810 address and an admiring 1890s biography; the motive for his 1829 exile differs between accounts and is not carded. | lead 2026-12-01: status set to evidence_approved with the portrait held, the repository convention for a portrait-only blocker."
+  },
+  "portrait": {
+    "status": "held",
+    "reason": "No portrait shipped; one printed candidate is located and prepared but not cleared. Candidate: the lithographed bust with a facsimile signature reading 'Andrés del Río' in Santiago Ramírez, Biografía del Sr. D. Andrés Manuel del Río (Mexico: Imp. del Sagrado Corazón de Jesús, 1891), scanned by the Universidad Autónoma de Nuevo León (file 1020001853, ninth page image). Copyright has expired by age. Blocker 1: the scanning institution's reuse terms could not be read. The item landing page carries no rights statement, the digital collection site cd.dgb.uanl.mx did not accept connections, an archived copy of its home page shows no terms, and archived item records could not be retrieved. Blocker 2: a judgment is needed on Mexico's Federal Law on Archaeological, Artistic and Historical Monuments (last reform 14 November 2025). The 1825 oil in the Palacio de Minería appears to be a historical monument by law (art. 36 fr. I), whose commercial reproduction needs a permit (art. 17); this print is after that painting, and printed works of the 16th to 19th centuries count only where rarity and importance merit conservation (art. 36 fr. III). Direct reproductions of the oil (Commons file credited to the Facultad de Ingeniería collection, 1611 x 2167; 2024 visitor photograph, CC BY-SA 4.0, 1602 x 2149) are not cleared for the first reason of art. 17. The sitter is well established: signature under the print, and on the oil a painted inscription naming him and a book spine with his textbook title. Next step: read the university's terms when its site responds and have the lead decide the heritage-rule question; if both clear, ship the prepared 760 x 970 crop as a historical depiction."
+  }
+}

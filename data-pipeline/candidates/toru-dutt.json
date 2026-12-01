@@ -1,0 +1,164 @@
+{
+  "schemaVersion": "candidate_v1",
+  "processingVersion": "scoring_rubric_v1",
+  "slug": "toru-dutt",
+  "status": "evidence_approved",
+  "identity": {
+    "canonicalName": "Toru Dutt",
+    "aliases": [
+      "Torulata Dutt",
+      "Tarulata Datta",
+      "তরু দত্ত"
+    ],
+    "wikidataId": "Q7827414",
+    "birthYear": 1856,
+    "deathYear": 1877,
+    "isLiving": false,
+    "era": "19th_century",
+    "nationalityCodes": [
+      "IN"
+    ],
+    "regionCode": "south_asia"
+  },
+  "classification": {
+    "occupationIds": [
+      "poet",
+      "writer"
+    ],
+    "fieldIds": [
+      "literature"
+    ],
+    "impactDomains": [
+      "literary",
+      "cultural"
+    ],
+    "tagIds": [
+      "late_recognition",
+      "craft_focused"
+    ],
+    "archetypeIds": [
+      "creative_creator"
+    ],
+    "newTagProposals": []
+  },
+  "sources": [
+    {
+      "id": "src_torudutt_wikidata",
+      "kind": "wikidata",
+      "title": "Toru Dutt (Q7827414), verified live via the Wikidata API (2026-11-30): English label 'Toru Dutt', description 'Bengali poet and translator (1856-1877)', human, born 4 March 1856, died 30 August 1877, Bengali label তরু দত্ত; no Korean label. Orientation only; not used as support for any row.",
+      "url": "https://www.wikidata.org/wiki/Q7827414"
+    },
+    {
+      "id": "src_torudutt_encyclopedia",
+      "kind": "biography",
+      "title": "'Dutt, Toru (1856-1877)', Women in World History: A Biographical Encyclopedia, as published on Encyclopedia.com (entry read). Canonical significance source: schooling in France and at the Cambridge lectures for women, return to India in 1873, Sanskrit study, A Sheaf Gleaned in French Fields (1876), the posthumous Ancient Ballads and Legends of Hindustan and French novel, and her standing as a pioneer at a time when few Indian women published.",
+      "url": "https://www.encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/dutt-toru-1856-1877"
+    },
+    {
+      "id": "src_torudutt_gosse",
+      "kind": "biography",
+      "title": "Edmund Gosse, 'Toru Dutt' (essay dated 1882), in Critical Kit-Kats (1896), Internet Archive scan (chapter read in full). By the English critic who reviewed her first book in 1876 and introduced her posthumous ballads: admiring, but also records errors of knowledge and faults of English prosody. Draws on information from her family.",
+      "url": "https://archive.org/details/criticalkitkats00goss"
+    },
+    {
+      "id": "src_torudutt_darmesteter",
+      "kind": "biography",
+      "title": "James Darmesteter, 'Miss Toru Dutt' (reprinted from Le Parlement, April 1883), in Essais de littérature anglaise, Internet Archive scan (essay read in French). French scholar's assessment of her knowledge of French poetry and of her ballads, quoting her father's memoir of her study habits; notes that several early ballads are unremarkable.",
+      "url": "https://archive.org/details/essaisdelitterat00darm"
+    },
+    {
+      "id": "src_torudutt_das",
+      "kind": "biography",
+      "title": "Harihar Das, Life and Letters of Toru Dutt (London: Humphrey Milford, Oxford University Press, 1921), Internet Archive scan (relevant chapters read: her father's recollections, the return to India, letters of 1875-1877, the first book, the last months and the ballads). Sympathetic biography built on her letters to Mary Martin and Clarisse Bader and on family information, so much of it is self-report or family testimony.",
+      "url": "https://archive.org/details/lifelettersoftor00duttuoft"
+    },
+    {
+      "id": "src_torudutt_thompson",
+      "kind": "biography",
+      "title": "E. J. Thompson, 'Supplementary Review', chapter XII of Harihar Das, Life and Letters of Toru Dutt (1921) (chapter read in full). Separate critic's verdict: praises the range and independence of the notes in her first book, faults haste, carelessness and weak rooting in the ballads, and points out that lines often quoted as Toru's early mastery are signed by her sister Aru.",
+      "url": "https://archive.org/details/lifelettersoftor00duttuoft"
+    },
+    {
+      "id": "src_torudutt_scroll",
+      "kind": "press",
+      "title": "Sutapa Chaudhuri, 'Toru Dutt (1856-1877), who died at just 21 was a pioneer of Indian writing in English', Scroll.in, an article of the Sahapedia series (read in full). Modern literary scholar's overview of her education, magazine contributions, correspondence with Clarisse Bader and posthumous publications.",
+      "url": "https://scroll.in/article/935634/how-toru-dutt-who-died-at-just-21-in-1877-pioneered-indian-writing-and-poetry-in-english"
+    },
+    {
+      "id": "src_torudutt_rpo",
+      "kind": "institution",
+      "title": "Representative Poetry Online, University of Toronto Libraries, 'Dutt, Toru (1856-1877)' (biography read): dates, education in France and England, return to Calcutta in 1873, A Sheaf of 1876 with 165 translations, eight of them by her sister Aru, Sanskrit study in 1875-76, and the posthumous publications arranged by her father.",
+      "url": "https://rpo.library.utoronto.ca/poets/dutt-toru"
+    }
+  ],
+  "rows": {
+    "curiosity": {
+      "score": 78,
+      "confidence": 0.62,
+      "evidenceType": "documented",
+      "impact": "advantage",
+      "rationale": "[src_torudutt_das, src_torudutt_gosse, src_torudutt_thompson | 1874-1877 | letters-based biography, critic's essay, critic's review] The habits come mainly from her own letters and her family. Her letters record steady reading in French and English, books sent for from England, regular reading of a French review, a wish to read the Sanskrit epics in the original, and a set of veterinary books bought to care for her horses; Gosse reports that when confined to bed in 1877 she still read the latest European books and followed questions raised in the transactions of the Paris Asiatic Society; Thompson points to the range of reading shown in the notes to her first book."
+    },
+    "mastery_orientation": {
+      "score": 74,
+      "confidence": 0.56,
+      "evidenceType": "documented",
+      "impact": "advantage",
+      "rationale": "[src_torudutt_das, src_torudutt_darmesteter, src_torudutt_gosse | 1873-1877 | family testimony in biography, scholar's essay, critic's essay] Her father recalled that she read fast but never slid past a difficulty, consulting dictionaries and encyclopaedias until it was solved and noting the answer; she took up Sanskrit with him in late 1875 to read the epics in the original and Gosse describes the same intense application to it. The study habit rests on his one recollection, repeated by the other writers. Her ill health ended the Sanskrit work after less than a year."
+    },
+    "persistence": {
+      "score": 68,
+      "confidence": 0.52,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_torudutt_das, src_torudutt_thompson, src_torudutt_gosse | 1874-1877 | letters-based biography, critic's review, critic's essay] After her sister's death in 1874 she kept publishing essays and translations; her letters of 1876 describe correcting proofs of her book, resuming Sanskrit after interruptions and writing translations for the press while troubled by cough and fever; Thompson says she plunged into work with energy after the loss. She also had to stop Sanskrit translation in late 1876 and was too ill for literary writing from about the end of March 1877."
+    },
+    "independent_thinking": {
+      "score": 66,
+      "confidence": 0.52,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_torudutt_gosse, src_torudutt_thompson, src_torudutt_das | 1876-1877 | critics' essays and review, letters-based biography] Gosse says the French poets in her first book were chosen on a principle of her own that passed over the classicists; Thompson says her notes judge French masters as an equal and with independence, though her sister had a small share in them; her letters give her own views on court cases and public ceremony in British India."
+    },
+    "proactive_agency": {
+      "score": 62,
+      "confidence": 0.46,
+      "evidenceType": "documented",
+      "impact": "advantage",
+      "rationale": "[src_torudutt_das, src_torudutt_gosse, src_torudutt_scroll | 1876-1877 | letters-based biography, critic's essay, scholar's article] She wrote to the French author Clarisse Bader, a stranger, asking leave to translate her book on women in ancient India, and Bader's reply granting it is printed; her letters also report sending copies of her first book to readers and a Sanskrit translation to the Calcutta Review, which accepted it. Her health stopped her from completing that translation."
+    },
+    "creative_originality": {
+      "score": 55,
+      "confidence": 0.4,
+      "evidenceType": "inference",
+      "impact": "advantage",
+      "rationale": "[src_torudutt_gosse, src_torudutt_darmesteter, src_torudutt_thompson | 1876-1877, published 1882 | critics' essays and review] Besides translating French verse she retold Indian legends, some heard from her mother, as English poems and wrote personal lyrics such as the one on the casuarina tree; Gosse and Darmesteter see an original turn, while Thompson holds that the ballads stay outside their themes and finds more boldness in the personal poems. The score is a reading of the work on which critics disagree, so it stays near the middle."
+    }
+  },
+  "localization": {
+    "displayNames": {
+      "ko-KR": "토루 더트"
+    }
+  },
+  "portrait": {
+    "status": "found",
+    "url": "/portraits/toru-dutt-unknown-1921.jpg",
+    "width": 725,
+    "height": 1000,
+    "source": "Studio photograph of Toru Dutt made in her lifetime (photographer not named), printed as the frontispiece captioned 'Toru Dutt' in Harihar Das, Life and Letters of Toru Dutt (London: Humphrey Milford, Oxford University Press, 1921); Internet Archive scan lifelettersoftor00duttuoft, leaf n7, from the University of Toronto Robarts Library. Cropped from the 2450 x 4114 pixel page image to head and torso and downscaled to 725 x 1000; not upscaled.",
+    "license": "Public domain: photograph by an unnamed photographer, of a sitter who died in 1877, published in 1921 (public domain in the United States as a pre-1931 publication; Indian and British terms for a work of this age expired); the Internet Archive item records 'NOT_IN_COPYRIGHT'",
+    "licenseUrl": "https://archive.org/details/lifelettersoftor00duttuoft",
+    "attribution": "Photographer unknown; frontispiece of Harihar Das, Life and Letters of Toru Dutt (1921); scan from the University of Toronto, Robarts Library, via Internet Archive",
+    "attributionUrl": "https://archive.org/details/lifelettersoftor00duttuoft",
+    "creator": "Unknown photographer; reproduced in Harihar Das, Life and Letters of Toru Dutt",
+    "date": "before 1877 (published 1921)",
+    "kind": "likeness",
+    "sourcePageUrl": "https://archive.org/details/lifelettersoftor00duttuoft"
+  },
+  "provenance": {
+    "createdAt": "2026-11-30T00:00:00Z",
+    "updatedAt": "2026-11-30T00:00:00Z",
+    "processedBy": "agent",
+    "notes": "portrait_preflight: lead grade PLAUSIBLE, Stage B grade STRONG; lead SURVIVED. Frontispiece of Harihar Das, Life and Letters of Toru Dutt (1921), Internet Archive lifelettersoftor00duttuoft leaf n7: page viewed, script caption 'Toru Dutt' under a full-length studio photograph, list of illustrations gives 'Toru Dutt ... Frontispiece'. Item record read (publisher H. Milford, Oxford University Press, 1921; possible-copyright-status NOT_IN_COPYRIGHT; no item licence or restriction); Internet Archive terms read in an archived copy (scholarship and research wording, noninfringing use); Commons page names the 1921 biographer as author, which cannot be right (born 1895), so the photographer is recorded as unknown. Photograph date within her lifetime is not further fixed. 725 x 1000 crop, downscaled only. KEY CAVEATS: behaviour evidence leans on her own letters and her father's recollections (printed or quoted by Das, Darmesteter and Gosse); Gosse's information also came from the family; Thompson's review is printed in the same book as Das. Lines Gosse quotes as her early mastery are signed by her sister Aru (Thompson; her own 1876 letter calls the Hugo serenade Aru's) and are not credited to Toru anywhere here; A Sheaf includes eight translations by Aru. Sanskrit start date conflicts (Gosse: on return in 1873; her letters and Representative Poetry Online: late 1875); letters followed. No medical inference is drawn beyond what the sources state; family religion and her opinions on public affairs are not scored as traits. Sparse six-row profile by design: no care-for-detail row (careful reading habits but Thompson and Gosse record careless verse), no achievement, self-change or social rows. SELF-CALIBRATION (agent): all six initial rows lowered, none raised, none removed (see handback). KOREAN NAME 토루 더트 is an agent transliteration (no Korean usage found); lead review. REGION south_asia; ERA 19th_century."
+  }
+}

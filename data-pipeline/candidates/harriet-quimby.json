@@ -1,0 +1,180 @@
+{
+  "schemaVersion": "candidate_v1",
+  "processingVersion": "scoring_rubric_v1",
+  "slug": "harriet-quimby",
+  "status": "evidence_approved",
+  "identity": {
+    "canonicalName": "Harriet Quimby",
+    "wikidataId": "Q254352",
+    "birthYear": 1875,
+    "deathYear": 1912,
+    "isLiving": false,
+    "era": "20th_century",
+    "nationalityCodes": [
+      "US"
+    ],
+    "regionCode": "north_america"
+  },
+  "classification": {
+    "occupationIds": [
+      "aviator",
+      "writer"
+    ],
+    "fieldIds": [
+      "aviation",
+      "journalism"
+    ],
+    "impactDomains": [
+      "historical",
+      "social",
+      "cultural"
+    ],
+    "tagIds": [
+      "cross_disciplinary",
+      "communicator",
+      "nonconformist"
+    ],
+    "archetypeIds": [],
+    "newTagProposals": []
+  },
+  "sources": [
+    {
+      "id": "src_quimby_wikidata",
+      "kind": "wikidata",
+      "title": "Harriet Quimby (Q254352), checked through the Wikidata API (2026-11-30): a human, described as an American aviator and screenwriter (1875-1912), born 11 May 1875, died 1 July 1912, citizen of the United States; no Korean label. Orientation only; not used as support for any row.",
+      "url": "https://www.wikidata.org/wiki/Q254352"
+    },
+    {
+      "id": "src_quimby_wwh",
+      "kind": "biography",
+      "title": "Christine Lambert, 'Quimby, Harriet (1875-1912)', Women in World History: A Biographical Encyclopedia (Gale, reproduced on Encyclopedia.com; read in full). CANONICAL SIGNIFICANCE SOURCE: reporter and pioneer aviator, the first American woman to earn a pilot's licence and the first woman to pilot a plane across the English Channel; her California journalism, her work from 1903 as drama critic and feature writer at Leslie's Illustrated Weekly, the invented family history, the 1911 licence, exhibition flying, the 1912 crossing in poor visibility, her statements on women and flying, and the Boston accident. Its opening summary dates her first night flight to 1912, while its own narrative and other accounts give 1911.",
+      "url": "https://encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/quimby-harriet-1875-1912"
+    },
+    {
+      "id": "src_quimby_nova",
+      "kind": "press",
+      "title": "Peter Tyson, 'America's First Lady of the Air', NOVA, PBS, 22 February 2005 (read in full): the magazine career, the Belmont Park air meet of 1910 and flight school, her stated wish to match men in aviation and her insistence on checking her machine, the secrecy of the Channel plan, the loan of a Blériot monoplane, her refusal of a male pilot's offer to fly in her place, the foggy 1912 crossing and the fatal 1912 accident. Much of the crossing narrative quotes her own later account.",
+      "url": "https://www.pbs.org/wgbh/nova/article/americas-first-lady-of-the-air"
+    },
+    {
+      "id": "src_quimby_faa",
+      "kind": "institution",
+      "title": "United States Federal Aviation Administration, 'Harriet Quimby', pioneers history sheet (PDF read in full): her journalism in San Francisco and at Leslie's, her request to John Moisant for lessons and, after his death, instruction at the Moisant school, the 1911 licence (dated 2 August there), exhibition touring including Mexico, articles for Leslie's, the 1912 Channel flight and the Boston accident. It reads her motives partly as a search for fame and income.",
+      "url": "https://www.faa.gov/sites/faa.gov/files/about/history/pioneers/Harriet_Quimby.pdf"
+    },
+    {
+      "id": "src_quimby_nasm",
+      "kind": "institution",
+      "title": "Smithsonian National Air and Space Museum, 'On This Day: First U.S. Female To Earn Pilot's License', 1 August 2016 (read): the licence of 1 August 1911, the first for a woman in the United States; her first landing test fell short and the next day she landed 7 feet 9 inches from the mark; interest in flying after covering the 1910 Belmont meet for Leslie's. It names John Moisant as her teacher, which other accounts contradict.",
+      "url": "https://airandspace.si.edu/stories/editorial/day-first-female-earn-pilots-license"
+    },
+    {
+      "id": "src_quimby_nyt1912",
+      "kind": "press",
+      "title": "The New York Times, 2 July 1912, report of the Boston accident and the sidebar 'Miss Quimby's Great Feats' (Internet Archive microfilm; passages on her read, key columns on the page image): a rivalry with Matilde Moisant over which would open the Aero Club's licence to women, the failed landing test of 31 July 1911 and success the next day, exhibition flights, the Channel crossing, and her talk before the last flight of making a women's altitude record.",
+      "url": "https://archive.org/details/sim_new-york-times_the-new-york-times_1912-07-02_61_19883"
+    },
+    {
+      "id": "src_quimby_flight1912",
+      "kind": "press",
+      "title": "'Miss Quimby Flies the Channel', Flight (London), 20 April 1912, page 345 (Internet Archive scan, read on the page image): a capable American pilot carried out the feat without fuss, known to only a few friends and staying at Dover under another name; she had ordered a 50-horsepower Blériot, had it tried by Gustav Hamel, flew by compass alone and came down by a spiral glide at Equihen near Boulogne, the first woman to cross the Channel unaccompanied.",
+      "url": "https://archive.org/details/sim_flight-international_1912-04-20_4_16"
+    },
+    {
+      "id": "src_quimby_leslies1912",
+      "kind": "press",
+      "title": "'A Famous Air-woman's Tragic Fate' and the editorial note 'Harriet Quimby', Leslie's Illustrated Weekly, 18 July 1912 (Internet Archive scan, read; continuation on page 63 checked on the page image). HER OWN EMPLOYER'S OBITUARY, admiring: about ten years on the staff as dramatic critic and writer, arrangements for newspaper backing of the crossing, composure in fog, friends urging her to give up flying while she held that it was safe if one were careful, and that she avoided reckless stunts. It gives her a wrong age and birthplace.",
+      "url": "https://archive.org/details/sim_leslies-weekly_1912-07-18_115_2967"
+    },
+    {
+      "id": "src_quimby_colliers1911",
+      "kind": "archive",
+      "title": "Harriet Quimby, 'Flying Not so Dangerous as it Seems', Collier's, 30 September 1911, page 15 (her own signed article, Internet Archive scan, read in part on the page image). SELF-ACCOUNT: argues that most flying casualties come from carelessness and a taste for risk, warns against dangerous manoeuvres and calls a record altitude climb a foolish feat, while praising long cross-country flying as worthwhile.",
+      "url": "https://archive.org/details/sim_colliers-the-national-weekly_1911-09-30_48_2"
+    }
+  ],
+  "rows": {
+    "proactive_agency": {
+      "score": 78,
+      "confidence": 0.66,
+      "evidenceType": "documented",
+      "impact": "advantage",
+      "rationale": "[src_quimby_wwh, src_quimby_faa, src_quimby_nova, src_quimby_flight1912, src_quimby_leslies1912 | 1910-1912 | reference biography, government history sheet, broadcaster article, contemporary aviation journal, employer's obituary] After seeing the 1910 Belmont Park meet she sought lessons and carried on at the Moisant school when the pilot she first approached had died; for 1912 she set up the first woman's Channel flight herself, with newspaper backing, an introduction to Blériot, a monoplane obtained from him and a trial flight arranged at Dover. SELF-CALIBRATION (agent): lowered from 80 / 0.70 to 78 / 0.66 because several details of the preparation go back to her own account and the versions of the backing and the aircraft differ."
+    },
+    "cross_domain_range": {
+      "score": 70,
+      "confidence": 0.6,
+      "evidenceType": "documented",
+      "impact": "advantage",
+      "rationale": "[src_quimby_wwh, src_quimby_leslies1912, src_quimby_nyt1912, src_quimby_faa | 1901-1912 | reference biography, employer's obituary, contemporary newspaper, government history sheet] She worked for about a decade as a journalist, in San Francisco and then as drama critic and writer at Leslie's Weekly in New York, and from 1911 was also a licensed exhibition pilot, including the 1912 Channel flight, while still writing. Both careers are well attested; the accounts differ on the year her newspaper work began, and nothing substantial beyond these two fields is relied on."
+    },
+    "risk_tolerance": {
+      "score": 70,
+      "confidence": 0.58,
+      "evidenceType": "documented",
+      "impact": "dual_edged",
+      "rationale": "[src_quimby_nova, src_quimby_wwh, src_quimby_flight1912, src_quimby_leslies1912, src_quimby_colliers1911 | 1911-1912 | broadcaster article, reference biography, contemporary aviation journal, employer's obituary, own article] She took up exhibition flying, crossed the Channel in poor visibility in a machine new to her, steering by compass, kept flying although friends urged her to stop, and was killed with her passenger in July 1912. Her own article and her employer stress care and avoidance of stunts, so the evidence is of accepting serious danger rather than seeking it. SELF-CALIBRATION (agent): lowered from 74 / 0.60 to 70 / 0.58 for that countervailing evidence."
+    },
+    "achievement_drive": {
+      "score": 70,
+      "confidence": 0.52,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_quimby_nyt1912, src_quimby_flight1912, src_quimby_faa, src_quimby_wwh, src_quimby_colliers1911 | 1911-1912 | contemporary newspaper, contemporary aviation journal, government history sheet, reference biography, own article] Within a year of her licence she had made a first Channel crossing by a woman, and a newspaper reports that just before her last flight she spoke of setting a women's altitude record; biographers describe a drive for firsts. Her 1911 article had dismissed record altitude climbs as foolish, and the motive language is largely retrospective or her own. SELF-CALIBRATION (agent): lowered from 74 / 0.58 to 70 / 0.52."
+    },
+    "competitiveness": {
+      "score": 68,
+      "confidence": 0.5,
+      "evidenceType": "strong_inference",
+      "impact": "neutral",
+      "rationale": "[src_quimby_nyt1912, src_quimby_nova, src_quimby_faa | 1911-1912 | contemporary newspaper, broadcaster article, government history sheet] The newspaper reports a keen rivalry with Matilde Moisant over which of them would open the pilot's licence to women, and the broadcaster article says she kept the Channel plan to a few people for fear another woman would get there first. The second point comes through accounts that rely on her own telling, and the two women are also described as friends. SELF-CALIBRATION (agent): lowered from 74 / 0.56 to 68 / 0.50."
+    },
+    "persistence": {
+      "score": 64,
+      "confidence": 0.46,
+      "evidenceType": "inference",
+      "impact": "advantage",
+      "rationale": "[src_quimby_nyt1912, src_quimby_nasm, src_quimby_faa | 1911 | contemporary newspaper, museum article, government history sheet] She failed the landing part of her first licence test on 31 July 1911, tried again the next day and landed well inside the limit; one history also notes that she began lessons after the death of the pilot she had first asked. The main episode is short and its two reports describe the same event. SELF-CALIBRATION (agent): lowered from 68 / 0.52 strong inference to 64 / 0.46 inference."
+    },
+    "planning_orientation": {
+      "score": 60,
+      "confidence": 0.42,
+      "evidenceType": "inference",
+      "impact": "advantage",
+      "rationale": "[src_quimby_flight1912, src_quimby_nova, src_quimby_leslies1912 | 1911-1912 | contemporary aviation journal, broadcaster article, employer's obituary] Before the crossing the machine was ordered, tried by another pilot and flown at a prearranged early start; she wrote that she never took off until every wire and screw had been tested, and her employer called her careful. Against this, she crossed in a machine and with a compass that were new to her. SELF-CALIBRATION (agent): lowered from 66 / 0.50 strong inference to 60 / 0.42 inference because the habit of care is attested mainly by herself and her employer."
+    },
+    "impact_motivation": {
+      "score": 62,
+      "confidence": 0.4,
+      "evidenceType": "inference",
+      "impact": "advantage",
+      "rationale": "[src_quimby_wwh, src_quimby_nova, src_quimby_leslies1912 | 1911-1912 | reference biography, broadcaster article, employer's obituary] In her columns she urged that women could fly and could earn a living from aviation, and her employer wrote that she became devoted to advancing the new science. The evidence is her own advocacy and an admiring obituary, and exhibition flying also paid her well. SELF-CALIBRATION (agent): lowered from 66 / 0.46 to 62 / 0.40."
+    }
+  },
+  "localization": {
+    "displayNames": {
+      "ko-KR": "해리엇 큄비"
+    }
+  },
+  "portrait": {
+    "status": "found",
+    "url": "/portraits/harriet-quimby-unknown-1912.jpg",
+    "width": 800,
+    "height": 1000,
+    "source": "Studio photograph captioned 'Miss Harriet Quimby', printed with her article 'An American Girl's Daring Exploit' in Leslie's Illustrated Weekly (New York, Leslie-Judge Company), 16 May 1912, p. 567; Internet Archive microfilm scan sim_leslies-weekly_1912-05-16_114_2958 (page image 4392 x 6136 pixels). Cropped to head and upper body (1120 x 1400) and downscaled to 800 x 1000 in greyscale, with no upscaling and no retouching.",
+    "license": "Public domain by age: published in the United States on 16 May 1912 (before 1931); no photographer is credited. The Internet Archive item record gives 'Out-of-copyright' in its publisher field.",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "attribution": "Unnamed photographer, 'Miss Harriet Quimby', Leslie's Illustrated Weekly, 16 May 1912, p. 567; microfilm scan via Internet Archive (cropped and downscaled).",
+    "attributionUrl": "https://archive.org/details/sim_leslies-weekly_1912-05-16_114_2958/page/n12/mode/1up",
+    "creator": "Unknown photographer (published by the Leslie-Judge Company)",
+    "date": "Published 16 May 1912, during the sitter's lifetime (date of the sitting not recorded)",
+    "kind": "likeness",
+    "sourcePageUrl": "https://archive.org/details/sim_leslies-weekly_1912-05-16_114_2958/page/n12/mode/1up"
+  },
+  "provenance": {
+    "createdAt": "2026-11-30T00:00:00Z",
+    "updatedAt": "2026-11-30T00:00:00Z",
+    "processedBy": "agent",
+    "notes": "portrait_preflight: PLAUSIBLE (stage B) / the Library of Congress Bain frame first shipped (LOT 10818, item 2001704117), which has no documented publication, was REPLACED on a bounded retry by a captioned studio portrait, 'Miss Harriet Quimby', in Leslie's Illustrated Weekly, 16 May 1912, p. 567, page image viewed at 4392 x 6136. Rights: US publication 1912, before 1931; the issue carries a 1912 Leslie-Judge Company notice. Holder terms: the Internet Archive item has no rights restriction (publisher field reads 'Out-of-copyright'); the Archive's site-wide Terms of Use (copy dated 31 December 2014) grant access for scholarship and research purposes and limit use to noninfringing or fair use. Caveats: photographer not credited; microfilm halftone with raised contrast; her face is partly shaded by the hat brim. Leslie's Weekly employed her, so it is a first-party publication for identification. IDENTITY: QID Q254352 verified live 2026-11-30 (human, born 1875-05-11, died 1912-07-01). REGION north_america, nationality US, era 20th_century. ATTRIBUTION: attributable (dated contemporary reports and signed articles). CANONICAL SIGNIFICANCE SOURCE: Women in World History entry. Caveats and contradictions: licence dated 1 August 1911 (newspaper, museum, reference entry) or 2 August (FAA sheet); teacher named as John Moisant by the museum article although another account says he had died before lessons began; landing place given as Hardelot or Equihen; newspaper backing described as a London paper (employer) or as Leslie's sponsorship (another account, not cited); early-life story misstated in her lifetime (not scored); cause of the July 1912 accident unresolved. Screenwriting listed by Wikidata was not researched and is not used. Not opened: the lending-restricted biographies by Hall, Holden and Kerr."
+  }
+}

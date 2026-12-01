@@ -1,0 +1,203 @@
+{
+  "schemaVersion": "candidate_v1",
+  "processingVersion": "scoring_rubric_v1",
+  "slug": "prafulla-chandra-ray",
+  "status": "evidence_approved",
+  "identity": {
+    "canonicalName": "Prafulla Chandra Ray",
+    "aliases": [
+      "P. C. Ray",
+      "Acharya Prafulla Chandra Ray",
+      "Sir Prafulla Chandra Ray",
+      "Prafulla Chandra Roy",
+      "প্রফুল্লচন্দ্র রায়"
+    ],
+    "wikidataId": "Q3351086",
+    "birthYear": 1861,
+    "deathYear": 1944,
+    "isLiving": false,
+    "era": "20th_century",
+    "nationalityCodes": [
+      "IN"
+    ],
+    "regionCode": "south_asia"
+  },
+  "classification": {
+    "occupationIds": [
+      "chemist",
+      "teacher",
+      "entrepreneur",
+      "historian"
+    ],
+    "fieldIds": [
+      "chemistry",
+      "education",
+      "business"
+    ],
+    "impactDomains": [
+      "scientific",
+      "educational",
+      "industrial",
+      "entrepreneurial",
+      "social"
+    ],
+    "tagIds": [
+      "founder",
+      "mentor",
+      "cross_disciplinary"
+    ],
+    "archetypeIds": [
+      "cross_disciplinary_generalist",
+      "entrepreneurial_builder"
+    ],
+    "newTagProposals": []
+  },
+  "sources": [
+    {
+      "id": "src_pcray_wikidata",
+      "kind": "wikidata",
+      "title": "Prafulla Chandra Ray (Q3351086), verified live via the Wikidata API (2026-11-30): English label 'Prafulla Chandra Ray', English description naming him a Bengali chemist, educationist, historian and industrialist (1861-1944), human, born 2 August 1861, died 16 June 1944, Bengali label প্রফুল্লচন্দ্র রায়; no Korean label. Orientation only; not used as support for any row.",
+      "url": "https://www.wikidata.org/wiki/Q3351086"
+    },
+    {
+      "id": "src_pcray_dsb",
+      "kind": "biography",
+      "title": "Varadaraja V. Raman, 'Ray, Prafulla Chandra', Complete Dictionary of Scientific Biography, as published on Encyclopedia.com (entry read). Canonical significance source: Edinburgh doctorate, chemistry teaching and research at Presidency College and the University College of Science, work on mercury nitrites with students, Bengal Chemical and Pharmaceutical Works, the History of Hindu Chemistry and his giving to students and laboratories.",
+      "url": "https://www.encyclopedia.com/science/dictionaries-thesauruses-pictures-and-press-releases/ray-prafulla-chandra"
+    },
+    {
+      "id": "src_pcray_sketch1918",
+      "kind": "biography",
+      "title": "'A Life-Sketch', in Essays and Discourses by Dr. Prafulla Chandra Ray (Madras: G. A. Natesan, 1918), Internet Archive scan (sketch read in full). Publisher's contemporary biography drawing on earlier magazine sketches and appreciations by his pupils; reprints his students' farewell address, a professor's 1888 testimonial, press and scientific notices and passages from Ray's own speeches. Admiring in tone.",
+      "url": "https://archive.org/details/essaysanddiscour00raypiala"
+    },
+    {
+      "id": "src_pcray_zachariah",
+      "kind": "institution",
+      "title": "Benjamin Zachariah, 'The Chemistry of a Bengali Life: Acharya/Sir Prafulla Chandra Ray in his Times and Places' (2006), open-access repository SSOAR (paper read in full). Historian's critical study of his public positions and writings, including their inconsistencies and the scholarly dispute over his history of Hindu chemistry; draws heavily on Ray's memoir.",
+      "url": "https://nbn-resolving.org/urn:nbn:de:0168-ssoar-142121"
+    },
+    {
+      "id": "src_pcray_chakrabarty",
+      "kind": "institution",
+      "title": "Manas Chakrabarty, 'Acharya Prafulla Chandra Ray: A Revisit to His Life and Work (Part-2)', Science and Culture 88 (3-4), 2022, pp. 108-118 (article read for his laboratory, students, societies, industries and writing). Chemist's account citing student writings, contemporary notices in Nature and Ray's autobiography.",
+      "url": "https://scienceandculture-isna.org/uploads/latestIssue/06_Manas_Chakrabarty.pdf"
+    },
+    {
+      "id": "src_pcray_banerjee",
+      "kind": "press",
+      "title": "Soumitro Banerjee, 'Acharya Prafulla Chandra Ray: An epitome of scientific attitude and human values', Breakthrough 15 (1), May 2011, Rare Book Society of India copy (essay read for teaching, research, industry, relief work and way of life). Magazine essay of a science society, openly a tribute.",
+      "url": "https://rarebooksocietyofindia.org/book_archive/196174216674_10156538541621675.pdf"
+    },
+    {
+      "id": "src_pcray_edinburgh",
+      "kind": "institution",
+      "title": "University of Edinburgh, UncoverED, 'Prafulla Chandra Ray' by Vidhipssa Mohan (profile read): studies at Edinburgh, his 1886 prize essay criticising British rule in India, the research school, publications and donations.",
+      "url": "https://edinburgh-global.ed.ac.uk/uncovered/1860-1900/prafulla-chandra-ray"
+    },
+    {
+      "id": "src_pcray_statesman",
+      "kind": "press",
+      "title": "S. K. Bhadra, 'Recalling a great visionary', The Statesman, 3 August 2018 (read): quotes letters from F. G. Donnan and from Ray to former students, and reports his leadership of relief work in the 1922 North Bengal flood with Meghnad Saha as his lieutenant.",
+      "url": "https://www.thestatesman.com/opinion/recalling-a-great-visionary-1502668629.html"
+    }
+  ],
+  "rows": {
+    "cross_domain_range": {
+      "score": 84,
+      "confidence": 0.7,
+      "evidenceType": "documented",
+      "impact": "advantage",
+      "rationale": "[src_pcray_dsb, src_pcray_sketch1918, src_pcray_chakrabarty, src_pcray_zachariah | 1889-1941 | reference biography, contemporary sketch, journal article, historian's study] Alongside chemical research and teaching he wrote a two-volume history of chemistry in India drawing on Sanskrit texts, founded and advised manufacturing firms, was twice president of the Bengali literary academy, later published essays on Shakespeare and took a prominent part in public debate. The separate bodies of work are documented by independent writers."
+    },
+    "impact_motivation": {
+      "score": 82,
+      "confidence": 0.68,
+      "evidenceType": "documented",
+      "impact": "advantage",
+      "rationale": "[src_pcray_sketch1918, src_pcray_dsb, src_pcray_banerjee, src_pcray_edinburgh | 1889-1936 | students' farewell address, reference biography, tribute essay, university profile] His students' farewell address from Presidency College speaks of his readiness to help poor students with advice and money; the reference biography says much of his industrial income went to workers, student stipends, laboratories and scientific bodies; later accounts report monthly stipends, relief fund-raising and a large retirement gift to the Calcutta University chemistry department. The reference biography also describes a wish to apply his science for the benefit of his countrymen. The money figures come from admiring or summary accounts."
+    },
+    "proactive_agency": {
+      "score": 76,
+      "confidence": 0.6,
+      "evidenceType": "documented",
+      "impact": "advantage",
+      "rationale": "[src_pcray_sketch1918, src_pcray_dsb, src_pcray_banerjee | 1882-1921 | contemporary sketch, reference biography, tribute essay] As a student he prepared for the Gilchrist scholarship to Britain without telling his father; as a college teacher on a modest salary he started a chemical and pharmaceutical works with very little capital; in the 1921 Khulna famine, when the government did not act in the account given, he formed a relief committee and raised money. The first two episodes come chiefly from one contemporary sketch and the third from one tribute essay."
+    },
+    "persistence": {
+      "score": 76,
+      "confidence": 0.6,
+      "evidenceType": "documented",
+      "impact": "advantage",
+      "rationale": "[src_pcray_sketch1918, src_pcray_dsb, src_pcray_banerjee | 1887-1918 | contemporary sketch, reference biography, tribute essay] The first volume of his history of Hindu chemistry came out in 1902 after what the 1918 sketch calls fifteen years of study in spare time (the later essay gives about twelve years of manuscript collecting), and a second volume followed; from the 1890s he and his pupils worked on the nitrites for more than two decades, producing a long run of papers. The length of the history work rests largely on his own statement."
+    },
+    "collaboration": {
+      "score": 74,
+      "confidence": 0.6,
+      "evidenceType": "documented",
+      "impact": "advantage",
+      "rationale": "[src_pcray_sketch1918, src_pcray_chakrabarty, src_pcray_dsb | 1900-1918 | contemporary sketch, journal article, reference biography] He made a practice of inviting advanced students into his own research and published with them, publicly said he was prouder that a pupil had made a set of discoveries than he would have been to make them himself, and relied on a pupil for physical measurements his nitrite work lacked; his industrial works was likewise run with colleagues and former students. Credit for the research was shared with those pupils."
+    },
+    "curiosity": {
+      "score": 72,
+      "confidence": 0.54,
+      "evidenceType": "documented",
+      "impact": "advantage",
+      "rationale": "[src_pcray_sketch1918, src_pcray_chakrabarty, src_pcray_dsb | 1874-1930s | contemporary sketch, journal article, reference biography] Kept from school by illness for about two years, he read through the family library; he remained a heavy reader of literature and history and in the 1930s still set aside an hour each afternoon for study; a French book on alchemy drew him into researching the history of chemistry in India."
+    },
+    "analytical_rigor": {
+      "score": 68,
+      "confidence": 0.5,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_pcray_sketch1918, src_pcray_zachariah, src_pcray_dsb | 1888-1908 | testimonial and notices in a contemporary sketch, historian's study, reference biography] His Edinburgh professor described him in 1888 as a careful and accurate analyst; he identified mercurous nitrite through analyses that a contemporary scientific notice called somewhat difficult; the historian reads his history of chemistry as critical of ancient practice, including its mixing with magic, and sceptical of claims that the ancients had anticipated modern science."
+    },
+    "leadership_drive": {
+      "score": 68,
+      "confidence": 0.52,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_pcray_banerjee, src_pcray_statesman, src_pcray_chakrabarty, src_pcray_sketch1918 | 1889-1924 | tribute essay, newspaper article, journal article, contemporary sketch] He built up a research group that became a school of chemists, took charge of relief work after the 1922 North Bengal flood with students and colleagues, and was founder president of the Indian Chemical Society in 1924. Offices alone are not counted; the weight is on the organising."
+    },
+    "resourcefulness": {
+      "score": 66,
+      "confidence": 0.48,
+      "evidenceType": "documented",
+      "impact": "advantage",
+      "rationale": "[src_pcray_sketch1918, src_pcray_banerjee | 1889-1900s | contemporary sketch quoting him, tribute essay] He began his chemical works in dark, cramped rooms with a few hundred rupees while paying off family debts, carried samples to shopkeepers himself according to the later essay, and built up a college research laboratory with scant funds and equipment. The account rests on his own recollection and one tribute."
+    },
+    "independent_thinking": {
+      "score": 68,
+      "confidence": 0.52,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_pcray_zachariah, src_pcray_edinburgh, src_pcray_banerjee | 1886-1935 | historian's study, university profile, tribute essay] As a student he wrote an essay rejecting the view that British rule had enriched India; he attacked caste practice, aired disagreement with Gandhi over the Khilafat question, and in his history of chemistry kept his distance from uncritical praise of the ancient past. Historians disagree about his history of Hindu chemistry, some linking it to a Hindu-centred revivalism that the study cited here disputes."
+    }
+  },
+  "localization": {
+    "displayNames": {
+      "ko-KR": "프라풀라 찬드라 레이"
+    }
+  },
+  "provenance": {
+    "createdAt": "2026-11-30T00:00:00Z",
+    "updatedAt": "2026-11-30T00:00:00Z",
+    "processedBy": "agent",
+    "notes": "portrait_preflight: lead grade PLAUSIBLE, Stage B grade STRONG; lead SURVIVED. The 1918 plate was viewed: printed caption 'DR. PRAFULLA CHANDRA RAY.' under the portrait; title page announces a biographical sketch and a portrait. Item record read (G. A. Natesan, Madras, [1918]; possible-copyright-status NOT_IN_COPYRIGHT; no licence, rights or restriction field); Internet Archive general terms read in an archived copy (scholarship and research wording, noninfringing use). MEDIUM CAVEAT: coarse halftone that appears hand-worked (possibly a retouched photograph or a drawn or painted portrait, with a faint illegible mark at lower right); kind set to historical_depiction at the second review because neither a photographic original nor work from life is established (published in his lifetime, so not a posthumous image); lead review. ALTERNATIVE NOT USED: a sharper captioned photograph, 'specially photographed' for The Modern Review, August 1909, p. 175 (Internet Archive dli.calcutta.09807, leaf n183), because that scan sits in a collection whose host states it is posted for non-commercial purposes; the 1918 route carries no such statement. Commons 'Praphullachandra Ray.jpg' is dated 1917 from a Presidency College centenary volume that appears to be the 1955 publication, so it was not used. EVIDENCE CAVEATS: much conduct detail traces back to his own memoir and speeches, also where later writers repeat it; the 1918 sketch is a publisher's admiring account drawing on pupils; the 2011 essay is a tribute. Historians dispute the reading of his history of Hindu chemistry (Zachariah reports and contests a revivalist reading). Source conflicts not carded: Bengal Chemicals limited company 1901 (reference biography, Banglapedia seen but not cited) or 1902 (tribute essay); second volume of the history 1908 or 1909; the reference biography prints 'mercurous nitrate' where the compound was the nitrite. Speculation about private life met in one source is deliberately ignored; politics, honours and titles are not scored. SELF-CALIBRATION (agent): nine of ten initial rows lowered, none raised, none removed (see handback). KOREAN NAME 프라풀라 찬드라 레이 is an agent transliteration; the same form occurs once in the Korean Wikipedia article on the Bengal Renaissance, with no article or Wikidata label for him; lead review. REGION south_asia; ERA 20th_century."
+  },
+  "portrait": {
+    "status": "found",
+    "url": "/portraits/prafulla-chandra-ray-unknown-1918.jpg",
+    "width": 709,
+    "height": 1000,
+    "source": "Profile portrait of Prafulla Chandra Ray published in his lifetime (maker not credited), printed as the portrait plate captioned 'DR. PRAFULLA CHANDRA RAY.' in Essays and Discourses by Dr. Prafulla Chandra Ray, with a Biographical Sketch and a Portrait (Madras: G. A. Natesan & Co., 1918); Internet Archive scan essaysanddiscour00raypiala, leaf n5, from the University of California Libraries. Cropped inside the printed border (896 x 1264 pixels of the 1644 x 2672 page image) and downscaled to 709 x 1000; not upscaled.",
+    "license": "Public domain: portrait with no credited maker, published in 1918 (public domain in the United States as a pre-1931 publication; Indian term for an uncredited work published in 1918 expired); the Internet Archive item records 'NOT_IN_COPYRIGHT'",
+    "licenseUrl": "https://archive.org/details/essaysanddiscour00raypiala",
+    "attribution": "Maker unknown; portrait plate in Essays and Discourses (G. A. Natesan & Co., Madras, 1918), published in the sitter's lifetime; scan from the University of California Libraries via Internet Archive. The coarse halftone appears drawn or heavily hand-worked, and the book does not say whether it was made from life or after a photograph, so it is presented as a depiction and not as a confirmed likeness from life.",
+    "attributionUrl": "https://archive.org/details/essaysanddiscour00raypiala",
+    "creator": "Unknown; published by G. A. Natesan & Co.",
+    "date": "by 1918 (published 1918)",
+    "kind": "historical_depiction",
+    "sourcePageUrl": "https://archive.org/details/essaysanddiscour00raypiala"
+  }
+}

@@ -1,0 +1,221 @@
+{
+  "schemaVersion": "candidate_v1",
+  "processingVersion": "scoring_rubric_v1",
+  "slug": "andre-reboucas",
+  "status": "evidence_approved",
+  "identity": {
+    "canonicalName": "André Rebouças",
+    "aliases": [
+      "André Pinto Rebouças",
+      "Andre Reboucas",
+      "Andre Pinto Reboucas"
+    ],
+    "wikidataId": "Q373313",
+    "birthYear": 1838,
+    "deathYear": 1898,
+    "isLiving": false,
+    "era": "19th_century",
+    "nationalityCodes": [
+      "BR"
+    ],
+    "regionCode": "latin_america"
+  },
+  "classification": {
+    "occupationIds": [
+      "engineer",
+      "entrepreneur",
+      "teacher",
+      "activist"
+    ],
+    "fieldIds": [
+      "engineering",
+      "business",
+      "education",
+      "social_reform"
+    ],
+    "impactDomains": [
+      "engineering",
+      "social",
+      "entrepreneurial"
+    ],
+    "tagIds": [
+      "advocate",
+      "founder",
+      "cross_disciplinary"
+    ],
+    "archetypeIds": [
+      "technical_innovator",
+      "social_influencer"
+    ],
+    "newTagProposals": []
+  },
+  "sources": [
+    {
+      "id": "src_reboucas_wikidata",
+      "kind": "wikidata",
+      "title": "André Rebouças (Q373313), checked live through the Wikidata API (30 November 2026): human; English description 'Brazilian civil engineer and activist (1838-1898)'; born 13 January 1838, died 9 April 1898; no Korean label. Orientation and identity only; not used as support for any row.",
+      "url": "https://www.wikidata.org/wiki/Q373313"
+    },
+    {
+      "id": "src_reboucas_conrad",
+      "kind": "biography",
+      "title": "Robert Edgar Conrad, 'Rebouças, André (1838-1898)', Encyclopedia of Latin American History and Culture (read in full on Encyclopedia.com). Reference biography and CANONICAL SIGNIFICANCE SOURCE: Brazilian abolitionist, engineer, teacher and advocate of land reform; supervised major engineering projects including railroads and docks in Rio de Janeiro, taught at the Polytechnic School, and in the 1880s wrote articles, pamphlets and manifestos, helped create immigrationist and antislavery organizations, advised fellow reformers, donated his wealth to the cause and then pressed for popular education and the land programme he called rural democracy. It gives 9 May 1898 as the death date, which differs from Wikidata (9 April).",
+      "url": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/reboucas-andre-1838-1898"
+    },
+    {
+      "id": "src_reboucas_telles",
+      "kind": "institution",
+      "title": "Pedro Carlos da Silva Telles, 'O porto do Rio de Janeiro - Séculos XIX e XX', Revista Marítima Brasileira, 2006 (Brazilian Navy journals portal; passages on Rebouças read in Portuguese). Engineering history of the port: he directed construction of the customs dock from 1866 to 1872, proposed using Portland cement there in November 1866 and planned and ran experiments on mix proportions, strength and setting time with specimens and equipment he designed, and drew the 1867 project from which the Dom Pedro II Docks Company grew; that company began works in 1871, built only a small part and was dissolved in 1876 over financial problems. Relies partly on Sidney Santos's biography and on Rebouças's own 1867 technical article.",
+      "url": "https://www.portaldeperiodicos.marinha.mil.br/index.php/revistamaritima/article/download/8090/7511/27574"
+    },
+    {
+      "id": "src_reboucas_vieira",
+      "kind": "institution",
+      "title": "Nívea Silva Vieira, 'André Rebouças: o intelectual orgânico dos Negociantes', conference paper in the proceedings of the Brazilian National History Association (ANPUH) symposium, 2019 (read in full in Portuguese). Critical study of his port ventures: from 1862 he and his brother argued in the press for handing the Rio port to a private company, drafted the basis of the 1869 concessions law and of two dock companies' statutes, was involved, directly or indirectly, in running six port companies and several other ventures between 1866 and 1876, sought support from legislators, investors and the imperial circle, and answered complaints about high tariffs and slow service in the press and in an 1870 book; merchants and newspapers accused the customs dock contract of favouritism and the company left much of the contracted work undone. Draws heavily on Alexandro Trindade's thesis and on Rebouças's published diary and books.",
+      "url": "https://anpuh.org.br/uploads/anais-simposios/pdf/2019-01/1548875178_cce9cfc63923777877bbd487530c2565.pdf"
+    },
+    {
+      "id": "src_reboucas_furtado",
+      "kind": "institution",
+      "title": "Janaina Lacerda Furtado, 'O engenheiro e o político: ... Francisco Pereira Passos', Revista da Sociedade Brasileira de História da Ciência, vol. 4 no. 2, 2006 (passages on Rebouças read in Portuguese). A study of a rival engineer's career, so Rebouças appears from outside: charged with studying the city's water supply, he organised a private company and a project co-authored with his brother Antônio; the minister was slow, other engineers including Pereira Passos opposed it, proposed wells on private land met strong resistance, and when the minister halted him Rebouças went directly to the finance minister Itaboraí, who reversed the order; hostility between the Rebouças brothers and engineers tied to the first minister grew.",
+      "url": "https://rbhciencia.emnuvens.com.br/rsbhc/article/download/602/527/1073"
+    },
+    {
+      "id": "src_reboucas_brito",
+      "kind": "institution",
+      "title": "Luciana da Cruz Brito, '\"Mr. Perpetual Motion\" enfrenta o Jim Crow: André Rebouças e sua passagem pelos Estados Unidos no pós-abolição', Estudos Históricos, vol. 32, no. 66, 2019 (SciELO; read in Portuguese). Based on his diary and United States newspapers: in 1873, after losing his post in the dock company he had created, he made a study tour; refused rooms in New York and barred from the opera because of his colour, he turned to the consulate and friends and still visited the shipyards, cotton mills, bridges and other works he had planned to see; a journal employee suggested headlining his tour 'Mr. Perpetual Motion'. Also discusses why his diary says so little about segregation.",
+      "url": "https://www.scielo.br/j/eh/a/gJF7wtzzzwWHLtj7nRtLp7q/"
+    },
+    {
+      "id": "src_reboucas_silva_barreto",
+      "kind": "institution",
+      "title": "Wladimir Barbosa da Silva and Maria Renilda Barreto, 'André Rebouças Beyond the Atlantic: The Racism and Sociability Network of a Black Nineteenth-Century Engineer', HoST - Journal of History of Science and Technology, vol. 17, no. 2, 2023 (open access; read in full). Uses his diaries, writings and newspapers: denial of a state study trip in 1861 and a ministry dispute over the water project, his 1867 slave-tax study, 1870 statutes for protecting freed people, antislavery organisations of 1880-1883, a programme of land tax, technical and rural schooling and land for freed people and immigrants that political and farming elites rejected, and use of a network of letters of introduction on his 1873 tour.",
+      "url": "https://doi.org/10.2478/host-2023-0011"
+    },
+    {
+      "id": "src_reboucas_mattos",
+      "kind": "biography",
+      "title": "Hebe Mattos, '\"The East River Reminds Me of the Paraná\": Racism, Subjectivity, and Transnational Political Action in the Life of André Rebouças', chapter 12 of The Boundaries of Freedom (Cambridge University Press, 2022; open reading view, read substantially). Reads his diary and letters: a self-narrative that avoided colour until his exile, when in 1891 he first called himself 'the negro André'; articles proposing free labour and smallholdings in the 1870s; a journey to Africa in 1892 that he framed as an antislavery and scientific mission, where his early confidence in British rule gave way to a detailed written denunciation of its racial laws.",
+      "url": "https://www.cambridge.org/core/product/F45165FF20C2BFCD96C46AC58C5966ED/core-reader"
+    }
+  ],
+  "rows": {
+    "proactive_agency": {
+      "score": 78,
+      "confidence": 0.68,
+      "evidenceType": "documented",
+      "impact": "advantage",
+      "rationale": "[src_reboucas_vieira, src_reboucas_telles, src_reboucas_furtado, src_reboucas_mattos | 1862-1892 | conference paper, engineering history, history-of-science article, book chapter] He repeatedly started things himself: newspaper articles with his brother for a privately run port from 1862, the draft basis of the 1869 concessions law, studies and merchant recruitment for dock companies, the 1867 project behind the Dom Pedro II Docks, a direct appeal to the finance minister when another minister halted his water work, and a journey to Africa in 1892 with an antislavery aim. Four accounts from different angles agree on the pattern; his partnerships and access to the imperial circle share the credit for what was achieved."
+    },
+    "impact_motivation": {
+      "score": 78,
+      "confidence": 0.66,
+      "evidenceType": "documented",
+      "impact": "advantage",
+      "rationale": "[src_reboucas_conrad, src_reboucas_silva_barreto, src_reboucas_mattos | 1867-1893 | reference biography, journal article, book chapter] Over about a quarter century he put work into changes meant to benefit others: a slave-tax study in 1867, statutes to protect and school freed people in 1870, antislavery organisations, articles and manifestos in the 1880s, giving his wealth to the cause, a land and schooling programme for freed people and immigrants, and a later antislavery mission to Africa. His own writings underlie much of the account of motive, and his abolitionism grew after years devoted mainly to business."
+    },
+    "cross_domain_range": {
+      "score": 74,
+      "confidence": 0.62,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_reboucas_conrad, src_reboucas_vieira, src_reboucas_telles, src_reboucas_silva_barreto | 1862-1888 | reference biography, conference paper, engineering history, journal article] He worked across docks, railways, forts and water supply, organised and managed companies, taught at the Polytechnic School and wrote on taxation, agriculture, schooling and abolition, with substantial work in each. Military and public engineering of the period often spread men across several tasks, so the breadth is read as a clear lean, not an extreme."
+    },
+    "experimentation": {
+      "score": 66,
+      "confidence": 0.48,
+      "evidenceType": "documented",
+      "impact": "advantage",
+      "rationale": "[src_reboucas_telles | 1866-1867 | engineering history] Having proposed Portland cement for the customs dock, then little known in Brazil, he planned and ran a series of tests on mix proportions, tensile and compressive strength and setting time, designing specimens and testing apparatus, and published the results in 1867. The episode is concrete but rests on one engineering historian drawing on a biography and on his own article."
+    },
+    "analytical_rigor": {
+      "score": 62,
+      "confidence": 0.45,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_reboucas_telles, src_reboucas_silva_barreto | 1866-1879 | engineering history, journal article] The measured cement trials and a point-by-point 1879 argument for taxing land by area, which turns on what can actually be surveyed and verified, show a methodical way of reasoning. There are only two instances, both reaching us largely through his own technical and polemical writing, and no outside assessment of the quality of the analysis."
+    },
+    "curiosity": {
+      "score": 68,
+      "confidence": 0.48,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_reboucas_brito, src_reboucas_silva_barreto, src_reboucas_mattos | 1861-1873 | journal articles, book chapter] On European study travel and again in 1873 he sought out ports, factories, mines, bridges, shipyards and learned institutions, continued the planned visits after being refused rooms and service in the United States, and was noted by a New York journal employee for constant movement. Three historians agree, but all read chiefly the same diary, so the confidence is held down."
+    },
+    "persistence": {
+      "score": 66,
+      "confidence": 0.5,
+      "evidenceType": "strong_inference",
+      "impact": "dual_edged",
+      "rationale": "[src_reboucas_vieira, src_reboucas_telles, src_reboucas_silva_barreto, src_reboucas_brito | 1862-1888 | conference paper, engineering history, journal articles] He pursued private port reform from 1862 through a war interruption and a difficult company formation, kept his 1873 study programme going against repeated refusals, and returned to land and schooling reform for many years although political and farming elites rejected it. The dock companies left much of their planned work unfinished, and he moved to new causes and places, so the pattern is moderate."
+    },
+    "conflict_tolerance": {
+      "score": 66,
+      "confidence": 0.52,
+      "evidenceType": "documented",
+      "impact": "dual_edged",
+      "rationale": "[src_reboucas_vieira, src_reboucas_furtado, src_reboucas_silva_barreto | 1870-1871 | conference paper, history-of-science article, journal article] As manager he answered merchant and newspaper attacks on the dock company in the press and in a book, told a new finance minister who had ordered an inquiry, by his own diary, that he would defend the company, and went over one minister to another on the water works, after which hostility with other engineers grew. Defending the company was also part of his paid role."
+    },
+    "persuasiveness": {
+      "score": 56,
+      "confidence": 0.42,
+      "evidenceType": "strong_inference",
+      "impact": "dual_edged",
+      "rationale": "[src_reboucas_vieira, src_reboucas_silva_barreto | 1862-1888 | conference paper, journal article] His press campaign, draft texts and lobbying helped bring merchants into the dock ventures and fed the concessions law, yet merchants soon turned against the company and his wider social programme was not adopted. Connections to ministers and the imperial family make it hard to separate argument from access, so only a slight lean is scored."
+    },
+    "systems_abstraction": {
+      "score": 66,
+      "confidence": 0.46,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_reboucas_silva_barreto, src_reboucas_mattos | 1870-1888 | journal article, book chapter] He tied ports to railways, and linked land taxation, subdivision of estates, technical and rural schooling and the future of freed people and immigrants into one programme that he called rural democracy. Both accounts interpret his own writings, and neither tests how coherent the scheme was in practice."
+    },
+    "independent_thinking": {
+      "score": 62,
+      "confidence": 0.45,
+      "evidenceType": "strong_inference",
+      "impact": "dual_edged",
+      "rationale": "[src_reboucas_silva_barreto, src_reboucas_vieira, src_reboucas_mattos | 1870-1888 | journal article, conference paper, book chapter] His proposals to tax and divide large estates ran against the interests of the landowning elite and drew criticism. Against this, the critical study places his business years close to the leading merchants' interests, and his diary long followed the prevailing silence about colour, so the lean is moderate."
+    },
+    "belief_updating": {
+      "score": 60,
+      "confidence": 0.42,
+      "evidenceType": "strong_inference",
+      "impact": "neutral",
+      "rationale": "[src_reboucas_mattos, src_reboucas_silva_barreto | 1891-1892 | book chapter, journal article] His letters show two revisions: after years of writing about himself without reference to colour he began in 1891 to call himself a Black man, and within 1892 his initial confidence in British rule in southern Africa turned into a detailed written denunciation of its racial laws. One historian's reading of the correspondence, and another study stresses that his awareness of racial barriers ran through his whole life."
+    },
+    "collaboration": {
+      "score": 58,
+      "confidence": 0.45,
+      "evidenceType": "strong_inference",
+      "impact": "neutral",
+      "rationale": "[src_reboucas_furtado, src_reboucas_vieira, src_reboucas_silva_barreto | 1866-1888 | history-of-science article, conference paper, journal article] He worked jointly with his brother Antônio on engineering projects, built companies with merchant partners and joined others in antislavery and immigration societies. The same record shows friction with fellow engineers and weak control over business partners, so the score stays near the middle."
+    }
+  },
+  "localization": {
+    "displayNames": {
+      "ko-KR": "안드레 헤보사스"
+    }
+  },
+  "portrait": {
+    "status": "found",
+    "url": "/portraits/andre-reboucas-unknown-1927.jpg",
+    "width": 706,
+    "height": 940,
+    "source": "Unsigned pen drawing printed with the caption 'André Rebouças' on a plate of four captioned portraits in Oliveira Lima, O Imperio Brazileiro, 1822-1889 (São Paulo: Comp. Melhoramentos de São Paulo, 1927), University of Texas at Austin library copy scanned by the Internet Archive (item oimperiobrazilei0000oliv, image 140). The file is a crop of the 1880 x 3057 pixel page image to the drawing's ruled frame (706 x 940), not resized and not upscaled.",
+    "license": "Public domain by age: unsigned illustration in a book published in Brazil in 1927 (before 1931, so public domain in the United States; the Brazilian term for an anonymous work has expired); the scan's item record states no rights restriction",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "attribution": "Unsigned drawing, a later depiction printed in 1927 after his death and not a documented lifetime likeness; plate in Oliveira Lima, O Imperio Brazileiro (Comp. Melhoramentos de São Paulo, 1927); scan: Internet Archive, University of Texas at Austin copy (cropped).",
+    "attributionUrl": "https://archive.org/details/oimperiobrazilei0000oliv",
+    "creator": "Unknown artist",
+    "date": "printed 1927; date of the drawing unknown",
+    "kind": "historical_depiction",
+    "sourcePageUrl": "https://archive.org/details/oimperiobrazilei0000oliv"
+  },
+  "provenance": {
+    "createdAt": "2026-11-30T00:00:00Z",
+    "updatedAt": "2026-11-30T00:00:00Z",
+    "processedBy": "agent",
+    "notes": "portrait_preflight: PLAUSIBLE (lead: oil portrait attributed to Rodolfo Bernardelli, Museu Historico Nacional, registry 3670). LEAD NOT USED, replaced. The museum's own catalogue record (found now; preflight search had missed it) dates the oil to 1897 (Google Arts & Culture says circa 1885) and carries no rights field, while the museum catalogue's image-use page says commercial and publication uses follow an Ibram norm governing authorisation requests and asks users to make contact; the norm it links (RN 15/2022) makes public-domain files free including for commercial use. Because the holder's page and the linked norm do not read the same, an independent open route was preferred: the captioned 1927 book plate (Oliveira Lima, O Imperio Brazileiro), an unsigned drawing, labelled historical_depiction, not a documented lifetime likeness. The Pinterest-sourced Commons photographs have no usable provenance and were not used. Identity: Q373313 verified live (born 13 January 1838, died 9 April 1898; one reference encyclopedia gives 9 May, not carded). Korean name is a transliteration (no established Korean usage found). Evidence caveats: several rows rest on his own diary and writings read by different historians; abolitionism and engineering both carded; death circumstances are not used. Entrepreneurial controversy (dock contract accused of favouritism, high tariffs, unfinished works) is recorded in a source title and the lead handback, not scored as a separate trait."
+  }
+}

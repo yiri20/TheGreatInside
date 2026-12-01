@@ -16302,4 +16302,401 @@ export const PERSON_EDITORIAL: Record<string, PersonEditorial> = {
       { id: "yoshida-shoin-turning-point-1", textKey: "yoshida-shoin.turning_point.1", interpretationKey: "yoshida-shoin.interpretation.turning_point.1", attributeId: "persistence", sourceIds: ["src_yoshida_tomoda", "src_yoshida_maeda", "src_yoshida_ndl_portrait"] },
     ],
   },
+  "ahn-chang-ho": {
+    achievements: [
+      { id: "ahn-chang-ho-achievement-1", textKey: "ahn-chang-ho.achievement.1", sourceIds: ["src_ahn_ency", "src_ahn_lee2006", "src_ahn_pak"] },
+      { id: "ahn-chang-ho-achievement-2", textKey: "ahn-chang-ho.achievement.2", sourceIds: ["src_ahn_ency", "src_ahn_seoul", "src_ahn_pak"] },
+      { id: "ahn-chang-ho-achievement-3", textKey: "ahn-chang-ho.achievement.3", sourceIds: ["src_ahn_ency", "src_ahn_pak"] },
+    ],
+    moments: [
+      { id: "ahn-chang-ho-moment-1", textKey: "ahn-chang-ho.moment.1", interpretationKey: "ahn-chang-ho.interpretation.moment.1", attributeId: "collaboration", sourceIds: ["src_ahn_lee2007"] },
+      { id: "ahn-chang-ho-moment-2", textKey: "ahn-chang-ho.moment.2", interpretationKey: "ahn-chang-ho.interpretation.moment.2", attributeId: "proactive_agency", sourceIds: ["src_ahn_pachappa"] },
+    ],
+    turningPoints: [
+      { id: "ahn-chang-ho-turning-point-1", textKey: "ahn-chang-ho.turning_point.1", interpretationKey: "ahn-chang-ho.interpretation.turning_point.1", attributeId: "persistence", sourceIds: ["src_ahn_ency"] },
+    ],
+  },
+  "aletta-jacobs": {
+    achievements: [
+      { id: "aletta-jacobs-achievement-1", textKey: "aletta-jacobs.achievement.1", sourceIds: ["src_jacobs_dvn", "src_jacobs_jwa", "src_jacobs_york", "src_jacobs_berman"] },
+      { id: "aletta-jacobs-achievement-2", textKey: "aletta-jacobs.achievement.2", sourceIds: ["src_jacobs_dvn", "src_jacobs_jwa", "src_jacobs_atria", "src_jacobs_york"] },
+      { id: "aletta-jacobs-achievement-3", textKey: "aletta-jacobs.achievement.3", sourceIds: ["src_jacobs_dvn", "src_jacobs_jwa"] },
+    ],
+    moments: [
+      { id: "aletta-jacobs-moment-1", textKey: "aletta-jacobs.moment.1", interpretationKey: "aletta-jacobs.interpretation.moment.1", attributeId: "persistence", sourceIds: ["src_jacobs_dvn", "src_jacobs_york"] },
+      { id: "aletta-jacobs-moment-2", textKey: "aletta-jacobs.moment.2", interpretationKey: "aletta-jacobs.interpretation.moment.2", attributeId: "planning_orientation", sourceIds: ["src_jacobs_dvn"] },
+    ],
+    turningPoints: [
+      { id: "aletta-jacobs-turning-point-1", textKey: "aletta-jacobs.turning_point.1", interpretationKey: "aletta-jacobs.interpretation.turning_point.1", attributeId: "proactive_agency", sourceIds: ["src_jacobs_dvn", "src_jacobs_york"] },
+    ],
+  },
+  "alexandrine-tinne": {
+    achievements: [
+      { id: "alexandrine-tinne-achievement-1", textKey: "alexandrine-tinne.achievement.1", sourceIds: ["src_tinne_dvn", "src_tinne_leiden", "src_tinne_adb"] },
+      { id: "alexandrine-tinne-achievement-2", textKey: "alexandrine-tinne.achievement.2", sourceIds: ["src_tinne_dvn", "src_tinne_lindahall"] },
+      { id: "alexandrine-tinne-achievement-3", textKey: "alexandrine-tinne.achievement.3", sourceIds: ["src_tinne_ubl", "src_tinne_wbooks", "src_tinne_leiden"] },
+    ],
+    moments: [
+      { id: "alexandrine-tinne-moment-1", textKey: "alexandrine-tinne.moment.1", interpretationKey: "alexandrine-tinne.interpretation.moment.1", attributeId: "experimentation", sourceIds: ["src_tinne_ubl", "src_tinne_wbooks"] },
+      { id: "alexandrine-tinne-moment-2", textKey: "alexandrine-tinne.moment.2", interpretationKey: "alexandrine-tinne.interpretation.moment.2", attributeId: "curiosity", sourceIds: ["src_tinne_adb"] },
+    ],
+    turningPoints: [
+      { id: "alexandrine-tinne-turning-point-1", textKey: "alexandrine-tinne.turning_point.1", interpretationKey: "alexandrine-tinne.interpretation.turning_point.1", attributeId: "autonomy_need", sourceIds: ["src_tinne_dvn", "src_tinne_adb", "src_tinne_ubl"] },
+    ],
+  },
+  "alikhan-bukeikhanov": {
+    achievements: [
+      { id: "alikhan-bukeikhanov-achievement-1", textKey: "alikhan-bukeikhanov.achievement.1", sourceIds: ["src_bukei_saktaganova", "src_bukei_tustikbay", "src_bukei_akkuly"] },
+      { id: "alikhan-bukeikhanov-achievement-2", textKey: "alikhan-bukeikhanov.achievement.2", sourceIds: ["src_bukei_shvetsov", "src_bukei_uyama", "src_bukei_akkuly"] },
+      { id: "alikhan-bukeikhanov-achievement-3", textKey: "alikhan-bukeikhanov.achievement.3", sourceIds: ["src_bukei_uyama", "src_bukei_akkuly"] },
+    ],
+    moments: [
+      { id: "alikhan-bukeikhanov-moment-1", textKey: "alikhan-bukeikhanov.moment.1", interpretationKey: "alikhan-bukeikhanov.interpretation.moment.1", attributeId: "proactive_agency", sourceIds: ["src_bukei_sarmanova"] },
+      { id: "alikhan-bukeikhanov-moment-2", textKey: "alikhan-bukeikhanov.moment.2", interpretationKey: "alikhan-bukeikhanov.interpretation.moment.2", attributeId: "independent_thinking", sourceIds: ["src_bukei_uyama", "src_bukei_tustikbay"] },
+    ],
+    turningPoints: [
+      { id: "alikhan-bukeikhanov-turning-point-1", textKey: "alikhan-bukeikhanov.turning_point.1", interpretationKey: "alikhan-bukeikhanov.interpretation.turning_point.1", attributeId: "persistence", sourceIds: ["src_bukei_uyama", "src_bukei_prison", "src_bukei_akkuly"] },
+    ],
+  },
+  "andre-reboucas": {
+    achievements: [
+      { id: "andre-reboucas-achievement-1", textKey: "andre-reboucas.achievement.1", sourceIds: ["src_reboucas_telles"] },
+      { id: "andre-reboucas-achievement-2", textKey: "andre-reboucas.achievement.2", sourceIds: ["src_reboucas_conrad", "src_reboucas_silva_barreto"] },
+    ],
+    moments: [
+      { id: "andre-reboucas-moment-1", textKey: "andre-reboucas.moment.1", interpretationKey: "andre-reboucas.interpretation.moment.1", attributeId: "experimentation", sourceIds: ["src_reboucas_telles"] },
+      { id: "andre-reboucas-moment-2", textKey: "andre-reboucas.moment.2", interpretationKey: "andre-reboucas.interpretation.moment.2", attributeId: "persistence", sourceIds: ["src_reboucas_brito", "src_reboucas_mattos"] },
+    ],
+    turningPoints: [
+      { id: "andre-reboucas-turning-point-1", textKey: "andre-reboucas.turning_point.1", interpretationKey: "andre-reboucas.interpretation.turning_point.1", attributeId: "belief_updating", sourceIds: ["src_reboucas_mattos"] },
+    ],
+  },
+  "apolo-kagwa": {
+    achievements: [
+      { id: "apolo-kagwa-achievement-1", textKey: "apolo-kagwa.achievement.1", sourceIds: ["src_kagwa_fitzsimons", "src_kagwa_dacb", "src_kagwa_stevens"] },
+      { id: "apolo-kagwa-achievement-2", textKey: "apolo-kagwa.achievement.2", sourceIds: ["src_kagwa_fitzsimons"] },
+      { id: "apolo-kagwa-achievement-3", textKey: "apolo-kagwa.achievement.3", sourceIds: ["src_kagwa_stevens", "src_kagwa_ashe", "src_kagwa_dacb"] },
+    ],
+    moments: [
+      { id: "apolo-kagwa-moment-1", textKey: "apolo-kagwa.moment.1", interpretationKey: "apolo-kagwa.interpretation.moment.1", attributeId: "curiosity", sourceIds: ["src_kagwa_roscoe"] },
+      { id: "apolo-kagwa-moment-2", textKey: "apolo-kagwa.moment.2", interpretationKey: "apolo-kagwa.interpretation.moment.2", attributeId: "adaptability", sourceIds: ["src_kagwa_johnston"] },
+    ],
+    turningPoints: [
+      { id: "apolo-kagwa-turning-point-1", textKey: "apolo-kagwa.turning_point.1", interpretationKey: "apolo-kagwa.interpretation.turning_point.1", attributeId: "conflict_tolerance", sourceIds: ["src_kagwa_fitzsimons", "src_kagwa_dacb"] },
+    ],
+    complexities: [
+      { id: "apolo-kagwa-complexities-1", textKey: "apolo-kagwa.complexities.1", sourceIds: ["src_kagwa_fitzsimons", "src_kagwa_dacb", "src_kagwa_stevens"] },
+    ],
+  },
+  "cornelia-sorabji": {
+    achievements: [
+      { id: "cornelia-sorabji-achievement-1", textKey: "cornelia-sorabji.achievement.1", sourceIds: ["src_sorabji_innertemple"] },
+      { id: "cornelia-sorabji-achievement-2", textKey: "cornelia-sorabji.achievement.2", sourceIds: ["src_sorabji_lincolns", "src_sorabji_innertemple", "src_sorabji_mossman"] },
+      { id: "cornelia-sorabji-achievement-3", textKey: "cornelia-sorabji.achievement.3", sourceIds: ["src_sorabji_lincolns", "src_sorabji_innertemple"] },
+    ],
+    moments: [
+      { id: "cornelia-sorabji-moment-1", textKey: "cornelia-sorabji.moment.1", interpretationKey: "cornelia-sorabji.interpretation.moment.1", attributeId: "resourcefulness", sourceIds: ["src_sorabji_gresham"] },
+      { id: "cornelia-sorabji-moment-2", textKey: "cornelia-sorabji.moment.2", interpretationKey: "cornelia-sorabji.interpretation.moment.2", attributeId: "risk_tolerance", sourceIds: ["src_sorabji_gresham"] },
+    ],
+    turningPoints: [
+      { id: "cornelia-sorabji-turning-point-1", textKey: "cornelia-sorabji.turning_point.1", interpretationKey: "cornelia-sorabji.interpretation.turning_point.1", attributeId: "proactive_agency", sourceIds: ["src_sorabji_gresham", "src_sorabji_innertemple", "src_sorabji_mossman"] },
+    ],
+  },
+  "edmonia-lewis": {
+    achievements: [
+      { id: "edmonia-lewis-achievement-1", textKey: "edmonia-lewis.achievement.1", sourceIds: ["src_lewis_saam", "src_lewis_britannica", "src_lewis_panorama"] },
+      { id: "edmonia-lewis-achievement-2", textKey: "edmonia-lewis.achievement.2", sourceIds: ["src_lewis_smithmag", "src_lewis_britannica", "src_lewis_stanford"] },
+      { id: "edmonia-lewis-achievement-3", textKey: "edmonia-lewis.achievement.3", sourceIds: ["src_lewis_smithmag", "src_lewis_britannica"] },
+    ],
+    moments: [
+      { id: "edmonia-lewis-moment-1", textKey: "edmonia-lewis.moment.1", interpretationKey: "edmonia-lewis.interpretation.moment.1", attributeId: "risk_tolerance", sourceIds: ["src_lewis_artsy", "src_lewis_stanford"] },
+      { id: "edmonia-lewis-moment-2", textKey: "edmonia-lewis.moment.2", interpretationKey: "edmonia-lewis.interpretation.moment.2", attributeId: "persistence", sourceIds: ["src_lewis_smithmag"] },
+    ],
+    turningPoints: [
+      { id: "edmonia-lewis-turning-point-1", textKey: "edmonia-lewis.turning_point.1", interpretationKey: "edmonia-lewis.interpretation.turning_point.1", attributeId: "proactive_agency", sourceIds: ["src_lewis_britannica", "src_lewis_smithmag", "src_lewis_panorama"] },
+    ],
+  },
+  "edward-wilmot-blyden": {
+    achievements: [
+      { id: "edward-wilmot-blyden-achievement-1", textKey: "edward-wilmot-blyden.achievement.1", sourceIds: ["src_blyden_lynch", "src_blyden_encyc", "src_blyden_pawlikova"] },
+      { id: "edward-wilmot-blyden-achievement-2", textKey: "edward-wilmot-blyden.achievement.2", sourceIds: ["src_blyden_lynch", "src_blyden_pawlikova", "src_blyden_encyc"] },
+      { id: "edward-wilmot-blyden-achievement-3", textKey: "edward-wilmot-blyden.achievement.3", sourceIds: ["src_blyden_lynch", "src_blyden_encyc"] },
+    ],
+    moments: [
+      { id: "edward-wilmot-blyden-moment-1", textKey: "edward-wilmot-blyden.moment.1", interpretationKey: "edward-wilmot-blyden.interpretation.moment.1", attributeId: "mastery_orientation", sourceIds: ["src_blyden_lewis", "src_blyden_pawlikova"] },
+      { id: "edward-wilmot-blyden-moment-2", textKey: "edward-wilmot-blyden.moment.2", interpretationKey: "edward-wilmot-blyden.interpretation.moment.2", attributeId: "proactive_agency", sourceIds: ["src_blyden_lynch"] },
+    ],
+    turningPoints: [
+      { id: "edward-wilmot-blyden-turning-point-1", textKey: "edward-wilmot-blyden.turning_point.1", interpretationKey: "edward-wilmot-blyden.interpretation.turning_point.1", attributeId: "conflict_tolerance", sourceIds: ["src_blyden_lynch"] },
+    ],
+  },
+  "florence-bascom": {
+    achievements: [
+      { id: "florence-bascom-achievement-1", textKey: "florence-bascom.achievement.1", sourceIds: ["src_bascom_knopf", "src_bascom_schneiderman"] },
+      { id: "florence-bascom-achievement-2", textKey: "florence-bascom.achievement.2", sourceIds: ["src_bascom_bulletin", "src_bascom_schneiderman", "src_bascom_knopf"] },
+      { id: "florence-bascom-achievement-3", textKey: "florence-bascom.achievement.3", sourceIds: ["src_bascom_schneiderman", "src_bascom_knopf"] },
+    ],
+    moments: [
+      { id: "florence-bascom-moment-1", textKey: "florence-bascom.moment.1", interpretationKey: "florence-bascom.interpretation.moment.1", attributeId: "discipline", sourceIds: ["src_bascom_knopf"] },
+      { id: "florence-bascom-moment-2", textKey: "florence-bascom.moment.2", interpretationKey: "florence-bascom.interpretation.moment.2", attributeId: "conflict_tolerance", sourceIds: ["src_bascom_schafer", "src_bascom_nps"] },
+    ],
+    turningPoints: [
+      { id: "florence-bascom-turning-point-1", textKey: "florence-bascom.turning_point.1", interpretationKey: "florence-bascom.interpretation.turning_point.1", attributeId: "proactive_agency", sourceIds: ["src_bascom_jhu", "src_bascom_schafer"] },
+    ],
+  },
+  "harriet-quimby": {
+    achievements: [
+      { id: "harriet-quimby-achievement-1", textKey: "harriet-quimby.achievement.1", sourceIds: ["src_quimby_nyt1912", "src_quimby_wwh", "src_quimby_nasm"] },
+      { id: "harriet-quimby-achievement-2", textKey: "harriet-quimby.achievement.2", sourceIds: ["src_quimby_flight1912", "src_quimby_leslies1912", "src_quimby_wwh"] },
+      { id: "harriet-quimby-achievement-3", textKey: "harriet-quimby.achievement.3", sourceIds: ["src_quimby_wwh", "src_quimby_faa", "src_quimby_leslies1912"] },
+    ],
+    moments: [
+      { id: "harriet-quimby-moment-1", textKey: "harriet-quimby.moment.1", interpretationKey: "harriet-quimby.interpretation.moment.1", attributeId: "persistence", sourceIds: ["src_quimby_nyt1912", "src_quimby_nasm"] },
+      { id: "harriet-quimby-moment-2", textKey: "harriet-quimby.moment.2", interpretationKey: "harriet-quimby.interpretation.moment.2", attributeId: "achievement_drive", sourceIds: ["src_quimby_nova"] },
+    ],
+    turningPoints: [
+      { id: "harriet-quimby-turning-point-1", textKey: "harriet-quimby.turning_point.1", interpretationKey: "harriet-quimby.interpretation.turning_point.1", attributeId: "proactive_agency", sourceIds: ["src_quimby_wwh", "src_quimby_nova", "src_quimby_faa"] },
+    ],
+  },
+  "helene-schjerfbeck": {
+    achievements: [
+      { id: "helene-schjerfbeck-achievement-1", textKey: "helene-schjerfbeck.achievement.1", sourceIds: ["src_schjerfbeck_lex", "src_schjerfbeck_snl", "src_schjerfbeck_bonsdorff"] },
+      { id: "helene-schjerfbeck-achievement-2", textKey: "helene-schjerfbeck.achievement.2", sourceIds: ["src_schjerfbeck_bonsdorff", "src_schjerfbeck_lex"] },
+      { id: "helene-schjerfbeck-achievement-3", textKey: "helene-schjerfbeck.achievement.3", sourceIds: ["src_schjerfbeck_bonsdorff", "src_schjerfbeck_artnews", "src_schjerfbeck_studio"] },
+    ],
+    moments: [
+      { id: "helene-schjerfbeck-moment-1", textKey: "helene-schjerfbeck.moment.1", interpretationKey: "helene-schjerfbeck.interpretation.moment.1", attributeId: "experimentation", sourceIds: ["src_schjerfbeck_bonsdorff", "src_schjerfbeck_studio"] },
+      { id: "helene-schjerfbeck-moment-2", textKey: "helene-schjerfbeck.moment.2", interpretationKey: "helene-schjerfbeck.interpretation.moment.2", attributeId: "curiosity", sourceIds: ["src_schjerfbeck_bonsdorff"] },
+    ],
+    turningPoints: [
+      { id: "helene-schjerfbeck-turning-point-1", textKey: "helene-schjerfbeck.turning_point.1", interpretationKey: "helene-schjerfbeck.interpretation.turning_point.1", attributeId: "autonomy_need", sourceIds: ["src_schjerfbeck_bonsdorff", "src_schjerfbeck_apollo", "src_schjerfbeck_brooklyn"] },
+    ],
+  },
+  "ida-kahn": {
+    achievements: [
+      { id: "ida-kahn-achievement-1", textKey: "ida-kahn.achievement.1", sourceIds: ["src_ida_kahn_bdcc", "src_ida_kahn_burton", "src_ida_kahn_isham", "src_ida_kahn_cwr"] },
+      { id: "ida-kahn-achievement-2", textKey: "ida-kahn.achievement.2", sourceIds: ["src_ida_kahn_bdcc", "src_ida_kahn_burton"] },
+    ],
+    moments: [
+      { id: "ida-kahn-moment-1", textKey: "ida-kahn.moment.1", interpretationKey: "ida-kahn.interpretation.moment.1", attributeId: "risk_tolerance", sourceIds: ["src_ida_kahn_burton"] },
+      { id: "ida-kahn-moment-2", textKey: "ida-kahn.moment.2", interpretationKey: "ida-kahn.interpretation.moment.2", attributeId: "resourcefulness", sourceIds: ["src_ida_kahn_isham"] },
+    ],
+    turningPoints: [
+      { id: "ida-kahn-turning-point-1", textKey: "ida-kahn.turning_point.1", interpretationKey: "ida-kahn.interpretation.turning_point.1", attributeId: "proactive_agency", sourceIds: ["src_ida_kahn_burton", "src_ida_kahn_isham"] },
+    ],
+  },
+  "ida-pfeiffer": {
+    achievements: [
+      { id: "ida-pfeiffer-achievement-1", textKey: "ida-pfeiffer.achievement.1", sourceIds: ["src_pfeiffer_ndb", "src_pfeiffer_adb", "src_pfeiffer_vanwyhe"] },
+      { id: "ida-pfeiffer-achievement-2", textKey: "ida-pfeiffer.achievement.2", sourceIds: ["src_pfeiffer_ndb", "src_pfeiffer_haag", "src_pfeiffer_vanwyhe"] },
+      { id: "ida-pfeiffer-achievement-3", textKey: "ida-pfeiffer.achievement.3", sourceIds: ["src_pfeiffer_toivanen", "src_pfeiffer_ndb", "src_pfeiffer_vanwyhe"] },
+    ],
+    moments: [
+      { id: "ida-pfeiffer-moment-1", textKey: "ida-pfeiffer.moment.1", interpretationKey: "ida-pfeiffer.interpretation.moment.1", attributeId: "risk_tolerance", sourceIds: ["src_pfeiffer_honings", "src_pfeiffer_toivanen"] },
+      { id: "ida-pfeiffer-moment-2", textKey: "ida-pfeiffer.moment.2", interpretationKey: "ida-pfeiffer.interpretation.moment.2", attributeId: "resourcefulness", sourceIds: ["src_pfeiffer_vanwyhe"] },
+    ],
+    turningPoints: [
+      { id: "ida-pfeiffer-turning-point-1", textKey: "ida-pfeiffer.turning_point.1", interpretationKey: "ida-pfeiffer.interpretation.turning_point.1", attributeId: "proactive_agency", sourceIds: ["src_pfeiffer_adb", "src_pfeiffer_gomez"] },
+    ],
+  },
+  "jamal-al-din-al-afghani": {
+    achievements: [
+      { id: "jamal-al-din-al-afghani-achievement-1", textKey: "jamal-al-din-al-afghani.achievement.1", sourceIds: ["src_afg_iranica"] },
+      { id: "jamal-al-din-al-afghani-achievement-2", textKey: "jamal-al-din-al-afghani.achievement.2", sourceIds: ["src_afg_iranica", "src_afg_kudsi"] },
+      { id: "jamal-al-din-al-afghani-achievement-3", textKey: "jamal-al-din-al-afghani.achievement.3", sourceIds: ["src_afg_iranica", "src_afg_blunt_gordon"] },
+    ],
+    moments: [
+      { id: "jamal-al-din-al-afghani-moment-1", textKey: "jamal-al-din-al-afghani.moment.1", interpretationKey: "jamal-al-din-al-afghani.interpretation.moment.1", attributeId: "independent_thinking", sourceIds: ["src_afg_iranica", "src_afg_blunt_history"] },
+      { id: "jamal-al-din-al-afghani-moment-2", textKey: "jamal-al-din-al-afghani.moment.2", interpretationKey: "jamal-al-din-al-afghani.interpretation.moment.2", attributeId: "social_assertiveness", sourceIds: ["src_afg_blunt_gordon"] },
+    ],
+    turningPoints: [
+      { id: "jamal-al-din-al-afghani-turning-point-1", textKey: "jamal-al-din-al-afghani.turning_point.1", interpretationKey: "jamal-al-din-al-afghani.interpretation.turning_point.1", attributeId: "adaptability", sourceIds: ["src_afg_iranica"] },
+    ],
+    complexities: [
+      { id: "jamal-al-din-al-afghani-complexities-1", textKey: "jamal-al-din-al-afghani.complexities.1", sourceIds: ["src_afg_iranica", "src_afg_browne", "src_afg_blunt_history", "src_afg_kudsi"] },
+    ],
+  },
+  "jamsetjee-jejeebhoy": {
+    achievements: [
+      { id: "jamsetjee-jejeebhoy-achievement-1", textKey: "jamsetjee-jejeebhoy.achievement.1", sourceIds: ["src_jejeebhoy_iranica", "src_jejeebhoy_rct"] },
+      { id: "jamsetjee-jejeebhoy-achievement-2", textKey: "jamsetjee-jejeebhoy.achievement.2", sourceIds: ["src_jejeebhoy_nazir", "src_jejeebhoy_iranica", "src_jejeebhoy_memorandum"] },
+      { id: "jamsetjee-jejeebhoy-achievement-3", textKey: "jamsetjee-jejeebhoy.achievement.3", sourceIds: ["src_jejeebhoy_karaka", "src_jejeebhoy_iranica"] },
+    ],
+    moments: [
+      { id: "jamsetjee-jejeebhoy-moment-1", textKey: "jamsetjee-jejeebhoy.moment.1", interpretationKey: "jamsetjee-jejeebhoy.interpretation.moment.1", attributeId: "proactive_agency", sourceIds: ["src_jejeebhoy_nazir", "src_jejeebhoy_memorandum"] },
+    ],
+    turningPoints: [
+      { id: "jamsetjee-jejeebhoy-turning-point-1", textKey: "jamsetjee-jejeebhoy.turning_point.1", interpretationKey: "jamsetjee-jejeebhoy.interpretation.turning_point.1", attributeId: "collaboration", sourceIds: ["src_jejeebhoy_karaka", "src_jejeebhoy_scroll", "src_jejeebhoy_iranica", "src_jejeebhoy_manuel"] },
+    ],
+    complexities: [
+      { id: "jamsetjee-jejeebhoy-complexities-1", textKey: "jamsetjee-jejeebhoy.complexities.1", sourceIds: ["src_jejeebhoy_iranica", "src_jejeebhoy_rct", "src_jejeebhoy_scroll", "src_jejeebhoy_manuel"] },
+    ],
+  },
+  "kawanabe-kyosai": {
+    achievements: [
+      { id: "kawanabe-kyosai-achievement-1", textKey: "kawanabe-kyosai.achievement.1", sourceIds: ["src_kyosai_ra", "src_kyosai_ndl", "src_kyosai_conder"] },
+      { id: "kawanabe-kyosai-achievement-2", textKey: "kawanabe-kyosai.achievement.2", sourceIds: ["src_kyosai_ra"] },
+      { id: "kawanabe-kyosai-achievement-3", textKey: "kawanabe-kyosai.achievement.3", sourceIds: ["src_kyosai_conder", "src_kyosai_ra", "src_kyosai_smith"] },
+    ],
+    moments: [
+      { id: "kawanabe-kyosai-moment-1", textKey: "kawanabe-kyosai.moment.1", interpretationKey: "kawanabe-kyosai.interpretation.moment.1", attributeId: "execution_speed", sourceIds: ["src_kyosai_menpes", "src_kyosai_ra"] },
+      { id: "kawanabe-kyosai-moment-2", textKey: "kawanabe-kyosai.moment.2", interpretationKey: "kawanabe-kyosai.interpretation.moment.2", attributeId: "detail_orientation", sourceIds: ["src_kyosai_conder"] },
+    ],
+    turningPoints: [
+      { id: "kawanabe-kyosai-turning-point-1", textKey: "kawanabe-kyosai.turning_point.1", interpretationKey: "kawanabe-kyosai.interpretation.turning_point.1", attributeId: "conflict_tolerance", sourceIds: ["src_kyosai_ra", "src_kyosai_ndl", "src_kyosai_conder"] },
+    ],
+  },
+  "li-shanlan": {
+    achievements: [
+      { id: "li-shanlan-achievement-1", textKey: "li-shanlan.achievement.1", sourceIds: ["src_lishanlan_mactutor", "src_lishanlan_eccp", "src_lishanlan_mikami"] },
+      { id: "li-shanlan-achievement-2", textKey: "li-shanlan.achievement.2", sourceIds: ["src_lishanlan_eccp", "src_lishanlan_mactutor"] },
+      { id: "li-shanlan-achievement-3", textKey: "li-shanlan.achievement.3", sourceIds: ["src_lishanlan_eccp", "src_lishanlan_mactutor"] },
+    ],
+    moments: [
+      { id: "li-shanlan-moment-1", textKey: "li-shanlan.moment.1", interpretationKey: "li-shanlan.interpretation.moment.1", attributeId: "curiosity", sourceIds: ["src_lishanlan_mactutor"] },
+      { id: "li-shanlan-moment-2", textKey: "li-shanlan.moment.2", interpretationKey: "li-shanlan.interpretation.moment.2", attributeId: "intuitive_synthesis", sourceIds: ["src_lishanlan_martin"] },
+    ],
+    turningPoints: [
+      { id: "li-shanlan-turning-point-1", textKey: "li-shanlan.turning_point.1", interpretationKey: "li-shanlan.interpretation.turning_point.1", attributeId: "collaboration", sourceIds: ["src_lishanlan_mactutor", "src_lishanlan_martin", "src_lishanlan_eccp"] },
+    ],
+  },
+  "maria-konopnicka": {
+    achievements: [
+      { id: "maria-konopnicka-achievement-1", textKey: "maria-konopnicka.achievement.1", sourceIds: ["src_konopnicka_britannica", "src_konopnicka_ossolineum", "src_konopnicka_wiwh"] },
+      { id: "maria-konopnicka-achievement-2", textKey: "maria-konopnicka.achievement.2", sourceIds: ["src_konopnicka_ossolineum", "src_konopnicka_britannica"] },
+      { id: "maria-konopnicka-achievement-3", textKey: "maria-konopnicka.achievement.3", sourceIds: ["src_konopnicka_ossolineum", "src_konopnicka_wiwh"] },
+    ],
+    moments: [
+      { id: "maria-konopnicka-moment-1", textKey: "maria-konopnicka.moment.1", interpretationKey: "maria-konopnicka.interpretation.moment.1", attributeId: "curiosity", sourceIds: ["src_konopnicka_sikorska"] },
+      { id: "maria-konopnicka-moment-2", textKey: "maria-konopnicka.moment.2", interpretationKey: "maria-konopnicka.interpretation.moment.2", attributeId: "proactive_agency", sourceIds: ["src_konopnicka_fita", "src_konopnicka_dzieje"] },
+    ],
+    turningPoints: [
+      { id: "maria-konopnicka-turning-point-1", textKey: "maria-konopnicka.turning_point.1", interpretationKey: "maria-konopnicka.interpretation.turning_point.1", attributeId: "autonomy_need", sourceIds: ["src_konopnicka_ossolineum", "src_konopnicka_dzieje", "src_konopnicka_wiwh"] },
+    ],
+  },
+  "matsuura-takeshiro": {
+    achievements: [
+      { id: "matsuura-takeshiro-achievement-1", textKey: "matsuura-takeshiro.achievement.1", sourceIds: ["src_matsuura_museum", "src_matsuura_howarth", "src_matsuura_ndl"] },
+      { id: "matsuura-takeshiro-achievement-2", textKey: "matsuura-takeshiro.achievement.2", sourceIds: ["src_matsuura_museum", "src_matsuura_azuma"] },
+      { id: "matsuura-takeshiro-achievement-3", textKey: "matsuura-takeshiro.achievement.3", sourceIds: ["src_matsuura_museum", "src_matsuura_ndl", "src_matsuura_tsagelnik"] },
+    ],
+    moments: [
+      { id: "matsuura-takeshiro-moment-1", textKey: "matsuura-takeshiro.moment.1", interpretationKey: "matsuura-takeshiro.interpretation.moment.1", attributeId: "resourcefulness", sourceIds: ["src_matsuura_museum"] },
+      { id: "matsuura-takeshiro-moment-2", textKey: "matsuura-takeshiro.moment.2", interpretationKey: "matsuura-takeshiro.interpretation.moment.2", attributeId: "curiosity", sourceIds: ["src_matsuura_smith"] },
+    ],
+    turningPoints: [
+      { id: "matsuura-takeshiro-turning-point-1", textKey: "matsuura-takeshiro.turning_point.1", interpretationKey: "matsuura-takeshiro.interpretation.turning_point.1", attributeId: "conflict_tolerance", sourceIds: ["src_matsuura_museum", "src_matsuura_ndl", "src_matsuura_smith"] },
+    ],
+  },
+  "namik-kemal": {
+    achievements: [
+      { id: "namik-kemal-achievement-1", textKey: "namik-kemal.achievement.1", sourceIds: ["src_namik_britannica", "src_namik_tdv"] },
+      { id: "namik-kemal-achievement-2", textKey: "namik-kemal.achievement.2", sourceIds: ["src_namik_tdv", "src_namik_britannica"] },
+      { id: "namik-kemal-achievement-3", textKey: "namik-kemal.achievement.3", sourceIds: ["src_namik_tdv"] },
+    ],
+    moments: [
+      { id: "namik-kemal-moment-1", textKey: "namik-kemal.moment.1", interpretationKey: "namik-kemal.interpretation.moment.1", attributeId: "execution_speed", sourceIds: ["src_namik_ebuzziya", "src_namik_tdv"] },
+      { id: "namik-kemal-moment-2", textKey: "namik-kemal.moment.2", interpretationKey: "namik-kemal.interpretation.moment.2", attributeId: "persistence", sourceIds: ["src_namik_tdv"] },
+    ],
+    turningPoints: [
+      { id: "namik-kemal-turning-point-1", textKey: "namik-kemal.turning_point.1", interpretationKey: "namik-kemal.interpretation.turning_point.1", attributeId: "adaptability", sourceIds: ["src_namik_tdv", "src_namik_britannica"] },
+    ],
+  },
+  "prafulla-chandra-ray": {
+    achievements: [
+      { id: "prafulla-chandra-ray-achievement-1", textKey: "prafulla-chandra-ray.achievement.1", sourceIds: ["src_pcray_dsb", "src_pcray_sketch1918", "src_pcray_chakrabarty", "src_pcray_banerjee"] },
+      { id: "prafulla-chandra-ray-achievement-2", textKey: "prafulla-chandra-ray.achievement.2", sourceIds: ["src_pcray_sketch1918", "src_pcray_banerjee", "src_pcray_dsb"] },
+      { id: "prafulla-chandra-ray-achievement-3", textKey: "prafulla-chandra-ray.achievement.3", sourceIds: ["src_pcray_dsb", "src_pcray_sketch1918", "src_pcray_banerjee", "src_pcray_zachariah"] },
+    ],
+    moments: [
+      { id: "prafulla-chandra-ray-moment-1", textKey: "prafulla-chandra-ray.moment.1", interpretationKey: "prafulla-chandra-ray.interpretation.moment.1", attributeId: "collaboration", sourceIds: ["src_pcray_sketch1918"] },
+      { id: "prafulla-chandra-ray-moment-2", textKey: "prafulla-chandra-ray.moment.2", interpretationKey: "prafulla-chandra-ray.interpretation.moment.2", attributeId: "impact_motivation", sourceIds: ["src_pcray_banerjee", "src_pcray_statesman"] },
+    ],
+    turningPoints: [
+      { id: "prafulla-chandra-ray-turning-point-1", textKey: "prafulla-chandra-ray.turning_point.1", interpretationKey: "prafulla-chandra-ray.interpretation.turning_point.1", attributeId: "proactive_agency", sourceIds: ["src_pcray_sketch1918", "src_pcray_banerjee", "src_pcray_edinburgh"] },
+    ],
+  },
+  "raymonde-de-laroche": {
+    achievements: [
+      { id: "raymonde-de-laroche-achievement-1", textKey: "raymonde-de-laroche.achievement.1", sourceIds: ["src_laroche_aerophile1910", "src_laroche_aerophile1909", "src_laroche_swopes"] },
+      { id: "raymonde-de-laroche-achievement-2", textKey: "raymonde-de-laroche.achievement.2", sourceIds: ["src_laroche_lavie1913", "src_laroche_swopes", "src_laroche_historynet"] },
+    ],
+    moments: [
+      { id: "raymonde-de-laroche-moment-1", textKey: "raymonde-de-laroche.moment.1", interpretationKey: "raymonde-de-laroche.interpretation.moment.1", attributeId: "proactive_agency", sourceIds: ["src_laroche_aerophile1909", "src_laroche_historicwings"] },
+      { id: "raymonde-de-laroche-moment-2", textKey: "raymonde-de-laroche.moment.2", interpretationKey: "raymonde-de-laroche.interpretation.moment.2", attributeId: "risk_tolerance", sourceIds: ["src_laroche_colliers1911"] },
+    ],
+    turningPoints: [
+      { id: "raymonde-de-laroche-turning-point-1", textKey: "raymonde-de-laroche.turning_point.1", interpretationKey: "raymonde-de-laroche.interpretation.turning_point.1", attributeId: "persistence", sourceIds: ["src_laroche_aerophile1910", "src_laroche_turner1912", "src_laroche_historynet", "src_laroche_lavie1913"] },
+    ],
+  },
+  "teresa-carreno": {
+    achievements: [
+      { id: "teresa-carreno-achievement-1", textKey: "teresa-carreno.achievement.1", sourceIds: ["src_carreno_vassar", "src_carreno_olivera", "src_carreno_britannica"] },
+      { id: "teresa-carreno-achievement-2", textKey: "teresa-carreno.achievement.2", sourceIds: ["src_carreno_vassar", "src_carreno_stevenson", "src_carreno_kijas"] },
+      { id: "teresa-carreno-achievement-3", textKey: "teresa-carreno.achievement.3", sourceIds: ["src_carreno_vassar", "src_carreno_kijas"] },
+    ],
+    moments: [
+      { id: "teresa-carreno-moment-1", textKey: "teresa-carreno.moment.1", interpretationKey: "teresa-carreno.interpretation.moment.1", attributeId: "resourcefulness", sourceIds: ["src_carreno_stevenson"] },
+      { id: "teresa-carreno-moment-2", textKey: "teresa-carreno.moment.2", interpretationKey: "teresa-carreno.interpretation.moment.2", attributeId: "independent_thinking", sourceIds: ["src_carreno_kijas", "src_carreno_olivera"] },
+    ],
+    turningPoints: [
+      { id: "teresa-carreno-turning-point-1", textKey: "teresa-carreno.turning_point.1", interpretationKey: "teresa-carreno.interpretation.turning_point.1", attributeId: "proactive_agency", sourceIds: ["src_carreno_vassar", "src_carreno_stevenson", "src_carreno_kijas", "src_carreno_olivera"] },
+    ],
+  },
+  "toru-dutt": {
+    achievements: [
+      { id: "toru-dutt-achievement-1", textKey: "toru-dutt.achievement.1", sourceIds: ["src_torudutt_encyclopedia", "src_torudutt_gosse", "src_torudutt_scroll", "src_torudutt_thompson"] },
+      { id: "toru-dutt-achievement-2", textKey: "toru-dutt.achievement.2", sourceIds: ["src_torudutt_rpo", "src_torudutt_scroll", "src_torudutt_thompson"] },
+      { id: "toru-dutt-achievement-3", textKey: "toru-dutt.achievement.3", sourceIds: ["src_torudutt_scroll", "src_torudutt_darmesteter", "src_torudutt_gosse"] },
+    ],
+    moments: [
+      { id: "toru-dutt-moment-1", textKey: "toru-dutt.moment.1", interpretationKey: "toru-dutt.interpretation.moment.1", attributeId: "mastery_orientation", sourceIds: ["src_torudutt_das", "src_torudutt_darmesteter"] },
+      { id: "toru-dutt-moment-2", textKey: "toru-dutt.moment.2", interpretationKey: "toru-dutt.interpretation.moment.2", attributeId: "proactive_agency", sourceIds: ["src_torudutt_das", "src_torudutt_gosse", "src_torudutt_scroll"] },
+    ],
+    turningPoints: [
+      { id: "toru-dutt-turning-point-1", textKey: "toru-dutt.turning_point.1", interpretationKey: "toru-dutt.interpretation.turning_point.1", attributeId: "persistence", sourceIds: ["src_torudutt_gosse", "src_torudutt_darmesteter", "src_torudutt_scroll", "src_torudutt_das"] },
+    ],
+  },
+  "wu-lien-teh": {
+    achievements: [
+      { id: "wu-lien-teh-achievement-1", textKey: "wu-lien-teh.achievement.1", sourceIds: ["src_wu_biblio", "src_wu_lee", "src_wu_gong"] },
+      { id: "wu-lien-teh-achievement-2", textKey: "wu-lien-teh.achievement.2", sourceIds: ["src_wu_christie", "src_wu_lee", "src_wu_biblio"] },
+      { id: "wu-lien-teh-achievement-3", textKey: "wu-lien-teh.achievement.3", sourceIds: ["src_wu_por", "src_wu_lee", "src_wu_biblio"] },
+    ],
+    moments: [
+      { id: "wu-lien-teh-moment-1", textKey: "wu-lien-teh.moment.1", interpretationKey: "wu-lien-teh.interpretation.moment.1", attributeId: "persuasiveness", sourceIds: ["src_wu_lee", "src_wu_biblio"] },
+      { id: "wu-lien-teh-moment-2", textKey: "wu-lien-teh.moment.2", interpretationKey: "wu-lien-teh.interpretation.moment.2", attributeId: "proactive_agency", sourceIds: ["src_wu_wee", "src_wu_lee"] },
+    ],
+    turningPoints: [
+      { id: "wu-lien-teh-turning-point-1", textKey: "wu-lien-teh.turning_point.1", interpretationKey: "wu-lien-teh.interpretation.turning_point.1", attributeId: "proactive_agency", sourceIds: ["src_wu_biblio", "src_wu_lee"] },
+    ],
+  },
+  "yamakawa-sutematsu": {
+    achievements: [
+      { id: "yamakawa-sutematsu-achievement-1", textKey: "yamakawa-sutematsu.achievement.1", sourceIds: ["src_sutematsu_vassar", "src_sutematsu_nipponica", "src_sutematsu_burton"] },
+      { id: "yamakawa-sutematsu-achievement-2", textKey: "yamakawa-sutematsu.achievement.2", sourceIds: ["src_sutematsu_jikei", "src_sutematsu_nipponica"] },
+      { id: "yamakawa-sutematsu-achievement-3", textKey: "yamakawa-sutematsu.achievement.3", sourceIds: ["src_sutematsu_franklin", "src_sutematsu_burton", "src_sutematsu_vassar"] },
+    ],
+    moments: [
+      { id: "yamakawa-sutematsu-moment-1", textKey: "yamakawa-sutematsu.moment.1", interpretationKey: "yamakawa-sutematsu.interpretation.moment.1", attributeId: "discipline", sourceIds: ["src_sutematsu_nimura", "src_sutematsu_vassar"] },
+      { id: "yamakawa-sutematsu-moment-2", textKey: "yamakawa-sutematsu.moment.2", interpretationKey: "yamakawa-sutematsu.interpretation.moment.2", attributeId: "resourcefulness", sourceIds: ["src_sutematsu_franklin"] },
+    ],
+    turningPoints: [
+      { id: "yamakawa-sutematsu-turning-point-1", textKey: "yamakawa-sutematsu.turning_point.1", interpretationKey: "yamakawa-sutematsu.interpretation.turning_point.1", attributeId: "adaptability", sourceIds: ["src_sutematsu_serai", "src_sutematsu_vassar"] },
+    ],
+  },
+  "zhang-jian": {
+    achievements: [
+      { id: "zhang-jian-achievement-1", textKey: "zhang-jian.achievement.1", sourceIds: ["src_zhangjian_goetzmann_koll", "src_zhangjian_long", "src_zhangjian_whos_who", "src_zhangjian_britannica"] },
+      { id: "zhang-jian-achievement-2", textKey: "zhang-jian.achievement.2", sourceIds: ["src_zhangjian_du_yue", "src_zhangjian_ng"] },
+      { id: "zhang-jian-achievement-3", textKey: "zhang-jian.achievement.3", sourceIds: ["src_zhangjian_cao", "src_zhangjian_long"] },
+    ],
+    moments: [
+      { id: "zhang-jian-moment-1", textKey: "zhang-jian.moment.1", interpretationKey: "zhang-jian.interpretation.moment.1", attributeId: "curiosity", sourceIds: ["src_zhangjian_ng", "src_zhangjian_cao"] },
+      { id: "zhang-jian-moment-2", textKey: "zhang-jian.moment.2", interpretationKey: "zhang-jian.interpretation.moment.2", attributeId: "impact_motivation", sourceIds: ["src_zhangjian_goetzmann_koll"] },
+    ],
+    turningPoints: [
+      { id: "zhang-jian-turning-point-1", textKey: "zhang-jian.turning_point.1", interpretationKey: "zhang-jian.interpretation.turning_point.1", attributeId: "risk_tolerance", sourceIds: ["src_zhangjian_goetzmann_koll", "src_zhangjian_long"] },
+    ],
+  },
 };
