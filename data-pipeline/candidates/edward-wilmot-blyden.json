@@ -1,0 +1,186 @@
+{
+  "schemaVersion": "candidate_v1",
+  "processingVersion": "scoring_rubric_v1",
+  "slug": "edward-wilmot-blyden",
+  "status": "evidence_approved",
+  "identity": {
+    "canonicalName": "Edward Wilmot Blyden",
+    "aliases": ["E. W. Blyden", "Edward W. Blyden"],
+    "wikidataId": "Q384338",
+    "birthYear": 1832,
+    "deathYear": 1912,
+    "isLiving": false,
+    "era": "19th_century",
+    "nationalityCodes": ["LR"],
+    "regionCode": "sub_saharan_africa"
+  },
+  "classification": {
+    "occupationIds": ["scholar", "writer", "teacher", "diplomat"],
+    "fieldIds": ["education", "literature", "religion", "history"],
+    "impactDomains": ["cultural", "educational", "historical", "literary", "social"],
+    "tagIds": ["independent", "self_taught", "communicator", "advocate", "cross_disciplinary"],
+    "archetypeIds": ["scholarly_specialist", "social_influencer", "cross_disciplinary_generalist"],
+    "newTagProposals": []
+  },
+  "sources": [
+    {
+      "id": "src_blyden_wikidata",
+      "kind": "wikidata",
+      "title": "Edward Wilmot Blyden (Q384338), checked through the Wikidata API on 30 November 2026: English label 'Edward Wilmot Blyden', description 'Liberian politician (1832-1912)', human, preferred dates 3 August 1832 and 7 February 1912. Used for identity only.",
+      "url": "https://www.wikidata.org/wiki/Q384338"
+    },
+    {
+      "id": "src_blyden_lynch",
+      "kind": "institution",
+      "title": "Hollis R. Lynch, 'Edward Wilmot Blyden: Pan-Negro Patriot from the Caribbean', New World Journal (online archive of the journal; all five pages read). Historian's overview by Blyden's principal biographer of his work as teacher, writer, newspaper founder, politician and diplomat, including his failures and difficulties with colleagues.",
+      "url": "https://newworldjournal.org/africa/edward-wilmot-blyden-pan-negro-patriot-from-the-caribbean/"
+    },
+    {
+      "id": "src_blyden_lewis",
+      "kind": "biography",
+      "title": "Samuel Lewis, 'Introductory Biographical Note' (dated Freetown, October 1886) in E. W. Blyden, Christianity, Islam and the Negro Race (London: W. B. Whittingham, 1887; Internet Archive scan, note read in the scanned text). A contemporary and sympathetic account written for the book.",
+      "url": "https://archive.org/details/india.history.resource.89219"
+    },
+    {
+      "id": "src_blyden_pawlikova",
+      "kind": "institution",
+      "title": "Viera Pawliková-Vilhanová, 'Christianity, Islam and the African World: Edward Wilmot Blyden (1832-1912) and Contemporary Missionary Thought', Asian and African Studies 11 (2002), pp. 117-128, Slovak Academy of Sciences (full article read). Sets out his Arabic study and ideas and quotes his critics in the Church Missionary Society journal.",
+      "url": "https://www.sav.sk/journals/uploads/05141257Pawlikov%C3%A1.pdf"
+    },
+    {
+      "id": "src_blyden_frus1880",
+      "kind": "archive",
+      "title": "John H. Smyth, United States minister to Liberia, dispatch of 21 January 1880, Foreign Relations of the United States 1880, document 443 (read): reports Blyden's appointment as secretary of the interior and election as president of Liberia College, and praises his scholarship and concern for indigenous people.",
+      "url": "https://history.state.gov/historicaldocuments/frus1880/d443"
+    },
+    {
+      "id": "src_blyden_johnston",
+      "kind": "biography",
+      "title": "Harry H. Johnston, Liberia, volume 1 (London: Hutchinson, 1906; Internet Archive scan, passages on Blyden read, including page 231 and the preface, which thanks Blyden for checking the historical account). Contemporary description of his languages and writing.",
+      "url": "https://archive.org/details/liberiaj01johnuoft"
+    },
+    {
+      "id": "src_blyden_encyc",
+      "kind": "biography",
+      "title": "'Edward Wilmot Blyden', Encyclopedia of World Biography, reproduced on Encyclopedia.com (read in full): career, journals, expeditions to Fouta Djallon, major writings, views on Islam, African institutions and colonial rule.",
+      "url": "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/edward-wilmot-blyden"
+    },
+    {
+      "id": "src_blyden_dacb",
+      "kind": "biography",
+      "title": "Tite Tiénou, 'Blyden, Edward Wilmot', Dictionary of African Christian Biography, reprinted from the Biographical Dictionary of Christian Missions (1998) (read): ordination in 1858, resignation from the Presbyterian Church in 1886, offices and main book.",
+      "url": "https://dacb.org/stories/liberia/blyden-edward/"
+    },
+    {
+      "id": "src_blyden_july",
+      "kind": "institution",
+      "title": "Robert W. July, 'Nineteenth-Century Negritude: Edward W. Blyden', Journal of African History 5 (1964), pp. 73-86 (publisher's page read: opening extract and reference notes only). Critical note on how his theory of distinct races rested on the racial thinking of his time and, citing Hollis Lynch, on his opposition to racial mixing.",
+      "url": "https://cambridge.org/core/journals/journal-of-african-history/article/nineteenthcentury-negritude-edward-w-blyden/997E929E8E2264EB7C004C3EFCFC5147"
+    }
+  ],
+  "rows": {
+    "independent_thinking": {
+      "score": 80,
+      "confidence": 0.66,
+      "evidenceType": "documented",
+      "impact": "dual_edged",
+      "rationale": "[src_blyden_lynch, src_blyden_pawlikova, src_blyden_dacb, src_blyden_july | 1857-1900 | historian's overview, journal article, reference biography, scholarly article] He published rebuttals of theories of Black inferiority from 1857 (Lynch), argued that Islam had served Africans better than missionary Christianity, for which a Church Missionary Society reviewer called him hopelessly wrong-headed even while granting his ability (quoted by Pawliková-Vilhanová), and resigned from the Presbyterian Church in 1886 (Dictionary of African Christian Biography). Lynch adds that in 1900 he was forced to leave Liberia College for teaching that polygamy and Islam suited Africans better. The score stays below the top band partly because July argues that his theory of race appears to refine assumptions common in his century."
+    },
+    "mastery_orientation": {
+      "score": 76,
+      "confidence": 0.64,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_blyden_pawlikova, src_blyden_lewis, src_blyden_johnston, src_blyden_encyc | 1851-1887 | journal article, contemporary note, contemporary book, reference biography] With little formal schooling beyond high school (Encyclopedia of World Biography, Pawliková-Vilhanová) he began Arabic in the early 1860s, travelled east in 1866 to improve it and by 1867 was proficient enough to teach it at Liberia College (Pawliková-Vilhanová; Lewis records the same journey, with the aim of bringing Arabic into the curriculum); Johnston describes him as an Arabic scholar versed in Latin, Greek and several European languages. The sources are admiring ones."
+    },
+    "persistence": {
+      "score": 76,
+      "confidence": 0.62,
+      "evidenceType": "documented",
+      "impact": "advantage",
+      "rationale": "[src_blyden_lynch, src_blyden_pawlikova, src_blyden_lewis | 1856-1908 | historian's overview, journal article, contemporary note] He agitated for a West African university in Sierra Leone in 1872-73 and tried again in Lagos in 1896-97 although neither plan was realised (Lynch), worked to place Arabic in the Liberia College curriculum from the 1860s into his presidency (Pawliková-Vilhanová), and kept writing on the same cause from 1856 to 1908 (Lynch). Lewis, writing in 1886, says one central conviction had guided and sustained him."
+    },
+    "impact_motivation": {
+      "score": 78,
+      "confidence": 0.62,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_blyden_lynch, src_blyden_lewis, src_blyden_frus1880 | 1851-1912 | historian's overview, contemporary note, diplomatic dispatch] Lynch says he dedicated his life to the advancement of people of African descent; Lewis calls his essays the product of a patriotic purpose; the United States minister in 1880 cites his known devotion to the interests of indigenous Africans when welcoming his appointment. All three accounts are sympathetic and partly reflect his own declared aims, which limits the weight placed on them."
+    },
+    "proactive_agency": {
+      "score": 72,
+      "confidence": 0.58,
+      "evidenceType": "documented",
+      "impact": "advantage",
+      "rationale": "[src_blyden_lynch, src_blyden_encyc, src_blyden_lewis | 1866-1884 | historian's overview, reference biography, contemporary note] He founded the weekly Negro in Freetown in 1872 and helped found further newspapers (Lynch, Encyclopedia of World Biography), made the 1866 journey east with the aim of bringing Arabic into the college curriculum (Lewis), and in 1877 persuaded Liberia's president to appoint him ambassador to Britain although the legislature voted no money for the post (Lynch). The most telling episodes come mainly from Lynch."
+    },
+    "cross_domain_range": {
+      "score": 74,
+      "confidence": 0.64,
+      "evidenceType": "documented",
+      "impact": "advantage",
+      "rationale": "[src_blyden_lynch, src_blyden_encyc, src_blyden_pawlikova | 1855-1908 | historian's overview, reference biography, journal article] His documented work runs across classics and Arabic teaching, history ('The Negro in Ancient History', 1869), religion, a pioneering account of African social life (1908), newspaper editing, cabinet office and diplomacy. Most of the writing served one connected subject, Africa and people of African descent."
+    },
+    "curiosity": {
+      "score": 72,
+      "confidence": 0.58,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_blyden_lynch, src_blyden_pawlikova, src_blyden_encyc, src_blyden_lewis | 1866-1908 | historian's overview, journal article, reference biography, contemporary note] A visit to the Egyptian pyramids in 1866 and his own reading led to his first scholarly article on ancient history (Lynch); he wrote repeatedly on Islam in Africa from the 1870s into the 1900s (Pawliková-Vilhanová) and wrote on African social institutions near the end of his life (Lynch). His two journeys into the Fouta Djallon interior (Encyclopedia of World Biography) were made on government missions (Lewis) and are given little weight."
+    },
+    "creative_originality": {
+      "score": 70,
+      "confidence": 0.56,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_blyden_pawlikova, src_blyden_encyc, src_blyden_july, src_blyden_lewis | 1871-1908 | journal article, reference biography, scholarly article, contemporary note] He developed the idea of an African personality in reply to European claims of African inferiority (Pawliková-Vilhanová), the Encyclopedia of World Biography credits his writings with originality, and July finds that his philosophy anticipated later African thought while refining a racial thesis already current in his century. Lewis called many of the ideas new."
+    },
+    "persuasiveness": {
+      "score": 66,
+      "confidence": 0.5,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_blyden_lynch, src_blyden_pawlikova | 1872-1895 | historian's overview, journal article] Lynch describes a lecturer with a flair for oratory in demand in West Africa, Europe and America, and Pawliková-Vilhanová quotes a missionary journal writer who said that the bulk of a clergyman's 1887 church congress address on Islam came from him. Against this, his university schemes did not get beyond plans and he lost the 1885 presidential election."
+    },
+    "conflict_tolerance": {
+      "score": 68,
+      "confidence": 0.52,
+      "evidenceType": "strong_inference",
+      "impact": "dual_edged",
+      "rationale": "[src_blyden_lynch, src_blyden_pawlikova, src_blyden_encyc | 1871-1900 | historian's overview, journal article, reference biography] After leaving the Church Missionary Society post he used his newspaper to charge Europeans with dividing Africans through sectarianism and condemning African customs and institutions (Lynch), his 1887 book drew a public dispute with missionary writers (Pawliková-Vilhanová), and he was often controversial (Encyclopedia of World Biography). Lynch also reports that unorthodox teaching cost him a college post in 1900."
+    },
+    "collaboration": {
+      "score": 42,
+      "confidence": 0.36,
+      "evidenceType": "inference",
+      "impact": "risk",
+      "rationale": "[src_blyden_lynch | 1880-1885 | historian's overview] Lynch judges him a difficult man to work with who was intolerant of other people's views, and reports that he resigned the college presidency in 1884 after long wrangling with two members of staff. This rests on one historian, who also records that he co-founded newspapers with others, so confidence is low."
+    }
+  },
+  "localization": {
+    "displayNames": {
+      "ko-KR": "에드워드 블라이든"
+    }
+  },
+  "portrait": {
+    "status": "found",
+    "url": "/portraits/edward-wilmot-blyden-unknown-1894.jpg",
+    "width": 837,
+    "height": 1000,
+    "source": "Photograph printed as plate 62, captioned 'Dr. E. W. Blyden in 1894', on page 231 of Harry H. Johnston, Liberia, volume 1 (London: Hutchinson, 1906); University of Toronto (Robarts) scan in the Biodiversity Heritage Library collection at the Internet Archive (liberiaj01johnuoft). The printed list of illustrations names no photographer for plate 62. Cropped to the photograph from the 2092 x 3282 page image and downscaled to 837 x 1000; not upscaled.",
+    "license": "Public domain by age: photograph dated 1894, printed without a photographer credit in a book published in London in 1906 (before 1931 for the United States); scan marked NOT_IN_COPYRIGHT",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "attribution": "Unknown photographer, Dr. E. W. Blyden in 1894, from H. H. Johnston, Liberia, vol. 1 (1906). Image from the Biodiversity Heritage Library, contributed by the University of Toronto (cropped and downscaled).",
+    "attributionUrl": "https://archive.org/details/liberiaj01johnuoft",
+    "creator": "Unknown photographer",
+    "date": "1894 (published 1906)",
+    "kind": "likeness",
+    "sourcePageUrl": "https://archive.org/details/liberiaj01johnuoft"
+  },
+  "provenance": {
+    "createdAt": "2026-11-30T00:00:00Z",
+    "updatedAt": "2026-11-30T00:00:00Z",
+    "processedBy": "agent",
+    "notes": "Portrait preflight grade: strong. The preflight lead (1905 halftone frontispiece of West Africa before Europe, Internet Archive) was viewed and is a valid fallback, but it was replaced by the larger, dated and captioned 1894 photograph in Johnston's Liberia (1906), whose scan belongs to the Biodiversity Heritage Library collection; BHL's reuse page (read) allows reuse of public-domain files including commercially and claims no copyright in scans. The BHL item page itself was not opened (the BHL search page returned 403 and was not retried). The Library of Congress cabinet card (item 2005684094) was not used: the record says rights not evaluated and larger images are available only on site. Caveats: photographer unknown; the main biographical source family is Hollis Lynch; most contemporary accounts are admiring; the collaboration row rests on Lynch alone. Dates differ between sources for the start of his professorship (1861 or 1862), and one database gives a different birth day. An adultery allegation connected with 1871, which Lynch calls unfounded, and family matters are private and were not used."
+  }
+}

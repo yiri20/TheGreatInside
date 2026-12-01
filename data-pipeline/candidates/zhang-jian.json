@@ -1,0 +1,200 @@
+{
+  "schemaVersion": "candidate_v1",
+  "processingVersion": "scoring_rubric_v1",
+  "slug": "zhang-jian",
+  "status": "evidence_approved",
+  "identity": {
+    "canonicalName": "Zhang Jian",
+    "aliases": [
+      "Chang Chien",
+      "Zhang Jizhi",
+      "張謇",
+      "张謇"
+    ],
+    "wikidataId": "Q706685",
+    "birthYear": 1853,
+    "deathYear": 1926,
+    "isLiving": false,
+    "era": "20th_century",
+    "nationalityCodes": [
+      "CN"
+    ],
+    "regionCode": "east_asia"
+  },
+  "classification": {
+    "occupationIds": [
+      "entrepreneur",
+      "educator",
+      "scholar"
+    ],
+    "fieldIds": [
+      "business",
+      "education",
+      "agriculture"
+    ],
+    "impactDomains": [
+      "industrial",
+      "entrepreneurial",
+      "educational",
+      "social"
+    ],
+    "tagIds": [
+      "founder",
+      "organizer",
+      "systematic_thinker"
+    ],
+    "archetypeIds": [
+      "entrepreneurial_builder",
+      "institution_builder"
+    ],
+    "newTagProposals": []
+  },
+  "sources": [
+    {
+      "id": "src_zhangjian_wikidata",
+      "kind": "wikidata",
+      "title": "Zhang Jian (Q706685), checked live through the Wikidata API (2026-11-30): English label 'Chang Chien' with the alias 'Zhang Jian', Chinese label 張謇, Korean label 장젠, born 1 July 1853, died 24 August 1926, a human. Orientation only; not used as support for any score.",
+      "url": "https://www.wikidata.org/wiki/Q706685"
+    },
+    {
+      "id": "src_zhangjian_britannica",
+      "kind": "biography",
+      "title": "Encyclopaedia Britannica, 'Zhang Jian' (read). Canonical significance summary: a leading social reformer and industrial entrepreneur of early twentieth-century China who passed the top civil-service examination in 1894, turned to industry after the Sino-Japanese War, built the Dasheng cotton mill and further enterprises, and paid for schools and welfare facilities. Short, admiring reference entry.",
+      "url": "https://www.britannica.com/biography/Zhang-Jian"
+    },
+    {
+      "id": "src_zhangjian_goetzmann_koll",
+      "kind": "institution",
+      "title": "William Goetzmann and Elisabeth Köll, 'The History of Corporate Ownership in China: State Patronage, Company Legislation, and the Issue of Control', in A History of Corporate Governance around the World (University of Chicago Press for the National Bureau of Economic Research, 2005; Dasheng case study and conclusions read). Independent and critical archival study: Zhang was invited to found and run the mill without business experience, kept firm control as founder-director while shareholders had little say, faced their protest over company gifts to his school and welfare projects, and was removed by creditor banks after the firm came close to bankruptcy.",
+      "url": "https://www.nber.org/chapters/c10269.pdf"
+    },
+    {
+      "id": "src_zhangjian_ng",
+      "kind": "institution",
+      "title": "Wai-ming Ng, 'Zhang Jian's Nantong Project and the Meiji Japanese Model', Sino-Japanese Studies 16 (2009), article 3 (read in full). Scholarly article drawing largely on Zhang's diary of his 1903 Japan trip and his collected writings: the normal school (1902), primary and vocational schools, women's normal school, museum (1905), library, theatre and welfare institutions, with Japanese advisers and models.",
+      "url": "https://chinajapan.org/articles/16/16-Ng-Zhang-Jians-Nantong.pdf"
+    },
+    {
+      "id": "src_zhangjian_cao",
+      "kind": "institution",
+      "title": "Mingran Cao, 'Spatial transformation and water infrastructure in coastal Jiangsu: the role of land reclamation companies during the early twentieth century', Planning Perspectives 40(5), 2025, open access under CC BY 4.0 (Leiden University repository copy, read). Study of the Tonghai Land Reclamation Company and the companies that followed it: planned dykes, sluices and gridded fields on coastal salt land, tenant cultivation, schools and a patrol force.",
+      "url": "https://hdl.handle.net/1887/4262025"
+    },
+    {
+      "id": "src_zhangjian_du_yue",
+      "kind": "institution",
+      "title": "Du Yue (都樾), 'On how Zhang Jian raised money for his schools: the private Tongzhou Normal School' (試論張謇創辦學校的經費籌集方式), Twenty-First Century online edition, Chinese University of Hong Kong, no. 7, October 2002 (read in Chinese). Scholarly article using the school's ten-year accounts: gifts by Zhang and his brother, profit shares and land shares from his companies, debts and repeated requests for public subsidy.",
+      "url": "https://www.cuhk.edu.hk/ics/21c/media/online/0208032.pdf"
+    },
+    {
+      "id": "src_zhangjian_long",
+      "kind": "press",
+      "title": "Long Denggao (龙登高), 'The top examination graduate who went into business: Zhang Jian and the Dasheng Group' (状元下海：张謇与大生集团), reposted on Aisixiang from the magazine 管理学家, April 2015 (read in Chinese). A narrative case study written for a management magazine that describes itself as a story created from historical materials: the hard fundraising of 1895-99, the 1905 storm on the reclamation dykes, the linked group of firms and the over-expansion that preceded its collapse. Admiring in tone.",
+      "url": "https://www.aisixiang.com/data/124889.html"
+    },
+    {
+      "id": "src_zhangjian_whos_who",
+      "kind": "biography",
+      "title": "Who's Who in China, third edition (Shanghai: The China Weekly Review, 1925), entry 'Mr. Chang Chien', pages 15-16 (page images and text read in the University of Toronto scan at the Internet Archive). Contemporaneous directory entry published during his lifetime: born 1853, declined executive office under the Qing except a commercial adviser post, organised the spinning mill at the viceroy's appointment and later flour, oil, iron, silk and shipping firms and water-conservancy work.",
+      "url": "https://archive.org/details/whoswhoinchinaco00poweuoft"
+    }
+  ],
+  "rows": {
+    "proactive_agency": {
+      "score": 80,
+      "confidence": 0.7,
+      "evidenceType": "documented",
+      "impact": "advantage",
+      "rationale": "[src_zhangjian_goetzmann_koll, src_zhangjian_du_yue, src_zhangjian_ng, src_zhangjian_cao | 1895-1905 | archival business history, school-finance study, scholarly articles] Having left government service, he accepted a governor-general's invitation to organise the Dasheng mill. On his own initiative he then set up a private normal school with personal and local money after officials blocked a public one (1902), co-founded the coastal Tonghai reclamation company (by 1901) and built a museum at Nantong with his own resources while the government remained undecided on his museum proposal (1905)."
+    },
+    "impact_motivation": {
+      "score": 76,
+      "confidence": 0.64,
+      "evidenceType": "documented",
+      "impact": "advantage",
+      "rationale": "[src_zhangjian_du_yue, src_zhangjian_goetzmann_koll, src_zhangjian_ng, src_zhangjian_britannica | 1902-1911 | school-finance study, archival business history, scholarly article, reference entry] Over the normal school's first ten years he and his brother gave about 119,000 silver yuan, roughly a quarter of its income, and company profits also went to his school and welfare projects, which shareholders protested in 1907. His stated public purpose rests partly on his own words."
+    },
+    "leadership_drive": {
+      "score": 74,
+      "confidence": 0.62,
+      "evidenceType": "strong_inference",
+      "impact": "dual_edged",
+      "rationale": "[src_zhangjian_goetzmann_koll, src_zhangjian_cao, src_zhangjian_britannica, src_zhangjian_whos_who | 1895-1924 | archival business history, scholarly article, reference entry, contemporaneous directory] He headed a widening group of mills, reclamation companies and institutions, much of it built with associates and family, and Goetzmann and Köll show him keeping personal control of the Dasheng business as founder-director while shareholders had little say."
+    },
+    "systems_abstraction": {
+      "score": 72,
+      "confidence": 0.56,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_zhangjian_long, src_zhangjian_cao, src_zhangjian_du_yue, src_zhangjian_ng | 1899-1920 | narrative case study, scholarly articles, school-finance study] He linked the cotton mill to firms using its by-products and spare power, to transport and machine works, to reclaimed land growing raw cotton and to schools supported by company profits, a connected scheme he summed up as industry and education depending on each other. The way he reasoned about it is inferred largely from what was built and from his own slogan."
+    },
+    "persistence": {
+      "score": 70,
+      "confidence": 0.52,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_zhangjian_long, src_zhangjian_du_yue | 1895-1911 | narrative case study, school-finance study] Long Denggao describes years of difficult fundraising, during which he considered resigning, before the mill began spinning in 1899, and renewed work after a 1905 storm destroyed reclamation dykes and drove investors away; Du Yue shows him continuing to seek public support for the normal school through funding shortfalls and debts. The most vivid episodes come from one narrative account."
+    },
+    "planning_orientation": {
+      "score": 68,
+      "confidence": 0.54,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_zhangjian_cao, src_zhangjian_ng, src_zhangjian_du_yue | 1901-1920 | scholarly articles, school-finance study] The reclamation company laid out land in advance as sections of dykes, drains and sluices with staged desalting, the normal school was built to an adopted design code, and he drew up an area-by-area plan for primary schooling. The later over-extension of his firms limits this reading."
+    },
+    "resourcefulness": {
+      "score": 68,
+      "confidence": 0.5,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_zhangjian_long, src_zhangjian_du_yue | 1896-1911 | narrative case study, school-finance study] Short of capital, the mill took idle government spinning machinery as official shares and, in Long Denggao's account, he sold cotton and then relied on yarn sales to keep it running and sold calligraphy to pay travel costs; the school drew on gifts, loans, company profit shares and a grant of reclaimed-land shares. The mill episodes rest mainly on one narrative account."
+    },
+    "risk_tolerance": {
+      "score": 66,
+      "confidence": 0.52,
+      "evidenceType": "strong_inference",
+      "impact": "risk",
+      "rationale": "[src_zhangjian_goetzmann_koll, src_zhangjian_long | 1895-1922 | archival business history, narrative case study] He took on an industrial venture without business experience and later spread capital across many new firms; debt-financed expansion and risky loans to unstable affiliates, together with adverse cotton and yarn prices, brought Dasheng close to bankruptcy in 1922. Market conditions share responsibility for the outcome."
+    },
+    "curiosity": {
+      "score": 62,
+      "confidence": 0.46,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_zhangjian_ng, src_zhangjian_cao | 1903-1920 | scholarly articles] On a seventy-day tour of Japan in 1903 he visited schools, factories, museums and welfare homes, collected textbooks and documents and compared reclamation work in Hokkaido with his own scheme; his enterprises and projects also brought in foreign teachers and engineers. Both articles rest heavily on his own travel diary, and the study served practical ends."
+    },
+    "autonomy_need": {
+      "score": 55,
+      "confidence": 0.4,
+      "evidenceType": "inference",
+      "impact": "dual_edged",
+      "rationale": "[src_zhangjian_goetzmann_koll, src_zhangjian_long, src_zhangjian_whos_who | 1896-1924 | archival business history, narrative case study, contemporaneous directory] He sought a merchant-run form that limited direct official interference, declined most Qing executive posts and arranged for the company's central accounts office to answer to him and not to shareholders. Wanting control over a firm is only indirect evidence of a need for independence."
+    }
+  },
+  "localization": {
+    "displayNames": {
+      "ko-KR": "장젠"
+    }
+  },
+  "portrait": {
+    "status": "found",
+    "url": "/portraits/zhang-jian-unknown-1925.jpg",
+    "width": 664,
+    "height": 1000,
+    "source": "Halftone photograph of Zhang Jian printed above the caption 'Mr. Chang Chien' and the Chinese line 張謇字季直 on page 15 of Who's Who in China, third edition (Shanghai: The China Weekly Review, 1925). The file was made from the Wikimedia Commons copy of the plate (File:Zhang Jian2.jpg, 1300 x 2120): cropped to the photograph inside its frame, lightly smoothed to reduce the printing screen and downscaled to 664 x 1000 greyscale with no upscaling. The plate and captions were also checked by eye on the page image in the University of Toronto scan at the Internet Archive.",
+    "license": "Public domain by age: photographer not named; published in Shanghai in 1925, so the term has expired in China and, as a publication before 1931, in the United States",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "attribution": "Photographer unknown; portrait of Zhang Jian (Chang Chien) from Who's Who in China, 3rd edition, The China Weekly Review, Shanghai, 1925, p. 15, via Wikimedia Commons (cropped and downscaled).",
+    "attributionUrl": "https://commons.wikimedia.org/wiki/File:Zhang_Jian2.jpg",
+    "creator": "Unknown photographer; published in Who's Who in China (The China Weekly Review)",
+    "date": "taken before 1925 (published 1925)",
+    "kind": "likeness",
+    "sourcePageUrl": "https://commons.wikimedia.org/wiki/File:Zhang_Jian2.jpg"
+  },
+  "provenance": {
+    "createdAt": "2026-11-30T00:00:00Z",
+    "updatedAt": "2026-11-30T00:00:00Z",
+    "processedBy": "agent",
+    "notes": "Portrait preflight grade STRONG (Stage B); the lead survived: plate on page 15 of Who's Who in China (3rd ed., 1925) seen by eye with the captions 'Mr. Chang Chien' and 張謇字季直 under the photograph and the biography on the same page. Portrait caveats: photographer anonymous, so clearance rests on the 1925 publication; the Internet Archive item says 'Permission Granted to Digitize Item' and states no licence, and the Archive's terms of use (2014 text) describe access as for scholarship and research with noninfringing use; the shipped file comes from Wikimedia Commons (PD-China-expired). A Library of Congress print (cph.3c04087, undated 1890-1926, no rights statement text) was checked and not used. IDENTITY: Q706685 verified live 2026-11-30 (label 'Chang Chien', description 'Chinese politician (1853-1926)'). CLASSIFICATION: scored as industrialist and educator; provincial-assembly, constitutionalist and ministerial roles are context only and unscored. CANONICAL SIGNIFICANCE SOURCE: Encyclopaedia Britannica entry. EVIDENCE CAVEATS: Ng and Cao draw heavily on Zhang's own diary and company histories; Long Denggao's essay is a narrative case study; several persistence and resourcefulness episodes rest mainly on it. Not opened: Chu, Reformer in Modern China (1965); Koll, From Cotton Mill to Business Empire (monograph); Shao, Culturing Modernity; review pages behind bot checks (Project MUSE, a York University journal) were not bypassed. KOREAN NAME: 장젠 (Korean Wikipedia title and Wikidata label); 장건 is the Sino-Korean variant also used in Korean writing and flagged for lead review. SELF-CALIBRATION: all ten initial rows lowered (three for source-family concentration); none raised. Rubric correction before handback: one inference-only row held at 55."
+  }
+}

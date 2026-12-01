@@ -1,0 +1,183 @@
+{
+  "schemaVersion": "candidate_v1",
+  "processingVersion": "scoring_rubric_v1",
+  "slug": "cornelia-sorabji",
+  "status": "evidence_approved",
+  "identity": {
+    "canonicalName": "Cornelia Sorabji",
+    "wikidataId": "Q2643152",
+    "birthYear": 1866,
+    "deathYear": 1954,
+    "isLiving": false,
+    "era": "20th_century",
+    "nationalityCodes": [
+      "IN"
+    ],
+    "regionCode": "south_asia"
+  },
+  "classification": {
+    "occupationIds": [
+      "lawyer",
+      "writer"
+    ],
+    "fieldIds": [
+      "law",
+      "social_reform",
+      "literature"
+    ],
+    "impactDomains": [
+      "social",
+      "historical",
+      "literary"
+    ],
+    "tagIds": [
+      "advocate",
+      "overcame_adversity"
+    ],
+    "archetypeIds": [
+      "social_influencer"
+    ],
+    "newTagProposals": []
+  },
+  "sources": [
+    {
+      "id": "src_sorabji_wikidata",
+      "kind": "wikidata",
+      "title": "Cornelia Sorabji (Q2643152), verified live through the Wikidata API (2026-11-30): label 'Cornelia Sorabji', description 'Indian writer', human, born 15 November 1866 (Nashik), died 6 July 1954 (London). Orientation only; not used as support for any score.",
+      "url": "https://www.wikidata.org/wiki/Q2643152"
+    },
+    {
+      "id": "src_sorabji_innertemple",
+      "kind": "institution",
+      "title": "The Inner Temple, directory entry 'Cornelia Sorabji' by Professor Emerita Mary Jane Mossman (read). Scholarly institutional biography.",
+      "url": "https://www.innertemple.org.uk/directory/cornelia-sorabji/"
+    },
+    {
+      "id": "src_sorabji_mossman",
+      "kind": "institution",
+      "title": "Mary Jane Mossman, 'Cornelia Sorabji: A Woman in Law in India in the 1890s', Canadian Journal of Women and the Law 16.1 (2004): 54-85; Osgoode Digital Commons record (abstract read; full text not available there).",
+      "url": "https://digitalcommons.osgoode.yorku.ca/scholarly_works/1464"
+    },
+    {
+      "id": "src_sorabji_lincolns",
+      "kind": "institution",
+      "title": "Lincoln's Inn Archives, 'Cornelia Sorabji', Tales from the Archive (27 July 2018; read).",
+      "url": "https://www.lincolnsinn.org.uk/library-archives/tales-from-the-archive/july-2018-cornelia-sorabji/"
+    },
+    {
+      "id": "src_sorabji_gresham",
+      "kind": "institution",
+      "title": "Richard Sorabji, 'Opening Doors: The Untold Story of Cornelia Sorabji', Gresham College lecture transcript (17 June 2010; read in full). A family account: the speaker is her nephew and draws on her diaries and papers.",
+      "url": "https://www.gresham.ac.uk/sites/default/files/transcript/Opening%20Doors%20The%20Untold%20Story%20of%20Cornelia%20Sorabji%20-%20Reformer%2C%20Lawyer%20and%20Champion%20of%20Women%27s%20Rights%20in%20India.pdf"
+    },
+    {
+      "id": "src_sorabji_encyclopedia",
+      "kind": "biography",
+      "title": "Susan J. Walton, 'Sorabji, Cornelia (1866-1954)', Women in World History: A Biographical Encyclopedia, at Encyclopedia.com (read).",
+      "url": "https://encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/sorabji-cornelia-1866-1954"
+    },
+    {
+      "id": "src_sorabji_sabritain",
+      "kind": "institution",
+      "title": "South Asian Britain: Connecting Histories, 'Cornelia Sorabji' (university research database entry; read).",
+      "url": "https://southasianbritain.org/people/cornelia-sorabji/"
+    },
+    {
+      "id": "src_sorabji_gleaner",
+      "kind": "press",
+      "title": "'Miss Cornelia Sorabji', The Church Missionary Gleaner (London, November 1889), p. 165, with captioned portrait (page viewed at the Internet Archive). A contemporary missionary magazine, admiring.",
+      "url": "https://archive.org/details/1889TheChurchMissionaryGleaner/page/165/mode/1up"
+    }
+  ],
+  "rows": {
+    "persistence": {
+      "score": 76,
+      "confidence": 0.66,
+      "evidenceType": "documented",
+      "impact": "advantage",
+      "rationale": "[src_sorabji_gresham, src_sorabji_innertemple, src_sorabji_encyclopedia | 1894-1920s | family lecture, scholarly directory entry, reference biography] After a solicitor's post offered to her in Bombay was blocked in 1894, she spent about five years trying to qualify to practise, passing examinations without gaining standing, and about five more pressing for an advisory post that came in 1904; as a barrister in the 1920s she kept working although she was at first shut out of the bar library and had trouble getting paid cases. The Inner Temple entry confirms the lobbying and the later obstacles; the early sequence leans on the family lecture. SELF-CALIBRATION (agent): lowered from 82 / 0.70 to 76 / 0.66 because much detail descends from her own papers."
+    },
+    "proactive_agency": {
+      "score": 76,
+      "confidence": 0.66,
+      "evidenceType": "documented",
+      "impact": "advantage",
+      "rationale": "[src_sorabji_mossman, src_sorabji_innertemple, src_sorabji_gresham | 1899-1904 | journal abstract, scholarly directory entry, family lecture] She did not wait for a suitable post to exist: she worked to create the office of legal adviser to secluded women (Mossman), travelled to Britain in 1901 to lobby for it (Inner Temple), argued the case in a 1902 letter to The Times and was appointed in 1904. The family lecture shows that the appointment also depended on powerful allies, including the Secretary of State, and the abstract and directory entry share one author. SELF-CALIBRATION (agent): lowered from 80 / 0.68 to 76 / 0.66."
+    },
+    "impact_motivation": {
+      "score": 70,
+      "confidence": 0.56,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_sorabji_innertemple, src_sorabji_gresham, src_sorabji_encyclopedia | 1904-1930 | scholarly directory entry, family lecture, reference biography] For nearly two decades she gave legal and practical help to secluded women and children; she arranged for some of the women to train as nurses and later organised welfare work that took them into towns and villages (family lecture), and the reference biography also records her efforts for infant welfare and nursing. Workload figures come from her own official reports, and the role was also the career she had sought. SELF-CALIBRATION (agent): lowered from 76 / 0.64 documented to 70 / 0.56 strong inference."
+    },
+    "resourcefulness": {
+      "score": 70,
+      "confidence": 0.54,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_sorabji_innertemple, src_sorabji_gresham | 1901-1922 | scholarly directory entry, family lecture] Shut out of ordinary practice, she built a role serving women who could not consult male lawyers without directly challenging men's hold on the profession (Inner Temple); in an episode told in the family lecture, she protected a sick young ward from a burning remedy by proposing a hot-water bottle filled with Ganges water, working within the family's beliefs. The episode comes from one family source. SELF-CALIBRATION (agent): lowered from 74 / 0.60 to 70 / 0.54."
+    },
+    "persuasiveness": {
+      "score": 66,
+      "confidence": 0.5,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_sorabji_gresham, src_sorabji_innertemple | 1904-1922 | family lecture, scholarly directory entry] The family lecture says she settled estate quarrels by reconciliation and won families over by arguing in their own religious terms; the Inner Temple entry quotes Helena Normanton crediting her eloquent speech with a 1919 Lincoln's Inn debate victory for women lawyers. Both are admiring, and each episode rests on one source. SELF-CALIBRATION (agent): lowered from 70 / 0.55 to 66 / 0.50."
+    },
+    "conflict_tolerance": {
+      "score": 66,
+      "confidence": 0.5,
+      "evidenceType": "strong_inference",
+      "impact": "dual_edged",
+      "rationale": "[src_sorabji_gresham, src_sorabji_innertemple | 1892-1932 | family lecture, scholarly directory entry] She disputed people with power over her or with large followings: at her Oxford examination she dismissed a hostile examiner's book to his face (told in the family lecture, which draws on her letter about him), in 1932 she pressed Gandhi about violence by his followers, and she published criticism of the nationalist movement and took it on a tour of Canada and the United States. The face-to-face exchanges are known through family papers. SELF-CALIBRATION (agent): lowered from 70 / 0.54 to 66 / 0.50 for that concentration."
+    },
+    "achievement_drive": {
+      "score": 66,
+      "confidence": 0.48,
+      "evidenceType": "inference",
+      "impact": "advantage",
+      "rationale": "[src_sorabji_gresham, src_sorabji_gleaner, src_sorabji_encyclopedia | 1884-1899 | family lecture, 1889 magazine, reference biography] She kept seeking higher qualifications against refusals, from college study as the only woman, through the Oxford law examination of 1892, to further examinations in India; her nephew calls her ambitious and says she disliked the frivolous cases princely courts gave her. Honours themselves are not behaviour, and the reading of motive is largely the family's. SELF-CALIBRATION (agent): lowered from 72 / 0.55 strong inference to 66 / 0.48 inference."
+    },
+    "independent_thinking": {
+      "score": 62,
+      "confidence": 0.46,
+      "evidenceType": "inference",
+      "impact": "dual_edged",
+      "rationale": "[src_sorabji_gresham, src_sorabji_innertemple, src_sorabji_sabritain | 1890s-1930s | family lecture, scholarly directory entry, research database] She argued that education should come before most laws on women's position, defended her indirect route into legal work over another woman's direct legal challenge, and rejected Gandhi's civil disobedience. Her loyalty to British rule also matched official opinion, so these positions are not simply dissent. SELF-CALIBRATION (agent): lowered from 70 / 0.55 strong inference to 62 / 0.46 inference."
+    },
+    "risk_tolerance": {
+      "score": 60,
+      "confidence": 0.36,
+      "evidenceType": "inference",
+      "impact": "advantage",
+      "rationale": "[src_sorabji_gresham | 1899 | family lecture] With no police support she went to rescue a woman she had confirmed was in danger of being murdered and brought the party out through jungle to avoid an ambush on the main road. The account rests on a single family source drawing on her papers. SELF-CALIBRATION (agent): lowered from 68 / 0.46 to 60 / 0.36 for that concentration."
+    }
+  },
+  "localization": {
+    "displayNames": {
+      "ko-KR": "코넬리아 소랍지"
+    }
+  },
+  "portrait": {
+    "status": "found",
+    "url": "/portraits/cornelia-sorabji-unknown-1903.jpg",
+    "width": 740,
+    "height": 925,
+    "source": "Photograph captioned 'Miss Cornelia Sorabji', printed with Randall Blackshaw's article 'A Parsee Portia' in The Critic, vol. 43, no. 5 (November 1903), p. 432; Internet Archive microfilm scan sim_critic_1903-11_43_5 (page image 2440 x 3548 pixels). Cropped to head and upper body (740 x 925) in greyscale, with no upscaling and no retouching. Brightness and contrast raised from the scan.",
+    "license": "Public domain by age: published in the United States in November 1903 (before 1931); no photographer is credited. The Internet Archive item carries no rights statement of its own.",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "attribution": "Unnamed photographer, 'Miss Cornelia Sorabji', The Critic, November 1903, p. 432; microfilm scan via Internet Archive (cropped).",
+    "attributionUrl": "https://archive.org/details/sim_critic_1903-11_43_5/page/n45/mode/1up",
+    "creator": "Unknown photographer (published by The Critic Company)",
+    "date": "Published November 1903, during the sitter's lifetime (date of the sitting not recorded)",
+    "kind": "likeness",
+    "sourcePageUrl": "https://archive.org/details/sim_critic_1903-11_43_5/page/n45/mode/1up"
+  },
+  "provenance": {
+    "createdAt": "2026-11-30T00:00:00Z",
+    "updatedAt": "2026-11-30T00:00:00Z",
+    "processedBy": "agent",
+    "notes": "PORTRAIT: Stage B grade strong (frozen grade plausible); the initial Stage B lead (engraving in The Church Missionary Gleaner, November 1889, p. 165) was REPLACED on a bounded retry because that scan is Google-digitised and Google asks for non-commercial use of its files. Shipped: a captioned photograph, 'Miss Cornelia Sorabji', in The Critic (The Critic Company), vol. 43, no. 5, November 1903, p. 432, with the article 'A Parsee Portia'; page image viewed at 2440 x 3548 (Internet Archive microfilm item sim_critic_1903-11_43_5, scanned by the Internet Archive). Caption directly under the photograph; no photographer credit seen on the article pages. Cropped to 740 x 925, no upscaling or retouching. Rights: US publication 1903, before 1931. Holder terms: the item has no rights field and no Google or third-party digitiser notice; the Internet Archive's site-wide Terms of Use (copy dated 31 December 2014, read) grant access for scholarship and research purposes and limit use to noninfringing or fair use (lead to note). The photograph is dark, with one side of the face in shadow. Kind likeness. ATTRIBUTION: attributable. CANONICAL SIGNIFICANCE SOURCE: Inner Temple entry by Mary Jane Mossman. CAVEATS: much detail descends from her own diaries through her nephew Richard Sorabji; the Inner Temple entry and the 2004 abstract share one author; Lincoln's Inn calls her first Bombay degree an LLB while the 1889 magazine gives a B.A. of 1887 (the latter used); South Asian Britain says she was never technically called to the English Bar while Lincoln's Inn cites its Bar Book for June 1923 (the latter used); end of her official post is given as 1922, 1923 or 1924 in different places and is not stated exactly; birth is 1 November 1866 at South Asian Britain against 15 November elsewhere. Her loyalism, opposition to Gandhi and link with Katherine Mayo are a material historical complexity reported to the lead. Not opened: Gooptu 2006, Richard Sorabji 2010 book, Mossman full article, Burton, her memoirs; the Oxford Law Faculty page returned 403 and was not used. | lead 2026-12-01: portrait brightness and contrast raised (linear tonal adjustment only) because the microfilm scan is very dark."
+  }
+}

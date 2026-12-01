@@ -15633,6 +15633,506 @@ export const EDITORIAL_EN: Record<string, string> = {
     "After the 1854 failure he was sent to Noyama prison in Hagi and, in 1855, released into confinement at his birth family's home. From then until his death he could not travel; Tomoda notes that he conducted most of his political activity through letters, and he began teaching at the Shōka Sonjuku. Before 1854 he had been a young scholar who covered Japan on foot, and the confinement redirected him toward reading circles, letters and teaching.",
   "yoshida-shoin.interpretation.turning_point.1":
     "The sequence is consistent with a capacity to keep going: with travel closed to him, he kept pursuing his aims through the means left, rather than stopping. How far the confinement itself shaped his later influence is a matter on which historians differ.",
+  "ahn-chang-ho.achievement.1":
+    "Ahn Chang-ho (pen name Dosan) was an educator and independence leader who sought to build Korea's strength through schools and organisations. He opened the coeducational Jeomjin School in his home region in 1899, joined others in forming the secret New People's Association in 1907, founded Daeseong School in Pyongyang, and in 1913 created the Young Korean Academy in San Francisco to train people of sound character for the national cause.",
+  "ahn-chang-ho.achievement.2":
+    "In 1919 he went to Shanghai, served as home minister and acting premier of the Korean Provisional Government, and led talks to combine it with the rival bodies formed in Russia and Seoul. A unified government emerged that year, although some partners stayed out, and he left it in 1921.",
+  "ahn-chang-ho.achievement.3":
+    "Ahn was an early organiser of the Korean community in the United States. He founded the Cooperative Association in 1905, which ran night classes and published a newspaper for Korean residents, and later headed the central body of the Korean National Association.",
+  "ahn-chang-ho.moment.1":
+    "By late 1924 Ahn's political allies in Shanghai had suspended the provisional president and formed an interim cabinet, and in January 1925 they urged Ahn to head the government. His long reply left the choice of system to the majority, asked for informal contact with leaders of every camp, including Syngman Rhee, to ease hard feelings, and firmly declined the post.",
+  "ahn-chang-ho.interpretation.moment.1":
+    "The letter is consistent with a wish to rebuild agreement across camps before filling an office, though the historian who describes it notes that others could have seen the reply as avoiding responsibility.",
+  "ahn-chang-ho.moment.2":
+    "After arriving in Riverside, California, in 1904, Ahn set up a Korean labor bureau to find work for his compatriots, obtaining a 1,500 dollar loan for it from a citrus grower who had been impressed by how he worked. A Korean settlement that he founded grew up in the town.",
+  "ahn-chang-ho.interpretation.moment.2":
+    "It offers an early example of his building a practical institution where his compatriots lacked one.",
+  "ahn-chang-ho.turning_point.1":
+    "In 1932, after Yun Bong-gil's bomb attack in Shanghai, Japanese police seized Ahn and sent him to Korea, where he was sentenced to prison. Released on parole in 1935, he toured the provinces and then withdrew to a mountain retreat; arrested again in 1937, he was bailed because of illness and died in Seoul in March 1938.",
+  "ahn-chang-ho.interpretation.turning_point.1":
+    "The arrest ended his organising abroad; his tour of the provinces after release is consistent with a continuing attachment to the work despite imprisonment.",
+  "aletta-jacobs.achievement.1":
+    "Aletta Jacobs was president of the Dutch Association for Women's Suffrage from 1903 until 1919, when women's right to vote was secured, and became the best-known Dutch feminist of her time. In 1908 she hosted an international suffrage congress in Amsterdam. The victory was shared with many other women whose sustained campaigning her biographer has brought back into view.",
+  "aletta-jacobs.achievement.2":
+    "Admitted to study medicine at Groningen in 1871, Jacobs completed her doctorate in 1879 and became the first woman physician in the Netherlands. From her Amsterdam practice she also held free consultations for poor women and helped bring a contraceptive pessary into use despite strong opposition from male colleagues.",
+  "aletta-jacobs.achievement.3":
+    "During the First World War, Jacobs was a leading organiser of the international women's congress held at The Hague in 1915 and chaired by the American reformer Jane Addams. Women from warring and neutral countries passed resolutions there, and two delegations, one of which included Jacobs, took them to political leaders.",
+  "aletta-jacobs.moment.1":
+    "In 1883 Jacobs asked to be placed on the Amsterdam electoral list, since the law spoke only of Dutch citizens and residents and she paid enough tax to qualify. The city, the district court and finally the Supreme Court refused her, and the constitutional revision of 1887 explicitly limited the vote to men.",
+  "aletta-jacobs.interpretation.moment.1":
+    "Pressing the claim through three refusals is consistent with persistence, although this attempt itself failed.",
+  "aletta-jacobs.moment.2":
+    "Her biographer writes that as a suffrage leader Jacobs, for practical and strategic reasons, concentrated on winning the vote, seeing political equality as the best base for later struggles. In her own public activity this meant saying little about contentious subjects such as birth control or free love.",
+  "aletta-jacobs.interpretation.moment.2":
+    "On this reading, the choice is consistent with deliberately putting one aim ahead of others.",
+  "aletta-jacobs.turning_point.1":
+    "In early 1871, instead of waiting to sit the university entrance examination, Jacobs wrote to the statesman J. R. Thorbecke asking to be excused it and allowed to enrol at Groningen. Her biographer says she did so without anyone knowing, while another reference biography says her father wrote. She was admitted to lectures on trial, and formal permission to enrol as a medical student followed in 1872.",
+  "aletta-jacobs.interpretation.turning_point.1":
+    "If the biographer's account is followed, going directly to a statesman offers one example of her readiness to act on her own initiative.",
+  "alexandrine-tinne.achievement.1":
+    "Alexandrine (Alexine) Tinne, heir to a large family fortune, took large expeditions deep into north-east Africa. In 1862 she reached Gondokoro on the White Nile in a venture shared with her mother and aunt, and in 1863-1864 she and her mother pushed up the Gazelle River with the German travellers Theodor von Heuglin and Hermann Steudner.",
+  "alexandrine-tinne.achievement.2":
+    "Despite its heavy losses, the Gazelle River expedition had scientific results. Plant material from the journey, including previously unknown plants, became the basis of Plantae Tinneanae by the botanists Theodor Kotschy and Johann Peyritsch; accounts credit the collecting to Tinne and to the German scientists travelling with her. Heuglin also published geographical, biological and anthropological information from the expedition.",
+  "alexandrine-tinne.achievement.3":
+    "Tinne was also one of the first significant women photographers in the Netherlands. Around 1860 she made ambitious city, interior and portrait photographs in The Hague, and her 1862 pictures from Gondokoro are among the earliest photographs taken in the heart of Africa.",
+  "alexandrine-tinne.moment.1":
+    "Around 1860 Tinne took up photography, then a technically demanding and mostly male pursuit. In The Hague she bought an advanced large-format camera, worked with glass negatives of about 40 by 50 centimetres and converted her carriage into a mobile darkroom for work outdoors.",
+  "alexandrine-tinne.interpretation.moment.1":
+    "The effort illustrates a readiness to experiment well beyond the usual portrait work, although she probably had help from servants.",
+  "alexandrine-tinne.moment.2":
+    "In a letter of 1868, quoted by a nineteenth-century biographer, Tinne wrote that when she learned geography the middle of Africa was a large empty yellow patch on the map where she had always wished to go. She had once reached that blank space and beyond, she wrote, but was going back, perhaps by instinct, like a moth to a flame.",
+  "alexandrine-tinne.interpretation.moment.2":
+    "In her own words, the passage is consistent with a lasting pull toward places she did not yet know.",
+  "alexandrine-tinne.turning_point.1":
+    "The 1863-1864 expedition ended in disaster: Tinne's mother died on the journey, her aunt died after the party was back in Khartoum, and others, including Steudner and two maids, did not survive. Her half-brother came to persuade her to return to the Netherlands, but she refused and went on to a life of travel around the Mediterranean and in North Africa.",
+  "alexandrine-tinne.interpretation.turning_point.1":
+    "The refusal is consistent with a strong wish to direct her own life, although the record does not show all her reasons.",
+  "alikhan-bukeikhanov.achievement.1":
+    "Bukeikhanov led the Alash movement, the early twentieth-century Kazakh campaign for national self-government. A December 1917 congress in Orenburg set up the autonomous Alash Orda government, and he became its chairman, pressing the autonomy's claims through the Russian Civil War until Soviet rule replaced it.",
+  "alikhan-bukeikhanov.achievement.2":
+    "Trained in forestry economics, he took part in statistical expeditions that studied land use and livestock on the steppe and wrote a study of Kazakh sheep husbandry; the statistician Sergei Shvetsov, who directed some of this work, later praised the quality of his research. In articles published from exile between 1908 and 1914 he opposed the transfer of Kazakh land to settlers from European Russia.",
+  "alikhan-bukeikhanov.achievement.3":
+    "As one of the leading writers of the newspaper Qazaq, whose founding in Orenburg is closely associated with Akhmet Baitursynov and Mirjaqip Dulatuli, he helped give Kazakh intellectuals a public forum in their own language on land, military service and law.",
+  "alikhan-bukeikhanov.moment.1":
+    "He co-signed a 1916 appeal urging Kazakhs to obey the decree that sent their men to labour behind the front. He then met early troop trains in Petrograd, travelled to the Western Front and reported in Minsk on the workers' living conditions; on his initiative the zemstvo union's front committee opened an aid department there in early 1917 that dealt with food, treatment and news from home.",
+  "alikhan-bukeikhanov.interpretation.moment.1":
+    "The episode is consistent with a readiness to build practical help around a policy he had urged people to comply with.",
+  "alikhan-bukeikhanov.moment.2":
+    "In 1914 other Kazakh intellectuals publicly attacked his view that introducing Islamic law would harm the Kazakhs, accusing him of estranging them from other Muslims and supporting Russianization. The quarrel ended as a setback for his critics: the newspaper Qazaq, where he was a leading writer, grew more influential, while the rival magazine Ai-qap ceased publication in 1915.",
+  "alikhan-bukeikhanov.interpretation.moment.2":
+    "It offers one example of his taking a contested position within his own educated circle; the outcome does not by itself show why readers moved.",
+  "alikhan-bukeikhanov.turning_point.1":
+    "Arrested in 1906 during the election campaign, he was released and entered the First State Duma from Semipalatinsk. After the Duma was dissolved he signed the Vyborg Appeal, served a prison sentence and was barred from the steppe provinces, living in Samara until 1917.",
+  "alikhan-bukeikhanov.interpretation.turning_point.1":
+    "Parliamentary work gave way to years of writing from outside his home region, during which his contacts reached further west.",
+  "andre-reboucas.achievement.1":
+    "As an engineer, André Rebouças directed construction of the Rio de Janeiro customs dock from 1866 to 1872 and introduced Portland cement there. His 1867 project for further quays also gave rise to the Dom Pedro II Docks Company, which began works in 1871 but had built only a small part when it was dissolved in 1876 over financial problems.",
+  "andre-reboucas.achievement.2":
+    "In the 1880s Rebouças campaigned against slavery through articles, pamphlets and manifestos, helped create antislavery and pro-immigration organisations and gave his wealth to the cause. In works such as Agricultura Nacional (1883) he argued for what he called rural democracy: access to land and schooling for freed people, immigrants and the rural poor.",
+  "andre-reboucas.moment.1":
+    "In November 1866, while directing the customs dock, Rebouças proposed using Portland cement, then little known in Brazil. He planned and ran tests on mixing proportions, strength and setting time, designed the test specimens and equipment, and described the work in an 1867 technical article.",
+  "andre-reboucas.interpretation.moment.1":
+    "The episode is consistent with a habit of testing an unfamiliar material before relying on it.",
+  "andre-reboucas.moment.2":
+    "On a study tour of the United States in 1873, hotels in New York refused Rebouças a room because of his colour, and he was also unable to attend the opera. With help from the Brazilian consulate and friends he went on to visit the works he had come to see, including shipyards, factories and bridges.",
+  "andre-reboucas.interpretation.moment.2":
+    "Continuing the study programme in these conditions is consistent with strong persistence toward what he had set out to learn.",
+  "andre-reboucas.turning_point.1":
+    "After the monarchy fell in 1889, Rebouças went into exile with the imperial family. In a letter written in Cannes in October 1891 he referred to himself for the first time as \"the negro André\", and in 1892 he travelled to Africa intending to work there and to fight slavery.",
+  "andre-reboucas.interpretation.turning_point.1":
+    "The change in how he named himself in his letters is consistent with a willingness to revise his self-understanding.",
+  "apolo-kagwa.achievement.1":
+    "As chief minister (katikiro) of Buganda from about 1890 to 1926, and one of three regents for the child king Daudi Chwa from 1897 to 1914, Kagwa led the kingdom's government through the establishment of British rule. He was a principal negotiator of the 1900 Uganda Agreement, which preserved a Ganda government under British protection and also turned large areas into privately held land for chiefs, including a large estate for himself.",
+  "apolo-kagwa.achievement.2":
+    "As president of the Lukiiko, Buganda's council, he guided with the other regents its growth into a more powerful legislature and court. By 1914 it was keeping detailed minutes and setting rules on succession to chiefships, tax paperwork and financial records.",
+  "apolo-kagwa.achievement.3":
+    "Kagwa was also one of the early Ganda historians writing in Luganda. His account of the kingdom's wars was already in use by 1894, and he went on to write a history of its kings, an important Ganda source on the upheavals of his time, and a work on Ganda customs later published in English.",
+  "apolo-kagwa.moment.1":
+    "The missionary John Roscoe wrote that most of his information on old Ganda customs was collected in Kagwa's house. According to Roscoe, Kagwa often had elderly informants carried sixty or even a hundred miles, hosted them for weeks, and was ready to look carefully into any difficulty that arose in the research.",
+  "apolo-kagwa.interpretation.moment.1":
+    "This is consistent with a practical and sustained interest in recording what could still be learned about Buganda's past.",
+  "apolo-kagwa.moment.2":
+    "Harry Johnston recalled that during a steamer voyage with him on the lake, Kagwa spent much of his spare time writing in an exercise book. He was patiently teaching himself English with a Luganda-English exercise book supplied by the Church Missionary Society.",
+  "apolo-kagwa.interpretation.moment.2":
+    "The scene offers one example of him taking up new tools as the political world around him changed.",
+  "apolo-kagwa.turning_point.1":
+    "In 1925, after Kagwa had already lost much support in Buganda over land and rents, a dispute over beer permits set him against a British provincial commissioner. Kagwa accused the official of overreaching and refused to apologise. The governor backed the official, the king demanded Kagwa's resignation, and the colonial secretary in London declined to intervene, so in 1926 Kagwa left the office he had held for more than three decades.",
+  "apolo-kagwa.interpretation.turning_point.1":
+    "The confrontation is consistent with a readiness to hold his ground in open conflict even when his position had weakened.",
+  "apolo-kagwa.complexities.1":
+    "The order Kagwa helped build had a serious cost for many Baganda. In the land allocation that followed the 1900 Agreement, in which he received one of the largest estates, much clan land around ancestral burial sites became private estates. A 2013 study by William FitzSimons, drawing on the historian Holly Hanson, reports that after a later British inquiry the colonial government accepted that the allocation had involved corruption and unfair practices but left it in place. FitzSimons also writes that dues on tenant farmers rose steeply and that Kagwa blocked every attempt to lower them while in office. A second 2013 study, by Samantha Stevens-Hall, argues that his aims mixed self-interest with protecting Buganda.",
+  "cornelia-sorabji.achievement.1":
+    "From 1904 until the early 1920s Cornelia Sorabji was Lady Assistant to the Court of Wards in eastern India, a legal adviser to purdahnashins, women living in seclusion who could not consult male lawyers, helping them with matters concerning their estates. Her report for 1916 recorded legal assistance to 110 estates, representing 176 women, 139 boys and 95 girls, and more than 20,000 miles of travel.",
+  "cornelia-sorabji.achievement.2":
+    "She was the first woman to study law at Oxford and, in 1892, the first to sit its Bachelor of Civil Law examination, although she could not receive the degree until the university began granting degrees to women. In 1896, with the court's permission, she represented an accused person in a murder case in Pune, becoming the first woman to appear for a client in a British court in India.",
+  "cornelia-sorabji.achievement.3":
+    "Called to the English Bar in 1923, she went on to practise as a barrister in Calcutta. She also wrote about Indian women and her own life in books that include Love and Life behind the Purdah (1901), The Purdahnashin (1917) and the memoir India Calling (1934).",
+  "cornelia-sorabji.moment.1":
+    "Her nephew relates that after doctors she called in had saved the life of a ten-year-old ward who had given birth, the girl's father proposed burning her stomach with a heated copper plate. Sorabji praised his regard for sacred fire, noted that Ganges water was sacred too, and suggested a hot-water bottle filled with it, which satisfied the family and spared the girl.",
+  "cornelia-sorabji.interpretation.moment.1":
+    "Finding a remedy within the family's own beliefs, instead of attacking them, is consistent with the profile's reading of her as resourceful.",
+  "cornelia-sorabji.moment.2":
+    "According to the same family account, in 1899 Sorabji, with no British police support, went to a remote fort to check a report that a woman was about to be murdered. Having confirmed the danger, she brought the woman away through the jungle instead of by the main road, where attackers were waiting.",
+  "cornelia-sorabji.interpretation.moment.2":
+    "Taking that journey without official protection illustrates a readiness to accept personal danger for the women she wanted to help, as far as this single family source shows.",
+  "cornelia-sorabji.turning_point.1":
+    "When Sorabji returned to India in 1894, a solicitor's job offered to her in Bombay fell through after the Chief Justice told solicitors not to employ a woman. She spent the following years working for princely courts and trying to qualify as a barrister, then in 1899 turned to devising a new role, campaigning until she was appointed legal adviser to secluded women in 1904.",
+  "cornelia-sorabji.interpretation.turning_point.1":
+    "Turning from a blocked profession to building a post of her own is consistent with the profile's reading of her as someone who acted to open her own path.",
+  "edmonia-lewis.achievement.1":
+    "Edmonia Lewis was the first sculptor of African American and Native American descent to achieve international recognition. After moving to Rome in 1865, she worked in marble on portraits, biblical scenes and figure groups drawn from her Native American heritage and the oppression of Black people.",
+  "edmonia-lewis.achievement.2":
+    "Her marble group Forever Free (1867) shows a Black man standing and a Black woman kneeling at the moment of emancipation. It belongs to a body of work that also includes The Freed Woman and Her Child (1866) and groups based on Longfellow's poem The Song of Hiawatha.",
+  "edmonia-lewis.achievement.3":
+    "The Death of Cleopatra, her largest work, was exhibited at the 1876 Centennial Exhibition in Philadelphia. It shows the queen lifeless on her throne, a treatment that some viewers admired and others found too graphic. The sculpture dropped out of the art world for more than a century before reaching the Smithsonian in the 1990s.",
+  "edmonia-lewis.moment.1":
+    "In 1868 the Boston abolitionist lawyer Samuel Sewall found Lewis's marble Forever Free waiting at the port, unannounced and accompanied by an 800 dollar bill. She hoped he would help find a buyer, and the following year the work was dedicated to the minister Leonard Grimes at a ceremony in Tremont Temple.",
+  "edmonia-lewis.interpretation.moment.1":
+    "The shipment is consistent with a readiness to commit costly work before payment was secured, a habit that one historian links to later debt.",
+  "edmonia-lewis.moment.2":
+    "A Smithsonian Magazine account says Lewis spent more than four years on The Death of Cleopatra and at times ran low on money, returning to the United States to sell smaller pieces. In 1876 she shipped the work, almost 3,000 pounds of it, to Philadelphia and went there herself, and the selection panel accepted it.",
+  "edmonia-lewis.interpretation.moment.2":
+    "The episode is consistent with sustained effort on one demanding project while money was tight.",
+  "edmonia-lewis.turning_point.1":
+    "In 1864 Lewis made a bust of Colonel Robert Gould Shaw, who had led the 54th Massachusetts, a regiment of African American soldiers. Sales of copies helped pay her way to Europe in 1865, and by the end of that year she had settled in Rome.",
+  "edmonia-lewis.interpretation.turning_point.1":
+    "This offers one example of her turning her own work into the means for a larger move.",
+  "edward-wilmot-blyden.achievement.1":
+    "Blyden became one of the most prominent nineteenth-century writers arguing that Africa and people of African descent had a history and culture of their own. His major book, Christianity, Islam and the Negro Race (1887), and his idea of an African personality challenged claims of Black inferiority, and the historian Hollis Lynch traces roots of West African nationalism, Pan-Africanism and Negritude to his ideas and activities.",
+  "edward-wilmot-blyden.achievement.2":
+    "With little formal schooling beyond high school, he became a classicist and Arabic scholar, taught classics at the new Liberia College from the early 1860s and served as its president from 1880 to 1884. He set out to make it an institution for Africans and people of African descent, with a chair of Arabic and West African languages, but the plan did not succeed and he resigned after long disputes with two members of staff.",
+  "edward-wilmot-blyden.achievement.3":
+    "He built a West African press for these ideas: he founded the weekly Negro in Freetown in 1872 and helped start the West African Reporter in 1874 and the Sierra Leone Weekly News in 1884. Through such papers he sought to encourage solidarity and initiative among people of African descent.",
+  "edward-wilmot-blyden.moment.1":
+    "Having begun to study Arabic in the early 1860s, Blyden travelled to Egypt and Syria in 1866, chiefly to study the language so that it could be brought into the Liberia College curriculum. By 1867 he was proficient enough to teach it there.",
+  "edward-wilmot-blyden.interpretation.moment.1":
+    "The episode is consistent with a habit of putting sustained, self-directed effort into mastering what he wanted others to be able to learn.",
+  "edward-wilmot-blyden.moment.2":
+    "When Blyden was named Liberia's ambassador to Britain in 1877, the legislature regarded the post as an unnecessary expense and voted no money for it. According to Lynch, he persuaded the president to appoint him directly, without salary or allowance, believing that Liberia should take its place among the world's nations.",
+  "edward-wilmot-blyden.interpretation.moment.2":
+    "This offers one example of him taking the initiative to create a role he believed mattered, at his own cost.",
+  "edward-wilmot-blyden.turning_point.1":
+    "In August 1871 Blyden joined the Church Missionary Society's mission in Sierra Leone as a linguist, partly hoping to reform its work. European missionaries soon had him dismissed over a rumour that Lynch calls unfounded, despite strong protests from African pastors. He then founded the newspaper Negro, in which he charged Europeans with dividing Africans through sectarianism and condemning African customs, and campaigned for an independent West African church and a secular university run by Africans.",
+  "edward-wilmot-blyden.interpretation.turning_point.1":
+    "The shift from mission employee to open campaigner sits alongside a readiness to confront established institutions in public.",
+  "florence-bascom.achievement.1":
+    "Appointed in 1896 as the first woman assistant on the U.S. Geological Survey, Florence Bascom spent decades working out the complex crystalline rocks of the Mid-Atlantic Piedmont. With co-authors, she produced Survey folios and bulletins on areas including Philadelphia, Trenton and Elkton–Wilmington, work that geologists in the region were still using in the late twentieth century.",
+  "florence-bascom.achievement.2":
+    "Her Johns Hopkins doctoral research combined fieldwork with microscope study to show in detail that rocks of Pennsylvania's South Mountain once taken for sediments were altered ancient lava flows, building on an identification first announced in 1892 from fieldwork by George H. Williams and by Bascom. In 1893 she became the first woman to receive a doctorate from the university, and the Survey published the enlarged study in 1896.",
+  "florence-bascom.achievement.3":
+    "After joining Bryn Mawr College in 1895, Bascom founded its geology department, starting in storage space and assembling a collection of minerals, rocks and fossils. Women who studied and worked with her there, including the petrologists Eleanora Bliss Knopf and Anna Jonas Stose and the paleontologist Julia Gardner, went on to work at the U.S. Geological Survey.",
+  "florence-bascom.moment.1":
+    "Eleanora Bliss Knopf recalled that as a young geologist mapping the igneous rocks of the Reading Hills, she suggested starting as late as half past seven so that she and her co-worker could eat a proper hotel breakfast. Bascom firmly said no; in Knopf's account, a Survey field geologist of that era was expected to be out by seven and to draft maps in the evening.",
+  "florence-bascom.interpretation.moment.1":
+    "Recalled by someone who trained under her, the episode is consistent with a demanding standard of work discipline.",
+  "florence-bascom.moment.2":
+    "A reference biography reports that Bryn Mawr President M. Carey Thomas considered geology an inappropriate course and demoted it to a science elective. Bascom resigned, her students protested, and the trustees restored the major to keep her.",
+  "florence-bascom.interpretation.moment.2":
+    "Alongside other accounts of friction with Thomas, this is consistent with a willingness to accept open conflict over her field.",
+  "florence-bascom.turning_point.1":
+    "Already holding a master's degree and teaching at college level, Bascom wrote to Johns Hopkins President Daniel Coit Gilman that admitting women was not usual there, but that opportunities for petrographic work were so limited elsewhere that she was turning to Hopkins. She was let in on restricted, provisional terms and completed a doctorate in 1893.",
+  "florence-bascom.interpretation.turning_point.1":
+    "The step moved her from teaching into advanced petrographic research and is consistent with a readiness to go after training that was not readily open to her.",
+  "harriet-quimby.achievement.1":
+    "On 1 August 1911, after training on Long Island, Quimby became the first American woman to earn a pilot's licence, issued by the Aero Club of America. She was only the second woman in the world to be licensed.",
+  "harriet-quimby.achievement.2":
+    "On 16 April 1912 she flew a Blériot monoplane from Dover to the French coast near Boulogne, steering by compass through poor visibility. It was the first time a woman had piloted an aeroplane across the English Channel unaccompanied.",
+  "harriet-quimby.achievement.3":
+    "A drama critic and feature writer for Leslie's Illustrated Weekly in New York from 1903, she went on writing for it as a pilot, telling readers about her flying and arguing that women could take part in aviation.",
+  "harriet-quimby.moment.1":
+    "At her first licence test on 31 July 1911, Quimby managed the figure eights but came down about 40 feet outside the required landing circle. She tried again the next day and landed within about 8 feet of the mark.",
+  "harriet-quimby.interpretation.moment.1":
+    "The immediate second attempt offers one example of persistence after a narrow, specific failure.",
+  "harriet-quimby.moment.2":
+    "A later account drawing partly on Quimby's own writing says that before the Channel flight Gustav Hamel, the pilot who had just shown her how to use a compass, offered to fly in her place wearing her flying suit. She refused and made the crossing herself.",
+  "harriet-quimby.interpretation.moment.2":
+    "The refusal is consistent with a determination that the achievement should be genuinely her own.",
+  "harriet-quimby.turning_point.1":
+    "In October 1910 Quimby, then a journalist at Leslie's, attended the international air meet at Belmont Park and became set on flying. By the spring of 1911 she was taking lessons at the Moisant flying school on Long Island.",
+  "harriet-quimby.interpretation.turning_point.1":
+    "Going from watching and writing about aviation to training in it is consistent with a readiness to act on her own initiative.",
+  "helene-schjerfbeck.achievement.1":
+    "Helene Schjerfbeck developed a distinctive modernist painting of pared-down forms and sparing colour, moving away from the French-influenced naturalism of her early career. In figures, portraits, still lifes and landscapes she became one of Finland's most important artists and is now ranked among the leading modern painters of the Nordic countries.",
+  "helene-schjerfbeck.achievement.2":
+    "\"The Convalescent\" (1888), one of her major works from the artists' colony at St Ives in Cornwall, was shown at the Paris Salon and won a bronze medal at the Paris World Exhibition of 1889.",
+  "helene-schjerfbeck.achievement.3":
+    "Her self-portraits trace her art from youth to the end of her life. They include a 1915 work commissioned by the Finnish Art Society for its collection and more than twenty made during her last years in Sweden, increasingly reduced images of her ageing face.",
+  "helene-schjerfbeck.moment.1":
+    "Ateneum curator Anna-Maria von Bonsdorff describes Schjerfbeck as always willing to try new techniques, at times ruthlessly reworking her canvases with a brush, palette knife or cloth, and occasionally even with sandpaper.",
+  "helene-schjerfbeck.interpretation.moment.1":
+    "The practice is consistent with a habit of treating a painting's surface as something still open to testing.",
+  "helene-schjerfbeck.moment.2":
+    "Living away from the capital and no longer travelling abroad, she kept up with international art through periodicals, mainly French ones, read biographies of artists such as Van Gogh and Gauguin, and corresponded widely with colleagues and friends.",
+  "helene-schjerfbeck.interpretation.moment.2":
+    "This offers one example of a curiosity that distance from the art centres did not shut off.",
+  "helene-schjerfbeck.turning_point.1":
+    "In 1902 Schjerfbeck gave up her post at the Finnish Art Society's drawing school and moved with her mother to Hyvinkää, a small town with good rail links to Helsinki. Her mother's modest pension spared her the need for full-time work, and in the following years her painting grew bolder and sparer. Accounts mention both her health and her wish to paint.",
+  "helene-schjerfbeck.interpretation.turning_point.1":
+    "The move can be read as making room to work on her own terms, although health and family circumstances shaped it too.",
+  "ida-kahn.achievement.1":
+    "Ida Kahn (Kang Cheng) founded and headed medical work for women and children in Nanchang from 1903 until her death in 1931, beginning on a largely self-supporting basis with fees, local subscriptions and gifts. Its hospital buildings came into use in stages from 1911, and after her death the hospital was renamed in her memory.",
+  "ida-kahn.achievement.2":
+    "Kahn and her friend Shi Meiyu (Mary Stone) took medical degrees at the University of Michigan in 1896, the first Asian women to graduate in medicine there. Back in Jiujiang they ran a dispensary and a small hospital for women and children and trained young women as nurses.",
+  "ida-kahn.moment.1":
+    "During the 1911 Revolution most missionaries left Nanchang, but Kahn refused to abandon her work. With her nurses she kept the hospital open, sheltering people driven by famine and flood and caring for wounded soldiers, according to a biography published the following year.",
+  "ida-kahn.interpretation.moment.1":
+    "The episode is consistent with a willingness to accept personal danger in order to keep treating patients.",
+  "ida-kahn.moment.2":
+    "When the high cost of living during the First World War threatened the Nanchang work, Kahn put a young Chinese doctor in charge, took a post at the government hospital in Tianjin and turned its high salary to the support of Nanchang. The account comes from her sponsoring missionary society's history.",
+  "ida-kahn.interpretation.moment.2":
+    "It offers one example of finding another route to funds when the usual ones fell short.",
+  "ida-kahn.turning_point.1":
+    "In 1903 Kahn left Jiujiang, where she and Shi Meiyu had recently gained a new hospital, and began medical work in Nanchang after people there asked for it. Her missionary society did not feel able to fund the new work beyond her salary, and she set out to make the practice pay its own way.",
+  "ida-kahn.interpretation.turning_point.1":
+    "The move is consistent with a readiness to start something on her own responsibility, although it also answered a local invitation.",
+  "ida-pfeiffer.achievement.1":
+    "From 1842 Ida Pfeiffer made five major journeys, two of them around the world, in 1846-1848 and 1851-1855. Her travel accounts, published in several languages, made the Viennese traveller internationally known.",
+  "ida-pfeiffer.achievement.2":
+    "Although she had no scientific training, her diaries and collections of plants, animals and ethnographic objects carried geographical, botanical, zoological and ethnological observations of scientific value. Her second world journey brought valuable acquisitions to the natural history museum in Vienna.",
+  "ida-pfeiffer.achievement.3":
+    "On her second world journey she travelled through parts of Borneo and Sumatra that few Europeans had visited, and these passages became the most publicised part of the trip. The geographical societies of Berlin and Paris made her an honorary member.",
+  "ida-pfeiffer.moment.1":
+    "In 1852 Pfeiffer planned to cross Borneo overland from Sarawak to Pontianak. By her own account, John Brooke, a relative of the absent ruler James Brooke, strongly advised against it and said that even he would not dare the journey. She set out all the same and reached the Dutch settlement of Pontianak in February.",
+  "ida-pfeiffer.interpretation.moment.1":
+    "The episode is consistent with a high tolerance for personal risk, although the warning is known from her own telling.",
+  "ida-pfeiffer.moment.2":
+    "On 30 November 1851, during her second visit to Singapore, Pfeiffer wrote to Vinzenz Kollar, her contact at the Vienna museum, that sending collections was very difficult on funds as limited as hers. She asked him to sell the specimens the museum did not need, because every small profit mattered to her.",
+  "ida-pfeiffer.interpretation.moment.2":
+    "It offers one example of how she tied collecting to paying for the road ahead.",
+  "ida-pfeiffer.turning_point.1":
+    "In 1842, with her sons grown, Pfeiffer left Vienna saying she was going to visit a friend in Constantinople, and then travelled on to Syria, Palestine and Egypt. At the urging of friends she published her travel diary, and the success of the journey and the book showed that she could carry out large journeys on modest means.",
+  "ida-pfeiffer.interpretation.turning_point.1":
+    "The step from household life to published traveller is consistent with her taking the initiative once family duties had eased.",
+  "jamal-al-din-al-afghani.achievement.1":
+    "Al-Afghani was an outstanding political ideologist and activist of the late nineteenth-century Muslim world. Moving between Afghanistan, Istanbul, Egypt, India, Europe, Russia and Iran, he campaigned against European, above all British, domination and urged Muslim societies to strengthen themselves; his anti-imperialism passed into later Islamic modernist and nationalist movements.",
+  "jamal-al-din-al-afghani.achievement.2":
+    "In Egypt between 1871 and 1879 he taught young men at home and in cafes, was among the first to bring the teaching of Muslim philosophy back there, and encouraged disciples to launch political newspapers. His circle included Muhammad Abduh and Saad Zaghlul, who later played important parts in Egyptian public life.",
+  "jamal-al-din-al-afghani.achievement.3":
+    "In Paris in 1884 he and Muhammad Abduh produced the Arabic journal al-Urwa al-Wuthqa, which attacked British rule and gave his first public call for Muslim unity. The historian Nikki Keddie notes that the wording was Abduh's and the ideas al-Afghani's; though short-lived, the journal was sent free to prominent readers across the Muslim world.",
+  "jamal-al-din-al-afghani.moment.1":
+    "Due in 1870 to give a public lecture on industries and crafts for the new university in Istanbul, he instead compared philosophy with prophecy, implicitly calling prophecy a craft. Leading religious scholars, already hostile to the university, pressed the government, which dismissed its head and expelled al-Afghani.",
+  "jamal-al-din-al-afghani.interpretation.moment.1":
+    "The lecture illustrates a willingness to voice unorthodox ideas in public; opposition to the university also shaped how severe the reaction was.",
+  "jamal-al-din-al-afghani.moment.2":
+    "Wilfrid Blunt's diary of July 1885 records al-Afghani's London talk with Lord Randolph Churchill, Secretary of State for India. Asked whether Russia had not done Islam more harm than Britain, he replied that Russia had swallowed a few principalities but England had destroyed the empire at Delhi and invaded Egypt and the Sudan. He went on to call Russia the more dangerous power now and urged Britain to ally with Muslim peoples against it, adding that friendship required leaving Egypt.",
+  "jamal-al-din-al-afghani.interpretation.moment.2":
+    "The exchange is consistent with speaking bluntly to high officials while adjusting alliances to the circumstances of the moment.",
+  "jamal-al-din-al-afghani.turning_point.1":
+    "In August 1879, after continuing public attacks on European influence, he was expelled from Egypt to India. Held under British surveillance in Calcutta until the Urabi movement in Egypt had been defeated, he then left for Europe, and in Paris in 1884 he first publicly set out the appeal to Muslim unity with which he is most associated.",
+  "jamal-al-din-al-afghani.interpretation.turning_point.1":
+    "His emphasis moved from the national causes of the countries where he lived toward wider Muslim unity, which Keddie links to his search for a way to resist Western pressure.",
+  "jamal-al-din-al-afghani.complexities.1":
+    "According to the historian Nikki Keddie, al-Afghani encouraged his follower Mirza Reza Kermani to kill Nasir al-Din Shah of Iran, whom Mirza Reza shot dead in 1896; Turkey refused to extradite al-Afghani. Muhammad Abduh also recalled in 1903 that al-Afghani had proposed assassinating Egypt's ruler Ismail in 1879, a plan that was never carried out.",
+  "jamsetjee-jejeebhoy.achievement.1":
+    "A Parsi merchant of Bombay, Jejeebhoy has been described as the most prominent Indian trader with China in the first half of the 19th century, and shipping Indian opium to East Asia was his major business. He also became one of western India's principal philanthropists: his recorded giving began in 1822, reached schools, hospitals, relief and public works, and was put at Rs 2,459,736 at his death.",
+  "jamsetjee-jejeebhoy.achievement.2":
+    "In 1838 he offered to help pay for a large hospital in Bombay if the government gave an equal sum. The offer was accepted and the foundation stone was laid on 3 January 1843; the Jamsetjee Jejeebhoy Hospital, linked with the Grant Medical College, brought private and public interests together for public health care in the city.",
+  "jamsetjee-jejeebhoy.achievement.3":
+    "He gave the largest share of an endowment, to which his wife and the Parsi community council also contributed, for the Parsi Benevolent Institution, whose schools began opening in 1849 and came to teach poor Parsi children free of charge. His funds also established the Sir J. J. School of Art in 1857.",
+  "jamsetjee-jejeebhoy.moment.1":
+    "In February 1844, while the government was hesitating over the cost of restoring Poona's water supply, Jejeebhoy wrote offering to rebuild the works, and he ordered machinery from England for them. An 1866 biography records that floods swept away the new dam twice before a third attempt held, and that the system was working by the end of 1848.",
+  "jamsetjee-jejeebhoy.interpretation.moment.1":
+    "Stepping in where public spending had stalled is consistent with the profile's reading of him as someone who started public works on his own initiative.",
+  "jamsetjee-jejeebhoy.turning_point.1":
+    "In 1805, on his fourth voyage to China, the ship Brunswick was captured by French warships. Jejeebhoy lost his trade goods, was carried to the Cape of Good Hope and reached Calcutta only after a hard passage. On board he came to know the ship's surgeon, William Jardine, whose later firm Jardine Matheson became Jejeebhoy's best-known business partner in China.",
+  "jamsetjee-jejeebhoy.interpretation.turning_point.1":
+    "An acquaintance made during a setback grew into a long commercial alliance, much of it in the opium trade; this is consistent with the profile's reading of him as a builder of durable partnerships.",
+  "jamsetjee-jejeebhoy.complexities.1":
+    "A substantial part of the wealth behind Jejeebhoy's charities came from shipping Indian opium to China, where the trade was illegal; Encyclopaedia Iranica calls it his major business. A Scroll.in account reports that through the 1830s he was the largest consignor of opium to Jardine, and that after Chinese authorities confiscated opium stocks he wrote urging the British to make China compensate the traders.",
+  "kawanabe-kyosai.achievement.1":
+    "Kawanabe Kyōsai became one of the best-known painters of Japan's passage from Tokugawa rule into the Meiji era. Building on boyhood lessons with the print designer Utagawa Kuniyoshi and full training in the Kano school, he made paintings, woodblock prints and book illustrations that ranged from satire and comic pictures to Buddhist and classical subjects.",
+  "kawanabe-kyosai.achievement.2":
+    "In 1881 his Kano-style painting of a crow won a top prize at the Domestic Industrial Exposition in Tokyo. The judges praised the power of his brush with a pointed reservation, while comic pictures of the kind for which he was also famous were barred from the exposition.",
+  "kawanabe-kyosai.achievement.3":
+    "He passed on his practice through pupils and print: his illustrated Kyōsai gadan of 1887 set out his life and views of painting with studies after earlier works, and his pupil, the British architect Josiah Conder, published a detailed English account of his methods in 1911.",
+  "kawanabe-kyosai.moment.1":
+    "Mortimer Menpes recalled spending a day in the late 1880s watching Kyōsai paint at Captain Brinkley's house. Kyōsai questioned him eagerly about English art, studied the silk before drawing on it, and finished four pictures in about seven to ten minutes each.",
+  "kawanabe-kyosai.interpretation.moment.1":
+    "The account is consistent with speed that rested on preparation in the mind before the brush moved.",
+  "kawanabe-kyosai.moment.2":
+    "As Conder tells it, Kyōsai, then twenty-three, was working on wall paintings at a lord's mansion when he slipped away to follow a group of noble ladies through the corridors. He was expelled and reprimanded, then showed that he had been after a drawing of an old ornamental pattern on one lady's sash.",
+  "kawanabe-kyosai.interpretation.moment.2":
+    "The anecdote illustrates an eye for particular details of costume that could override etiquette.",
+  "kawanabe-kyosai.turning_point.1":
+    "In 1870 Kyōsai painted at a commercial painting and calligraphy party while drunk and was arrested for an offence described as insulting important people; one historian writes that he could not recall the picture and that the precise charges remain unknown. After a spell in prison he returned to work and remained a sought-after guest at such parties. The National Diet Library links a change in the characters of his art name to the episode.",
+  "kawanabe-kyosai.interpretation.turning_point.1":
+    "The episode shows that his satire could bring him into direct conflict with authority, although the record does not show that he sought this confrontation.",
+  "li-shanlan.achievement.1":
+    "Li Shanlan is regarded as a leading Chinese mathematician of the nineteenth century. His collected mathematical works, printed in 1867, brought together studies of logarithms, circle measurement and the summation of finite series, developed from Chinese mathematical traditions, including formulae linking binomial coefficients with other families of numbers.",
+  "li-shanlan.achievement.2":
+    "In Shanghai from 1852, he worked with Alexander Wylie and other missionaries, who explained foreign texts aloud while he wrote them in literary Chinese. Their translations included the remaining books of Euclid's Elements, De Morgan's algebra, Loomis's textbook of analytic geometry and calculus, which first introduced calculus to China, along with works on astronomy, mechanics and botany.",
+  "li-shanlan.achievement.3":
+    "From 1869 until 1882 he taught at the college in Peking known as the Tongwen Guan, heading its department of mathematics and astronomy. A biography published in 1943 noted that many of the scientific terms he established were still in use.",
+  "li-shanlan.moment.1":
+    "As a young man Li travelled to Hangzhou for an examination, which he did not pass. While there he bought two more mathematics books, among them Li Ye's thirteenth-century treatise on algebra, whose method strongly influenced his own work.",
+  "li-shanlan.interpretation.moment.1":
+    "The episode is consistent with a curiosity about mathematics that continued alongside, and apart from, the examination path.",
+  "li-shanlan.moment.2":
+    "W. A. P. Martin, later his college president, recorded that Wylie told him Li had often grasped the spirit of a difficult passage when the translator could not get beyond its wording.",
+  "li-shanlan.interpretation.moment.2":
+    "Although it is a second-hand remark, it offers one example of a quick grasp of mathematical ideas beyond their literal wording.",
+  "li-shanlan.turning_point.1":
+    "In 1852 Li moved to Shanghai, where he met Alexander Wylie of the London Missionary Society and began about eight years of translation work. Accounts differ on why he went: one links the move to safety during the Taiping rebellion, while Martin says he went seeking new knowledge.",
+  "li-shanlan.interpretation.turning_point.1":
+    "The move opened a long period of joint work that connected his training in Chinese mathematics with Western texts.",
+  "maria-konopnicka.achievement.1":
+    "Maria Konopnicka was one of the representative poets of Polish Positivism and a writer of short stories ranked among the best in Polish literature. In three series of poems published in the 1880s and in stories such as \"Our Old Mare\", \"Smoke\" and \"Mendel of Gdańsk\", she wrote about poverty, social exclusion and hostility toward Jews.",
+  "maria-konopnicka.achievement.2":
+    "She became one of the most prominent Polish authors for children. Her works include the literary fairy tale \"On Dwarves and Little Orphan Girl Mary\", first published in Warsaw in 1896, and collections of illustrated poems written in plain language and praised for their humour.",
+  "maria-konopnicka.achievement.3":
+    "Her patriotic poem \"Rota\" (The Oath) was printed in 1908 and became widely popular once Feliks Nowowiejski set it to music. The anthem was heard by crowds at the unveiling of the Grunwald monument in Cracow in July 1910.",
+  "maria-konopnicka.moment.1":
+    "In the mid-1880s, during her time with the Warsaw women's weekly Świt, where she served as literary editor, Konopnicka visited places such as a children's hospital, an institute for deaf and blind pupils, a beggars' shelter and women's prisons, and wrote reportage about them for the weekly.",
+  "maria-konopnicka.interpretation.moment.1":
+    "Going to see these places before writing about them is consistent with a curiosity about how people actually lived.",
+  "maria-konopnicka.moment.2":
+    "In autumn 1901, while staying in Italy, Konopnicka started an international protest against the persecution of Polish schoolchildren in Września, who were fighting for the right to pray at school in their own language. In Lviv a women's committee took up the cause and organised help for the parents.",
+  "maria-konopnicka.interpretation.moment.2":
+    "The episode illustrates a readiness to set collective action in motion, although the campaign itself depended on many other people.",
+  "maria-konopnicka.turning_point.1":
+    "Her 1876 poem cycle \"In the Mountains\" won praise from Henryk Sienkiewicz. In the late 1870s Konopnicka left a marriage in which her writing had not been supported and moved with her children to Warsaw, where she worked to make a living as a writer and earned money as a private tutor.",
+  "maria-konopnicka.interpretation.turning_point.1":
+    "The move can be read as a step toward directing her own life and work, though the separation had more than one cause.",
+  "matsuura-takeshiro.achievement.1":
+    "Between 1845 and 1858 Matsuura Takeshirō made six journeys through Ezo, present-day Hokkaidō, and its northern islands, including Sakhalin, Kunashiri and Etorofu, often with Ainu guides. By 1860 he had produced a multi-sheet map of Ezo's mountains and rivers: its coastline is described as drawing on earlier surveys by Inō Tadataka and Mamiya Rinzō, while the interior drew on his own fieldwork and recorded a wealth of Ainu place names.",
+  "matsuura-takeshiro.achievement.2":
+    "He turned the surveys into a large written record, which his memorial museum counts at 151 volumes of survey journals, and into illustrated books about northern geography and Ainu life for general readers. He also wrote about abuses of Ainu by domain officials and merchants; the shogunate's Hakodate magistrate refused permission to publish his collection of life stories from Ezo.",
+  "matsuura-takeshiro.achievement.3":
+    "In 1869, while serving the new Meiji government, Matsuura submitted six possible names to replace “Ezo.” The government chose one of them, changed its middle characters and adopted “Hokkaidō”; he also proposed province and district names based on Ainu place names.",
+  "matsuura-takeshiro.moment.1":
+    "An attempt to cross to Ezo in 1844 failed against the Matsumae domain's controls. He got in the next year in the guise of a merchant's clerk, and in 1846 travelled again as the servant of a domain physician, under the name Unpei.",
+  "matsuura-takeshiro.interpretation.moment.1":
+    "The episode is consistent with a readiness to find a workable way in when the direct one was closed.",
+  "matsuura-takeshiro.moment.2":
+    "In 1885, at sixty-eight by Japanese reckoning, Matsuura first climbed Mount Ōdai, a rainy mountain region that was locally feared, and returned in 1886 and 1887. After the first climb he painted a large ink panorama of the summit area labelled with more than two hundred place names, and he wrote critically of beliefs about the mountain that he considered unfounded.",
+  "matsuura-takeshiro.interpretation.moment.2":
+    "This late fieldwork is consistent with a continuing wish to see and record places for himself.",
+  "matsuura-takeshiro.turning_point.1":
+    "In 1870, within a year of becoming a senior official of the Development Commission, Matsuura resigned over its direction and gave back the court rank he had received. His memorial museum says he had been trying to stop merchants' harsh use of Ainu and had been isolated inside the office. He then took the sardonic pen name Bakakusai and returned to writing and travel, becoming a noted antiquarian.",
+  "matsuura-takeshiro.interpretation.turning_point.1":
+    "Giving up office and rank together is consistent with a willingness to bear a personal cost rather than remain inside a policy he opposed.",
+  "namik-kemal.achievement.1":
+    "A poet, newspaper writer, playwright and novelist of the late Ottoman Empire, Namık Kemal made fatherland and liberty central themes of Turkish writing. His work strongly influenced the Young Turk and Turkish nationalist movements and helped to bring Western influence into Turkish literature.",
+  "namik-kemal.achievement.2":
+    "His play Vatan yahud Silistre (Fatherland, or Silistra), set around the siege of Silistra in 1854, opened in Istanbul on 1 April 1873 and set off demonstrations inside and outside the theatre. Within days his newspaper İbret was shut down and he was exiled to Famagusta without trial; Britannica links the punishment to the play, while the TDV biography argues that his contacts with the heir to the throne were the real cause.",
+  "namik-kemal.achievement.3":
+    "A member of the reformist Young Ottomans, he ran their London newspaper Hürriyet in 1868-69, with the main articles written by him and Ziya Pasha. In 1876 he was appointed to the commission preparing the Ottoman constitution and to the group drafting its text; when the Council of Ministers altered the draft, he wrote to the sultan to object.",
+  "namik-kemal.moment.1":
+    "Ebüzziya Tevfik, his friend and publishing partner, recalls that on one Ramadan night in early 1866 Kemal dictated to him the whole of the historical essay Devr-i İstîlâ, at times pacing as was his habit. When Ebüzziya, who says he had never met a sentence opening like the first one, stopped to stare, Kemal smiled and told him to write it down and learn it later.",
+  "namik-kemal.interpretation.moment.1":
+    "The recollection, from a close and admiring friend, is consistent with an ability to compose quickly from material he already commanded.",
+  "namik-kemal.moment.2":
+    "In Famagusta Kemal was first put in a dungeon room of the barracks, although local governors later eased his conditions. Over 38 months of exile, barred from publishing, he wrote or finished most of his plays, his first novel İntibah and works of literary criticism, bringing work out unsigned or under other people's names.",
+  "namik-kemal.interpretation.moment.2":
+    "This is consistent with sustained work under restriction, helped by conditions that did not stay as harsh as on arrival.",
+  "namik-kemal.turning_point.1":
+    "In 1862, moved by a poem by the writer and editor Şinasi, Kemal joined Şinasi's newspaper Tasvir-i Efkâr, at first contributing short items and translated news. The meeting turned him from classical verse and office prose toward a new prose and public questions, and when Şinasi left for Paris in 1865 Kemal took over the paper.",
+  "namik-kemal.interpretation.turning_point.1":
+    "The shift illustrates a readiness to take up a new kind of work once a model for it appeared.",
+  "prafulla-chandra-ray.achievement.1":
+    "Prafulla Chandra Ray built one of modern India's early schools of chemical research around his laboratory at Presidency College in Calcutta, where he began teaching in 1889. His account of mercurous nitrite brought him scientific notice in 1895-96, and for more than two decades he worked on it and related compounds, alone and with pupils such as Rasiklal Datta, Nil Ratan Dhar and Jnan Chandra Ghosh. From 1916 he continued at the new University College of Science.",
+  "prafulla-chandra-ray.achievement.2":
+    "While teaching on a salary of 250 rupees a month, Ray started a small chemical works in a house on Upper Circular Road in Calcutta with, by his own account, 800 rupees. With co-workers including Dr. Amulya Charan Bose and Chandra Bhusan Bhaduri, and with former students who helped build and run it, the venture grew into Bengal Chemical and Pharmaceutical Works, a limited company from the early 1900s.",
+  "prafulla-chandra-ray.achievement.3":
+    "His A History of Hindu Chemistry, whose first volume appeared in 1902 and whose second followed later that decade, traced chemical knowledge in India through old texts, with help from scholars of those languages. The French chemist Marcellin Berthelot encouraged the undertaking and reviewed the first volume in the Journal des savants.",
+  "prafulla-chandra-ray.moment.1":
+    "A 1918 biographical sketch quotes Ray's reply to an address from people of his native district, where he spoke of a series of compounds discovered by his pupil Rasiklal Datta. He said he would have been proud to discover them himself, but was prouder still that a pupil of his had done so.",
+  "prafulla-chandra-ray.interpretation.moment.1":
+    "Though it was a public statement of his own, it is consistent with a teacher who treated a pupil's separate success as something to celebrate within shared research.",
+  "prafulla-chandra-ray.moment.2":
+    "When famine struck part of Khulna district in 1921, Ray took up relief work there. A 2011 tribute essay reports that, with the colonial government refusing relief measures, he formed a Khulna Relief Committee and led months of fund-raising to feed people.",
+  "prafulla-chandra-ray.interpretation.moment.2":
+    "The episode is consistent with a wish to put his standing and effort to direct use for people in need.",
+  "prafulla-chandra-ray.turning_point.1":
+    "As a college student in Calcutta, with his father's finances too reduced to pay for study abroad, Ray quietly prepared for the Gilchrist Scholarship examination; according to a 1918 sketch, only his eldest brother was told. He went to Britain as a Gilchrist scholar in 1882 and studied at Edinburgh, where he took a doctorate in chemistry in 1887.",
+  "prafulla-chandra-ray.interpretation.turning_point.1":
+    "The preparation is consistent with a readiness to open a path on his own initiative, within the chance that the scholarship offered.",
+  "raymonde-de-laroche.achievement.1":
+    "On 22 October 1909 de Laroche flew a Voisin biplane alone at the Châlons camp, and on 8 March 1910 the Aéro-Club de France issued her a pilot-aviator licence. She was the first woman to hold an aeroplane pilot's licence.",
+  "raymonde-de-laroche.achievement.2":
+    "On 25 November 1913, flying a Farman biplane from Mourmelon, she covered 323.5 kilometres in a flight of about four hours and won the Coupe Femina, a flying prize for women. A French weekly reported it as a new women's record for distance and duration, beyond the 280 kilometres another woman had flown earlier that month.",
+  "raymonde-de-laroche.moment.1":
+    "An early-1909 list of orders to the Voisin aircraft workshops, printed in L'Aérophile, already included a light aeroplane for the 'Baronne de Laroche', to be tried at Mourmelon. Her first solo flight, in a Voisin biplane at the Châlons camp, was reported for 22 October 1909.",
+  "raymonde-de-laroche.interpretation.moment.1":
+    "This is consistent with her having taken a concrete step toward flying months before she flew, although another account says Léon Delagrange introduced her to Charles Voisin.",
+  "raymonde-de-laroche.moment.2":
+    "In a signed article of 1911, de Laroche recalled a St Petersburg meeting on a small ground ringed by factory chimneys, where none of the aviators wished to fly yet all decided to. On one flight she climbed to 150 metres through the smoke and stopped her engine at 100 metres to make her first glide down, before the Czar.",
+  "raymonde-de-laroche.interpretation.moment.2":
+    "As her own account of a single occasion, it offers one example of a readiness to fly in conditions she herself described as difficult.",
+  "raymonde-de-laroche.turning_point.1":
+    "On 8 July 1910, competing for the women's prize at the Reims aviation week, her Voisin dropped to the ground during her second lap, fracturing her arm, leg, thigh and pelvis. L'Aérophile reported that the suspicion that another pilot had caused the fall proved unfounded, while some other accounts blame the air disturbed by a passing aeroplane. She later flew again and won the Coupe Femina in 1913.",
+  "raymonde-de-laroche.interpretation.turning_point.1":
+    "The return after so severe a fall is consistent with persistence; the sources used here do not record how she weighed the danger.",
+  "teresa-carreno.achievement.1":
+    "Born in Caracas in 1853, Teresa Carreño made her New York debut in 1862, at the age of eight, and was still pursuing her concert career in the months before her death in 1917. One of the most accomplished pianists of her day, she became known as the Walküre of the Piano.",
+  "teresa-carreno.achievement.2":
+    "After returning to Europe in 1889, she played with the Berlin Philharmonic that November, performing Grieg's Piano Concerto, and became a sought-after soloist with Berlin as her base. Her later tours took in Russia, Australia, New Zealand and South Africa.",
+  "teresa-carreno.achievement.3":
+    "Carreño also composed: most of her surviving piano pieces were published in Paris before she turned twenty, and a string quartet followed in the 1890s. As a performer she championed newer music, including works by Grieg and by Edward MacDowell, whose Second Piano Concerto was dedicated to her.",
+  "teresa-carreno.moment.1":
+    "In 1887 Carreño led an opera season in Caracas that ran into political hostility. As the musicologist Robert Stevenson recounts, the conductor feigned illness after a threat to bomb the theatre and a substitute could not hold the performance together, so Carreño announced that she would conduct La sonnambula and La favorita herself. The season still ended early.",
+  "teresa-carreno.interpretation.moment.1":
+    "The episode is consistent with improvising a way to keep a troubled project going.",
+  "teresa-carreno.moment.2":
+    "In a private letter of December 1895, Edvard Grieg, who valued Carreño as a soloist, objected that in a Chopin concerto in Leipzig she had chosen to take some passages much more slowly, and complained that she had boasted of it. In the same letter he still called her a very sweet person.",
+  "teresa-carreno.interpretation.moment.2":
+    "This offers one example of her readiness to shape music her own way, at a time when such liberties were common among virtuosos.",
+  "teresa-carreno.turning_point.1":
+    "In 1889, after years of touring in the Americas, often in mixed troupes, Carreño moved to Europe to renew her career. Supporters helped arrange a loan, and after her Berlin debut on 18 November she came to be in demand as a solo virtuoso.",
+  "teresa-carreno.interpretation.turning_point.1":
+    "The move is consistent with taking a large step to reshape her own career, with help from others.",
+  "toru-dutt.achievement.1":
+    "A pioneer of Indian writing in English, Toru Dutt retold stories from Sanskrit literature and Bengali tradition in Ancient Ballads and Legends of Hindustan. It was published in London in 1882, five years after her death, with a memoir by the English critic Edmund Gosse, and also contains personal poems such as 'Our Casuarina Tree'.",
+  "toru-dutt.achievement.2":
+    "A Sheaf Gleaned in French Fields, printed in Calcutta's Bhowanipore district in 1876, was the only book of hers to appear in her lifetime. It gathered some 165 English versions of French poems with notes; eight of the translations were by her sister Aru.",
+  "toru-dutt.achievement.3":
+    "She also wrote fiction in two languages. Her French novel, Le Journal de Mademoiselle d'Arvers, was published in Paris in 1879 with an introduction by the French writer Clarisse Bader, and her unfinished English novel, Bianca, was serialised in the Bengal Magazine in 1878.",
+  "toru-dutt.moment.1":
+    "Her father later recalled that she read quickly but never slid past a difficulty: she searched dictionaries and encyclopaedias until it was solved and made a note of it. When the two disagreed over the meaning of a Sanskrit, French or German phrase and wagered a rupee, he wrote, she was almost always the winner.",
+  "toru-dutt.interpretation.moment.1":
+    "Although it is an affectionate family memory, the account is consistent with a strong wish to get a language exactly right.",
+  "toru-dutt.moment.2":
+    "In early 1877 Dutt wrote to Clarisse Bader, a French author she had never met, asking to translate Bader's book on women in ancient India into English for Indian readers. Bader gave her consent and a warm correspondence followed, but Dutt's health did not allow her to complete the translation.",
+  "toru-dutt.interpretation.moment.2":
+    "Approaching the author directly offers one example of her readiness to start a project on her own initiative.",
+  "toru-dutt.turning_point.1":
+    "Her sister and literary companion Aru died in July 1874; the two had hoped to produce a French story that Toru would write and Aru illustrate. Toru went on alone, publishing essays on French poets in the Bengal Magazine that year, bringing out A Sheaf in 1876 and leaving the French novel to appear after her own death.",
+  "toru-dutt.interpretation.turning_point.1":
+    "The work that followed is consistent with persistence, though the sources do not separate the effects of grief, solitude and her own failing health on its pace.",
+  "wu-lien-teh.achievement.1":
+    "In December 1910 the Chinese government sent Wu Lien-teh, a Penang-born doctor trained at Cambridge, to Harbin to fight an outbreak of plague. After a post-mortem he identified a pneumonic form spreading from person to person, and he directed isolation, movement controls, cotton and gauze masks and mass cremation, carried out with officials, medical staff, police and soldiers. The epidemic, which killed about 60,000 people, was brought under control in 1911.",
+  "wu-lien-teh.achievement.2":
+    "Wu chaired the International Plague Conference held at Mukden (Shenyang) in April 1911 with participants from eleven countries. From 1912 he directed the North Manchurian Plague Prevention Service, which set up hospitals and laboratories across the region and, with local authorities, fought the renewed plague of 1920-21.",
+  "wu-lien-teh.achievement.3":
+    "He was among the doctors who founded China's National Medical Association in 1915 and later served as its president. In 1930 he became the first director of the National Quarantine Service, through which China regained control of quarantine at its major ports from foreign supervision.",
+  "wu-lien-teh.moment.1":
+    "In late January 1911 more than 2,000 plague dead lay unburied on the frozen ground near Harbin, and burning bodies went against deeply held custom. Wu had local officials come to see the burial ground and a request was sent to the throne; after an imperial edict allowed it, mass cremation began on 31 January.",
+  "wu-lien-teh.interpretation.moment.1":
+    "The episode is consistent with an effort to secure official backing before taking a step that cut against custom.",
+  "wu-lien-teh.moment.2":
+    "While in private practice in Penang, Wu founded an anti-opium association that raised money to give people trying to give up the drug free lodging, food and treatment. In March 1906 he organised a conference against opium in Ipoh that drew a large attendance.",
+  "wu-lien-teh.interpretation.moment.2":
+    "It offers an early example of his taking up a public health problem that reached well beyond his own clinic.",
+  "wu-lien-teh.turning_point.1":
+    "In Penang Wu was charged with possessing a small quantity of opium without the required licence and was fined; accounts differ on whether the prosecution was retaliation for his campaign. Around this time an invitation came to help run a government medical college in China, and in 1908 he moved there with his family, although he could hardly speak Mandarin.",
+  "wu-lien-teh.interpretation.turning_point.1":
+    "The move changed the course of his career and is consistent with a readiness to seek a wider field for his medical work.",
+  "yamakawa-sutematsu.achievement.1":
+    "In 1882 she graduated from Vassar College, the first Japanese woman to earn a college degree, after more than ten years in the United States as a government-funded student. Back in Japan she backed education for women: she served on the planning committee for the Peeresses' School and supported Tsuda Umeko's English school for women, opened in 1900, as honorary adviser and also as a director.",
+  "yamakawa-sutematsu.achievement.2":
+    "In 1884 she was one of thirteen committee members who formed a women's charity society to raise treatment funds for a Tokyo charity hospital. According to a history published in the Jikei medical school's journal, the society's bazaars of 1884 and 1885 raised 15,000 yen, used mainly to build a nurse training school; the Encyclopedia Nipponica credits her with leading Japan's first charity bazaar.",
+  "yamakawa-sutematsu.achievement.3":
+    "During the Russo-Japanese War of 1904-05 she worked with the Red Cross Ladies' Volunteer Nursing Association alongside other leading women. A contemporary magazine correspondent reported that she nursed at the Red Cross hospital on set days and made bandages and first-aid packets on others.",
+  "yamakawa-sutematsu.moment.1":
+    "At Vassar she insisted that she and her compatriot Nagai Shige, a student at the college's music school, add Japanese to their studies. The historian Janice Nimura writes that the two withdrew to their room every day for an hour of conversation in their mother tongue. She later wrote that on returning to Japan she had nearly forgotten the language and needed several months to recover spoken Japanese.",
+  "yamakawa-sutematsu.interpretation.moment.1":
+    "This offers one example of a self-imposed routine kept alongside a full course of study.",
+  "yamakawa-sutematsu.moment.2":
+    "In 1905 the correspondent Eleanor Franklin reported that, on top of nursing and bandage making, she was raising several thousand silkworms. Their silk was meant to go to soldiers in Manchuria as foot wrappings if the war continued.",
+  "yamakawa-sutematsu.interpretation.moment.2":
+    "The episode is consistent with a practical turn of mind that looked for something useful she could produce herself.",
+  "yamakawa-sutematsu.turning_point.1":
+    "She returned to Japan in late 1882 having lost much of her Japanese and found few professional openings for an educated woman. In 1883 she married Ōyama Iwao, the army minister. In a letter to her American foster sister Alice Bacon, later quoted by biographers, she wrote that she was not marrying for the country's sake and was weighing the match seriously for herself as well as for Japan.",
+  "yamakawa-sutematsu.interpretation.turning_point.1":
+    "The marriage changed the route open to her from looking for a post to acting through a minister's household, and it is consistent with adjusting her aims to what Japanese society then allowed.",
+  "zhang-jian.achievement.1":
+    "In 1895, under Governor-general Zhang Zhidong, Zhang Jian, a top civil-service graduate without business experience, was appointed to organise a cotton mill at Nantong. The Dasheng mill, financed with official machinery and many private shareholders, began spinning in 1899 and became the core of an industrial group that included flour and oil mills, an iron works and shipping.",
+  "zhang-jian.achievement.2":
+    "Using his own and his brother's money, company profit shares and local gifts, he opened the Tongzhou Normal School in 1902, described by historians as China's first private normal school. He went on to build up primary, vocational and women's teacher education in the Nantong region and founded the Nantong Museum in 1905.",
+  "zhang-jian.achievement.3":
+    "By 1901 he and his associates had set up the Tonghai Land Reclamation Company, which used dykes, drainage and planned field sections to turn coastal salt land into cotton fields supplying the mills. Many later reclamation companies in coastal Jiangsu adopted its approach.",
+  "zhang-jian.moment.1":
+    "In 1903, invited to the industrial exposition in Osaka, Zhang spent seventy days in Japan visiting schools, factories, museums and welfare institutions. He collected textbooks and official documents, and after returning wrote up the trip as a diary that served as a plan for reform at home.",
+  "zhang-jian.interpretation.moment.1":
+    "The range of places he sought out is consistent with a practical curiosity aimed at what could be adapted at home.",
+  "zhang-jian.moment.2":
+    "At the Dasheng shareholders' meeting of 1907, investors protested that large gifts to Zhang's school and welfare projects were cutting into company profit. Historians who read the meeting record describe his reply as defensive, appealing to the investors' conscience; further questions on bonuses and salaries were answered by other board members.",
+  "zhang-jian.interpretation.moment.2":
+    "The dispute offers one example of a commitment to using business earnings for regional schooling and welfare, held even when investors disagreed and had little power to change it.",
+  "zhang-jian.turning_point.1":
+    "Debt from years of expansion, risky loans among affiliated firms and a turn in cotton and yarn prices brought Dasheng close to bankruptcy in 1922. According to Goetzmann and Köll, a bank consortium took over in 1924, brought in the first external audit and removed Zhang as director; he died two years later.",
+  "zhang-jian.interpretation.turning_point.1":
+    "The reversal sits alongside this profile's reading of a founder who stretched finances across many ventures; market conditions also played a large part, so it should not be traced to any single trait.",
 };
 
 export const EDITORIAL_KO: Record<string, string> = {
@@ -31119,6 +31619,506 @@ export const EDITORIAL_KO: Record<string, string> = {
     "1854년의 실패 뒤 그는 하기의 노야마 감옥에 보내졌고, 1855년에는 친가에서의 근신 처분으로 풀려났다. 이후 죽을 때까지 그는 마음대로 여행할 수 없었고, 도모다에 따르면 정치 활동의 대부분을 편지로 이어 갔으며 쇼카손주쿠에서 가르치기 시작했다. 1854년 이전의 그는 일본 곳곳을 걸어 다니던 젊은 학자였으나, 근신은 그의 활동을 독서 모임과 편지, 가르침 쪽으로 돌려놓았다.",
   "yoshida-shoin.interpretation.turning_point.1":
     "이 흐름은 꾸준히 밀고 나가는 성향과 부합한다. 여행의 길이 막히자 그는 멈추지 않고 남은 수단으로 뜻을 이어 갔다. 근신이라는 조건 자체가 이후의 영향력을 얼마나 좌우했는지에 대해서는 역사가들 사이에 의견이 갈린다.",
+  "ahn-chang-ho.achievement.1":
+    "안창호(호 도산)는 학교와 단체를 통해 한국의 실력을 기르고자 한 교육자이자 독립운동 지도자였다. 1899년 고향 지역에 남녀공학인 점진학교를 열었고, 1907년에는 동지들과 비밀결사 신민회를 결성했으며 평양에 대성학교를 세웠다. 1913년에는 샌프란시스코에서 흥사단을 창설해 민족의 과업을 감당할 건전한 인격의 인재를 기르고자 했다.",
+  "ahn-chang-ho.achievement.2":
+    "1919년 상하이로 건너간 그는 대한민국 임시정부의 내무총장 겸 국무총리 대리를 맡아, 러시아와 서울에서 수립된 다른 정부 조직들과 합치는 협상을 이끌었다. 그해 통합 정부가 출범했지만 일부 인사들은 참여하지 않았고, 그는 1921년 임시정부를 떠났다.",
+  "ahn-chang-ho.achievement.3":
+    "안창호는 미국 한인 사회를 일찍부터 조직한 인물이었다. 1905년 대한인공립협회를 창립해 한인들을 위한 야학을 열고 신문을 발행했으며, 이후 대한인국민회 중앙총회의 회장을 맡았다.",
+  "ahn-chang-ho.moment.1":
+    "1924년 말 상하이에서 안창호와 뜻을 같이하던 이들은 임시대통령의 직무를 정지시키고 과도 내각을 세웠으며, 1925년 1월 그에게 정부의 수반이 되어 달라고 요청했다. 그는 긴 답장에서 제도의 선택은 다수의 뜻에 맡기겠다고 하고, 이승만까지 포함해 모든 진영의 지도자들과 비공식적으로 소통해 감정을 풀 것을 당부했으며, 수반 자리는 단호히 거절했다.",
+  "ahn-chang-ho.interpretation.moment.1":
+    "이 편지는 자리를 채우기에 앞서 진영을 넘어선 합의를 다시 세우려 한 태도와 부합하지만, 이를 서술한 역사학자는 그의 답변이 책임을 피하는 것으로 비쳤을 수 있다는 점도 지적한다.",
+  "ahn-chang-ho.moment.2":
+    "1904년 캘리포니아주 리버사이드에 도착한 안창호는 동포들의 일자리를 마련하기 위해 한인 노동 주선소를 세웠고, 그의 일하는 태도에 감명받은 감귤 농장주에게서 이를 위한 자금 1,500달러를 빌렸다. 이 도시에는 그가 세운 한인 마을이 자리 잡았다.",
+  "ahn-chang-ho.interpretation.moment.2":
+    "동포들에게 없던 실질적인 기구를 직접 만들어 낸 초기의 사례라고 할 수 있다.",
+  "ahn-chang-ho.turning_point.1":
+    "1932년 상하이에서 윤봉길의 폭탄 의거가 일어난 뒤 일본 경찰은 안창호를 붙잡아 한국으로 압송했고, 그는 징역형을 선고받았다. 1935년 가출옥한 그는 지방을 순회한 뒤 산중 거처에 은거했다. 1937년 다시 체포되었고 병으로 보석된 뒤 1938년 3월 서울에서 세상을 떠났다.",
+  "ahn-chang-ho.interpretation.turning_point.1":
+    "이 체포로 그의 해외 조직 활동은 끝났다. 출옥 뒤의 지방 순회는 수감에도 불구하고 활동을 놓지 않으려 한 태도와 부합한다.",
+  "aletta-jacobs.achievement.1":
+    "알레타 야콥스는 1903년부터 여성 참정권이 확보된 1919년까지 네덜란드 여성참정권협회의 회장을 맡았으며, 당대 네덜란드에서 가장 널리 알려진 여성주의자가 되었다. 1908년에는 암스테르담에서 국제 여성참정권 대회를 주최했다. 이 승리는 끈질기게 운동을 이어 간 많은 여성과 함께 이룬 것으로, 그의 전기 작가는 이들의 공을 다시 조명했다.",
+  "aletta-jacobs.achievement.2":
+    "1871년 흐로닝언에서 의학 공부를 허가받은 야콥스는 1879년 박사 학위를 마치고 네덜란드 최초의 여성 의사가 되었다. 암스테르담에서 진료하면서 가난한 여성들을 위한 무료 상담을 열었고, 남성 동료들의 거센 반대에도 피임용 페서리가 쓰이도록 힘썼다.",
+  "aletta-jacobs.achievement.3":
+    "제1차 세계대전 중 야콥스는 1915년 헤이그에서 열리고 미국의 사회개혁가 제인 애덤스가 의장을 맡은 국제여성대회를 앞장서 조직했다. 교전국과 중립국의 여성들이 이곳에서 결의안을 채택했고, 야콥스가 참여한 한 팀을 포함한 두 대표단이 이를 각국 지도자들에게 전달했다.",
+  "aletta-jacobs.moment.1":
+    "1883년 야콥스는 법이 네덜란드인과 거주자만을 말하고 있고 자신은 자격에 필요한 세금을 내고 있다는 이유로 암스테르담 선거인 명부에 올려 달라고 신청했다. 시 당국과 지방법원, 끝으로 대법원까지 이를 거부했고, 1887년 헌법 개정은 선거권을 남성으로 명시해 제한했다.",
+  "aletta-jacobs.interpretation.moment.1":
+    "세 차례 거부를 겪으며 요구를 밀고 나간 일은 끈기와 부합하지만, 이 시도 자체는 실패했다.",
+  "aletta-jacobs.moment.2":
+    "전기 작가에 따르면 참정권 운동의 지도자였던 야콥스는 실천적, 전략적 이유에서 참정권 획득에 집중했으며, 정치적 평등이 이후의 싸움을 위한 가장 좋은 토대라고 보았다. 이에 따라 공개 활동에서는 산아 제한이나 자유연애처럼 논란이 큰 주제를 거의 언급하지 않았다.",
+  "aletta-jacobs.interpretation.moment.2":
+    "이 해석에 따르면 그 선택은 하나의 목표를 다른 목표보다 의도적으로 앞세운 태도와 부합한다.",
+  "aletta-jacobs.turning_point.1":
+    "1871년 초 야콥스는 대학 입학시험을 치를 때까지 기다리는 대신, 정치가 J. R. 토르베커에게 편지를 보내 시험을 면제하고 흐로닝언 대학 등록을 허락해 달라고 청했다. 전기 작가는 그가 아무도 모르게 편지를 썼다고 하지만, 다른 인물 사전은 아버지가 썼다고 전한다. 그는 먼저 시험 삼아 강의를 듣도록 허가받았고, 1872년 의학과 학생으로 등록해도 좋다는 정식 허가가 뒤따랐다.",
+  "aletta-jacobs.interpretation.turning_point.1":
+    "전기 작가의 설명을 따른다면, 정치가에게 직접 청한 일은 스스로 나서서 행동하는 태도를 보여 주는 한 사례다.",
+  "alexandrine-tinne.achievement.1":
+    "막대한 가산을 물려받은 알렉산드린(알렉시네) 티네는 대규모 원정대와 함께 아프리카 북동부 깊숙이 들어갔다. 1862년에는 어머니, 이모와 함께한 여정에서 백나일강의 곤도코로에 이르렀고, 1863~1864년에는 어머니와 함께 독일인 탐험가 테오도어 폰 호이글린, 헤르만 슈토이트너와 동행해 바르 엘 가잘(가젤강)을 거슬러 올라갔다.",
+  "alexandrine-tinne.achievement.2":
+    "큰 인명 손실에도 불구하고 바르 엘 가잘 원정은 학술적 성과를 남겼다. 당시 알려지지 않았던 식물을 포함한 이 여정의 식물 자료는 식물학자 테오도어 코치와 요한 파이리치의 『플란타이 티네아나이(Plantae Tinneanae)』의 바탕이 되었다. 기록에 따라 채집의 공은 티네에게, 또는 동행한 독일 학자들에게 돌려진다. 호이글린도 원정에서 얻은 지리학, 생물학, 인류학 정보를 발표했다.",
+  "alexandrine-tinne.achievement.3":
+    "티네는 네덜란드에서 주목할 만한 성과를 남긴 최초의 여성 사진가 가운데 한 사람이기도 하다. 1860년 무렵 헤이그에서 도시 풍경, 실내, 인물을 담은 야심 찬 사진을 찍었고, 1862년 곤도코로에서 찍은 사진은 아프리카 내륙 깊은 곳에서 촬영된 가장 이른 시기의 사진에 속한다.",
+  "alexandrine-tinne.moment.1":
+    "1860년 무렵 티네는 당시 기술적으로 까다롭고 주로 남성의 영역이던 사진을 시작했다. 헤이그에서 그는 최신식 대형 카메라를 구입하고 가로세로 약 40×50센티미터의 유리 원판으로 작업했으며, 야외 촬영을 위해 자신의 마차를 이동식 암실로 개조했다.",
+  "alexandrine-tinne.interpretation.moment.1":
+    "하인들의 도움을 받았을 가능성은 있지만, 흔한 인물 사진의 범위를 훌쩍 넘어 실험하려는 태도를 보여 준다.",
+  "alexandrine-tinne.moment.2":
+    "19세기의 한 전기 작가가 인용한 1868년의 편지에서 티네는, 지리를 배우던 시절 지도 위 아프리카 한가운데는 커다랗고 텅 빈 노란 얼룩이었고 자신은 늘 그곳에 가고 싶었다고 썼다. 이미 그 빈 곳과 그 너머까지 가 보았지만, 불꽃으로 향하는 나방처럼 아마도 본능에 이끌려 다시 돌아간다고도 했다.",
+  "alexandrine-tinne.interpretation.moment.2":
+    "그 자신의 말로 전해지는 이 구절은 아직 알지 못하는 곳에 오래도록 이끌렸다는 해석과 맞닿아 있다.",
+  "alexandrine-tinne.turning_point.1":
+    "1863~1864년의 원정은 참사로 끝났다. 티네의 어머니가 여정 중에 숨졌고, 일행이 하르툼으로 돌아온 뒤에는 이모가 세상을 떠났으며, 슈토이트너와 두 하녀를 비롯한 다른 이들도 살아 돌아오지 못했다. 이복오빠가 찾아와 네덜란드로 돌아가자고 설득했지만 그는 거절했고, 이후 지중해와 북아프리카를 오가며 여행하는 삶을 이어 갔다.",
+  "alexandrine-tinne.interpretation.turning_point.1":
+    "이 거절은 자신의 삶을 스스로 정하려는 뜻이 강했다는 해석과 맞닿아 있다. 다만 기록만으로 그 이유를 모두 알 수는 없다.",
+  "alikhan-bukeikhanov.achievement.1":
+    "부케이하노프는 20세기 초 카자흐 민족 자치 운동인 알라시 운동을 이끌었다. 1917년 12월 오렌부르크 대회에서 자치 정부인 알라시 오르다가 수립되자 그가 의장을 맡았고, 소비에트 통치가 이를 대체하기까지 러시아 내전기에 자치령의 요구를 계속 내세웠다.",
+  "alikhan-bukeikhanov.achievement.2":
+    "임업경제학을 공부한 그는 초원 지대의 토지 이용과 목축을 조사한 통계 탐사에 참여하고 카자흐 양 사육에 관한 연구서를 썼으며, 이 작업 일부를 지휘한 통계학자 세르게이 시베초프는 훗날 그의 연구 수준을 높이 평가했다. 1908년부터 1914년까지는 유배지에서 낸 글들을 통해 카자흐인의 땅이 유럽 러시아 출신 이주민에게 넘어가는 것에 반대했다.",
+  "alikhan-bukeikhanov.achievement.3":
+    "그는 아흐메트 바이투르시노프와 미르자킵 둘라툴리가 창간 주역으로 꼽히는 오렌부르크의 신문 『카자흐』의 주요 필자로서, 카자흐 지식인들이 토지, 병역, 법 문제를 자국어로 논하는 공론장을 만드는 데 기여했다.",
+  "alikhan-bukeikhanov.moment.1":
+    "그는 1916년 카자흐 남성들을 전선 후방 노역에 동원하는 칙령에 따르라고 호소하는 글에 공동으로 이름을 올렸다. 이후 페트로그라드에서 초기 수송 열차를 맞이하고 서부 전선으로 가서 민스크에서 노동자들의 생활 실태를 보고했으며, 그의 발의로 1917년 초 젬스트보 연합 전선위원회에 식량, 치료, 고향 소식을 담당하는 지원 부서가 문을 열었다.",
+  "alikhan-bukeikhanov.interpretation.moment.1":
+    "자신이 따르라고 권한 정책의 현장에서 실질적인 지원 체계를 만들려 한 태도와 부합하는 일화다.",
+  "alikhan-bukeikhanov.moment.2":
+    "1914년 다른 카자흐 지식인들은 이슬람법 도입이 카자흐인에게 해롭다는 그의 견해를 공개적으로 비난하며, 그가 카자흐인을 다른 무슬림에게서 멀어지게 하고 러시아화를 지지한다고 주장했다. 이 논쟁은 비판자들의 패배로 귀결되었다. 그가 주요 필자였던 신문 『카자흐』는 영향력이 커졌고, 경쟁지 『아이카프』는 1915년 폐간되었다.",
+  "alikhan-bukeikhanov.interpretation.moment.2":
+    "같은 지식인 사회 안에서 논쟁적인 입장을 취한 한 사례로 볼 수 있다. 다만 이 결과만으로 독자들이 옮겨간 이유를 알 수는 없다.",
+  "alikhan-bukeikhanov.turning_point.1":
+    "1906년 선거 운동 중 체포되었던 그는 풀려나 세미팔라틴스크 대표로 제1차 국가 두마에 진출했다. 두마 해산 뒤에는 비보르크 선언에 서명해 징역형을 살았고, 초원 지대 거주를 금지당해 1917년까지 사마라에서 지냈다.",
+  "alikhan-bukeikhanov.interpretation.turning_point.1":
+    "의회 활동은 고향 밖에서 글을 쓰는 긴 시기로 이어졌고, 그동안 그의 연결망은 서쪽으로 넓어졌다.",
+  "andre-reboucas.achievement.1":
+    "엔지니어 안드레 헤보사스는 1866년부터 1872년까지 리우데자네이루 세관 부두 건설을 지휘했고, 그 공사에 포틀랜드 시멘트를 도입했다. 추가 부두를 구상한 그의 1867년 계획에서는 동 페드루 2세 부두 회사도 생겨났는데, 이 회사는 1871년에 공사를 시작했으나 일부만 지은 채 1876년 재정 문제로 해산했다.",
+  "andre-reboucas.achievement.2":
+    "1880년대에 헤보사스는 논설, 소책자, 선언문으로 노예제 반대 운동을 펼쳤고, 노예제 반대 단체와 이민 장려 단체의 설립을 도왔으며 이 운동에 재산을 내놓았다. 『국가 농업(Agricultura Nacional)』(1883) 등의 저술에서는 해방 노예, 이민자, 농촌 빈민에게 토지와 교육의 기회를 주는 이른바 '농촌 민주주의'를 주장했다.",
+  "andre-reboucas.moment.1":
+    "1866년 11월, 세관 부두 공사를 지휘하던 헤보사스는 당시 브라질에 거의 알려지지 않았던 포틀랜드 시멘트를 쓰자고 제안했다. 그는 배합 비율, 강도, 응결 시간을 확인하는 실험을 계획해 수행하고, 시험체와 시험 장비를 직접 설계했으며, 1867년 기술 논문에 그 내용을 기록했다.",
+  "andre-reboucas.interpretation.moment.1":
+    "이 일화는 낯선 재료를 믿고 쓰기 전에 먼저 시험해 보는 태도와 부합한다.",
+  "andre-reboucas.moment.2":
+    "1873년 미국 시찰 여행 중 뉴욕의 호텔들은 피부색을 이유로 헤보사스에게 방을 내주지 않았고, 그는 오페라 관람도 할 수 없었다. 그는 브라질 영사관과 친구들의 도움을 받아 조선소, 공장, 교량 등 보러 온 시설들을 계속 방문했다.",
+  "andre-reboucas.interpretation.moment.2":
+    "이런 상황에서도 시찰을 이어 간 것은 배우고자 한 목표를 끈기 있게 추구하는 모습과 부합한다.",
+  "andre-reboucas.turning_point.1":
+    "1889년 왕정이 무너지자 헤보사스는 황실 가족과 함께 망명했다. 1891년 10월 칸에서 쓴 편지에서 그는 처음으로 자신을 '흑인 안드레'라고 불렀고, 1892년에는 현지에서 일하며 노예제에 맞서 싸우려고 아프리카로 갔다.",
+  "andre-reboucas.interpretation.turning_point.1":
+    "편지에서 자신을 부르는 방식을 바꾼 것은 자기 이해를 새롭게 고쳐 나가려는 태도와 부합한다.",
+  "apolo-kagwa.achievement.1":
+    "카과는 1890년 무렵부터 1926년까지 부간다 왕국의 총리(카티키로)를 지냈고, 1897년부터 1914년까지는 어린 국왕 다우디 츠와의 섭정 세 명 가운데 한 사람으로서 영국의 지배가 자리 잡는 시기에 왕국의 정부를 이끌었다. 그는 1900년 우간다 협정의 주요 협상자였다. 이 협정은 영국 보호령 아래에서 간다인의 정부를 유지시키는 한편, 넓은 토지를 족장들의 사유지로 바꾸었으며 그 자신도 큰 토지를 받았다.",
+  "apolo-kagwa.achievement.2":
+    "그는 부간다의 의회인 루키코의 의장으로서 다른 섭정들과 함께 이 기구가 더 강력한 입법 기관이자 법정으로 성장하도록 이끌었다. 1914년 무렵 루키코는 상세한 회의록을 남기고, 족장직 승계, 세금 서류, 재정 기록에 관한 규칙을 정하고 있었다.",
+  "apolo-kagwa.achievement.3":
+    "카과는 루간다어로 역사를 쓴 초기의 간다인 역사가 가운데 한 사람이기도 했다. 왕국의 전쟁을 다룬 그의 기록은 1894년에 이미 참고 자료로 쓰였고, 이후 그는 당대의 격변을 간다인의 눈으로 전하는 중요한 사료인 국왕들의 역사서와, 훗날 영어로도 출간된 간다 관습에 관한 저술을 남겼다.",
+  "apolo-kagwa.moment.1":
+    "선교사 존 로스코는 간다의 옛 관습에 관한 정보 대부분을 카과의 집에서 수집했다고 썼다. 로스코에 따르면 카과는 나이 든 제보자들을 60마일, 때로는 100마일 떨어진 곳에서 자주 데려오게 해 몇 주씩 머물게 했고, 조사 중에 의문이 생기면 언제든 꼼꼼히 알아보려 했다.",
+  "apolo-kagwa.interpretation.moment.1":
+    "이는 부간다의 과거에 대해 아직 알아낼 수 있는 것을 기록하려는 실천적이고 꾸준한 관심과 맞닿아 있다.",
+  "apolo-kagwa.moment.2":
+    "해리 존스턴은 호수에서 함께 증기선을 탔을 때 카과가 남는 시간의 상당 부분을 공책에 글을 쓰며 보냈다고 회고했다. 그는 교회선교회가 제공한 루간다어-영어 연습장으로 끈기 있게 영어를 독학하고 있었다.",
+  "apolo-kagwa.interpretation.moment.2":
+    "주변의 정치 환경이 바뀌는 가운데 새로운 수단을 익혀 나간 한 가지 사례로 볼 수 있다.",
+  "apolo-kagwa.turning_point.1":
+    "토지와 지대 문제로 이미 부간다 안에서 상당한 지지를 잃은 1925년, 카과는 맥주 판매 허가 문제를 두고 영국인 지방 행정관과 맞섰다. 그는 행정관이 월권한다고 비판하고 사과를 거부했다. 총독은 행정관의 편을 들었고 국왕은 카과의 사임을 요구했으며, 런던의 식민장관도 개입을 거절했다. 결국 카과는 30년 넘게 지켜 온 자리에서 1926년에 물러났다.",
+  "apolo-kagwa.interpretation.turning_point.1":
+    "이 대립은 입지가 약해진 상황에서도 공개적인 갈등에서 물러서지 않으려는 태도와 맞닿아 있다.",
+  "apolo-kagwa.complexities.1":
+    "카과가 함께 세운 질서는 많은 간다인에게 큰 대가를 안겼다. 1900년 협정 뒤의 토지 분배에서 그는 가장 큰 토지 가운데 하나를 받았고, 조상의 무덤이 있는 씨족 땅의 상당 부분이 사유지가 되었다. 윌리엄 피츠시먼스의 2013년 연구는 역사학자 홀리 핸슨을 근거로, 이후 영국 측 조사를 거친 식민 정부가 이 분배에 부패와 불공정한 관행이 있었음을 인정하면서도 결과를 그대로 유지했다고 전한다. 피츠시먼스는 또한 소작농이 내야 하는 몫이 크게 늘었고, 카과가 재임 중 이를 낮추려는 모든 시도를 막았다고 쓴다. 같은 해에 나온 서맨사 스티븐스홀의 연구는 그의 목표에 사익과 부간다를 지키려는 뜻이 섞여 있었다고 주장한다.",
+  "cornelia-sorabji.achievement.1":
+    "코넬리아 소랍지는 1904년부터 1920년대 초까지 인도 동부에서 피후견인 재산관리청(Court of Wards)의 여성 보좌관으로 일했다. 남성 법률가를 만날 수 없었던 격리 생활의 여성들(푸르다나신)에게 법률 자문을 하며 영지 문제를 도운 자리였다. 1916년 보고서에는 110개 영지의 여성 176명, 소년 139명, 소녀 95명을 법률적으로 지원했고 2만 마일(약 3만 2000킬로미터) 넘게 이동했다고 기록되어 있다.",
+  "cornelia-sorabji.achievement.2":
+    "그는 옥스퍼드에서 법학을 공부한 최초의 여성이었고, 1892년에는 여성 최초로 민법학사(BCL) 시험을 치렀다. 그러나 대학이 여성에게 학위를 주기 시작할 때까지 학위를 받지 못했다. 1896년에는 법원의 허가를 받아 푸네의 살인 사건에서 피고인을 변호해, 인도의 영국 법원에서 의뢰인을 위해 법정에 선 최초의 여성이 되었다.",
+  "cornelia-sorabji.achievement.3":
+    "1923년 영국 법정변호사(배리스터) 자격을 얻은 뒤 그는 캘커타에서 변호사로 활동했다. 또한 『푸르다 뒤의 사랑과 삶』(1901), 『푸르다나신』(1917), 회고록 『인도의 부름(India Calling)』(1934) 등을 통해 인도 여성들과 자신의 삶을 글로 남겼다.",
+  "cornelia-sorabji.moment.1":
+    "조카가 전하는 일화에 따르면, 그가 부른 의사들이 아이를 낳은 열 살 피후견인의 목숨을 구한 뒤, 아이의 아버지는 달군 구리판으로 배를 지지자고 했다. 소랍지는 신성한 불을 기억한 것은 옳다고 말하면서 갠지스강의 물 역시 신성하다며, 그 물을 채운 온수병을 쓰자고 제안했다. 가족은 이를 받아들였고 아이는 화상을 피했다.",
+  "cornelia-sorabji.interpretation.moment.1":
+    "가족의 믿음을 공격하는 대신 그 안에서 해법을 찾아낸 모습은, 그를 임기응변에 능한 인물로 보는 이 프로필의 해석과 맞닿아 있다.",
+  "cornelia-sorabji.moment.2":
+    "같은 가족 측 기록에 따르면, 1899년 소랍지는 영국 경찰의 지원 없이 한 여성이 곧 살해될 것이라는 제보를 확인하러 외딴 요새로 갔다. 위험이 사실임을 확인한 그는 습격자들이 기다리던 큰길 대신 정글을 지나 그 여성을 데리고 빠져나왔다.",
+  "cornelia-sorabji.interpretation.moment.2":
+    "공적인 보호 없이 그 길을 나선 일은, 하나뿐인 가족 측 기록에 근거하는 한, 도우려는 여성을 위해 개인적 위험을 감수한 태도를 보여 준다.",
+  "cornelia-sorabji.turning_point.1":
+    "1894년 인도로 돌아온 소랍지는 봄베이에서 제안받았던 사무변호사 일자리를 잃었다. 수석판사가 사무변호사들에게 여성을 고용하지 말라고 했기 때문이었다. 이후 번왕국 법정의 일을 맡으며 법정변호사 자격을 얻으려 애쓰던 그는 1899년 새로운 역할을 만드는 쪽으로 방향을 바꾸었고, 운동을 이어 간 끝에 1904년 격리 생활 여성들의 법률 고문으로 임명되었다.",
+  "cornelia-sorabji.interpretation.turning_point.1":
+    "막힌 직업의 문 앞에서 자신의 자리를 만드는 길로 돌아선 것은, 그를 스스로 길을 연 인물로 보는 이 프로필의 해석과 맞닿아 있다.",
+  "edmonia-lewis.achievement.1":
+    "에드모니아 루이스는 아프리카계 미국인과 아메리카 원주민의 혈통을 지닌 조각가로서는 처음으로 국제적 인정을 받았다. 1865년 로마로 옮긴 뒤 대리석으로 초상 조각과 성서 속 장면, 그리고 자신의 원주민 유산과 흑인이 겪은 억압에서 소재를 얻은 인물 군상을 제작했다.",
+  "edmonia-lewis.achievement.2":
+    "대리석 군상 「영원한 자유」(1867)는 해방의 순간에 서 있는 흑인 남성과 무릎을 꿇은 흑인 여성을 보여 준다. 그의 작품에는 이 밖에도 「해방된 여인과 아이」(1866), 롱펠로의 시 「히아와타의 노래」를 바탕으로 한 군상들이 있다.",
+  "edmonia-lewis.achievement.3":
+    "가장 큰 작품인 「클레오파트라의 죽음」은 1876년 필라델피아에서 열린 미국 독립 100주년 기념 박람회에 전시되었다. 왕좌 위에서 숨을 거둔 여왕의 모습을 담은 이 표현에 어떤 관람객은 감탄했고, 어떤 이들은 지나치게 적나라하다고 여겼다. 이 조각은 한 세기 넘게 미술계에서 사라졌다가 1990년대에 스미스소니언에 들어갔다.",
+  "edmonia-lewis.moment.1":
+    "1868년 보스턴의 노예제 폐지론자인 변호사 새뮤얼 수얼은 예고도 없이 항구에 도착한 루이스의 대리석 작품 「영원한 자유」와 800달러짜리 청구서를 받게 되었다. 루이스는 그가 구매자를 찾는 데 도움을 주기를 바랐고, 이듬해 이 작품은 트레몬트 템플에서 열린 행사에서 레너드 그라임스 목사에게 헌정되었다.",
+  "edmonia-lewis.interpretation.moment.1":
+    "이 발송은 대금이 확보되기 전에 비용이 많이 드는 작업을 먼저 감행하는 태도와 맞닿아 있으며, 한 역사학자는 이런 습관을 훗날의 빚과 연결한다.",
+  "edmonia-lewis.moment.2":
+    "스미스소니언 매거진에 따르면 루이스는 「클레오파트라의 죽음」에 4년이 넘는 시간을 쏟았고, 때로 돈이 모자라 미국으로 돌아와 작은 작품들을 팔았다. 1876년 그는 3,000파운드(약 1.4톤)에 가까운 이 작품을 필라델피아로 보내고 직접 그곳으로 갔으며, 심사위원단은 작품의 전시를 받아들였다.",
+  "edmonia-lewis.interpretation.moment.2":
+    "이 일화는 자금이 빠듯한 상황에서도 까다로운 작업 하나에 오래 매달린 모습과 부합한다.",
+  "edmonia-lewis.turning_point.1":
+    "1864년 루이스는 아프리카계 미국인 병사들로 이루어진 제54 매사추세츠 연대를 이끈 로버트 굴드 쇼 대령의 흉상을 만들었다. 복제품 판매 수익은 1865년 유럽으로 건너가는 비용에 보탬이 되었고, 그해 말 그는 로마에 자리를 잡았다.",
+  "edmonia-lewis.interpretation.turning_point.1":
+    "자신의 작품을 더 큰 도약의 발판으로 삼은 한 사례로 볼 수 있다.",
+  "edward-wilmot-blyden.achievement.1":
+    "블라이든은 아프리카와 아프리카계 사람들에게 고유한 역사와 문화가 있다고 주장한 19세기의 대표적인 저술가였다. 주저 《기독교, 이슬람 그리고 흑인종(Christianity, Islam and the Negro Race)》(1887)과 '아프리카적 인격(African personality)'이라는 개념은 흑인이 열등하다는 주장에 맞섰으며, 역사학자 홀리스 린치는 서아프리카 민족주의와 범아프리카주의, 네그리튀드의 뿌리를 그의 사상과 활동에서 찾는다.",
+  "edward-wilmot-blyden.achievement.2":
+    "고등학교 이후의 정규 교육은 거의 받지 못했지만 그는 고전학자이자 아랍어 학자가 되었고, 1860년대 초부터 새로 문을 연 라이베리아 대학(Liberia College)에서 고전학을 가르쳤으며 1880년부터 1884년까지 총장을 지냈다. 그는 이 대학을 아프리카인과 아프리카계 사람들을 위한 기관으로 만들고 아랍어와 서아프리카 언어 교수직을 두려 했지만, 계획은 성공하지 못했고 교직원 두 명과의 오랜 갈등 끝에 사임했다.",
+  "edward-wilmot-blyden.achievement.3":
+    "그는 이러한 생각을 펼칠 서아프리카의 언론 기반을 만드는 데에도 힘썼다. 1872년 프리타운에서 주간지 《니그로(Negro)》를 창간했고, 1874년 《웨스트 아프리칸 리포터》, 1884년 《시에라리온 위클리 뉴스》의 창간에 참여했다. 그는 이런 신문을 통해 아프리카계 사람들의 연대와 자발성을 북돋우고자 했다.",
+  "edward-wilmot-blyden.moment.1":
+    "1860년대 초 아랍어 공부를 시작한 블라이든은 1866년 이집트와 시리아를 여행했다. 주된 목적은 아랍어를 익혀 라이베리아 대학의 교과 과정에 도입하는 것이었다. 1867년에는 그곳에서 아랍어를 가르칠 수 있을 만큼의 실력을 갖추었다.",
+  "edward-wilmot-blyden.interpretation.moment.1":
+    "이 일화는 다른 이들도 배울 수 있기를 바란 분야를 스스로 꾸준히 파고들어 익히려는 모습과 맞닿아 있다.",
+  "edward-wilmot-blyden.moment.2":
+    "1877년 블라이든이 주영 라이베리아 대사로 지명되었을 때, 의회는 이 직책을 불필요한 지출로 보고 예산을 배정하지 않았다. 린치에 따르면 그는 라이베리아가 세계 여러 나라의 일원으로 자리 잡아야 한다고 믿고, 봉급도 수당도 없이 직접 임명해 달라고 대통령을 설득했다.",
+  "edward-wilmot-blyden.interpretation.moment.2":
+    "스스로 중요하다고 믿은 역할을 자신이 부담을 지면서까지 만들어 낸 한 가지 사례로 볼 수 있다.",
+  "edward-wilmot-blyden.turning_point.1":
+    "1871년 8월 블라이든은 시에라리온의 교회선교회(CMS) 선교부에 언어학자로 합류했으며, 선교 사업을 개혁하려는 뜻도 품고 있었다. 그러나 유럽인 선교사들은 린치가 근거 없다고 평가한 소문을 이유로, 아프리카인 목사들의 강한 항의에도 불구하고 곧 그를 해임시켰다. 이후 그는 신문 《니그로》를 창간해 유럽인들이 교파주의로 아프리카인들을 분열시키고 아프리카의 관습을 배척한다고 비판했으며, 독립적인 서아프리카 교회와 아프리카인이 운영하는 세속 대학을 세우자고 주장했다.",
+  "edward-wilmot-blyden.interpretation.turning_point.1":
+    "선교부 직원에서 공개적인 운동가로의 전환은 기성 기관에 공개적으로 맞서려는 태도와 함께 읽을 수 있다.",
+  "florence-bascom.achievement.1":
+    "플로렌스 배스컴은 1896년 여성 최초로 미국 지질조사국의 조수가 되었고, 수십 년에 걸쳐 대서양 중부 피드먼트 지대의 복잡한 결정질 암석을 연구했다. 여러 공저자와 함께 필라델피아, 트렌턴, 엘크턴–윌밍턴 등지를 다룬 지질조사국 지질도첩과 보고서를 펴냈으며, 이 성과는 20세기 말에도 그 지역 지질학자들이 활용하고 있었다.",
+  "florence-bascom.achievement.2":
+    "존스홉킨스대학교 박사 연구에서 배스컴은 야외 조사와 현미경 관찰을 결합해, 한때 퇴적암으로 여겨졌던 펜실베이니아 사우스마운틴의 암석이 변질된 고대 용암류임을 상세히 입증했다. 이는 조지 H. 윌리엄스와 배스컴 자신의 야외 조사를 바탕으로 1892년에 처음 발표된 판정을 발전시킨 것이었다. 그는 1893년 이 대학에서 박사학위를 받은 최초의 여성이 되었고, 보강된 연구는 1896년 지질조사국에서 출간되었다.",
+  "florence-bascom.achievement.3":
+    "1895년 브린모어대학에 부임한 배스컴은 창고 공간에서 출발해 광물·암석·화석 표본을 모으며 지질학과를 세웠다. 그곳에서 그와 함께 공부하고 일한 암석학자 엘리너라 블리스 노프와 애나 조너스 스토스, 고생물학자 줄리아 가드너 등의 여성들은 이후 미국 지질조사국에서 활동했다.",
+  "florence-bascom.moment.1":
+    "엘리너라 블리스 노프의 회상에 따르면, 젊은 지질학자로서 리딩 힐스의 화성암을 조사하던 시절 그는 동료와 함께 호텔에서 제대로 아침을 먹을 수 있도록 일과 시작을 7시 30분으로 늦추자고 제안했다. 배스컴은 단호히 거절했다. 노프에 따르면 당시 지질조사국의 야외 지질학자는 아침 7시까지 현장에 나가고 저녁에는 지도를 그려야 했다.",
+  "florence-bascom.interpretation.moment.1":
+    "그에게 배운 사람이 전한 이 일화는, 일에 대해 엄격한 규율을 요구했다는 해석과 맞닿아 있다.",
+  "florence-bascom.moment.2":
+    "한 인명사전의 전기에 따르면, 브린모어대학 총장 M. 캐리 토머스는 지질학을 적절하지 않은 과목으로 보고 과학 선택과목으로 격하했다. 배스컴은 사직했고 학생들은 항의했으며, 이사회는 그를 붙잡기 위해 지질학 전공을 되살렸다.",
+  "florence-bascom.interpretation.moment.2":
+    "토머스 총장과의 마찰을 전하는 다른 기록들과 함께 보면, 자기 분야를 위해서는 공개적인 갈등도 감수했다는 해석이 가능하다.",
+  "florence-bascom.turning_point.1":
+    "이미 석사학위가 있고 대학에서 가르치던 배스컴은 존스홉킨스대학교 총장 대니얼 코이트 길먼에게, 여성의 입학이 이례적인 일임을 알지만 다른 곳에서는 암석기재학 연구 기회가 너무 제한되어 있어 홉킨스의 문을 두드린다고 편지를 썼다. 그는 제약이 따르는 임시 자격으로 받아들여졌고 1893년 박사 과정을 마쳤다.",
+  "florence-bascom.interpretation.turning_point.1":
+    "이 선택은 그를 가르치는 자리에서 본격적인 암석 연구로 옮겨 놓았으며, 쉽게 열려 있지 않은 배움의 기회를 스스로 찾아 나섰다는 해석과 맞닿아 있다.",
+  "harriet-quimby.achievement.1":
+    "큄비는 롱아일랜드에서 훈련을 마친 뒤 1911년 8월 1일 미국 항공클럽(Aero Club of America)의 면허를 받아 조종사 면허를 딴 최초의 미국 여성이 되었다. 세계에서 면허를 받은 두 번째 여성이었다.",
+  "harriet-quimby.achievement.2":
+    "1912년 4월 16일 그는 블레리오 단엽기를 몰고 도버를 떠나 시야가 나쁜 가운데 나침반에 의지해 불로뉴 인근의 프랑스 해안에 도착했다. 여성이 동승자 없이 비행기를 직접 조종해 영국 해협을 건넌 것은 이때가 처음이었다.",
+  "harriet-quimby.achievement.3":
+    "1903년부터 뉴욕의 『레슬리스 일러스트레이티드 위클리』에서 연극 평론가 겸 기획 기사 필자로 일한 그는 조종사가 된 뒤에도 이 잡지에 계속 글을 쓰며 자신의 비행 경험을 전하고 여성도 항공에 참여할 수 있다고 주장했다.",
+  "harriet-quimby.moment.1":
+    "1911년 7월 31일 첫 면허 시험에서 큄비는 8자 비행은 해냈지만 정해진 착륙 원에서 약 12m 벗어난 곳에 내렸다. 그는 이튿날 다시 도전해 목표 지점에서 약 2.4m 이내에 착륙했다.",
+  "harriet-quimby.interpretation.moment.1":
+    "곧바로 다시 시도한 일은 분명하고 구체적인 실패 뒤에 보인 끈기의 한 사례다.",
+  "harriet-quimby.moment.2":
+    "큄비 본인의 글을 일부 활용한 후대의 기록에 따르면, 해협 비행을 앞두고 방금 그에게 나침반 사용법을 알려 준 조종사 구스타브 해멀이 그의 비행복을 입고 대신 날아 주겠다고 제안했다. 큄비는 거절하고 직접 해협을 건넜다.",
+  "harriet-quimby.interpretation.moment.2":
+    "이 거절은 성취가 진정 자신의 것이어야 한다는 의지와 부합한다.",
+  "harriet-quimby.turning_point.1":
+    "1910년 10월 당시 『레슬리스』의 기자였던 큄비는 벨몬트 파크의 국제 비행 대회를 관람하고 직접 비행하겠다는 뜻을 품었다. 1911년 봄에는 롱아일랜드의 모아상 비행학교에서 교습을 받고 있었다.",
+  "harriet-quimby.interpretation.turning_point.1":
+    "항공을 지켜보고 글로 쓰던 데서 직접 훈련을 받는 데까지 나아간 것은 스스로 나서서 행동하는 태도와 부합한다.",
+  "helene-schjerfbeck.achievement.1":
+    "헬레네 셰르프베크는 초기의 프랑스풍 자연주의에서 벗어나, 형태를 덜어 내고 색을 아껴 쓰는 독자적인 모더니즘 회화를 발전시켰다. 인물화, 초상화, 정물화, 풍경화를 그린 그는 핀란드의 가장 중요한 화가 가운데 한 사람이 되었고, 오늘날 북유럽을 대표하는 근대 화가로 꼽힌다.",
+  "helene-schjerfbeck.achievement.2":
+    "콘월의 예술가 마을 세인트아이브스에서 나온 대표작 「회복기 환자」(1888)는 파리 살롱에 전시되었고, 1889년 파리 만국박람회에서 동메달을 받았다.",
+  "helene-schjerfbeck.achievement.3":
+    "그의 자화상들은 젊은 시절부터 생의 마지막까지 이어지는 작품 세계의 변화를 보여 준다. 핀란드 예술협회가 소장용으로 의뢰한 1915년 작품과, 스웨덴에서 보낸 말년에 그린 스무 점이 넘는 자화상이 포함된다. 말년의 그림에서 나이 든 얼굴은 점점 더 간결해진다.",
+  "helene-schjerfbeck.moment.1":
+    "아테네움 미술관의 큐레이터 안나마리아 폰 본스도르프에 따르면, 셰르프베크는 언제나 새로운 기법을 시험하려 했고 때로는 붓과 팔레트 나이프, 천, 심지어 사포까지 써서 캔버스를 가차 없이 다시 손질했다.",
+  "helene-schjerfbeck.interpretation.moment.1":
+    "이러한 작업 방식은 그림의 표면을 계속 실험할 수 있는 대상으로 대하는 습관과 맞닿아 있다.",
+  "helene-schjerfbeck.moment.2":
+    "수도에서 떨어져 살며 더는 외국에 나가지 않게 된 뒤에도, 그는 주로 프랑스어로 된 정기간행물로 국제 미술의 흐름을 따라갔다. 반 고흐와 고갱 같은 화가들의 전기를 읽었고, 동료와 친구들과 폭넓게 편지를 주고받았다.",
+  "helene-schjerfbeck.interpretation.moment.2":
+    "미술의 중심지에서 멀어져도 호기심이 닫히지 않았음을 보여 주는 한 가지 사례다.",
+  "helene-schjerfbeck.turning_point.1":
+    "1902년 셰르프베크는 핀란드 예술협회 미술학교의 교직을 그만두고, 헬싱키와 철도로 잘 이어진 작은 도시 휘빙캐로 어머니와 함께 옮겨 갔다. 어머니의 많지 않은 연금 덕분에 상근 일자리를 따로 구하지 않아도 되었고, 이후 몇 해 동안 그의 그림은 더 대담하고 간결해졌다. 이 결정의 배경으로는 건강 문제와 그림에 전념하려는 뜻이 모두 거론된다.",
+  "helene-schjerfbeck.interpretation.turning_point.1":
+    "이 이주는 자기 방식대로 작업할 여지를 마련한 선택으로 읽을 수 있지만, 건강과 가족 사정도 함께 작용했다.",
+  "ida-kahn.achievement.1":
+    "아이다 칸(캉청)은 1903년부터 1931년 세상을 떠날 때까지 난창에서 여성과 어린이를 위한 의료 사업을 세워 이끌었으며, 처음에는 진료비와 지역의 모금·기증에 크게 의지해 자립적으로 운영했다. 병원 건물은 1911년부터 단계적으로 사용되기 시작했고, 그가 세상을 떠난 뒤 병원은 그를 기리는 이름으로 바뀌었다.",
+  "ida-kahn.achievement.2":
+    "칸과 친구 스메이위(메리 스톤)는 1896년 미시간 대학교에서 의학 학위를 받았으며, 이 대학 의학부를 졸업한 최초의 아시아 여성들이었다. 두 사람은 주장으로 돌아와 여성과 어린이를 위한 진료소와 작은 병원을 운영하고 젊은 여성들을 간호사로 길러 냈다.",
+  "ida-kahn.moment.1":
+    "1911년 신해혁명 때 선교사 대부분이 난창을 떠났지만 칸은 일을 버리고 떠나기를 거부했다. 이듬해 출간된 전기에 따르면, 그는 간호사들과 함께 병원 문을 계속 열어 기근과 홍수에 내몰린 사람들에게 피난처를 제공하고 부상병을 돌보았다.",
+  "ida-kahn.interpretation.moment.1":
+    "이 일화는 환자 진료를 이어 가기 위해 개인적 위험을 감수하려는 태도와 부합한다.",
+  "ida-kahn.moment.2":
+    "제1차 세계 대전 중 물가가 크게 올라 난창의 사업이 위태로워지자, 칸은 젊은 중국인 의사에게 일을 맡기고 톈진의 관립 병원에 자리를 얻어 그곳의 높은 급여를 난창 사업을 지원하는 데 돌렸다. 이 내용은 그를 파견한 선교 단체의 역사서에 실려 있다.",
+  "ida-kahn.interpretation.moment.2":
+    "기존의 재원이 모자랄 때 자금을 마련할 다른 길을 찾아낸 한 가지 사례로 볼 수 있다.",
+  "ida-kahn.turning_point.1":
+    "1903년 칸은 스메이위와 함께 새 병원을 갖게 된 지 얼마 안 된 주장을 떠나, 난창 사람들의 요청에 따라 그곳에서 의료 사업을 시작했다. 선교 단체는 그의 급여 이상으로 새 사업의 비용을 대기는 어렵다고 보았고, 그는 진료 사업이 스스로 운영비를 충당하도록 하는 길에 나섰다.",
+  "ida-kahn.interpretation.turning_point.1":
+    "이 결정은 스스로 책임지고 새 일을 시작하려는 태도와 부합하지만, 한편으로는 지역의 초청에 응한 것이기도 했다.",
+  "ida-pfeiffer.achievement.1":
+    "이다 파이퍼는 1842년부터 다섯 차례의 큰 여행을 했으며, 그중 두 번은 1846~1848년과 1851~1855년의 세계일주였다. 여러 언어로 출간된 여행기를 통해 빈 출신의 이 여행가는 국제적으로 이름을 알렸다.",
+  "ida-pfeiffer.achievement.2":
+    "정식 과학 교육을 받지 않았지만, 그가 남긴 여행 일기와 식물·동물·민족지 자료 수집품에는 지리학, 식물학, 동물학, 민족학 관찰이 담겨 있어 학술적 가치가 있었다. 두 번째 세계일주를 통해 빈의 자연사박물관은 귀중한 표본들을 얻었다.",
+  "ida-pfeiffer.achievement.3":
+    "두 번째 세계일주에서 그는 유럽인의 발길이 거의 닿지 않았던 보르네오와 수마트라의 여러 지역을 여행했고, 이 대목은 그 여행에서 가장 널리 알려진 부분이 되었다. 베를린과 파리의 지리학회는 그를 명예회원으로 받아들였다.",
+  "ida-pfeiffer.moment.1":
+    "1852년 파이퍼는 사라왁에서 폰티아낙까지 보르네오를 육로로 가로지르려 했다. 그의 기록에 따르면 자리를 비운 통치자 제임스 브룩의 친척 존 브룩은 자신도 감히 나서지 못할 길이라며 강하게 만류했다. 그는 그래도 길을 떠났고, 2월에 네덜란드 거점인 폰티아낙에 도착했다.",
+  "ida-pfeiffer.interpretation.moment.1":
+    "이 일화는 개인적 위험을 감수하는 성향이 강했다는 해석과 맞닿아 있다. 다만 만류의 내용은 그 자신의 기록을 통해 알려진 것이다.",
+  "ida-pfeiffer.moment.2":
+    "1851년 11월 30일, 두 번째로 싱가포르에 머물던 파이퍼는 빈 박물관의 연락 상대였던 빈첸츠 콜라에게, 자신처럼 자금이 몹시 빠듯하면 수집품을 보내는 일이 매우 어렵다고 편지를 썼다. 그리고 작은 수익도 자신에게는 소중하다며, 박물관에 필요 없는 표본은 팔아 달라고 부탁했다.",
+  "ida-pfeiffer.interpretation.moment.2":
+    "수집 활동을 다음 여정의 비용 마련과 연결해 나간 방식을 보여 주는 한 예이다.",
+  "ida-pfeiffer.turning_point.1":
+    "1842년, 아들들이 장성하자 파이퍼는 콘스탄티노플의 친구를 방문한다고 말하고 빈을 떠난 뒤, 시리아와 팔레스타인, 이집트까지 여행을 이어 갔다. 지인들의 권유로 여행 일기를 펴냈고, 여행과 책의 성공은 넉넉지 않은 형편에서도 큰 여행을 해낼 수 있음을 보여 주었다.",
+  "ida-pfeiffer.interpretation.turning_point.1":
+    "가정에 매인 삶에서 책을 낸 여행가로 옮겨 간 이 변화는, 가족에 대한 책임이 줄어들자 스스로 주도해 나선 모습과 맞닿아 있다.",
+  "jamal-al-din-al-afghani.achievement.1":
+    "알아프가니는 19세기 후반 이슬람 세계의 두드러진 정치 사상가이자 활동가였다. 아프가니스탄, 이스탄불, 이집트, 인도, 유럽, 러시아, 이란을 오가며 유럽, 특히 영국의 지배에 맞서 운동을 벌였고 무슬림 사회가 스스로 힘을 길러야 한다고 주장했다. 그의 반제국주의는 이후 이슬람 근대주의 운동과 민족주의 운동으로 이어졌다.",
+  "jamal-al-din-al-afghani.achievement.2":
+    "1871년부터 1879년까지 이집트에서 그는 집과 카페에서 청년들을 가르쳤고, 그곳에 이슬람 철학 교육을 다시 들여온 초기 인물 가운데 한 명이었으며, 제자들이 정치 신문을 창간하도록 북돋웠다. 그의 문하에는 훗날 이집트 공적 영역에서 중요한 역할을 한 무함마드 압두와 사드 자글룰이 있었다.",
+  "jamal-al-din-al-afghani.achievement.3":
+    "1884년 파리에서 그는 무함마드 압두와 함께 아랍어 잡지 『알우르와 알우스카』를 발행해 영국의 지배를 비판하고 무슬림 단결을 처음으로 공개 호소했다. 역사학자 니키 케디는 문장은 압두의 것이고 사상은 알아프가니의 것이었다고 설명한다. 발행 기간은 짧았지만 잡지는 이슬람 세계 곳곳의 주요 인사들에게 무료로 발송되었다.",
+  "jamal-al-din-al-afghani.moment.1":
+    "1870년 이스탄불의 신설 대학에서 산업과 공예에 관한 공개 강연을 하기로 되어 있던 그는 대신 철학과 예언을 비교하며 예언을 일종의 기술처럼 암시했다. 이미 대학에 적대적이던 유력 종교 학자들이 정부를 압박했고, 정부는 대학 책임자를 해임하고 알아프가니를 추방했다.",
+  "jamal-al-din-al-afghani.interpretation.moment.1":
+    "공개석상에서 정통에서 벗어난 생각을 드러내려는 태도를 보여 주는 일화다. 다만 반응이 그토록 거셌던 데에는 대학에 대한 반감도 작용했다.",
+  "jamal-al-din-al-afghani.moment.2":
+    "윌프리드 블런트의 1885년 7월 일기에는 알아프가니가 런던에서 인도 담당 장관 랜돌프 처칠 경과 나눈 대화가 기록되어 있다. 러시아가 영국보다 이슬람에 더 큰 해를 끼치지 않았느냐는 물음에 그는 러시아는 몇몇 공국을 삼켰을 뿐이지만 영국은 델리의 제국을 무너뜨리고 이집트와 수단을 침공했다고 답했다. 이어 지금은 러시아가 더 위험한 세력이라며 영국이 이에 맞서 무슬림 민족들과 동맹을 맺어야 한다고 촉구했고, 우호 관계를 원한다면 이집트에서 물러나야 한다고 덧붙였다.",
+  "jamal-al-din-al-afghani.interpretation.moment.2":
+    "고위 관리에게도 거리낌 없이 말하면서 당시 정세에 따라 협력 상대를 조정하려 한 면모와 부합한다.",
+  "jamal-al-din-al-afghani.turning_point.1":
+    "1879년 8월 유럽의 영향력에 대한 공개 비판을 이어 가던 그는 이집트에서 인도로 추방되었다. 이집트의 우라비 운동이 진압될 때까지 캘커타에서 영국의 감시를 받은 뒤 유럽으로 떠났고, 1884년 파리에서 오늘날 그의 이름과 가장 강하게 연결되는 무슬림 단결의 호소를 처음 공개적으로 내놓았다.",
+  "jamal-al-din-al-afghani.interpretation.turning_point.1":
+    "그의 강조점은 머물던 나라의 민족적 대의에서 더 넓은 무슬림 단결로 옮겨 갔으며, 케디는 이를 서구의 압력에 맞설 방법을 찾던 것과 연결해 설명한다.",
+  "jamal-al-din-al-afghani.complexities.1":
+    "역사학자 니키 케디에 따르면 알아프가니는 추종자 미르자 레자 케르마니에게 이란의 나세르 알딘 샤를 살해하라고 부추겼고, 미르자 레자는 1896년 샤를 총으로 살해했다. 오스만 정부는 알아프가니의 신병 인도를 거부했다. 무함마드 압두는 1903년에 알아프가니가 1879년 이집트의 통치자 이스마일의 암살을 제안했으나 실행되지 않았다고 회고하기도 했다.",
+  "jamsetjee-jejeebhoy.achievement.1":
+    "봄베이(오늘날 뭄바이)의 파르시 상인 제지보이는 19세기 전반 중국 무역에서 가장 두드러진 인도 상인으로 평가되며, 그의 주력 사업은 인도산 아편을 동아시아로 실어 보내는 일이었다. 그는 서인도를 대표하는 자선가이기도 했다. 1822년부터 기록에 남은 그의 기부는 학교와 병원, 구호, 공공사업에 이르렀고, 사망 당시 245만 9736루피로 집계되었다.",
+  "jamsetjee-jejeebhoy.achievement.2":
+    "1838년 그는 정부가 같은 금액을 낸다는 조건으로 봄베이에 대형 병원을 세우는 비용을 대겠다고 제안했다. 제안은 받아들여져 1843년 1월 3일 초석이 놓였다. 그랜트 의과대학과 연계된 잠셋지 제지보이 병원은 도시의 공공 의료를 위해 민간과 정부가 힘을 합친 사례가 되었다.",
+  "jamsetjee-jejeebhoy.achievement.3":
+    "그는 부인과 파르시 공동체 평의회(판차야트)도 참여한 기금에 가장 큰 몫을 내어 파르시 자선기관(Parsi Benevolent Institution)을 세웠다. 1849년부터 문을 연 이 기관의 학교들은 가난한 파르시 어린이들을 무료로 가르치게 되었다. 1857년에는 그의 기금으로 J. J. 미술학교도 설립되었다.",
+  "jamsetjee-jejeebhoy.moment.1":
+    "1844년 2월, 정부가 푸나(오늘날 푸네)의 급수 시설을 복구하는 비용을 두고 망설이던 때에 제지보이는 시설을 다시 짓겠다는 편지를 보냈고, 필요한 기계를 영국에 주문했다. 1866년에 나온 전기에 따르면 새로 쌓은 둑은 홍수에 두 번 쓸려 나갔다가 세 번째 시도에서 버텨 냈으며, 시설은 1848년 말 가동에 들어갔다.",
+  "jamsetjee-jejeebhoy.interpretation.moment.1":
+    "공공 지출이 멈춘 곳에 직접 나선 일은, 그를 스스로 먼저 공공사업을 시작한 인물로 보는 이 프로필의 해석과 맞닿아 있다.",
+  "jamsetjee-jejeebhoy.turning_point.1":
+    "1805년 네 번째 중국 항해에서 그가 탄 브런즈윅호가 프랑스 군함에 나포되었다. 제지보이는 교역품을 잃고 희망봉으로 끌려갔으며, 고된 항해 끝에야 캘커타에 닿았다. 그는 이 배에서 선의(船醫) 윌리엄 자딘을 알게 되었는데, 훗날 자딘이 세운 자딘 매시선 상회는 중국에서 제지보이의 가장 잘 알려진 사업 상대가 되었다.",
+  "jamsetjee-jejeebhoy.interpretation.turning_point.1":
+    "역경 속에서 맺은 인연은 상당 부분 아편 거래를 바탕으로 한 오랜 상업 동맹으로 이어졌다. 이는 그를 오래가는 협력 관계를 쌓은 인물로 보는 이 프로필의 해석과 맞닿아 있다.",
+  "jamsetjee-jejeebhoy.complexities.1":
+    "제지보이의 자선을 뒷받침한 재산 가운데 상당 부분은 인도산 아편을 중국으로 실어 보내며 모은 것이었고, 중국에서 이 거래는 불법이었다. 이란 백과사전(Encyclopaedia Iranica)은 아편 위탁 판매를 그의 주력 사업으로 설명한다. Scroll.in의 기사에 따르면 그는 1830년대 내내 자딘에게 아편을 가장 많이 위탁한 상인이었으며, 중국 당국이 아편을 몰수한 뒤에는 영국이 중국에 상인들의 손실을 보상하게 해야 한다고 촉구하는 편지를 썼다.",
+  "kawanabe-kyosai.achievement.1":
+    "가와나베 교사이는 도쿠가와 시대에서 메이지 시대로 넘어가던 일본을 대표하는 유명 화가 가운데 한 사람이 되었다. 어린 시절 우키요에 화가 우타가와 구니요시에게서 배운 것과 가노파의 정식 수련을 바탕으로, 풍자화와 희화부터 불교·고전 주제에 이르는 육필화, 목판화, 책 삽화를 제작했다.",
+  "kawanabe-kyosai.achievement.2":
+    "1881년 가노파 양식으로 그린 까마귀 그림이 도쿄의 내국권업박람회에서 최상위 상을 받았다. 심사위원들은 그의 필력을 칭찬하면서도 뼈 있는 단서를 달았고, 그가 또한 이름을 떨친 부류의 희화는 박람회 출품이 허용되지 않았다.",
+  "kawanabe-kyosai.achievement.3":
+    "그는 제자와 출판물을 통해 자신의 화법을 전했다. 1887년에 낸 삽화본 『교사이 화담(暁斎画談)』에는 자신의 생애와 회화관, 옛 그림을 본뜬 도판이 담겼으며, 제자인 영국 건축가 조사이아 콘더는 1911년 그의 작업 방식을 자세히 기록한 영문 저서를 펴냈다.",
+  "kawanabe-kyosai.moment.1":
+    "모티머 멘피스는 1880년대 후반 브링클리 대위의 집에서 하루 동안 교사이의 작업을 지켜본 일을 회고했다. 교사이는 영국 미술에 대해 열심히 질문했고, 비단에 손을 대기 전에 그림을 구상했으며, 네 점을 각각 7~10분가량에 완성했다.",
+  "kawanabe-kyosai.interpretation.moment.1":
+    "이 회고는 붓을 움직이기 전의 머릿속 준비가 빠른 작업을 뒷받침했다는 해석과 맞닿아 있다.",
+  "kawanabe-kyosai.moment.2":
+    "콘더가 전하는 바에 따르면, 스물세 살의 교사이는 어느 다이묘 저택에서 벽화를 그리던 중 자리를 빠져나가 귀부인 일행을 따라 복도를 걸었다. 그는 저택에서 쫓겨나 꾸지람을 들었고, 이후 한 부인의 허리띠에 있던 옛 장식 무늬를 그리려 했던 것임을 보여 주었다.",
+  "kawanabe-kyosai.interpretation.moment.2":
+    "이 일화는 예법보다 앞설 만큼 복식의 세부에 눈길을 두던 태도를 보여 주는 사례다.",
+  "kawanabe-kyosai.turning_point.1":
+    "1870년 교사이는 상업적으로 열리던 서화회에서 술에 취해 그림을 그렸다가 ‘요인 모욕’으로 일컬어지는 죄목으로 체포되었다. 한 역사학자는 그가 어떤 그림이었는지 기억하지 못했으며 정확한 혐의 내용은 알려지지 않았다고 쓴다. 옥살이 뒤 그는 다시 작업에 나섰고 서화회에서 여전히 인기 있는 초청 화가였다. 일본 국립국회도서관은 그가 호의 한자를 바꾼 계기를 이 사건으로 설명한다.",
+  "kawanabe-kyosai.interpretation.turning_point.1":
+    "이 사건은 그의 풍자가 권력과의 직접적인 충돌로 이어질 수 있었음을 보여 주지만, 그가 이 대립을 의도했다는 기록은 없다.",
+  "li-shanlan.achievement.1":
+    "이선란은 19세기 중국을 대표하는 수학자로 평가된다. 1867년에 간행된 그의 수학 저작집에는 로그, 원의 측정, 유한급수의 합에 관한 연구가 담겼다. 중국 수학의 전통에서 발전시킨 이 연구에는 이항계수를 다른 수열들과 연결하는 공식도 포함되어 있다.",
+  "li-shanlan.achievement.2":
+    "1852년부터 상하이에서 그는 알렉산더 와일리를 비롯한 선교사들과 협력했다. 선교사들이 원서의 내용을 말로 풀어 주면 그는 이를 한문으로 옮겨 적었다. 이들이 함께 번역한 책에는 유클리드 『원론』의 나머지 부분, 드모르간의 대수학, 중국에 미적분을 처음 소개한 루미스의 해석기하·미적분 교재, 그리고 천문학·역학·식물학 저작이 있다.",
+  "li-shanlan.achievement.3":
+    "그는 1869년부터 1882년까지 베이징의 동문관(同文館)에서 가르치며 천문·산학 부문을 이끌었다. 1943년에 나온 한 전기는 그가 정착시킨 과학 용어 가운데 많은 수가 그때까지도 쓰이고 있었다고 적었다.",
+  "li-shanlan.moment.1":
+    "젊은 시절 이선란은 과거 시험을 치르러 항저우에 갔다가 낙방했다. 그러나 그곳에서 수학책 두 권을 새로 구했는데, 그중 하나인 13세기 이야(李冶)의 대수학 저서에 담긴 방법은 그의 연구에 큰 영향을 주었다.",
+  "li-shanlan.interpretation.moment.1":
+    "이 일화는 과거 시험의 길과는 별개로 수학을 계속 파고든 호기심과 맞닿아 있다.",
+  "li-shanlan.moment.2":
+    "훗날 그가 몸담은 학교의 학장이 된 W. A. P. 마틴은, 어려운 대목에서 번역자가 글자의 뜻을 넘어서지 못할 때에도 이선란은 그 요지를 파악하는 일이 많았다는 와일리의 말을 기록했다.",
+  "li-shanlan.interpretation.moment.2":
+    "전해 들은 말이기는 하지만, 글자 그대로의 표현을 넘어 수학적 발상을 빠르게 파악한 한 사례로 볼 수 있다.",
+  "li-shanlan.turning_point.1":
+    "1852년 이선란은 상하이로 옮겨 가 런던선교회의 알렉산더 와일리를 만났고, 약 8년에 걸친 번역 작업을 시작했다. 이주한 이유에 대한 설명은 엇갈린다. 태평천국 전란을 피해 안전한 곳을 찾았다는 설명도 있고, 마틴은 새로운 지식을 구하러 갔다고 전한다.",
+  "li-shanlan.interpretation.turning_point.1":
+    "이 이주는 중국 수학에서 쌓은 그의 소양을 서양의 문헌과 잇는 긴 공동 작업의 시기를 열었다.",
+  "maria-konopnicka.achievement.1":
+    "마리아 코노프니츠카는 폴란드 실증주의를 대표하는 시인 가운데 한 사람이며, 폴란드 문학에서 손꼽히는 단편을 쓴 작가였다. 1880년대에 펴낸 세 권의 시집 연작과 「우리의 늙은 말」, 「연기」, 「그단스크의 멘델」 같은 단편에서 그는 가난과 사회적 배제, 유대인에 대한 적대를 다루었다.",
+  "maria-konopnicka.achievement.2":
+    "그는 폴란드를 대표하는 아동문학 작가로도 자리 잡았다. 1896년 바르샤바에서 처음 출간한 창작 동화 「난쟁이들과 고아 소녀 마리시아 이야기」, 그리고 쉬운 말로 쓰여 유머로 호평받은 그림 동시집들이 대표적이다.",
+  "maria-konopnicka.achievement.3":
+    "애국시 「로타」(맹세)는 1908년에 지면에 실렸고, 펠릭스 노보비에이스키가 곡을 붙인 뒤 널리 사랑받았다. 이 노래는 1910년 7월 크라쿠프의 그룬발트 기념비 제막식에서 군중 앞에 울려 퍼졌다.",
+  "maria-konopnicka.moment.1":
+    "1880년대 중반, 바르샤바의 여성 주간지 『시비트』에서 문학 담당 편집자로 일하던 시기를 전후해 코노프니츠카는 어린이 병원, 청각·시각 장애 학생을 위한 교육원, 걸인 수용 시설, 여성 교도소 등을 직접 찾아갔고, 그곳에 관한 르포를 이 잡지에 실었다.",
+  "maria-konopnicka.interpretation.moment.1":
+    "글을 쓰기 전에 현장을 직접 보러 간 것은 사람들이 실제로 어떻게 사는지 알고자 한 호기심과 맞닿아 있다.",
+  "maria-konopnicka.moment.2":
+    "1901년 가을, 이탈리아에 머물던 코노프니츠카는 학교에서 모국어로 기도할 권리를 지키려던 브제시니아의 폴란드 학생들이 박해받자 이에 항의하는 국제적 운동을 시작했다. 르비우에서는 여성 위원회가 이 일을 이어받아 아이들의 부모를 돕는 활동을 조직했다.",
+  "maria-konopnicka.interpretation.moment.2":
+    "이 일은 공동의 행동에 먼저 불을 붙이려는 태도를 보여 주지만, 운동 자체는 여러 사람의 힘으로 이어졌다.",
+  "maria-konopnicka.turning_point.1":
+    "1876년에 발표한 연작시 「산중에서」는 헨리크 시엔키에비치의 호평을 받았다. 1870년대 말 코노프니츠카는 자신의 글쓰기를 지지받지 못하던 결혼 생활을 떠나 아이들과 함께 바르샤바로 옮겼고, 가정교사로 돈을 벌며 작가로 생계를 꾸리고자 했다.",
+  "maria-konopnicka.interpretation.turning_point.1":
+    "이 이주는 자신의 삶과 작업을 스스로 이끌어 가려는 선택으로 읽을 수 있으나, 별거에는 한 가지 이상의 이유가 있었다.",
+  "matsuura-takeshiro.achievement.1":
+    "마쓰우라 다케시로는 1845년부터 1858년까지 오늘날의 홋카이도인 에조와 사할린·구나시리·에토로후 등 북쪽 섬들을 여섯 차례 탐사했으며, 흔히 아이누 길잡이의 도움을 받았다. 1860년 무렵까지 그는 에조의 산과 강을 담은 여러 장짜리 지도를 만들었다. 해안선은 이노 다다타카와 마미야 린조의 앞선 측량을 활용한 것으로 설명되며, 내륙은 자신의 현지 조사를 바탕으로 수많은 아이누어 지명을 기록했다.",
+  "matsuura-takeshiro.achievement.2":
+    "그는 탐사 결과를 방대한 기록으로 남겼는데, 기념관은 탐사 일지를 모두 151권으로 집계한다. 또한 북방의 지리와 아이누의 생활을 일반 독자에게 소개하는 삽화 있는 책들을 펴냈다. 번의 관리와 상인들이 아이누에게 저지른 횡포도 글로 남겼으며, 에조 사람들의 삶을 모은 책은 막부의 하코다테 부교가 출판을 허가하지 않았다.",
+  "matsuura-takeshiro.achievement.3":
+    "1869년 메이지 신정부에서 일하던 마쓰우라는 ‘에조’를 대신할 이름 여섯 가지를 제안했다. 정부는 그중 하나를 골라 가운데 글자를 바꾼 뒤 ‘홋카이도’라는 이름으로 확정했으며, 그는 아이누어 지명에 바탕을 둔 구니(國)와 군의 이름도 제안했다.",
+  "matsuura-takeshiro.moment.1":
+    "1844년 에조로 건너가려던 시도는 마쓰마에번의 단속에 막혀 실패했다. 이듬해 그는 상인의 점원으로 신분을 바꾸어 건너갔고, 1846년에는 번의 의사를 따르는 하인 ‘운페이’라는 이름으로 다시 탐사했다.",
+  "matsuura-takeshiro.interpretation.moment.1":
+    "이 일화는 정면의 길이 막혔을 때 실행 가능한 다른 방법을 찾아 나서는 태도와 맞닿아 있다.",
+  "matsuura-takeshiro.moment.2":
+    "1885년, 일본식 나이로 68세였던 마쓰우라는 비가 많고 현지에서 두려움의 대상이던 오다이산 일대에 처음 올랐고, 1886년과 1887년에도 다시 찾았다. 첫 등반 뒤에는 200곳이 넘는 지명을 적어 넣은 대형 수묵 산정 전경도를 그렸으며, 이 산에 관해 근거가 없다고 여긴 속설을 비판하는 글도 남겼다.",
+  "matsuura-takeshiro.interpretation.moment.2":
+    "노년의 이 현지 답사는 장소를 직접 보고 기록하려는 마음이 이어졌음을 보여 주는 사례로 읽을 수 있다.",
+  "matsuura-takeshiro.turning_point.1":
+    "1870년, 개척사의 고위 관리(개척 판관)가 된 지 1년이 안 되어 마쓰우라는 개척사의 방향에 반대해 사직하고 받았던 위계도 반납했다. 기념관은 그가 상인들이 아이누를 혹사하는 일을 막으려 했으나 조직 안에서 고립되었다고 설명한다. 이후 그는 ‘어처구니없다’는 뜻을 빗댄 호 ‘바카쿠사이’를 쓰며 다시 저술과 여행에 나섰고, 이름난 고물 수집가가 되었다.",
+  "matsuura-takeshiro.interpretation.turning_point.1":
+    "관직과 위계를 함께 내려놓은 선택은 반대하는 정책 안에 머무르기보다 개인적 대가를 감수하려는 태도와 일치한다.",
+  "namik-kemal.achievement.1":
+    "오스만 제국 말기의 시인이자 언론인, 극작가, 소설가였던 나미크 케말은 조국과 자유를 튀르키예어 문학의 중심 주제로 세웠다. 그의 작업은 청년 튀르크 운동과 튀르키예 민족주의 운동에 큰 영향을 주었고, 튀르키예 문학에 서구의 영향이 자리 잡는 데에도 기여했다.",
+  "namik-kemal.achievement.2":
+    "1854년 실리스트라 공방전을 배경으로 한 희곡 『조국 혹은 실리스트라』는 1873년 4월 1일 이스탄불에서 초연되어 극장 안팎에서 시위를 불러일으켰다. 며칠 만에 그의 신문 『이브레트』는 폐간되었고 그는 재판 없이 파마구스타로 유배되었다. 브리태니커는 이 처벌을 희곡과 연결하지만, 튀르키예 종교재단(TDV) 이슬람 백과사전의 전기는 왕위 계승자와의 접촉이 실제 원인이었다고 본다.",
+  "namik-kemal.achievement.3":
+    "개혁파 모임인 청년 오스만인의 일원이었던 그는 1868~1869년 런던에서 기관지 격인 신문 『휘리예트』를 이끌었으며, 주요 논설은 그와 지야 파샤가 썼다. 1876년에는 오스만 헌법 준비 위원회와 조문 초안을 작성하는 소위원회에 임명되었고, 각료회의가 초안을 고치자 술탄에게 글을 올려 반대 의견을 밝혔다.",
+  "namik-kemal.moment.1":
+    "친구이자 출판 동료였던 에뷔지야 테브피크는, 1866년 초 라마단의 어느 밤에 케말이 역사 에세이 『데브리 이스틸라』 전체를 자신에게 받아쓰게 했으며 때때로 평소 버릇대로 방 안을 거닐었다고 회고한다. 첫 문장 같은 표현을 평생 본 적이 없었다는 에뷔지야가 받아 적기를 멈추고 바라보자, 케말은 웃으며 일단 쓰고 나중에 배우라고 말했다.",
+  "namik-kemal.interpretation.moment.1":
+    "가까운 사이이자 그를 존경한 친구의 회고이지만, 이미 익힌 지식을 바탕으로 빠르게 글을 지어 낼 수 있었다는 해석과 맞닿아 있다.",
+  "namik-kemal.moment.2":
+    "파마구스타에서 케말은 처음에 병영의 지하 감방에 갇혔지만, 이후 현지 행정관들의 배려로 처지가 나아졌다. 38개월의 유배 동안 출판이 금지된 상태에서도 그는 자신의 희곡 대부분을 쓰거나 완성했고, 첫 소설 『인티바흐』와 문학 비평을 썼으며, 작품은 이름 없이 또는 다른 사람의 이름으로 내놓았다.",
+  "namik-kemal.interpretation.moment.2":
+    "도착 당시만큼 가혹한 상황이 계속되지는 않았다는 점을 함께 고려하더라도, 제약 속에서도 작업을 이어 간 모습과 부합한다.",
+  "namik-kemal.turning_point.1":
+    "1862년 케말은 작가이자 편집인 시나시의 시 한 편에 감동해 시나시의 신문 『타스비리 에프캬르』에 합류했고, 처음에는 짧은 글과 번역 기사를 맡았다. 이 만남은 그를 고전 시와 관청식 문장에서 새로운 산문과 사회 문제로 이끌었으며, 1865년 시나시가 파리로 떠나자 케말이 신문을 이어받았다.",
+  "namik-kemal.interpretation.turning_point.1":
+    "본보기가 될 만한 길을 만나자 새로운 종류의 일에 기꺼이 뛰어든 모습을 보여 준다.",
+  "prafulla-chandra-ray.achievement.1":
+    "프라풀라 찬드라 레이는 1889년부터 가르친 캘커타 프레지던시 칼리지의 실험실을 중심으로 근대 인도의 초기 화학 연구 학파 가운데 하나를 일구었다. 아질산제일수은에 관한 보고로 1895-96년 과학계의 주목을 받았고, 이후 20년 넘게 이 화합물과 관련 화합물을 혼자서, 또 라식랄 다타, 닐 라탄 다르, 즈난 찬드라 고시 같은 제자들과 함께 연구했다. 1916년부터는 새로 세워진 과학대학(University College of Science)에서 연구를 이어 갔다.",
+  "prafulla-chandra-ray.achievement.2":
+    "월급 250루피를 받으며 가르치던 레이는 캘커타 어퍼 서큘러 로드의 한 집에서 작은 화학 공장을 시작했는데, 본인의 말에 따르면 밑천은 800루피였다. 아물랴 차란 보스 박사, 찬드라 부샨 바두리 등의 동료와 건설과 운영을 도운 옛 제자들이 함께하면서 이 사업은 벵골 화학·제약 회사(Bengal Chemical and Pharmaceutical Works)로 성장했고, 1900년대 초에 유한책임회사가 되었다.",
+  "prafulla-chandra-ray.achievement.3":
+    "1902년에 첫 권이 나오고 같은 1900년대에 둘째 권이 이어진 『힌두 화학사』는 옛 문헌을 통해 인도의 화학 지식을 추적한 책으로, 그는 고전어에 밝은 학자들의 도움도 받았다. 프랑스 화학자 마르슬랭 베르틀로는 이 작업을 격려했고 『주르날 데 사방』에 첫 권의 서평을 실었다.",
+  "prafulla-chandra-ray.moment.1":
+    "1918년에 나온 약전은 레이가 고향 지역 주민들의 헌사에 답하며 제자 라식랄 다타가 발견한 일련의 화합물을 언급한 말을 인용한다. 그는 자신이 직접 발견했어도 자랑스러웠겠지만, 자기 제자가 해냈다는 것이 더욱 자랑스럽다고 말했다.",
+  "prafulla-chandra-ray.interpretation.moment.1":
+    "본인의 공개 발언이기는 하지만, 함께하는 연구 안에서 제자가 따로 거둔 성과를 기뻐할 일로 여긴 스승의 모습과 부합한다.",
+  "prafulla-chandra-ray.moment.2":
+    "1921년 쿨나 지역 일부에 기근이 들자 레이는 그곳의 구호 활동에 나섰다. 2011년의 한 추모 성격의 글에 따르면, 식민지 정부가 구호 조치를 거부하는 가운데 그는 쿨나 구호위원회를 만들고 여러 달 동안 식량 지원을 위한 모금을 이끌었다.",
+  "prafulla-chandra-ray.interpretation.moment.2":
+    "이 일화는 자신의 명망과 노력을 어려운 사람들에게 직접 쓰고자 한 태도와 부합한다.",
+  "prafulla-chandra-ray.turning_point.1":
+    "캘커타의 대학생 시절, 아버지의 형편이 기울어 유학 비용을 댈 수 없게 되자 레이는 조용히 길크라이스트 장학시험을 준비했다. 1918년의 약전에 따르면 이를 알고 있던 사람은 맏형뿐이었다. 그는 1882년 길크라이스트 장학생으로 영국에 건너가 에든버러에서 공부했고, 1887년 화학 박사 학위를 받았다.",
+  "prafulla-chandra-ray.interpretation.turning_point.1":
+    "이 준비 과정은 장학 제도가 열어 준 기회 안에서 스스로 길을 개척하려는 태도와 부합한다.",
+  "raymonde-de-laroche.achievement.1":
+    "드 라로슈는 1909년 10월 22일 샬롱 기지에서 부아쟁 복엽기를 혼자 조종해 비행했고, 1910년 3월 8일 프랑스 항공 클럽(Aéro-Club de France)에서 조종사 면허를 받았다. 비행기 조종사 면허를 가진 최초의 여성이었다.",
+  "raymonde-de-laroche.achievement.2":
+    "1913년 11월 25일 그는 무르믈롱에서 파르망 복엽기를 몰고 약 네 시간 동안 323.5km를 비행해 여성 비행사를 위한 상인 페미나컵(Coupe Femina)을 차지했다. 프랑스의 한 주간지는 이를 같은 달 초 다른 여성이 세운 280km를 넘어선 여성 거리·체공 신기록으로 보도했다.",
+  "raymonde-de-laroche.moment.1":
+    "『라에로필(L'Aérophile)』에 실린 1909년 초의 부아쟁 항공기 공방 주문 목록에는 무르믈롱에서 시험할 ‘드 라로슈 남작부인’의 경비행기가 이미 올라 있었다. 부아쟁 복엽기로 샬롱 기지에서 한 첫 단독 비행은 1909년 10월 22일의 일로 보도되었다.",
+  "raymonde-de-laroche.interpretation.moment.1":
+    "이는 비행하기 여러 달 전부터 그가 비행을 향해 구체적인 걸음을 내디뎠다는 해석과 부합한다. 다만 레옹 들라그랑주가 그를 샤를 부아쟁에게 소개했다고 전하는 기록도 있다.",
+  "raymonde-de-laroche.moment.2":
+    "1911년에 자신의 이름으로 낸 글에서 드 라로슈는 공장 굴뚝에 둘러싸인 좁은 비행장에서 열린 상트페테르부르크 대회를 회고하며, 누구도 날고 싶어 하지 않았지만 모두 비행하기로 했다고 적었다. 한 비행에서 그는 연기 속에서 150m까지 올라간 뒤 100m 높이에서 엔진을 끄고 처음으로 활공해 내려왔으며, 그 자리에는 차르도 있었다.",
+  "raymonde-de-laroche.interpretation.moment.2":
+    "한 번의 일을 본인이 전한 기록이지만, 스스로 어렵다고 묘사한 조건에서도 비행에 나서려 했던 태도를 보여 주는 한 사례다.",
+  "raymonde-de-laroche.turning_point.1":
+    "1910년 7월 8일 랭스 항공 주간의 여성 부문 상에 도전하던 중, 그의 부아쟁기가 두 번째 바퀴를 돌다가 추락해 팔, 다리, 허벅지, 골반이 골절되었다. 『라에로필』은 다른 조종사 때문에 추락했다는 의심이 근거 없는 것으로 밝혀졌다고 보도했지만, 지나가던 비행기가 일으킨 기류를 원인으로 드는 기록도 있다. 그는 이후 다시 비행에 나서 1913년 페미나컵을 차지했다.",
+  "raymonde-de-laroche.interpretation.turning_point.1":
+    "이토록 심한 추락 뒤의 복귀는 끈기와 부합한다. 다만 여기서 참고한 자료에는 그가 위험을 어떻게 저울질했는지는 남아 있지 않다.",
+  "teresa-carreno.achievement.1":
+    "1853년 카라카스에서 태어난 테레사 카레뇨는 1862년 여덟 살의 나이로 뉴욕에서 데뷔했고, 1917년 세상을 떠나기 몇 달 전까지 연주 활동을 이어 갔다. 당대의 가장 뛰어난 피아니스트 가운데 한 사람이었던 그는 ‘피아노의 발퀴레’로 불렸다.",
+  "teresa-carreno.achievement.2":
+    "1889년 유럽으로 돌아온 그는 그해 11월 베를린 필하모닉과 그리그의 피아노 협주곡을 연주했고, 베를린을 근거지로 삼아 여러 곳에서 찾는 독주자가 되었다. 이후의 순회 연주는 러시아, 오스트레일리아, 뉴질랜드, 남아프리카까지 이어졌다.",
+  "teresa-carreno.achievement.3":
+    "카레뇨는 작곡가이기도 했다. 지금까지 전하는 피아노 소품의 대부분은 그가 스무 살이 되기 전에 파리에서 출판되었고, 1890년대에는 현악 사중주가 나왔다. 연주자로서는 그리그와 에드워드 맥다월을 비롯한 새로운 음악을 적극적으로 알렸는데, 맥다월의 피아노 협주곡 2번은 그에게 헌정되었다.",
+  "teresa-carreno.moment.1":
+    "1887년 카레뇨가 이끈 카라카스의 오페라 시즌은 정치적 반감에 부딪혔다. 음악학자 로버트 스티븐슨에 따르면, 극장 폭파 위협이 있은 뒤 지휘자가 아픈 척하며 물러났고 대신 선 지휘자도 공연을 제대로 이끌지 못하자, 카레뇨는 「몽유병의 여인」과 「라 파보리타」를 직접 지휘하겠다고 발표했다. 그럼에도 시즌은 예정보다 일찍 끝났다.",
+  "teresa-carreno.interpretation.moment.1":
+    "이 일화는 흔들리는 사업을 이어 가기 위해 임기응변으로 길을 찾은 모습과 부합한다.",
+  "teresa-carreno.moment.2":
+    "에드바르 그리그는 카레뇨를 독주자로 높이 평가했지만, 1895년 12월에 쓴 사적인 편지에서는 그가 라이프치히에서 쇼팽의 협주곡을 연주하며 일부 대목을 스스로 판단해 훨씬 느리게 연주했다고 불만을 표했고, 그것을 자랑하기까지 했다고 썼다. 같은 편지에서 그리그는 그래도 카레뇨가 매우 다정한 사람이라고 적었다.",
+  "teresa-carreno.interpretation.moment.2":
+    "당시 비르투오소들 사이에서 이런 자유로운 해석이 흔했다는 점과 함께, 음악을 자기 방식대로 빚으려 한 한 사례로 볼 수 있다.",
+  "teresa-carreno.turning_point.1":
+    "아메리카에서 여러 해 동안, 흔히 여러 연주자가 함께하는 공연단의 일원으로 순회하던 카레뇨는 1889년 경력을 새롭게 하기 위해 유럽으로 옮겼다. 후원자들의 도움으로 자금을 빌렸고, 11월 18일 베를린 데뷔 이후 그는 독주 비르투오소로서 널리 찾는 연주자가 되었다.",
+  "teresa-carreno.interpretation.turning_point.1":
+    "이 선택은 주변의 도움을 받아 자신의 경력을 다시 짜기 위해 큰 걸음을 내디딘 것과 부합한다.",
+  "toru-dutt.achievement.1":
+    "인도 영문학의 선구자인 토루 더트는 『힌두스탄의 옛 발라드와 전설』에서 산스크리트 문학과 벵골에 전해 오는 이야기를 영시로 다시 풀어냈다. 이 책은 그가 세상을 떠난 지 5년 뒤인 1882년 영국 비평가 에드먼드 고스의 회상기를 달고 런던에서 출간되었으며, 「우리의 카수아리나 나무」 같은 개인적인 시도 함께 실려 있다.",
+  "toru-dutt.achievement.2":
+    "1876년 캘커타의 바와니포르에서 인쇄된 『프랑스의 들판에서 거둔 한 다발』은 생전에 나온 그의 유일한 책이었다. 프랑스 시를 영어로 옮긴 약 165편과 주석을 담았으며, 그중 8편은 언니 아루의 번역이다.",
+  "toru-dutt.achievement.3":
+    "그는 두 언어로 소설도 썼다. 프랑스어 소설 『다르베르 양의 일기』는 프랑스 작가 클라리스 바데의 서문과 함께 1879년 파리에서 출간되었고, 미완성 영어 소설 『비앙카』는 1878년 『벵골 매거진』에 연재되었다.",
+  "toru-dutt.moment.1":
+    "아버지의 회상에 따르면 그는 책을 빨리 읽으면서도 어려운 대목을 그냥 넘기지 않았고, 풀릴 때까지 사전과 백과사전을 뒤진 뒤 기록해 두었다. 산스크리트어, 프랑스어, 독일어 표현의 뜻을 두고 의견이 갈려 1루피를 걸면 거의 언제나 딸이 이겼다고 아버지는 적었다.",
+  "toru-dutt.interpretation.moment.1":
+    "애정이 담긴 가족의 기억이기는 하지만, 이 일화는 언어를 정확하게 익히려는 강한 의지와 부합한다.",
+  "toru-dutt.moment.2":
+    "1877년 초 더트는 만난 적 없는 프랑스 작가 클라리스 바데에게 편지를 써, 고대 인도 여성에 관한 바데의 책을 인도 독자들을 위해 영어로 옮기게 해 달라고 청했다. 바데가 허락하면서 따뜻한 서신 교환이 이어졌으나, 건강이 허락하지 않아 번역은 끝내지 못했다.",
+  "toru-dutt.interpretation.moment.2":
+    "저자에게 직접 다가간 일은 스스로 나서서 일을 시작하려는 태도를 보여 주는 한 사례다.",
+  "toru-dutt.turning_point.1":
+    "1874년 7월, 언니이자 문학의 동반자였던 아루가 세상을 떠났다. 두 사람은 토루가 글을 쓰고 아루가 삽화를 그리는 프랑스어 이야기를 만들고 싶어 했다. 토루는 홀로 작업을 이어 가 그해 『벵골 매거진』에 프랑스 시인에 관한 평론을 발표하고 1876년 『한 다발』을 펴냈으며, 프랑스어 소설은 그가 죽은 뒤에 출간되었다.",
+  "toru-dutt.interpretation.turning_point.1":
+    "이후의 작업은 끈기와 부합하지만, 슬픔과 고립, 나빠지는 건강이 작업의 속도에 각각 어떤 영향을 주었는지는 자료로 가려낼 수 없다.",
+  "wu-lien-teh.achievement.1":
+    "1910년 12월 청 정부는 페낭에서 태어나 케임브리지에서 의학을 공부한 우롄더를 하얼빈에 보내 페스트 유행에 대응하게 했다. 그는 부검을 통해 사람 사이에 직접 퍼지는 폐페스트임을 확인하고, 관리·의료진·경찰·군인과 함께 격리, 이동 통제, 면과 거즈로 만든 마스크 착용, 시신의 대량 화장을 지휘했다. 약 6만 명의 목숨을 앗아 간 이 유행은 1911년에 진정되었다.",
+  "wu-lien-teh.achievement.2":
+    "우롄더는 1911년 4월 묵덴(선양)에서 11개국이 참여해 열린 국제 페스트 회의의 의장을 맡았다. 1912년부터는 북만주 방역 기관의 책임자로 일했으며, 이 기관은 지역 곳곳에 병원과 연구실을 세우고 1920~21년에 다시 번진 페스트에 지방 당국과 함께 맞섰다.",
+  "wu-lien-teh.achievement.3":
+    "그는 1915년 중화의학회를 창립한 의사들 가운데 한 명이었고 이후 회장을 지냈다. 1930년에는 국가 검역 기관의 초대 책임자가 되었으며, 이 기관을 통해 중국은 외국의 감독 아래 있던 주요 항구의 검역 권한을 되찾았다.",
+  "wu-lien-teh.moment.1":
+    "1911년 1월 말 하얼빈 부근의 얼어붙은 땅에는 페스트로 숨진 사람 2천 명 이상이 묻히지 못한 채 놓여 있었고, 시신을 태우는 일은 뿌리 깊은 관습에 어긋났다. 우롄더는 지방 관리들에게 매장지를 직접 보게 했고 조정에 허가를 요청하는 글이 올라갔으며, 황제의 칙령이 내려진 뒤 1월 31일에 대량 화장이 시작되었다.",
+  "wu-lien-teh.interpretation.moment.1":
+    "이 일화는 관습에 반하는 조치를 취하기에 앞서 공식적인 지지를 확보하려 한 태도와 부합한다.",
+  "wu-lien-teh.moment.2":
+    "페낭에서 개업의로 일하던 우롄더는 아편 반대 단체를 만들었고, 이 단체는 아편을 끊으려는 사람들에게 숙식과 치료를 무료로 제공하기 위해 기금을 모았다. 1906년 3월 그는 이포에서 많은 사람이 참석한 아편 반대 대회를 열었다.",
+  "wu-lien-teh.interpretation.moment.2":
+    "자신의 진료실을 훨씬 넘어서는 공중 보건 문제에 일찍부터 나선 사례라고 할 수 있다.",
+  "wu-lien-teh.turning_point.1":
+    "우롄더는 페낭에서 필요한 허가 없이 소량의 아편을 소지한 혐의로 기소되어 벌금형을 받았는데, 이 기소가 그의 아편 반대 운동에 대한 보복이었는지에 대해서는 설명이 엇갈린다. 이 무렵 중국의 관립 의학교 운영을 맡아 달라는 초청이 왔고, 그는 표준 중국어를 거의 하지 못했지만 1908년 가족과 함께 중국으로 건너갔다.",
+  "wu-lien-teh.interpretation.turning_point.1":
+    "이 이주는 그의 경력의 방향을 바꾸었으며, 의학 활동을 펼칠 더 넓은 무대를 찾아 나서려 한 태도와 부합한다.",
+  "yamakawa-sutematsu.achievement.1":
+    "그는 정부 비용으로 파견된 유학생으로 미국에서 10년 넘게 지낸 끝에 1882년 바서 대학을 졸업해, 일본 여성 최초로 대학 학위를 받았다. 귀국한 뒤에는 여성 교육을 뒷받침했다. 화족여학교 설립 준비 위원으로 일했고, 1900년에 문을 연 쓰다 우메코의 여자영학숙을 명예 고문과 이사로서 지원했다.",
+  "yamakawa-sutematsu.achievement.2":
+    "1884년 그는 도쿄의 한 자선 병원 환자 치료비를 모으기 위해 부인자선회를 결성한 위원 13명 가운데 한 사람이었다. 지케이 의과대학 학술지에 실린 병원사 글에 따르면 이 단체가 1884년과 1885년에 연 바자회의 수익 1만 5천 엔은 병원에 기부되어 주로 간호부 교육소를 짓는 데 쓰였으며, 『일본대백과전서』는 그가 일본 최초의 자선 바자회를 이끌었다고 적는다.",
+  "yamakawa-sutematsu.achievement.3":
+    "1904~05년 러일전쟁 때 그는 다른 주요 여성들과 함께 적십자 독지간호부인회에서 활동했다. 당시 미국 잡지의 특파원은 그가 정해진 날에는 적십자 병원에서 간호하고 다른 날에는 붕대와 구급 꾸러미를 만들었다고 보도했다.",
+  "yamakawa-sutematsu.moment.1":
+    "바서 대학 시절 그는 같은 대학 음악 학교에 다니던 동포 나가이 시게에게 공부 과목에 일본어를 더하자고 고집했다. 역사가 재니스 니무라에 따르면 두 사람은 날마다 한 시간씩 방에 들어가 모국어로 대화했다. 그는 훗날, 귀국했을 때 일본어를 거의 잊은 상태였고 말을 되찾는 데 몇 달이 걸렸다고 썼다.",
+  "yamakawa-sutematsu.interpretation.moment.1":
+    "이는 정규 학업과 나란히 스스로 정한 일과를 지키려 한 한 가지 사례다.",
+  "yamakawa-sutematsu.moment.2":
+    "1905년 특파원 엘리너 프랭클린은 그가 간호와 붕대 만들기에 더해 누에 수천 마리를 치고 있다고 보도했다. 전쟁이 계속될 경우 그 누에에서 얻은 명주로 발싸개를 만들어 만주의 병사들에게 보낼 계획이었다.",
+  "yamakawa-sutematsu.interpretation.moment.2":
+    "이 일화는 자신이 직접 만들어 낼 수 있는 쓸모 있는 것을 찾는 실용적인 태도와 일치한다.",
+  "yamakawa-sutematsu.turning_point.1":
+    "1882년 말 일본어를 상당 부분 잊은 채 귀국한 그는 교육받은 여성이 전문직으로 일할 자리가 거의 없다는 현실에 부딪혔다. 1883년 그는 육군경 오야마 이와오와 결혼했다. 훗날 전기에 인용된, 미국에서 함께 자란 자매 같은 친구 앨리스 베이컨에게 보낸 편지에서 그는 나라를 위해 결혼하는 것이 아니며, 일본뿐 아니라 자기 자신을 위해서도 이 혼담을 진지하게 생각하고 있다고 썼다.",
+  "yamakawa-sutematsu.interpretation.turning_point.1":
+    "이 결혼으로 그에게 열린 길은 일자리를 찾는 것에서 대신의 가정을 발판으로 활동하는 것으로 바뀌었으며, 이는 당시 일본 사회가 허용하는 범위에 맞춰 목표를 조정한 모습과 일치한다.",
+  "zhang-jian.achievement.1":
+    "1895년 과거 시험 장원 출신이지만 사업 경험은 없던 장젠은 총독 장지동 아래에서 난퉁의 방적공장 설립 책임자로 임명되었다. 관 소유 기계와 다수의 민간 주주 자본으로 세워진 다성(大生) 방적공장은 1899년 조업을 시작했고, 제분소와 착유공장, 철공소, 해운업을 아우르는 기업 집단의 중심이 되었다.",
+  "zhang-jian.achievement.2":
+    "장젠은 자신과 형의 자금, 기업 이익 배당, 지역의 기부금을 모아 1902년 퉁저우 사범학교를 열었다. 역사학자들은 이 학교를 중국 최초의 사립 사범학교로 평가한다. 이어 난퉁 지역에서 초등교육과 직업교육, 여성 교원 양성 교육을 넓혔고, 1905년에는 난퉁 박물관을 세웠다.",
+  "zhang-jian.achievement.3":
+    "그는 1901년 무렵까지 동료들과 함께 퉁하이(通海) 개간회사를 세워, 제방과 배수 시설, 계획적인 구획을 통해 해안의 소금기 많은 땅을 방적공장에 원료를 대는 목화밭으로 바꾸었다. 이후 장쑤성 연안의 많은 개간회사가 이 방식을 따랐다.",
+  "zhang-jian.moment.1":
+    "1903년 오사카 산업박람회에 초청받은 장젠은 70일 동안 일본에 머물며 학교와 공장, 박물관, 복지시설을 둘러보았다. 그는 교과서와 공문서를 수집했고, 귀국한 뒤에는 이 여행을 일기로 정리해 고국 개혁의 청사진으로 삼았다.",
+  "zhang-jian.interpretation.moment.1":
+    "그가 찾아다닌 곳의 폭넓음은 고국에 맞게 적용할 수 있는 것을 알아보려는 실용적인 호기심과 맞닿아 있다.",
+  "zhang-jian.moment.2":
+    "1907년 다성 방적회사의 주주총회에서 투자자들은 장젠의 학교와 복지 사업에 들어가는 거액의 기부가 회사 이익을 깎아 먹는다고 항의했다. 회의록을 검토한 역사학자들은 그의 답변이 방어적이었고 투자자들의 양심에 호소하는 것이었으며, 상여금과 급여에 관한 이어지는 질문에는 다른 이사들이 답했다고 전한다.",
+  "zhang-jian.interpretation.moment.2":
+    "이 분쟁은 투자자들이 반대하고 이를 바꿀 힘이 거의 없던 상황에서도 사업 수익을 지역의 교육과 복지에 쓰려 했던 태도를 보여 주는 한 사례다.",
+  "zhang-jian.turning_point.1":
+    "여러 해의 확장으로 쌓인 부채, 계열사 간의 위험한 대출, 원면과 면사 가격의 불리한 변화가 겹치면서 다성은 1922년 파산 직전에 이르렀다. 괴츠먼과 쾰의 연구에 따르면, 1924년 은행단이 경영을 넘겨받아 처음으로 외부 감사를 도입하고 장젠을 경영 책임자 자리에서 물러나게 했으며, 그는 2년 뒤 세상을 떠났다.",
+  "zhang-jian.interpretation.turning_point.1":
+    "이 반전은 여러 사업에 자금을 넓게 펼친 창업자라는 이 프로필의 해석과 맞닿아 있다. 다만 시장 상황의 영향도 컸으므로 어느 한 가지 특성의 결과로 보아서는 안 된다.",
 };
 
 const BUNDLES: Partial<Record<Locale, Record<string, string>>> = {

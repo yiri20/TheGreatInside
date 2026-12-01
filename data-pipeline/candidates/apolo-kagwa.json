@@ -1,0 +1,193 @@
+{
+  "schemaVersion": "candidate_v1",
+  "processingVersion": "scoring_rubric_v1",
+  "slug": "apolo-kagwa",
+  "status": "evidence_approved",
+  "identity": {
+    "canonicalName": "Apolo Kagwa",
+    "aliases": [
+      "Apollo Kaggwa",
+      "Apolo Kaggwa",
+      "Sir Apolo Kagwa"
+    ],
+    "wikidataId": "Q619536",
+    "birthYear": 1869,
+    "deathYear": 1927,
+    "isLiving": false,
+    "era": "20th_century",
+    "nationalityCodes": [
+      "UG"
+    ],
+    "regionCode": "sub_saharan_africa"
+  },
+  "classification": {
+    "occupationIds": [
+      "statesman",
+      "political_leader",
+      "historian",
+      "writer"
+    ],
+    "fieldIds": [
+      "politics",
+      "history",
+      "anthropology"
+    ],
+    "impactDomains": [
+      "historical",
+      "cultural",
+      "social"
+    ],
+    "tagIds": [
+      "leader",
+      "administrator",
+      "organizer"
+    ],
+    "archetypeIds": [
+      "organizational_leader",
+      "institution_builder"
+    ],
+    "newTagProposals": []
+  },
+  "sources": [
+    {
+      "id": "src_kagwa_wikidata",
+      "kind": "wikidata",
+      "title": "Apolo Kagwa (Q619536), checked through the Wikidata API on 30 November 2026: English label 'Apollo Kaggwa' with the alias 'Apolo Kagwa', description 'intellectual and political leader in Uganda', human, born 1869, preferred death date 21 February 1927. Used for identity only.",
+      "url": "https://www.wikidata.org/wiki/Q619536"
+    },
+    {
+      "id": "src_kagwa_fitzsimons",
+      "kind": "institution",
+      "title": "William F. FitzSimons, Elite African Political Craft in Buganda: The Kabula Generation, 1888-1927, MA thesis, Tufts University, 2013 (introduction, the chapters and passages on the 1900 Agreement, the legislature (Lukiiko) and the years 1919-1927 read). Uses legislature records to show the chiefs led by Kagwa shaping land tenure and government, and sets out the opposition that brought him down.",
+      "url": "https://dl.tufts.edu/downloads/gh93h954m"
+    },
+    {
+      "id": "src_kagwa_stevens",
+      "kind": "institution",
+      "title": "Samantha Stevens-Hall, Renovating Buganda: The Political and Cultural Career of Apolo Kagwa (c.1879-1905), MA thesis, Dalhousie University, 2013 (abstract, source discussion, culture chapter, conclusion and related passages read). A deliberately more favourable reassessment that also records his critics.",
+      "url": "https://dalspace.library.dal.ca/handle/10222/36299"
+    },
+    {
+      "id": "src_kagwa_dacb",
+      "kind": "biography",
+      "title": "Louise Pirouet, 'Kagwa, Apolo', Dictionary of African Christian Biography, from A Dictionary of Christianity in Uganda (Makerere, 1969) (read in full): career from royal page to chief minister and regent, writing, strengths and faults, and forced resignation.",
+      "url": "https://dacb.org/stories/uganda/kagwa-apolo/"
+    },
+    {
+      "id": "src_kagwa_roscoe",
+      "kind": "archive",
+      "title": "John Roscoe, preface to The Baganda: An Account of Their Native Customs and Beliefs (London: Macmillan, 1911; Internet Archive scan, preface read). The missionary author's first-hand acknowledgement of Kagwa's help in gathering information.",
+      "url": "https://archive.org/details/bagandaaccountof00roscuoft"
+    },
+    {
+      "id": "src_kagwa_johnston",
+      "kind": "archive",
+      "title": "Harry Johnston, The Uganda Protectorate, volume 2 (London: Hutchinson, 1902; Smithsonian Libraries scan; page 695, illustration list and plate 379 read). A British official's observation of Kagwa teaching himself English, and the 1902 photograph of him.",
+      "url": "https://archive.org/details/ugandaprotectora02johnfo"
+    },
+    {
+      "id": "src_kagwa_ashe",
+      "kind": "archive",
+      "title": "Robert P. Ashe, Chronicles of Uganda (New York: D. F. Randolph, 1895; preface dated November 1894; Internet Archive scan; preface passage and the 1892 dispute read). A missionary eyewitness who also drew on Kagwa's own Luganda book on the wars.",
+      "url": "https://archive.org/details/chroniclesofugan00asheuoft"
+    }
+  ],
+  "rows": {
+    "leadership_drive": {
+      "score": 80,
+      "confidence": 0.66,
+      "evidenceType": "documented",
+      "impact": "dual_edged",
+      "rationale": "[src_kagwa_dacb, src_kagwa_fitzsimons, src_kagwa_stevens | 1888-1926 | reference biography, university thesis, university thesis] He led the Christian forces after their commander's death, became chief minister and then one of three regents (Pirouet), headed the group of chiefs that took over royal authority (FitzSimons), and in 1912 proposed a council that would have kept power with the leading landowning chiefs after the young king came of age (Stevens-Hall). Pirouet adds that he did not want to give up the power he had held as regent. Holding office is not counted by itself."
+    },
+    "conflict_tolerance": {
+      "score": 76,
+      "confidence": 0.6,
+      "evidenceType": "documented",
+      "impact": "dual_edged",
+      "rationale": "[src_kagwa_fitzsimons, src_kagwa_ashe, src_kagwa_dacb | 1892-1926 | university thesis, missionary eyewitness, reference biography] He refused the king's order to compensate clan heads over land, in 1911 met a junior British official's demand for labour only in part and took the matter to the man's superiors, refused to apologise in a 1925-26 dispute that led to his resignation (FitzSimons), and quarrelled with the senior chief Yosua Kate over the 1914 celebrations (Pirouet, FitzSimons). Ashe saw him lose his temper in a dispute in 1892. Most of the later episodes come from one thesis drawing on earlier historians."
+    },
+    "opportunity_sensing": {
+      "score": 74,
+      "confidence": 0.54,
+      "evidenceType": "strong_inference",
+      "impact": "dual_edged",
+      "rationale": "[src_kagwa_fitzsimons, src_kagwa_stevens | 1884-1900 | university thesis, university thesis] FitzSimons finds that he saw early the force of written agreements and used successive British treaties and the new freehold land system to fix his group's gains; Stevens-Hall reads his adoption of Protestantism and his ties with British officials as ways of building political power. Both are later interpretations of his choices, and sincere belief and other causes also played a part."
+    },
+    "proactive_agency": {
+      "score": 72,
+      "confidence": 0.58,
+      "evidenceType": "documented",
+      "impact": "advantage",
+      "rationale": "[src_kagwa_stevens, src_kagwa_fitzsimons, src_kagwa_dacb, src_kagwa_roscoe | 1893-1911 | university thesis, university thesis, reference biography, contemporary preface] He took a leading part in rebuilding Namirembe cathedral in brick and ran the building of his own modern house with local labour taken in place of rent (Stevens-Hall), pressed for far more land grants than the British commissioner first intended (FitzSimons), helped get Christian teachers sent to neighbouring kingdoms (Pirouet) and had informants brought long distances for research (Roscoe). Several of these projects were shared with others."
+    },
+    "social_assertiveness": {
+      "score": 70,
+      "confidence": 0.52,
+      "evidenceType": "strong_inference",
+      "impact": "risk",
+      "rationale": "[src_kagwa_dacb, src_kagwa_fitzsimons, src_kagwa_ashe | 1892-1926 | reference biography, university thesis, missionary eyewitness] Pirouet calls him arrogant and impetuous despite many qualities of a good leader; FitzSimons reports complaints in the 1920s that he increasingly flew into rages and shouted down opposition; Ashe records an outburst of temper in 1892. These are opponents' complaints and observers' judgements, some concentrated in his later years."
+    },
+    "adaptability": {
+      "score": 68,
+      "confidence": 0.54,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_kagwa_dacb, src_kagwa_stevens, src_kagwa_johnston | 1884-1926 | reference biography, university thesis, contemporary observer] Pirouet says he was quick to accept new ideas and helped Buganda adjust to them, though reactionary in later life; Stevens-Hall records that he took up a printing press, a bicycle and new building methods; Johnston saw him patiently teaching himself English from an exercise book in spare time. The later resistance to change keeps the score moderate."
+    },
+    "curiosity": {
+      "score": 68,
+      "confidence": 0.54,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_kagwa_roscoe, src_kagwa_ashe, src_kagwa_stevens, src_kagwa_dacb | 1894-1911 | contemporary preface, missionary eyewitness, university thesis, reference biography] Roscoe writes that Kagwa shared his own large store of knowledge and was ever ready to pursue careful enquiry into difficulties; he had already written a Luganda account of the wars that Ashe used, and went on to write histories and an account of customs (Stevens-Hall, Pirouet). Stevens-Hall notes that some of his writing also put his own political gloss on events."
+    },
+    "planning_orientation": {
+      "score": 66,
+      "confidence": 0.46,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_kagwa_fitzsimons | 1900-1914 | university thesis] FitzSimons shows him managing land registration closely over several years to keep good land from the colonial government, and approving 1914 reforms that set succession rules for chiefships, standard tax paperwork and transparent financial records. The reforms were shared with the other regents, and this rests on one study."
+    },
+    "persuasiveness": {
+      "score": 64,
+      "confidence": 0.48,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_kagwa_fitzsimons, src_kagwa_stevens | 1900-1908 | university thesis, university thesis] He set about winning the Protestant chiefs' assent to the 1900 Agreement and later made speeches and wrote letters urging chiefs to protect their land (FitzSimons); Stevens-Hall finds persuasive intent in his articles. Support was also secured with land grants and seats in the Lukiiko, so persuasion alone cannot be credited."
+    },
+    "cross_domain_range": {
+      "score": 62,
+      "confidence": 0.48,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_kagwa_dacb, src_kagwa_stevens, src_kagwa_fitzsimons | 1891-1926 | reference biography, university thesis, university thesis] He commanded forces in war, ran a government and legislature, and wrote histories of kings and wars and an account of customs. The writing and the politics were closely linked, and the number of books is not itself counted."
+    }
+  },
+  "localization": {
+    "displayNames": {
+      "ko-KR": "아폴로 카과"
+    }
+  },
+  "portrait": {
+    "status": "found",
+    "url": "/portraits/apolo-kagwa-johnston-1902.jpg",
+    "width": 655,
+    "height": 1000,
+    "source": "Photograph printed as plate 379, captioned 'Apolo Kagwa, first regent and prime minister of Uganda', in Harry Johnston, The Uganda Protectorate, volume 2 (London: Hutchinson, 1902); the printed list of illustrations credits it 'Photograph by the Author'. Smithsonian Libraries scan in the Biodiversity Heritage Library collection at the Internet Archive (ugandaprotectora02johnfo). Cropped to the photograph from the 2340 x 3498 page image and downscaled to 655 x 1000; not upscaled.",
+    "license": "Public domain by age: published in London in 1902; photographer Sir Harry Johnston died in 1927 (before 1931 for the United States); scan marked NOT_IN_COPYRIGHT",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "attribution": "Photograph by Sir Harry Johnston, from The Uganda Protectorate, vol. 2 (1902). Image from the Biodiversity Heritage Library, contributed by Smithsonian Libraries (cropped and downscaled).",
+    "attributionUrl": "https://archive.org/details/ugandaprotectora02johnfo",
+    "creator": "Sir Harry Hamilton Johnston (1858-1927)",
+    "date": "published 1902",
+    "kind": "likeness",
+    "sourcePageUrl": "https://archive.org/details/ugandaprotectora02johnfo"
+  },
+  "provenance": {
+    "createdAt": "2026-11-30T00:00:00Z",
+    "updatedAt": "2026-11-30T00:00:00Z",
+    "processedBy": "agent",
+    "notes": "Portrait preflight grade: strong; the lead (Johnston 1902, plate 379) survived. The plate and the list-of-illustrations credit were viewed, which settles the photographer that the preflight could not read. Smithsonian Libraries item marked NOT_IN_COPYRIGHT and the Biodiversity Heritage Library reuse page allows reuse of public-domain files including commercially. Caveats: sources give different birth years (1864 or about 1869), starting dates for the chief ministership (1889, 1890 or 1892), dates for his history of the kings, and resignation or death years (Pirouet gives a forced resignation in 1925 and death the next year; FitzSimons has him leaving office in the 1925-26 crisis and dying in 1927). Much of the critical detail comes from one thesis that summarises earlier historians who were not opened. The two main modern studies are master's theses. The 1900 land allocation and its effects on clan lands are materially important context. Family matters and personal wealth anecdotes were not used. | lead 2026-12-01: impact domain 'political' does not exist in the taxonomy; replaced by 'social' (repository precedent for political leaders)."
+  }
+}

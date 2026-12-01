@@ -1,0 +1,186 @@
+{
+  "schemaVersion": "candidate_v1",
+  "processingVersion": "scoring_rubric_v1",
+  "slug": "li-shanlan",
+  "status": "evidence_approved",
+  "identity": {
+    "canonicalName": "Li Shanlan",
+    "aliases": [
+      "Li Shan-lan",
+      "Le-shen-lan",
+      "李善蘭",
+      "李善兰"
+    ],
+    "wikidataId": "Q715748",
+    "birthYear": 1811,
+    "deathYear": 1882,
+    "isLiving": false,
+    "era": "19th_century",
+    "nationalityCodes": [
+      "CN"
+    ],
+    "regionCode": "east_asia"
+  },
+  "classification": {
+    "occupationIds": [
+      "mathematician",
+      "scholar",
+      "teacher"
+    ],
+    "fieldIds": [
+      "mathematics",
+      "education",
+      "natural_science"
+    ],
+    "impactDomains": [
+      "scientific",
+      "educational",
+      "cultural"
+    ],
+    "tagIds": [
+      "self_taught",
+      "innovator",
+      "cross_disciplinary"
+    ],
+    "archetypeIds": [
+      "scientific_explorer",
+      "scholarly_specialist"
+    ],
+    "newTagProposals": []
+  },
+  "sources": [
+    {
+      "id": "src_lishanlan_wikidata",
+      "kind": "wikidata",
+      "title": "Li Shanlan (Q715748), checked live through the Wikidata API (2026-11-30): English label 'Li Shanlan', description 'Chinese mathematician (1810-1882)', born 2 January 1811, died 9 December 1882, a human, Korean label 이선란. Orientation only; not used as support for any score.",
+      "url": "https://www.wikidata.org/wiki/Q715748"
+    },
+    {
+      "id": "src_lishanlan_eccp",
+      "kind": "biography",
+      "title": "Fang Chao-ying, 'Li Shan-lan', in Arthur W. Hummel (ed.), Eminent Chinese of the Ch'ing Period, volume 1 (Washington, 1943), pages 491-492, read on Wikisource. Canonical significance biography: early mathematical writings, eight years of translating Western science in Shanghai with missionaries, the 1860 loss of his printed books, the 1867 collected mathematical works, thirteen years teaching mathematics at the Peking college, and scientific terms still in use.",
+      "url": "https://en.wikisource.org/wiki/Eminent_Chinese_of_the_Ch%27ing_Period/Li_Shan-lan"
+    },
+    {
+      "id": "src_lishanlan_mactutor",
+      "kind": "institution",
+      "title": "J. J. O'Connor and E. F. Robertson, 'Li Shanlan', MacTutor History of Mathematics, University of St Andrews (updated 2003, read in full). Summary drawing on the studies of Horng and Martzloff: largely self-taught study, translations with missionaries, original work on series, logarithms and integration built on Chinese mathematics.",
+      "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Li_Shanlan/"
+    },
+    {
+      "id": "src_lishanlan_martin",
+      "kind": "biography",
+      "title": "W. A. P. Martin, A Cycle of Cathay (New York, 1896), the photograph 'Professor Li and his Mathematical Class' (page 312) and the section 'Li Shanlan, a Chinese Professor' (pages 368-370), read in the Internet Archive scan. First-hand memoir by the president of the Peking college, who worked with Li for years; admiring, and includes Li's early jealousy and later decline.",
+      "url": "https://archive.org/details/cycleofcathayorc00martiala"
+    },
+    {
+      "id": "src_lishanlan_thomson",
+      "kind": "archive",
+      "title": "John Thomson, Illustrations of China and Its People, volume 4 (London: Sampson Low, 1874), the text 'Le-shen-lan and his Pupils' and plate number 37, read in the Getty Research Institute scan at the Internet Archive. A visiting photographer's contemporary description of Li as professor of mathematics, his earlier study and his manner of reasoning.",
+      "url": "https://archive.org/details/gri_33125010851562"
+    },
+    {
+      "id": "src_lishanlan_mikami",
+      "kind": "biography",
+      "title": "Yoshio Mikami, The Development of Mathematics in China and Japan (Leipzig, 1913), pages 125-127, read in the Internet Archive scan. Early historian's account of the translations and of Li's general treatment of the summation of series, relying partly on a Chinese biographical collection; its death year (1884) disagrees with other sources.",
+      "url": "https://archive.org/details/DevelopmentOfMat01MikaUMic"
+    },
+    {
+      "id": "src_lishanlan_tian",
+      "kind": "institution",
+      "title": "Tian Miao, 'The Early Stage of the Professionalization and Institutionalization of Mathematics in Late Nineteenth-Century China', Chinese Annals of History of Science and Technology 2(1), 2018 (Institute for the History of Natural Sciences, Chinese Academy of Sciences; passages on Li read). Places Li among the first professional mathematicians: following new Western mathematics, seeking a livelihood and office, making cannons in 1862, and teaching in Peking.",
+      "url": "https://www.sciengine.com/doi/pdf/AD820552D49B4FEB9A0B09D68F4D55C5"
+    }
+  ],
+  "rows": {
+    "curiosity": {
+      "score": 80,
+      "confidence": 0.66,
+      "evidenceType": "documented",
+      "impact": "advantage",
+      "rationale": "[src_lishanlan_martin, src_lishanlan_thomson, src_lishanlan_mactutor, src_lishanlan_eccp, src_lishanlan_tian | boyhood-1859 | colleague memoir, contemporary visitor, history-of-mathematics biography, reference biography, journal article] He pursued mathematics from boyhood, largely on his own: MacTutor reports early study of classical and translated texts and further books bought on a trip to Hangzhou, Martin writes that he searched libraries for all he could find and later went to Shanghai seeking further knowledge, and Tian says he followed newly transmitted Western mathematics closely. Accounts differ on the childhood details and on why he moved to Shanghai."
+    },
+    "creative_originality": {
+      "score": 76,
+      "confidence": 0.6,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_lishanlan_mactutor, src_lishanlan_mikami, src_lishanlan_eccp, src_lishanlan_martin | 1845-1867 | history-of-mathematics biography, early historian, reference biography, colleague memoir] Before and alongside the translations he worked out his own treatments of logarithms, series and circle measurement starting from Chinese methods; Fang Chao-ying quotes Wylie's praise of a logarithm result, and MacTutor and Mikami describe original summation work. Martin's report that he reached ideas resembling calculus unaided is not treated as a priority claim."
+    },
+    "mastery_orientation": {
+      "score": 70,
+      "confidence": 0.5,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_lishanlan_martin, src_lishanlan_mactutor, src_lishanlan_tian, src_lishanlan_eccp | 1840s-1877 | colleague memoir, history-of-mathematics biography, journal article, reference biography] Martin says he soon stopped competing for higher examination degrees and gave much time to original mathematical inquiry, and MacTutor describes private tutoring as the way of earning a living that still left him time for research. Counter-evidence: Fang Chao-ying records failure to pass higher degrees, and Tian shows him also seeking an official position and a livelihood."
+    },
+    "collaboration": {
+      "score": 68,
+      "confidence": 0.6,
+      "evidenceType": "documented",
+      "impact": "advantage",
+      "rationale": "[src_lishanlan_eccp, src_lishanlan_martin, src_lishanlan_mactutor, src_lishanlan_thomson | 1852-1882 | reference biography, colleague memoir, history-of-mathematics biography, contemporary visitor] For about eight years in Shanghai he translated with Wylie, Edkins and Williamson, the foreign partner explaining the text aloud and Li putting it into literary Chinese. Martin passes on Wylie's high regard for him and says that after some early jealousy Li became one of Martin's closest friends at the Peking college."
+    },
+    "systems_abstraction": {
+      "score": 68,
+      "confidence": 0.48,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_lishanlan_mikami, src_lishanlan_mactutor | 1867 | early historian, history-of-mathematics biography] His work on finite series treated the subject from a general point of view with tables, figures and formulae, as Mikami reports following a Chinese biographer, and MacTutor describes formulae connecting several families of numbers. This rests on assessments of the mathematics and not on accounts of how he reasoned."
+    },
+    "cross_domain_range": {
+      "score": 64,
+      "confidence": 0.48,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_lishanlan_eccp, src_lishanlan_mactutor, src_lishanlan_martin, src_lishanlan_tian | 1852-1862 | reference biography, history-of-mathematics biography, colleague memoir, journal article] His translations covered geometry, algebra, calculus, mechanics, astronomy and botany, and Tian records that in 1862 he made two cannons for Li Hongzhang. Most translations were joint work in which a missionary supplied the foreign text, and his own research stayed mathematical."
+    },
+    "analytical_rigor": {
+      "score": 55,
+      "confidence": 0.4,
+      "evidenceType": "inference",
+      "impact": "advantage",
+      "rationale": "[src_lishanlan_thomson | about 1870 | contemporary visitor] Thomson, introducing him at the Peking college, calls him a minute and close reasoner who calculated accurately and quickly. This is one visitor's impression without a described episode."
+    },
+    "intuitive_synthesis": {
+      "score": 55,
+      "confidence": 0.36,
+      "evidenceType": "inference",
+      "impact": "advantage",
+      "rationale": "[src_lishanlan_martin | 1852-1860 | colleague memoir] Martin reports Wylie telling him that Li often grasped the sense of a difficult passage when the translator could not get beyond the wording. It is a single second-hand report."
+    },
+    "deep_focus": {
+      "score": 55,
+      "confidence": 0.38,
+      "evidenceType": "inference",
+      "impact": "advantage",
+      "rationale": "[src_lishanlan_tian, src_lishanlan_martin | 1868-1877 | journal article, colleague memoir] Tian quotes Martin writing in 1877 that Li had taught his methods in the capital for eight years and worked so diligently that he did not notice old age coming on, and notes that his activity there centred on mathematics. The portrayal depends on one colleague, whose later memoir says Li produced nothing new in his last years, although Tian records a study of prime numbers from the teaching period."
+    }
+  },
+  "localization": {
+    "displayNames": {
+      "ko-KR": "이선란"
+    }
+  },
+  "portrait": {
+    "status": "found",
+    "url": "/portraits/li-shanlan-thomson-1874.jpg",
+    "width": 470,
+    "height": 600,
+    "source": "Detail of John Thomson's photograph of Li Shanlan with his mathematics pupils at the Peking college, plate number 37 in Illustrations of China and Its People, volume 4 (London: Sampson Low, Marston, Low, and Searle, 1874), from the Yale Beinecke Library digital copy (object 2035631, call number 1977 Folio 24). The file is a 470 x 600 pixel crop of the seated central figure taken at full scan resolution, with no resizing and no upscaling. The same photograph is reproduced in W. A. P. Martin's A Cycle of Cathay (1896) with the caption 'Professor Li and his Mathematical Class'.",
+    "license": "Public domain: published in London in 1874; photographer John Thomson died in 1921; Yale's Open Access Policy allows any use of its images of public-domain works",
+    "licenseUrl": "https://guides.library.yale.edu/openaccess",
+    "attribution": "John Thomson, 'Le-shen-lan and his Pupils' (detail), Illustrations of China and Its People, vol. 4, 1874. Beinecke Rare Book and Manuscript Library, Yale University.",
+    "attributionUrl": "https://collections.library.yale.edu/catalog/2035631",
+    "creator": "John Thomson (1837-1921)",
+    "date": "taken before 1874 (published 1874)",
+    "kind": "likeness",
+    "sourcePageUrl": "https://collections.library.yale.edu/catalog/2035631"
+  },
+  "provenance": {
+    "createdAt": "2026-11-30T00:00:00Z",
+    "updatedAt": "2026-11-30T00:00:00Z",
+    "processedBy": "agent",
+    "notes": "Portrait preflight grade STRONG (Stage B); the lead survived, but the file was made from the Yale full-resolution plate instead of the Wikimedia Commons copy. SITTER: Thomson's plate list and letterpress name plate 37 as Li with his pupils; W. A. P. Martin, his colleague, reprints the same photograph as 'Professor Li and his Mathematical Class' and describes him as stout with a massive head. No text states which figure he is; identifying him as the only seated figure, the elderly man at the centre, is an inference from those descriptions. Yale's item manifest carries a generic copyright-liability notice, read together with the Open Access Policy. IDENTITY: Q715748 verified live 2026-11-30. Birth 2 January 1811 falls in the Chinese lunar year 1810, so some sources give 1810; Mikami's death year 1884 is an outlier. CANONICAL SIGNIFICANCE SOURCE: Fang Chao-ying in Eminent Chinese of the Ch'ing Period. EVIDENCE CAVEATS: translations were joint work; Fang, MacTutor and Mikami partly depend on earlier Chinese and missionary accounts; MacTutor and Fang disagree on why he delayed going to Peking (not used). Not opened: Horng's 1991 dissertation, Martzloff's studies, Wang's biography; Britannica returned a bot check and was not used. KOREAN NAME: 이선란 (Korean Wikipedia title and Wikidata label). SELF-CALIBRATION: seven of ten initial rows lowered (four of them for source-family concentration) and one weak row on persistence removed, leaving nine; none raised. Rubric correction before handback: three inference-only rows held at 55."
+  }
+}

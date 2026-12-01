@@ -1,0 +1,204 @@
+{
+  "schemaVersion": "candidate_v1",
+  "processingVersion": "scoring_rubric_v1",
+  "slug": "jamsetjee-jejeebhoy",
+  "status": "evidence_approved",
+  "identity": {
+    "canonicalName": "Jamsetjee Jejeebhoy",
+    "aliases": [
+      "Sir Jamsetjee Jejeebhoy",
+      "Sir Jamsetjee Jeejeebhoy",
+      "Jamsetjee Jeejeebhoy",
+      "Jamshedji Jijibhai"
+    ],
+    "wikidataId": "Q13604560",
+    "birthYear": 1783,
+    "deathYear": 1859,
+    "isLiving": false,
+    "era": "19th_century",
+    "nationalityCodes": [
+      "IN"
+    ],
+    "regionCode": "south_asia"
+  },
+  "classification": {
+    "occupationIds": [
+      "entrepreneur",
+      "philanthropist"
+    ],
+    "fieldIds": [
+      "business",
+      "education"
+    ],
+    "impactDomains": [
+      "entrepreneurial",
+      "wealth_creation",
+      "social",
+      "educational",
+      "historical"
+    ],
+    "tagIds": [
+      "founder",
+      "overcame_adversity"
+    ],
+    "archetypeIds": [
+      "entrepreneurial_builder",
+      "institution_builder"
+    ],
+    "newTagProposals": []
+  },
+  "sources": [
+    {
+      "id": "src_jejeebhoy_wikidata",
+      "kind": "wikidata",
+      "title": "Jamsetjee Jejeebhoy (Q13604560), verified live through the Wikidata API (2026-11-30): English label 'Jamsetjee Jejeebhoy', description 'Indian baronet (1783-1859)', human, born 15 July 1783, died 14 April 1859, Bombay. Orientation only; not used as support for any score.",
+      "url": "https://www.wikidata.org/wiki/Q13604560"
+    },
+    {
+      "id": "src_jejeebhoy_iranica",
+      "kind": "biography",
+      "title": "Jesse S. Palsetia, 'Jejeebhoy, Jamsetjee', Encyclopaedia Iranica (2008; read in full with its bibliography). Reference biography by a historian of the Parsis.",
+      "url": "https://iranicaonline.org/articles/jejeebhoy-jamsetjee"
+    },
+    {
+      "id": "src_jejeebhoy_rct",
+      "kind": "institution",
+      "title": "Royal Collection Trust, catalogue record 618774, 'Sir Jamsetjee Jeejeebhoy', lithograph by Richard James Lane after J. Smart (record and description read).",
+      "url": "https://col.rct.uk/collection/618774/sir-jamsetjee-jeejeebhoy"
+    },
+    {
+      "id": "src_jejeebhoy_eb11",
+      "kind": "biography",
+      "title": "Mancherjee Merwanjee Bhownagree, 'Jeejeebhoy, Sir Jamsetjee', Encyclopaedia Britannica, 11th edition, vol. 15 (1911; read on Wikisource). An admiring account by a Parsi author.",
+      "url": "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Jeejeebhoy,_Sir_Jamsetjee"
+    },
+    {
+      "id": "src_jejeebhoy_memorandum",
+      "kind": "archive",
+      "title": "'Memorandum of the Life and Public Charities of Sir Jamsetjee Jejeebhoy' (London, printed for private circulation, 1855; Cornell University Library scan, narrative read in OCR). An unsigned, laudatory contemporary account; the Cornell copy is inscribed with Williamson Ramsay's regards.",
+      "url": "https://archive.org/details/cu31924024058137"
+    },
+    {
+      "id": "src_jejeebhoy_nazir",
+      "kind": "biography",
+      "title": "Cooverjee Sorabjee Nazir, 'The First Parsee Baronet' (Bombay, 1866; University of Toronto scan, relevant chapters read in OCR). Admiring biography; its preface says the opening chapters draw almost entirely on a commemorative poem.",
+      "url": "https://archive.org/details/firstparseebaron00nazi"
+    },
+    {
+      "id": "src_jejeebhoy_karaka",
+      "kind": "biography",
+      "title": "Dosabhai Framji Karaka, 'History of the Parsis' (London, 1884), vol. 2, chapter 2 on Jamshedji Jijibhai, with a translation of his 1806 letter, and vol. 1 on the Parsi Benevolent Institution (relevant passages read in OCR). Community history, admiring.",
+      "url": "https://archive.org/details/historyofparsisi02karauoft"
+    },
+    {
+      "id": "src_jejeebhoy_scroll",
+      "kind": "press",
+      "title": "Girish Shahane, 'Dark history: How Indian opium traders from Bombay helped the British Raj wreck China's economy', Scroll.in (13 September 2018; read).",
+      "url": "https://scroll.in/article/894050/scroll_in"
+    },
+    {
+      "id": "src_jejeebhoy_manuel",
+      "kind": "press",
+      "title": "Thomas Manuel, 'The opium trader who became one of India's richest men', The Hindu, as reprinted by Parsi Khabar (7 May 2019; read). Draws on the biographies by Jesse Palsetia and J. R. P. Mody.",
+      "url": "https://parsikhabar.net/history/the-opium-trader-who-became-one-of-indias-richest-men/19762/"
+    }
+  ],
+  "rows": {
+    "proactive_agency": {
+      "score": 74,
+      "confidence": 0.64,
+      "evidenceType": "documented",
+      "impact": "advantage",
+      "rationale": "[src_jejeebhoy_nazir, src_jejeebhoy_memorandum, src_jejeebhoy_iranica, src_jejeebhoy_manuel | 1822-1857 | 1866 biography, 1855 memorandum, reference biography, newspaper feature] He repeatedly started public projects himself: he paid off the debts of poor prisoners in 1822 (Iranica); in 1838 a committee conveyed to government his offer to fund a large hospital if the state gave an equal sum and moved its monthly grant to it (Nazir; Manuel also calls the hospital his idea); in 1844 he wrote offering to rebuild Poona's water supply (Nazir, with the memorandum); and by 1855 he had proposed endowing a school of design. The dated letters come mainly from admiring nineteenth-century accounts. SELF-CALIBRATION (agent): lowered from 76 / 0.66 to 74 / 0.64 for that concentration."
+    },
+    "impact_motivation": {
+      "score": 68,
+      "confidence": 0.52,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_jejeebhoy_iranica, src_jejeebhoy_eb11, src_jejeebhoy_karaka, src_jejeebhoy_manuel | 1822-1859 | reference biography, encyclopedia entry, community history, newspaper feature] His giving ran from 1822 to his death and reached schools, hospitals, relief and public works; Iranica puts the total at Rs 2,459,736, and Governor Elphinstone's 1856 speech, reprinted by Karaka, said that apart from the Parsi Benevolent Institution it served all communities. The motive is mixed: Iranica says partnership with the British served both his charities and his own standing, and Manuel suggests he may have wanted public distance from the opium trade; his own disclaimer of any wish for honours is self-report. SELF-CALIBRATION (agent): lowered from 74 / 0.60 to 68 / 0.52."
+    },
+    "collaboration": {
+      "score": 68,
+      "confidence": 0.56,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_jejeebhoy_iranica, src_jejeebhoy_scroll, src_jejeebhoy_manuel, src_jejeebhoy_memorandum | 1818-1850s | reference biography, news feature, newspaper feature, 1855 memorandum] His firm of 1818 joined him with a Jain and a Konkani Muslim associate, later with a Goan Catholic, and by 1836 his sons; he worked for years with Jardine Matheson of Canton; and he co-financed large charities with government. The 1855 memorandum says that when one partnership ended the friendship did not. These show durable alliances more than how he worked day to day. SELF-CALIBRATION (agent): lowered from 70 / 0.60 to 68 / 0.56 as an inference from business structures."
+    },
+    "risk_tolerance": {
+      "score": 68,
+      "confidence": 0.52,
+      "evidenceType": "strong_inference",
+      "impact": "dual_edged",
+      "rationale": "[src_jejeebhoy_iranica, src_jejeebhoy_eb11, src_jejeebhoy_memorandum, src_jejeebhoy_rct, src_jejeebhoy_scroll | 1799-1840s | reference biography, encyclopedia entry, 1855 memorandum, museum catalogue, news feature] He sailed to China repeatedly in wartime, on borrowed money early on, and once lost his goods to French capture; in 1821 he and his partners bought up a whole season's imports from China and the profit disappointed (memorandum); and much of his fortune came from opium whose export to China was illegal there, a business open to seizure. Sources describe the ventures, not how he weighed them. SELF-CALIBRATION (agent): lowered from 72 / 0.56 to 68 / 0.52."
+    },
+    "planning_orientation": {
+      "score": 64,
+      "confidence": 0.5,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_jejeebhoy_karaka, src_jejeebhoy_memorandum, src_jejeebhoy_nazir | 1838-1849 | community history, 1855 memorandum, 1866 biography] His endowments were built to last: for the Parsi poor he proposed placing Rs 300,000 in government securities under trustees, with the interest paying for relief and schooling (his 1842 reply, quoted by Karaka); the memorandum says the capital of his endowments was mostly entrusted to government; and the hospital offer tied his gift to public money. The accounts belong to one admiring tradition. SELF-CALIBRATION (agent): lowered from 68 / 0.56 to 64 / 0.50 for that concentration."
+    },
+    "persistence": {
+      "score": 64,
+      "confidence": 0.44,
+      "evidenceType": "inference",
+      "impact": "advantage",
+      "rationale": "[src_jejeebhoy_eb11, src_jejeebhoy_memorandum, src_jejeebhoy_karaka | 1805-1807 | encyclopedia entry, 1855 memorandum, community history] After he was captured on his fourth China voyage, lost his goods and reached Calcutta only after hardship, he made a fifth voyage, which succeeded. The versions descend from one family tradition and his own letter, so the pattern rests on essentially one episode. SELF-CALIBRATION (agent): lowered from 70 / 0.52 strong inference to 64 / 0.44 inference for that concentration."
+    },
+    "resourcefulness": {
+      "score": 62,
+      "confidence": 0.42,
+      "evidenceType": "inference",
+      "impact": "advantage",
+      "rationale": "[src_jejeebhoy_memorandum, src_jejeebhoy_karaka, src_jejeebhoy_nazir | 1799-1806 | 1855 memorandum, community history, 1866 biography] He began with 120 rupees and raised larger loans on trust to trade; stranded at the Cape after capture, he and others secured a passage to Calcutta by his drawing a bill of exchange on himself (his own letter, in Karaka). The material is largely family tradition and self-report. SELF-CALIBRATION (agent): lowered from 68 / 0.50 strong inference to 62 / 0.42 inference for that concentration."
+    },
+    "opportunity_sensing": {
+      "score": 64,
+      "confidence": 0.42,
+      "evidenceType": "inference",
+      "impact": "dual_edged",
+      "rationale": "[src_jejeebhoy_iranica, src_jejeebhoy_karaka, src_jejeebhoy_nazir, src_jejeebhoy_manuel | 1799-1830s | reference biography, community history, 1866 biography, newspaper feature] Karaka says that having seen the China market he set out to trade there on his own account; part of his early wealth came from cotton in the Napoleonic wars (Iranica; Nazir says he anticipated a price rise); and his partners brought connections useful to the opium supply (Manuel). The foresight is mostly narrated after the success. SELF-CALIBRATION (agent): lowered from 70 / 0.50 strong inference to 64 / 0.42 inference because of outcome bias."
+    },
+    "achievement_drive": {
+      "score": 62,
+      "confidence": 0.4,
+      "evidenceType": "inference",
+      "impact": "dual_edged",
+      "rationale": "[src_jejeebhoy_karaka, src_jejeebhoy_iranica, src_jejeebhoy_manuel | 1799-1857 | community history, reference biography, newspaper feature] As a young man he left a family employer to trade for himself, and late in life he gained a hereditary baronetcy after years of discreet effort. Iranica credits that effort to the family and Manuel to a publicity campaign, so the ambition is shared and indirect. SELF-CALIBRATION (agent): lowered from 66 / 0.44 to 62 / 0.40 for shared credit."
+    },
+    "persuasiveness": {
+      "score": 58,
+      "confidence": 0.36,
+      "evidenceType": "inference",
+      "impact": "advantage",
+      "rationale": "[src_jejeebhoy_nazir, src_jejeebhoy_memorandum, src_jejeebhoy_karaka | 1838-1855 | 1866 biography, 1855 memorandum, community history] Government accepted his matched-funding offer for the hospital, and both the memorandum and the 1842 community address reprinted by Karaka say people brought disputes to him to settle without litigation. The praise comes from admirers and officials had their own reasons to agree. SELF-CALIBRATION (agent): lowered from 62 / 0.44 to 58 / 0.36 as indirect inference from a single admiring tradition."
+    }
+  },
+  "localization": {
+    "displayNames": {
+      "ko-KR": "잠셋지 제지보이"
+    }
+  },
+  "portrait": {
+    "status": "found",
+    "url": "/portraits/jamsetjee-jejeebhoy-holl-1855.jpg",
+    "width": 798,
+    "height": 1000,
+    "source": "Engraved oval portrait lettered 'Francis Holl sculp.' with a painter's lettering for Smart, printed as the frontispiece, above a facsimile signature of the sitter, in 'Memorandum of the Life and Public Charities of Sir Jamsetjee Jejeebhoy' (London, printed for private circulation, 1855); Cornell University Library copy, scan at the Internet Archive (cu31924024058137). Page image 1453 x 2333 pixels, cropped to the oval and downscaled to 798 x 1000 with no upscaling.",
+    "license": "Public domain by age: printed in London in 1855; engraver Francis Holl died in 1884 and the painting it reproduces predates the 1855 book. Cornell University Library states there are no known copyright restrictions in the United States on the item and does not require permission to use public domain material it digitised.",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "attribution": "Engraving by Francis Holl after a painting by J. Smart; frontispiece of the 1855 Memorandum of the Life and Public Charities of Sir Jamsetjee Jejeebhoy; Cornell University Library, via Internet Archive (cropped and downscaled).",
+    "attributionUrl": "https://archive.org/details/cu31924024058137",
+    "creator": "Francis Holl (engraver), after a painting by J. Smart",
+    "date": "1855 (published during the sitter's lifetime)",
+    "kind": "historical_depiction",
+    "sourcePageUrl": "https://archive.org/details/cu31924024058137"
+  },
+  "provenance": {
+    "createdAt": "2026-11-30T00:00:00Z",
+    "updatedAt": "2026-12-01T00:00:00Z",
+    "processedBy": "agent",
+    "notes": "PORTRAIT: Stage B grade plausible; the initial lead did not survive (Ballou's 1857 wood engraving: source page bot-walled and no holder record; Chinnery .png: sitter rests on a modern book caption; Lane lithograph: British Museum NC conflict and Royal Asiatic Society permission rule; Pound steel engraving: plate never viewed and digitiser restricts downloads). REPLACEMENT shipped: Francis Holl engraving after J. Smart, frontispiece of the 1855 Memorandum (Cornell University Library scan, Internet Archive cu31924024058137), viewed at page resolution: facsimile signature of the sitter under the oval, engraver lettering 'Francis Holl sculp.', painter lettering read as 'Jno. Smart pinx.' (small and faint; the given name is not relied on), sitter wears a Queen's-portrait medal consistent with the 1843 medal. Royal Collection and Royal Asiatic Society catalogue the Lane lithograph as after J. Smart, painted at Bombay. Rights: London print of 1855 (private circulation), engraver died 1884; Cornell states no known US copyright restrictions and charges no permission for public domain material (policy page and 2009 notice read); Internet Archive terms snapshot read (research use and noninfringing use wording; rights rest on public domain status, not on a holder licence). Kind likeness (published in his lifetime after a painted portrait; lead may reclassify if after-another-image engravings must be historical_depiction). ATTRIBUTION: attributable. CANONICAL SIGNIFICANCE SOURCE: Palsetia, Encyclopaedia Iranica. CAVEATS: most nineteenth-century accounts (1855 memorandum, Nazir, Karaka, 1911 Britannica) are admiring and share material; the memorandum was part of the title campaign according to Manuel; Nazir's first three chapters rest on a poem; his 1806 letter is self-report. The Mahim causeway was paid for by his wife Avabai and is not credited to him. Birthplace conflicts (Bombay per Iranica and Wikidata; Navsari per Karaka) and baronetcy year (1857 per Iranica and Royal Collection; 1858 in the 1911 Britannica and Scroll). Hospital opening year conflicts and is not stated. The opium trade is a material historical complexity reported to the lead and not scored as a separate event. Not opened: Siddiqi 1982, Mody 1959, Palsetia 2015 book and journal articles (only abstracts seen), Oxford DNB. | lead 2026-12-01: portrait kind set to historical_depiction: an engraving after another artist's painting (repository precedent for engravings after an image)."
+  }
+}

@@ -19,15 +19,15 @@
  */
 export const CURRENT_ROSTER_MANIFEST = {
   /** Highest roster number registered in `SEED_PEOPLE` (the `rosterN` label in the lineage registry). */
-  latestRoster: 70,
+  latestRoster: 71,
   /** `SEED_PEOPLE.length` and `PEOPLE_INDEX.length`. */
-  production: 897,
+  production: 925,
   /** People with `isDirectoryVisible` (the Directory's default "N people" count). */
-  directoryVisible: 896,
+  directoryVisible: 924,
   /** People with `isMatchEligible`. */
   matchEligible: 114,
   /** `data-pipeline/candidates/*.json` files (shipped, held and backlog candidates). */
-  candidateJson: 1087,
+  candidateJson: 1117,
 } as const;
 
 export type CurrentRosterManifest = typeof CURRENT_ROSTER_MANIFEST;

@@ -818,7 +818,11 @@ test("people directory ko-KR: cross-facet personality AND gives the same result 
   // other 23 shipped Roster64 people do not. Verified on the rendered Directory result list.
   // The "out of N" total is the Directory-visible count, so the history above that
   // speaks of the production total no longer moves this assertion.
-  expect(bodyText).toMatch(new RegExp(`전체\\s*${CURRENT_ROSTER_MANIFEST.directoryVisible}명\\s*중\\s*17명`));
+  // Roster71 (2026-12-01, docs/checkpoints/roster71.md): 17->18 because Prafulla Chandra Ray (curiosity 72 at
+  // 0.54, collaboration 74 at 0.60) crosses BOTH thresholds; no other shipped Roster71 person does. Verified on the
+  // rendered Directory result list.
+  expect(bodyText).toMatch(new RegExp(`전체\\s*${CURRENT_ROSTER_MANIFEST.directoryVisible}명\\s*중\\s*18명`));
+  expect(bodyText).toContain("프라풀라 찬드라 레이");
   expect(bodyText).toContain("드니 디드로");
   expect(bodyText).toContain("제니퍼 다우드나");
   expect(bodyText).toContain("리타 레비몬탈치니");

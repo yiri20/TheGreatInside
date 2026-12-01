@@ -1,0 +1,196 @@
+{
+  "schemaVersion": "candidate_v1",
+  "processingVersion": "scoring_rubric_v1",
+  "slug": "mirza-fatali-akhundov",
+  "status": "evidence_approved",
+  "identity": {
+    "canonicalName": "Mirza Fatali Akhundov",
+    "aliases": [
+      "Mirza Fatali Akhundzade",
+      "Mirza Fath-Ali Akhundzadeh",
+      "Mirzə Fətəli Axundov"
+    ],
+    "wikidataId": "Q315158",
+    "birthYear": 1812,
+    "deathYear": 1878,
+    "isLiving": false,
+    "era": "19th_century",
+    "nationalityCodes": [
+      "AZ"
+    ],
+    "regionCode": "west_asia"
+  },
+  "classification": {
+    "occupationIds": [
+      "writer",
+      "philosopher"
+    ],
+    "fieldIds": [
+      "literature",
+      "philosophy",
+      "linguistics"
+    ],
+    "impactDomains": [
+      "literary",
+      "cultural",
+      "educational",
+      "historical"
+    ],
+    "tagIds": [
+      "innovator",
+      "nonconformist",
+      "cross_disciplinary",
+      "advocate"
+    ],
+    "archetypeIds": [
+      "creative_creator",
+      "social_influencer"
+    ],
+    "newTagProposals": []
+  },
+  "sources": [
+    {
+      "id": "src_akhundov_wikidata",
+      "kind": "wikidata",
+      "title": "Mirza Fatali Akhundov (Q315158), checked live through the Wikidata API (2026-11-30): English label 'Mirza Fatali Akhundov', description 'Iranian Azerbaijani playwright and literary critic', a human, born 12 July 1812, died 10 March 1878; Korean label 미르자 파탈리 아훈도프. Orientation and identity only; not used as support for any row.",
+      "url": "https://www.wikidata.org/wiki/Q315158"
+    },
+    {
+      "id": "src_akhundov_iranica",
+      "kind": "biography",
+      "title": "Hamid Algar, 'Āḵūndzāda', Encyclopaedia Iranica, vol. I (published 1984; article read in full). CANONICAL SIGNIFICANCE SOURCE: Azerbaijani playwright and propagator of alphabet reform, one of the earliest outspoken atheists in the Islamic world; author of six satirical comedies (1850-1855) in plain Azeri Turkish that influenced Azerbaijani theatre and the first original Persian plays. Documents his loyalty to the Russian state and his hostility to Islam and to Arabs. The tone toward his religious criticism is openly unsympathetic.",
+      "url": "https://www.iranicaonline.org/articles/akundzada-playwright"
+    },
+    {
+      "id": "src_akhundov_erh",
+      "kind": "biography",
+      "title": "Gregory Twyman, 'Akhundov, Mirza Fath Ali', Encyclopedia of Russian History (Gale, reproduced on Encyclopedia.com; read in full): celebrated Azerbaijani author, playwright and philosopher, called the founder of modern literary criticism; comedies satirising ignorance and superstition, the 1859 prose work The Deceived Stars, and a later turn to sharp secular social criticism. Short admiring reference entry.",
+      "url": "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/akhundov-mirza-fath-ali"
+    },
+    {
+      "id": "src_akhundov_javadi",
+      "kind": "institution",
+      "title": "Hasan Javadi, 'Bākikhānov and Akhundzādeh and the Literary Milieu of Tiflis', Literary Text Research (2025; English article, passages on both writers read). Comparative study: says Akhundzadeh brought drama to Middle Eastern readers as a means of reform through ridicule, wrote the first modern short novel in Azerbaijani, pushed for fast secular modernisation on a Russian model, was more loyal to the Russian state than his older colleague, and did not succeed in his aims in his lifetime.",
+      "url": "https://ltr.atu.ac.ir/article_18774.html?lang=en"
+    },
+    {
+      "id": "src_akhundov_rustemli",
+      "kind": "institution",
+      "title": "Naile Rüstemli, 'M. F. Ahundzade'nin Arap alfabesinin ıslahıyla ilgili yeni alfabe lâyihası', Dinbilimleri Akademik Araştırma Dergisi 16/3 (2016), pp. 161-187 (Turkish study; passages on the project, the petitions to Iran and the Ottoman state, the changes of design and the conclusion read). Traces, largely from his collected letters, his appeals from 1857 onward, the 1863 visit to Istanbul and the later revisions of his alphabet plans.",
+      "url": "https://openaccess.marmara.edu.tr/bitstreams/e0f7ad88-85eb-4f0a-b152-4d6e38dc32e7/download"
+    },
+    {
+      "id": "src_akhundov_vahabova",
+      "kind": "institution",
+      "title": "Seadet Vahabova, 'M. F. Ahundzade'nin alfabe reformu: Türk dünyasında dil ve kültür birliği', Journal of Turkish Language and Literature (TÜRKDED) 6/1 (2025), pp. 20-36 (abstracts and conclusion read). A scholar of the Azerbaijan National Academy of Sciences presents his alphabet work as both linguistic theory and persistent political campaigning, including approaches to Ottoman, Iranian and European circles.",
+      "url": "https://dergipark.org.tr/tr/download/article-file/4603077"
+    },
+    {
+      "id": "src_akhundov_abdulmajid",
+      "kind": "institution",
+      "title": "Mohammad Abdulmajid, 'Akhundzadeh: the pioneer of the new Shuubism (anti-Arabism)', Doğu Araştırmaları 20 (2019/2) (article in Arabic; English abstract read). Critical study: argues that he came to blame Islam and the Arabs for Iran's decline, attacked them in insulting terms, idealised pre-Islamic Iran, and shaped an Aryan-centred Iranian nationalism taken up by later writers.",
+      "url": "https://dergipark.org.tr/tr/download/article-file/905143"
+    }
+  ],
+  "rows": {
+    "persistence": {
+      "score": 80,
+      "confidence": 0.68,
+      "evidenceType": "documented",
+      "impact": "advantage",
+      "rationale": "[src_akhundov_rustemli, src_akhundov_iranica, src_akhundov_vahabova | 1857-1878 | alphabet study, reference biography, scholarly article] He pursued alphabet reform for about two decades: appeals directed to Iran and to the Ottoman government from 1857, a journey to Istanbul in 1863 where the plan was not adopted, renewed submissions and letters afterwards, and continued revision of the design. There were pauses, and he later said he had given up hope of the Ottoman authorities. The record rests largely on his own letters as read by historians."
+    },
+    "creative_originality": {
+      "score": 76,
+      "confidence": 0.64,
+      "evidenceType": "documented",
+      "impact": "advantage",
+      "rationale": "[src_akhundov_iranica, src_akhundov_javadi, src_akhundov_erh | 1850-1859 | reference biography, comparative study, reference entry] He wrote six comedies in everyday Azeri Turkish, introducing stage drama to a literary culture where it was new, and followed with a prose narrative described as the first modern short novel in Azerbaijani; the first original Persian plays were written in imitation of his. The dramatic technique came from European and Russian models, which he applied to local characters."
+    },
+    "proactive_agency": {
+      "score": 76,
+      "confidence": 0.62,
+      "evidenceType": "documented",
+      "impact": "advantage",
+      "rationale": "[src_akhundov_iranica, src_akhundov_rustemli, src_akhundov_vahabova | 1857-1876 | reference biography, alphabet study, scholarly article] Without any official request that the sources report, apart from an invitation connected with the Istanbul visit, he drafted a new alphabet and sent it to governments, asked for permission to travel and present it, sought out a Persian translator for his plays through a correspondent, and planned publication abroad for his philosophical letters."
+    },
+    "impact_motivation": {
+      "score": 76,
+      "confidence": 0.6,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_akhundov_iranica, src_akhundov_javadi, src_akhundov_rustemli | 1850-1876 | reference biography, comparative study, alphabet study] His comedies had a stated teaching purpose, and his script proposals were argued as a route to literacy; the studies agree that he wanted to change how Caucasian and Iranian societies thought. The purpose is known partly from his own statements, and one biographer holds that weakening religious identity was a larger motive for the alphabet than the public arguments."
+    },
+    "cross_domain_range": {
+      "score": 74,
+      "confidence": 0.64,
+      "evidenceType": "documented",
+      "impact": "advantage",
+      "rationale": "[src_akhundov_iranica, src_akhundov_erh, src_akhundov_javadi | 1837-1878 | reference biography, reference entry, comparative study] He worked in verse, comedy, prose fiction, literary and historical criticism, philosophical polemic, script design and translation, alongside a long career as a government translator."
+    },
+    "independent_thinking": {
+      "score": 72,
+      "confidence": 0.58,
+      "evidenceType": "strong_inference",
+      "impact": "dual_edged",
+      "rationale": "[src_akhundov_iranica, src_akhundov_javadi, src_akhundov_erh | 1865-1878 | reference biography, comparative study, reference entry] He set out a materialist view and an open attack on religious authority that put him far from most of his Muslim contemporaries, and he disputed with allies who wanted to reconcile reform with religious law. Much of the outlook followed European and Russian currents, and his loyalty to the Russian imperial state was strong, so the independence was selective."
+    },
+    "conflict_tolerance": {
+      "score": 72,
+      "confidence": 0.58,
+      "evidenceType": "documented",
+      "impact": "dual_edged",
+      "rationale": "[src_akhundov_iranica, src_akhundov_javadi, src_akhundov_rustemli | 1862-1875 | reference biography, comparative study, alphabet study] He sent a newspaper a critique challenging a prominent Persian historian to reply, sent a follower a blunt critique that advised burning one play, attacked a friend's legal treatise vehemently and criticised a rival view on script reform. Several exchanges were private letters, and he protected himself over his religious critique by posing as its translator."
+    },
+    "curiosity": {
+      "score": 66,
+      "confidence": 0.48,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_akhundov_iranica, src_akhundov_erh | 1830s-1876 | reference biography, reference entry] He left a clerical course of study for modern learning, studied Russian until he could serve as a translator, took literature lessons from an exiled Russian writer in exchange for language teaching, read European drama in Russian and put questions on Zoroastrian teaching to a correspondent."
+    },
+    "resourcefulness": {
+      "score": 64,
+      "confidence": 0.46,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_akhundov_iranica, src_akhundov_rustemli | 1857-1876 | reference biography, alphabet study] Facing hostility and no willing publisher, he presented his religious critique as someone else's correspondence that he had merely translated, circulated handwritten copies, and used relatives and correspondents to carry his alphabet and plays to readers in Iran. Several of these efforts reached few people."
+    },
+    "analytical_rigor": {
+      "score": 60,
+      "confidence": 0.45,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_akhundov_iranica, src_akhundov_javadi | 1862-1863 | reference biography, comparative study] His 1863 treatise listed specific defects of the script, such as unwritten vowels and ambiguous letters, with proposed remedies, and his criticism of a contemporary history objected to its rhymed prose and weak method. His religious polemics are described in much less measured terms."
+    },
+    "belief_updating": {
+      "score": 60,
+      "confidence": 0.44,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_akhundov_rustemli, src_akhundov_iranica | 1863-1875 | alphabet study, reference biography] His script design moved from changes within Arabic letters toward a left-to-right alphabet based on European letters; in 1872 he wrote that he was glad the first version had not been accepted. The sources show revision of method on this one question, not of his wider convictions."
+    },
+    "collaboration": {
+      "score": 56,
+      "confidence": 0.44,
+      "evidenceType": "strong_inference",
+      "impact": "neutral",
+      "rationale": "[src_akhundov_iranica, src_akhundov_javadi | 1851-1875 | reference biography, comparative study] He worked with a reviser on a Russian version of a play, a translator for the Persian editions, a friend on the Persian text of his letters and a newspaper editor who staged a comedy, and belonged to a Tiflis literary circle; he also differed sharply with some partners on tactics and ideas."
+    }
+  },
+  "localization": {
+    "displayNames": {
+      "ko-KR": "미르자 파탈리 아훈도프"
+    }
+  },
+  "provenance": {
+    "createdAt": "2026-11-30T00:00:00Z",
+    "updatedAt": "2026-12-01T00:00:00Z",
+    "processedBy": "agent",
+    "notes": "portrait_preflight: PLAUSIBLE (lead) / lead SURVIVED, now verified on the original page: Molla Nasreddin no. 42 cover dated 27 November 1911 (issue number and artist signature, unconfirmed at preflight, are printed on the page), caption in Azeri naming Mirza Fatali Akhundov on the centenary of his birth and Russian caption naming 'Mirza Fatali, famous playwright'. HOLDER TERMS (flag for lead): the National Library of Azerbaijan journal page offers the issue in an on-page viewer with its download option switched off and a site-wide 'all rights reserved' footer; its rules forbid readers to photograph or scan documents without permission and let the library set terms for its resources; no statement addresses reuse of its digital copies and no item-level rights statement was found. Judged a reading-room rule plus generic footer that do not restrict an age-expired 1911 print (precedent: Jamsetji Tata, Niijima Jo records). The file was taken from the public Internet Archive copy (third-party upload dated 2026-11-28, whose public-domain mark is the uploader's statement and was not relied on), not from the library viewer. Alternative lifetime image at the Institute of Manuscripts not used (no creator, publication history or holder terms). IDENTITY: Q315158 verified live 2026-11-30 (human, born 1812-07-12, died 1878-03-10; other documents give 1811 or 1814 per Iranica). Region west_asia, era 19th_century, nationality AZ. Korean name is the Wikidata label. KEY CAVEATS: behavioural evidence rests largely on his own correspondence as read by historians; the two Turkish and Azerbaijani alphabet studies and Algar share that corpus; Algar is unsympathetic toward the religious criticism. Documented hostility toward Arabs and Islam is reported to the lead as a complexity note and is not scored. | lead 2026-12-01: portrait held: the holder of the only scan restricts download and copying. Research, rows and editorial draft kept."
+  },
+  "portrait": {
+    "status": "held",
+    "reason": "HOLD (portrait, holder restriction; lead review 2026-12-01). Located and prepared: the Molla Nasreddin cover drawing of 27 November 1911 signed Rotter (out of copyright by age), cropped to 868 x 1000 from the Internet Archive copy of the National Library of Azerbaijan scan. The library's own viewer has download switched off, its site says all rights reserved and its reading rules restrict copying; nothing read permits reuse of its scans, and no scan from another holder was found. Next route: written confirmation from the National Library of Azerbaijan, or the same issue scanned by a holder with open terms."
+  }
+}

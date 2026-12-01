@@ -1,0 +1,232 @@
+{
+  "schemaVersion": "candidate_v1",
+  "processingVersion": "scoring_rubric_v1",
+  "slug": "alikhan-bukeikhanov",
+  "status": "evidence_approved",
+  "identity": {
+    "canonicalName": "Alikhan Bukeikhanov",
+    "aliases": [
+      "Alikhan Bokeikhanov",
+      "Alikhan Bokeikhan",
+      "Alikhan Nurmukhamedovich Bukeikhanov",
+      "Alihan Bokeihan",
+      "Әлихан Бөкейхан",
+      "Алихан Букейханов"
+    ],
+    "wikidataId": "Q1045777",
+    "birthYear": 1866,
+    "deathYear": 1937,
+    "isLiving": false,
+    "era": "20th_century",
+    "nationalityCodes": [
+      "KZ"
+    ],
+    "regionCode": "central_asia"
+  },
+  "classification": {
+    "occupationIds": [
+      "political_leader",
+      "scholar",
+      "writer"
+    ],
+    "fieldIds": [
+      "politics",
+      "journalism",
+      "economics",
+      "anthropology"
+    ],
+    "impactDomains": [
+      "historical",
+      "cultural",
+      "scientific",
+      "social"
+    ],
+    "tagIds": [
+      "founder",
+      "leader",
+      "cross_disciplinary",
+      "endured_imprisonment",
+      "organizer"
+    ],
+    "archetypeIds": [
+      "organizational_leader",
+      "cross_disciplinary_generalist"
+    ],
+    "newTagProposals": []
+  },
+  "sources": [
+    {
+      "id": "src_bukei_wikidata",
+      "kind": "wikidata",
+      "title": "Alikhan Bukeikhanov (Q1045777), checked live through the Wikidata API (2026-11-30): human; English label 'Alihan Bokeihan' (transliterated), English description of a Kazakh statesman, politician, publicist, teacher, writer and environmental scientist who founded and led the Alash party (1866-1937); preferred dates 5 March 1866 and 27 September 1937; Korean label 알리한 부케이하노프. Orientation only; not used as support for any row.",
+      "url": "https://www.wikidata.org/wiki/Q1045777"
+    },
+    {
+      "id": "src_bukei_saktaganova",
+      "kind": "institution",
+      "title": "Elmira Saktaganova and co-authors, 'Political and Social Transformation of Kazakhstan During the Years of Revolutions', review article, Nationalities Papers (Cambridge University Press, 2025; relevant passages read). CANONICAL SIGNIFICANCE SOURCE: places Bukeikhanov at the centre of the Alash movement and as chairman of the Alash Orda government, whose eastern branch he headed; records the March 1918 talks with Stalin, his arrest in 1922, translation work in Moscow at the Central Publishing House of the Peoples of the USSR, his execution on 27 September 1937 and later rehabilitation. Admiring toward the movement.",
+      "url": "https://openaccess.ahievran.edu.tr/bitstreams/6aabcb37-7091-4c6c-8c72-2c3ca270e125/download"
+    },
+    {
+      "id": "src_bukei_uyama",
+      "kind": "institution",
+      "title": "Tomohiko Uyama, 'The Geography of Civilizations: A Spatial Analysis of the Kazakh Intelligentsia's Activities, from the Mid-Nineteenth to the Early Twentieth Century' (chapter, Slavic Research Center, Hokkaido University; relevant passages and the biographical appendix read). Independent Japanese scholarship: the 1905 Kazakh branch of the Constitutional Democrats set up on the initiative of Bukeikhanov and two others, his exile to Samara, the 1914 quarrel over Islamic law with writers of the Ai-qap magazine, his 1917 rejection of union with Turkestan and the split at the December 1917 congress over when to declare autonomy.",
+      "url": "https://src-h.slav.hokudai.ac.jp/sympo/98summer/pdf/uyama.pdf"
+    },
+    {
+      "id": "src_bukei_tustikbay",
+      "kind": "institution",
+      "title": "Nurzhan Tustikbay, 'Kazakh Intelligentsia and the Quest for Egalitarianism, 1917-1927' (master's thesis, Bilkent University, 2021; chapters on the pre-1920 period read, drawing on published documents). Independent academic reading: support for the 1916 conscription decree and Bukeikhanov's lobbying in Petrograd, proposals to soften the draft, the plan to postpone autonomy, his reasons for leaving the Constitutional Democrats, his November 1917 speech against joining Turkestan and the 1914 accusation of Russianization.",
+      "url": "https://repository.bilkent.edu.tr/server/api/core/bitstreams/e29b7a59-d2b0-41fd-9c80-11650e27ea96/content"
+    },
+    {
+      "id": "src_bukei_sarmanova",
+      "kind": "institution",
+      "title": "Sulushash Sarmanova, Mahabbat Kozybayeva and Khalil Maslov, 'Activities of the national intelligentsia to organize assistance to the Kazakhs mobilized for rear work during the First World War', Bulletin of the L.N. Gumilyov Eurasian National University, historical sciences series, 2023 (article read in the relevant parts). Archive and newspaper based account of the 1916 delegation, the appeal to obey the decree, the front-line aid department in Minsk and later inquiries about missing workers. Strongly admiring of Bukeikhanov.",
+      "url": "https://bulhistphaa.enu.kz/index.php/main/article/download/491/265/1108"
+    },
+    {
+      "id": "src_bukei_tarpanova",
+      "kind": "institution",
+      "title": "Guldana Tarpanova, 'The October Revolution and Bolshevik principles for solving the problem of National Autonomy', Axis (2025; doctoral student's article, read in the relevant parts). Summarizes Kazakh scholarship on 1917: Bukeikhanov as Provisional Government commissioner for the Turgai region, the arrest of a Bolshevik agitator on his side, and the disagreement over declaring autonomy.",
+      "url": "https://real.mtak.hu/225685/1/AXIS20251IMPRIM-35-48.pdf"
+    },
+    {
+      "id": "src_bukei_akkuly",
+      "kind": "press",
+      "title": "Sultan-Khan Akkuly, series article on the Alash autonomy and its territory (Prague, December 2012; published on the Kazakh government-backed history portal e-history.kz; relevant sections read). Journalist and devoted biographer: settler-colonization articles written from exile, the cavalry-service proposals, the break with the Constitutional Democrats, and civil-war negotiations, including a March 1918 proposal known from his brother's testimony. Partisan.",
+      "url": "https://e-history.kz/storage/upload/library_en_files/iblock/c5f/c5f7126812b848255ebcb64989d8535c.pdf"
+    },
+    {
+      "id": "src_bukei_prison",
+      "kind": "press",
+      "title": "Sultan-Khan Akkuly (research team lead), 'Alikhan Bukeikhan: prison epopee', e-history.kz, 21 October 2014 (read). The 1906 arrest and gendarme correspondence about him, quotations from his own newspaper articles, the Vyborg Appeal sentence and his prison stay. Same author as the territory article; admiring.",
+      "url": "https://e-history.kz/en/news/show/8019"
+    },
+    {
+      "id": "src_bukei_shvetsov",
+      "kind": "press",
+      "title": "Arman Suleimenov, 'Shevtsov: the scope and depth of the researcher affects', e-history.kz, 22 October 2016 (read). Quotes a 1928 note by the statistician Sergei Shvetsov, who had directed work in which Bukeikhanov took part, on the quality of his expedition research and his study of steppe sheep husbandry.",
+      "url": "https://e-history.kz/en/news/show/28682"
+    }
+  ],
+  "rows": {
+    "leadership_drive": {
+      "score": 76,
+      "confidence": 0.66,
+      "evidenceType": "documented",
+      "impact": "advantage",
+      "rationale": "[src_bukei_uyama, src_bukei_tustikbay, src_bukei_saktaganova, src_bukei_sarmanova | 1905-1920 | scholarly chapter, master's thesis, review article, journal article] Uyama records that a Kazakh branch of the Constitutional Democrats was set up in 1905 on the initiative of Bukeikhanov and two others; Sarmanova and co-authors show him heading a Kazakh delegation in Petrograd in 1916 and the front-line aid department in Minsk; the review article and the thesis place him at the head of the Alash movement and of the Alash Orda government from December 1917. Repeated, documented leading roles across four sources. SELF-CALIBRATION (agent): lowered from 78 / 0.68 to 76 / 0.66. Holding office is partly an outcome; the initiatives behind it were shared with colleagues."
+    },
+    "proactive_agency": {
+      "score": 74,
+      "confidence": 0.62,
+      "evidenceType": "documented",
+      "impact": "advantage",
+      "rationale": "[src_bukei_sarmanova, src_bukei_uyama, src_bukei_akkuly | 1905-1917 | journal article, scholarly chapter, journalist-biographer article] The aid article says the front-line department in Minsk arose on his initiative and direct participation, after he met the first trains of conscripted workers in 1916 and held repeated talks with the head of the zemstvo union; Uyama credits the 1905 party branch to his initiative with two others; Akkuly says he set about forming the Alash party after leaving the Constitutional Democrats in 1917. The initiatives were shared with colleagues, and two of the three accounts are admiring. SELF-CALIBRATION (agent): lowered from 74 / 0.64 to 74 / 0.62. Initiatives were shared and two of the three accounts are admiring."
+    },
+    "persistence": {
+      "score": 74,
+      "confidence": 0.6,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_bukei_akkuly, src_bukei_uyama, src_bukei_prison, src_bukei_sarmanova | 1906-1920 | journalist-biographer article, scholarly chapter, journalist-biographer article, journal article] After arrest in 1906, a prison sentence for the Vyborg Appeal and exclusion from the steppe provinces, he went on publishing against settler colonization from Samara between 1908 and 1914 and wrote for the Qazaq newspaper (Akkuly, Uyama); the cavalry-service question was raised again from 1913 to 1916 (Akkuly, the aid article) and Kazakh territorial claims were put to successive governments in 1918-1920 (Akkuly). The long span is consistent across sources. CONCENTRATION CHECK (agent): lowered from 76 / 0.64 to 74 / 0.60. The record of continued publishing from exile rests mainly on one journalist-biographer; independent confirmation is brief."
+    },
+    "independent_thinking": {
+      "score": 70,
+      "confidence": 0.58,
+      "evidenceType": "strong_inference",
+      "impact": "dual_edged",
+      "rationale": "[src_bukei_uyama, src_bukei_tustikbay, src_bukei_akkuly | 1914-1917 | scholarly chapter, master's thesis, journalist-biographer article] He argued that introducing Islamic law would harm the Kazakhs and held to this when other Kazakh intellectuals attacked him in 1914 (Uyama, thesis); in 1917 he left the Constitutional Democrats over private land ownership, autonomy and state salaries for clergy (thesis, Akkuly) and rejected union with the Turkestan autonomy (Uyama, thesis). The positions set him apart from some peers and drew charges of Russianization."
+    },
+    "conflict_tolerance": {
+      "score": 68,
+      "confidence": 0.56,
+      "evidenceType": "documented",
+      "impact": "dual_edged",
+      "rationale": "[src_bukei_prison, src_bukei_uyama, src_bukei_tustikbay | 1906-1917 | journalist-biographer article, scholarly chapter, master's thesis] The prison article quotes his newspaper pieces of 1905-06 warning colonial officials that they would be exposed before the new parliament, and an article from Pavlodar prison calling his arrest the personal revenge of the governor-general; Uyama and the thesis record an open quarrel with the Ai-qap circle in 1913-14 and a blunt public rejection of union with Turkestan in 1917. The early quotations are his own words as selected by an admiring author. CONCENTRATION CHECK (agent): lowered from 70 / 0.60 to 68 / 0.56. The sharpest early evidence is his own newspaper writing as selected by one admiring author."
+    },
+    "persuasiveness": {
+      "score": 64,
+      "confidence": 0.46,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_bukei_prison, src_bukei_uyama, src_bukei_akkuly | 1906-1918 | journalist-biographer article, scholarly chapter, journalist-biographer article] A gendarme letter quoted in the prison article calls him a dangerous but intelligent and skilled propagandist, and the article reports his lopsided election to the First Duma; Uyama shows Qazaq, one of whose leading writers he was, gaining ground over its rival, and a majority at the December 1917 congress voting the cautious way he favoured. Akkuly also reports that his March 1918 proposal to accept Soviet rule was voted down. CONCENTRATION CHECK (agent): lowered from 68 / 0.52 to 64 / 0.46. Direct evidence (gendarme letter, election result, rejected 1918 proposal) comes from one admiring author; the independent chapter supports it only indirectly."
+    },
+    "adaptability": {
+      "score": 62,
+      "confidence": 0.48,
+      "evidenceType": "strong_inference",
+      "impact": "dual_edged",
+      "rationale": "[src_bukei_uyama, src_bukei_akkuly, src_bukei_saktaganova | 1908-1927 | scholarly chapter, journalist-biographer article, review article] Banished from the steppe, he extended his influence westward from Samara (Uyama); in 1918-1920 he negotiated both with anti-Bolshevik authorities and with Soviet leaders (Akkuly, review article); after political work closed to him he turned to translation at a Moscow publishing house (review article). Several of these shifts were forced on him, so the behaviour is read with caution. SELF-CALIBRATION (agent): lowered from 66 / 0.52 to 62 / 0.48. Several shifts were forced by exile, war and Soviet power, so outcome bias is likely."
+    },
+    "collaboration": {
+      "score": 66,
+      "confidence": 0.54,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_bukei_uyama, src_bukei_sarmanova, src_bukei_tustikbay | 1904-1917 | scholarly chapter, journal article, master's thesis] From 1904 Baitursynov and Dulatov became close allies (Uyama); the three signed the 1916 appeal to the Kazakhs and he worked at the front with a team of younger colleagues (aid article); the draft-softening proposals and the 1917 autonomy plan were worked out with fellow intellectuals (thesis). Documented joint work, with little on how tasks or credit were shared."
+    },
+    "analytical_rigor": {
+      "score": 66,
+      "confidence": 0.5,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_bukei_shvetsov, src_bukei_akkuly | 1896-1914 | history-portal article quoting a 1928 note, journalist-biographer article] The 1928 note by the statistician Sergei Shvetsov praises the knowledge, objectivity and critical judgement shown in his steppe expedition research, and the same article describes his monograph on steppe sheep husbandry; Akkuly describes articles that tracked land taken for settlers district by district. Both reach us through one history portal and Shvetsov was a former work superior. CONCENTRATION CHECK (agent): lowered from 70 / 0.56 to 66 / 0.50. Both the 1928 appraisal and the description of the land articles come through one Kazakh government-backed history portal, and the appraiser had been his work superior."
+    },
+    "cross_domain_range": {
+      "score": 72,
+      "confidence": 0.6,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_bukei_shvetsov, src_bukei_uyama, src_bukei_saktaganova | 1896-1927 | history-portal article, scholarly chapter, review article] Documented work spans forestry-economics training, expedition statistics and livestock study (Shvetsov note), journalism in many newspapers (Uyama), party and government leadership, and literary translation in the 1920s (review article). The breadth is consistent across three independent accounts."
+    },
+    "impact_motivation": {
+      "score": 72,
+      "confidence": 0.54,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_bukei_sarmanova, src_bukei_akkuly, src_bukei_tustikbay | 1908-1917 | journal article, journalist-biographer article, master's thesis] He organized food, letters and care for conscripted Kazakh workers and after the Bolshevik seizure of power was still asking hospitals about missing men (aid article); he wrote against the loss of Kazakh land to settlement (Akkuly) and backed the 1916 draft as a route to equal rights while asking for it to be softened (thesis). The motive is read from conduct and stated reasons. CONCENTRATION CHECK (agent): lowered from 74 / 0.58 to 72 / 0.54. The aid account is admiring and draws on the same research circle as the journalist-biographer; motive is inferred from conduct."
+    },
+    "planning_orientation": {
+      "score": 62,
+      "confidence": 0.5,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_bukei_tustikbay, src_bukei_uyama, src_bukei_akkuly | 1913-1917 | master's thesis, scholarly chapter, journalist-biographer article] He worked out in print a Cossack-style cavalry service for Kazakhs (Akkuly); in 1917 he argued for delaying autonomy because trained personnel were lacking (thesis) and, at the December congress, for first learning the views of non-Kazakh residents (Uyama). The cavalry plan was not adopted: the draft that came in 1916 was for labour."
+    },
+    "risk_tolerance": {
+      "score": 58,
+      "confidence": 0.42,
+      "evidenceType": "strong_inference",
+      "impact": "dual_edged",
+      "rationale": "[src_bukei_prison, src_bukei_uyama | 1906-1908 | journalist-biographer article, scholarly chapter] He signed the Vyborg Appeal against the dissolution of the First Duma, a step taken together with other deputies, was sentenced to three months in prison for it, and in the same period was barred from the steppe provinces (prison article, Uyama); the prison article also quotes openly hostile writing about officials. The sources do not show how he weighed these costs. SELF-CALIBRATION (agent): lowered from 62 / 0.46 to 58 / 0.42. The Vyborg signature was a collective act of deputies and the sources do not describe how he weighed risk."
+    }
+  },
+  "localization": {
+    "displayNames": {
+      "ko-KR": "알리한 부케이하노프"
+    }
+  },
+  "portrait": {
+    "status": "found",
+    "url": "/portraits/alikhan-bukeikhanov-unknown-1908.jpg",
+    "width": 767,
+    "height": 1000,
+    "source": "Oval half-tone portrait photograph of Alikhan Bukeikhanov (photographer not named), printed with his name in the caption in 'Vyborgsky protsess' (The Vyborg Trial), illustrated edition, St. Petersburg, Obshchestvennaya Polza press, 1908, p. 186. The shipped file is the Wikimedia Commons scan of that portrait (923 x 1204 pixels), downscaled to 767 x 1000 with no cropping and no upscaling. The printed page was checked against the digitised book in the Tauride Electronic Library (Simferopol).",
+    "license": "Public domain by age: portrait with no photographer named, printed in St. Petersburg in 1908; published before 1917 (Russia) and before 1931 (United States)",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "attribution": "Photographer unknown; portrait printed in 'Vyborgsky protsess' (St. Petersburg, 1908), p. 186; scan via Wikimedia Commons (downscaled).",
+    "attributionUrl": "https://commons.wikimedia.org/wiki/File:Bukeykhanov.jpg",
+    "creator": "Unknown photographer",
+    "date": "Printed 1908, during the sitter's lifetime (date of the sitting not recorded)",
+    "kind": "likeness",
+    "sourcePageUrl": "https://commons.wikimedia.org/wiki/File:Bukeykhanov.jpg"
+  },
+  "provenance": {
+    "createdAt": "2026-11-30T00:00:00Z",
+    "updatedAt": "2026-11-30T00:00:00Z",
+    "processedBy": "agent",
+    "notes": "portrait_preflight: plausible (Stage B) / lead SURVIVED: the 1908 oval portrait cited to 'Vyborgsky protsess'. PUBLICATION SEEN on a bounded retry: 'Vyborgsky protsess', illustrated edition (St. Petersburg, Obshchestvennaya Polza, 1908; preface dated 25 January 1908), p. 186, viewed in the Tauride Electronic Library scan: the same photograph, over the printed caption naming Bukeikhanov, Alikhan Nurmagometovich, Constitutional Democrat, Semipalatinsk oblast. The book's p. 178 says most portraits came from printing blocks of the 1906 book 'Nashi deputaty' (I. D. Sytin) and some were replaced with new ones; it does not say which applies to this one, and the 1906 book was not seen. Photographer not named. Identity checked by eye against the State Historical Museum print on Commons that carries the handwritten signature 'A. Bukeikhanov' (that museum image was not used: its catalogue record and terms could not be opened). ATTRIBUTION attributable. QID Q1045777 verified live 2026-11-30 (preferred dates 5 March 1866, 27 September 1937; other statements give 1869/1870). REGION central_asia, nationality KZ, era 20th_century. KOREAN NAME from the Wikidata ko label (Korean Wikipedia title differs). Source limits: Akkuly is a partisan biographer (two items, one family); the 2023 aid article is admiring and draws on the same research circle; Bukeikhanov's own writings reach this profile only as quoted by others. CONCENTRATION CHECK lowered 5 rows; SELF-CALIBRATION lowered 4 further rows; nothing raised. | lead 2026-12-01: impact domain 'political' does not exist in the taxonomy; replaced by 'social' (repository precedent for political leaders)."
+  }
+}

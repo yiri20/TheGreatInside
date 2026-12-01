@@ -1,0 +1,212 @@
+{
+  "schemaVersion": "candidate_v1",
+  "processingVersion": "scoring_rubric_v1",
+  "slug": "matsuura-takeshiro",
+  "status": "evidence_approved",
+  "identity": {
+    "canonicalName": "Matsuura Takeshirō",
+    "aliases": [
+      "Matsuura Takeshiro",
+      "Takeshiro Matsuura",
+      "松浦武四郎"
+    ],
+    "wikidataId": "Q11531839",
+    "birthYear": 1818,
+    "deathYear": 1888,
+    "isLiving": false,
+    "era": "19th_century",
+    "nationalityCodes": [
+      "JP"
+    ],
+    "regionCode": "east_asia"
+  },
+  "classification": {
+    "occupationIds": [
+      "explorer",
+      "writer",
+      "scholar"
+    ],
+    "fieldIds": [
+      "exploration",
+      "anthropology",
+      "literature"
+    ],
+    "impactDomains": [
+      "historical",
+      "cultural",
+      "scientific"
+    ],
+    "tagIds": [
+      "explorer",
+      "field_researcher",
+      "prolific"
+    ],
+    "archetypeIds": [
+      "scientific_explorer",
+      "cross_disciplinary_generalist"
+    ],
+    "newTagProposals": []
+  },
+  "sources": [
+    {
+      "id": "src_matsuura_wikidata",
+      "kind": "wikidata",
+      "title": "Matsuura Takeshirō (Q11531839), checked live through the Wikidata API (30 November 2026): English label 'Matsuura Takeshirō', description 'geographer and explorer (1818-1888)', human, born 12 March 1818, died 10 February 1888, citizen of Japan, Korean label 마쓰우라 다케시로. Used only to confirm identity.",
+      "url": "https://www.wikidata.org/wiki/Q11531839"
+    },
+    {
+      "id": "src_matsuura_museum",
+      "kind": "institution",
+      "title": "Matsuura Takeshirō Memorial Museum (Matsusaka City), 'The life of Matsuura Takeshirō' (Japanese web series, including the pages on his travels, the six northern surveys, publications, the Hokkaido post, the resignation, collecting, the one-mat study, Mount Ōdaigahara and the chronology). Records that the first three surveys were undertaken on his own initiative, that he travelled with Ainu guides and studied their language, that survey journals reached 151 volumes, that he urged officials to put the protection of Ainu lives and culture first, and that he resigned in 1870. A memorial museum's account of its own subject, so favourable.",
+      "url": "https://www.city.matsusaka.mie.jp/site/takesiro/list157.html"
+    },
+    {
+      "id": "src_matsuura_ndl",
+      "kind": "institution",
+      "title": "National Diet Library, Japan, 'MATSUURA Takeshiro', Portraits of Modern Japanese Historical Figures (Japanese and English entries): explorer of the north who travelled the country from 1833, surveyed Ezo, Sakhalin and the southern Kurils, entered shogunate service in 1855, became a Development Commission official in 1869, gave Hokkaido and its provinces and districts their names, and resigned in 1870 over the commission's direction.",
+      "url": "https://www.ndl.go.jp/portrait/e/datas/6120"
+    },
+    {
+      "id": "src_matsuura_smith",
+      "kind": "institution",
+      "title": "Henry D. Smith II, 'The Stuff of Dreams: Kawanabe Kyōsai's Nirvana Painting of Matsuura Takeshirō', Impressions 35 (2014), author's copy hosted by Columbia University (read in full). Art-historical study of Matsuura's later life as antiquarian and patron: the one-mat study built from donated historic wood, the commissioned painting that shows him alive in the posture of the dying Buddha, his 1882 testament, his pledge arrangement with the painter, a collector's dispute recorded by a rival, and his three climbs of Mount Ōdai.",
+      "url": "https://www.columbia.edu/~hds2/pdf/2014_The_Stuff_of_Dreams.pdf"
+    },
+    {
+      "id": "src_matsuura_azuma",
+      "kind": "institution",
+      "title": "Azuma Shunsuke, 'Matsuura Takeshirō's Kinsei Ezo jinbutsushi and the Karafuto Ainu', research note, Bulletin of Hokkaido Museum 7 (2022), pp. 9-36 (in Japanese). Critical source study of six Sakhalin accounts in his collection of Ainu lives: finds possible omission of inconvenient facts, embellishment, transfer of episodes and unverifiable stories, judges one reported death a fabrication, and argues that the work should be read as literature, while treating his survey journals as useful historical sources.",
+      "url": "https://www.hm.pref.hokkaido.lg.jp/wp-content/uploads/2025/01/bulletin_HM_vol7_02_p009_036.pdf"
+    },
+    {
+      "id": "src_matsuura_howarth",
+      "kind": "institution",
+      "title": "Jeffrey T. Howarth, 'Mountain cartography of Hokkaido in the nineteenth century', Proceedings of the International Cartographic Association 6, 8 (2024). Dates his six journeys to 1845-1858 and notes that his multi-sheet map of the mountains and rivers of Ezo records a wealth of Ainu place names inland and uses hachures for terrain, a break from earlier Japanese maps of the island.",
+      "url": "https://ica-proc.copernicus.org/articles/6/8/2024/ica-proc-6-8-2024.pdf"
+    },
+    {
+      "id": "src_matsuura_tsagelnik",
+      "kind": "institution",
+      "title": "Tatsiana Tsagelnik, 'Discourse of Silencing in the Context of the 150th Anniversary of the Naming of Hokkaido', Hokkaido University collection (2020). Argues that recent commemoration has built Matsuura into a figure of the 'good' Japanese colonist in a way that sidelines Ainu views, while noting that he sympathised with Ainu hardships, proposed six names for the island and served the colonising Meiji government.",
+      "url": "https://eprints.lib.hokudai.ac.jp/dspace/bitstream/2115/77222/1/8.pdf"
+    },
+    {
+      "id": "src_matsuura_bepal",
+      "kind": "press",
+      "title": "BE-PAL magazine, 'The man who loved the northern land: Matsuura Takeshirō's explorations of Ezo' (13 December 2018, in Japanese; popular outdoor-magazine history column): travel funded by seal carving and lectures, reliance on Ainu guides, growing anger at merchants and domain officials who exploited Ainu, resignation and return of his court rank.",
+      "url": "https://www.bepal.net/archives/53894"
+    }
+  ],
+  "rows": {
+    "persistence": {
+      "score": 80,
+      "confidence": 0.68,
+      "evidenceType": "documented",
+      "impact": "advantage",
+      "rationale": "[src_matsuura_museum, src_matsuura_howarth, src_matsuura_smith, src_matsuura_ndl | 1844-1858 | memorial museum, cartography paper, art-historical study, national library biography] The museum records that a first attempt to cross to Ezo failed against domain controls in 1844 and that he got across the following year; the four sources agree he then kept returning to the north over more than a decade, six journeys in all by 1858, and the museum and Smith both describe a serious illness during that period after which he went back into the field. The sources date that illness differently, so no year is claimed for it."
+    },
+    "curiosity": {
+      "score": 78,
+      "confidence": 0.68,
+      "evidenceType": "documented",
+      "impact": "advantage",
+      "rationale": "[src_matsuura_museum, src_matsuura_smith, src_matsuura_ndl | 1834-1887 | memorial museum, art-historical study, national library biography] From the age of seventeen he travelled widely with a notebook, writing down on the spot whatever caught his interest (museum); in the north he learned the Ainu language and documented customs in words and pictures (museum, Smith); in later life he became a noted antiquarian and collector and still set out to explore a little-known mountain (Smith). The language claim in the two sources may rest on one biographical tradition."
+    },
+    "cross_domain_range": {
+      "score": 80,
+      "confidence": 0.68,
+      "evidenceType": "documented",
+      "impact": "advantage",
+      "rationale": "[src_matsuura_museum, src_matsuura_smith, src_matsuura_ndl | 1833-1888 | memorial museum, art-historical study, national library biography] Distinct documented activities: seal carving to pay for travel, years as a Zen priest, northern survey and mapmaking, writing and publishing illustrated travel books, a short term as a government official, and later antiquarian collecting and mountain exploration. Much of the writing grew out of the travel itself."
+    },
+    "proactive_agency": {
+      "score": 78,
+      "confidence": 0.64,
+      "evidenceType": "documented",
+      "impact": "advantage",
+      "rationale": "[src_matsuura_museum, src_matsuura_bepal, src_matsuura_smith | 1845-1887 | memorial museum, magazine column, art-historical study] The museum states that the first three northern surveys were made on no one's orders, and that he turned the results into journals, maps and books that he published and presented to domains and the shogunate; in old age he devised a circuit of shrines, assembled a study from donated timber (Smith) and worked on paths and huts on Mount Ōdaigahara (museum). The point about acting without orders rests mainly on the museum; the magazine repeats it."
+    },
+    "detail_orientation": {
+      "score": 74,
+      "confidence": 0.6,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_matsuura_museum, src_matsuura_howarth, src_matsuura_smith, src_matsuura_azuma | 1845-1885 | memorial museum, cartography paper, art-historical study, source-critical note] His field notebooks fed 151 volumes of survey journals (museum), his maps carry a dense record of Ainu place names along inland rivers (Howarth), and his 1885 panorama of Mount Ōdai labels more than two hundred places (Smith). Azuma credits the journals with detail not found elsewhere but finds embellished and inaccurate passages in one of his published works on Ainu lives, so the row is about granular recording, not guaranteed accuracy."
+    },
+    "impact_motivation": {
+      "score": 70,
+      "confidence": 0.52,
+      "evidenceType": "strong_inference",
+      "impact": "dual_edged",
+      "rationale": "[src_matsuura_museum, src_matsuura_smith, src_matsuura_azuma, src_matsuura_tsagelnik | 1855-1870 | memorial museum, art-historical study, source-critical note, university paper] The museum reports that his shogunate reports put the protection of Ainu lives and culture first, that he sought publication of a book naming abusive officials and traders (permission was refused), and that in 1870 he tried to end merchant abuses; Smith describes a sympathetic encounter with Ainu. Azuma finds embellishment in that collection and suggests its portrayal may reflect a political aim, and Tsagelnik notes he also served the colonising state, so the aim is scored moderately and as double-edged."
+    },
+    "conflict_tolerance": {
+      "score": 68,
+      "confidence": 0.56,
+      "evidenceType": "documented",
+      "impact": "dual_edged",
+      "rationale": "[src_matsuura_museum, src_matsuura_ndl, src_matsuura_smith | 1858-1870 | memorial museum, national library biography, art-historical study] Three sources agree he broke with the Development Commission soon after joining it; the museum adds that he opposed its direction strongly, wrote a resignation letter that blamed the director over a colleague's removal, and gave back his court rank. The detail of the confrontation comes from the museum alone and one main episode carries the row; it cost him his official position."
+    },
+    "risk_tolerance": {
+      "score": 68,
+      "confidence": 0.5,
+      "evidenceType": "strong_inference",
+      "impact": "dual_edged",
+      "rationale": "[src_matsuura_museum, src_matsuura_smith | 1845-1885 | memorial museum, art-historical study] He entered tightly controlled domain territory under assumed positions, first as a merchant's clerk and then as a doctor's servant under another name (museum), travelled on to Sakhalin and the southern Kurils, and at sixty-eight by Japanese reckoning began climbing a mountain area that was locally feared (Smith). The sources record exposure but not how he weighed it."
+    },
+    "resourcefulness": {
+      "score": 66,
+      "confidence": 0.48,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_matsuura_museum, src_matsuura_bepal | 1834-1846 | memorial museum, magazine column] He paid for years of travel by carving seals (the magazine also mentions fees for lectures) and got into the restricted north by taking service as a merchant's clerk and a doctor's servant (museum). Two separate episodes, but the magazine appears to follow the museum tradition, so the evidence is essentially one family."
+    },
+    "independent_thinking": {
+      "score": 64,
+      "confidence": 0.46,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_matsuura_museum, src_matsuura_smith | 1855-1885 | memorial museum, art-historical study] As a hired official he put Ainu welfare at the head of his report and later parted from government policy (museum); in 1885 he set out to correct what he saw as baseless fear and rumour about Mount Ōdai, including a story of a summit lake (Smith). Neither source examines his reasoning at length."
+    },
+    "creative_originality": {
+      "score": 64,
+      "confidence": 0.46,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_matsuura_smith, src_matsuura_museum | 1879-1887 | art-historical study, memorial museum] He conceived a one-mat study assembled from wood donated by friends from noted shrines and temples, and commissioned a painting of himself, alive, in the posture of the dying Buddha among objects from his collection. Smith shows that the second idea had an earlier precedent in a painting of the Zen monk Sengai, and the interpretation of both projects rests largely on Smith."
+    },
+    "planning_orientation": {
+      "score": 62,
+      "confidence": 0.42,
+      "evidenceType": "inference",
+      "impact": "advantage",
+      "rationale": "[src_matsuura_smith | 1881-1887 | art-historical study] In 1882 he drafted a testament with detailed instructions for his funeral and memorial services, and he arranged for the commissioned painting and the one-mat study to be finished around his seventieth year. A single scholarly source about his old age; it does not show how he planned the earlier expeditions."
+    }
+  },
+  "localization": {
+    "displayNames": {
+      "ko-KR": "마쓰우라 다케시로"
+    }
+  },
+  "portrait": {
+    "status": "found",
+    "url": "/portraits/matsuura-takeshiro-unknown-1884.jpg",
+    "width": 800,
+    "height": 1000,
+    "source": "Photograph of Matsuura Takeshirō wearing his long bead necklace (photographer not named), printed as a captioned plate in Mie-ken kyōdoshi (History of Mie Prefecture), edited by Ōnishi Gen'ichi, Mie Prefectural Police Department, 1939; National Diet Library Digital Collections item 1257997, frame 250. The caption names the sitter, says the picture was taken in spring 1884 at age 67 (by Japanese reckoning) and that it was copied from a photograph owned by a member of the Matsuura family in Onoe village. Cropped from the full-length plate to head, torso and hands and downscaled to 800 x 1000; not upscaled.",
+    "license": "Public domain: photograph taken in Japan in 1884 and printed in Japan in 1939; the National Diet Library item record carries the Public Domain Mark and open internet access",
+    "licenseUrl": "https://www.ndl.go.jp/use/reproduction",
+    "attribution": "Photographer unknown, portrait of Matsuura Takeshirō, taken 1884; plate in Mie-ken kyōdoshi (1939). National Diet Library Digital Collections (cropped and resized).",
+    "attributionUrl": "https://dl.ndl.go.jp/pid/1257997",
+    "creator": "Unknown photographer",
+    "date": "1884 (spring), reproduced 1939",
+    "kind": "likeness",
+    "sourcePageUrl": "https://dl.ndl.go.jp/pid/1257997/1/250"
+  },
+  "provenance": {
+    "createdAt": "2026-11-30T00:00:00Z",
+    "updatedAt": "2026-11-30T00:00:00Z",
+    "processedBy": "agent",
+    "notes": "Portrait preflight (Stage B): plausible. The lead (National Diet Library portrait exhibition entry 6120, 1101 x 1408, no source publication named) was viable but was replaced by a better documented route to the same photograph: a captioned plate in the 1939 Mie-ken kyodoshi, NDL Digital Collections pid 1257997 frame 250, item record rights code pdm, internet access. Caption read on the page image: portrait of Matsuura Takeshiro, taken spring Meiji 17 (1884) at 67, copied from a photograph held by a Matsuura family member in Onoe village. Henry D. Smith II (2014) reproduces the same picture, dates it 1885, credits the Matsuura Takeshiro Memorial Museum and calls it the sole surviving photograph of him; the 1884/1885 discrepancy is recorded and the 1939 caption date is used. Rights: Japan, a pre-1957 photograph, term expired; United States, printed in Japan in 1939 and not restored because the Japanese term had expired before 1996. NDL reproduction page: items marked as protection period expired are free to use without application. The memorial museum has an application procedure for use of materials it holds; no museum image or file was used. Key caveats: much of the behavioural detail comes from the memorial museum; the BE-PAL column is derivative; Azuma (2022) questions the factual reliability of one of his published works; the source accounts differ on when he was seriously ill (not carded) and on 1859 versus 1860 for the map (carded as 'by 1860'). Self-calibration: 13 initial rows, 1 removed, 11 lowered, none raised. Region east_asia; Korean display name from the Korean Wikipedia title and Wikidata label."
+  }
+}

@@ -1,0 +1,246 @@
+{
+  "schemaVersion": "candidate_v1",
+  "processingVersion": "scoring_rubric_v1",
+  "slug": "wu-lien-teh",
+  "status": "evidence_approved",
+  "identity": {
+    "canonicalName": "Wu Lien-teh",
+    "aliases": [
+      "Wu Lien-Teh",
+      "Wu Liande",
+      "Wu Lien Teh",
+      "Ngoh Lean Tuck",
+      "Gnoh Lean Tuck",
+      "G. L. Tuck",
+      "伍連德",
+      "伍连德"
+    ],
+    "wikidataId": "Q1036871",
+    "birthYear": 1879,
+    "deathYear": 1960,
+    "isLiving": false,
+    "era": "20th_century",
+    "nationalityCodes": [
+      "MY",
+      "CN"
+    ],
+    "regionCode": "south_asia"
+  },
+  "classification": {
+    "occupationIds": [
+      "physician",
+      "medical_researcher"
+    ],
+    "fieldIds": [
+      "medicine",
+      "microbiology",
+      "social_reform"
+    ],
+    "impactDomains": [
+      "medical",
+      "scientific",
+      "social",
+      "historical"
+    ],
+    "tagIds": [
+      "founder",
+      "organizer",
+      "field_researcher",
+      "advocate"
+    ],
+    "archetypeIds": [
+      "scientific_explorer",
+      "institution_builder"
+    ],
+    "newTagProposals": []
+  },
+  "sources": [
+    {
+      "id": "src_wu_wikidata",
+      "kind": "wikidata",
+      "title": "Wu Lien-teh (Q1036871), checked live through the Wikidata API (2026-11-30): English label 'Wu Lien-teh', description 'Malaysian physician (1879-1960)', human, born 10 March 1879, died 21 January 1960, Korean label 우롄더. Orientation only; not used as support for any row.",
+      "url": "https://www.wikidata.org/wiki/Q1036871"
+    },
+    {
+      "id": "src_wu_biblio",
+      "kind": "institution",
+      "title": "Kevin Y. L. Tan, 'The Plague Fighter: Dr Wu Lien-Teh and His Work', BiblioAsia (National Library Board, Singapore), 7 July 2020 (read in full). CANONICAL SIGNIFICANCE SOURCE: the Penang-born, Cambridge-trained bacteriologist directed the response to the Manchurian pneumonic plague of 1910-11 (autopsy, isolation, movement controls, gauze masks, mass cremation), headed the North Manchurian Plague Prevention Service from 1912, was secretary and then president of the National Medical Association, and was first director of the National Quarantine Service in 1930. Admiring; many personal episodes are cited to Wu's 1959 autobiography.",
+      "url": "https://biblioasia.nlb.gov.sg/vol-16/issue-2/jul-sep-2020/plague/"
+    },
+    {
+      "id": "src_wu_lee",
+      "kind": "institution",
+      "title": "Lee Kam Hing, Danny Wong Tze-ken, Ho Tak Ming and Ng Kwan Hoong, 'Dr Wu Lien-teh: modernising post-1911 China's public health service', Singapore Medical Journal 55(2), 2014 (read in full on PubMed Central): the Penang anti-opium campaign and 1906 Ipoh conference; the 1907 charge and fine for possessing opium tincture, which the authors say it is not clear was connected to the campaign; the 1910-11 plague measures; the 1911 Mukden conference; the plague service, medical association and quarantine service; more than 90 papers; later free treatment of poor patients in Ipoh. Written by historians and scientists at the University of Malaya; sympathetic.",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4291938/"
+    },
+    {
+      "id": "src_wu_christie",
+      "kind": "archive",
+      "title": "Dugald Christie, Thirty Years in Moukden, 1883-1913 (London: Constable, 1914), pages 266-267 (Internet Archive scan of the University of Toronto copy; the passages on the 1911 conference and the plague bureau read). A medical missionary working in Manchuria at the time writes that Wu chaired the International Plague Conference with a dignity and ability that drew general admiration, and that the new Harbin anti-plague bureau under his direction had organised qualified doctors, hospitals, laboratories and investigation stations. Contemporary eyewitness, brief and favourable.",
+      "url": "https://archive.org/details/thirtyyearsinmou00chriuoft"
+    },
+    {
+      "id": "src_wu_gong",
+      "kind": "institution",
+      "title": "Buyun Gong, 'A Genealogical Study of Facemasks in China: From Hygienic Modernity to Care', Fudan Journal of the Humanities and Social Sciences 15, 2022 (open access; the sections on the 1910-11 plague read). Critical scholarly analysis drawing on Lei Sean Hsiang-lin and Christos Lynteris: Wu's view that the plague spread directly through the air ran against what many senior foreign experts held; he designed and recommended a gauze and cotton mask; he presented a photograph album of masked staff at the Mukden conference; the author questions Wu's later account of the history of plague masks.",
+      "url": "https://link.springer.com/article/10.1007/s40647-022-00343-z"
+    },
+    {
+      "id": "src_wu_por",
+      "kind": "institution",
+      "title": "Por Heong Hong, 'Transnationality and Nationalism: Shared and Contested Memories of Wu Lien-Teh across East and Southeast Asia in Post-SARS Era', International Journal of Asia Pacific Studies 12(2), 2016 (read in full). Critical study of how Wu is remembered: notes that heroic accounts leave out popular resentment of the coercive segregation imposed by Wu and his colleagues (citing Mark Gamsa and Lei Sean Hsiang-lin, who judge isolation the best option then available), reports Wong Sin Kiong's question whether career ambition as much as patriotism drew Wu to China, and notes he was one of 21 doctors who founded the medical association in 1915.",
+      "url": "https://ijaps.usm.my/wp-content/uploads/2016/06/Art4.pdf"
+    },
+    {
+      "id": "src_wu_su",
+      "kind": "institution",
+      "title": "Su Qiuyang, Danny Wong Tze-Ken and Tan Miau Ing, 'Ancient Traditions, Modern Insights: Dr. Wu Lien-Teh's Influence on Chinese Medicine', Sejarah: Journal of the Department of History, Universiti Malaya 34(2), 2025 (read): Wu and K. Chimin Wong worked for sixteen years on History of Chinese Medicine (1932, revised 1936); Wu argued from speeches in Penang, Singapore and Hong Kong that useful Chinese remedies should be studied scientifically alongside modern medicine, while criticising untrained practice; he sat on a committee of medical leaders that criticised traditional medical theory. Largely favourable.",
+      "url": "https://ajap.um.edu.my/index.php/SEJARAH/article/download/61818/19494"
+    },
+    {
+      "id": "src_wu_zhang",
+      "kind": "institution",
+      "title": "Zhang Qingmeng, Niaz Ahmed, George F. Gao and Zhang Fengmin, 'Inception of the Modern Public Health System in China ... In Commemoration of the 140th Anniversary of the Birth of the Plague Fighter Dr. Wu Lien-Teh', Virologica Sinica 35, 2020 (read on PubMed Central): the Harbin autopsy and cultures, the 1911 field expedition with Russian colleagues, later expeditions, inhalation experiments on marmots with a purpose-built apparatus, and the branch network of the plague prevention service, with citations to Wu's own scientific publications. Commemorative review partly by authors at the Wu Lien-Teh Institute.",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7397712/"
+    },
+    {
+      "id": "src_wu_wee",
+      "kind": "institution",
+      "title": "Wee Tong Bao, 'A Life Less Ordinary: Dr Wu Lien-Teh the Plague Fighter', BiblioAsia (National Library Board, Singapore), 1 March 2012 (read): scholarships and early research; president of the Penang Anti-Opium Association from 1904, raising funds for free lodging, food and treatment for people seeking to give up opium; the 1906 Ipoh conference; the plague work; the long preparation of his books on pneumonic plague and on the history of Chinese medicine. Short library article based partly on Wu's own books.",
+      "url": "https://biblioasia.nlb.gov.sg/vol-7/issue-4/mar-2012/wu-plague-fighter/"
+    }
+  ],
+  "rows": {
+    "independent_thinking": {
+      "score": 74,
+      "confidence": 0.62,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_wu_gong, src_wu_biblio, src_wu_lee | 1910-1911 | scholarly article, library article, medical journal history] After post-mortem work in Harbin he held that the plague was pneumonic and passed directly between people, which Gong, drawing on Lei and Lynteris, describes as running against what many senior foreign experts believed, and he acted on it despite a senior French colleague's opposition. The confrontation itself is known from Wu's own account."
+    },
+    "analytical_rigor": {
+      "score": 70,
+      "confidence": 0.58,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_wu_zhang, src_wu_lee, src_wu_gong | 1910-1926 | commemorative scientific review, medical journal history, scholarly article] Within days of arriving he performed an autopsy, cultured and examined the organism, and noted its concentration in the lungs; later work tested how it spread. Zhang and colleagues rest these details largely on Wu's own publications."
+    },
+    "decisiveness": {
+      "score": 68,
+      "confidence": 0.52,
+      "evidenceType": "strong_inference",
+      "impact": "dual_edged",
+      "rationale": "[src_wu_lee, src_wu_biblio, src_wu_por | 1910-1911 | medical journal history, library article, critical scholarly article] Soon after arriving he advised restricting movement, isolating patients, disinfecting homes, and later sought mass cremation of unburied dead. Officials, police and soldiers carried the measures out, and Por notes that resentment of the coercive segregation is often left out of heroic accounts."
+    },
+    "leadership_drive": {
+      "score": 74,
+      "confidence": 0.66,
+      "evidenceType": "documented",
+      "impact": "advantage",
+      "rationale": "[src_wu_christie, src_wu_lee, src_wu_biblio | 1911-1937 | contemporary eyewitness memoir, medical journal history, library article] A missionary doctor working in Manchuria wrote that Wu chaired the 1911 conference with dignity and ability and directed the Harbin plague bureau energetically; he went on to head the plague service, preside over the National Medical Association and direct the National Quarantine Service."
+    },
+    "proactive_agency": {
+      "score": 74,
+      "confidence": 0.62,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_wu_wee, src_wu_lee, src_wu_biblio, src_wu_por | 1904-1930 | library articles, medical journal history, critical scholarly article] Before moving to China he founded an anti-opium association in Penang and organised a regional conference in 1906; in China he was among the founders of the National Medical Association and pressed for hospitals and medical training. Several initiatives were shared with others."
+    },
+    "planning_orientation": {
+      "score": 70,
+      "confidence": 0.56,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_wu_christie, src_wu_zhang, src_wu_biblio | 1912-1921 | contemporary eyewitness memoir, commemorative scientific review, library article] The plague service under his direction set up hospitals, laboratories and investigation stations at points from Harbin northwards, and that network was in place when plague returned in 1920. The work belonged to a staff as well as to its director."
+    },
+    "persuasiveness": {
+      "score": 64,
+      "confidence": 0.48,
+      "evidenceType": "inference",
+      "impact": "advantage",
+      "rationale": "[src_wu_lee, src_wu_biblio, src_wu_gong | 1906-1911 | medical journal history, library article, scholarly article] He showed local officials the burial ground and petitioned the throne before cremation was allowed, and at the Mukden conference presented a photograph album of masked staff. The persuasion episodes rest mainly on Wu's account and one visual analysis."
+    },
+    "impact_motivation": {
+      "score": 70,
+      "confidence": 0.52,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_wu_wee, src_wu_lee, src_wu_su, src_wu_por | 1904-1938 | library article, medical journal history, history journal articles, critical scholarly article] He raised funds for free treatment of opium users in Penang, later treated poor patients free in Ipoh and spoke of saving lives as medicine's purpose. Por reports another scholar's question whether career ambition also drew him to China, which keeps confidence moderate."
+    },
+    "persistence": {
+      "score": 70,
+      "confidence": 0.54,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_wu_biblio, src_wu_su, src_wu_wee, src_wu_lee | 1893-1936 | library articles, history journal article, medical journal history] He sat the Queen's Scholarship examination four times before winning it, worked for many years with a co-author on a history of Chinese medicine, and stayed with plague and public health work in China for nearly three decades."
+    },
+    "curiosity": {
+      "score": 68,
+      "confidence": 0.52,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_wu_zhang, src_wu_su, src_wu_wee | 1903-1936 | commemorative scientific review, history journal article, library article] His inquiries ran from beriberi research to field expeditions on the animal sources of plague and a long study of the history of medicine in China."
+    },
+    "experimentation": {
+      "score": 64,
+      "confidence": 0.44,
+      "evidenceType": "inference",
+      "impact": "advantage",
+      "rationale": "[src_wu_zhang, src_wu_biblio | 1911-1923 | commemorative scientific review, library article] He and co-workers built an apparatus to test airborne infection in marmots and repeated field investigations. The account depends mainly on Wu's own publications."
+    },
+    "cross_domain_range": {
+      "score": 72,
+      "confidence": 0.6,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_wu_lee, src_wu_su, src_wu_biblio, src_wu_wee | 1903-1937 | medical journal history, history journal article, library articles] Sustained, separately documented work in bacteriology, social reform against opium, public health and quarantine administration, and the history of medicine."
+    },
+    "conflict_tolerance": {
+      "score": 60,
+      "confidence": 0.36,
+      "evidenceType": "inference",
+      "impact": "dual_edged",
+      "rationale": "[src_wu_lee, src_wu_biblio | 1904-1911 | medical journal history, library article] He campaigned against a trade that earned the colonial government revenue and refused to give way to a senior colleague in Harbin, offering to resign instead of yielding. The Harbin episode is known from his own account, and the sources differ on how his 1906-07 opium prosecution related to the campaign."
+    },
+    "resourcefulness": {
+      "score": 62,
+      "confidence": 0.4,
+      "evidenceType": "inference",
+      "impact": "advantage",
+      "rationale": "[src_wu_biblio, src_wu_lee | 1910-1911 | library article, medical journal history] In Harbin disused buildings and rail wagons were turned into isolation space and simple cotton and gauze masks were put into use. The improvisation was a shared effort with officials and foreign railway authorities."
+    },
+    "collaboration": {
+      "score": 60,
+      "confidence": 0.42,
+      "evidenceType": "inference",
+      "impact": "advantage",
+      "rationale": "[src_wu_zhang, src_wu_su, src_wu_lee | 1911-1932 | commemorative scientific review, history journal article, medical journal history] He organised a joint field expedition with Russian colleagues, co-wrote a history of Chinese medicine and staffed the plague service with other trained doctors. The sources record the joint work more than how he worked with people."
+    }
+  },
+  "localization": {
+    "displayNames": {
+      "ko-KR": "우롄더"
+    }
+  },
+  "portrait": {
+    "status": "found",
+    "url": "/portraits/wu-lien-teh-unknown-1916.jpg",
+    "width": 800,
+    "height": 1000,
+    "source": "Photograph captioned 'Dr. Wu Lien-teh', printed with the article 'The Founders of the Peking Central Hospital' in The Far Eastern Review (Shanghai), vol. 13, no. 6, November 1916, p. 206; scan uploaded to the Internet Archive (item far-eastern-review-1916.11). Cropped from the 2495 x 3578 page image inside the original PDF to head and shoulders (856 x 1070) and downscaled to 800 x 1000 in greyscale, with no upscaling and no retouching.",
+    "license": "Public domain by age: printed in November 1916 (before 1931) with no photographer credited. The Internet Archive item carries no rights statement.",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "attribution": "Unnamed photographer, 'Dr. Wu Lien-teh', The Far Eastern Review, November 1916, p. 206; scan via Internet Archive (cropped and downscaled).",
+    "attributionUrl": "https://archive.org/details/far-eastern-review-1916.11/page/n5/mode/1up",
+    "creator": "Unknown photographer (published in The Far Eastern Review)",
+    "date": "Printed November 1916, during the sitter's lifetime (date of the sitting not recorded)",
+    "kind": "likeness",
+    "sourcePageUrl": "https://archive.org/details/far-eastern-review-1916.11/page/n5/mode/1up"
+  },
+  "provenance": {
+    "createdAt": "2026-11-30T00:00:00Z",
+    "updatedAt": "2026-12-01T00:00:00Z",
+    "processedBy": "agent",
+    "notes": "Portrait preflight grade PLAUSIBLE; the initial lead (Library of Congress Bain Collection glass negative LC-B2-2823-6, no documented publication) was REPLACED on a bounded retry by a captioned photograph, 'Dr. Wu Lien-teh', in The Far Eastern Review, November 1916, p. 206, page image and issue cover viewed. Rights rest on that 1916 printing. Caveats: the Internet Archive item (far-eastern-review-1916.11) is a user upload with no rights statement and no stated scanning library, so the origin of the scan is unknown; the Archive's site-wide Terms of Use (copy dated 31 December 2014) grant access for scholarship and research purposes only; the printed halftone is flat and speckled; photographer not credited. A second captioned printing of a different photograph is in Who's Who in China, 1925, p. 874 (University of Toronto scan), not shipped because of its coarse screen. Wikidata Q1036871 checked live 2026-11-30. Region east_asia follows the frozen assignment (career in China; born in Penang). Evidence caveats: many personal episodes in the modern articles go back to Wu's 1959 autobiography; Christie is the only contemporary outside witness; Gamsa and Lei were not read directly and appear only as reported by Por and Gong. Confidence kept at or below 0.66. | lead 2026-12-01: region set to south_asia: born in Penang; repository precedent for people born in or built around Southeast Asia."
+  }
+}

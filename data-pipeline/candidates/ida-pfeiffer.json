@@ -1,0 +1,190 @@
+{
+  "schemaVersion": "candidate_v1",
+  "processingVersion": "scoring_rubric_v1",
+  "slug": "ida-pfeiffer",
+  "status": "evidence_approved",
+  "identity": {
+    "canonicalName": "Ida Pfeiffer",
+    "aliases": [
+      "Ida Laura Pfeiffer",
+      "Ida Reyer",
+      "Ida Laura Reyer"
+    ],
+    "wikidataId": "Q78873",
+    "birthYear": 1797,
+    "deathYear": 1858,
+    "isLiving": false,
+    "era": "19th_century",
+    "nationalityCodes": [
+      "AT"
+    ],
+    "regionCode": "central_europe"
+  },
+  "classification": {
+    "occupationIds": [
+      "explorer",
+      "writer"
+    ],
+    "fieldIds": [
+      "exploration",
+      "literature",
+      "natural_science"
+    ],
+    "impactDomains": [
+      "historical",
+      "literary",
+      "scientific"
+    ],
+    "tagIds": [
+      "explorer",
+      "field_researcher",
+      "self_taught",
+      "nonconformist"
+    ],
+    "archetypeIds": [
+      "scientific_explorer"
+    ],
+    "newTagProposals": []
+  },
+  "sources": [
+    {
+      "id": "src_pfeiffer_wikidata",
+      "kind": "wikidata",
+      "title": "Ida Pfeiffer (Q78873), checked live through the Wikidata API (2026-11-30): English label 'Ida Laura Pfeiffer', description 'Austrian explorer and writer, editor (1797-1858)', a human, born in Vienna 14 October 1797, died in Vienna 27 or 28 October 1858, Korean label 이다 파이퍼. Orientation only; not used as support for any row.",
+      "url": "https://www.wikidata.org/wiki/Q78873"
+    },
+    {
+      "id": "src_pfeiffer_ndb",
+      "kind": "biography",
+      "title": "Viola Imhof, 'Pfeiffer (Pfeifer), Ida Laura', Neue Deutsche Biographie 20 (2001), pp. 320-321 (Deutsche Biographie online, read in full). Canonical significance source: travel writer who from 1842 made five great journeys, two of them round the world; her reports made her internationally known; without scientific training, her diaries and collections of plants, animals and ethnographic objects had scientific value; she travelled very spontaneously, changing her route when politics or tight finances required, and showed unusual toughness and strength of will in dangerous situations; honorary member of the geographical societies of Berlin and Paris.",
+      "url": "https://www.deutsche-biographie.de/gnd118740792.html#ndbcontent"
+    },
+    {
+      "id": "src_pfeiffer_adb",
+      "kind": "biography",
+      "title": "E. Richter, 'Pfeiffer, Ida', Allgemeine Deutsche Biographie 25 (1887), pp. 791-792 (Deutsche Biographie online, read in full). Older German reference biography, partly based on the account edited by her son from her own notes: modest means, the success of her first book financing further journeys, great boldness in Borneo and Sumatra, the failed Madagascar undertaking of her French companion, and the judgement that her plain accounts lacked scientific results.",
+      "url": "https://www.deutsche-biographie.de/gnd118740792.html#adbcontent"
+    },
+    {
+      "id": "src_pfeiffer_haag",
+      "kind": "biography",
+      "title": "John Haag, 'Pfeiffer, Ida (1797-1858)', Women in World History: A Biographical Encyclopedia (reproduced on Encyclopedia.com, read in full). Admiring reference biography: saving towards the 1842 journey, the later journeys, the natural-history acquisitions for Vienna, her criticism of injustice and of some European attitudes, the Madagascar expulsion (described as involvement through no fault of her own) and her death. Much of the adventure detail follows her own books.",
+      "url": "https://www.encyclopedia.com/women/dictionaries-thesauruses-pictures-and-press-releases/pfeiffer-ida-1797-1858"
+    },
+    {
+      "id": "src_pfeiffer_vanwyhe",
+      "kind": "institution",
+      "title": "John van Wyhe, 'Snakes, Tigers and Cannibals: Ida Pfeiffer's Travels in Southeast Asia', BiblioAsia (National Library Board Singapore), January 2020, with an interview with the author (read in full). Historian of science and her biographer: her Singapore visits, collecting and selling specimens through her Vienna museum contact, the Borneo and Sumatra routes, the Madagascar expulsion; in the interview he says she never gave up, ignored local experts' warnings, did almost no preparatory research and was much less scientifically trained than Wallace.",
+      "url": "https://biblioasia.nlb.gov.sg/vol-15/issue-4/jan-mar-2020/s-t-c-sea/"
+    },
+    {
+      "id": "src_pfeiffer_toivanen",
+      "kind": "institution",
+      "title": "Mikko Toivanen, 'Java on the Way Around the World: European Travellers in the Dutch East Indies and the Transnational Politics of Imperial Knowledge Management, 1850-1870', BMGN - Low Countries Historical Review 134-3 (2019), pp. 47-71 (peer-reviewed, open access; the Pfeiffer sections read). Critical, independent: her changing route, free passage and support from colonial authorities in exchange for publicity, the adventurous self-presentation, and the local guides who tend to disappear from her account.",
+      "url": "https://bmgn-lchr.nl/article/download/6980/7509/9903"
+    },
+    {
+      "id": "src_pfeiffer_honings",
+      "kind": "institution",
+      "title": "Rick Honings, 'A masculine housewife with taste: Austrian traveller Ida Pfeiffer in the Netherlands East Indies (1851-1853)', Wacana, Journal of the Humanities of Indonesia 25:1 (2024), pp. 1-25 (peer-reviewed, open access; read for the itinerary, risk and representation sections). Independent literary-historical analysis quoting her Dutch travel book: she crossed Borneo against James Brooke's advice, sought out dangerous areas in Sumatra, wrote openly of fear, and used colonial and racist descriptions of local people; it also reports other scholars' more favourable comparison with writers of her time.",
+      "url": "https://scholarhub.ui.ac.id/wacana/vol25/iss1/3"
+    },
+    {
+      "id": "src_pfeiffer_gomez",
+      "kind": "institution",
+      "title": "Maria-Jose Gomez Perales, 'La experiencia de la alteridad cultural en el primer libro de viaje de Ida Pfeiffer', Revista de Filologia Alemana 32 (2024), pp. 11-23 (peer-reviewed, open access, in Spanish; introduction and conclusions read). Independent study of the first journey: her decision to travel after her sons were grown, the concealment of the destination from family, and courage, determination and endurance; it argues her class and position as a woman alone matter more than a Eurocentric reading of the book.",
+      "url": "https://revistas.ucm.es/index.php/RFAL/article/download/94114/4564456570667/4564456725516"
+    }
+  ],
+  "rows": {
+    "persistence": {
+      "score": 76,
+      "confidence": 0.62,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_pfeiffer_ndb, src_pfeiffer_vanwyhe, src_pfeiffer_adb, src_pfeiffer_gomez | 1842-1858 | reference biography, historian's article, older reference biography, journal study] From 1842 to 1858 she kept setting out on long journeys, including two round the world. The Neue Deutsche Biographie records unusual toughness and strength of will in difficult and dangerous situations, and van Wyhe says she never gave up whatever the hardship. Several historians agree, but much of what they describe comes from her own travel books, so the score and confidence were held down."
+    },
+    "risk_tolerance": {
+      "score": 80,
+      "confidence": 0.64,
+      "evidenceType": "strong_inference",
+      "impact": "dual_edged",
+      "rationale": "[src_pfeiffer_honings, src_pfeiffer_vanwyhe, src_pfeiffer_adb | 1851-1857 | journal study, historian's article, older reference biography] She crossed the interior of Borneo although James Brooke advised against it and pushed into Batak country in Sumatra despite warnings; Richter speaks of outright recklessness and van Wyhe says she did not follow local experts however dangerous they said a route would be, including the final journey that cost her health. The warnings and exchanges are known mainly from her own narrative, which historians note was shaped for an adventure-reading public."
+    },
+    "adaptability": {
+      "score": 70,
+      "confidence": 0.58,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_pfeiffer_ndb, src_pfeiffer_toivanen, src_pfeiffer_adb | 1851-1855 | reference biography, journal study, older reference biography] The Neue Deutsche Biographie says she changed her route whenever political conditions or tight finances required. On the second journey a planned trip into Africa from Cape Town gave way to Singapore, then to Borneo and the Dutch Indies instead of Australia (Toivanen), and an intended Amazon descent proved impossible and was replaced by North America (Richter)."
+    },
+    "resourcefulness": {
+      "score": 72,
+      "confidence": 0.6,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_pfeiffer_haag, src_pfeiffer_vanwyhe, src_pfeiffer_adb, src_pfeiffer_toivanen | 1842-1855 | reference biography, historian's article, older reference biography, journal study] With limited money she saved towards the 1842 journey, used book earnings to fund further travel, sent specimens to her Vienna museum contact with a request to sell the surplus, travelled second class, and obtained free passage and official support in the Dutch Indies. Part of the help she received followed from her fame, which is not counted as behaviour."
+    },
+    "proactive_agency": {
+      "score": 76,
+      "confidence": 0.62,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_pfeiffer_adb, src_pfeiffer_gomez, src_pfeiffer_haag, src_pfeiffer_vanwyhe | 1842-1856 | older reference biography, journal study, reference biography, historian's article] Once her sons were independent she began travelling in her mid-forties, saying she was visiting Constantinople and then going on to Syria, Palestine and Egypt, and she initiated each later journey herself. The departure story rests largely on her own preface, retold by the biographers."
+    },
+    "autonomy_need": {
+      "score": 68,
+      "confidence": 0.48,
+      "evidenceType": "inference",
+      "impact": "advantage",
+      "rationale": "[src_pfeiffer_vanwyhe, src_pfeiffer_gomez, src_pfeiffer_haag | 1842-1858 | historian's article, journal study, reference biography] She travelled without a companion or chaperon, concealed her first destination from relatives who might dissuade her, and went her own way against advice. A preference for independence is read from this conduct and from self-descriptions relayed by biographers; it is not directly observed."
+    },
+    "curiosity": {
+      "score": 72,
+      "confidence": 0.56,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_pfeiffer_ndb, src_pfeiffer_vanwyhe, src_pfeiffer_toivanen | 1846-1855 | reference biography, historian's article, journal study] Her diaries and collections cover geography, botany, zoology and peoples, and ranged over insects, plants, minerals, fish and ethnographic objects; Toivanen calls her a keen amateur naturalist. Collecting also paid for travel, and van Wyhe says she did little reading about places beforehand, which limited what she understood."
+    },
+    "independent_thinking": {
+      "score": 60,
+      "confidence": 0.46,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_pfeiffer_haag, src_pfeiffer_toivanen, src_pfeiffer_honings | 1846-1856 | reference biography, journal study, journal study] She publicly criticised the lifestyle of missionaries in India and set European warfare beside the head-taking that shocked her contemporaries, and a scholar cited by Honings finds she did not consistently treat Europeans as superior. The same books repeat colonial and racist judgements of local people, so the lean is modest and context-bound."
+    },
+    "planning_orientation": {
+      "score": 38,
+      "confidence": 0.45,
+      "evidenceType": "strong_inference",
+      "impact": "dual_edged",
+      "rationale": "[src_pfeiffer_ndb, src_pfeiffer_vanwyhe, src_pfeiffer_haag | 1842-1856 | reference biography, historian's article, reference biography] The Neue Deutsche Biographie describes very spontaneous travel with frequent route changes, and van Wyhe says she did almost no preparatory research. Against this, Haag reports a deliberate savings effort before the first journey, so the evidence is mixed."
+    }
+  },
+  "localization": {
+    "displayNames": {
+      "ko-KR": "이다 파이퍼"
+    }
+  },
+  "portrait": {
+    "status": "found",
+    "url": "/portraits/ida-pfeiffer-steuerwald-1858.jpg",
+    "width": 726,
+    "height": 1000,
+    "source": "Lithograph on chine colle, 'Portret van Ida Pfeiffer', by Christian Heinrich Gottlieb Steuerwald, printed by J.D. Steuerwald in Dordrecht, with the sitter's facsimile signature under the portrait; Rijksmuseum, Amsterdam, object RP-P-1975-152 (gift of L. Jolles-Moes). Cropped from the museum's 3614 x 4794 image to the portrait and signature (1879 x 2589) and downscaled to 726 x 1000; no upscaling.",
+    "license": "Public Domain Mark 1.0 on the Rijksmuseum image (record data CC0 1.0)",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "attribution": "Christian Heinrich Gottlieb Steuerwald, portrait of Ida Pfeiffer, lithograph, 1824-1858 (museum date range); Rijksmuseum, Amsterdam, RP-P-1975-152 (cropped and downscaled).",
+    "attributionUrl": "https://id.rijksmuseum.nl/200259093",
+    "creator": "Christian Heinrich Gottlieb Steuerwald (lithographer); Jan Dam Steuerwald (printer)",
+    "date": "between 1824 and 1858 (Rijksmuseum date range, not narrowed)",
+    "kind": "likeness",
+    "sourcePageUrl": "https://id.rijksmuseum.nl/200259093"
+  },
+  "provenance": {
+    "createdAt": "2026-11-30T00:00:00Z",
+    "updatedAt": "2026-11-30T00:00:00Z",
+    "processedBy": "agent",
+    "notes": "PORTRAIT: Stage B preflight grade STRONG; the lead (Rijksmuseum RP-P-1975-152, Steuerwald lithograph) SURVIVED. Holder linked-data record and image read 2026-11-30: image Public Domain Mark 1.0, record data CC0, holder note that the sitter's signature appears under the portrait (signature seen on the downloaded image; printer's line 'Steendr. v. J.D. Steuerwald'). Holder data policy read (public-domain material under PDM/CC0, same terms for commercial users). Caveats: holder date range 1824-1858 is not narrowed (Honings captions the same image 'drawing, 1845', not relied on) and no sitting from life is documented; kind likeness. IDENTITY: Q78873 verified live (human, Vienna 1797 - Vienna 1858). KO NAME 이다 파이퍼 (Korean Wikipedia title and Wikidata ko label). ATTRIBUTION: attributable. CANONICAL SIGNIFICANCE SOURCE: Neue Deutsche Biographie (Imhof 2001). SOURCES READ: NDB, ADB, Haag (Women in World History), van Wyhe (BiblioAsia), Toivanen (BMGN 2019), Honings (Wacana 2024), Gomez Perales (2024, introduction and conclusions). Not opened: Habinger and van Wyhe monographs, Jehle, Somers Heidhues, Michaels (known only as cited by Honings), Watt. Her own books were not opened directly (Project Gutenberg returned HTTP 503). LIMITS: most behavioural detail traces to her own travel narratives retold by historians, so the main behaviour rows were held down. Sources differ on her marriage (NDB: divorced after fifteen years; other accounts: separated), on the year of the first book and on who elected her to which societies; none of these is used in cards. UNSCORED: persuasiveness and composure in the Batak encounter (single self-told anecdote). CALIBRATION: 9 rows, all lowered at least in confidence; nothing raised."
+  }
+}

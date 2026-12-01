@@ -1,0 +1,217 @@
+{
+  "schemaVersion": "candidate_v1",
+  "processingVersion": "scoring_rubric_v1",
+  "slug": "ida-kahn",
+  "status": "evidence_approved",
+  "identity": {
+    "canonicalName": "Ida Kahn",
+    "aliases": [
+      "Kang Cheng",
+      "K'ang Ch'eng",
+      "Kang Aide",
+      "康成",
+      "康爱德",
+      "康愛德"
+    ],
+    "wikidataId": "Q16029929",
+    "birthYear": 1873,
+    "deathYear": 1931,
+    "isLiving": false,
+    "era": "20th_century",
+    "nationalityCodes": [
+      "CN"
+    ],
+    "regionCode": "east_asia"
+  },
+  "classification": {
+    "occupationIds": [
+      "physician"
+    ],
+    "fieldIds": [
+      "medicine"
+    ],
+    "impactDomains": [
+      "medical",
+      "social",
+      "historical"
+    ],
+    "tagIds": [
+      "founder",
+      "leader",
+      "mentor"
+    ],
+    "archetypeIds": [
+      "institution_builder"
+    ],
+    "newTagProposals": []
+  },
+  "sources": [
+    {
+      "id": "src_ida_kahn_wikidata",
+      "kind": "wikidata",
+      "title": "Ida Kahn (Q16029929), verified live through the Wikidata API (2026-11-30): English description 'Chinese doctor', a human, born 6 December 1873, citizen of China, Chinese label 康成; it carries three differing death dates, including 9 November 1931. Orientation only; not used as support for any row.",
+      "url": "https://www.wikidata.org/wiki/Q16029929"
+    },
+    {
+      "id": "src_ida_kahn_bdcc",
+      "kind": "biography",
+      "title": "Yading Li, 'Kang Cheng (Ida Kahn)', Biographical Dictionary of Chinese Christianity (read in full; the same text is reprinted by Boston University and the United Methodist Church under Kwok Pui-lan's name, so the three count as one account). CANONICAL SIGNIFICANCE SOURCE: calls her a prominent Chinese medical doctor, educator and church leader; Michigan medical degree 1896 with Shi Meiyu (Mary Stone); medical work in Jiujiang; a new hospital in Nanchang two years after 1901, supported by local contributions; a literature degree from Northwestern University in 1911; refugees and wounded soldiers treated in 1911 and 1926. It gives her death year as 1930, which contemporary notices contradict (1931).",
+      "url": "https://bdcconline.net/en/stories/ida-kahn"
+    },
+    {
+      "id": "src_ida_kahn_burton",
+      "kind": "biography",
+      "title": "Margaret E. Burton, 'Dr. Ida Kahn', in Notable Women of Modern China (New York: Fleming H. Revell, 1912; chapter read in full). Contemporary biography by a writer on missionary education, quoting Kahn's own reports and letters at length alongside remarks by others: childhood, Michigan, seven years in Jiujiang, the move to Nanchang in 1903, self-supporting practice, further study in the United States and London, and the hospital kept open during the 1911 Revolution. Admiring and written within the missionary movement.",
+      "url": "https://archive.org/details/notablewomenofmo00burtrich"
+    },
+    {
+      "id": "src_ida_kahn_hart",
+      "kind": "biography",
+      "title": "E. I. Hart, Virgil C. Hart: Missionary Statesman (Toronto: McClelland, Goodchild and Stewart, 1917), chapter passage on Nanchang (read). Quotes Gertrude Howe, Kahn's adoptive mother, on how Kahn came to the city, and relates that local gentry offered to support her work entirely if she left the church, which she declined; also describes her gardens and tree collection. Missionary biography drawing on a family account.",
+      "url": "https://archive.org/details/virgilchartmissi00hartuoft"
+    },
+    {
+      "id": "src_ida_kahn_isham",
+      "kind": "institution",
+      "title": "Mary Isham, Valorous Ventures: A Record of Sixty and Six Years of the Woman's Foreign Missionary Society, Methodist Episcopal Church (1936), passages on the Nanchang hospital (read). History by the sponsoring society: self-supporting work from 1903, property made over to the society in 1906, a government hospital post in Tianjin during the First World War whose salary went to the Nanchang work, mediation after 1925, death in 1931 and the hospital's renaming in her memory.",
+      "url": "https://archive.org/details/valorousventures01isha"
+    },
+    {
+      "id": "src_ida_kahn_north",
+      "kind": "institution",
+      "title": "Louise McCoy North, The Story of the New York Branch of the Woman's Foreign Missionary Society of the Methodist Episcopal Church (1926), pages on Chinese physicians (read). Quotes Roger S. Greene, director of the Rockefeller Foundation's China Medical Board, writing in the International Review of Missions (October 1925): four American-trained Chinese women, Kahn among them, organised hospitals that compared favourably with mission hospitals run by foreign physicians and were unusually successful in winning the confidence and support of their own people. The Greene article itself was not opened.",
+      "url": "https://archive.org/details/storyofnewyorkbr0000loui"
+    },
+    {
+      "id": "src_ida_kahn_compass",
+      "kind": "institution",
+      "title": "Woman's Foreign Missionary Society, Methodist Episcopal Church, Centers of Compassion: Our Hospitals in China (Boston, 1922), entry on the Women and Children's Hospital, Nanchang (read). Society pamphlet: invitation by the city's gentry and their gift of a site, a hundred-bed hospital building completed in 1913, and Kahn's skill as a surgeon and horticulturist.",
+      "url": "https://archive.org/details/centersofcompass00woma"
+    },
+    {
+      "id": "src_ida_kahn_cwr",
+      "kind": "press",
+      "title": "'Death of Dr. Ida Kahn, Noted Chinese Woman Physician', The China Weekly Review (Shanghai), 14 November 1931 (notice read in full). Contemporary newspaper notice: she died at the Shanghai Sanitarium on 9 November 1931, was superintendent of the Nanchang Methodist Women's Hospital, and had often written for the Review, including a widely reprinted article on Communism in China.",
+      "url": "https://archive.org/details/per_china-monthly-review_the-china-weekly-review_1931-11-14_58_11"
+    }
+  ],
+  "rows": {
+    "proactive_agency": {
+      "score": 74,
+      "confidence": 0.62,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_ida_kahn_burton, src_ida_kahn_isham, src_ida_kahn_north | 1903-1913 | contemporary biography, society history, quoted outside assessment] In 1903 she left a new hospital in Jiujiang to open medical work in Nanchang, rented premises with local money, had a dispensary building and hospital land secured by 1906, and had a hospital building in use after her return from study abroad (Burton; Isham). Greene's 1925 assessment credits her and three peers with organising hospitals. The move answered an invitation from the city's gentry, which limits how far it was self-started."
+    },
+    "persistence": {
+      "score": 76,
+      "confidence": 0.6,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_ida_kahn_burton, src_ida_kahn_isham, src_ida_kahn_bdcc, src_ida_kahn_cwr | 1903-1931 | contemporary biography, society history, reference biography, newspaper notice] She reopened work in Nanchang after the 1906 disturbances, treated as many patients in the nine months the dispensary was open as in the whole previous year, and waited years for a hospital building; she was still its superintendent when she died in 1931. The length of service is confirmed across sources; the episodes of continuing through setbacks come mainly from Burton."
+    },
+    "mastery_orientation": {
+      "score": 74,
+      "confidence": 0.62,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_ida_kahn_burton, src_ida_kahn_isham, src_ida_kahn_bdcc, src_ida_kahn_hart | 1892-1920s | contemporary biography, society history, reference biography, missionary biography] After twelve years of practice she returned to study at Northwestern University, then took a course in tropical medicine in London (1910); earlier she had prepared for and completed medical training at Michigan, and the society history records later months of study in New York. Several separate episodes of renewed study support the pattern."
+    },
+    "resourcefulness": {
+      "score": 72,
+      "confidence": 0.56,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_ida_kahn_burton, src_ida_kahn_isham | 1903-1918 | contemporary biography, society history] With only her salary paid by the society, she ran the Nanchang work on fees, subscriptions and local gifts, raising a dispensary building in 1905; during the First World War, when costs threatened the work, she left a young doctor in charge, took a government hospital post in Tianjin and put that salary into Nanchang. Both accounts come from the missionary circle and rest partly on her own reports."
+    },
+    "impact_motivation": {
+      "score": 70,
+      "confidence": 0.52,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_ida_kahn_burton, src_ida_kahn_isham | 1892-1918 | contemporary biography, society history] She chose a city that her own letter described as having no educated physician over a better equipped post, wrote of grief at having to refuse medicines to the poor, and later directed a second salary to the hospital. The stated motive rests on her own words as quoted by an admiring biographer, with the salary episode as separate conduct."
+    },
+    "discipline": {
+      "score": 68,
+      "confidence": 0.5,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_ida_kahn_burton | 1896-1911 | contemporary biography] Burton reports that she completed three years of college work in two by studying through summers, and that in Nanchang she kept the dispensary running every day of the year with two nurses she had trained. Both facts come from one admiring biography."
+    },
+    "leadership_drive": {
+      "score": 66,
+      "confidence": 0.54,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_ida_kahn_burton, src_ida_kahn_isham, src_ida_kahn_cwr | 1903-1931 | contemporary biography, society history, newspaper notice] She took sole charge of a new medical station in 1903, trained her own nurses and remained head of the hospital until her death. These show repeated acceptance of responsibility; little is recorded about how she directed staff."
+    },
+    "cross_domain_range": {
+      "score": 66,
+      "confidence": 0.55,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_ida_kahn_hart, src_ida_kahn_compass, src_ida_kahn_bdcc, src_ida_kahn_cwr | 1908-1931 | missionary biography, society pamphlet, reference biography, newspaper notice] Alongside medicine she took a degree in literature, cultivated hospital grounds that two accounts single out, collecting trees from several continents, and wrote for the press. These are real activities outside medicine, though none is shown as a second body of expert work."
+    },
+    "persuasiveness": {
+      "score": 64,
+      "confidence": 0.5,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_ida_kahn_hart, src_ida_kahn_burton, src_ida_kahn_north | 1899-1925 | missionary biography, contemporary biography, quoted outside assessment] A missionary biography relates that gentry who urged her to leave the church did not repeat the request after hearing her answer; Burton records a strong impression made by her 1900 conference address against the sale of girls; Greene noted unusual success in winning local confidence and support. The accounts are brief and mostly sympathetic."
+    },
+    "risk_tolerance": {
+      "score": 66,
+      "confidence": 0.52,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_ida_kahn_burton | 1903-1912 | contemporary biography] Burton records that she began self-supporting work in an unfamiliar city, stayed until the last possible moment during violent disturbances in 1906, and refused to leave during the 1911 Revolution when most missionaries withdrew. Separate episodes, all reported by one biography."
+    },
+    "detail_orientation": {
+      "score": 64,
+      "confidence": 0.44,
+      "evidenceType": "inference",
+      "impact": "advantage",
+      "rationale": "[src_ida_kahn_burton | 1903-1910 | contemporary biography] She insisted on pure drugs in clean, carefully labelled bottles despite tight funds, and a Northwestern professor quoted by Burton called her very accurate as a student. Two remarks within one biography."
+    },
+    "collaboration": {
+      "score": 62,
+      "confidence": 0.5,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_ida_kahn_burton, src_ida_kahn_north, src_ida_kahn_isham | 1896-1927 | contemporary biography, quoted outside assessment, society history] In Jiujiang she and Mary Stone shared one practice and took turns on country journeys; in Nanchang she worked with local donors, and the society history says she mediated between officials and foreigners after 1925. Day-to-day working relations are thinly described."
+    },
+    "planning_orientation": {
+      "score": 60,
+      "confidence": 0.45,
+      "evidenceType": "inference",
+      "impact": "advantage",
+      "rationale": "[src_ida_kahn_burton | 1905-1906 | contemporary biography] Her 1905 address proposed sending selected students to larger centres for full medical training instead of half-training assistants, and she had donated property placed in the society's name so the work would last. Both come from one biography, one of them as her own words."
+    }
+  },
+  "localization": {
+    "displayNames": {
+      "ko-KR": "아이다 칸"
+    }
+  },
+  "portrait": {
+    "status": "found",
+    "url": "/portraits/ida-kahn-unknown-1912.jpg",
+    "width": 621,
+    "height": 1000,
+    "source": "Photographic plate captioned 'Dr. Ida Kahn' (photographer not credited) in Margaret E. Burton, Notable Women of Modern China (New York: Fleming H. Revell, 1912), facing page 115. File taken from the Project Gutenberg eBook 14492 image (757 x 1201 pixels, official mirror), cropped to remove the printed frame and reduced to 621 x 1000; not upscaled.",
+    "license": "Public domain in the United States (published in the United States in 1912)",
+    "licenseUrl": "https://gutenberg.pglaf.org/1/4/4/9/14492/old/14492-8.txt",
+    "attribution": "Photographer unknown; plate from Margaret E. Burton, Notable Women of Modern China (1912), digitised for Project Gutenberg",
+    "attributionUrl": "https://gutenberg.pglaf.org/1/4/4/9/14492/14492-h/14492-h.htm",
+    "creator": "Unknown photographer; published in Margaret E. Burton's book",
+    "date": "1912 (publication; photograph taken in or before 1912)",
+    "kind": "likeness",
+    "sourcePageUrl": "https://gutenberg.pglaf.org/1/4/4/9/14492/14492-h/14492-h.htm"
+  },
+  "provenance": {
+    "createdAt": "2026-11-30T00:00:00Z",
+    "updatedAt": "2026-11-30T00:00:00Z",
+    "processedBy": "agent",
+    "notes": "portrait_preflight: lead grade PLAUSIBLE (Stage B file: strong); the lead SURVIVED (same 1912 Burton plate) with a changed file route. The plate was viewed on the page scan (Internet Archive notablewomenofmo00burtrich, leaf 128, printed caption 'Dr. Ida Kahn', facing page 115). Because the Internet Archive Terms of Use (31 Dec 2014, read) grant access for scholarship and research purposes only, the shipped file was taken from the independent Project Gutenberg edition instead (official mirror; its licence says no one owns a United States copyright in works made from public-domain print editions and they may be copied and distributed without permission or royalties; Project Gutenberg trademark terms govern redistribution under its name). Wikimedia 'Kang Cheng.jpg' is byte-identical to that edition's 400 x 635 thumbnail. Rights basis: published in the United States in 1912; photographer unknown. Kind likeness. IDENTITY: QID verified live 2026-11-30. Death year 1931 from the China Weekly Review notice of 14 November 1931 (died 9 November), also the 1936 society history; the Biographical Dictionary of Chinese Christianity and its reprints give 1930 and are not followed. KOREAN NAME 아이다 칸 is a transliteration (no Korean usage found; no Sino-Korean reading of 康成 or 康愛德 used); flagged for lead review. REGION east_asia. ATTRIBUTION attributable. KEY CAVEAT: behavioural evidence is concentrated in the missionary circle that sponsored her (Burton, Howe by way of Hart, society histories), much of it quoting her own reports; Roger Greene's 1925 assessment (read only as quoted) and the 1931 newspaper notice are the outside voices. Confidence held at or below 0.62. Not opened: Connie Shemo's 2011 monograph and other modern scholarship (lending-restricted or unavailable), her archive file. No 'first Chinese woman doctor' claim is made (earlier American-trained Chinese women physicians existed). Health in later life and private family matters are not scored. Two first-pass rows (independence of judgement and tolerance for conflict) were removed in self-calibration because they leaned on the same single gentry anecdote already used for persuasion."
+  }
+}

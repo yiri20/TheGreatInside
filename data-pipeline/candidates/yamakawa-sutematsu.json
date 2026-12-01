@@ -1,0 +1,193 @@
+{
+  "schemaVersion": "candidate_v1",
+  "processingVersion": "scoring_rubric_v1",
+  "slug": "yamakawa-sutematsu",
+  "status": "evidence_approved",
+  "identity": {
+    "canonicalName": "Yamakawa Sutematsu",
+    "aliases": [
+      "Ōyama Sutematsu",
+      "Oyama Sutematsu",
+      "Sutematsu Yamakawa",
+      "Sutematsu Oyama",
+      "Stematz Yamakawa",
+      "山川捨松",
+      "大山捨松"
+    ],
+    "wikidataId": "Q3594061",
+    "birthYear": 1860,
+    "deathYear": 1919,
+    "isLiving": false,
+    "era": "19th_century",
+    "nationalityCodes": [
+      "JP"
+    ],
+    "regionCode": "east_asia"
+  },
+  "classification": {
+    "occupationIds": [
+      "philanthropist",
+      "educator"
+    ],
+    "fieldIds": [
+      "education",
+      "medicine",
+      "social_reform"
+    ],
+    "impactDomains": [
+      "educational",
+      "social",
+      "medical",
+      "historical"
+    ],
+    "tagIds": [
+      "advocate",
+      "organizer"
+    ],
+    "archetypeIds": [
+      "social_influencer",
+      "institution_builder"
+    ],
+    "newTagProposals": []
+  },
+  "sources": [
+    {
+      "id": "src_sutematsu_wikidata",
+      "kind": "wikidata",
+      "title": "Ōyama Sutematsu (Q3594061), checked live through the Wikidata API (2026-11-30): English label 'Ōyama Sutematsu', a human, born 16 March 1860, died 18 February 1919; Korean label 오야마 스테마쓰 with 야마카와 스테마쓰 among the Korean aliases. Orientation only; not used as support for any row.",
+      "url": "https://www.wikidata.org/wiki/Q3594061"
+    },
+    {
+      "id": "src_sutematsu_nipponica",
+      "kind": "biography",
+      "title": "Encyclopedia Nipponica (Shogakukan), entry on Ōyama Sutematsu by Kobiyama Rui, read in Japanese on Kotobank. CANONICAL SIGNIFICANCE SOURCE: born to an Aizu retainer family, lived through the Aizu war and the family's removal to Tonami, went to the United States in 1871 with Tsuda Umeko and others, studied at high school and the Vassar College regular course and had two months of nurse training in Connecticut, returned in 1882 and married Ōyama Iwao in 1883; led Japan's first charity bazaar and gave the proceeds to the Yūshi Kyōritsu Tokyo Hospital; served as a director of the Red Cross volunteer nursing association and of the Patriotic Women's Association, and helped Tsuda as a director of her English school; was widely misunderstood as the model for the unkind stepmother in a best-selling novel. Reference entry that cites Kuno Akiko's biography.",
+      "url": "https://kotobank.jp/word/%E5%A4%A7%E5%B1%B1%E6%8D%A8%E6%9D%BE"
+    },
+    {
+      "id": "src_sutematsu_vassar",
+      "kind": "institution",
+      "title": "Vassar Encyclopedia (Vassar College), 'Princess Ōyama, class of 1882' (read in full): the first Japanese woman to receive a college degree; sophomore class president and president of the Philaletheis society; graduated magna cum laude, third in her class, and read a thesis on British policy towards Japan at commencement; nearly forgot Japanese while abroad and took months to recover the spoken language; went to nursing school in New Haven for a summer; frustrated by the lack of professional openings for women in Japan, accepted marriage in 1883; planning committee of the Peeresses' School; volunteer nursing work in 1904-05; support for Tsuda Umeko's school. College institutional account drawing on college records, contemporary pieces and later biographers; admiring.",
+      "url": "https://vcencyclopedia.vassar.edu/distinguished-alumni/princess-oyama/"
+    },
+    {
+      "id": "src_sutematsu_nimura",
+      "kind": "biography",
+      "title": "Janice P. Nimura, excerpt 'At Vassar' from Daughters of the Samurai (W. W. Norton, 2015), published by Vassar, the Alumnae/i Quarterly (read in full): at her insistence she and Nagai Shige added Japanese to their course and spent an hour a day talking in it; a studious, reserved and ambitious student who wrote essays for the college paper; a teacher recalled her brilliant recitations when the class flagged; elected class president by the end of her first year and led the Founder's Day celebration; classmates and her Japanese companions looked to her as a leader. Independent narrative history based on college and family papers.",
+      "url": "https://vq.vassar.edu/issues/2015/02/web-extras/yesterday-extra.html"
+    },
+    {
+      "id": "src_sutematsu_jikei",
+      "kind": "institution",
+      "title": "Matsuda Makoto (professor emeritus, Jikei University School of Medicine), article on the physicians who helped reform the Jikei hospital, Tokyo Jikeikai Medical Journal 118 (2003), 171-174 (read in Japanese): in May 1884 thirteen women of the peerage, among them Countess Ōyama Sutematsu, formed a women's charity society to raise treatment funds for the Yūshi Kyōritsu Tokyo Hospital; its bazaars at the Rokumeikan in 1884 and 1885 raised 15,000 yen, given to the hospital and used mainly to build the nurse training school. Hospital-side institutional history; gives the credit to the committee as a group.",
+      "url": "https://ir.jikei.ac.jp/record/506/files/118-3-171.pdf"
+    },
+    {
+      "id": "src_sutematsu_franklin",
+      "kind": "press",
+      "title": "Eleanor Franklin, special correspondent, 'Story of Marchioness Oyama, Wife of Japan's Great Field Marshal', Leslie's Weekly, 29 June 1905 (Internet Archive scan, article read in full from the text layer): contemporary account based on conversations with her; reports that she had regular days nursing at the Red Cross hospital and spent other full days making bandages and first-aid packets, patiently answered two American journalists who took her for an ordinary nurse, followed surgical work closely, and was raising several thousand silkworms so the silk could make foot wrappings for soldiers in Manchuria. Admiring magazine feature written in wartime.",
+      "url": "https://archive.org/details/sim_leslies-weekly_1905-06-29_100_2599"
+    },
+    {
+      "id": "src_sutematsu_mccaul",
+      "kind": "archive",
+      "title": "Ethel McCaul, Under the Care of the Japanese War Office (London: Cassell, 1904), eyewitness account by a visiting British Red Cross nurse (passages about Marchioness Ōyama read from the Internet Archive text): she twice interpreted the author's addresses to meetings of the Japanese Red Cross and its Ladies' Volunteer Nursing Association, was described as working very hard with two other leading women, and came to see the author off on behalf of a women's patriotic society two days before her husband left for the front.",
+      "url": "https://archive.org/details/in.ernet.dli.2015.43188"
+    },
+    {
+      "id": "src_sutematsu_burton",
+      "kind": "biography",
+      "title": "Margaret E. Burton, The Education of Women in Japan (New York: Fleming H. Revell, 1914), passages read from the Internet Archive text: Tsuda Umeko's English school opened in September 1900 with a very small staff and Princess Ōyama as honorary adviser; a Japanese support committee headed by her was active for the school; the Red Cross Ladies' Nursing Association did large wartime work in 1904-05 under several leading women including Marchioness Ōyama, with weekly lectures, bandaging lessons and bandage making. Contemporary survey by an American writer sympathetic to missionary and private girls' education.",
+      "url": "https://archive.org/details/educationofwomen00burt"
+    },
+    {
+      "id": "src_sutematsu_serai",
+      "kind": "press",
+      "title": "Yajima Yukihiko, Serai (Shogakukan) feature on the last years of Ōyama Sutematsu (2026, read in Japanese), citing Kuno Akiko's biography, Janice Nimura and a third book: quotes her letters to her American foster sister Alice Bacon proposing that they teach together in Japan and, later, explaining that she weighed her marriage for her own sake as well as the country's; after returning she sought work through the education ministry; she brought Bacon to Japan to teach at the Peeresses' School, advised Tsuda's school from its founding and sought donations from America; after her husband's death she kept up her work as a school director and in early 1919 persuaded Tsuji Matsu to serve as acting principal. Popular magazine retelling that depends largely on one biographer.",
+      "url": "https://serai.jp/hobby/1270913"
+    }
+  ],
+  "rows": {
+    "proactive_agency": {
+      "score": 70,
+      "confidence": 0.56,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_sutematsu_nimura, src_sutematsu_serai, src_sutematsu_nipponica, src_sutematsu_jikei | 1878-1919 | narrative history excerpt, magazine feature, reference biography, hospital history] Several separate steps were taken on her own initiative or with her active part: she insisted that she and her companion keep practising Japanese at Vassar, wrote to Alice Bacon proposing a school before leaving the United States, went to the education ministry to look for work, took part in forming the 1884 women's charity society for the hospital, and in 1919 went to recruit an acting principal for Tsuda's school. The reference entry says she led the bazaar, while the hospital history credits a committee of thirteen, and the more personal initiatives rest mostly on accounts that follow one biographer."
+    },
+    "impact_motivation": {
+      "score": 70,
+      "confidence": 0.58,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_sutematsu_serai, src_sutematsu_franklin, src_sutematsu_burton, src_sutematsu_jikei | 1882-1919 | magazine feature, contemporary magazine, contemporary survey, hospital history] Letters quoted by a later writer show her wanting to work for Japan through teaching, and her conduct over decades is consistent with this: charity fundraising for hospital care in 1884, support for a girls' English school from 1900, and nursing, bandage work and silk raising for soldiers in 1905. The stated motives are her own words relayed through one biography; the actions are reported by contemporary observers and a hospital history, though public service was also expected of a woman of her rank."
+    },
+    "adaptability": {
+      "score": 66,
+      "confidence": 0.5,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_sutematsu_nipponica, src_sutematsu_vassar, src_sutematsu_nimura, src_sutematsu_mccaul | 1871-1904 | reference biography, college account, narrative history excerpt, eyewitness account] Sent to the United States as a child after war and exile, she settled into an American household and college and became a class leader; returning in 1882 with little Japanese, she recovered the spoken language over months and built a new public role in Tokyo society, later interpreting for a British visitor. The moves were largely decided for her, she did not regain fluent literacy, and she voiced frustration at the lack of work, so the score is moderate."
+    },
+    "leadership_drive": {
+      "score": 62,
+      "confidence": 0.5,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_sutematsu_nimura, src_sutematsu_vassar, src_sutematsu_burton, src_sutematsu_nipponica | 1879-1914 | narrative history excerpt, college account, contemporary survey, reference biography] Classmates elected her class president and she led a college literary society; later she headed a Japanese support committee for Tsuda's school and held director posts in nursing and women's associations. The college offices show others turning to her; several later posts also reflect her husband's high rank, and little is recorded about how actively she sought them."
+    },
+    "collaboration": {
+      "score": 64,
+      "confidence": 0.5,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_sutematsu_jikei, src_sutematsu_mccaul, src_sutematsu_burton, src_sutematsu_serai | 1884-1914 | hospital history, eyewitness account, contemporary survey, magazine feature] Her best documented public work was done with others: a thirteen-member charity committee in 1884, Red Cross and volunteer nursing work alongside other leading women in 1904-05, and a long partnership with Tsuda Umeko and Alice Bacon around girls' education. The sources record shared undertakings more than her own way of working with colleagues."
+    },
+    "persistence": {
+      "score": 64,
+      "confidence": 0.48,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_sutematsu_serai, src_sutematsu_burton, src_sutematsu_nipponica | 1882-1919 | magazine feature, contemporary survey, reference biography] A wish to open a school, voiced in a letter around the end of her studies, reappears in her advisory and committee work for Tsuda's school from 1900 and in her work as a director until her death in 1919. The long arc linking the early letter to the later role depends mainly on accounts that follow one biographer."
+    },
+    "discipline": {
+      "score": 60,
+      "confidence": 0.45,
+      "evidenceType": "inference",
+      "impact": "advantage",
+      "rationale": "[src_sutematsu_nimura, src_sutematsu_vassar | 1878-1882 | narrative history excerpt, college account] At Vassar she kept a daily hour of Japanese practice with her companion on top of a full course, and she is described as a studious pupil who finished third in her class. The daily routine comes from a single historian, and class rank is a result rather than a direct view of her habits."
+    },
+    "resourcefulness": {
+      "score": 58,
+      "confidence": 0.4,
+      "evidenceType": "inference",
+      "impact": "advantage",
+      "rationale": "[src_sutematsu_franklin, src_sutematsu_jikei, src_sutematsu_nipponica | 1884-1905 | contemporary magazine, hospital history, reference biography] Raising silkworms at home to supply material for soldiers' foot wrappings, and helping to use charity bazaars to finance hospital care, are consistent with finding practical means where funds or supplies were short. The silkworm episode rests on one reporter, and the bazaar was a shared committee effort."
+    }
+  },
+  "localization": {
+    "displayNames": {
+      "ko-KR": "야마카와 스테마쓰"
+    }
+  },
+  "portrait": {
+    "status": "found",
+    "url": "/portraits/yamakawa-sutematsu-unknown-1903.jpg",
+    "width": 455,
+    "height": 590,
+    "source": "Halftone photographic portrait (photographer not named) from the plate of ministers' wives in Iwasaki Sodo, Meiji daijin no fujin (Tokyo: Daigakukan, April 1903), National Diet Library Digital Collections item 778815 (rights mark: Public Domain Mark), as presented on the library's 'Portraits of Modern Japanese Historical Figures' page for Ōyama Sutematsu. The file is the library's 455 x 590 pixel image, used as is: not resized and not upscaled.",
+    "license": "Public domain: published in Japan in April 1903 (copyright expired; published in the United States' public domain period before 1931); National Diet Library item record carries the Public Domain Mark and the library states that the exhibition's portraits may be reused without application, with credit",
+    "licenseUrl": "https://www.ndl.go.jp/portrait/about/",
+    "attribution": "Photographer unknown; from Iwasaki Sodo, Meiji daijin no fujin (Daigakukan, 1903). Source: National Diet Library, Japan, Portraits of Modern Japanese Historical Figures (https://www.ndl.go.jp/portrait/).",
+    "attributionUrl": "https://www.ndl.go.jp/portrait/datas/246",
+    "creator": "Unknown photographer; reproduced in Iwasaki Sodo, Meiji daijin no fujin",
+    "date": "published April 1903 (date of the sitting not recorded)",
+    "kind": "likeness",
+    "sourcePageUrl": "https://www.ndl.go.jp/portrait/datas/246"
+  },
+  "provenance": {
+    "createdAt": "2026-11-30T00:00:00Z",
+    "updatedAt": "2026-11-30T00:00:00Z",
+    "processedBy": "agent",
+    "notes": "PORTRAIT: preflight grade STRONG; the lead (NDL exhibition portrait, item 246) survived. Verified 2026-11-30: the exhibition page (rendered) gives the source as Meiji daijin no fujin, Iwasaki Sodo, Daigakukan, April 1903, and links NDL Digital Collections pid 778815, frame 11; the item API shows permission rule 'internet' and rights code 'pdm'. The plate on frame 11 carries four oval portraits and a four-name caption; read in right-to-left column order the left column names the wife of Marquis Ōyama Iwao (top) and the wife of Viscount Aoki Shūzō (bottom), and the bottom-left oval is a European woman (consistent with Aoki's German wife), which fixes the top-left oval, the one the library uses, as Ōyama's wife. Exhibition terms and the library's reuse page were read: free reuse, credit requested. Unknown photographer, so the basis is age of publication, not creator death. Low-resolution halftone. PREFLIGHT: QID verified live (Wikidata API) Q3594061, label 'Ōyama Sutematsu', human, born 1860-03-16, died 1919-02-18. The National Diet Library gives the birth date as 14 February 1860 (calendar conversion differs); only the year is used. NAME: production name Yamakawa Sutematsu as assigned; Ōyama is her married name. KOREAN NAME: 야마카와 스테마쓰 (Wikidata Korean alias; the Korean label is the married name 오야마 스테마쓰). ATTRIBUTION: attributable. CANONICAL SIGNIFICANCE SOURCE: Encyclopedia Nipponica entry by Kobiyama Rui. SOURCE LIMITS: the Serai feature, and in part the reference entry and the college encyclopedia, draw on Kuno Akiko's biography (not opened); the Vassar finding aid and her papers sit behind a challenge page and were not accessed. Contemporary non-self observers: Franklin (1905), McCaul (1904), Burton (1914). Accounts differ on the 1884 bazaar (the reference entry says she led it; the hospital history credits a thirteen-member committee) and on her nurse training (the library biography says she obtained a nursing licence; others describe about two months or one summer of training), so no licence is claimed. ZERO POLITICS: her husband's military and political offices and her court-society role are context and unscored. SELF-CALIBRATION: eight rows scored, all eight lowered, none raised."
+  }
+}

@@ -81,6 +81,7 @@ import { ROSTER_67 } from "./roster67.js";
 import { ROSTER_68 } from "./roster68.js";
 import { ROSTER_69 } from "./roster69.js";
 import { ROSTER_70 } from "./roster70.js";
+import { ROSTER_71 } from "./roster71.js";
 import { PERSON_EDITORIAL } from "./editorial.js";
 
 const seeds: PersonSeed[] = [
@@ -1265,6 +1266,7 @@ const ALL_ROSTERS: readonly Person[] = [
   ...ROSTER_68,
   ...ROSTER_69,
   ...ROSTER_70,
+  ...ROSTER_71,
 ];
 
 /**
