@@ -1,0 +1,160 @@
+{
+  "schemaVersion": "candidate_v1",
+  "processingVersion": "scoring_rubric_v1",
+  "slug": "florence-mills",
+  "status": "evidence_approved",
+  "identity": {
+    "canonicalName": "Florence Mills",
+    "aliases": [
+      "Florence Winfrey",
+      "Florence Winfree",
+      "Queen of Happiness"
+    ],
+    "wikidataId": "Q543182",
+    "birthYear": 1896,
+    "deathYear": 1927,
+    "isLiving": false,
+    "era": "20th_century",
+    "nationalityCodes": [
+      "US"
+    ],
+    "regionCode": "north_america"
+  },
+  "classification": {
+    "occupationIds": [
+      "singer",
+      "dancer",
+      "entertainer"
+    ],
+    "fieldIds": [
+      "music",
+      "dance"
+    ],
+    "impactDomains": [
+      "artistic",
+      "cultural",
+      "social"
+    ],
+    "tagIds": [
+      "overcame_adversity",
+      "advocate"
+    ],
+    "archetypeIds": [
+      "creative_creator",
+      "social_influencer"
+    ],
+    "newTagProposals": []
+  },
+  "sources": [
+    {
+      "id": "src_mills_wikidata",
+      "kind": "wikidata",
+      "title": "Florence Mills (Q543182), verified live via the Wikidata API (2026-12-02): English label 'Florence Mills', description 'African American cabaret singer, dancer, and comedian (1896-1927)', instance of human, citizen of the United States, born 25 January 1896 (a second birth-date value gives 1895), died 1 November 1927, Korean label 플로렌스 밀스 (no Korean Wikipedia article; sitelinks are English, German and French). Orientation only; not used as support for any row.",
+      "url": "https://www.wikidata.org/wiki/Q543182"
+    },
+    {
+      "id": "src_mills_britannica",
+      "kind": "biography",
+      "title": "Encyclopaedia Britannica, 'Florence Mills' (Britannica editors; read in full). CANONICAL SIGNIFICANCE SOURCE: calls her an American singer and dancer, a leading performer of the Jazz Age and the Harlem Renaissance who paved the way for African Americans in mainstream theatre; says she made her stage debut about age five, formed a vaudeville act with her sisters in 1910, won the lead in Shuffle Along in 1921, appeared in Plantation Revue (1922) and Dover Street to Dixie in London (1923), declined a Ziegfeld Follies role in order to start an all-Black revue, took Blackbirds (1926) to Paris and London with 'I'm a Little Blackbird Looking for a Bluebird' as her trademark song, and died in 1927 with some 150,000 mourners at her funeral. Reference entry; gives 1896 as birth year.",
+      "url": "https://www.britannica.com/biography/Florence-Mills"
+    },
+    {
+      "id": "src_mills_nypl",
+      "kind": "institution",
+      "title": "New York Public Library, Schomburg Center for Research in Black Culture, finding aid for the 'Florence Mills collection, 1896-1974' (Sc MG 599; read in full). Archive-based biographical note: stage debut as 'Baby Florence Mills' at about eight in Sons of Ham, a vaudeville trio with her sisters from 1910, the Panama Trio, her replacement of Gertrude Saunders as lead of Shuffle Along in 1921, Lew Leslie's Plantation Revue (1922), the London run of Dover Street to Dixie, From Dixie to Broadway (New York, 1924), Blackbirds (1926) in London and Paris, return to New York on 12 October 1927 and death on 1 November 1927 after an operation, with about 5,000 at the funeral and a reported 100,000 along the route; the collection holds letters, contracts, programmes and clippings donated by her widower. Gives her marriage as 1923; the record itself shows three different birth years (1886, 1895 and 1896) in its headings, so no birth year is taken from it.",
+      "url": "https://archives.nypl.org/scm/20856"
+    },
+    {
+      "id": "src_mills_bressey",
+      "kind": "institution",
+      "title": "Caroline Bressey and Gemma Romain, 'Staging race: Florence Mills, celebrity, identity and performance in 1920s Britain', Women's History Review (2019) (UCL author preprint PDF read in full). Independent scholarly article built on Mills's own papers, British newspapers and four fan letters: describes the 1923 lobbying by British performers' and musicians' unions against an all-Black cast and the compromise that confined her company to the second half of Dover Street to Dixie, her 1926-27 Blackbirds celebrity in Britain, her Sunday Chronicle essay of 1926 on racial prejudice, her remarks to a Daily News reporter about why she worked on stage, charity performances and hospital visits, and a 1927 Liberian Consulate remark about her stand against racial antipathy.",
+      "url": "https://discovery.ucl.ac.uk/id/eprint/10055443/1/Bressey_Pre%20proof%20for%20upload%20-%20Staging%20Race%20(003).pdf"
+    },
+    {
+      "id": "src_mills_kapurch",
+      "kind": "biography",
+      "title": "Katie Kapurch and Jon Marc Smith, 'Blackbird: How Black Musicians Sang the Beatles into Being and Sang Back to Them Ever After' (Penn State University Press, 2023), chapter 3 'I'm a Little Blackbird: Florence Mills, Blackbirds of the Harlem Renaissance, and the Beatles' Jazz Age Predecessors' (open-access PDF read; chapter read in full). Scholarly music history: quotes Mills's own words from interviews and her essay 'The Soul of the Negro', discusses the song's plea for racial tolerance with Zakiya Adair and Stephanie Doktor, reports (citing Doktor) Black-press stories that she refused to lead a play said to degrade the race and refused to leave her Black cast at a dinner for white guests, cites her biographer Bill Egan on Ziegfeld and on the song, and notes that Lew Leslie's revues drew on blackface minstrel tropes.",
+      "url": "https://www.psupress.org/unlocked/Content/KapurchKatieBlackbirdOA.pdf"
+    },
+    {
+      "id": "src_mills_gale",
+      "kind": "biography",
+      "title": "Contemporary Black Biography (Gale), 'Mills, Florence 1896-1927', Encyclopedia.com (entry by Carol Brennan, read in full; it draws on Notable Black American Women and other standard references). Says the 1923 London cast treated her badly until her singing won a fervent ovation, that From Dixie to Broadway (1924) was the first African American musical comedy in an established Broadway theatre, that in June 1925 she was the first African American woman to headline at the Palace Theatre (quoting Richard Newman on money, billing and courtesy), that the heavy Blackbirds schedule broke her health, that the Harlem funeral was estimated at 5,000 inside with 150,000 outside, and that Harlem knew she never forgot her roots.",
+      "url": "https://www.encyclopedia.com/education/news-wires-white-papers-and-books/mills-florence-1896-1927"
+    },
+    {
+      "id": "src_mills_blackpast",
+      "kind": "biography",
+      "title": "Zakiya Adair, 'Florence Mills (1896-1927)', BlackPast.org (online reference entry, 22 September 2008; read in full; it lists Bill Egan's biography as its source). Says she was born Florence Winfrey in Washington, D.C., formed the Mills Sisters, replaced Gertrude Saunders in Shuffle Along in 1921, starred in Plantation Revue (1922), Dover Street to Dixie (1923), Dixie to Broadway (1924) and Blackbirds (1926), became ill with tuberculosis during a tour of more than 250 performances and died on 1 November 1927 after surgery, with three thousand fans at her Harlem funeral; its figures differ from other sources on funeral size and illness.",
+      "url": "https://blackpast.org/african-american-history/mills-florence-1896-1927/"
+    },
+    {
+      "id": "src_mills_egan",
+      "kind": "biography",
+      "title": "Bill Egan, 'Biography' page of the website florencemills.com (read in full). The site of the author of the standard full-length biography 'Florence Mills: Harlem Jazz Queen' (Scarecrow Press, 2004); a dated year-by-year chronology covering her childhood, the lean vaudeville years, Shuffle Along, the Plantation Revue, London, the Palace, the Aeolian Hall concert of 1926 with William Grant Still's music, Blackbirds in Paris and London, charity work, her promotion of the NAACP, and her death. Admiring, partisan fan-biographer website; its marriage date (1921) and other details differ from the finding aid.",
+      "url": "http://www.florencemills.com/biography.htm"
+    },
+    {
+      "id": "src_mills_hughes",
+      "kind": "biography",
+      "title": "Langston Hughes, 'The Big Sea' (1940), chapter 'When the Negro Was in Vogue' (chapter read on the Toronto Metropolitan University library pressbook). Contemporary witness memoir: describes Shuffle Along as the start of the Negro vogue of the 1920s and says 'Florence Mills skyrocketed to fame in the second act'; the memoir is a recollection written years later and also places Josephine Baker in the chorus, so it is used only for her breakthrough in the show.",
+      "url": "https://pressbooks.library.torontomu.ca/thebigsea/chapter/when-the-negro-was-in-vogue/"
+    }
+  ],
+  "rows": {
+    "persistence": {
+      "score": 66,
+      "confidence": 0.52,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_mills_bressey, src_mills_gale, src_mills_nypl | 1910-1927 | scholarly article, Gale biographical entry, archive finding aid] Bressey and Romain report that in 1923 the actors', variety artists', musicians' and theatre employees' unions lobbied against an all-Black cast in London, that a compromise confined her company to the second half of the show, and that a fan wrote that he admired how she carried on performing in the face of press racism; Gale says the British cast treated her badly until her singing won an ovation and that the Blackbirds schedule broke her health in 1927; the finding aid places her on the stage from childhood and in touring acts from 1910 until 1921. A long career with documented setbacks supports a lean, but the sources are of one standard lineage, one fan's remark carries part of the 1923 account, and exhaustion from a punishing schedule is not the same as persistence. SELF-CALIBRATION (agent): lowered from 70 / 0.56 because the long career is partly outcome, and the hostile-reception detail rests on one scholarly article."
+    },
+    "conflict_tolerance": {
+      "score": 58,
+      "confidence": 0.46,
+      "evidenceType": "inference",
+      "impact": "advantage",
+      "rationale": "[src_mills_bressey, src_mills_kapurch | 1923-1927 | scholarly article, scholarly book chapter] Bressey and Romain call her an outspoken critic of racism, who wrote on prejudice in a 1926 newspaper essay and whom a Liberian consulate described in 1927 as always doing her bit against racial antipathy; Kapurch and Smith, citing Stephanie Doktor, say Black-press stories reported that she refused a lead in a play said to degrade the race and refused to leave her Black cast members at a dinner to join white guests (reported stories, not independently documented). She also performed on through the organised hostility of 1923. The public stance is documented in her own words, but how she handled direct confrontation rests on press stories passed on by two scholars. CONCENTRATION (agent): lowered from 64 / 0.52 strong inference to 58 / 0.46 inference because the evidence is essentially one scholarly and press-archive family."
+    },
+    "impact_motivation": {
+      "score": 66,
+      "confidence": 0.52,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_mills_bressey, src_mills_kapurch, src_mills_gale, src_mills_britannica | 1923-1927 | scholarly article, scholarly book chapter, Gale biographical entry, reference entry] In words quoted by both scholarly sources she said the stage was the quickest way of showing white people that Black people are very like them, that she wanted to help coloured people, and that her success made people think better of other Black people; Bressey and Romain add charity performances and hospital visits (some reported only after her death), and Gale says Harlem knew she never forgot her roots. Britannica says she declined a Ziegfeld Follies role in order to start an all-Black revue, and her biographer Egan (quoted by Kapurch and Smith) says she used her new status to benefit fellow Black performers, but the sources frame the Ziegfeld decision differently (Egan says the producer Lew Leslie persuaded her to stay with him). Most of this is her own statements and one biographer's reading. SELF-CALIBRATION (agent): lowered from 72 / 0.58 because it is mostly self-report."
+    },
+    "social_assertiveness": {
+      "score": 58,
+      "confidence": 0.44,
+      "evidenceType": "inference",
+      "impact": "advantage",
+      "rationale": "[src_mills_bressey, src_mills_kapurch | 1926-1927 | scholarly article, scholarly book chapter] She wrote a 1926 newspaper essay on prejudice and an essay titled 'The Soul of the Negro' (dated 1926 by Bressey and Romain and 'just before her death' by Kapurch and Smith), gave London interviews naming specific inequalities, and, according to a scholar cited by Bressey and Romain, was known for plain speaking about white oppression off stage. The instances are documented, but nearly all come through two scholars drawing on the same press archive and her own writing, and no independent description of her manner in a room appears in the sources read. CONCENTRATION (agent): lowered from 66 / 0.52 strong inference to 58 / 0.44 inference."
+    }
+  },
+  "localization": {
+    "displayNames": {
+      "ko-KR": "플로렌스 밀스"
+    }
+  },
+  "portrait": {
+    "status": "found",
+    "url": "/portraits/florence-mills-agence-rol-1923.jpg",
+    "width": 702,
+    "height": 1000,
+    "source": "Press photograph 'Miss Florence Mills' by the Paris press-photo agency Agence Rol (the individual photographer is not named by the holder; a partly cut-off studio signature beginning 'APE' appears at lower right on the negative), May 1923, reference Rol 83264, glass negative 18 x 13 cm, Bibliotheque nationale de France, departement Estampes et photographie, EI-13 (1009), digitised on Gallica (ark:/12148/btv1b53106487h). The BnF catalogue notice (cb44377953r) gives the title naming her and the subject heading 'Mills, Florence (1896-1927) -- Portraits'; the negative itself carries the handwritten agency number 'Rol 83264' matching the holder reference. The Gallica OAI record states the rights as 'domaine public' / 'public domain'. The original scan (6078 x 8426 pixels, taken from the Gallica IIIF image service) was cropped to the picture area (5440 x 7750, removing the negative's frame and edge labels) and reduced to 702 x 1000 pixels, never enlarged.",
+    "license": "Public domain (item-level statement by the Bibliotheque nationale de France, Gallica OAI record); 1923 press photograph distributed by a Paris agency, so public domain in France by age and, as a work published in 1923, public domain in the United States; Gallica's terms allow free non-commercial reuse with the credit 'Source gallica.bnf.fr / Bibliotheque nationale de France' and charge for commercial reuse of its digitised content",
+    "licenseUrl": "https://gallica.bnf.fr/edit/und/conditions-dutilisation-des-contenus-de-gallica",
+    "attribution": "Source gallica.bnf.fr / Bibliotheque nationale de France; Agence Rol, press photograph, May 1923 (photographer not named); cropped to the picture and downscaled",
+    "attributionUrl": "https://gallica.bnf.fr/ark:/12148/btv1b53106487h",
+    "creator": "Agence Rol (commissioning agency; photographer not named)",
+    "date": "May 1923 (BnF catalogue)",
+    "kind": "likeness",
+    "sourcePageUrl": "https://gallica.bnf.fr/ark:/12148/btv1b53106487h"
+  },
+  "provenance": {
+    "createdAt": "2026-12-02T00:00:00Z",
+    "updatedAt": "2026-12-02T00:00:00Z",
+    "processedBy": "agent",
+    "notes": "portrait_preflight: PLAUSIBLE (Stage B) / lead SURVIVED: the Agence Rol press photograph (BnF Gallica btv1b53106487h) is the image used. Holder checks done by me through BnF public service endpoints (the Gallica page itself is behind a bot wall, which was not bypassed): the Gallica OAI record states dc:rights domaine public / public domain, title Miss Florence Mills : photographie de presse / Agence Rol, date 1923 (coverage mai 1923), reference Rol 83264, source BnF Estampes et photographie EI-13 (1009); the BnF catalogue notice cb44377953r (opened) gives the title, subject heading Mills, Florence (1896-1927) -- Portraits, glass negative 18 x 13 cm, typology Image de presse; the Gallica IIIF manifest gave the 6078 x 8426 original, downloaded from the IIIF image API. The negative carries the handwritten agency number Rol 83264, matching the holder reference; no name lettering. A partly cut-off studio signature beginning APE (possibly a New York studio; not read in full, not relied on) sits at lower right; the photographer is not named by the holder. Gallica terms (read live 2026-12-02): non-commercial reuse free with the credit Source gallica.bnf.fr / Bibliotheque nationale de France; commercial reuse of Gallica content is payable under a BnF licence. Shipped on the same Rol/Gallica basis as Roster62-64 and Alice Milliat (Roster72), flagged for the lead. Age-only path: press photograph distributed by a Paris agency in 1923, photographer unnamed (France, long expired; United States, published 1923, before 1931). Residual caveat: the underlying studio print behind the Rol copy was not traced, so its own first publication is not documented. Not used: NYPL Billy Rose publicity photograph (NYPL says it could not make a conclusive copyright determination), Bassano NPG x74707 (NPG says unauthorised reproduction prohibited, copyright claims noted), Steichen 1925 (issue citation not found). Kind likeness (age about 27). QID VERIFIED LIVE 2026-12-02: Q543182, human, born 1896-01-25 (second value 1895-01-25), died 1927-11-01, citizen of the United States, Korean label 플로렌스 밀스 (no Korean Wikipedia article). REGION north_america, ERA 20th_century. ATTRIBUTION limited_but_usable: no recordings or films of her survive, and much behavioural detail reaches us through press stories passed on by scholars and by her partisan biographer Bill Egan; the biography is not legend but is thin on directly observed behaviour. Sparse 4-row profile by design; scores at or below 66 and confidence at or below 0.52. SOURCES READ: Britannica, NYPL Schomburg finding aid, Bressey and Romain 2019 preprint (full), Kapurch and Smith 2023 chapter 3 (full), Gale Contemporary Black Biography entry, BlackPast, florencemills.com biography page, Hughes The Big Sea chapter; also read for orientation and not cited: New York Almanack, Biography.com, EBSCO Research Starters, Amsterdam News. NOT OPENED: Egan 2004 book, Brown Babylon Girls, Doktor dissertation, Oxford African American National Biography entry. FAMILIES: Egan biography lineage (BlackPast, Egan site, Kapurch quotes), Gale/Newman Notable Black American Women, Bressey and Romain archive-and-press scholarship, NYPL finding aid, Britannica reference, Hughes memoir. Conflicts not carded: birth year (1895 vs 1896), marriage year (1921 vs 1923), cause of death (appendicitis, pelvic tuberculosis, paralytic ileus), funeral crowd (3,000 to 5,000 inside; 100,000 to 150,000 outside), number of London performances, reason for turning down Ziegfeld, the blackbirds-over-the-funeral story (a newspaper report). Korean name 플로렌스 밀스 is the Wikidata ko label (authoritative-label)."
+  }
+}

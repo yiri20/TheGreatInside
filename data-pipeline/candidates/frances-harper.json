@@ -1,0 +1,191 @@
+{
+  "schemaVersion": "candidate_v1",
+  "processingVersion": "scoring_rubric_v1",
+  "slug": "frances-harper",
+  "status": "evidence_approved",
+  "identity": {
+    "canonicalName": "Frances Ellen Watkins Harper",
+    "aliases": [
+      "Frances Harper",
+      "Frances E. W. Harper",
+      "Frances Ellen Watkins"
+    ],
+    "wikidataId": "Q5478699",
+    "birthYear": 1825,
+    "deathYear": 1911,
+    "isLiving": false,
+    "era": "19th_century",
+    "nationalityCodes": [
+      "US"
+    ],
+    "regionCode": "north_america"
+  },
+  "classification": {
+    "occupationIds": [
+      "poet",
+      "writer",
+      "activist"
+    ],
+    "fieldIds": [
+      "literature",
+      "social_reform",
+      "civil_rights"
+    ],
+    "impactDomains": [
+      "literary",
+      "social",
+      "cultural"
+    ],
+    "tagIds": [
+      "advocate",
+      "communicator"
+    ],
+    "archetypeIds": [
+      "social_influencer",
+      "creative_creator"
+    ],
+    "newTagProposals": []
+  },
+  "sources": [
+    {
+      "id": "src_harper_wikidata",
+      "kind": "wikidata",
+      "title": "Frances Ellen Watkins Harper (Q5478699), verified live via the Wikidata API (2026-12-02): English label 'Frances Ellen Watkins Harper', description 'American writer', human, born 24 September 1825, died 20 or 22 February 1911 (two values recorded), citizen of the United States; Korean description present but no Korean label. Orientation only; not used as support for any row.",
+      "url": "https://www.wikidata.org/wiki/Q5478699"
+    },
+    {
+      "id": "src_harper_still",
+      "kind": "biography",
+      "title": "William Still, 'Frances Ellen Watkins Harper', chapter of The Underground Rail Road (Philadelphia: Porter and Coates, 1872), read from the Toronto Metropolitan University Pressbooks edition (about the first half read closely, to July 1867, and the rest including press notices of her lectures read in sampled passages). CONTEMPORARY ACCOUNT BY A COLLEAGUE: Still, the Philadelphia abolitionist who sheltered her, writes a sketch around her own letters: her childhood and early writing, teaching at Little York, the Maryland law of about 1853 and her pledge to the anti-slavery cause, her first lectures in 1854 and the Maine tour with a list of meetings, her gifts of money for the Underground Rail Road and for John Brown's men and wife, her wartime letters, her speaking tours of the Southern states after the war and newspaper notices of her lectures. Strongly admiring and built from her own letters, so partly self-report; it is also the only source here that sets out her activity day by day.",
+      "url": "https://pressbooks.library.torontomu.ca/theundergroundrailroad/?p=610"
+    },
+    {
+      "id": "src_harper_britannica",
+      "kind": "biography",
+      "title": "Encyclopaedia Britannica, 'Frances E.W. Harper' (read in full, most recently revised by Meg Matthias): author, orator and social reformer; Forest Leaves; teaching at Union Seminary near Columbus, Ohio and in Little York; the August 1854 New Bedford address and the Maine Anti-Slavery Society tour; lecturing across the East and Midwest 1856-1860 with readings from Poems on Miscellaneous Subjects; 'The Two Offers' (1859); Southern lecture tours after the war; Sketches of Southern Life (1872); WCTU work 1883-1890; the American Association of Education of Colored Youth (1894); the National Association of Colored Women (1896-1897); Iola Leroy (1892). CANONICAL SIGNIFICANCE SOURCE. Short reference article; notes her poetry was generally written in conventional rhymed quatrains with simple rhythm and biblical imagery.",
+      "url": "https://britannica.com/biography/Frances-E-W-Harper"
+    },
+    {
+      "id": "src_harper_poetryfoundation",
+      "kind": "institution",
+      "title": "Poetry Foundation, 'Frances Ellen Watkins Harper' biography (read in full): born free in Baltimore, raised by her aunt and uncle after her mother's death, schooled at her uncle's academy, domestic work in a Quaker household with access to books, two years of teaching, then a career as a traveling speaker; the list of her collections including Poems on Miscellaneous Subjects (1854), reprinted twenty times, and Sketches of Southern Life; 'The Two Offers' described as the first short story published by an African American; Iola Leroy; her WCTU, National Association of Colored Women and other offices. Institutional poet biography, admiring and brief.",
+      "url": "https://www.poetryfoundation.org/poets/frances-ellen-watkins-harper"
+    },
+    {
+      "id": "src_harper_loa",
+      "kind": "institution",
+      "title": "Library of America, Lift Every Voice (African American poetry archive), 'Frances E.W. Harper' biography (read in full): her uncle William Watkins's academy and her self-education; the Union Seminary post; the Maryland law and her move to Philadelphia and an Underground Railroad station; Poems on Miscellaneous Subjects (1854) and the rediscovered Forest Leaves; the 1858 streetcar sit-in; reports that she lectured in nearly every Southern state, could speak for up to two hours without notes ('it has been said') and was doubted as a speaker by some who could not believe she was a Black woman; the 1866 convention speech; objections to segregated WCTU chapters and the founding of the National Association of Colored Women; Iola Leroy as a corrective to plantation-tradition novels. Also the critical judgment that her poetry may not display the aesthetic genius of Phillis Wheatley or Albery Allson Whitman's dexterity, but was effective in using verse to facilitate political outcomes. Scholarly profile resting on Foster and Boyd; the most detailed modern source read.",
+      "url": "https://www.africanamericanpoetry.org/frances-e-w-harper"
+    },
+    {
+      "id": "src_harper_nwhm",
+      "kind": "institution",
+      "title": "National Women's History Museum, 'Frances Ellen Watkins Harper' biography by Kerri Lee Alexander, 2020 (read in full): her uncle's school and early reading; Forest Leaves; the Union Seminary and Little York posts; the Maryland law; living with William and Letitia Still; 'Eliza Harris' in The Liberator; Poems on Miscellaneous Subjects with an introduction by William Lloyd Garrison; lecturing 1854 onward; 'The Two Offers'; the 1866 speech 'We Are All Bound Up Together' at the National Woman's Rights Convention and the formation of the American Equal Rights Association; the split over the Fifteenth Amendment, which Harper and Frederick Douglass supported; her National Association of Colored Women and WCTU roles. Museum education biography based on Poetry Foundation, Bacon and the Catt Center, so not independent of them.",
+      "url": "https://www.womenshistory.org/education-resources/biographies/frances-ellen-watkins-harper"
+    },
+    {
+      "id": "src_harper_catt",
+      "kind": "institution",
+      "title": "Iowa State University, Carrie Chrisman Catt Center for Women and Politics, Archives of Women's Political Communication, 'Frances Ellen Watkins Harper' biography (read in full): her uncle's influence, Forest Leaves in 1845, the Union Seminary post, Maryland's law and her move to an Underground Railroad station, lecturing for the Maine Anti-Slavery Society, the statement that she gave a large share of her book proceeds to the Underground Railroad, the 1866 convention speech, Iola Leroy as one of the first novels published by a Black woman in the United States; also that critics and scholars regard her work as historically important with a respectable writing style, and that her straightforward style may have helped her popularity. Archive biography listing four of her speeches; carries a few dates that differ from other sources (husband's death 1863, daughter's birth 1862).",
+      "url": "https://awpc.cattcenter.iastate.edu/directory/frances-ellen-watkins-harper/"
+    }
+  ],
+  "rows": {
+    "persuasiveness": {
+      "score": 72,
+      "confidence": 0.52,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_harper_still, src_harper_loa, src_harper_britannica, src_harper_nwhm | 1854-1866 | contemporary biography, library profile, reference article, museum biography] Still reprints a Portland Daily Press notice of a roughly hour-and-a-half lecture after the war that calls the audience attentive and enthusiastic and ranks her above the lecturer Anna Dickinson, and lists dozens of meetings in Maine in six weeks of 1854 that he says were largely attended; the Library of America profile adds that she could speak for up to two hours without notes and that some doubted a Black woman could speak so well, both stated as report ('it has been said'); Britannica and the museum record the 1854 start and the 1866 convention speech. The record is reception reported by a friend and secondary summaries; no speech text was assessed for method. SELF-CALIBRATION (agent): lowered from 78 / 0.60 to 72 / 0.52 because the reception comes through Still's own selection and one reprinted newspaper notice, and the two-hour and disbelief details are hearsay."
+    },
+    "persistence": {
+      "score": 70,
+      "confidence": 0.54,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_harper_still, src_harper_loa, src_harper_britannica | 1854-1871 | contemporary biography, library profile, reference article] Still documents a year and a half of lecturing across the Eastern states from 1854, resumed lecturing after her husband's death in May 1864 (the library profile adds that his debts led to a court order to seize her farm), and travel through nearly every Southern state after the war, where Still says she never let fear make her disappoint an audience. Britannica gives the 1856-1860 tours and the post-war tours. Sustained over about seventeen years across three sources, but the account of her motives and hardships rests on her own letters through Still, and no source describes an abandoned effort. SELF-CALIBRATION (agent): lowered from 74 / 0.58 to 70 / 0.54 because two of the three sources lean on Still and her letters."
+    },
+    "impact_motivation": {
+      "score": 72,
+      "confidence": 0.54,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_harper_still, src_harper_catt | 1856-1867 | contemporary biography, archive biography] Still prints letters in which she sends money for the Underground Rail Road, five dollars of thirty for imprisoned rescuers, a box of food for John Brown's imprisoned men and a few dollars to Brown's wife, and tells Still she is able and willing to give from her lecture earnings; the Catt Center says she gave a large share of her book proceeds to the Underground Railroad. The giving is documented in her own words by a colleague who had every reason to praise her, and the Catt Center statement is uncited, so the evidence is not independent. SELF-CALIBRATION (agent): lowered from 76 / 0.58 to 72 / 0.54 because both sources trace to her letters and Still's record."
+    },
+    "conflict_tolerance": {
+      "score": 66,
+      "confidence": 0.5,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_harper_loa, src_harper_nwhm, src_harper_still | 1858-1869 | library profile, museum biography, contemporary biography] The Library of America profile reports she joined an 1858 sit-in against segregated streetcars in Philadelphia, objected to segregated chapters inside the WCTU and drew resentment from some white suffragists for her polished style; the museum says her 1866 speech urged the women's movement to include Black women and that, with Frederick Douglass, she supported the Fifteenth Amendment when the Equal Rights Association split; Still prints her letter describing a heated talk with a former slave dealer on a train. Most of this rests on one profile and a museum summary of the same scholarship. SELF-CALIBRATION (agent): lowered from 70 / 0.54 to 66 / 0.50 because the main claims come from one profile and its derivatives."
+    },
+    "risk_tolerance": {
+      "score": 64,
+      "confidence": 0.48,
+      "evidenceType": "inference",
+      "impact": "advantage",
+      "rationale": "[src_harper_still, src_harper_loa | 1856-1871 | contemporary biography, library profile] Still says she travelled across the South after the war, sometimes under the most trying and hazardous circumstances, and was often warned that it would be dangerous; her May 1867 letter says friends did not want her to speak at Sumter because of recent violence but she had promised and went; the library profile says she lectured in nearly every Southern state and had lived at an Underground Railroad station. The danger is Still's characterization and her own letter; no independent report of an incident is cited. SELF-CALIBRATION (agent): lowered from 68 / 0.52 strong_inference to 64 / 0.48 inference because the risk is described, not independently documented."
+    },
+    "proactive_agency": {
+      "score": 68,
+      "confidence": 0.52,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_harper_still, src_harper_poetryfoundation, src_harper_britannica | 1853-1896 | contemporary biography, institutional biography, reference article] After Maryland's law of about 1853 she wrote that she had pledged herself to the anti-slavery cause, left teaching for Philadelphia, visited the Anti-Slavery Office and began lecturing in 1854 (Still says her modesty kept her from pressing her claims, so she started on her own but patiently); the Poetry Foundation records the move from teaching to a speaking career, and Britannica records her later organizing work, leading the WCTU's work among Black women from 1883 to 1890 and helping organize the National Association of Colored Women in 1896. A self-started career and later organizing are documented, while her motives come through her letters. SELF-CALIBRATION (agent): reviewed after the concentration check and kept at 68 / 0.52 because three sources agree on the facts and the row is already moderate."
+    },
+    "social_assertiveness": {
+      "score": 62,
+      "confidence": 0.46,
+      "evidenceType": "inference",
+      "impact": "advantage",
+      "rationale": "[src_harper_loa, src_harper_nwhm | 1866-1896 | library profile, museum biography] The library profile says she objected to discrimination inside women's rights and temperance organizations and helped found the National Association of Colored Women in response; the museum says her 1866 speech urged inclusion of Black women in the suffrage fight. Both summaries come from the same scholarship and describe positions taken, not her manner in meetings. SELF-CALIBRATION (agent): lowered from 66 / 0.50 strong_inference to 62 / 0.46 inference for those reasons."
+    },
+    "collaboration": {
+      "score": 58,
+      "confidence": 0.46,
+      "evidenceType": "inference",
+      "impact": "advantage",
+      "rationale": "[src_harper_still, src_harper_nwhm, src_harper_loa | 1854-1896 | contemporary biography, museum biography, library profile] Still shows her sending money and letters to the Philadelphia Vigilance Committee through him and travelling and lodging with the Maine Anti-Slavery Society's agent in 1854; the museum and library profile list her as a co-founder of the National Association of Colored Women and a member of several women's organizations. These are affiliations and working relationships; no source describes how she worked with others. SELF-CALIBRATION (agent): lowered from 62 / 0.50 strong_inference to 58 / 0.46 inference because the record shows memberships rather than behaviour."
+    },
+    "independent_thinking": {
+      "score": 60,
+      "confidence": 0.44,
+      "evidenceType": "inference",
+      "impact": "advantage",
+      "rationale": "[src_harper_loa, src_harper_nwhm | 1866-1892 | library profile, museum biography] The library profile says Iola Leroy was written as a challenge and corrective to the plantation-tradition novels of white authors; the museum says she and Douglass supported the Fifteenth Amendment when the American Equal Rights Association split over it. Both are positions she took; neither source shows how she reached them. SELF-CALIBRATION (agent): lowered from 64 / 0.48 to 60 / 0.44 because both rest on one scholarly line and show a stance, not a process."
+    },
+    "curiosity": {
+      "score": 58,
+      "confidence": 0.42,
+      "evidenceType": "inference",
+      "impact": "advantage",
+      "rationale": "[src_harper_still, src_harper_loa, src_harper_poetryfoundation | 1839-1854 | contemporary biography, library profile, institutional biography] Still says she had an ardent thirst for knowledge and that, while working as a domestic, her hunger for books was met in snatched half-hours, and that in Philadelphia she read anti-slavery documents eagerly; the library profile and Poetry Foundation say her employer's book collection let her keep studying after her schooling ended at about thirteen. A documented reading habit for a limited period, drawn from one friend's account of her own letters. SELF-CALIBRATION (agent): lowered from 62 / 0.46 to 58 / 0.42 because the evidence is early-life and mostly from Still."
+    }
+  },
+  "localization": {
+    "displayNames": {
+      "ko-KR": "프랜시스 엘런 왓킨스 하퍼"
+    }
+  },
+  "portrait": {
+    "status": "found",
+    "url": "/portraits/frances-harper-unknown-1902.jpg",
+    "width": 697,
+    "height": 690,
+    "source": "Halftone photomechanical print of a photograph of Frances E. W. Harper, printed with the caption 'Mrs. F. E. W. Harper' (title in the library record: 'Mrs. F. E. W. Harper: Author and Lecturer, Philadelphia, Pa.') on page 21 of J. W. Gibson and W. H. Crogman, The Colored American from Slavery to Honorable Citizenship (Atlanta: J. L. Nichols and Co., 1902), New York Public Library, Schomburg Center for Research in Black Culture, digital ID 1157832 (UUID fd0b0210-c6ce-012f-2d6a-58d385a7bc34). The photographer is not identified; the image carries a studio mark at lower left that reads like 'Franklin, Phila.' and is not relied on. The file is the library's 697 x 760 IIIF image with the printed caption strip at the foot cropped off (697 x 690), not resized and not upscaled.",
+    "license": "Public domain in the United States: published in Atlanta in 1902 (before 1931), photographer unidentified; the New York Public Library item record states that it believes the item is in the public domain under United States law and makes no determination for other countries",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "attribution": "Unidentified photographer, 'Mrs. F. E. W. Harper', halftone in J. W. Gibson and W. H. Crogman, The Colored American from Slavery to Honorable Citizenship (Atlanta: J. L. Nichols and Co., 1902). From The New York Public Library, Schomburg Center for Research in Black Culture, Jean Blackwell Hutson Research and Reference Division; cropped.",
+    "attributionUrl": "https://digitalcollections.nypl.org/items/fd0b0210-c6ce-012f-2d6a-58d385a7bc34",
+    "creator": "Unidentified photographer (halftone published by J. L. Nichols and Co., Atlanta, in a book by J. W. Gibson and W. H. Crogman)",
+    "date": "published 1902 (photograph earlier, undated, from the sitter's lifetime)",
+    "kind": "likeness",
+    "sourcePageUrl": "https://digitalcollections.nypl.org/items/fd0b0210-c6ce-012f-2d6a-58d385a7bc34"
+  },
+  "provenance": {
+    "createdAt": "2026-12-02T00:00:00Z",
+    "updatedAt": "2026-12-02T00:00:00Z",
+    "processedBy": "agent",
+    "notes": "portrait_preflight: PLAUSIBLE (Stage B) / LEAD REPLACED BY ITS NAMED FALLBACK: the primary lead (Library of Congress halftone from the 1898 Poems frontispiece, LCCN 97513270) could not be verified at the holder because both loc.gov item pages and the JSON endpoint returned 403/520, so it was dropped rather than assumed; the Stage B fallback, the NYPL Schomburg halftone of 'Mrs. F. E. W. Harper' from Gibson and Crogman, The Colored American (Atlanta: J. L. Nichols, 1902), was opened at the holder: item page (200) gives the caption title, date issued 1902, place Atlanta, publisher J. L. Nichols and Co., physical description 'Halftone photomechanical prints', subject 'Harper, Frances Ellen Watkins, 1825-1911', and a rights statement that NYPL believes the item is public domain under United States law without a determination for other countries, with credit requested but not required; NYPL's website terms (read) say the rights profile on the item governs and ask for a link back; the IIIF info.json states the image is 697 x 760, which is what was downloaded and kept (Commons holds a 1842 x 1832 copy that was not used because it exceeds the holder's own pixel size). Identity: the printed caption 'MRS. F. E. W. HARPER,' is visible under the picture, the library record names her, and the item sits in a book that names her as author and lecturer in Philadelphia, so the wrong-sitter risk is low; a Harper's Weekly image of a different woman (Frances Starr) that Commons also lists was excluded. Kind likeness: a halftone of a photograph of an older Harper; the photographer is unidentified (a studio mark reads like 'Franklin, Phila.'), the photograph date is unknown, and the Commons date of 1902/1903 is the publication date of the book (NYPL 1902; the Commons record gives 1903 in one field), so no photographer-death basis is claimed; the basis is United States publication before 1931 (source country and United States), with a halftone reproduction adding no copyright claim of its own that outlasts the term and NYPL adding none. The scanned book is not used as a rights basis; the Internet Archive record confirms two 1902 and one 1901 Nichols editions, all before 1931. PREFLIGHT: QID VERIFIED LIVE (2026-12-02) Q5478699 label 'Frances Ellen Watkins Harper', description 'American writer', human, born 1825-09-24, died 1911-02-20 or 1911-02-22 (two values), citizen of the United States; English Wikipedia sitelink only, no Korean Wikipedia article and no ko label. canonicalName follows the Wikidata label (the frozen list says 'Frances Harper', kept as an alias). ERA 19th_century (principal work 1854-1892). Region north_america. Nationality US. COMPOSITION: arts-primary (poet, novelist, lecturer); her abolition, suffrage and temperance work is substantial and truthful classification is kept (occupation activist, fields social_reform and civil_rights), but only writing, lecturing and behaviours documented in letters are scored; party or electoral politics are not scored. ATTRIBUTION: attributable (published books, dated lectures, letters printed by a contemporary). CANONICAL SIGNIFICANCE SOURCE: Britannica entry (https://britannica.com/biography/Frances-E-W-Harper). READ: Still 1872 chapter (first half closely, rest sampled); Britannica; Poetry Foundation; Library of America Lift Every Voice; National Women's History Museum; Catt Center archive biography; a Lumen/SUNY introduction was read for orientation and is not cited; an EBSCO Research Starter was read and NOT cited because it confuses William Still with the composer William Grant Still. Not opened: Foster's A Brighter Coming Day, Boyd's Discarded Legacy, Bacon 1989, Harper's own books and speeches, Women of Distinction (1893). PERSPECTIVES: contemporary colleague account built on her letters; encyclopedia; poetry-institution biography; scholarly library profile; museum education biography; university speech archive. NON-SELF BEHAVIOURAL: all except her own letters, but only about two independent families exist: Still (primary, partly self-report) and a modern scholarly line (Foster, Boyd, Bacon) that the five modern profiles share, so confidence is capped near 0.5 and nine of ten rows were lowered. CONTRADICTIONS AND LIMITS: first short story claim (African American vs African American woman); husband's death 1863 (Catt) vs 24 May 1864 (Still); daughter's birth 1862 (Catt) vs after 1860 marriage; Bury Me in a Free Land placed in the 1854 book by some summaries but dated 1858 by the library profile, so it is not carded; Poems on Miscellaneous Subjects preface vs introduction by Garrison; the 1858 sit-in and two-hour oratory come from a single profile and are hedged. COMPLEXITY: none material; her support for the Fifteenth Amendment and her view of voter qualifications are positions, not harmful conduct (see handback). MAJOR ACHIEVEMENT GATE: four cards (poetry, lecturing, fiction, organizing and the 1866 speech), no side projects; fiction card hedges the 'first' claims. SELF-CALIBRATION: see handback."
+  }
+}

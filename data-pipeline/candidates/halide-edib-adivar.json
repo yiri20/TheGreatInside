@@ -1,0 +1,180 @@
+{
+  "schemaVersion": "candidate_v1",
+  "processingVersion": "scoring_rubric_v1",
+  "slug": "halide-edib-adivar",
+  "status": "evidence_approved",
+  "identity": {
+    "canonicalName": "Halide Edib Adıvar",
+    "aliases": [
+      "Halide Edip Adıvar",
+      "Halide Edib",
+      "Halide Edip",
+      "Halide Salih",
+      "Halide Edib Hanım"
+    ],
+    "wikidataId": "Q234289",
+    "birthYear": 1884,
+    "deathYear": 1964,
+    "isLiving": false,
+    "era": "20th_century",
+    "nationalityCodes": [
+      "TR"
+    ],
+    "regionCode": "west_asia"
+  },
+  "classification": {
+    "occupationIds": [
+      "writer",
+      "teacher",
+      "activist"
+    ],
+    "fieldIds": [
+      "literature",
+      "education",
+      "social_reform",
+      "politics"
+    ],
+    "impactDomains": [
+      "literary",
+      "cultural",
+      "educational",
+      "social"
+    ],
+    "tagIds": [
+      "advocate",
+      "communicator"
+    ],
+    "archetypeIds": [
+      "creative_creator",
+      "social_influencer"
+    ],
+    "newTagProposals": []
+  },
+  "sources": [
+    {
+      "id": "src_halide_wikidata",
+      "kind": "wikidata",
+      "title": "Halide Edib Adıvar (Q234289), verified live via the Wikidata API (2026-12-02): English label 'Halide Edib Adıvar', description 'Turkish social reformer and statesperson (1884-1964)', instance of human, born 1884-06-11 (a second, lower-ranked value gives 1883), died 1964-01-09, Korean label 할리데 에디프, Korean Wikipedia title 할리데 에디프 아드와르. Orientation only; not used as support for any row.",
+      "url": "https://www.wikidata.org/wiki/Q234289"
+    },
+    {
+      "id": "src_halide_britannica",
+      "kind": "biography",
+      "title": "Encyclopaedia Britannica, 'Halide Edib Adıvar' (short entry, read in full). CANONICAL SIGNIFICANCE SOURCE: novelist and pioneer in the emancipation of women in Turkey; educated by private tutors and at the American College for Girls in Istanbul; divorced her first husband in 1910 because she rejected his taking a second wife; played a major role in the Turkish Hearth clubs from 1912, whose public lectures were attended by men and women together; wrote Handan, Yeni Turan, the war novel Ateşten gömlek (1922) and Sinekli Bakkal (1936, first written in English); taught and did educational work in Syria in the First World War; played a vital role in the War of Liberation; lectured abroad 1925-1938 and on returning in 1939 became professor of English literature at Istanbul University and later a member of Parliament (1950-54). Gives 1883 as her birth year (other sources 1884). Short reference article, admiring.",
+      "url": "https://www.britannica.com/biography/Halide-Edib-Adivar"
+    },
+    {
+      "id": "src_halide_ebsco",
+      "kind": "biography",
+      "title": "'Halide Edib Adıvar', EBSCO Research Starters reference biography (Great Lives-style entry with significance and bibliography; read in full). Reference biography: she wrote political essays for the daily Tanin from 1908 pressing for educational reform and women's emancipation, which brought her fame and the opprobrium of conservatives; fled Istanbul in disguise with her sons in 1909 and returned that October; modernised the curriculum of the Women Teachers' Training College with Nakiye Elgün; inspected the religious (Evkaf) schools; organised orphanages and the Red Crescent in Turkey and Syria during the First World War; in 1919-20 tried to arrange an American mandate to avoid fighting while opposing violence; fled to Ankara in 1920, was condemned to death in absentia by the Istanbul government and became a sergeant major; was unjustly accused after 1922 of plotting against Atatürk and left in 1924 for fourteen years in England and France, writing her memoirs; lectured in the United States and India; returned in 1939 to chair the new English department at Istanbul University and sat in parliament 1950-54. Significance: her style has been criticised by the literary establishment but she remained one of the most widely read authors of her generation; the entry calls her the 'Joan of Arc of Turkey' (admiring). Gives Columbia University as 1931-32 where another entry says 1928-29, so no Columbia date is used.",
+      "url": "https://www.ebsco.com/research-starters/history/halide-edib-adivar/"
+    },
+    {
+      "id": "src_halide_worldbio",
+      "kind": "biography",
+      "title": "'Halide Edip Adivar', Encyclopedia of World Biography (Gale, via Encyclopedia.com; read in full). Reference biography with an explicit critical line: a writer, scholar and public figure for women's rights who built a broad social framework around her novels; the Clown and His Daughter (written first in English, 1935) won the People's Republican Party literary prize in 1942 as Sinekli Bakkal and went through 25 editions; she was the first woman speaker at a mass meeting in Istanbul in 1919 against the Greek occupation of Izmir; she first backed an American mandate, then changed her mind and joined the nationalist cause; she and her husband helped found the opposition Progressive Republican Party, banned in 1925; she was invited by Gandhi to India in 1935 and sat as an independent member of parliament from Izmir in 1950-54. The entry judges that her 'inconsistent ideological tendency', vacillating between pan-Turkism and pro-Americanism or nationalism and westernisation, kept her analyses from resting on solid ground. Some of its dates (professor in 1918, exile from 1926) differ from other entries and are not used.",
+      "url": "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/halide-edip-adivar"
+    },
+    {
+      "id": "src_halide_colonialism",
+      "kind": "biography",
+      "title": "'Edib, Halide', Encyclopedia of Western Colonialism since 1450 (Gale, via Encyclopedia.com; read in full). Reference entry by a modern scholar: twenty-one novels, short stories, plays, memoirs and historical and literary analyses; a contributor to the New History thesis; a powerful public orator whose Sultanahmet speech of 6 June 1919 became an emblem of public resistance to the occupation; in the Independence War a public relations officer and nurse who held the ranks of corporal and sergeant; political disagreements with Atatürk led to a half-voluntary exile with her husband from 1924 to 1939; taught at Barnard College in 1931 and lectured in India in 1935. Short reference article.",
+      "url": "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/edib-halide"
+    },
+    {
+      "id": "src_halide_ezer2013",
+      "kind": "institution",
+      "title": "Özlem Ezer, 'Masks Or Souls?: Halide Edib's Politics and Her Pacifism as a Playwright', Ariel: A Review of International English Literature 43:4 (2013), pp. 97-122 (University of Calgary journal PDF; read in full for the biographical sections). Peer-reviewed scholarly article, sympathetic to her but explicit about change: she was a fervent nationalist in 1919-22 but became an internationalist pacifist by the late 1930s; she worked with Pan-Turkist leaders yet acknowledged its failings in her memoirs; her advocacy of an American mandate was later used against her in Atatürk's 1927 speech; she escaped to Anatolia with her husband, held a death warrant from the Istanbul government, established the Anatolian news agency, learned to ride and shoot and became sergeant major; in a 1924 interview she said she would support no party that did not give women the vote; her memoirs criticise, indirectly, the dictatorship of the 1920s, comparing it to fascist Italy; she helped establish the Jamia Millia university in India during a two-month stay in 1935.",
+      "url": "https://journalhosting.ucalgary.ca/index.php/ariel/article/view/35346"
+    },
+    {
+      "id": "src_halide_deringil2019",
+      "kind": "institution",
+      "title": "Selim Deringil, 'Your Religion is Worn and Outdated: Orphans, Orphanages and Halide Edib during the Armenian Genocide: The Case of Antoura', Études arméniennes contemporaines 12 (2019), pp. 33-65 (open-access journal article; the introduction and the sections on her role at Antoura read). COUNTER-VOICE: argues, on Armenian orphans' memoirs and other documents, that the Antoura orphanage set up by Cemal Pasha Islamised and Turkified Armenian children and that she, appointed director of education in his Syria in 1917, was personally involved, although her own memoirs deny it; it also quotes the American educator Bayard Dodge, who said conditions improved after she arrived, notes that she said she did her best for the children, and quotes an Armenian classmate's 1922 protest at her celebration in the American press. Scholarly, critical, and itself relies partly on orphans' memoirs which the author describes as subjective.",
+      "url": "https://journals.openedition.org/eac/2090"
+    },
+    {
+      "id": "src_halide_brand1914",
+      "kind": "institution",
+      "title": "Tylor Brand, 'Orphans (Ottoman Empire/Middle East)', 1914-1918-online International Encyclopedia of the First World War (the overview and the Syria and Aintoura passages read). Scholarly reference entry: says Cemal Pasha enlisted the Turkish feminist Halide Edib to reform and run the mixed Muslim shelter at Aintoura, which served mainly Kurdish and Turkish children but also, controversially, many Armenian orphans who were forbidden their own language and names. Short, neutral reference article.",
+      "url": "https://encyclopedia.1914-1918-online.net/article/orphans_ottoman_empiremiddle_east"
+    }
+  ],
+  "rows": {
+    "conflict_tolerance": {
+      "score": 66,
+      "confidence": 0.5,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_halide_ebsco, src_halide_worldbio, src_halide_ezer2013, src_halide_colonialism | 1908-1926 | reference biography, reference biography, scholarly article, reference entry] Her 1908 reform essays drew the opprobrium of conservatives; in 1919 she spoke at a mass protest under occupation and was later condemned to death in absentia; after 1922 she held to a liberal stance against Atatürk's increasingly authoritarian line, co-founded the opposition Progressive Republican Party (banned 1925), said in 1924 she would back no party that denied women the vote, and criticised the dictatorship of the 1920s, indirectly, in her memoirs. The reference entries share one body of Turkish scholarship and the memoir criticism is indirect, so the score is moderate."
+    },
+    "risk_tolerance": {
+      "score": 58,
+      "confidence": 0.44,
+      "evidenceType": "inference",
+      "impact": "dual_edged",
+      "rationale": "[src_halide_ebsco, src_halide_ezer2013, src_halide_worldbio | 1909-1922 | reference biography, scholarly article, reference biography] She fled Istanbul in disguise in 1909, left the occupied city for Anatolia in 1920 with a death sentence passed in absentia, lived there in poor conditions and served as a nurse and soldier. Much of the danger was imposed by events rather than sought, and the sources do not describe how she weighed the options, so the link to risk tolerance is inferred."
+    },
+    "impact_motivation": {
+      "score": 62,
+      "confidence": 0.48,
+      "evidenceType": "strong_inference",
+      "impact": "dual_edged",
+      "rationale": "[src_halide_ebsco, src_halide_britannica, src_halide_worldbio, src_halide_deringil2019 | 1908-1950 | reference biography, reference biography, reference biography, scholarly article] Repeated, different commitments to education and social change: reform essays from 1908, modernising a teachers' college curriculum, inspecting religious schools, Turkish Hearth lectures open to men and women together, the Red Crescent and orphanage work in the First World War, and later lecturing and parliamentary work. Deringil's study of the Antoura orphanage, where she directed education under Cemal Pasha, shows the same wish to organise institutions serving a state programme that Armenian orphans' memoirs describe as forced assimilation, which she denied; hence the impact is dual-edged."
+    },
+    "adaptability": {
+      "score": 60,
+      "confidence": 0.48,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_halide_ebsco, src_halide_britannica, src_halide_colonialism | 1909-1950 | reference biography, reference biography, reference entry] She moved between very different roles and places: a women's teachers' college, wartime schools in Syria, Anatolia in 1920, exile in England and France, lecturing in the United States and India, writing in English as well as Turkish (Sinekli Bakkal began as an English novel), and on returning in 1939 a university chair and later a seat in parliament. The sources list the moves but rarely describe how she handled them."
+    },
+    "cross_domain_range": {
+      "score": 62,
+      "confidence": 0.48,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_halide_ebsco, src_halide_britannica, src_halide_colonialism, src_halide_worldbio | 1908-1954 | reference biography, reference biography, reference entry, reference biography] Beyond more than twenty novels she wrote plays, essays, literary criticism, translations and memoirs, taught history and English literature, inspected schools, worked as a journalist and wartime relief organiser, served in the nationalist army and sat in parliament. The reference entries agree on the list; the breadth is partly one national story (education, nationalism and women's emancipation) rather than unrelated fields."
+    },
+    "belief_updating": {
+      "score": 54,
+      "confidence": 0.38,
+      "evidenceType": "inference",
+      "impact": "dual_edged",
+      "rationale": "[src_halide_worldbio, src_halide_ezer2013, src_halide_ebsco | 1919-1939 | reference biography, scholarly article, reference biography] She first supported an American mandate and, when the Allied powers did not follow Wilson's principles, changed her mind and joined the nationalist cause; Ezer argues her nationalism was reshaped again by exile, travel and India into an internationalist pacifism by the late 1930s. The Encyclopedia of World Biography instead reads her ideological record as inconsistent, vacillating between positions; the two readings are not reconciled, so the row stays near neutral with low confidence."
+    },
+    "proactive_agency": {
+      "score": 60,
+      "confidence": 0.44,
+      "evidenceType": "inference",
+      "impact": "dual_edged",
+      "rationale": "[src_halide_ebsco, src_halide_ezer2013, src_halide_worldbio, src_halide_brand1914 | 1910-1925 | reference biography, scholarly article, reference biography, reference entry] She is described as organising orphanages and the Red Crescent, modernising a teachers' college curriculum with a colleague, helping start the Anatolian news agency and co-founding an opposition party, and as the person Cemal Pasha enlisted to reform and run the Aintoura shelter. Most of this rests on encyclopedic summaries, several of which share a source base, and the Aintoura role is contested in the scholarship, so the score and confidence stay modest and the impact is dual-edged."
+    }
+  },
+  "localization": {
+    "displayNames": {
+      "ko-KR": "할리데 에디프 아드와르"
+    }
+  },
+  "portrait": {
+    "status": "found",
+    "url": "/portraits/halide-edib-adivar-underwood-and-underwood-1928.jpg",
+    "width": 732,
+    "height": 1000,
+    "source": "Photograph of Halide Edib speaking from a rostrum, credited 'Underwood & Underwood, N. Y.' and captioned 'HALIDÉ EDIB HANUM', printed as a plate facing page 16 of her own memoir The Turkish Ordeal (New York and London: The Century Co., first printing August 1928, printed in the U. S. A.); scan at the Internet Archive from the Princeton Theological Seminary Library copy (turkishordealbei00adva). The photograph itself is undated and no individual photographer is named. The file is the plate cropped from the Internet Archive page image (leaf 35, 2572 x 4018) and downscaled from 1786 x 2439 to 732 x 1000 with no upscaling.",
+    "license": "Public domain by age in the United States: published in New York in August 1928, so the 95-year term for 1928 publications ended on 31 December 2023 (and the imprint page shows no copyright notice line). Creator is a corporate press-photograph studio (Underwood & Underwood), so no individual creator death date applies; in the United Kingdom, where the book was co-issued, any photograph term running from 1928 or earlier has also expired. The Internet Archive record carries no rights statement, and its hosting terms are not the rights basis.",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "attribution": "Underwood & Underwood, N. Y., portrait of Halide Edib Hanum, in Halide Edib, The Turkish Ordeal (The Century Co., 1928); Internet Archive scan from the Princeton Theological Seminary Library (cropped and downscaled).",
+    "attributionUrl": "https://archive.org/details/turkishordealbei00adva",
+    "creator": "Underwood & Underwood, New York (corporate press-photograph studio; no individual photographer credited)",
+    "date": "undated photograph, published 1928",
+    "kind": "likeness",
+    "sourcePageUrl": "https://archive.org/details/turkishordealbei00adva"
+  },
+  "provenance": {
+    "createdAt": "2026-12-02T00:00:00Z",
+    "updatedAt": "2026-12-02T00:00:00Z",
+    "processedBy": "agent",
+    "notes": "portrait_preflight: STRONG (Stage B) / LEAD SURVIVED: the lead was the plate captioned 'HALIDE EDIB HANUM' credited 'Underwood & Underwood, N. Y.' in The Turkish Ordeal (The Century Co., New York and London, first printing August 1928). I re-opened the Internet Archive item (turkishordealbei00adva), read the metadata and the OCR text of the imprint and plate pages, and viewed the plate (leaf 35) at full resolution: the lettering under the photograph reads 'HALIDÉ EDIB HANUM' (the last letter of EDIB is slightly broken in print) and the credit 'Underwood & Underwood, N. Y.' appears above it; the title page says the book has many illustrations from photographs. Identity rests on the caption in her own book; the image shows a woman in a headscarf speaking from a rostrum with an Arabic-script placard, and no date or occasion is printed, so none is claimed. RIGHTS (age only): first publication New York, August 1928 ('Printed in U. S. A.'); the imprint page shows no copyright line, and in any case a US work published in 1928 entered the public domain on 1 January 2024. Creator: corporate studio, no individual death date. UK: co-issued in London, any term from 1928 or earlier has expired. The Internet Archive item carries no rights statement and no holder permission, fee or restricted-reuse term was found; Princeton Theological Seminary Library is only the scanning sponsor and no holder terms page was read. portraitTermsChecked: false for a holder policy (none applies; age-only path). Alternatives not used: Commons 'Halide Edib Adıvar nov 1922.jpg' (NYT 26 Nov 1926 image) and the Servet-i Fünun 1924 plate (not opened here), the UT Austin 'Edib Halide.jpg' (undated, page 404), and the Mucha 1928 portrait (Commons CC BY-SA claim unsupported, not used). Dimensions: 1786 x 2439 crop downscaled to 732 x 1000. Kind likeness (a photograph of her). QID VERIFIED LIVE (2026-12-02, Wikidata API) Q234289 label 'Halide Edib Adıvar', description 'Turkish social reformer and statesperson (1884-1964)', human, born 1884-06-11 (a second lower-ranked value says 1883; Britannica also says 1883), died 1964-01-09; Korean label 할리데 에디프 and Korean Wikipedia title 할리데 에디프 아드와르. REGION west_asia (Turkish precedent: Atatürk, Nazim Hikmet); ERA 20th_century; nationality TR. SCOPE AND POLITICS: the profile is scored from her writing, teaching, public speaking and her documented conduct in disputes; her party-political roles (Progressive Republican Party, parliament 1950-54), military service and the War of Independence are context for the rows on conflict, risk and agency but no party or military achievement is scored as such. VOCABULARY: occupations writer, teacher, activist; fields literature, education, social_reform, politics (truthful, not narrowed; lead handles taxonomy); tags advocate, communicator; archetypes creative_creator, social_influencer; impact domains literary, cultural, educational, social. KO NAME: 할리데 에디프 아드와르 is the Korean Wikipedia title (authoritative-label); the Wikidata ko label is the shorter 할리데 에디프. ATTRIBUTION: attributable (dated publications, institutions and events documented in several reference works and scholarly articles; her own memoirs are not used as support). CANONICAL SIGNIFICANCE SOURCE: Britannica entry, with the EBSCO and Gale biographies. READ (7 sources besides Wikidata): Britannica (full); EBSCO Research Starters biography (full); Encyclopedia of World Biography entry (full); Encyclopedia of Western Colonialism entry (full); Ezer 2013 in Ariel (full biographical sections); Deringil 2019 in Etudes armeniennes contemporaines (introduction and Antoura/Halide Edib sections); Brand in 1914-1918-online (Syria and Aintoura passages). Wikipedia, Daily Sabah, mcgill and several search results were seen for orientation only and not cited. NOT OPENED: Memoirs of Halide Edib and her other books beyond the plate and imprint pages of The Turkish Ordeal, Adak's and Calislar's biographies, Iz in the Encyclopaedia of Islam, Khachatryan's article on Antoura. PERSPECTIVES: (1) short reference entries; (2) fuller reference biographies; (3) a scholarly article on her politics and pacifism; (4) a critical scholarly study of her role at the Antoura orphanage; (5) a scholarly encyclopedia entry on wartime orphans. NON-SELF BEHAVIOURAL SOURCES: all eight sources are third-party; her own memoirs are the base of some of them (Ezer, Deringil, Ebsco), which is a concentration risk. DATE CONFLICTS NOT CARDED: birth 1884 vs 1883 (1884 used); start of exile 1924 (Ebsco, Colonialism), 1925 (Gale, Ezer, Britannica) or 1926; Columbia visiting professorship 1928-29 (Gale) vs 1931-32 (Ebsco) vs 1931 (Ezer, Colonialism says Barnard); the Sultanahmet meeting 23 May vs 6 June 1919; professor at Istanbul 1918 (Gale) vs 1939-40. The editorial says 'the mid-1920s', 'about fourteen years' and 'Columbia University' without dates. SELF-CALIBRATION: pre-calibration scores persisted; 8 rows scored, persuasiveness removed (only praise for oratory), 7 rows lowered; see handback. CONCENTRATION: all rows rest on a small family of reference entries sharing Turkish scholarship plus two scholarly articles; belief updating, risk tolerance and proactive agency were pulled down hardest. COMPLEXITY: the Antoura orphanage and her wartime role under Cemal Pasha is a serious, scholarly-contested episode; see handback complexity, not added here. MAJOR ACHIEVEMENT GATE: PASS (card 1 novels, card 2 reform essays and the 1919 mass protest and war service). HANDBACK72 recorded at TGI-r72-scratch handback halide-edib-adivar.json."
+  }
+}

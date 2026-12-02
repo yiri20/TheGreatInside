@@ -1,0 +1,205 @@
+{
+  "schemaVersion": "candidate_v1",
+  "processingVersion": "scoring_rubric_v1",
+  "slug": "anna-ancher",
+  "status": "evidence_approved",
+  "identity": {
+    "canonicalName": "Anna Ancher",
+    "aliases": [
+      "Anna Kirstine Ancher",
+      "Anna Kirstine Brøndum",
+      "Anna Brøndum"
+    ],
+    "wikidataId": "Q253446",
+    "birthYear": 1859,
+    "deathYear": 1935,
+    "isLiving": false,
+    "era": "19th_century",
+    "nationalityCodes": [
+      "DK"
+    ],
+    "regionCode": "western_europe"
+  },
+  "classification": {
+    "occupationIds": [
+      "painter"
+    ],
+    "fieldIds": [
+      "art"
+    ],
+    "impactDomains": [
+      "artistic",
+      "cultural"
+    ],
+    "tagIds": [
+      "independent",
+      "craft_focused"
+    ],
+    "archetypeIds": [
+      "creative_creator"
+    ],
+    "newTagProposals": []
+  },
+  "sources": [
+    {
+      "id": "src_ancher_wikidata",
+      "kind": "wikidata",
+      "title": "Anna Ancher (Q253446), verified live via the Wikidata API (2026-12-02): English label 'Anna Ancher', description 'Danish impressionist painter (1859-1935)', a human, born 1859-08-18 and died 1935-04-15, both in Skagen, citizen of Denmark, painter and artist, spouse Michael Ancher, Korean label 아나 앙케르 and a Korean Wikipedia article of the same title. Orientation only; not used as support for any row.",
+      "url": "https://www.wikidata.org/wiki/Q253446"
+    },
+    {
+      "id": "src_ancher_wikipedia",
+      "kind": "wikipedia",
+      "title": "Wikipedia, 'Anna Ancher' (read for orientation): dates, birthplace, teachers, spouse and best-known works. Orientation and uncontested high-level facts only; not used as behavioural support for any row.",
+      "url": "https://en.wikipedia.org/wiki/Anna_Ancher"
+    },
+    {
+      "id": "src_ancher_lexdk",
+      "kind": "biography",
+      "title": "Annette Rosenvold Hvidt and Elisabeth Fabritius, 'Anna Ancher', Lex (Den Store Danske, with text from Weilbachs Kunstnerleksikon; read in full, in Danish; the Skagen Museum's Mette Bøgh Jensen is the subject editor). CANONICAL SIGNIFICANCE SOURCE: calls her one of the truly great painters of Danish art for her command of human figures, light and colour; born at Brøndums inn in Skagen, trained 1875-78 at Vilhelm Kyhn's school for women in Copenhagen but 'not really receptive to schooling', debut at Charlottenborg in 1880, married Michael Ancher in 1880 and had a daughter in 1883 without giving up painting, setting her own pace and subjects despite her husband's urging to diligence; her sketches, pastels and oil studies, her portraits of her mother, the 1891 'A Funeral' (her first work sold to what is now the National Gallery of Denmark) and the 1903 large group composition; trips to Vienna (1882), Paris (1885 and about 1889, where she studied under Puvis de Chavannes), the Netherlands, Belgium, Germany and Italy; exhibition list (Charlottenborg 1880-1935, Paris 1889, Chicago 1893, Paris 1900), Eckersberg Medal 1904, Ingenio et Arti 1913 and a travel grant in 1924. Danish national reference work by museum-linked art historians, admiring in tone.",
+      "url": "https://lex.dk/Anna_Ancher"
+    },
+    {
+      "id": "src_ancher_dbl",
+      "kind": "biography",
+      "title": "Ole Wivel, 'Anna Ancher', Dansk Biografisk Leksikon, 3rd edition (1979-84; read in full on Lex, in Danish): an independent older reference biography that says her teacher Kyhn and her stay with Puvis de Chavannes left no direct influence she could be traced to, that she 'went her own ways' all her life, that early pictures such as the 1880 and 1883 figure paintings show a sporadic dependence on Michael Ancher and the 1891 'A Funeral' a debt to Christian Krohg's colours, that she preferred interiors with few or no figures and concentrated her attention on colour and light, that her best portraits are of her mother (especially in 1913), and that she was 'valued as a person perhaps more than as a painter' in her lifetime although she is now acknowledged without reservation as a pioneer. Contains a stylistic judgement by one critic rather than documents.",
+      "url": "https://biografiskleksikon.lex.dk/Anna_Ancher"
+    },
+    {
+      "id": "src_ancher_price",
+      "kind": "institution",
+      "title": "Alice M. Rudy Price, review of the exhibition 'A World Apart: Anna Ancher and the Skagen Art Colony', National Museum of Women in the Arts, Washington, 2013, Nineteenth-Century Art Worldwide 12, no. 2 (Autumn 2013; read in full). Scholarly review by an American art historian: describes her palette, her tactile handling of light on walls, the large 1903 group painting 'A Field Sermon' and the careful preparatory studies for it at the Anchers' house, her choice of rye fields and village streets rather than the fishermen and beaches of Michael Ancher and Krøyer, and the curators' wall label that attributed the scarcity of large canvases to a lack of formal training, which the reviewer disputes as ignoring evidence of intention; also reports the Skagen curators' view that she was supported by her husband and mother and quotes the 2009 catalogue question 'Why can't Anna be modern?'. Independent critical review of a museum show, so it also reflects the curators' framing.",
+      "url": "https://www.19thc-artworldwide.org/autumn13/price-reviews-a-world-apart-anna-ancher-and-the-skagen-art-colony"
+    },
+    {
+      "id": "src_ancher_nmwa",
+      "kind": "institution",
+      "title": "National Museum of Women in the Arts, 'Anna Ancher' artist profile (read), with the blog post by Alice Price 'Gendered Interiors' (10 May 2013; read in full). Profile: only Skagen painter born in the town; barred as a woman from the Royal Danish Academy and trained at Kyhn's private school; continued painting after her daughter's birth in 1883 with her family's support; part of the Scandinavian Modern Breakthrough; sought the fleeting effects of light after seeing Impressionist works in Paris. Blog: her interiors omit herself, her studio and the usual objects while her husband is shown in prosperous settings, and, unlike Marie Krøyer and Karin Larsson, she marketed her work through exhibitions and dealers; this is the author's interpretation. Museum and academic sources promoting an exhibition, so favourable.",
+      "url": "https://nmwa.org/blog/gendered-interiors"
+    },
+    {
+      "id": "src_ancher_aware",
+      "kind": "institution",
+      "title": "Laura Nørholt, 'Anna Ancher', AWARE Archives of Women Artists, Research and Exhibitions (2025, published with SMK - National Gallery of Denmark for the exhibition 'Against All Odds'; read in full). Dated biography: exhibits at Charlottenborg from 1880 throughout her life, abroad from 1881; Vienna 1882 (Dutch seventeenth-century interiors), Paris 1885 (Impressionists, a Monet exhibition) and 1889 (Puvis de Chavannes at Roll's school); 'A Funeral' (1891) bought the same year by the Royal Collection of Paintings; silver medal in Paris 1900; Eckersberg medal 1903 and 1904; the Skagens Museum founded in 1908 in the dining room of Brøndums Hotel with her works, her board membership from 1926; the first woman to receive the Ingenio et Arti medal in 1913. Contains small date inconsistencies with the Lex article (for example her first Charlottenborg showing and the Paris dates), noted and not relied on.",
+      "url": "https://awarewomenartists.com/en/artiste/anna-ancher/"
+    },
+    {
+      "id": "src_ancher_arts",
+      "kind": "institution",
+      "title": "Art Museums of Skagen, 'At home with the Anchers', Google Arts & Culture (read in full). Museum story of Anchers Hus: Anna Brøndum and Michael Ancher married on her 21st birthday in August 1880, daughter Helga born 1883, the house bought in 1884 and extended in 1913 with two studios, the first time Anna had a studio of her own (before that she worked in a room that doubled as a corridor), a home that became a centre of the artists' colony and a collection of portraits of fellow painters and writers, preserved as a museum from 1967 through her daughter's will. Museum-authored, favourable.",
+      "url": "https://artsandculture.google.com/story/eAXBrgXrK1Z1Iw"
+    }
+  ],
+  "rows": {
+    "aesthetic_sensitivity": {
+      "score": 74,
+      "confidence": 0.58,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_ancher_lexdk, src_ancher_dbl, src_ancher_price, src_ancher_nmwa | 1880s-1930s | national encyclopedia article, reference biography, scholarly exhibition review, museum profile] The Lex article says light and colour became the most important formal elements of her art, that her oil sketches reduce scenes to colour notes and that pastel gave her greater intensity; the Dansk Biografisk Leksikon names colour as her main contribution and says no contemporary composed pictures so fully through the play of colour and light, turning even a whitewashed bare wall into rich painterly beauty; Price describes a vivid palette and light handled almost as a tactile object, and the museum profile says she sought the fleeting effects of light. The trait is read from her work through art historians' judgements. SELF-CALIBRATION (agent): lowered from 78 / 0.64 to 74 / 0.58 because the judgement comes from a largely Danish, museum-linked art-historical consensus (the same curators underlie the review and the profile) and is a reading of the work rather than a record of her own statements."
+    },
+    "mastery_orientation": {
+      "score": 72,
+      "confidence": 0.6,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_ancher_lexdk, src_ancher_aware, src_ancher_dbl, src_ancher_price | 1875-1920s | national encyclopedia article, women-artists archive, reference biography, exhibition review] She trained 1875-78 at Kyhn's school, went to Vienna in 1882 to study seventeenth-century Dutch interiors, saw Impressionist painting in Paris in 1885 and studied under Puvis de Chavannes around 1889 (Lex, AWARE); the Lex article says her oil sketches show how intensely she explored colour and light and that she kept returning to the same motifs (heath and dune landscapes, mother and child, the old, flowers), and that she took up motifs such as the sewing woman in profile before a sunlit wall again and again with decades between versions; the Dansk Biografisk Leksikon says she cultivated her intimate interiors and figure studies with the same consistency. Several descriptions of sustained refinement of one craft; the sources do not record her own aims."
+    },
+    "deep_focus": {
+      "score": 66,
+      "confidence": 0.5,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_ancher_dbl, src_ancher_lexdk | 1880s-1920 | reference biography, national encyclopedia article] The Dansk Biografisk Leksikon says she preferred interiors with few or no figures and concentrated her whole attention on colour and light, and that a street in Skagen from about 1910 was painted without figures and pushed to the extreme in colour; the Lex article says she kept circling the same few motifs and found in the fishing people and nature of Skagen subjects enough for a lifetime and rarely turned to complex compositions. A consistent narrowing of attention documented by two reference works, but described by critics rather than recorded by her."
+    },
+    "independent_thinking": {
+      "score": 66,
+      "confidence": 0.52,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_ancher_dbl, src_ancher_lexdk, src_ancher_price | 1880-1913 | reference biography, national encyclopedia article, exhibition review] The Dansk Biografisk Leksikon says she learned from her Skagen colleagues but went her own ways all her life, that neither Kyhn nor Puvis de Chavannes left a traceable influence, and that she rarely painted pathetic or heroic scenes of popular life as several Skagen painters did; Price notes that she painted rye fields and village streets, not fishermen and beaches, and disputes a wall label that explained her small canvases by a lack of training instead of choice; the Lex article says she decided her own subjects. SELF-CALIBRATION (agent): lowered from 70 / 0.58 to 66 / 0.52 because 'went her own ways' is a critic's characterisation and the choices of subject are documented but their reasons are not."
+    },
+    "autonomy_need": {
+      "score": 58,
+      "confidence": 0.44,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_ancher_lexdk, src_ancher_dbl, src_ancher_nmwa | 1880-1913 | national encyclopedia article, reference biography, museum blog] The Lex article says that despite her husband's persistent urging to industry she calmly asserted her independence by deciding her own pace and subjects, and that she was not really receptive to schooling; the Dansk Biografisk Leksikon says she was a self-reliant talent who followed her own course; the museum blog reads her interiors, which leave herself out, as a quiet statement of independence, though that is the author's interpretation. SELF-CALIBRATION (agent): lowered from 62 / 0.5 to 58 / 0.44 because the clearest evidence is one sentence of the Lex article about her husband's urging and the blog is interpretive."
+    },
+    "planning_orientation": {
+      "score": 58,
+      "confidence": 0.46,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_ancher_lexdk, src_ancher_price | 1891-1903 | national encyclopedia article, exhibition review] The Lex article says 'A Funeral' (1891) was prepared through several variants and that for her 1903 large group composition she made, exceptionally, preparatory studies of the individual listening women and a full-size pastel; Price describes careful preparatory studies for the large 1903 painting 'A Field Sermon' in the Anchers' house. Two documented cases of preparation for large works, though she made few such works."
+    },
+    "persistence": {
+      "score": 66,
+      "confidence": 0.54,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_ancher_lexdk, src_ancher_aware, src_ancher_nmwa | 1880-1935 | national encyclopedia article, women-artists archive, museum profile] The Lex article lists her at the Charlottenborg exhibition from 1880 to 1927 and 1929 to 1935 and abroad in Gothenburg, Paris, Chicago and elsewhere; AWARE says she exhibited there throughout her life; the museum profile says she kept painting after her daughter's birth in 1883, with her family's support and eased finances. Decades of continued practice are documented, but output and exhibition lists are partly a record of opportunity."
+    },
+    "curiosity": {
+      "score": 60,
+      "confidence": 0.46,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_ancher_lexdk, src_ancher_aware | 1882-1924 | national encyclopedia article, women-artists archive] Both sources record journeys to Vienna (1882, to study seventeenth-century Dutch interiors), the Netherlands and Belgium and Paris (1885, where she saw Impressionist work), Paris again about 1889, Germany in 1891 and 1900 and Italy in 1897 and 1924; most trips were made with her husband, and the sources do not say what she sought beyond study. Documented travel for learning, with no direct record of her own interests."
+    },
+    "collaboration": {
+      "score": 58,
+      "confidence": 0.46,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_ancher_lexdk, src_ancher_arts, src_ancher_aware | 1880s-1926 | national encyclopedia article, museum story, women-artists archive] The Lex article says the new Scandinavian painting of the 1880s was created in a fellowship of which she was a very important part, with artists exploring colour in mutual inspiration, and that all kinds of people came to the couple's hospitable home; the museum story calls the house a centre of the artists' colony; AWARE records her works in the founding collection of the Skagens Museum in 1908 and her board membership from 1926. The sources describe a shared artistic milieu and a hosting role more than concrete joint work."
+    },
+    "proactive_agency": {
+      "score": 62,
+      "confidence": 0.5,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_ancher_lexdk, src_ancher_nmwa, src_ancher_aware | 1880-1926 | national encyclopedia article, museum blog, women-artists archive] The Lex article says she exhibited regularly and her painting often represented Danish art abroad; the museum blog says she marketed her work through exhibitions and dealers, unlike Marie Krøyer and Karin Larsson, who turned to decorative home objects; AWARE records her first foreign showing in 1881, the 1891 sale of 'A Funeral' to the Royal Collection and her board seat at the Skagens Museum in 1926. Initiative in placing her work is documented, though much of the support came from her family and circle."
+    },
+    "creative_originality": {
+      "score": 66,
+      "confidence": 0.5,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_ancher_dbl, src_ancher_lexdk, src_ancher_price, src_ancher_nmwa | 1883-1920 | reference biography, national encyclopedia article, exhibition review, museum profile] The Dansk Biografisk Leksikon says no contemporary managed to compose pictures by the interplay of colour in light alone as she did and that she is now acknowledged as a pioneer; the Lex article calls her an experimenting colourist and notes oil sketches reduced to colour notes; Price says her handling of light and space is avant-garde and her interiors are empty of expected objects. The same article also says her early figure pictures depended in part on Michael Ancher and that 'A Funeral' owes its colours to Christian Krohg. SELF-CALIBRATION (agent): lowered from 70 / 0.55 to 66 / 0.5 because 'pioneer' is a later critical and museum-led reassessment and the same sources record early borrowing."
+    },
+    "experimentation": {
+      "score": 58,
+      "confidence": 0.44,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_ancher_lexdk, src_ancher_dbl | 1880s-1913 | national encyclopedia article, reference biography] The Lex article calls her an experimenting colourist, says her oil sketches, some reduced to colour notes, show remarkable boldness for the time and that pastel let her reach greater intensity; the Dansk Biografisk Leksikon describes her repeated treatments of the same motifs as a pursuit of colour taken to its extreme consequence. The evidence is critics' descriptions of her sketches, not a record of trials. SELF-CALIBRATION (agent): lowered from 62 / 0.48 to 58 / 0.44 for that reason."
+    }
+  },
+  "localization": {
+    "displayNames": {
+      "ko-KR": "아나 앙케르"
+    }
+  },
+  "provenance": {
+    "createdAt": "2026-12-02T00:00:00Z",
+    "updatedAt": "2026-12-02T00:00:00Z",
+    "processedBy": "agent",
+    "notes": "portrait_preflight: PLAUSIBLE (Stage B) / the Stage B primary route SURVIVED (SMK KKS6069); the Stage A leads were rejected. LEAD: P. S. Krøyer drypoint of 1898 at SMK. Holder item record read directly through api.smk.dk: title 'Portraet af Anna Ancher, profil', content person 'Ancher, Anna', signature 'SK / .98', production 1898, techniques 'Koldnaalsradering' (drypoint), public_domain true, rights Public Domain Mark 1.0, literature Westergaard 'Danske portraetter i kobberstik, litografi og traesnit' no. 202a and the Kroeyer catalogue no. 457 (identity cross-check beyond the museum title); Dansk Biografisk Leksikon's iconography lists several Kroeyer portraits of her (1883, 1884, 1885, 1888, 1893, 1905), confirming a close sitter-artist relationship. The museum's general SMK Open reuse-terms pages are JavaScript-only and could not be read (fetch returned title only), so the item-level Public Domain Mark is the holder statement relied on; no restriction was found. Kroeyer d. 1909 so age-based status holds in Denmark and the United States independently. REJECTED ROUTES: Hirschsprung Collection 1884 portrait by Michael Ancher (item public domain by age, but the museum's photo-use page claims fees and copyright in its image files, an unresolved holder conflict, not bot-wall); Royal Danish Library photograph by Frederik Riise (Flickr 'no known copyright restrictions'; Riise d. 1933; KB reuse terms ambiguous) kept only as fallback; Google Arts and Culture Hirschsprung item has no rights statement. Kind likeness: lifetime portrait by a Skagen friend who portrayed her repeatedly; the museum does not say it was drawn from a sitting. IDENTITY: QID VERIFIED LIVE 2026-12-02 Q253446 label 'Anna Ancher', description 'Danish impressionist painter (1859-1935)', human, born 1859-08-18 and died 1935-04-15 in Skagen, citizen of Denmark, painter and artist, spouse Michael Ancher (Q468252); Korean label 아나 앙케르 and Korean Wikipedia article 아나 앙케르; not her daughter Helga Ancher or the many painting items of the same name; no production or candidate slug/QID collision found. REGION western_europe (Danish precedent: Hans Christian Andersen), ERA 19th_century (debut 1880). KOREAN NAME 아나 앙케르 = Wikidata ko label and Korean Wikipedia title (authoritative-label). ATTRIBUTION: attributable (dated works, dated exhibitions, two national reference works, scholarly review). CAVEATS: the sources agree on what she painted and when but give only critics' characterisations of her working habits; none records her own statements about aims; the Lex article and AWARE disagree on small dates (first Charlottenborg showing, Paris dates), none used. SOURCES READ: Lex article (Weilbach) and Dansk Biografisk Leksikon in full (Danish), Price 2013 review in full, NMWA profile and 'Gendered Interiors' blog, AWARE profile, Google Arts and Culture Anchers Hus story, Wikipedia (orientation). NOT USED: Encyclopedia.com women's dictionary, Daily Art Magazine, Bruun Rasmussen auction pages (read or seen only as search results, commercial), the 2023 SMK and Ordrupgaard catalogues (not opened), Dansk Kvindebiografisk Leksikon (not retrieved). RESPECTFUL LIMITS: private life, finances and the marriage are not used as trait evidence; her gender is context (barred from the Academy) not a score. SELF-CALIBRATION (agent): 12 rows initially; 5 lowered (aesthetic_sensitivity, independent_thinking, autonomy_need, creative_originality, experimentation), 0 raised. Highest concentration risk: autonomy_need (one Lex sentence plus an interpretive blog) and the art-historical 'pioneer' reading behind creative_originality and aesthetic_sensitivity; the reviewer and profile both lean on the Skagen curators."
+  },
+  "portrait": {
+    "status": "found",
+    "url": "/portraits/anna-ancher-kroyer-1898.jpg",
+    "width": 875,
+    "height": 1000,
+    "source": "'Portræt af Anna Ancher, profil' (Portrait of Anna Ancher, in profile), drypoint by P. S. Krøyer, signed 'SK / .98', 1898, plate 136 x 97 mm, SMK - National Gallery of Denmark, Royal Collection of Graphic Art (object number KKS6069, acquired 1910), read through the museum's open API record (content person 'Ancher, Anna'; documented in Westergaard's catalogue of Danish engraved portraits no. 202a and Krøyer's catalogue no. 457) and downloaded as the museum's 2303 x 3149 pixel native file. The project cropped the sheet's margins to the bust and reduced it to 875 x 1000 pixels, never enlarging it.",
+    "license": "Public Domain Mark 1.0, stated at item level by the holder (SMK Open API: public_domain true, rights https://creativecommons.org/publicdomain/mark/1.0/); also public domain by age: the artist P. S. Krøyer died in 1909 (Denmark and United States), the print dates from 1898, and a faithful photographic reproduction adds no new rights",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "attribution": "P. S. Krøyer, Portrait of Anna Ancher, in profile, drypoint, 1898; SMK - National Gallery of Denmark (KKS6069); Public Domain Mark; cropped and downscaled. A portrait drawn in her lifetime by a friend of the Skagen circle; the museum does not record whether it was drawn from a sitting.",
+    "attributionUrl": "https://open.smk.dk/artwork/image/KKS6069",
+    "creator": "P. S. Krøyer (1851-1909)",
+    "date": "1898",
+    "kind": "likeness",
+    "sourcePageUrl": "https://open.smk.dk/artwork/image/KKS6069"
+  }
+}

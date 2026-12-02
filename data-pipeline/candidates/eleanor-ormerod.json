@@ -1,0 +1,196 @@
+{
+  "schemaVersion": "candidate_v1",
+  "processingVersion": "scoring_rubric_v1",
+  "slug": "eleanor-ormerod",
+  "status": "evidence_approved",
+  "identity": {
+    "canonicalName": "Eleanor Ormerod",
+    "aliases": [
+      "Eleanor Anne Ormerod",
+      "Eleanor A. Ormerod",
+      "Miss Ormerod"
+    ],
+    "wikidataId": "Q3050519",
+    "birthYear": 1828,
+    "deathYear": 1901,
+    "isLiving": false,
+    "era": "19th_century",
+    "nationalityCodes": [
+      "GB"
+    ],
+    "regionCode": "western_europe"
+  },
+  "classification": {
+    "occupationIds": [
+      "scientist",
+      "naturalist"
+    ],
+    "fieldIds": [
+      "biology",
+      "agriculture"
+    ],
+    "impactDomains": [
+      "scientific",
+      "educational"
+    ],
+    "tagIds": [
+      "self_taught",
+      "field_researcher",
+      "communicator"
+    ],
+    "archetypeIds": [
+      "scholarly_specialist",
+      "scientific_explorer"
+    ],
+    "newTagProposals": []
+  },
+  "sources": [
+    {
+      "id": "src_ormerod_wikidata",
+      "kind": "wikidata",
+      "title": "Eleanor Anne Ormerod (Q3050519), verified live via the Wikidata API (2026-12-02): English label 'Eleanor Anne Ormerod', description 'British entomologist, editor (1828-1901)', instance of human, born 1828-05-11, died 1901-07-19, citizen of the United Kingdom; no Korean label and no Korean Wikipedia article. Orientation only; not used as support for any row.",
+      "url": "https://www.wikidata.org/wiki/Q3050519"
+    },
+    {
+      "id": "src_ormerod_dnb12",
+      "kind": "biography",
+      "title": "Robert Wallace, 'Ormerod, Eleanor Anne', Dictionary of National Biography, 1912 supplement (Wikisource transcription, read in full). CANONICAL SIGNIFICANCE SOURCE: economic entomologist; self-printed 'Annual Reports of Observations of Injurious Insects' (twenty-four, 1877-1900) sent free to correspondents and public bodies at home and abroad; consulting entomologist to the Royal Agricultural Society of England 1882-1892; special lecturer at the Royal Agricultural College, Cirencester (1881-1884) and ten South Kensington lectures published as 'Guide to the Methods of Insect Life' (1884); crusade against the ox-warble fly and house sparrow; first woman Fellow of the Meteorological Society (1878) and first woman honorary LL.D. of Edinburgh (14 April 1900); the Waterloo station accident of 1882 and permanent lameness; she declined a coadjutor. Reference biography by the editor of her 1904 autobiography (so not independent of it), admiring in tone.",
+      "url": "https://en.wikisource.org/wiki/Dictionary_of_National_Biography,_1912_supplement/Ormerod,_Eleanor_Anne"
+    },
+    {
+      "id": "src_ormerod_bjhs",
+      "kind": "institution",
+      "title": "J. F. McDiarmid Clark, 'Eleanor Ormerod (1828-1901) as an economic entomologist: pioneer of purity even more than of Paris Green', British Journal for the History of Science 25 (1992), pp. 431-452 (peer-reviewed history-of-science article, read in full as the publisher PDF). INDEPENDENT SCHOLARLY VOICE and COUNTER-VOICE: documents from her letters, Royal Agricultural Society proceedings and contemporary press that her 1877 questionnaire and annual reports built a correspondent network, that she was honorary (unpaid) consulting entomologist from 1882 and resigned in 1892 after a dispute over status, refused a government pension, got agricultural entomology into the Royal Agricultural Society and Royal Agricultural College examinations, advised the Evesham fruit-growers' committee in 1890 and promoted Paris green with Canadian and American advice, and campaigned against the house sparrow with W. B. Tegetmeier in 1897-99; also shows that the field evidence she gathered on sparrows was split (four of seven farmers thought the bird beneficial) and that she set it aside, that she changed her view on intervention against sparrows by 1884, and argues that her work was not disinterested philanthropy but a bid for professional standing. Interpretive framing about her sexuality and 'purity' is the author's argument and is not used here.",
+      "url": "https://doi.org/10.1017/S0007087400029599"
+    },
+    {
+      "id": "src_ormerod_zoologist",
+      "kind": "press",
+      "title": "'Eleanor A. Ormerod', obituary in The Zoologist, 4th series, vol. 5, August 1901, pp. 310-314 (editorial notice by William Lucas Distant and Thomas Prichard Newman, with personal recollections signed T.P.N.; Wikisource transcription, read in full). Contemporary obituary: says she made her science 'a practical value for the good of humanity', worked unendowed and at her own expense for farmers, wrote that her Annual Reports were 'no compilation' because she sought the best authorities, acknowledged them and gave her own advice from wide experience; recalls that she answered every enquiry in detail, refused payment for advice and publications, worked on through pain after the street accident, and printed her honours on title-pages 'lest any should feel hurt by being omitted'. The recollections come from a friend who read the proofs of her autobiography, so they are admiring and not wholly independent of the family circle.",
+      "url": "https://en.wikisource.org/wiki/The_Zoologist/4th_series,_vol_5_(1901)/Issue_722/Obituary_for_Eleanor_A._Ormerod"
+    },
+    {
+      "id": "src_ormerod_autobio",
+      "kind": "biography",
+      "title": "Eleanor Ormerod, LL.D., Economic Entomologist: Autobiography and Correspondence, edited by Robert Wallace (New York: E. P. Dutton, 1904; Internet Archive scan, OCR text searched and the relevant letters read). PRIMARY AND PARTLY SELF-REPORTED: her own account of the 1877 pamphlet and reports, her letters to Wallace, Fletcher, Tegetmeier and others (the Paris-green letter of 6 October 1890, the 'underground (unacknowledged) Government work' letter, the refusal of a pension in April 1901, the 'Shades of John Knox' letter on the Edinburgh lectureship, the request to drop 'Miss' on the sparrow book), and the editor's commentary. Used only for facts about what she did; her own statements of motive are treated as self-report.",
+      "url": "https://archive.org/details/eleanorormerodll00ormerich"
+    },
+    {
+      "id": "src_ormerod_victorianweb",
+      "kind": "institution",
+      "title": "Jacqueline Banerjee, 'Eleanor (Anne) Ormerod (1828-1901), Economic Entomologist', The Victorian Web (university-hosted scholarly website, read in full). Secondary biography drawing on the autobiography, the Oxford DNB and later scholarship: calls her a pioneer of economic entomology, notes her natural remedies and also her advocacy of arsenic-based insecticides now known to be harmful and her campaign against the sparrow (against the ornithologist F. O. Morris), her unsalaried status and the word 'unacknowledged' in her own letter, and that Edinburgh recommended her as agricultural-entomology lecturer in 1898 but women were not seriously considered. Credits the frontispiece of the autobiography to an Elliott and Fry photograph.",
+      "url": "https://victorianweb.org/science/ormerod.html"
+    },
+    {
+      "id": "src_ormerod_edinburgh",
+      "kind": "institution",
+      "title": "University of Edinburgh Alumni Services, 'Eleanor Anne Ormerod (1828-1901)' (alumni-in-history page, read): university's own account of her as first woman Fellow of the Royal Meteorological Society and first woman to receive an honorary doctorate from Edinburgh, appointed consulting entomologist to the Royal Agricultural Society in 1882 (held to 1892), lecturer at the Royal Agricultural College, Cirencester, and 'one of the greatest authorities on economic entomology'; says her parents had not taken her endeavours seriously and that she began her entomology studies in earnest only after they had died. Institutional page of the university that honoured her.",
+      "url": "https://alumni.ed.ac.uk/services/notable-alumni/alumni-in-history/eleanor-anne-ormerod"
+    }
+  ],
+  "rows": {
+    "persistence": {
+      "score": 70,
+      "confidence": 0.58,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_ormerod_dnb12, src_ormerod_zoologist, src_ormerod_bjhs | 1877-1900 | reference biography, contemporary obituary, history-of-science article] She issued twenty-four annual reports from 1877 to 1900, printed at her own expense, and kept up a large correspondence with observers at home and abroad (DNB, Clark); after an 1882 accident left her permanently lame she worked on through pain, in the obituary writer's words, so that farmers would not suffer from her neglect, and she declined a coadjutor (DNB). Three sources agree on the long run of reports; the account of working through pain comes from admiring close acquaintances. SELF-CALIBRATION (agent): lowered from 72 / 0.62 to 70 / 0.58 because the two fullest accounts of her endurance come from the editor of her autobiography and a friend who read its proofs."
+    },
+    "proactive_agency": {
+      "score": 70,
+      "confidence": 0.54,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_ormerod_bjhs, src_ormerod_dnb12, src_ormerod_autobio, src_ormerod_victorianweb | 1868-1900 | history-of-science article, reference biography, editor's autobiography volume, scholarly website] She issued the seven-page questionnaire of 1877 and then the annual reports without an official post, helped assemble the Royal Horticultural Society insect collection from 1868, got agricultural entomology made an examination subject at the Royal Agricultural Society and the Royal Agricultural College in 1889-90, suggested William Fream for the Edinburgh lectureship, and offered Oxford 100 pounds in 1897 for an agricultural-science degree (Clark; her letters in the autobiography). Sources differ on who started the 1868 and 1877 work: Clark says the Horticultural Society and two journal editors asked, the Victorian Web says she proposed the collection. SELF-CALIBRATION (agent): lowered from 74 / 0.60 to 70 / 0.54 because the initiative is partly responsive and several acts rest on her own letters quoted by Clark."
+    },
+    "collaboration": {
+      "score": 64,
+      "confidence": 0.5,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_ormerod_bjhs, src_ormerod_dnb12, src_ormerod_zoologist, src_ormerod_autobio | 1877-1899 | history-of-science article, reference biography, contemporary obituary, editor's autobiography volume] Her annual reports were built from observers' notes that she credited (Zoologist, Clark), she sat with T. H. Huxley on the 1882-86 education-department committee on economic entomology and valued the help of Westwood and Riley (DNB), referred the Evesham growers to the Canadian entomologist James Fletcher, and published the sparrow appendix with W. B. Tegetmeier (Clark, autobio). Clark also shows she used named male experts as shields, so some of the cooperation was tactical, and her statement that her usefulness 'is derived from the kind co-operation' is self-report. CONCENTRATION CORRECTION (agent): lowered from 68 / 0.56 to 64 / 0.50 because the cooperation is documented mostly through her own letters and admiring recollections."
+    },
+    "analytical_rigor": {
+      "score": 56,
+      "confidence": 0.42,
+      "evidenceType": "inference",
+      "impact": "dual_edged",
+      "rationale": "[src_ormerod_zoologist, src_ormerod_bjhs | 1877-1899 | contemporary obituary, history-of-science article] The obituary says her reports were not mere compilation because she consulted the best authorities, acknowledged them and added advice from wide experience, and that she investigated life histories to find the vulnerable point of attack; Clark records that in the sparrow campaign she set aside split field evidence (four of seven farmers thought the bird beneficial) in favour of crop dissections from American work. The two accounts point in different directions, so the row is held near the middle with dual-edged impact. SELF-CALIBRATION (agent): lowered from 58 / 0.46 to 56 / 0.42 because praise and criticism conflict and neither describes her method in detail."
+    },
+    "detail_orientation": {
+      "score": 62,
+      "confidence": 0.46,
+      "evidenceType": "inference",
+      "impact": "advantage",
+      "rationale": "[src_ormerod_zoologist, src_ormerod_dnb12 | 1877-1900 | contemporary obituary, reference biography] The obituary recalls that every enquiry received a full and detailed reply, even repeats of questions already treated in the published reports, and she refused to send a printed slip 'with Miss Ormerod's compliments'; the DNB says her reports were fully illustrated. Both come from close associates and describe habits rather than specific documented instances. SELF-CALIBRATION (agent): lowered from 64 / 0.50 strong inference to 62 / 0.46 inference because one obituary family carries the claim."
+    },
+    "conflict_tolerance": {
+      "score": 62,
+      "confidence": 0.5,
+      "evidenceType": "strong_inference",
+      "impact": "dual_edged",
+      "rationale": "[src_ormerod_bjhs, src_ormerod_victorianweb, src_ormerod_autobio | 1891-1899 | history-of-science article, scholarly website, editor's autobiography volume] She threatened to resign from the Royal Agricultural Society in 1891 over a council resolution she read as pulling her into Board of Agriculture work, and resigned the next year; she kept up the sparrow campaign in the face of public criticism, including a clergyman's letter urging a woman to spend her talents elsewhere and the ornithologist F. O. Morris's opposing views (Clark, Banerjee). She also recorded that she found speaking to the Farmers' Club frightening and asked that the pamphlet be issued at a committee's request to shield her, so she was cautious about exposure. Two documented disputes support a moderate lean; impact is dual-edged because the status dispute ended her consultancy."
+    },
+    "autonomy_need": {
+      "score": 66,
+      "confidence": 0.5,
+      "evidenceType": "strong_inference",
+      "impact": "dual_edged",
+      "rationale": "[src_ormerod_bjhs, src_ormerod_autobio, src_ormerod_zoologist, src_ormerod_dnb12 | 1889-1901 | history-of-science article, editor's autobiography volume, contemporary obituary, reference biography] She declined a coadjutor (DNB), refused payment for advice and publications (Zoologist), stopped her 'underground (unacknowledged)' unpaid work for the Board of Agriculture when the post became paid, resigned from the Royal Agricultural Society in 1892 writing that she would never take office again, and in April 1901 asked a friend to stop efforts to obtain her a pension because accepting one would lower her (Clark, autobiography). Clark notes that refusing money also reflected her landed-gentry standing. CONCENTRATION CORRECTION (agent): lowered from 68 / 0.54 to 66 / 0.50 because the letters behind the story are one family of sources."
+    },
+    "impact_motivation": {
+      "score": 66,
+      "confidence": 0.48,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_ormerod_zoologist, src_ormerod_dnb12, src_ormerod_bjhs, src_ormerod_edinburgh | 1877-1900 | contemporary obituary, reference biography, history-of-science article, university page] She spent her own means on free reports and leaflets given out by the hundred thousand, answered farmers' queries without charge, lectured on economic entomology and left a bequest of 5,000 pounds to Edinburgh (Zoologist, DNB, Edinburgh page); Clark shows the work was also a bid for professional standing, so practical benefit to farmers is documented but sole motive is not. CONCENTRATION CORRECTION (agent): lowered from 70 / 0.54 to 66 / 0.48 because admiring sources describe benevolence while the scholarly source reads the same work as partly status-seeking."
+    },
+    "curiosity": {
+      "score": 60,
+      "confidence": 0.46,
+      "evidenceType": "inference",
+      "impact": "advantage",
+      "rationale": "[src_ormerod_dnb12, src_ormerod_victorianweb, src_ormerod_zoologist | 1852-1878 | reference biography, scholarly website, contemporary obituary] She began serious entomology in 1852 with a copy of Stephens's beetle manual and taught herself languages, took up a long run of meteorological observations at Isleworth, and turned her attention to insect life histories rather than collecting (DNB, Zoologist); her childhood observation of water grubs comes from her own recollection quoted by Banerjee. Her interests were directed mostly at applied questions, so the score is modest. SELF-CALIBRATION (agent): lowered from 64 / 0.50 strong inference to 60 / 0.46 inference because the childhood anecdote is self-report and the adult evidence is largely applied work."
+    },
+    "belief_updating": {
+      "score": 58,
+      "confidence": 0.44,
+      "evidenceType": "inference",
+      "impact": "dual_edged",
+      "rationale": "[src_ormerod_bjhs | 1883-1890 | history-of-science article] Clark documents that in her 1883 report she opposed intervention against farmland birds by appeal to the balance of nature but by 1884 called for action against the sparrow, and that after the American entomologist Riley criticised British entomologists for not using arsenical sprays, she took up Paris green in 1889-90 with Fletcher's advice. Both changes are placed in her published reports by one scholar; she also dismissed contrary farmer evidence on sparrows, so the pattern is mixed. CONCENTRATION CORRECTION (agent): lowered from 62 / 0.50 strong inference to 58 / 0.44 inference because both episodes rest on one source family."
+    },
+    "resourcefulness": {
+      "score": 60,
+      "confidence": 0.44,
+      "evidenceType": "inference",
+      "impact": "advantage",
+      "rationale": "[src_ormerod_bjhs, src_ormerod_autobio | 1890-1900 | history-of-science article, editor's autobiography volume] Her own letters show her using the means at hand: she wrote in 1890 that she had 'sheltered' behind Fletcher's name to win over Evesham growers, in 1900 asked the education committee to say that it had requested the pamphlet on fly attacks on stock, and in 1898 asked to have 'Miss' dropped from the sparrow book and 'authorised agricultural worker' added (autobiography, Clark). The evidence is her own letters quoted by one scholar. CONCENTRATION CORRECTION (agent): lowered from 64 / 0.50 strong inference to 60 / 0.44 inference because the three instances share one source family."
+    }
+  },
+  "localization": {
+    "displayNames": {
+      "ko-KR": "엘리너 오머로드"
+    }
+  },
+  "provenance": {
+    "createdAt": "2026-12-02T00:00:00Z",
+    "updatedAt": "2026-12-02T00:00:00Z",
+    "processedBy": "agent",
+    "notes": "portrait_preflight: PLAUSIBLE (Stage B) / lead SURVIVED: the lead was the Elliott & Fry frontispiece of the 1904 autobiography (Commons file 'Eleanor Anne Ormerod (1828-1901).jpg', source Google Books Dutton 1904, PD-old-100). I did not rely on Commons: I opened the Internet Archive page scans myself and read the plate on leaf n9 of the University of California Libraries copy (eleanorormerodli00ormerich), which shows the credit lines 'Elliott & Fry Photo' (left) and 'Walker & Cockerell Ph. Sc.' (right) and a facsimile signature 'Eleanor A. Ormerod'; the OCR of the second scan (eleanorormerodll00ormerich) lists the plate as 'Eleanor Anne Ormerod, LL.D.' (Frontispiece) and the title page says 'with portrait and illustrations'. The Victorian Web independently describes the frontispiece as from an Elliott and Fry photograph, so the photographer credit is no longer Commons-only. Sitter identity: facsimile signature and list of plates. RIGHTS BASIS (age only): published 1904 in a book whose title page reads New York, E. P. Dutton (a London issue by John Murray is implied by the preface but NOT verified, so first publication in London versus New York is not pinned down; both are 1904). United States: published 1904, before 1931, public domain. United Kingdom: studio photograph taken before the sitter's death in 1901 by a corporate studio whose principals died in 1897 (Fry) and 1903 (Elliott), so any term has expired; the exact sitting date and operator are unknown. The photogravure by Walker & Cockerell is a reproduction of a two-dimensional photograph and is not treated as a new copyright work. HOLDER: Internet Archive metadata (contributor University of California Libraries, possible-copyright-status NOT_IN_COPYRIGHT, evidence 'no visible notice of copyright; stated date is 1904'); the live Internet Archive terms page is script-rendered, so I read the terms through a 2023 Wayback Machine capture of archive.org/about/terms.php (agreement version dated 31 Dec 2014): use limited to scholarship and research and to noninfringing or fair use, no rights claimed over the works; rights therefore rest on the underlying 1904 publication, not on archive terms. University of California Libraries' own reuse terms were not read. KIND likeness: a lifetime studio photograph; sitting date unknown. PREFLIGHT: QID VERIFIED LIVE (2026-12-02, Wikidata API) Q3050519, human, label 'Eleanor Anne Ormerod', description 'British entomologist, editor (1828-1901)', born 1828-05-11, died 1901-07-19, citizen of the United Kingdom, no ko label or Korean Wikipedia page. REGION western_europe, ERA 19th_century, nationality GB. KO NAME 엘리너 오머로드 is a transliteration (no Korean label found): flagged for lead review. ATTRIBUTION: attributable (dated publications, society proceedings, letters preserved and edited, independent scholarship). CANONICAL SIGNIFICANCE SOURCE: DNB 1912 supplement entry by Robert Wallace, cross-checked by Clark 1992 (BJHS). READ (6 sources besides Wikidata): DNB 1912 (full), Clark 1992 BJHS (full PDF), Zoologist 1901 obituary (full), Victorian Web (full), University of Edinburgh alumni page, autobiography 1904 (OCR searched, key letters read). Bot-walled and not read: LSHTM blog, St Albans history page, Gutenberg (down), Oxford DNB (paywalled), Nature 1904 notice. INDEPENDENT BEHAVIOURAL FAMILIES: about 3 (Clark's archival scholarship; the 1901 Zoologist obituary; the Wallace editor family of DNB and autobiography), with Victorian Web and the Edinburgh page derivative. COUNTER-VOICE: Clark argues the work was partly a bid for professional standing and shows she set aside split field evidence on sparrows; Banerjee notes arsenical insecticides now known to be harmful. CONFLICTS: who initiated the 1868 and 1877 work (Clark: asked by the Horticultural Society and two editors; Victorian Web: she proposed); end of the Royal Agricultural Society post (1892 in DNB, Edinburgh and Clark; one blog says 1891; threat to resign 1891); first woman in the Entomological Society claimed only as 'we believe' in the obituary and not used. CONCENTRATION: 7 rows flagged, 5 lowered (collaboration, autonomy, impact motivation, belief updating, resourcefulness) plus 5 further self-calibration lowerings; 11 rows final; no value raised. ZERO POLITICS: her views on women's suffrage are context only and unscored. Complexity note (sparrow campaign, arsenical Paris green) is in the handback, not in this file."
+  },
+  "portrait": {
+    "status": "found",
+    "url": "/portraits/eleanor-ormerod-elliott-and-fry-1904.jpg",
+    "width": 854,
+    "height": 1000,
+    "source": "Photogravure frontispiece of Eleanor Ormerod, LL.D., Economic Entomologist: Autobiography and Correspondence, edited by Robert Wallace (New York: E. P. Dutton, 1904), printed with the credit lines 'Elliott & Fry Photo' and 'Walker & Cockerell Ph. Sc.' and a facsimile signature 'Eleanor A. Ormerod'; the book's list of plates names it 'Eleanor Anne Ormerod, LL.D.' (Frontispiece). Image cropped from the Internet Archive page scan of the University of California Libraries copy (eleanorormerodli00ormerich, leaf n9, 2450 x 4056 scan) to the photograph only (1740 x 2038 pixels) and downscaled to 854 x 1000, with no upscaling.",
+    "license": "Public domain by age: photograph by the London studio Elliott & Fry taken before the sitter's death in 1901 and published in 1904 (before 1931, so public domain in the United States; as a studio photograph of the 1890s or earlier its United Kingdom term has also long expired); the photogravure plate is a faithful reproduction that adds no new copyright claim; the Internet Archive record carries no rights statement of its own beyond a generic not-in-copyright flag",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "attribution": "Elliott & Fry (London studio), photograph of Eleanor Ormerod, photogravure by Walker & Cockerell, frontispiece of Eleanor Ormerod, LL.D., Economic Entomologist: Autobiography and Correspondence (New York: E. P. Dutton, 1904); Internet Archive scan from the University of California Libraries.",
+    "attributionUrl": "https://archive.org/details/eleanorormerodli00ormerich",
+    "creator": "Elliott & Fry (London photographic studio; individual operator not named); photogravure by Walker & Cockerell",
+    "date": "photograph undated, taken before 1901 (published 1904)",
+    "kind": "likeness",
+    "sourcePageUrl": "https://archive.org/details/eleanorormerodli00ormerich"
+  }
+}

@@ -1,0 +1,163 @@
+{
+  "schemaVersion": "candidate_v1",
+  "processingVersion": "scoring_rubric_v1",
+  "slug": "antenor-firmin",
+  "status": "evidence_approved",
+  "identity": {
+    "canonicalName": "Anténor Firmin",
+    "aliases": [
+      "Joseph Anténor Firmin",
+      "Joseph-Anténor Firmin",
+      "Joseph Auguste Anténor Firmin",
+      "Antenor Firmin"
+    ],
+    "wikidataId": "Q1584205",
+    "birthYear": 1850,
+    "deathYear": 1911,
+    "isLiving": false,
+    "era": "19th_century",
+    "nationalityCodes": [
+      "HT"
+    ],
+    "regionCode": "latin_america"
+  },
+  "classification": {
+    "occupationIds": [
+      "anthropologist",
+      "writer",
+      "lawyer"
+    ],
+    "fieldIds": [
+      "anthropology",
+      "social_science"
+    ],
+    "impactDomains": [
+      "scientific",
+      "social"
+    ],
+    "tagIds": [
+      "self_taught",
+      "nonconformist",
+      "late_recognition"
+    ],
+    "archetypeIds": [
+      "visionary_pioneer",
+      "cross_disciplinary_generalist"
+    ],
+    "newTagProposals": []
+  },
+  "sources": [
+    {
+      "id": "src_firmin_wikidata",
+      "kind": "wikidata",
+      "title": "Anténor Firmin (Q1584205), verified live via the Wikidata API (2026-12-02): English label 'Anténor Firmin', description 'Haitian anthropologist, journalist, and politician (1850-1911)', instance of human, born 1850-10-18, died 1911-09-19, citizen of Haiti, French label 'Joseph Anténor Firmin'. No Korean label and no Korean Wikipedia article. Orientation only; not used as support for any row.",
+      "url": "https://www.wikidata.org/wiki/Q1584205"
+    },
+    {
+      "id": "src_firmin_1885",
+      "kind": "archive",
+      "title": "Anténor Firmin, 'De l'égalité des races humaines (anthropologie positive)' (Paris: F. Pichon, 1885), French Wikisource transcription of the 1885 edition (read: table of contents, preface, chapter 5 on criteria for classifying races, chapter 6 on the ranking of races, and chapter 19 on aptitudes and organic qualities). CANONICAL SIGNIFICANCE SOURCE (primary text): twenty chapters in about 660 pages arguing from the measurements and classifications of the leading anthropologists, and from Egyptian and Haitian history, that the races are equal; the preface says he was elected to the Société d'anthropologie de Paris on 17 July 1884, did not ask it for a debate because he expected to be treated as an intruder, and wrote the book instead, and admits the book was written in haste. Chapter 19 also argues that the 'Ethiopian' has the most marvellous instrument for mental work, a claim the later literature does not endorse. Primary and self-interested: the author's own account of his aims and method.",
+      "url": "https://fr.wikisource.org/wiki/De_l%E2%80%99%C3%A9galit%C3%A9_des_races_humaines"
+    },
+    {
+      "id": "src_firmin_gradhiva",
+      "kind": "institution",
+      "title": "Carolyn Fluehr-Lobban, 'Anténor Firmin and Haiti's contribution to anthropology (1850-1911)', Gradhiva no. 1 (2005; open-access scholarly article read in full; the author wrote the introduction to the 2000 English translation, so she is an advocate for the book). Says the book was largely ignored by French anthropology and recovered only in 2000; that he was one of the Haitian members of the Paris Anthropological Society in 1884-88, rose to speak only twice in its proceedings and was asked by Clémence Royer whether his intellect owed something to white ancestry; that a signed copy was presented to the Society in 1885 and never reviewed; that he defined anthropology as the study of man in his physical, intellectual and moral dimensions; that he subjected the cephalic, facial and nasal indices to critical scrutiny; and, citing Jean Price-Mars's 1978 biography, that he wrote the book in eighteen months, negotiated with Frederick Douglass over the Môle Saint-Nicolas, attended the First Pan-African Conference in London in 1900, influenced Price-Mars, and led an unsuccessful bid for the presidency ending in exile on St Thomas.",
+      "url": "https://journals.openedition.org/gradhiva/302"
+    },
+    {
+      "id": "src_firmin_sciencenews",
+      "kind": "press",
+      "title": "Science News (Society for Science), 'Anténor Firmin challenged anthropology's racist roots 150 years ago' (magazine feature read in full). Independent journalism that quotes Fluehr-Lobban and also the anthropologist Niccolo Caldararo, who calls Firmin's criticism of the French scientists careful, precise and well defined; reports that Firmin stayed silent at the Society's meetings, quoting his preface, that he studied law, was a school inspector and an official in Caracas, married Rosa Salnave in 1881, became Haiti's diplomat in France in 1883, and that the 2000 English translation brought the book back; notes that the book has not entered the anthropological canon.",
+      "url": "https://www.sciencenews.org/article/antenor-firmin-anthropology-racism-haiti"
+    },
+    {
+      "id": "src_firmin_theoriesofrace",
+      "kind": "press",
+      "title": "'Anténor Firmin (1850-1911)', Theories of Race (online essay series; read in full; author not named in the text I read). Independent reading with criticism: calls the book the first extended anthropological theory by a scholar of African descent, written in eighteen months; notes it was little read and not reissued even in Haiti until 1968; says the Society never discussed it; says his chapter 19 turns from human unity to a defence of Black superiority on early nineteenth-century brain anatomy, that not all his facts or conclusions have stood the test of time, that his claim that ancient Egypt was a Black African creation is still a minority position, and that mixing scientific argument with moral and political statements may have weakened it for some readers; mentions the 1902 'Firminist insurgency', defeat and exile to St Thomas, and a failed second attempt.",
+      "url": "https://www.theoriesofrace.com/45/"
+    },
+    {
+      "id": "src_firmin_memoire",
+      "kind": "institution",
+      "title": "Fondation pour la mémoire de l'esclavage (France), 'Anténor Firmin' biography page (read in French; public foundation, admiring). Says he was a good pupil who taught from 17 and became school inspector for Cap-Haïtien, founded the newspaper Le Messager du Nord against colour prejudice, failed to be elected deputy in 1879, was admitted to the Société d'anthropologie de Paris in July 1884, wrote the 1885 book as an instrument of education and liberation, was minister of finance and foreign relations in 1889-1891, modernised the management of the Treasury and rejected foreign interference, spent his last twenty years between Haiti and exile, and died on St Thomas on 19 September 1911. Its claim that he showed Broca had falsified results is stronger than the other sources and is not repeated.",
+      "url": "https://memoire-esclavage.org/biographies/antenor-firmin"
+    },
+    {
+      "id": "src_firmin_blackpast",
+      "kind": "biography",
+      "title": "Kai Mora, 'Anténor Firmin (1850-1911)', BlackPast.org (reference entry read in full). Short biography: born in Cap-Haïtien on 18 October 1850, Lycée National du Cap-Haïtien, law degree and bar exam by 1875, parliamentary candidacy and several posts, minister of finance, commerce and foreign relations under President Hyppolite, the 1891 dispute with the United States over the Môle Saint-Nicolas, the 1902 unsuccessful Firminist revolt, exile to St Thomas, a second failed revolt and death on 19 September 1911. Summary entry without notes; its education details differ from other sources (haiti.org says accounting, this says law school).",
+      "url": "https://blackpast.org/global-african-history/antenor-firmin-1850-1911/"
+    }
+  ],
+  "rows": {
+    "independent_thinking": {
+      "score": 72,
+      "confidence": 0.56,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_firmin_1885, src_firmin_gradhiva, src_firmin_theoriesofrace | 1884-1885 | primary book, scholarly article, essay] While a member of the Société d'anthropologie de Paris he wrote a book rejecting the ranking of races that the leading authors he names (Broca, Topinard, Quatrefages, Gobineau) took for granted; he went through their measurement tables himself, argued that language is not a basis for classifying races, and redefined anthropology as the study of the whole human species. The stance is documented in the book and read the same way by two later writers, though one of them introduced the translation and both admire him. CONCENTRATION (agent): lowered from 78 / 0.62 to 74 / 0.58. SELF-CALIBRATION (agent): lowered to 72 / 0.56 because the main evidence is the book's own statements and its modern champions."
+    },
+    "analytical_rigor": {
+      "score": 64,
+      "confidence": 0.5,
+      "evidenceType": "strong_inference",
+      "impact": "dual_edged",
+      "rationale": "[src_firmin_1885, src_firmin_gradhiva, src_firmin_sciencenews, src_firmin_theoriesofrace | 1885 | primary book, scholarly article, magazine article, essay] In chapter 5 he writes that the field's five cranial classification procedures, applied one after another, give contradictory results within a group and often on the same individual, as their own authors admit, yet are said to yield the truth when combined; Fluehr-Lobban describes his scrutiny of the cephalic, facial and nasal indices and the anthropologist Niccolo Caldararo, quoted by Science News, calls his criticism careful and precise. Against that, his preface says haste must have harmed the book, and chapter 19 argues from early nineteenth-century brain anatomy that the 'Ethiopian' has the most marvellous mental instrument, a conclusion the Theories of Race essay says has not stood the test of time. CONCENTRATION (agent): lowered from 72 / 0.58 to 68 / 0.54. SELF-CALIBRATION (agent): lowered to 64 / 0.5 and impact set to dual-edged because of chapter 19 and the admitted haste."
+    },
+    "conflict_tolerance": {
+      "score": 60,
+      "confidence": 0.46,
+      "evidenceType": "inference",
+      "impact": "dual_edged",
+      "rationale": "[src_firmin_gradhiva, src_firmin_1885, src_firmin_sciencenews | 1884-1885 | scholarly article, primary book, magazine article] A mixed picture. Fluehr-Lobban reports from the Society's published proceedings that he rose to speak only twice and, when Clémence Royer asked whether his intellect and his place in the Society owed something to white ancestry, he stood his ground against the biological view of race; the book is also openly combative toward named authorities. But his own preface says he did not ask the Society for a debate because he expected to be treated as an intruder and turned away, and wrote a book instead; Science News reports that he stayed silent at meetings. CONCENTRATION (agent): lowered from 70 / 0.55 to 64 / 0.5. SELF-CALIBRATION (agent): lowered to 60 / 0.46 and to inference because the episodes point in different directions and the Royer exchange rests on one scholar's reading of proceedings I did not see."
+    },
+    "cross_domain_range": {
+      "score": 68,
+      "confidence": 0.54,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_firmin_1885, src_firmin_gradhiva, src_firmin_memoire | 1850-1885 | primary book, scholarly article, foundation biography] The 1885 table of contents runs through the definition of species, skull and other body measures, hair and skin colour, linguistic classification, hybridity, Egyptology, Indian religion, Darwinism, Greek and biblical myth and Haitian history; Fluehr-Lobban says he reviewed the tradition from Kant to Spencer; and he came to the subject as a lawyer, schoolteacher and newspaper founder. The breadth is documented, but its depth in each field is open to dispute (the Egypt claims remain a minority position in the Theories of Race essay). CONCENTRATION (agent): lowered from 72 / 0.58 to 68 / 0.54 because the breadth evidence is mainly the book's own contents."
+    },
+    "impact_motivation": {
+      "score": 68,
+      "confidence": 0.48,
+      "evidenceType": "inference",
+      "impact": "advantage",
+      "rationale": "[src_firmin_1885, src_firmin_memoire, src_firmin_gradhiva | 1885 | primary book, foundation biography, scholarly article] His preface says he wrote to defend the capacity of the Black race by scientific argument and to use Haiti as the example, and the foundation biography quotes his hope that the book will inspire all children of the Black race to love progress, justice and liberty; the foundation and Fluehr-Lobban read it as an instrument of education and liberation. The aim is stated by Firmin and repeated by admirers; no source tests it against his conduct beyond the book. CONCENTRATION (agent): lowered from 76 / 0.58 strong inference to 68 / 0.48 inference because self-statement and one reading of it carry the claim."
+    },
+    "execution_speed": {
+      "score": 62,
+      "confidence": 0.46,
+      "evidenceType": "inference",
+      "impact": "dual_edged",
+      "rationale": "[src_firmin_1885, src_firmin_theoriesofrace, src_firmin_gradhiva | 1883-1885 | primary book, essay, scholarly article] The book of about 660 pages was written in roughly eighteen months in Paris (a figure from Price-Mars's biography, repeated by Fluehr-Lobban and the Theories of Race essay), and Firmin's own preface says it was done with a haste that must have harmed the result. One estimate repeated three times, plus his admission. CONCENTRATION (agent): lowered from 66 / 0.5 strong inference to 62 / 0.46 inference; impact set to dual-edged because he himself links the haste to flaws."
+    }
+  },
+  "portrait": {
+    "status": "found",
+    "url": "/portraits/antenor-firmin-unknown-1905.jpg",
+    "width": 707,
+    "height": 1000,
+    "source": "Photographic frontispiece portrait of the author, printed above a facsimile signature 'A. Firmin', in Anténor Firmin, 'M. Roosevelt, président des États-Unis et la République d'Haïti' (New York: Hamilton Bank Note Engraving and Printing Company; Paris: F. Pichon et Durand-Auzias, 1905). Taken from the Library of Congress copy (call number F1921 .F52, digitised at the Internet Archive as mrooseveltprsi00firm, scanned at 400 ppi). The image area was cropped from the 1694 x 2675 page scan (cropped part 1218 x 1728) and downscaled to 707 x 1000; no upscaling.",
+    "license": "Public domain by age: published in New York and Paris in 1905 (before 1931 in the United States; in France an unattributed photograph published more than 70 years ago); the sitter and book author died in 1911; the Library of Congress item record states that the books in this collection are in the public domain and free to use and reuse",
+    "licenseUrl": "https://www.loc.gov/item/06000026/",
+    "attribution": "Photographer not named; frontispiece of A. Firmin, M. Roosevelt, président des États-Unis et la République d'Haïti (1905); Library of Congress copy via the Internet Archive (cropped and downscaled).",
+    "attributionUrl": "https://archive.org/details/mrooseveltprsi00firm",
+    "creator": "Unknown photographer; reproduced in the sitter's own 1905 book",
+    "date": "before 1905 (published 1905)",
+    "kind": "likeness",
+    "sourcePageUrl": "https://www.loc.gov/item/06000026/"
+  },
+  "localization": {
+    "displayNames": {
+      "ko-KR": "앙테노르 피르맹"
+    }
+  },
+  "provenance": {
+    "createdAt": "2026-12-02T00:00:00Z",
+    "updatedAt": "2026-12-02T00:00:00Z",
+    "processedBy": "agent",
+    "notes": "portrait_preflight: PLAUSIBLE (Stage B) / lead SURVIVED in substance but was upgraded: the Stage B lead was the 366 x 644 Commons extract of the frontispiece of Firmin's 1905 book (via the Google/Harvard scan, rights unread). I instead used the Library of Congress copy of the same book (Internet Archive mrooseveltprsi00firm, scanned at 400 ppi) and cropped the frontispiece at 1218 x 1728 from the 1694 x 2675 page scan, downscaled to 707 x 1000. HOLDER: the Library of Congress item record (loc.gov/item/06000026, read as JSON) says the books in this collection are in the public domain and free to use and reuse, credit line Library of Congress, access not restricted; the Internet Archive record says the Library of Congress is unaware of any copyright restrictions. The Google/Harvard scan carries Google usage guidelines asking for non-commercial use of the scan files, which is a reason I did not use it. AGE-ONLY PATH: first publication New York (Hamilton Bank Note Engraving and Printing Co.) and Paris (Pichon et Durand-Auzias), 1905 (earlier publication of the photograph not checked); US: published before 1931, public domain; France (source country of the Paris imprint): photographer unnamed, published 1905, more than 70 years ago; Haiti not assessed; the sitter and author died in 1911; the printed plate is a photographic halftone and the reproduction adds no claim (LoC says public domain). IDENTITY: the plate is the frontispiece of the sitter's own book above a facsimile signature A. Firmin, and the face matches a captioned photograph 'Son Excellence M. Anténor Firmin' (cliché Liébert, a younger man with a moustache; Commons dates it 1889 via a Pinterest pin, so it is used only as a face cross-check, not as a source). There is no printed caption on the plate beyond the signature. KIND likeness. The Commons 'C. Liebert 1889' file was rejected as a portrait because its only stated source is Pinterest. Bot walls: Picryl and the Wiley/AnthroSource page of Fluehr-Lobban 2000 returned Cloudflare challenges and were not bypassed. PREFLIGHT: QID VERIFIED LIVE (2026-12-02) Q1584205 label Anténor Firmin, description Haitian anthropologist, journalist, and politician (1850-1911), human, b. 1850-10-18, d. 1911-09-19, citizen of Haiti, no ko label or kowiki (some sources give 28 October). REGION latin_america (Toussaint Louverture, HT precedent). ERA 19th_century (born 1850, the book is 1885). ATTRIBUTION: attributable (a printed book with dated publication, a documented Society membership, dated offices). CANONICAL SIGNIFICANCE SOURCE: the 1885 book De l'égalité des races humaines (Wikisource transcription of the Pichon edition) with Fluehr-Lobban 2005 as the scholarly reading. READ (6 sources besides Wikidata): the 1885 book (index, preface, chapters 5, 6, 19); Fluehr-Lobban in Gradhiva (full); Science News; Theories of Race; Fondation pour la mémoire de l'esclavage biography; BlackPast. Also read, not cited: Gale/Encyclopedia.com entry and the Berose article (both by Fluehr-Lobban, so one scholarly family), the haiti.org biography, a Le National interview, the University of Illinois Press blurb, the front matter of the 1905 book. PERSPECTIVES: the primary book; an advocate-translator scholar; independent science journalism with a second anthropologist; an anonymous essay with explicit criticisms; a public memory foundation; a reference entry. NON-SELF BEHAVIOURAL SOURCES: Fluehr-Lobban, Science News (Caldararo), Theories of Race, with the caveat that Fluehr-Lobban is the origin of most details on the Society proceedings and the 18-month figure comes from Price-Mars. CONTRADICTIONS AND LIMITS: Fluehr-Lobban says he was silenced in the Society and rose to speak twice (from proceedings I did not see); the foundation biography says he accepted as a full member; Theories of Race says he organised the 1900 Pan-African conference while Fluehr-Lobban says he attended; education is law (BlackPast, Gale) or accounting (haiti.org); some sources date his birth 28 October; the foundation page says he showed Broca falsified results, a stronger claim than Fluehr-Lobban and Firmin's own text (not used). ZERO POLITICS: only the book, his Society membership and his career as a writer and lawyer are scored; ministerial service (1889-91), the Môle Saint-Nicolas dispute, the 1902 presidential bid, armed uprisings and exile are context only, and none of them is scored. KOREAN NAME is a transliteration (no ko label or kowiki). SPARSE 6-row profile by design. HANDBACK72 recorded in scratch handback/antenor-firmin.json; concentration and self-calibration lowerings are in the rationales; initial scores in scratch rows_initial.json."
+  }
+}

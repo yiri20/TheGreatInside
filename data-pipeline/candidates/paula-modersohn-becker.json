@@ -1,0 +1,187 @@
+{
+  "schemaVersion": "candidate_v1",
+  "processingVersion": "scoring_rubric_v1",
+  "slug": "paula-modersohn-becker",
+  "status": "evidence_approved",
+  "identity": {
+    "canonicalName": "Paula Modersohn-Becker",
+    "aliases": [
+      "Paula Becker",
+      "Paula Modersohn",
+      "Paula Becker-Modersohn",
+      "Minna Hermine Paula Becker"
+    ],
+    "wikidataId": "Q234370",
+    "birthYear": 1876,
+    "deathYear": 1907,
+    "isLiving": false,
+    "era": "20th_century",
+    "nationalityCodes": [
+      "DE"
+    ],
+    "regionCode": "central_europe"
+  },
+  "classification": {
+    "occupationIds": [
+      "painter",
+      "artist"
+    ],
+    "fieldIds": [
+      "art"
+    ],
+    "impactDomains": [
+      "artistic",
+      "cultural"
+    ],
+    "tagIds": [
+      "innovator",
+      "independent"
+    ],
+    "archetypeIds": [
+      "creative_creator",
+      "independent_creator"
+    ],
+    "newTagProposals": []
+  },
+  "sources": [
+    {
+      "id": "src_pmb_wikidata",
+      "kind": "wikidata",
+      "title": "Paula Modersohn-Becker (Q234370), verified live via the Wikidata API (2026-12-02): English description 'German expressionist painter (1876-1907)', instance of human, born 8 February 1876, death recorded as 20 or 30 November 1907, citizen of Germany, Korean label 파울라 모더존-베커, Korean Wikipedia title 파울라 모더존베커. Orientation only; not used as support for any row.",
+      "url": "https://www.wikidata.org/wiki/Q234370"
+    },
+    {
+      "id": "src_pmb_gale_ewb",
+      "kind": "biography",
+      "title": "Encyclopedia of World Biography (Gale) entry 'Paula Modersohn-Becker', reproduced on Encyclopedia.com (read in full). CANONICAL SIGNIFICANCE SOURCE: she was the first German painter to assimilate the Post-Impressionist currents she discovered for herself in Paris and to forge a very personal style, producing some 400 paintings and 1,000 drawings in a career that ended at 31; the entry follows her from Worpswede naturalism through four stays in Paris (1900, 1903, 1905, 1906-07) to her late self-portraits and mother-and-child pictures. Admiring art-historical reference entry that leans on her published letters and journals and on Gillian Perry's biography; it gives a death date (20 November) that differs from other sources.",
+      "url": "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/paula-modersohn-becker"
+    },
+    {
+      "id": "src_pmb_gale_wwh",
+      "kind": "biography",
+      "title": "'Modersohn-Becker, Paula (1876-1907)' by Neil M. Heyman, Women in World History: A Biographical Encyclopedia (Gale), reproduced on Encyclopedia.com (read in full, including its sources list): her parents' pressure towards teaching and governess work, her years at Worpswede, the 1899 Bremen reception, the four Paris stays, the 1901 marriage, the 1906 separation and the late praise. A second Gale reference author, but drawing on the same published letters and journals (Radycki, Busch) and on Perry's biography; states that she sold only one painting, which is not relied on.",
+      "url": "https://www.encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/modersohn-becker-paula-1876-1907"
+    },
+    {
+      "id": "src_pmb_pauli",
+      "kind": "biography",
+      "title": "Gustav Pauli, 'Paula Modersohn-Becker' (Munich: Kurt Wolff, first edition 1919, second edition January 1922; Internet Archive scan of the 1922 edition, read in German: the biographical chapter and the catalogue entry for the camellia self-portrait). Pauli, director of the Kunsthalle Bremen, knew the family and the Bremen art world and corrected the second edition with help from Otto Modersohn; the earliest monograph on her, admiring and explicitly gendered in its judgements, written from her letters and journals and from his own acquaintance.",
+      "url": "https://archive.org/details/paulamodersohnbe00pauluoft"
+    },
+    {
+      "id": "src_pmb_lemo",
+      "kind": "institution",
+      "title": "Lebendiges Museum Online (LeMO), Deutsches Historisches Museum, 'Paula Modersohn-Becker 1876-1907', biographical chronology by Lutz Walther and Janca Imwolde (read in full, in German): schooling, teacher training, the Berlin women artists' school, Worpswede from 1898, the 1899 Bremen criticism and her withdrawal from the public, the Paris stays and courses, marriage, the 1906 separation, her death and the 1937 confiscation of about 70 works as 'degenerate'.",
+      "url": "https://www.dhm.de/lemo/biografie/paula-modersohn-becker"
+    },
+    {
+      "id": "src_pmb_moma",
+      "kind": "institution",
+      "title": "Museum of Modern Art, New York, collection page for 'Self-Portrait with Two Flowers in Her Raised Left Hand' (1907), with the museum's catalogue text and 2017 and 2019 gallery labels (read in full): her self-portraits and nudes, the 1907 pregnancy portrait and the museum's hedged statements that she is 'believed' to be the first woman to paint herself pregnant and 'likely' the first modern woman artist to paint nude self-portraits. Museum curatorial text, not an independent test of those priority claims.",
+      "url": "https://www.moma.org/collection/works/216210"
+    },
+    {
+      "id": "src_pmb_ndb",
+      "kind": "biography",
+      "title": "Neue Deutsche Biographie vol. 1 (1953), 'Becker-Modersohn, Paula' by Leonie von Wilckens, via Deutsche Biographie (read in full, in German): a short reference-work biography placing her work as a forerunner of German Expressionism, with her training in Berlin, Worpswede and Paris and her friendships with Westhoff and Hoetger. Dates her death to 30 November, a day that differs from other sources.",
+      "url": "https://www.deutsche-biographie.de/gnd118582933.html"
+    },
+    {
+      "id": "src_pmb_artstory",
+      "kind": "press",
+      "title": "The Art Story, 'Paula Modersohn-Becker: Biography, art and legacy' (read in full): a popular art-history essay that quotes diary and letter passages and the art historian Diane Radycki on her trips to Paris, the February 1906 departure, her consultation of a divorce lawyer, her dependence on her husband's money, his hostile remarks about her late paintings and her pregnancy. Interpretive, feminist-art-history framing; states priority claims ('first woman to paint herself nude') more firmly than the museum sources.",
+      "url": "https://www.theartstory.org/artist/modersohn-becker-paula/"
+    }
+  ],
+  "rows": {
+    "creative_originality": {
+      "score": 72,
+      "confidence": 0.56,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_pmb_gale_ewb, src_pmb_gale_wwh, src_pmb_moma, src_pmb_pauli | 1898-1907 | reference biographies, museum catalogue text, contemporary monograph] The sources agree that she moved from Worpswede naturalism to a simplified, monumental manner of her own, absorbing Cezanne, van Gogh, Gauguin and Rodin rather than copying them, and that she painted herself half-nude and pregnant at a time when few women artists did (the museum says 'believed' to be the first). The judgement of originality is largely retrospective and art-historical, and the strongest priority claims rest on museum and popular essays."
+    },
+    "autonomy_need": {
+      "score": 72,
+      "confidence": 0.58,
+      "evidenceType": "strong_inference",
+      "impact": "dual_edged",
+      "rationale": "[src_pmb_gale_ewb, src_pmb_gale_wwh, src_pmb_artstory, src_pmb_pauli, src_pmb_lemo | 1900-1907 | reference biographies, popular art history, contemporary monograph, museum chronology] She kept returning to Paris alone from 1900, left Worpswede and her husband in February 1906 to work, told her mother she was beginning a new life and not to interfere, and, according to the popular essay, consulted a divorce lawyer; Pauli calls Paris her refuge of self-determination and freedom. Against this, she stayed financially dependent on her husband, he joined her in Paris in October 1906 and she returned with him to Worpswede in 1907, so the need was strong but bounded."
+    },
+    "mastery_orientation": {
+      "score": 70,
+      "confidence": 0.56,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_pmb_gale_ewb, src_pmb_gale_wwh, src_pmb_lemo, src_pmb_artstory | 1896-1907 | reference biographies, museum chronology, popular art history] In Paris she studied at the Academie Colarossi and took an anatomy course at the Ecole des Beaux-Arts, spent mornings in class and afternoons in the Louvre and other museums, drew from the nude at the academy, and made lengthy museum visits in every city she lived in or visited; her journal sets the aim of 'greatest simplicity together with the most intimate observation'. Much of the detail comes through her own letters and journals as quoted by biographers."
+    },
+    "persistence": {
+      "score": 70,
+      "confidence": 0.58,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_pmb_pauli, src_pmb_lemo, src_pmb_gale_wwh, src_pmb_gale_ewb | 1893-1906 | contemporary monograph, museum chronology, reference biographies] After teacher training at her parents' insistence she returned to painting, and when her first public showing (Bremen, December 1899) was savaged in the press she withdrew from public view but kept painting and left for Paris within weeks; her father urged a governess post in 1898 (she agreed to a year away from full-time study until a small inheritance made it unnecessary) and the idea was raised again in 1900. Three independent accounts of the 1899 episode agree; the later struggles with family and marriage are told largely from her own letters."
+    },
+    "independent_thinking": {
+      "score": 60,
+      "confidence": 0.46,
+      "evidenceType": "inference",
+      "impact": "advantage",
+      "rationale": "[src_pmb_gale_wwh, src_pmb_gale_ewb, src_pmb_pauli | 1898-1906 | reference biographies, contemporary monograph] She judged her teacher Mackensen too conventional and 'genre-like', turned from landscape to the village people before her Paris stays, and after 1902 weighed her Worpswede friends and teachers critically, in letters Pauli and Gale quote. Mixed evidence: she also gave in to her brother's objections and declined to sign a feminist petition in Berlin, and Gale says she was inclined to let the important men handle the issue; she also often deferred to family pressure."
+    },
+    "proactive_agency": {
+      "score": 66,
+      "confidence": 0.52,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_pmb_pauli, src_pmb_gale_ewb, src_pmb_artstory | 1898-1906 | contemporary monograph, reference biography, popular art history] She arranged her own move to Worpswede in 1898, planned her stays in Paris, sought out the sculptor Hoetger there after seeing his show in Bremen, and set up her own studio and classes in 1906. These are documented steps, but several were made possible by a small inheritance and by her husband's money."
+    },
+    "social_assertiveness": {
+      "score": 40,
+      "confidence": 0.44,
+      "evidenceType": "inference",
+      "impact": "dual_edged",
+      "rationale": "[src_pmb_pauli, src_pmb_lemo, src_pmb_gale_wwh, src_pmb_artstory | 1899-1906 | contemporary monograph, museum chronology, reference biography, popular art history] A low-key public manner: she withdrew after the harsh 1899 criticism, was introduced to Rodin as 'the wife of a distinguished painter' (Gale), told the Hoetgers she painted only after several visits (Pauli) and, according to Radycki as quoted by the popular essay, rarely signed, dated or showed her work. In private and family matters she was far firmer, which is why this is scored as a lean rather than a clear low."
+    },
+    "achievement_drive": {
+      "score": 58,
+      "confidence": 0.4,
+      "evidenceType": "inference",
+      "impact": "advantage",
+      "rationale": "[src_pmb_gale_ewb, src_pmb_gale_wwh, src_pmb_pauli | 1899-1906 | reference biographies, contemporary monograph] Her letters and journal, quoted in both Gale entries, repeat the aim of becoming 'something' (she promised herself to amount to something by thirty) and of making 'the finest that can be'. Against this, Pauli, who knew her, says she lacked vanity and ambition and contrasts her with Marie Bashkirtseff, and her own letters say praise gave her 'more satisfaction than pleasure'. Self-statements with a contradicting contemporary view, so a modest score with low confidence."
+    },
+    "deep_focus": {
+      "score": 58,
+      "confidence": 0.4,
+      "evidenceType": "inference",
+      "impact": "advantage",
+      "rationale": "[src_pmb_gale_wwh, src_pmb_pauli | 1906 | reference biography, contemporary monograph] In Paris in 1906 she is reported to have worked night and day and slept among her paintings, and she wrote to her mother of 'concentrating my forces on the one thing'. The evidence is her own account relayed by biographers; output counts are not used as evidence."
+    }
+  },
+  "localization": {
+    "displayNames": {
+      "ko-KR": "파울라 모더존베커"
+    }
+  },
+  "portrait": {
+    "status": "found",
+    "url": "/portraits/paula-modersohn-becker-self-portrait-1907.jpg",
+    "width": 486,
+    "height": 1000,
+    "source": "Her own painting 'Selbstbildnis mit Kamelienzweig' (self-portrait with a camellia branch, c. 1907, signed P. M. B.; now Museum Folkwang, Essen), as reproduced in the colour frontispiece plate captioned 'Selbstbildnis, Museum Folkwang Hagen' in Gustav Pauli, 'Paula Modersohn-Becker' (Munich: Kurt Wolff, second edition January 1922; first edition 1919), Internet Archive scan paulamodersohnbe00pauluoft (University of Toronto copy). The book's catalogue lists the painting as no. 3, 'Selbstbildnis mit Kamelienzweig', then in the Folkwang at Hagen, and cites earlier reproductions in Stoermer's 1913 catalogue and Cicerone 1914. The file is the picture area cropped from the 2339 x 3207 page scan (no other change) and downscaled to 486 x 1000; not upscaled. Printed colour is cooler and greyer than the painting as photographed today.",
+    "license": "Public domain by age. Painting: the artist died in 1907, so German and Netherlands copyright (life plus 70 years) expired in 1977, and the work was reproduced in print before 1931 (United States). Reproduction: a printed plate in a German book of 1919/1922 with no photographer named; German protection for such photographs ran 50 years and the book is pre-1931 in the United States. Not a claim resting on the Internet Archive's hosting terms or a Wikimedia Commons template; the museum holders' current image terms were not relied on.",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "attribution": "Paula Modersohn-Becker, self-portrait with a camellia branch (c. 1907), now Museum Folkwang, Essen; plate in Gustav Pauli, Paula Modersohn-Becker (Munich: Kurt Wolff, 1922), Internet Archive scan. Cropped and downscaled.",
+    "attributionUrl": "https://archive.org/details/paulamodersohnbe00pauluoft",
+    "creator": "Paula Modersohn-Becker (self-portrait painting)",
+    "date": "c. 1907 (painting); reproduced in print by 1922",
+    "kind": "likeness",
+    "sourcePageUrl": "https://archive.org/details/paulamodersohnbe00pauluoft"
+  },
+  "provenance": {
+    "createdAt": "2026-12-02T00:00:00Z",
+    "updatedAt": "2026-12-02T00:00:00Z",
+    "processedBy": "agent",
+    "notes": "portrait_preflight: PLAUSIBLE (Stage B) / lead did NOT survive: Stage B led with the Kunstmuseum Den Haag self-portrait with hat and veil (Google Art Project scan on Commons) but never read the holder's terms. I read them: the museum's disclaimer (kunstmuseum.nl/en/disclaimer) reserves all rights, including intellectual property rights, over all information and images on its website and forbids use without prior written permission; the painting itself is public domain, but the museum's own image and the Google Arts scan carry unresolved holder terms and the museum's own page and Google Arts record give no reuse statement, so the route was dropped rather than guessed. Also not used: Kunsthalle Bremen (press-image terms: password, no cropping, 72 dpi) and Museum Folkwang (no open-access statement found). REPLACEMENT: the colour frontispiece plate of the painting 'Selbstbildnis mit Kamelienzweig' (c. 1907, signed P. M. B., now Museum Folkwang, Essen) in Gustav Pauli's 1922 monograph (Kurt Wolff, Munich; first edition 1919), Internet Archive scan (University of Toronto copy, marked NOT_IN_COPYRIGHT by the archive, which is not relied on). Identity: plate captioned 'Selbstbildnis, Museum Folkwang Hagen'; Pauli's catalogue no. 3 describes the same picture (violet shadowed face on a pale blue-green ground, amber necklace, pink dress, signed P. M. B.) and cites earlier reproductions (Stoermer 1913, Cicerone 1914); compared by eye with the Commons image of the Folkwang painting. Rights: painter died 1907 (Germany and Netherlands life+70 expired 1977); plate printed in Germany in 1919/1922 with no photographer named (German photograph protection 50 years, long expired); United States: published before 1931. Not a Commons-template claim. Caveats: kind likeness but it is a stylised self-portrait painting, not a photograph; plate colour is cooler and greyer than the painting today; earliest publication of this specific plate is not independently established beyond the 1922 edition (the catalogue shows it was reproduced by 1914). REGION: central_europe as assigned by the lead; German precedent in the repo is mixed (Kollwitz western_europe, Klee central_europe): lead to confirm. ERA 20th_century (all mature work 1900-07). EVIDENCE: eight sources (one orientation); 9 rows, sparse by design; seven rows lowered in self-calibration (three for source-family concentration); no raises. Behavioural evidence is thin on independent families: her own letters and journals reach us through Gale, Pauli and the Art Story (one family), Pauli's contemporary acquaintance, and institutional chronologies (LeMO, NDB, MoMA). Conflicts not carded: death date (20, 21 or 30 November), whether the 1906 Bremen show was 'barely noticed' (LeMO) or praised (Gale), 'sold only one painting' (Gale), priority claims about nude and pregnant self-portraits (stated firmly by the Art Story, hedged by MoMA). No historical-complexity note needed. KOREAN NAME: Korean Wikipedia title 파울라 모더존베커; Wikidata ko label 파울라 모더존-베커."
+  }
+}

@@ -1,0 +1,189 @@
+{
+  "schemaVersion": "candidate_v1",
+  "processingVersion": "scoring_rubric_v1",
+  "slug": "hassanein-bey",
+  "status": "evidence_approved",
+  "identity": {
+    "canonicalName": "Ahmed Hassanein",
+    "aliases": [
+      "Ahmed Hassanein Pasha",
+      "Ahmed Hassanein Bey",
+      "Hassanein Bey",
+      "A. M. Hassanein Bey",
+      "Ahmed Mohammed Hassanein",
+      "أحمد حسنين"
+    ],
+    "wikidataId": "Q2827585",
+    "birthYear": 1889,
+    "deathYear": 1946,
+    "isLiving": false,
+    "era": "20th_century",
+    "nationalityCodes": [
+      "EG"
+    ],
+    "regionCode": "north_africa"
+  },
+  "classification": {
+    "occupationIds": [
+      "explorer",
+      "diplomat"
+    ],
+    "fieldIds": [
+      "exploration",
+      "diplomacy"
+    ],
+    "impactDomains": [
+      "historical",
+      "scientific",
+      "cultural"
+    ],
+    "tagIds": [
+      "explorer",
+      "field_researcher"
+    ],
+    "archetypeIds": [
+      "scientific_explorer"
+    ],
+    "newTagProposals": []
+  },
+  "sources": [
+    {
+      "id": "src_hassanein_wikidata",
+      "kind": "wikidata",
+      "title": "Ahmed Hassanein Pasha (Q2827585), verified live via the Wikidata API (2026-12-02): English label 'Ahmed Hassanein Pasha', description 'Egyptian courtier, diplomat, politician, and explorer (1889-1946)', instance of human, born 1889-10-31, died 1946-02-19, citizen of the Kingdom of Egypt, Arabic label أحمد حسنين باشا; no Korean label and no Korean Wikipedia page. Orientation only; not used as support for any row.",
+      "url": "https://www.wikidata.org/wiki/Q2827585"
+    },
+    {
+      "id": "src_hassanein_haag",
+      "kind": "biography",
+      "title": "Michael Haag, 'Ahmed Hassanein: Writer, Diplomat and Desert Explorer' (his biographical introduction to the American University in Cairo Press edition of The Lost Oases, reproduced on the author's blog, 8 August 2011; read in full). CANONICAL SIGNIFICANCE SOURCE: the 1923 camel journey from Sollum round the western edge of the Great Sand Sea to El Obeid in the Sudan (about 2,200 miles) and the discovery of the lost oases of Arkenu and Uweinat (Ouenat); the rock drawings he photographed at Uweinat, which Haag calls his greatest find; the Royal Geographical Society Founder's Medal; his earlier 1920-21 journey to Kufra with Rosita Forbes and the Dictionary of National Biography remark, which Haag quotes, that her book under-played his share; his diplomatic posts in Washington and London, his recall in 1925 as First Chamberlain to King Fuad, his rise under Farouk to Chief of the Royal Cabinet in 1940 and his part in the February 1942 palace crisis; his failed attempts at a solo flight from Europe to Egypt in 1930; his death in a road accident in February 1946. Modern biographer and editor of the book; admiring in tone, but frank about the flight failures and the court role, and he cites a secret Foreign Office report, Gertrude Bell and the Dictionary of National Biography.",
+      "url": "http://michaelhaag.blogspot.com/2011/08/ahmed-hassanein-diplomat-and-desert.html"
+    },
+    {
+      "id": "src_hassanein_ball",
+      "kind": "institution",
+      "title": "John Ball (Director of Desert Surveys, Egypt), 'Note on the Cartographical Results of Hassanein Bey's Journey', Appendix I of The Lost Oases (New York and London, The Century Co., 1925; read in full from the Internet Archive scan and a Project Gutenberg text mirror). Official survey audit by the man who reduced his field books and compiled the map: records the instruments (a three-inch Troughton and Simms theodolite, an aneroid barometer, six watches), the number of observations (time at seventeen camps, latitude on thirty-five nights at nineteen camps, 339 compass bearings), tests them against known positions (Jaghbub within about 9 seconds of latitude) and sets out what the journey added to the map (the true positions of Zieghen and Kufra, moved by about 100 and 40 km; Arkenu and Ouenat located; a new route to Darfur). Ball also trained him in the use of the theodolite and compiled the map, so he is the instructor and the evaluator at once; his closing praise is warm.",
+      "url": "https://archive.org/details/lostoases0000amha"
+    },
+    {
+      "id": "src_hassanein_lostoases",
+      "kind": "archive",
+      "title": "A. M. Hassanein Bey, The Lost Oases (New York and London, The Century Co., 1925; first UK edition Thornton Butterworth, London, 1925; read in full from the Internet Archive scan of the US edition and a Project Gutenberg text mirror). Primary narrative by the subject, so SELF-REPORT: the 1917 mission to Sayed Idris and his long-held aim of reaching Kufra, the 1922 plan put to King Fuad, the preparations at Sollum (water, food, medicines, rifles, five cameras, gifts), the diary of the 1923 trek, the April 1923 argument at Kufra over the route, the descent on Arkenu and Ouenat, the short rations at Furawia and the rock drawings at Ouenat. Used only for what he did and decided, never for how others judged it.",
+      "url": "https://archive.org/details/lostoases0000amha"
+    },
+    {
+      "id": "src_hassanein_rodd",
+      "kind": "biography",
+      "title": "Sir Rennell Rodd, Introduction (dated 19 October 1924) to The Lost Oases (1925; read in full). Testimonial by a diplomat and a friend of the family: says the expedition was conceived and led by him with no companion other than his guides and attendants, that the Royal Geographical Society had awarded him its Founder's Medal, that he began in the Ministry of the Interior and served on General Maxwell's staff, that he was by then in the diplomatic service, and that the journey could not have been made without the support of King Fuad. Warmly admiring and written for the book, so a friend's voice rather than an adversarial one.",
+      "url": "https://archive.org/details/lostoases0000amha"
+    },
+    {
+      "id": "src_hassanein_forbes",
+      "kind": "biography",
+      "title": "Rosita Forbes, The Secret of the Sahara: Kufara (New York, George H. Doran Co., 1921; Internet Archive scan of the Tufts University copy; the passages that name him were read: the dedication and preface, the Jedabia and Benghazi chapters on suspicion and the planned night departure, and the emergency at Jedabia). Companion's account of the 1920-21 journey to Kufra, dedicated to him: calls him her loyal ally whose knowledge of the Senussi was invaluable and whose tact and eloquence often saved the situation when her Arabic failed, and records the plot to leave Jedabia by night. COUNTER-VOICE: biographers (Haag, Rogerson, citing the Dictionary of National Biography and Gertrude Bell) say her book gave him too little credit, and she also describes him in stereotyped terms (dilatory in small things); the book is the only first-hand account of that journey.",
+      "url": "https://archive.org/details/secretofsaharaku00forb"
+    },
+    {
+      "id": "src_hassanein_rogerson",
+      "kind": "press",
+      "title": "Barnaby Rogerson, 'Follow the Leader: Rosita Forbes and Hassanein Ahmed Bey and their journey through the Libyan desert to Kufara' (The Daily Telegraph, North Africa Travel, 2002; read in full on the author's site). Travel-writer's reassessment of the 1920-21 journey: argues that Forbes's book played down his role and that he stayed silent about it even in The Lost Oases, repeats what he was told in Cairo circles (a story of slighted love, which he does not vouch for), and gives the 1917 Senussi mission, the Balliol friendship with Francis Rodd, the Royal Geographical Society medal and his rise at court; states his death as 1947 (an error: 1946). Opinionated newspaper piece; used for the dispute about credit and for the independent summary of his career, not for any private rumour.",
+      "url": "https://www.barnabyrogerson.com/articles-talks/rosita-forbes"
+    },
+    {
+      "id": "src_hassanein_time",
+      "kind": "press",
+      "title": "'Saga in Sand', Time magazine, 18 May 1925 (review of The Lost Oases; read in full). Contemporary American review: summarises the 2,200-mile trek and the two oases found, says only a Muslim, a scientist and a leader of great tact, courage and obstinacy could have done it, notes the Founder's Medal, calls the narrative reticent and 'purged of science', mentions a quarrel between his Egyptian and Bedouin men which he arbitrated, and says the book is frontispieced with a photograph of the author himself in desert dress (used to identify the portrait). Brief, witty and partly patronising in tone; follows the book closely, so not independent on events.",
+      "url": "https://time.com/archive/6653579/saga-in-sand/"
+    },
+    {
+      "id": "src_hassanein_fj",
+      "kind": "press",
+      "title": "'The exploration of the Libyan Desert: Expeditions to the Libyan Desert, 1873 onwards', chronology on the fjexpeditions site (read in full). Independent hobbyist and specialist-literature chronology that places his journeys in the sequence of Libyan Desert exploration (Rohlfs 1873-79, Harding King, Ball and Moore 1917, the 1920-21 Kufra visit with Forbes, then his 1923 crossing from Sollum via Kufra to El Fasher, 'discovers the lost oases of Jebel Arkenu and Jebel Uweinat' and 'makes first mention of the rock art at Karkur Talh'), with his Geographical Journal and National Geographic articles listed. Compiled secondary list from published sources, not a primary witness.",
+      "url": "http://www.fjexpeditions.com/desert/history/expeditions/expeditions.htm"
+    }
+  ],
+  "rows": {
+    "planning_orientation": {
+      "score": 72,
+      "confidence": 0.6,
+      "evidenceType": "documented",
+      "impact": "advantage",
+      "rationale": "[src_hassanein_ball, src_hassanein_lostoases, src_hassanein_haag | 1921-1923 | survey-director audit, own narrative, biography] After the first Kufra trip, made with only an aneroid barometer and a prismatic compass, he spent several weeks before the 1923 expedition learning theodolite survey methods (Ball); six watches were carried because some were expected to fail, and a continuous chain of compass bearings and estimated distances over 2,430 km was, in Ball's words, scrupulously kept, which let positions be fixed when only one watch survived; his own account lists about 200 gallons of water carried in skins and tins, the food, medicines, arms, five cameras and gifts, and the plan he put to King Fuad in 1922. The training and the survey record are independently documented; the supply and route planning is his own account. SELF-CALIBRATION (agent): lowered from 76 / 0.66 to 72 / 0.60 because only the survey training and record are independently documented and the rest rests on his own narrative."
+    },
+    "persistence": {
+      "score": 74,
+      "confidence": 0.58,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_hassanein_ball, src_hassanein_lostoases, src_hassanein_time, src_hassanein_rodd | 1923 | survey-director audit, own narrative, press review, friend's introduction] The journey ran for about seven months and roughly 3,300 km from Sollum to El Obeid, partly across 439 km of waterless ground between Ouenat and Erdi, and Ball says he kept the continuity and accuracy of his observations over more than 2,000 km single-handed; his own diary has the caravan at Furawia without sugar for three weeks and with flour and rice gone, living on macaroni made with bad water, and still sending for supplies and moving on. Ball, Rodd and the Time reviewer use words such as perseverance, but the review follows the book and Rodd is a friend. CONCENTRATION CORRECTION (agent): lowered from 78 / 0.64 to 74 / 0.58 because the hardship is told almost only in his own narrative and the praise for perseverance is repeated by sources that follow or admire it."
+    },
+    "proactive_agency": {
+      "score": 72,
+      "confidence": 0.58,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_hassanein_lostoases, src_hassanein_haag, src_hassanein_rodd | 1915-1923 | own narrative, biography, friend's introduction] He told Sayed Idris of his wish to reach Kufra at Zuetina in 1917, obtained the Sayed's authority and permission after the war (Haag), put a written plan for the longer 1923 crossing to King Fuad, who gave him long leave and had the costs paid by the Egyptian Treasury (own account; Rodd says the king's support was confirmed to him in conversation), and, according to Haag, asked the Foreign Office for leave of absence to go. The long chain of steps from 1915 to 1922 is mainly his own narrative; Haag and Rodd confirm the outline. CONCENTRATION CORRECTION (agent): lowered from 76 / 0.62 to 72 / 0.58 because the early steps are self-reported and the confirmations are a biographer paraphrasing the book and a friend's introduction."
+    },
+    "risk_tolerance": {
+      "score": 70,
+      "confidence": 0.5,
+      "evidenceType": "strong_inference",
+      "impact": "dual_edged",
+      "rationale": "[src_hassanein_lostoases, src_hassanein_ball, src_hassanein_haag | 1923, 1930 | own narrative, survey-director audit, biography] At Kufra in April 1923 he chose the untried Ouenat-Erdi-Darfur route after a merchant told him the last caravan on a nearby road had been slaughtered eight years earlier and the camel contractor refused to send men or camels, and he went with fewer camels (his own account); Ball notes that the journey through areas of predatory tribes could have been made without a strong escort only by a Muslim of great grit; Haag records that in 1930 he attempted a solo flight from Europe to Egypt, wrecked an aircraft at Pisa and had a replacement damaged at Naples before King Fuad ordered him home. The route decision is self-reported and the flight attempts rest on one biographer; none of the sources says how he weighed the danger. SELF-CALIBRATION (agent): lowered from 74 / 0.56 to 70 / 0.50 because the key decision is only in his own account and the success of the journey is easily read backwards as boldness; impact is dual-edged because the flights failed."
+    },
+    "analytical_rigor": {
+      "score": 72,
+      "confidence": 0.6,
+      "evidenceType": "documented",
+      "impact": "advantage",
+      "rationale": "[src_hassanein_ball, src_hassanein_lostoases | 1923 | survey-director audit, own narrative] Ball examined his notebooks and reports time observations at seventeen camps, latitude on thirty-five nights at nineteen camps, and 339 compass bearings; repeated latitudes at a camp differed little, one observation was rejected after he had sighted different stars, the Jaghbub latitude agreed with Ball's own to about 9 seconds, and an altitude for Jalo from his barometer readings was judged better than Rohlfs's earlier figure; the survey adopted his latitudes as fixed data for places with no earlier determination and moved Kufra and Zieghen from their mapped positions. The audit is detailed and independent of his own telling, but Ball was also his instructor and the map's compiler. SELF-CALIBRATION (agent): lowered from 74 / 0.64 to 72 / 0.60 because a single technical source, who trained him and drew the map, carries the whole row."
+    },
+    "curiosity": {
+      "score": 66,
+      "confidence": 0.5,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_hassanein_lostoases, src_hassanein_ball, src_hassanein_haag | 1921-1923 | own narrative, survey-director audit, biography] He set out to check Rohlfs's observations and settle the place of Kufra on the map, brought back rock specimens and many photographs that Ball and the Geological Survey of Egypt worked through, asked local men whether the oases had earlier inhabitants and, when told of rock drawings, went to find them and noted that giraffes appear and camels do not (own account); Haag ranks the find as his greatest. The questions are documented but come mostly from his own narrative, and some of the drive may have been national or professional rather than curiosity as such. SELF-CALIBRATION (agent): lowered from 70 / 0.55 to 66 / 0.50 because the inquiries are reported by him and the motive is inferred."
+    },
+    "persuasiveness": {
+      "score": 64,
+      "confidence": 0.48,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_hassanein_forbes, src_hassanein_haag, src_hassanein_ball, src_hassanein_rodd, src_hassanein_time | 1920-1923 | companion's account, biography, survey-director audit, friend's introduction, press review] Forbes dedicates her book to him and writes that his tact and eloquence often saved the situation when her Arabic failed; Haag adds that he cajoled a reluctant Sayed Idris into letting an Englishwoman join the 1920 journey and answered the questions put to the party at Jalo about Cairo merchants, so that the caravan was given hospitality. Ball, Rodd and the Time reviewer all use the word tact. Two concrete episodes from one expedition and a repeated adjective, mostly from admirers, so the score is modest. CONCENTRATION CORRECTION (agent): lowered from 70 / 0.55 to 64 / 0.48 because the praise for tact is repeated by friendly sources and the episodes come from one expedition."
+    },
+    "resourcefulness": {
+      "score": 66,
+      "confidence": 0.5,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_hassanein_forbes, src_hassanein_lostoases, src_hassanein_haag | 1920-1923 | companion's account, own narrative, biography] At Jedabia in December 1920, with the local authorities suspecting him of Pan-Islamic designs, Forbes writes that the two staged a show of disagreement, hid their goal and made ready to leave by night with their luggage disguised as native bundles and dummy sacks left behind, he proposing flight at the moment their plan seemed discovered; in 1923 short of food at Furawia he sent a paid messenger with a letter to the governor of Darfur for provisions and cloth (own account); Haag says he got them through at Jalo by coolness and quick wits. The plans were joint with Forbes, and her portrait of him in small matters is unflattering."
+    }
+  },
+  "localization": {
+    "displayNames": {
+      "ko-KR": "아마드 하사네인"
+    }
+  },
+  "portrait": {
+    "status": "found",
+    "url": "/portraits/hassanein-bey-unknown-1925.jpg",
+    "width": 647,
+    "height": 996,
+    "source": "Frontispiece photograph of Hassanein Bey printed with the caption 'HASSANEIN BEY. The Egyptian explorer, in Bedouin clothes starting on his trek of twenty-two hundred miles across the desert' in the US first edition of his book The Lost Oases (New York and London, The Century Co., 1925), taken from the Internet Archive scan of a library copy (lostoases0000amha; page image 1828 x 2900). The photograph was cropped from the page and downscaled to 647 x 996, never upscaled. The first UK edition (Thornton Butterworth, London, 1925; copy digitised by the Polish repository RCIN) prints the same photograph as its frontispiece with a facsimile signature 'Ahmed Hassanein' below it, and the Time review of 18 May 1925 says the book is frontispieced with a photograph of the author.",
+    "license": "Public domain by age: first published 1925 in New York and London (before 1931, so out of copyright in the United States, where works published in 1925 entered the public domain on 1 January 2021). The photographer is not named, so there is no creator-death basis; the Internet Archive scan carries no rights statement and its help centre says it does not guarantee copyright status, so the scan is not treated as a rights basis. Borderline caveat: Egyptian and British terms for an unidentified photographer were not independently verified beyond the 1925 publication.",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "attribution": "Unknown photographer; frontispiece of A. M. Hassanein Bey, The Lost Oases (The Century Co., New York and London, 1925), Internet Archive scan lostoases0000amha (cropped and downscaled).",
+    "attributionUrl": "https://archive.org/details/lostoases0000amha",
+    "creator": "Unknown photographer (the book says its photographs were made by the author, but he is the subject of this one)",
+    "date": "c. 1922-1923 (taken at the start of the trek; published 1925)",
+    "kind": "likeness",
+    "sourcePageUrl": "https://archive.org/details/lostoases0000amha"
+  },
+  "provenance": {
+    "createdAt": "2026-12-02T00:00:00Z",
+    "updatedAt": "2026-12-02T00:00:00Z",
+    "processedBy": "agent",
+    "notes": "portrait_preflight: PLAUSIBLE (Stage B) / SURVIVED AS A REPLACEMENT ROUTE: the Commons lead (File:Ahmad Hasnein.jpg, author, source and date unknown, PD-Egypt tag only) was rejected as the primary route; the shipped image is the captioned frontispiece of The Lost Oases (US first edition 1925), viewed and confirmed (caption 'HASSANEIN BEY'; UK edition prints the same photograph with a facsimile signature; Time 1925 says the book is frontispieced with the author). Likeness, face small but clear; photographer not named. Rights basis is age only (US 1925 publication, public domain since 2021); Internet Archive and Gutenberg hosting are not a rights basis; RCIN and HathiTrust terms were not needed for the shipped image and were not read; no restriction was found. CANONICAL SIGNIFICANCE SOURCE: Michael Haag's introduction (biography) with John Ball's survey audit. QID VERIFIED LIVE (2026-12-02) Q2827585. KOREAN NAME: no Korean Wikipedia page and no Wikidata ko label were found; 아마드 하사네인 is a transliteration following the repo's Arabic-name precedent (아마드 아민, 아마드 샤우키), flagged for lead review. ATTRIBUTION: attributable (dated expeditions, an independent survey audit and a companion's account). READ: Haag, Ball, Rodd, the book in full, Forbes (passages naming him), Rogerson, Time, the expedition chronology. Not opened: his Geographical Journal and National Geographic articles, Saul Kelly's book, ODNB and RGS records. Orientation only: Wikidata. Wikipedia and the Sahara Safaris hobby site were not cited. SCORED ONLY: exploration and survey conduct, planning, persuasion and decision-making. NOT SCORED: his later court career, the February 1942 crisis, private life (marriages, divorce, rumours about the queen), the 1946 accident and the rumours about it. COUNTER-VOICES: Forbes's patronising descriptions, Rogerson's remarks, Haag's flight failures and the Foreign Office remark. SELF-CALIBRATION and CONCENTRATION CHECK recorded in the row rationales and the handback."
+  }
+}

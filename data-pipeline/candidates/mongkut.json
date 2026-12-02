@@ -1,0 +1,219 @@
+{
+  "schemaVersion": "candidate_v1",
+  "processingVersion": "scoring_rubric_v1",
+  "slug": "mongkut",
+  "status": "evidence_approved",
+  "identity": {
+    "canonicalName": "Mongkut",
+    "aliases": [
+      "King Mongkut",
+      "Rama IV",
+      "Phra Chom Klao",
+      "Phrabat Somdet Phra Chom Klao Chao Yu Hua"
+    ],
+    "wikidataId": "Q312849",
+    "birthYear": 1804,
+    "deathYear": 1868,
+    "isLiving": false,
+    "era": "19th_century",
+    "nationalityCodes": [
+      "TH"
+    ],
+    "regionCode": "south_asia"
+  },
+  "classification": {
+    "occupationIds": [
+      "political_leader",
+      "religious_leader",
+      "scholar"
+    ],
+    "fieldIds": [
+      "politics",
+      "religion",
+      "diplomacy"
+    ],
+    "impactDomains": [
+      "historical",
+      "social",
+      "cultural"
+    ],
+    "tagIds": [
+      "leader",
+      "cross_disciplinary"
+    ],
+    "archetypeIds": [
+      "organizational_leader",
+      "cross_disciplinary_generalist"
+    ],
+    "newTagProposals": []
+  },
+  "sources": [
+    {
+      "id": "src_mongkut_wikidata",
+      "kind": "wikidata",
+      "title": "Mongkut (Q312849), verified live via the Wikidata API (2026-12-02): English label 'Mongkut', description 'King of Siam from 1851 to 1868', Korean label 몽꿋, human, born 1804-10-18, died 1868-10-01, citizenship Thailand. Orientation only; not used as support for any row.",
+      "url": "https://www.wikidata.org/wiki/Q312849"
+    },
+    {
+      "id": "src_mongkut_snidvongs",
+      "kind": "biography",
+      "title": "Neon Snidvongs, 'Siam's Foreign Relations in the Reign of King Mongkut, 1851-1868' (University of London doctoral thesis, 1960, first published by the International Studies Center of Thailand's Ministry of Foreign Affairs, 2023; the introduction, abstract, chapter 5 'King Mongkut and His Councillors', chapter 6 on the Bowring Treaty and parts of chapters 9 to 12 read in full text). CANONICAL SIGNIFICANCE SOURCE: archival study (Siamese, British and French papers) of how Siam, after the 1855 Bowring Treaty, made treaties with almost every Western power and kept its independence; it sets out his 27 years as a monk, the reform movement that became the Dhammayutika order, his friendship with Bishop Pallegoix, his letters and proclamations, his dependence on a few liberal ministers and on his brother the Second King, the unusually divided views of him (admirers who credit him alone, sceptics, and the middle view the author prefers), the complaints of contemporaries and foreign consuls that he was ill tempered and vacillating, and his defence in 1854 of polygamy, slavery and corvee labour.",
+      "url": "https://image.mfa.go.th/mfa/0/4OJCTby7gE/Siam_s_Foreign_Relations_in_the_Reign_of_King_Mongkut__1851-1868.pdf"
+    },
+    {
+      "id": "src_mongkut_bowring",
+      "kind": "archive",
+      "title": "Sir John Bowring, 'The Kingdom and People of Siam' (London, 1857), volume 2, journal of the 1855 mission to Bangkok (Internet Archive scan, OCR text read at the audiences with the First King and the treaty signing, pp. 270-272, 279-280 and 322-324). CONTEMPORARY OBSERVER: the British envoy records Mongkut's private rooms with English furnishings and many new English books, his questions about the discovery of Neptune and about the Latin and English names of the zodiac signs, his reserved handling of treaty terms, his list of the scientific instruments and models he wished to receive, and his proclamation restricting American missionaries, withdrawn after Bowring's request. The author was negotiating a treaty and was being courted, so the tone is approving; the book is a primary record, not a biography.",
+      "url": "https://archive.org/details/kingdompeoplesi2bowr"
+    },
+    {
+      "id": "src_mongkut_loc",
+      "kind": "institution",
+      "title": "U.S. Library of Congress Country Studies, Thailand, 'Mongkut's Opening to the West' (page read in full; hosted copy of the Library of Congress text). Short national-library synthesis: 27 years as a monk, head of a reformed order of the sangha, contacts with French Catholic and American Protestant missionaries, study of Latin, English, science and mathematics; against the advice of his court he abolished the old royal trade monopoly and signed the 1855 treaty with Britain, followed by treaties with the United States, France and others; little substantive modernization in his reign, slavery untouched and the great families still dominant; death from malaria in 1868.",
+      "url": "https://countrystudies.us/thailand/15.htm"
+    },
+    {
+      "id": "src_mongkut_britannica",
+      "kind": "biography",
+      "title": "Encyclopaedia Britannica, 'Bowring Treaty' (reference article read in full; the Britannica biography page of Mongkut returned HTTP 403 and was not read). The 1855 agreement lifted many restrictions on foreign trade, set a 3 percent import duty, granted extraterritoriality to British subjects (later a chief grievance) and was followed by similar treaties with many powers; says Mongkut recognized that the expansion of British power and the decline of traditional Asian powers required new policies, and that his policies cost Siam some legal and fiscal independence but spared it military incursions and colonial subjugation.",
+      "url": "https://www.britannica.com/event/Bowring-Treaty"
+    },
+    {
+      "id": "src_mongkut_distillations",
+      "kind": "press",
+      "title": "Sam Kean, 'The Eclipse That Killed a King (and May Have Saved a Kingdom)', Distillations magazine, Science History Institute, 21 March 2024 (read in full). Popular-history article: his years as a monk and his monastic reforms, his study of Western geography and science, his reform of the Buddhist calendar, his calculation of the 18 August 1868 total eclipse at Wakor (totality 6 minutes 46 seconds, reported as within two seconds of French astronomers' figure), the court astrologers' warning that he set aside, his death from malaria six weeks later; also corrects the popular image from 'The King and I' and the Leonowens story. Popular, partly anecdotal; its claim that the French figures were the ones in error and its remarks on a refused malaria treatment are not used.",
+      "url": "https://www.sciencehistory.org/stories/magazine/the-eclipse-that-killed-a-king-and-may-have-saved-a-kingdom/"
+    },
+    {
+      "id": "src_mongkut_wip",
+      "kind": "press",
+      "title": "Derek Hopper, 'How Thailand resisted colonization', Works in Progress, issue 25 (20 August 2026; read in full). Magazine essay: Mongkut's travels as a monk, his bringing the Ramkhamhaeng inscription to Bangkok, his reception of Sir John Bowring (cigars and wine, English without interpreters, a library from Western science to Walter Scott), the 1855 treaty as capped duties and extraterritoriality yet with Siam treated as a sovereign partner, the 1868 eclipse invitation to British and French officials, and the view that the court showed each power the face it valued. Interpretive and admiring of the strategy; also notes the stele's authenticity is debated; used only for consistent high-level facts.",
+      "url": "https://worksinprogress.co/issue/how-thailand-resisted-colonization/"
+    },
+    {
+      "id": "src_mongkut_yano",
+      "kind": "institution",
+      "title": "Toru Yano, 'The Chakri Reformation of Siam (1): King Rama IV and His Modernization', Japanese Journal of Southeast Asian Studies 30(1), 1992, pp. 3-36 (Kyoto University; only the published abstract on J-STAGE was read, the full PDF text was unreadable). COUNTER-VOICE: argues from all 372 of his legal documents (royal decrees in the Prachum kotmai pracham sok) that he did not so much modernize Siamese society as meet the Western threat by applying traditional patterns of royal leadership, so that no systematic framework of modernization was formed under him.",
+      "url": "https://www.jstage.jst.go.jp/article/tak/30/1/30_KJ00000131692/_article/-char/en"
+    }
+  ],
+  "rows": {
+    "curiosity": {
+      "score": 74,
+      "confidence": 0.62,
+      "evidenceType": "documented",
+      "impact": "advantage",
+      "rationale": "[src_mongkut_bowring, src_mongkut_snidvongs, src_mongkut_loc, src_mongkut_distillations | 1830-1855 | contemporary envoy journal, doctoral thesis, national library study, magazine article] Bowring's journal records the First King asking about the discovery of Neptune, giving the Latin and English names of the zodiac signs and the leap-year terms, and showing many new English books; Snidvongs says he took up Pali to read the Tripitaka himself, learned Latin from Bishop Pallegoix while helping him with Siamese, and wrote on Siamese history, archaeology and literature in many volumes; the Library of Congress study adds Latin, English, science and mathematics. SELF-CALIBRATION (agent): lowered from 76 / 0.64 to 74 / 0.62 because the most vivid instance is a courted envoy's diary entry."
+    },
+    "independent_thinking": {
+      "score": 62,
+      "confidence": 0.48,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_mongkut_snidvongs, src_mongkut_loc, src_mongkut_distillations | 1829-1868 | doctoral thesis, national library study, magazine article] Snidvongs says that after reading the Tripitaka he judged the monastic order lax and from 1829 began the reform movement that became the Dhammayutika order, and quotes a letter to a New York sponsor in which he refused the missionaries' appeal and wrote that Siam wanted Western sciences and arts but not Christianity; the magazine says he set aside his astrologers' advice about the 1868 trip. Snidvongs also notes that he let astrology settle his joint accession with his brother, so the pattern is mixed. SELF-CALIBRATION (agent): lowered from 68 / 0.54 to 62 / 0.48 because the pattern is mixed and the astrologer anecdote has a single popular source."
+    },
+    "analytical_rigor": {
+      "score": 66,
+      "confidence": 0.5,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_mongkut_snidvongs, src_mongkut_distillations, src_mongkut_wip | 1852-1868 | doctoral thesis, magazine articles] Snidvongs says his calculation of the place and time of the 1868 total eclipse was correct to the minute, and quotes his letters reasoning that the second Burmese war of 1852 was fought for trade compensation and that the great powers restrain one another in Europe and expand in remote places; the magazine gives the calculated totality as 6 minutes 46 seconds. The eclipse figures come from retellings of one episode and the letters are his own words quoted by one historian. CONCENTRATION AND SELF-CALIBRATION (agent): lowered from 70 / 0.54 to 66 / 0.50 because the eclipse accuracy is one episode retold and the letters are self-report."
+    },
+    "persistence": {
+      "score": 62,
+      "confidence": 0.48,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_mongkut_snidvongs, src_mongkut_loc | 1829-1850 | doctoral thesis, national library study] Snidvongs says the reform movement started in 1829 had at first to move cautiously and spread fairly rapidly after 1836, when he became abbot of Wat Bowonniwet, and that by 1850 the Dhammayutika order was firmly established; he was suspected of political intrigue during Rama III's reign and shielded by the king. The Library of Congress study repeats that he became head of a reformed order after 27 years as a monk. CONCENTRATION (agent): lowered from 66 / 0.52 to 62 / 0.48 because the reform's course rests on Snidvongs's account of his religious biographers and the Library of Congress text is a synthesis of the same literature."
+    },
+    "adaptability": {
+      "score": 62,
+      "confidence": 0.48,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_mongkut_snidvongs, src_mongkut_loc, src_mongkut_britannica, src_mongkut_yano | 1851-1868 | doctoral thesis, national library study, reference article, journal article] Snidvongs calls him the best equipped to carry out the intelligent adaptation of foreign things and ideas to Siamese interests, and he moved from a monk's life to kingship at 47 and from a closed trade monopoly to treaty trade (Library of Congress, Britannica). Yano's reading of 372 decrees counters this: he mostly applied traditional patterns of royal leadership and built no systematic framework of modernization. SELF-CALIBRATION (agent): lowered from 66 / 0.52 to 62 / 0.48 because the one scholarly counter-voice reads his changes as largely traditional."
+    },
+    "decisiveness": {
+      "score": 46,
+      "confidence": 0.4,
+      "evidenceType": "inference",
+      "impact": "dual_edged",
+      "rationale": "[src_mongkut_snidvongs, src_mongkut_bowring, src_mongkut_loc | 1851-1868 | doctoral thesis, contemporary envoy journal, national library study] Snidvongs reports that contemporaries and foreign consuls called him ill tempered and vacillating, and that in the 1855 negotiation he was reserved on treaty terms, referred them to his ministers, delayed naming the commissioners by four days and made a late objection over the clause making the English text standard (settled by moving it to the attached regulations); Bowring's journal shows him setting aside a steamer arrangement agreed with the minister the day before. Against that, the Library of Congress study says he abolished the royal trade monopoly against the advice of his court. The evidence is mixed, so the score stays near the middle."
+    },
+    "collaboration": {
+      "score": 62,
+      "confidence": 0.5,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_mongkut_snidvongs, src_mongkut_bowring | 1851-1858 | doctoral thesis, contemporary envoy journal] Snidvongs says he leaned heavily on his ministers (above all the Kalahome), asked that his brother Isaret share the throne as Second King, put treaty talks into the hands of appointed commissioners, and by his own proclamation had two judges chosen by election of princes and officials in 1858; Bowring's journal shows him leaving the treaty terms to the nobles and the Phra Klang. The thesis argues he must share credit for the new policy with those liberal ministers. The family and court arrangements were partly constraints rather than a free choice of partners."
+    },
+    "opportunity_sensing": {
+      "score": 66,
+      "confidence": 0.5,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_mongkut_snidvongs, src_mongkut_britannica, src_mongkut_loc | 1830s-1856 | doctoral thesis, reference article, national library study] Snidvongs says that as a prince he corresponded with British officials in Burma and Malaya to make himself known, and quotes letters in which he judged that Britain was after trade, not conquest, and that treaties and good behaviour were Siam's best protection; he then signed the 1855 treaty and similar ones followed with the United States and France (Library of Congress, Britannica). CONCENTRATION AND SELF-CALIBRATION (agent): lowered from 70 / 0.56 to 66 / 0.50 because the foresight rests on his own letters quoted by one historian, the thesis notes that other historians trace the concessionary policy back to Rama III, and Siam's later independence invites outcome bias."
+    },
+    "proactive_agency": {
+      "score": 64,
+      "confidence": 0.5,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_mongkut_snidvongs, src_mongkut_loc | 1829-1858 | doctoral thesis, national library study] Snidvongs documents that he started the monastic reform on his own after meeting a Mon monk, and as king came out of the palace himself four times a month to hear petitions, let petitioners send others in their place, invited anyone to ask him in writing to explain royal acts and promised answers by public proclamation; the Library of Congress study adds the published gazette of laws and the hiring of Western advisers. CONCENTRATION (agent): lowered from 68 / 0.54 to 64 / 0.50 because the institutional detail comes from one biographer."
+    },
+    "persuasiveness": {
+      "score": 58,
+      "confidence": 0.42,
+      "evidenceType": "inference",
+      "impact": "advantage",
+      "rationale": "[src_mongkut_snidvongs, src_mongkut_loc | 1851-1865 | doctoral thesis, national library study] Snidvongs describes his proclamations, which have short operative texts and long preambles giving practical reasons in simple language to ordinary readers, including one to explain why foreign merchants should be treated well and one on Cambodia becoming a French protectorate, and letters in which he advised the Cambodian ruler to accept it. How far the audiences were persuaded is not documented, so the score stays modest."
+    },
+    "conflict_tolerance": {
+      "score": 58,
+      "confidence": 0.44,
+      "evidenceType": "strong_inference",
+      "impact": "dual_edged",
+      "rationale": "[src_mongkut_loc, src_mongkut_snidvongs, src_mongkut_distillations | 1836-1868 | national library study, doctoral thesis, magazine article] The Library of Congress study says that against the advice of his court he ended the trade monopoly and signed the 1855 treaty, Snidvongs says his reform sect was suspected as cover for political intrigue and that a conservative party led by the Second Regent threatened the negotiation until a late compromise, and the magazine says he set aside warnings about the eclipse trip. SELF-CALIBRATION (agent): lowered from 60 / 0.46 to 58 / 0.44 because the 'against advice' claim is one sentence of a synthesis and the same thesis shows him reserved and deferring when talks became tense."
+    },
+    "cross_domain_range": {
+      "score": 72,
+      "confidence": 0.58,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_mongkut_snidvongs, src_mongkut_loc, src_mongkut_distillations | 1829-1868 | doctoral thesis, national library study, magazine article] He worked in Buddhist monastic law and Pali, Latin and English, mathematics and astronomy (the magazine adds a calendar reform), Siamese history and archaeology (Snidvongs says he discovered the Ramkhamhaeng inscription during a pilgrimage and wrote many volumes), and statecraft and law. Most of this was learned during 27 years as a monk. SELF-CALIBRATION (agent): lowered from 74 / 0.60 to 72 / 0.58 because several of the listed fields are summarized by one biographer and a magazine."
+    },
+    "discipline": {
+      "score": 62,
+      "confidence": 0.48,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_mongkut_loc, src_mongkut_snidvongs, src_mongkut_distillations | 1824-1851 | national library study, doctoral thesis, magazine article] He spent 27 years as a monk and founded a reformed order that holds to the Vinaya rules; the Library of Congress study and the magazine describe the austere routine. Snidvongs adds that he stayed a monk not from vocation but from circumstance, and that, because of his rank, he lived somewhat less austerely than an ordinary monk. SELF-CALIBRATION (agent): lowered from 68 / 0.52 to 62 / 0.48 because the thesis says the monk's life was circumstance and a rank-softened version of the rule."
+    }
+  },
+  "localization": {
+    "displayNames": {
+      "ko-KR": "몽꿋"
+    }
+  },
+  "portrait": {
+    "status": "found",
+    "url": "/portraits/mongkut-john-thomson-1865.jpg",
+    "width": 684,
+    "height": 1000,
+    "source": "Albumen silver print from a glass negative by John Thomson, 1865, titled 'First King of Siam' by the Metropolitan Museum of Art (Gilman Collection, Purchase, Cynthia Hazen Polsky Gift, 2005; accession 2005.100.583 (2a); object 283167), a Met Open Access item. The Met's original JPEG (DP-573-001.jpg, 2756 x 4000) was cropped to the photograph (excluding the album mount) and downscaled to 684 x 1000; no upscaling.",
+    "license": "Public domain / CC0 (Metropolitan Museum of Art Open Access; collection API isPublicDomain true; photographer John Thomson died 1921)",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "attribution": "John Thomson, 'First King of Siam' (Mongkut), 1865, albumen silver print. The Metropolitan Museum of Art, Gilman Collection, Purchase, Cynthia Hazen Polsky Gift, 2005 (2005.100.583 (2a)). Open Access (CC0); cropped and downscaled.",
+    "attributionUrl": "https://www.metmuseum.org/art/collection/search/283167",
+    "creator": "John Thomson (1837-1921)",
+    "date": "1865",
+    "kind": "likeness",
+    "sourcePageUrl": "https://www.metmuseum.org/art/collection/search/283167"
+  },
+  "provenance": {
+    "createdAt": "2026-12-02T00:00:00Z",
+    "updatedAt": "2026-12-02T00:00:00Z",
+    "processedBy": "agent",
+    "notes": "portrait_preflight: PLAUSIBLE (Stage B) / lead SURVIVED: Met object 283167 (John Thomson, \"First King of Siam\", 1865, albumen silver print, accession 2005.100.583 (2a), Gilman Collection) read through the Met collection API (isPublicDomain true, rightsAndReproduction empty, Open Access); the Met item and policy pages returned HTTP 429 (bot wall, not bypassed) so the holder text actually read was the Met Open Access statement in the Met GitHub repository README and the Met API documentation (images that are public domain are free for commercial and noncommercial use without permission or fee). I downloaded the Met original (DP-573-001.jpg, 2756 x 4000), viewed it (handwritten mount caption \"1st King of Siam\"), cropped to the photograph and downscaled to 684 x 1000 (no upscaling). SITTER: caption \"1st King of Siam\" on the mount plus the reigning First King in 1865; the sibling Met item 283166 (DP-572-001, same photographer and year, accession 2005.100.583 (1)) carries a handwritten mount caption naming \"Prabat Somdet Phra Paramendr Maha Mongkut, 1st King of Siam, in State Costume\", and the two portraits show the same elderly man, so identity rests on caption and reign, not a personal-name caption on the used print. KIND likeness (1865 lifetime photograph). Age-only path: photograph made 1865 by John Thomson (d. 1921); UK life+70 expired 1991 and US pre-1931 / author died before 1955, plus the Met CC0 flag; first publication date not established and not relied on. IDENTITY: Q312849 verified live (2026-12-02): label Mongkut, description King of Siam from 1851 to 1868, human, born 1804-10-18, died 1868-10-01, citizenship Thailand; ko label and Korean Wikipedia title 몽꿋. REGION south_asia (Southeast Asian precedent Rizal, Aquino, Tan Kah Kee). ERA 19th_century. ATTRIBUTION: attributable (dated proclamations, letters, treaty record, a contemporary envoy journal, an archival doctoral study). CANONICAL SIGNIFICANCE SOURCE: Snidvongs doctoral study on Siam's foreign relations under Mongkut. READ: Snidvongs (thesis text, intro, chapters 5 and 6, parts of 9-12), Bowring 1857 journal (OCR, audiences), Library of Congress country study, Britannica Bowring Treaty, Distillations article, Works in Progress article, Yano 1992 abstract only (PDF text unreadable). NOT READ: Britannica Mongkut biography (HTTP 403), Wikipedia (not used), Leonowens (not used as evidence; the Snidvongs thesis and Distillations both treat her account as unreliable). PERSPECTIVES: archival academic, contemporary British envoy, national-library synthesis, popular history, scholarly counter-voice (Yano). Non-self behavioural sources: Snidvongs (including foreign consuls' complaints), Bowring, Library of Congress. COUNTER-VOICES: Yano (traditional rather than modernizing), contemporaries and consuls calling him ill tempered and vacillating (Snidvongs), 1854-era defence of slavery, polygamy and corvee. Not scored: his marriages and children, the Second King arrangement as politics, the Cambodian secret treaty, Dhammayut doctrine. SELF-CALIBRATION: 10 rows lowered (score and confidence), none raised; sparse 13-row profile by design. Candidate JSON, editorial draft and handback are final."
+  }
+}

@@ -1,0 +1,248 @@
+{
+  "schemaVersion": "candidate_v1",
+  "processingVersion": "scoring_rubric_v1",
+  "slug": "lady-anne-blunt",
+  "status": "evidence_approved",
+  "identity": {
+    "canonicalName": "Lady Anne Blunt",
+    "aliases": [
+      "Anne Blunt",
+      "Anne Isabella Blunt",
+      "Anne Blunt, 15th Baroness Wentworth",
+      "Anne Isabella King-Noel",
+      "Lady Anne Noel Blunt"
+    ],
+    "wikidataId": "Q451969",
+    "birthYear": 1837,
+    "deathYear": 1917,
+    "isLiving": false,
+    "era": "19th_century",
+    "nationalityCodes": [
+      "GB"
+    ],
+    "regionCode": "western_europe"
+  },
+  "classification": {
+    "occupationIds": [
+      "explorer",
+      "writer",
+      "scholar"
+    ],
+    "fieldIds": [
+      "exploration",
+      "agriculture",
+      "linguistics",
+      "art"
+    ],
+    "impactDomains": [
+      "cultural",
+      "literary",
+      "historical"
+    ],
+    "tagIds": [
+      "explorer",
+      "cross_disciplinary",
+      "detail_oriented"
+    ],
+    "archetypeIds": [
+      "cross_disciplinary_generalist"
+    ],
+    "newTagProposals": []
+  },
+  "sources": [
+    {
+      "id": "src_blunt_wikidata",
+      "kind": "wikidata",
+      "title": "Anne Blunt (Q451969), verified live via the Wikidata API (2026-12-02): English label 'Anne Blunt', description 'British musician and horse breeder (1837-1917)', a human, born 1837-09-22, died 1917-12-15 in Cairo, father William King-Noel, 1st Earl of Lovelace, spouse Wilfrid Scawen Blunt, no Korean label and no Korean Wikipedia article. Orientation only; not used as support for any row.",
+      "url": "https://www.wikidata.org/wiki/Q451969"
+    },
+    {
+      "id": "src_blunt_wikipedia",
+      "kind": "wikipedia",
+      "title": "Wikipedia, 'Anne Blunt, 15th Baroness Wentworth' (read for orientation, with the 'Crabbet Arabian Stud' article): birth and death dates, parentage, the founding of the Crabbet stud with her husband and of the Sheykh Obeyd estate near Cairo, the 1906 separation and the later descent of the stud through her daughter. Orientation and uncontested high-level facts only; not used as behavioural support for any row.",
+      "url": "https://en.wikipedia.org/wiki/Anne_Blunt,_15th_Baroness_Wentworth"
+    },
+    {
+      "id": "src_blunt_osgood",
+      "kind": "institution",
+      "title": "Katherine Osgood, 'Translation, Travel, and Gender: A Comparative Analysis of Three Women Arabic Translators in Victorian Britain', PhD thesis, Aston University, 2021, chapter 3 on Lady Anne Blunt (sections 3.2.1-3.2.9, 3.3 and 3.4 read in full from the university repository PDF). CANONICAL SIGNIFICANCE SOURCE: a scholarly biography built on her diaries and letters in the British Library (Wentworth Bequest) and on the editions of Archer and Fleming (1986), Winstone (2003) and Longford: her childhood education, her marriage and her husband's control of her work, the 1878-79 Arabian expeditions (she as logistics officer, interpreter, note-taker and journal keeper; first European woman to cross the Nafud), the Arabic study she kept up daily, her literal translations of the Stealing of the Mare (1892) and the Seven Golden Odes (1903) that her husband turned into verse, the way he rewrote her travel journals into the two published travel books, her 1906 separation and her 'horse book', unpublished in her lifetime and printed in part by her daughter in 1945. A modern academic study, openly interpretive (feminist translation studies), and relying on the same biographers and diaries as the other sources, so it is scholarship on the shared record rather than an independent record.",
+      "url": "https://publications.aston.ac.uk/id/eprint/43691/1/OSGOOD_KATHERINE_2021.pdf"
+    },
+    {
+      "id": "src_blunt_hogarth",
+      "kind": "biography",
+      "title": "D. G. Hogarth, 'The Penetration of Arabia: A Record of the Development of Western Knowledge Concerning the Arabian Peninsula' (1904, Internet Archive scan; the passages on the Blunts and the Nafud read in full). Contemporary geographical history by a scholar of Arabian exploration: the Blunt party that crossed the Nafud to Ha'il about the New Year of 1879 is 'unique among exploring parties in Arabia' because it contained a European lady and travelled from 'romantic curiosity and imaginative sympathy with Bedawin society' rather than for a scientific, commercial or political end; her journal and her husband's notes are 'much more valuable contributions to geographical science than they claim to be' and compare for 'sobriety and accuracy'; the Blunts corrected Wallin's and Palgrave's misreading of the Shammar; Hogarth also discusses their observations on the sand hollows of the Nafud. Written 25 years after the journey, drawing on her book and a letter from her husband, and about the journey rather than her whole life.",
+      "url": "https://archive.org/details/thepenetrationof00hoga"
+    },
+    {
+      "id": "src_blunt_aramco",
+      "kind": "press",
+      "title": "Zahra Freeth and H. V. F. Winstone, 'A Journey to Hail', Saudi Aramco World, May/June 1980 (read in full). Magazine account, by her later biographer and a writer on Arabia, of the 1878-79 journey from the Euphrates region to Ha'il and on to Baghdad, built mainly on long quotations from her journal: the purchase of camels and stores ('Commander-in-Chief' and 'Quartermaster-General'), the headcloth and Bedouin cloak, the Wadi Sirhan raid in which she was knocked down by a spear, the crossing of the red Nafud, her doubts before entering Ha'il, her active part in the talks with the emir and the Blunts' surprising the emir's household with their knowledge of horses; it calls her the first Western woman to reach Ha'il. Published by an oil company's house magazine and partly admiring in tone.",
+      "url": "https://archive.aramcoworld.com/issue/198003/a.journey.to.hail.htm"
+    },
+    {
+      "id": "src_blunt_spectator",
+      "kind": "press",
+      "title": "James Fleming, 'Can you forgive him?', review of H. V. F. Winstone's 'Lady Anne Blunt: A Biography', The Spectator, 17 January 2004 (read in full). Critical independent review: says she collected, 'thanks to Lady Anne's energy, intellect and money', the foundation stock of the Crabbet and Sheykh Obeyd studs, was a talented watercolourist and violinist and fluent in Arabic, and that the two travel books under her name are principally her husband's writing; also calls her 'self-effacing to a fault' ('infuriatingly acquiescent and forgiving', in Winstone's words), quotes her daughter Judith's word 'abjectness', and finds that she 'never breaks out of her shell'. A short review of a biography, so it adds the reviewer's judgement of the biographer's picture, not new documents.",
+      "url": "https://spectator.co.uk/article/can-you-forgive-him"
+    },
+    {
+      "id": "src_blunt_crabbet",
+      "kind": "institution",
+      "title": "Elizabeth (Liz) Archer, 'Lady Anne Blunt', Crabbet Heritage (the heritage website of the Crabbet Arabian Horse Society, using the Crabbet archives; the same text was printed in Arabian Horse News, April 2018; read in full). Heritage-society biography: her upbringing, the Turkey and Algeria trips, the 1877 and 1878-79 journeys to Arabia, her lesson from the consul James Skene that the stud should favour quality over quantity, her horse descriptions (Kars, Pharaoh, Queen of Sheba), compass and aneroid readings and a watch kept at Greenwich time in her journals, her purchase of the best remaining horses of Ali Pasha Sherif's stud, her translating of Arabic poetry and her unfinished horse book at Sheykh Obeyd, the 1905-06 break with her husband and the partition of the stud, and her riding until she was 80; it says the credit for selecting and buying the original stock and supervising the breeding was hers, as her daughter confirmed. Written by a stud-history specialist for admirers of the breed, so favourable to her and partly built on her daughter's account.",
+      "url": "https://crabbet-heritage.com/lady-anne-by-liz-archer"
+    },
+    {
+      "id": "src_blunt_nejd",
+      "kind": "archive",
+      "title": "Lady Anne Blunt, 'A Pilgrimage to Nejd, the Cradle of the Arab Race: A Visit to the Court of the Arab Emir, and Our Persian Campaign' (2 volumes, London: John Murray, 1881; Internet Archive scans of the Princeton copies; title pages, illustration lists and the final Persian chapters read, the rest searched). Primary travel narrative published under her name, based on her journal but edited and largely rewritten by her husband (so partly his voice, as the thesis and the reviewer state); used only to confirm the published form, the 1881 date and the length of the overland journey (over two thousand miles by land from the Mediterranean to the Persian Gulf, in her words 'what few if any Europeans had done before'). Not used as independent behavioural evidence.",
+      "url": "https://archive.org/details/pilgrimagetonejd02blun"
+    },
+    {
+      "id": "src_blunt_national",
+      "kind": "press",
+      "title": "Gillian Duncan, 'Women of Arabia: Story of the first British female explorers of the region', The National, 11 February 2023 (read in full). News report on the Royal Geographical Society exhibition 'Early British Women Explorers in Arabia': the Oxford Arabist Elisabeth Kendall says Lady Anne Blunt travelled as far as Hail buying Arabian horses about half a century before Princess Alice's 1938 visit, and that the exhibited women shared a love of adventure, 'the financial means', openness to other worldviews, insatiable curiosity and a habit of keeping diaries, sketches and watercolours. Short press piece quoting a scholar; used only for the geographical-society framing, not for any scored row.",
+      "url": "https://www.thenationalnews.com/world/uk-news/2023/02/11/women-of-arabia-story-of-the-first-british-female-explorers-of-the-region"
+    }
+  ],
+  "rows": {
+    "persistence": {
+      "score": 68,
+      "confidence": 0.56,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_blunt_osgood, src_blunt_aramco, src_blunt_crabbet | 1878-1917 | doctoral thesis, magazine article, heritage-society biography] Saudi Aramco World, drawing on her journal, describes the winter 1878-79 crossing of the Nafud with camels collapsing under their loads and, after Hail, a 170-mile march with the pilgrim caravan; Osgood, reading her diaries, says she studied Arabic daily from about 1880 for the rest of her life and worked on her unpublished horse book daily until her last days, and the heritage society says she was still riding and writing at 80. The effort is documented in several settings, but most of it rests on her own diaries as relayed by two writers. SELF-CALIBRATION (agent): lowered from 72 / 0.62 to 68 / 0.56 because the daily-study and horse-book evidence comes from one thesis quoting her diaries and the desert evidence from her own journal as retold by her biographer."
+    },
+    "mastery_orientation": {
+      "score": 72,
+      "confidence": 0.58,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_blunt_osgood, src_blunt_spectator, src_blunt_crabbet | 1880-1903 | doctoral thesis, book review, heritage-society biography] Osgood records her first Arabic lessons in Cairo in November 1880, daily study afterwards with a Syrian teacher who checked her translations, some twenty years of work on the seven pre-Islamic odes before their 1903 publication, and visits from Orientalists who discussed research with her; the Spectator reviewer calls her fluent in Arabic and the heritage society says she learned Arabic after the first Arabian journey. The sustained study is well documented, but the detail comes from one thesis reading her diaries. SELF-CALIBRATION (agent): lowered from 74 / 0.62 to 72 / 0.58 because the specific evidence of sustained study rests on a single scholarly reading of her diaries, with the other two sources confirming only her fluency."
+    },
+    "curiosity": {
+      "score": 66,
+      "confidence": 0.5,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_blunt_hogarth, src_blunt_aramco, src_blunt_osgood | 1878-1913 | geographical history, magazine article, doctoral thesis] Hogarth says the party went from curiosity and sympathy with Bedouin society, not for any scientific, commercial or political end, and credits the Blunts with careful notice of the hollows and white dune crests of the Nafud (Aramco World quotes her journal on the same hollows); Osgood adds that after Najd she read widely in early Arabic literature for her horse book. The evidence shows an exploring, learning habit more than a stated drive, so the score is moderate."
+    },
+    "detail_orientation": {
+      "score": 74,
+      "confidence": 0.6,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_blunt_hogarth, src_blunt_crabbet, src_blunt_osgood | 1878-1913 | geographical history, heritage-society biography, doctoral thesis] Hogarth, writing independently in 1904, rates her journal for its 'sobriety and accuracy' and observation; the heritage society says her journals recorded compass bearings, aneroid readings and barometric pressures and that she kept her watch exact at Greenwich time; Osgood says her expedition notes were detailed daily records of geography, geology and people, that they were used to prepare maps for the Royal Geographical Society, and that she compiled an Arabic-English horse vocabulary and corrected a European misuse of a stallion term. Three source families, one of them a contemporary geographer."
+    },
+    "analytical_rigor": {
+      "score": 60,
+      "confidence": 0.46,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_blunt_osgood, src_blunt_hogarth | 1878-1913 | doctoral thesis, geographical history] Osgood describes how she sorted what was written on the Arabian horse into three 'voices' and trusted only the Najd nomad tradition and the earliest Arabic texts, found that a European term for a stallion was never used by Arabs for horses, and in 1905 criticised a history of the thoroughbred for 'staggeringly sweeping generalisations'; Hogarth independently ranks the observations in her journal above its modest claims. SELF-CALIBRATION (agent): lowered from 64 / 0.5 to 60 / 0.46 because the method evidence is almost entirely from one thesis drawing on her unpublished manuscript as printed by her daughter."
+    },
+    "independent_thinking": {
+      "score": 66,
+      "confidence": 0.52,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_blunt_aramco, src_blunt_hogarth, src_blunt_osgood | 1879-1913 | magazine article, geographical history, doctoral thesis] Her journal, quoted in Aramco World, disputes Palgrave's picture of the Nafud as a nightmare of horror and says she cannot see how he overlooked its main features; Hogarth notes that the Blunts corrected the earlier explorers' misreading of the Shammar; Osgood says she dismissed later Islamic and European writing on the horse as unreliable and in 1913 refused her husband's attempt to rewrite her book. Three different kinds of disagreement with authority, each documented once."
+    },
+    "resourcefulness": {
+      "score": 66,
+      "confidence": 0.5,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_blunt_aramco, src_blunt_osgood | 1878-1879 | magazine article, doctoral thesis] Aramco World quotes a writer calling Wilfrid 'Commander-in-Chief' and Anne 'Quartermaster-General' of the expedition and records her buying camels and stores; Osgood says she was logistics officer, interpreter, note-taker and journal keeper and quotes her daughter calling her 'doctor, vet, saddler and universal provider'. SELF-CALIBRATION (agent): lowered from 68 / 0.55 to 66 / 0.5 because the 'universal provider' description is her daughter's and the 'Quartermaster' line is a quoted writer's, so both are characterisations rather than independent records of what she did."
+    },
+    "social_assertiveness": {
+      "score": 48,
+      "confidence": 0.42,
+      "evidenceType": "inference",
+      "impact": "dual_edged",
+      "rationale": "[src_blunt_aramco, src_blunt_osgood, src_blunt_spectator | 1879-1913 | magazine article, doctoral thesis, book review] Aramco World says she took an active part in the talks with the emir of Hail, and Osgood says she rode up front and, as the better Arabic speaker, joined the daily negotiations; the Spectator reviewer, however, calls her 'self-effacing to a fault' ('infuriatingly acquiescent and forgiving', in her biographer's words) and Osgood's reading of her diaries shows her accepting her husband's control of her work for decades before objecting. The evidence points in both directions by setting, so the score sits near the middle with low confidence."
+    },
+    "risk_tolerance": {
+      "score": 60,
+      "confidence": 0.46,
+      "evidenceType": "strong_inference",
+      "impact": "dual_edged",
+      "rationale": "[src_blunt_aramco, src_blunt_hogarth, src_blunt_osgood | 1878-1879 | magazine article, geographical history, doctoral thesis] Before entering Hail she wrote that without the emir's protection 'we should be running considerable risk' and that 'the die was cast'; she refused a guide's advice to ride in the middle of the column, saying she would 'stick to my mare and my gun'; Hogarth describes the journey as made from curiosity, not for a practical end. The journeys were prepared with introductions and friendships with powerful sheikhs and led by her husband. SELF-CALIBRATION (agent): lowered from 62 / 0.5 to 60 / 0.46 because the danger was shared and partly managed through those introductions, and the sources are one retelling of her journal and a thesis quoting her diary."
+    },
+    "adaptability": {
+      "score": 66,
+      "confidence": 0.52,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_blunt_aramco, src_blunt_osgood, src_blunt_crabbet | 1873-1917 | magazine article, doctoral thesis, heritage-society biography] Aramco World says she put aside her Victorian hat for a headcloth and Bedouin cloak and accepted unfamiliar food such as young camel and fried locusts; Osgood says the Blunts avoided European lodgings on their journeys for caravanserais and rough camps; the heritage society says she learned Arabic and Bedouin riding methods and at 70 still rode with a rope halter as the Bedouin had taught her. Consistent over decades, though the sources are admiring and the journeys were chosen, not forced."
+    },
+    "aesthetic_sensitivity": {
+      "score": 68,
+      "confidence": 0.52,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_blunt_spectator, src_blunt_crabbet, src_blunt_aramco, src_blunt_osgood | 1860s-1900s | book review, heritage-society biography, magazine article, doctoral thesis] The Spectator reviewer calls her a talented watercolourist and violinist; the heritage society quotes a description of her as 'a good musician and an even better painter'; Osgood says she studied drawing with Ruskin and sketched throughout the journeys; Aramco World quotes her journal describing the colour of the red Nafud dunes and the Jabal Shammar hills 'carved out of sapphire'. Documented practice in two arts plus a visual eye for landscape; no source tells us how she herself weighed beauty."
+    },
+    "collaboration": {
+      "score": 60,
+      "confidence": 0.5,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_blunt_osgood, src_blunt_hogarth, src_blunt_crabbet, src_blunt_spectator | 1878-1904 | doctoral thesis, geographical history, heritage-society biography, book review] She worked as her husband's partner on the expeditions (he called them a 'very competent travelling unit', in Osgood), supplied the literal translations and the research for the notes of two joint translations, took her brother Ralph in as a partner in the stud and bought through the consul James Skene (heritage society); Hogarth treats the journal and her husband's notes as one valuable record. The partnerships were real but unequal: her husband rewrote her journals and took the poetic credit, and the Spectator reviewer calls her an 'acquiescent' partner."
+    },
+    "proactive_agency": {
+      "score": 66,
+      "confidence": 0.52,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_blunt_crabbet, src_blunt_osgood, src_blunt_aramco | 1877-1913 | heritage-society biography, doctoral thesis, magazine article] The heritage society says she learned Arabic after the first Arabian journey, asked the consul buying for the stud to put quality before quantity, and bought the best remaining horses of Ali Pasha Sherif's stud; Aramco World shows her sounding out the women of their guide's family and arranging his betrothal at Jauf; Osgood says she wrote and placed her first unedited article in 1905 and later took her horse book out of her husband's hands. Initiative is documented across several episodes, partly under the husband's lead."
+    },
+    "impact_motivation": {
+      "score": 62,
+      "confidence": 0.48,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_blunt_osgood, src_blunt_crabbet, src_blunt_spectator | 1877-1917 | doctoral thesis, heritage-society biography, book review] Osgood says her horse book publicly called for the preservation of Najd culture and the purebred Arabian and that she worked on it until her last days; the heritage society says the consul Skene first proposed a stud in England to safeguard the purebred Arabian, which was under threat in the desert, and that she and her husband carried it out; the Spectator reviewer credits her energy and money with saving the breed from being lost. Her own stated aim is documented only through her manuscript, and the reviewer's claim is an opinion."
+    },
+    "autonomy_need": {
+      "score": 56,
+      "confidence": 0.42,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_blunt_osgood, src_blunt_crabbet | 1904-1915 | doctoral thesis, heritage-society biography] Osgood quotes her 1904 letter resenting that her husband took over the Egypt history she had meant to write, her 1906 note 'no more partnership', her pleasure at owning 'a home of my own' where 'I cannot be turned out of', and her 1913 refusal of joint work; the heritage society says she began to 'take a stand' in 1905 and the stud was partitioned in 1906. The assertion of independence is clear but late, after decades of acquiescence, and rests on diary quotations in one thesis. SELF-CALIBRATION (agent): lowered from 58 / 0.46 to 56 / 0.42 for that reason."
+    },
+    "cross_domain_range": {
+      "score": 72,
+      "confidence": 0.6,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_blunt_spectator, src_blunt_osgood, src_blunt_crabbet, src_blunt_hogarth | 1860s-1917 | book review, doctoral thesis, heritage-society biography, geographical history] Her documented work spans desert travel and journal-keeping that served geography (Hogarth, Osgood), horse breeding and the history of the breed, watercolour and violin (Spectator, heritage society), and translation from Arabic with a command of several languages (Osgood). Each field is evidenced by at least two sources, though the combination is helped by wealth and an elite education."
+    }
+  },
+  "localization": {
+    "displayNames": {
+      "ko-KR": "레이디 앤 블런트"
+    }
+  },
+  "provenance": {
+    "createdAt": "2026-12-02T00:00:00Z",
+    "updatedAt": "2026-12-02T00:00:00Z",
+    "processedBy": "agent",
+    "notes": "portrait_preflight: PLAUSIBLE (Stage B) / lead did NOT survive. Lead was the 1883 Maull & Fox cabinet portrait (Bibliotheque nationale de France, Societe de Geographie, SG PORTRAIT-1101, Gallica btv1b8450404g; Commons tags it Public Domain Mark). Holder facts read at candidate level: the BnF catalogue notice cb40586400j (read) names Maull & Fox (Londres) as photographer, title and date '1883' handwritten on the back of the print, subject heading 'Blunt, Anne (1837-1917) -- Portraits'; but the Gallica OAI record for the item (read) gives dc:rights 'restricted use (convention Societe de geographie)' / 'conditions specifiques d'utilisation', which is NOT a public-domain statement, and the Gallica terms page (read via one successful fetch; later fetches hit a Cloudflare wall, not bypassed) makes commercial reuse of Gallica contents subject to a paid BnF licence. Holder facts override the Commons tag, so the Maull & Fox image was rejected. REPLACEMENT: the 'Arab Mare' plate by T. Fall in The Living Animals of the World (Hutchinson, London, 1906, p. 199), whose printed caption names Lady Anne Blunt in her Arab costume; she is in profile with the headcloth over the lower face, so the face is only partly visible (flag for lead: a veiled, mounted likeness, not a face portrait). Rights: published 1906 (US public domain); UK term expired; Thomas Fall d. 1900 (Wikidata) but his studio continued, so the actual photographer is not established; Cornell scan (IA metadata) has no rights statement, Wellcome's scan carries a generic 'possibly protected' note; the Biodiversity Heritage Library page was behind a bot wall and was not opened. Other routes tried and rejected: Molony oil painting (frontispieces of A Pilgrimage to Nejd, 1881, and Hogarth, 1904: figure in Arab dress from a distance, face not visible; creator not identified), Vuillier engraving after her watercolours (depicts the couple, not a portrait of her), the c. 1900 Kasida photograph (photographer unknown, provenance only a defunct web page), Mary Evans and Bridgeman (commercial). No National Portrait Gallery portrait found. IDENTITY: QID VERIFIED LIVE 2026-12-02 Q451969 label 'Anne Blunt', description 'British musician and horse breeder (1837-1917)', human, born 1837-09-22, died 1917-12-15 in Cairo; not Maud Julia, Lady Blunt (wife of Sir Walter Blunt), not Wilfrid Scawen Blunt, not Anne Blunt of other families; the Encyclopedia.com Gale 'Science and Its Times' entry (1831-1917, married 1869 'diplomat') has wrong dates and was not used. REGION western_europe, ERA 19th_century (born 1837, journeys 1870s-80s). KOREAN NAME: no ko label on Wikidata, no Korean Wikipedia article; no established Korean usage found; transliteration 레이디 앤 블런트 flagged for lead review. ATTRIBUTION: attributable (journals and letters preserved in the British Library and edited; two book-length biographies; a 2021 thesis). CAVEAT: the two travel books under her name were reworked by her husband, so scores use her diaries as relayed by Osgood, Aramco World (long journal quotations), the heritage society and the contemporary geographer Hogarth rather than the book texts. SOURCES READ: Osgood thesis ch. 3, Hogarth 1904 (Blunt passages), Aramco World 1980, Spectator 2004 review, Crabbet Heritage biography, The National 2023, Wikipedia (orientation); A Pilgrimage to Nejd read only partly (illustration lists, final Persian chapters, searches) and used for publication facts only. NOT USED: Encyclopedia.com Gale entries (errors), Horse Nation (errors), Rory Stewart's NYRB review (about Gertrude Bell, only a one-line mention), Literary Review (paywalled, only the opening read), British Library Untold Lives post (Cloudflare wall), Winstone's biography and the Archer-Fleming journals (not opened; known only through Osgood and the reviews). RESPECTFUL LIMITS: the Blunts' English readings of Najd Bedouin as the 'noblest' Arabs and the class-coded view of sheikhs as country squires (Osgood) are noted as context, not scored. Private losses (miscarriages, infant deaths) and the marriage's infidelities are not used as trait evidence. Politics: only her husband's Egyptian and Irish campaigning is mentioned in sources; none scored. SELF-CALIBRATION (agent): 16 rows initially; 6 lowered (persistence, mastery_orientation, analytical_rigor, resourcefulness, risk_tolerance, autonomy_need), 0 raised. Highest concentration risk: mastery_orientation, analytical_rigor and autonomy_need rest mainly on one thesis quoting her diaries. PORTRAIT RETRY (Roster72 bounded retry, replaces the shipped Fall 1906 'Arab Mare' horse photograph, whose face was hidden by the headcloth; old file public/portraits/lady-anne-blunt-fall-1906.jpg left in place for the lead to remove): the new image is the face-clear photographic plate 'Lady Anne Blunt, aetat. 30-35' in Mary, Countess of Lovelace, Ralph Earl of Lovelace: A Memoir (London: Christophers, 1920), found through the book's list of illustrations and opened at the plate leaf in the Internet Archive scan (University of California Libraries copy). Sitter identity rests on the printed caption plus the book context (the chapter prints Lord Wentworth's letters to his sister Lady Anne Blunt). Caveats: photographer and exact date unknown; earliest publication found is 1920 (age route is sound in the US from the pre-1931 publication and in the UK because a photograph made around 1870 has no surviving term); the Internet Archive scan carries only a generic hosting note and its terms page could not be read, so the scan is treated as a copy only. The BnF Maull and Fox print stays excluded."
+  },
+  "portrait": {
+    "status": "found",
+    "url": "/portraits/lady-anne-blunt-unknown-1920.jpg",
+    "width": 782,
+    "height": 1000,
+    "source": "Photographic plate captioned 'LADY ANNE BLUNT, AETAT. 30-35' (listed as 'Lady Anne Blunt' in the book's list of illustrations) in Mary, Countess of Lovelace, Ralph Earl of Lovelace: A Memoir (London: Christophers, first published 1920), read in the Internet Archive scan of the University of California Libraries copy (ralphearloflovel00loveiala, scan leaf n72). The project cropped the printed plate (page margins and caption removed) from the 1816 x 3260 pixel page image and reduced the crop from 1460 x 1866 to 782 x 1000 pixels, never enlarging it.",
+    "license": "Public domain by age: the photograph was made when the sitter was 30 to 35 (she was born in 1837, so about 1867 to 1873) and, so far as found, first published in the 1920 London book; the photographer is not named. United States: published before 1931, so out of copyright. United Kingdom: a photograph made before 1 June 1957 carries no surviving term (50 years from making under the 1911 Act), and the 1920 publication of the book was by an author who died in 1941. A later book reproduction adds no new claim. The Internet Archive scan carries only a generic 'possible copyright status: NOT_IN_COPYRIGHT' hosting note, which was not treated as a rights finding; the Internet Archive terms page was JavaScript-rendered and unreadable.",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "attribution": "Photographer unknown; plate captioned 'Lady Anne Blunt, aetat. 30-35' in Mary, Countess of Lovelace, Ralph Earl of Lovelace: A Memoir (London: Christophers, 1920); scan by the Internet Archive from the University of California Libraries copy; cropped and downscaled from the page image.",
+    "attributionUrl": "https://archive.org/details/ralphearloflovel00loveiala",
+    "creator": "Unknown photographer; reproduced in Mary, Countess of Lovelace, Ralph Earl of Lovelace: A Memoir (London: Christophers, 1920)",
+    "date": "c. 1867-1873 (sitter aged 30-35 per the printed caption); first published 1920",
+    "kind": "likeness",
+    "sourcePageUrl": "https://archive.org/details/ralphearloflovel00loveiala/page/n72/mode/1up"
+  }
+}
