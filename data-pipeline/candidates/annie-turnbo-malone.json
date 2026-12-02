@@ -1,0 +1,187 @@
+{
+  "schemaVersion": "candidate_v1",
+  "processingVersion": "scoring_rubric_v1",
+  "slug": "annie-turnbo-malone",
+  "status": "evidence_approved",
+  "identity": {
+    "canonicalName": "Annie Turnbo Malone",
+    "aliases": [
+      "Annie Malone",
+      "Annie Minerva Turnbo",
+      "Annie Turnbo Pope Malone",
+      "Annie Minerva Turnbo Pope Malone"
+    ],
+    "wikidataId": "Q4769371",
+    "birthYear": 1869,
+    "deathYear": 1957,
+    "isLiving": false,
+    "era": "20th_century",
+    "nationalityCodes": [
+      "US"
+    ],
+    "regionCode": "north_america"
+  },
+  "classification": {
+    "occupationIds": [
+      "entrepreneur",
+      "philanthropist"
+    ],
+    "fieldIds": [
+      "business"
+    ],
+    "impactDomains": [
+      "entrepreneurial",
+      "social",
+      "wealth_creation"
+    ],
+    "tagIds": [
+      "founder",
+      "overcame_adversity"
+    ],
+    "newTagProposals": [],
+    "archetypeIds": [
+      "entrepreneurial_builder"
+    ]
+  },
+  "sources": [
+    {
+      "id": "src_malone_wikidata",
+      "kind": "wikidata",
+      "title": "Annie Malone (Q4769371), verified live via the Wikidata API (2026-12-02): English label 'Annie Malone', description 'American businesswoman (1869-1957)', instance of human, born 1869-08-09, died 1957-05-10, citizen of the United States; no Korean label and no Korean Wikipedia article. Orientation only; not used as support for any row.",
+      "url": "https://www.wikidata.org/wiki/Q4769371"
+    },
+    {
+      "id": "src_malone_shsmo",
+      "kind": "institution",
+      "title": "State Historical Society of Missouri, 'Annie Turnbo Malone' (Historic Missourians profile by Elizabeth E. Engel; read in full). CANONICAL SIGNIFICANCE SOURCE: a chemist and entrepreneur who built a business developing and marketing hair products for Black women in St. Louis after moving there in 1902; denied access to regular distribution channels, she and her assistants sold door to door with demonstrations; her Poro company went national after the 1904 World's Fair; Poro College opened in St. Louis in 1918 as a cosmetology school, training centre, headquarters and community meeting place; her 1927 divorce and the $200,000 settlement; the move of the headquarters to Chicago in 1930; 32 Poro schools in the mid-1950s; giving to charities including the St. Louis Colored Orphans Home, renamed for her in 1946; her legacy as a pioneer of the Black beauty industry long overshadowed by Madam C. J. Walker. State historical society profile, admiring.",
+      "url": "https://historicmissourians.shsmo.org/annie-turnbo-malone"
+    },
+    {
+      "id": "src_malone_moenc",
+      "kind": "biography",
+      "title": "Suzanna Maupin Long, 'Annie Minerva Turnbo Pope Malone (1869-1957)', The Missouri Encyclopedia (from the Dictionary of Missouri Biography, University of Missouri Press, 1999; read in full): Lovejoy hair-care business from 1900, move to St. Louis in 1902 as the city prepared for the 1904 fair, the Poro trade name registered in 1906, Poro College opened by 1918, performances there by Marian Anderson, Roland Hayes and Ethel Waters in 1920, Poro College branches in fifteen cities by 1922, her presidency of the St. Louis chapter of the National Association of Colored Women in 1922, Missouri income tax of $38,498 in 1924, the stormy 1927 divorce in which she called prominent African Americans as character witnesses and settled for $200,000, the move to Chicago in 1930, foreclosure of the St. Louis building in 1937 and 32 branches by the mid-1950s. Reference-work biography, celebratory in tone.",
+      "url": "https://missouriencyclopedia.org/people/malone-annie-minerva-turnbo-pope"
+    },
+    {
+      "id": "src_malone_cbb",
+      "kind": "biography",
+      "title": "Carol Brennan, 'Annie Malone 1869-1957', Contemporary Black Biography (Gale, reproduced on Encyclopedia.com; read in full, with its two cited sources, Gladys Porter's 1966 Three Negro Pioneers in Beauty Culture and Jessie Carney Smith's Epic Lives). COUNTER-VOICE ON FINANCE: describes a sharp marketing mind but 'an overly generous cash disbursement policy' and neglect of in-house finances; free treatments given door to door by her and three assistants, press conferences and newspaper advertising, women as sales agents, the Poro agent-operator system and the college curriculum on deportment and appearance; the husband's 1927 attempt to win half the company, the $200,000 settlement, unpaid excise and real-estate taxes and federal seizure by 1951; reported giving (the amounts are marked 'reportedly' and are not used here). The entry gives 1917 for the college and 1921 for the second marriage, which conflict with other sources. Reference biography, partly admiring, partly critical of her money management.",
+      "url": "https://www.encyclopedia.com/education/news-wires-white-papers-and-books/malone-annie-1869-1957"
+    },
+    {
+      "id": "src_malone_cpl",
+      "kind": "institution",
+      "title": "Chicago Public Library, Vivian G. Harsh Research Collection of Afro-American History and Literature, finding aid for the Robert O. French Papers with its biographical note on Annie Turnbo Malone (processed by Jeanie Child; read in full). Materials collected by a nephew who worked for Poro from 1946, so a family-linked collection, but the note is the library archivists' own biography: her formula work and free demonstrations (partly from her own later recollection), the Poro trademark of 1906 and her patents, the full cosmetology curriculum and agent certification, nearly two dozen Poro College branches and a claimed 75,000 agents by 1926, the 1918 building and its role as a community hub, Poro Clubs for agents, her colleagues and supporters, honorary degrees in 1922 and 1931, support for the 1922 Colored Children's Home building, the 1927 divorce fight, her refusal to pay a federal excise tax and local property taxes leading to receivership in 1951, and her death in 1957. Notes that records of her birth, schooling, marital status and early business are thin.",
+      "url": "https://www.chipublib.org/fa-robert-o-french-papers"
+    },
+    {
+      "id": "src_malone_nthp",
+      "kind": "institution",
+      "title": "National Trust for Historic Preservation, 'Hair Care Helped a Community: Black Entrepreneur Annie Malone and Poro College' (preservation-organisation feature, read in full, quoting the 1918 coverage in the St. Louis Argus and the Broad Ax and the president of the Annie Malone Historical Society): the 1918 Poro College building and its programmes, the 1920 annex, Poro College as hub of the Ville, Malone's board presidency of the St. Louis Colored Orphans Home from 1919 to 1943 and her $10,000 gift that allowed its move in 1922, and the shelter Poro College gave after the 1927 tornado. Figures on agents and staff are company claims. Heritage-organisation feature with advocacy elements.",
+      "url": "https://savingplaces.org/stories/hair-care-helped-a-community-black-entrepreneur-annie-malone-and-poro-college"
+    },
+    {
+      "id": "src_malone_blackpast",
+      "kind": "biography",
+      "title": "M. Quintana, 'Annie Turnbo Malone (1869-1957)', BlackPast.org (encyclopedia entry, 20 December 2009; read in full): her hair-straightening and scalp products, the move to St. Louis in 1902, the Poro trademark, the 1903 marriage that ended when her husband sought to control the business, the 1914 marriage to Aaron Eugene Malone that ended in divorce after thirteen years, the 1918 Poro complex, her giving to schools, the YMCA and orphanages, her presidency of the orphans' home board from 1919 to 1943, the move to Chicago in 1930 and Poro Beauty Colleges still operating in over thirty cities at her death. Short entry.",
+      "url": "https://www.blackpast.org/african-american-history/annie-turnbo-malone-1869-1957/"
+    },
+    {
+      "id": "src_malone_crusader",
+      "kind": "press",
+      "title": "Chicago Crusader, 'Annie Turnbo Malone' (Black History Month feature, read in full; draws on Dr. Leslie Best's book Unwavering Annie Malone and on a 1930 interview in the St. Louis Dispatch): the Poro method copyrighted in 1906 and the Poro College building, the 1927 divorce in which Aaron Malone said her success came from contacts he brought and gained the backing of Black leaders and clergy while Mary McLeod Bethune supported her, the $200,000 settlement, years of tax pressure and a 1937 suit by a former employee, her 1930 move to Chicago, and her death in 1957 with an estate of about $100,000. Popular press, partly advocacy; used only for points shared with other sources.",
+      "url": "https://chicagocrusader.com/?p=127184"
+    }
+  ],
+  "rows": {
+    "opportunity_sensing": {
+      "score": 66,
+      "confidence": 0.52,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_malone_moenc, src_malone_shsmo, src_malone_cbb, src_malone_cpl | 1900-1910 | state reference biography, state historical society profile, Gale biography, library archive finding aid] The Missouri accounts say she saw a largely untapped market for hair products made for Black women and moved from Lovejoy, Illinois to St. Louis in 1902 as the city prepared for the 1904 World's Fair; the Gale entry says she moved to expand her business and the finding aid places the move in time for the fair. The wording about recognising a market is the biographers' reading, not her own recorded reasoning, and two of the accounts share a Missouri reference lineage. SELF-CALIBRATION (agent): lowered from 70 / 0.58 to 66 / 0.52 for source-family concentration."
+    },
+    "resourcefulness": {
+      "score": 66,
+      "confidence": 0.5,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_malone_shsmo, src_malone_cbb, src_malone_cpl | 1900-1905 | state historical society profile, Gale biography, library archive finding aid] The state society says that, kept out of regular distribution channels as a Black woman, she and her assistants sold door to door with demonstrations; the Gale entry says she and three assistants gave free treatments on the spot, and the finding aid says free demonstrations (from her own later recollection) brought orders and that she recruited family to help. The accounts agree on the method, but the explanation about blocked channels appears in one source and the demonstration detail leans on her own recollection. SELF-CALIBRATION (agent): lowered from 70 / 0.56 to 66 / 0.50 for source-family concentration."
+    },
+    "proactive_agency": {
+      "score": 70,
+      "confidence": 0.56,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_malone_moenc, src_malone_cpl, src_malone_shsmo, src_malone_nthp | 1902-1918 | state reference biography, library archive finding aid, state historical society profile, preservation-organisation feature] She built the business step by step on her own initiative: the move to St. Louis in 1902, the Poro trade name registered in 1906 and patents for her products (reference biography, finding aid), a full curriculum and certification for Poro agents, and the 1918 Poro College building, which the 1918 Broad Ax, as quoted by the National Trust, said had 'not a dollar due any living soul'. The four accounts largely repeat one sequence reported from a success story. SELF-CALIBRATION (agent): lowered from 72 / 0.58 to 70 / 0.56 for outcome bias."
+    },
+    "persistence": {
+      "score": 60,
+      "confidence": 0.5,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_malone_moenc, src_malone_cpl, src_malone_shsmo | 1927-1957 | state reference biography, library archive finding aid, state historical society profile] After the 1927 divorce fight she kept Poro by paying her former husband $200,000, moved the headquarters to Chicago in 1930, saw the St. Louis building foreclosed in 1937 (reference biography) and the business placed in federal receivership in 1951 (finding aid), yet Poro still had 32 branches in the mid-1950s and nephews restored the product line. Continued operation after repeated setbacks is documented; the sources do not say how she herself weighed them. SELF-CALIBRATION (agent): score lowered from 64 to 60 for outcome bias (confidence kept at 0.50)."
+    },
+    "leadership_drive": {
+      "score": 68,
+      "confidence": 0.54,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_malone_cpl, src_malone_nthp, src_malone_blackpast, src_malone_moenc | 1914-1943 | library archive finding aid, preservation-organisation feature, encyclopedia entry, state reference biography] The finding aid says she made her husband president of Poro while remaining fully in control as founder; she served as president of the board of the St. Louis Colored Orphans Home from 1919 to 1943 (National Trust, BlackPast) and as president of the St. Louis chapter of the National Association of Colored Women in 1922 (reference biography); and she ran a network of Poro College branches in nearly two dozen cities by 1926 (finding aid). The agent counts are company claims and are not used. Reviewed in self-calibration and kept."
+    },
+    "impact_motivation": {
+      "score": 72,
+      "confidence": 0.58,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_malone_nthp, src_malone_blackpast, src_malone_cpl, src_malone_moenc | 1918-1946 | preservation-organisation feature, encyclopedia entry, library archive finding aid, state reference biography] Giving documented over decades: the orphans' home board presidency from 1919 to 1943 and a $10,000 gift that let it move in 1922 (National Trust; the finding aid calls her support critical to the 1922 building), $10,000 to the Howard University medical school (finding aid), shelter for storm victims at Poro College in 1927 (National Trust, from an officer of the historical society), and the home renamed for her in 1946. Her stated aim to better the condition of her people is her own wording, and the larger totals in the Gale entry are marked 'reportedly' and not used. SELF-CALIBRATION (agent): lowered from 76 / 0.62 to 72 / 0.58 for source-family concentration."
+    },
+    "persuasiveness": {
+      "score": 62,
+      "confidence": 0.46,
+      "evidenceType": "inference",
+      "impact": "advantage",
+      "rationale": "[src_malone_cpl, src_malone_cbb, src_malone_moenc, src_malone_crusader | 1900-1927 | library archive finding aid, Gale biography, state reference biography, press feature] The finding aid calls her a gifted speaker and writer and says free demonstrations won orders; the Gale entry credits press conferences, advertising in Black newspapers and women sales agents; in the 1927 divorce she called prominent African Americans as character witnesses (reference biography) and drew the backing of Mary McLeod Bethune (press feature). The sources assert skill more than they describe a particular act of persuasion. SELF-CALIBRATION (agent): lowered from 66 / 0.52 strong_inference to 62 / 0.46 inference because the claim rests on characterisations and one retold public episode."
+    },
+    "conflict_tolerance": {
+      "score": 58,
+      "confidence": 0.44,
+      "evidenceType": "inference",
+      "impact": "dual_edged",
+      "rationale": "[src_malone_moenc, src_malone_cbb, src_malone_shsmo, src_malone_cpl | 1927-1951 | state reference biography, Gale biography, state historical society profile, library archive finding aid] In 1927 her husband sued for divorce and demanded half of Poro; she contested the case publicly, called character witnesses and settled for $200,000 to keep the company. The finding aid says her refusal to pay a federal excise tax and local property taxes led to receivership in 1951, while the Gale entry calls her negligent in paying them, so that cause is reported two ways. The divorce is the one well-documented dispute, and it cost her heavily, so impact is dual-edged. SELF-CALIBRATION (agent): lowered from 62 / 0.48 strong_inference to 58 / 0.44 inference because only one dispute is firmly documented."
+    },
+    "adaptability": {
+      "score": 58,
+      "confidence": 0.46,
+      "evidenceType": "inference",
+      "impact": "advantage",
+      "rationale": "[src_malone_moenc, src_malone_cpl, src_malone_shsmo | 1902-1930 | state reference biography, library archive finding aid, state historical society profile] She moved the business from Illinois to St. Louis in 1902 and its headquarters to Chicago in 1930, where Poro carried on and had 32 branches by the mid-1950s; the finding aid notes Chicago already had a strong Poro branch and wider marketing potential. Two relocations are documented, but the sources do not describe how she adjusted methods to changing conditions, and the 1930 move followed financial losses. SELF-CALIBRATION (agent): lowered from 62 / 0.50 strong_inference to 58 / 0.46 inference on indirect inference."
+    }
+  },
+  "localization": {
+    "displayNames": {
+      "ko-KR": "애니 턴보 말론"
+    }
+  },
+  "portrait": {
+    "status": "found",
+    "url": "/portraits/annie-turnbo-malone-poro-college-1920s.jpg",
+    "width": 834,
+    "height": 1000,
+    "source": "Photograph of Annie Malone from the 'Souvenir of Poro College, St. Louis' booklet (Poro College Company, 1920-1927; Smithsonian National Museum of African American History and Culture object nmaahc_2011.170.18, where Malone is the named subject), read as the Wikimedia Commons file 'Annie Malone in Poro College booklet.png' (1026 x 1317 pixels; uploaded 27 April 2023 by MarbleGarden, who cropped, rotated, spot-cleaned and contrast-adjusted the booklet image). The project cropped the picture area (booklet frame removed) and reduced it from 842 x 1010 to 834 x 1000 pixels, never enlarging it. The photograph is the same frame (same pose, dress and sash) as the portrait printed with the caption naming Mrs. Annie M. Malone in The Broad Ax (Chicago), 13 August 1921, which gives the sitter identification from the printed caption.",
+    "license": "Public domain by age: the photograph appears in a souvenir booklet issued by Poro College in St. Louis, United States, dated 1920-1927 (every date in the range is before 1931), and the same photograph was printed in the Chicago newspaper The Broad Ax on 13 August 1921, so it is out of copyright in the United States, its country of first publication; the photographer is not named. The Smithsonian record (read through the Smithsonian Open Access API) states 'No Known Copyright Restrictions' and 'Proper usage is the responsibility of the user'; the NMAAHC and Smithsonian terms pages returned HTTP 403 (bot wall, not bypassed) and were not read. The Commons uploader's cropping, spot-cleaning and contrast change are technical and add no new claim.",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "attribution": "Photographer unknown; photograph in the 'Souvenir of Poro College, St. Louis' booklet (Poro College Company, 1920-1927), Collection of the Smithsonian National Museum of African American History and Culture (nmaahc_2011.170.18), via the Wikimedia Commons copy by MarbleGarden (cropped, spot-cleaned and contrast-adjusted by the uploader); cropped and downscaled by the project.",
+    "attributionUrl": "https://nmaahc.si.edu/object/nmaahc_2011.170.18",
+    "creator": "Poro College Company (publisher of the souvenir booklet); photographer unknown",
+    "date": "1920-1927 (booklet); the same photograph was printed 13 August 1921",
+    "kind": "likeness",
+    "sourcePageUrl": "https://commons.wikimedia.org/wiki/File:Annie_Malone_in_Poro_College_booklet.png"
+  },
+  "provenance": {
+    "createdAt": "2026-12-02T00:00:00Z",
+    "updatedAt": "2026-12-02T00:00:00Z",
+    "processedBy": "agent",
+    "notes": "portrait_preflight: PLAUSIBLE (Stage B) / REPLACED BY A BETTER-VERIFIED ROUTE OF THE SAME LEAD: the Stage B lead was the Commons file AnnieMalone1921.PNG, a halftone from the Broad Ax (Chicago) of 13 Aug 1921 whose Illinois Digital Newspaper Collections record is behind a Cloudflare bot wall (403, not bypassed). The same issue is held openly by the Library of Congress (Chronicling America, LCCN sn84024055, digitised by the University of Illinois), whose page image and OCR I opened: page 2 prints the halftone with the caption MRS. ANNIE M. MALONE, Founder of the Famous Poro College, St. Louis, Mo., Who Is a Great Credit to the Womanhood of the Afro-American Race, so the sitter is confirmed by lettering at the holder. The file is cropped at native resolution from the 5729 x 7902 page image (830 x 1050, not resized, not upscaled). Rights: first published in Chicago, USA, 13 Aug 1921 (before 1931, public domain in the US, the source country); photographer unnamed; the LoC Chronicling America rights statement was read (public domain or no known copyright restrictions; responsibility for the final assessment rests with the user). CAVEAT: the halftone is dark and low contrast, so the face is hard to read; a much clearer copy of the same photograph (identical frame) exists as a Commons file taken from the NMAAHC Poro College souvenir booklet (object 2011.170.18, Poro College, 1920-1927). I did not use it because the NMAAHC record page and Smithsonian terms returned 403 (bot wall), the Commons copy is contrast-enhanced and spot-cleaned by an uploader, and the Smithsonian Open Access API record (read) only states No Known Copyright Restrictions and Proper usage is the responsibility of the user; it remains a lead-review swap option. KIND likeness (a photograph of her, published during her lifetime). PREFLIGHT: QID VERIFIED LIVE (2026-12-02, Wikidata API) Q4769371 label Annie Malone, description American businesswoman (1869-1957), instance of human, born 1869-08-09, died 1957-05-10, US citizen; no candidate or production collision found by grep. REGION north_america (precedent Madam C.J. Walker). ERA 20th_century (career 1900-1957; Walker, who died 1919, is 19th_century). KOREAN NAME: no Korean Wikipedia article and no Wikidata ko label; 애니 턴보 말론 is a transliteration for lead review. ATTRIBUTION: attributable (dated institutions and buildings, court case and tax records reported by several historians), with thin records of her birth, schooling and marital status (the Harsh finding aid says so). CANONICAL SIGNIFICANCE SOURCE: State Historical Society of Missouri Historic Missourians profile (https://historicmissourians.shsmo.org/annie-turnbo-malone). READ (7 sources besides Wikidata): SHSMO profile; Missouri Encyclopedia (Dictionary of Missouri Biography); Contemporary Black Biography (Gale); Chicago Public Library Harsh Research Collection finding aid and biographical note; National Trust for Historic Preservation feature; BlackPast; Chicago Crusader. A Lindenwood University 2026 dissertation on Poro College was found but its PDF returned 403 and was not opened. Wikipedia not used. PERSPECTIVES: state historical society, state reference biography, Gale reference biography with a critical note on her finances, library archivists, preservation organisation, encyclopedia, popular press. SOURCE FAMILIES: Missouri reference lineage (SHSMO + Missouri Encyclopedia), Gale (Porter 1966 / Smith 1993), CPL Harsh finding aid (family-linked collection), National Trust (historical-society officer and 1918 newspaper quotes), Chicago Crusader (Best book); BlackPast is short and derivative. No adversarial or scholarly peer-reviewed biography was opened. CONFLICTS NOT CARDED: Poro College opening year 1917 (Gale) vs 1918; second marriage 1914 (SHSMO, MoEnc, BlackPast) vs c.1916 (CPL) vs 1921 (Gale); first marriage 1902 (CPL) vs 1903; cause of the tax arrears (refusal, CPL, vs negligence, Gale); agent counts (75,000) and giving totals are company or reported claims and are not used. Priority claims against Madam C. J. Walker are not carded. ZERO POLITICS: business and philanthropy only; her Republican Party and church memberships are context. VOCABULARY: occupations entrepreneur, philanthropist; field business; tags founder, overcame_adversity; archetype entrepreneurial_builder; impact domains entrepreneurial, social, wealth_creation. SELF-CALIBRATION: 9 rows scored; 8 lowered (scores 8, confidences 7, evidenceType 3), none raised; leadership_drive reviewed and kept. See handback. PORTRAIT RETRY (Roster72 bounded retry, replaces the shipped 1921 Broad Ax newspaper halftone, which was extremely dark; old file public/portraits/annie-turnbo-malone-unknown-1921.jpg left in place for the lead to remove): the new image is the same photograph from the Poro College souvenir booklet (NMAAHC nmaahc_2011.170.18, 1920-1927), via the Commons copy, which is far clearer. Sitter confirmed because the pose, dress and frame match the Broad Ax portrait whose printed caption names Mrs. Annie M. Malone. Rights are the same pre-1931 United States age route (booklet 1920-1927 plus the documented 13 August 1921 newspaper printing). Caveats: the NMAAHC record and Smithsonian terms pages were bot-walled (403) and unread, the Smithsonian record gives only 'No Known Copyright Restrictions / proper usage is the responsibility of the user' (metadata is CC0, not the image), the Commons copy was cropped, cleaned and contrast-adjusted by an uploader, and the photographer is unknown."
+  }
+}

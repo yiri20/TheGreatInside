@@ -1,0 +1,191 @@
+{
+  "schemaVersion": "candidate_v1",
+  "processingVersion": "scoring_rubric_v1",
+  "slug": "hoda-shaarawi",
+  "status": "evidence_approved",
+  "identity": {
+    "canonicalName": "Hoda Shaarawi",
+    "aliases": [
+      "Huda Sha'arawi",
+      "Huda Shaarawi",
+      "Huda Sharawi",
+      "Huda Sha'rawi",
+      "Hoda Charaoui",
+      "هدى شعراوي"
+    ],
+    "wikidataId": "Q2423343",
+    "birthYear": 1879,
+    "deathYear": 1947,
+    "isLiving": false,
+    "era": "20th_century",
+    "nationalityCodes": [
+      "EG"
+    ],
+    "regionCode": "north_africa"
+  },
+  "classification": {
+    "occupationIds": [
+      "activist",
+      "political_activist"
+    ],
+    "fieldIds": [
+      "civil_rights",
+      "social_reform",
+      "politics"
+    ],
+    "impactDomains": [
+      "social",
+      "historical"
+    ],
+    "tagIds": [
+      "advocate",
+      "founder",
+      "organizer"
+    ],
+    "archetypeIds": [
+      "organizational_leader",
+      "social_influencer"
+    ],
+    "newTagProposals": []
+  },
+  "sources": [
+    {
+      "id": "src_shaarawi_wikidata",
+      "kind": "wikidata",
+      "title": "Hoda Shaarawi (Q2423343), verified live via the Wikidata API (2026-12-02): English label Huda Sha'rawi, English description 'Egyptian feminist and nationalist (1879-1947)', human, born 23 June 1879, died 12 December 1947, Korean label 후다 샤아라위. Orientation only; not used as support for any row.",
+      "url": "https://www.wikidata.org/wiki/Q2423343"
+    },
+    {
+      "id": "src_shaarawi_britannica",
+      "kind": "biography",
+      "title": "Britannica, 'Huda Sharawi' (biography by Jennifer Jaffer, fact-checked by the Britannica editors; read in full). CANONICAL SIGNIFICANCE SOURCE: calls her an Egyptian feminist and nationalist who established numerous organizations dedicated to women's rights and is considered the founder of the women's movement in Egypt; says she helped found a medical dispensary for poor women and children in 1908, founded and presided over the Wafdist Women's Central Committee in 1920, founded the Egyptian Feminist Union in 1923, removed her face veil at the Cairo station after the Rome conference of the International Woman Suffrage Alliance, stayed president of the union for life, became founding president of the Arab Feminist Union in 1945, and launched the magazines L'Egyptienne (1925) and Al-Mar'ah al-Arabiyyah (1946). Reference entry based on a scholarly encyclopedia article; its dates sometimes differ from other reference works (it places the unveiling in March 1923, the Rome meeting was in May).",
+      "url": "https://www.britannica.com/biography/Huda-Sharawi"
+    },
+    {
+      "id": "src_shaarawi_afu_britannica",
+      "kind": "biography",
+      "title": "Britannica, 'Arab Feminist Union' (entry by Lisa Leitz and the Britannica editors, 2023; read in full): records that the Egyptian Feminist Union was accepted as an affiliate of the International Woman Suffrage Alliance in 1923; that she kept raising Palestine at international women's conferences without result; that at the Cairo Eastern Women's Conference for the Defense of Palestine (1938) she suggested each country form a feminist union so the unions could be gathered into one Arab body; that the Egyptian Feminist Union convened the Arab Feminist Congress in December 1944 and she became the first president of the new union in 1945 and drafted its constitution; and that the Egyptian government closed the Egyptian union in 1956.",
+      "url": "https://www.britannica.com/topic/Arab-Feminist-Union"
+    },
+    {
+      "id": "src_shaarawi_colonialism",
+      "kind": "biography",
+      "title": "Encyclopedia of Western Colonialism since 1450, 'Sha'rawi, Huda' (reference biography, via Encyclopedia.com; read in full): lists her mother's Turko-Circassian background, her home education and her marriage at thirteen; describes her friendship with Eugenie Le Brun, her clinic for women and children and first public lectures for women in Cairo, her leadership of the Wafdist Women's Central Committee in the 1919 to 1922 nationalist movement (demonstrations, petitions, fund-raising and communication for imprisoned and exiled men), the founding of the Egyptian Feminist Union in 1923, the electoral law that excluded women a month later, the union's clinics, schools, scholarships and literacy programs, and her later presidency of the Arab Feminist Union; notes that only a minimum-marriage-age reform had been enacted when she died and that her legacy is contested among later Islamist women. Draws on Badran, Ahmed and Baron.",
+      "url": "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/sharawi-huda"
+    },
+    {
+      "id": "src_shaarawi_sexgender",
+      "kind": "biography",
+      "title": "Encyclopedia of Sex and Gender: Culture Society History, 'Sha'rawi, Huda 1879-1947' (reference biography, via Encyclopedia.com; read in full): says her activism began with a clinic for the poor at the behest of Princess Ain al-Hayat, that she argued upper-class women had a duty to contribute through charity, that in 1919 she led the first women's demonstration against the British occupation and formed the Wafdist Women's Central Committee, that she was president of the Egyptian Feminist Union from 1923 until her death, that she removed only her face cover (not her headscarf) at the Cairo station, and that she was a popular speaker in the Arab world and Europe; it also remarks that her activism could be called elitist in light of later feminist thought, and that her memoir was the first autobiography co-written by an Egyptian woman.",
+      "url": "https://www.encyclopedia.com/social-sciences/encyclopedias-almanacs-transcripts-and-maps/sharawi-huda-1879-1947"
+    },
+    {
+      "id": "src_shaarawi_emmena",
+      "kind": "biography",
+      "title": "Encyclopedia of the Modern Middle East and North Africa (via Encyclopedia.com), entries 'Egyptian Feminist Union', 'Wafdist Women's Central Committee' and 'Arab Feminist Union' (all three read in full): the Wafdist committee was founded on 12 January 1920 in a meeting at St. Mark's Cathedral with Shaarawi elected president, and within a year its members were disappointed that Saad Zaghlul and other Wafdist men had not consulted them on a proposal for independence and published a critique; the Egyptian Feminist Union was founded in Cairo on 16 March 1923, sent a delegation to the Rome meeting of the International Woman Suffrage Alliance in May 1923, picketed the opening of parliament in 1924 after the new constitution gave women no vote, started a dispensary and a craft training program in its second year, and published L'Egyptienne (1925 to 1940) and Al-Misriyya (1937 to 1940); in 1944 she and union members toured Lebanon, Syria, Palestine and Trans-Jordan about a federation of Arab feminist unions, which led to the Arab Feminist Union of 1945; the union broke with the International Alliance of Women when the Alliance would not take a stand for the women of Palestine.",
+      "url": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/egyptian-feminist-union"
+    },
+    {
+      "id": "src_shaarawi_soas",
+      "kind": "institution",
+      "title": "Julia Lisiecka, 'Re-reading Huda Shaarawi's Harem Years: Bargaining with the Patriarchy in the Changing Egypt', The SOAS Journal of Postgraduate Research, vol. 8 (2015), pp. 46-58 (scholarly paper; read in full). Independent critical reading: says her activism drew on her wealth and cultural capital and describes it as 'bargaining with patriarchy'; records her 1920 letter on behalf of the women's committee protesting that the Wafd denied half the nation a role (quoted from her memoir) and the Wafd leader's apology; notes that the first women's protest of 16 March 1919 was limited to aristocratic women, that her unveiling in 1923 was made by a widow with full control of her affairs and has been mythicized, that she left the Wafdist committee in 1924 over Wafd's treatment of women and a dispute about Sudan, and that Nawal El Saadawi criticised her as elitist; much of the account of her own conduct rests on her memoir.",
+      "url": "https://www.SOAS.ac.uk/sites/default/files/2022-06/05%20Rereading%20Huda%20Shaarawis%20Harem%20Years%20Bargaining%20with%20the%20Patriarchy%20in%20the%20Changing%20Egypt%20file102674.pdf"
+    },
+    {
+      "id": "src_shaarawi_contreras",
+      "kind": "institution",
+      "title": "Fatima Contreras Perez, 'Voces de resistencia: el activismo de la Union Feminista Egipcia a favor de la liberacion de Palestina (1925-1944)', Miscelanea de Estudios Arabes y Hebraicos, Seccion Arabe-Islam, 75 (2026), pp. 223-249 (peer-reviewed journal article in Spanish, based on the union's own journals L'Egyptienne and Al-Misriyya; read in full). Documents her open letter to Neville Chamberlain, the 1938 Cairo congress of Eastern women on Palestine, the 1944 founding of the Arab Feminist Union with delegates from Trans-Jordan, Palestine, Iraq, Syria and Lebanon, and the worsening relations with the International Alliance of Women (1935 visit, 1939 Copenhagen congress); also quotes an unsigned 1939 article in the union's journal with antisemitic language, which the article does not attribute to her.",
+      "url": "https://doi.org/10.30827/meaharabe.v75.31599"
+    },
+    {
+      "id": "src_shaarawi_lemans",
+      "kind": "institution",
+      "title": "University of Le Mans (HEMED course), 'Feminist movements, pan-Arabism and universalism' in 'Women and religions: portraits, organisations, debates' (course page; read in full): summarises her role in the 1919 mobilisation, the 1923 founding of the Egyptian Feminist Union and its French and Arabic journals, her call in December 1944 for the first Arab feminist convention, that the unions brought Muslim and Coptic women together, and her 1945 remark to the founders of the Arab League that it was 'but half a league, a league of half the Arab people'. Short teaching summary; not independent of the Badran-based literature.",
+      "url": "https://hemed.univ-lemans.fr/cours2015/en/co/grain_02_5.html"
+    }
+  ],
+  "rows": {
+    "leadership_drive": {
+      "score": 78,
+      "confidence": 0.68,
+      "evidenceType": "documented",
+      "impact": "advantage",
+      "rationale": "[src_shaarawi_britannica, src_shaarawi_emmena, src_shaarawi_afu_britannica, src_shaarawi_contreras, src_shaarawi_soas | 1919-1947 | reference biography, reference encyclopedia, scholarly paper, journal article] She was elected president of the Wafdist Women's Central Committee in 1920, founded the Egyptian Feminist Union in 1923 and led it until her death in 1947, convened the Arab Feminist Congress of December 1944 through that union and became the first president of the Arab Feminist Union in 1945, drafting its constitution. The offices and founding acts are documented across five sources, three of them independent of the Badran-based reference literature; the offices show organising and presiding, while her own drive is read from the sequence rather than from a stated motive, and her wealth and standing made such offices easier to hold. SELF-CALIBRATION (agent): lowered from 80 / 0.72 to 78 / 0.68 because institutional offices partly reflect her wealth and standing, and the reference entries repeat one scholarly tradition."
+    },
+    "proactive_agency": {
+      "score": 76,
+      "confidence": 0.64,
+      "evidenceType": "documented",
+      "impact": "advantage",
+      "rationale": "[src_shaarawi_britannica, src_shaarawi_colonialism, src_shaarawi_emmena, src_shaarawi_sexgender | 1908-1945 | reference biographies, reference encyclopedia] She helped found a dispensary for poor women and children (Britannica dates it 1908; the encyclopedia of sex and gender says Princess Ain al-Hayat first urged it), arranged the first public lectures for women in Cairo, started a dispensary and craft training in the union's second year, launched the French and Arabic journals in 1925 and 1937, and called the 1944 Arab congress. Each is a documented act of starting something, but the sources are mostly one reference tradition and the first step came at a princess's request. CONCENTRATION CORRECTION (agent): lowered from 78 / 0.68 to 76 / 0.64 because the acts are reported mostly by Badran-based reference entries."
+    },
+    "persistence": {
+      "score": 72,
+      "confidence": 0.62,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_shaarawi_emmena, src_shaarawi_afu_britannica, src_shaarawi_colonialism, src_shaarawi_soas | 1919-1947 | reference encyclopedia, scholarly paper] Over almost three decades she kept pressing the same demands through changing set-backs: the new constitution gave women no vote and she led the picket of parliament in 1924; after leaving the Wafdist committee she led the union for twenty-three years; and in the late 1930s and 1940s she kept raising Palestine at international women's conferences 'to no avail' before building an Arab body of her own. The documented episodes support a lasting pattern, and no single quotation states perseverance."
+    },
+    "conflict_tolerance": {
+      "score": 70,
+      "confidence": 0.58,
+      "evidenceType": "documented",
+      "impact": "advantage",
+      "rationale": "[src_shaarawi_emmena, src_shaarawi_soas, src_shaarawi_britannica, src_shaarawi_afu_britannica | 1920-1945 | reference encyclopedia, scholarly paper, reference biography] In 1920 the women's committee published a critique of the Wafd leaders for not consulting women, her letter said the Wafd should not 'deny half the nation its role', and the leader Saad Zaghlul is said to have apologised; in 1924 she picketed parliament and left the Wafdist committee; the 1923 unveiling at the Cairo station caused a commotion; and she broke with the International Alliance of Women over Palestine. The challenges are documented, but the Zaghlul apology and her reasons rest on her own memoir, her wealth and widowhood limited what she risked (the scholarly paper stresses this), and the unveiling has been mythicized. CONCENTRATION CORRECTION (agent): lowered from 74 / 0.64 to 70 / 0.58 because the episodes come largely from one Badran-based family and her own memoir."
+    },
+    "adaptability": {
+      "score": 68,
+      "confidence": 0.54,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_shaarawi_colonialism, src_shaarawi_emmena, src_shaarawi_contreras, src_shaarawi_soas | 1919-1945 | reference biography, reference encyclopedia, journal article, scholarly paper] She moved from nationalist committee work to a separate feminist union when the Wafd would not take women's aims up (1923-1924), often framed feminist arguments in nationalist or religious terms (reference biography), and after the International Alliance of Women would not back Palestine she turned to regional alliances and the Arab Feminist Union (journal article, reference encyclopedia). Two or more separate changes of course are documented; her reasons are inferred from the sources' accounts."
+    },
+    "collaboration": {
+      "score": 64,
+      "confidence": 0.5,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_shaarawi_emmena, src_shaarawi_contreras, src_shaarawi_lemans, src_shaarawi_colonialism | 1919-1945 | reference encyclopedia, journal article, course page, reference biography] She worked with Saiza Nabarawi (co-delegate to Rome, journal editor, co-founder of the Arab union per the journal article), joined other women's societies in the Wafdist committee, brought Muslim and Coptic women together in the union (course page) and built the 1944 union from delegates of five countries. These are documented joint undertakings; how she shared decisions with others is not described, so the score is moderate."
+    },
+    "impact_motivation": {
+      "score": 68,
+      "confidence": 0.52,
+      "evidenceType": "strong_inference",
+      "impact": "dual_edged",
+      "rationale": "[src_shaarawi_sexgender, src_shaarawi_colonialism, src_shaarawi_emmena, src_shaarawi_soas | 1908-1947 | reference biographies, reference encyclopedia, scholarly paper] Her work centred on clinics, schools, scholarships, literacy and craft programs, equal education and law reform, and she argued that upper-class women owed society charitable service (reference biography). The programs are documented and point to a steady aim of changing women's position; the same sources note that her philanthropy and leadership came from the elite and that Nawal El Saadawi called her elitist, which is why the impact is dual-edged. SELF-CALIBRATION (agent): lowered from 72 / 0.58 to 68 / 0.52 because the aim is read mostly from reference-work characterisation and the elite framing limits how far it can be generalised."
+    },
+    "planning_orientation": {
+      "score": 62,
+      "confidence": 0.5,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_shaarawi_afu_britannica, src_shaarawi_contreras, src_shaarawi_emmena | 1938-1945 | reference biography, journal article, reference encyclopedia] The path to the Arab Feminist Union ran in steps she proposed or led: at the 1938 Cairo conference she suggested each country form its own union and then join them in one body, the 1944 tour of Arab capitals and the December 1944 congress followed, and she drafted the constitution in 1945. The sequence is documented by independent writers (a reference entry and a press-based article); it shows staged organising, not a stated long-term plan."
+    }
+  },
+  "localization": {
+    "displayNames": {
+      "ko-KR": "후다 샤아라위"
+    }
+  },
+  "provenance": {
+    "createdAt": "2026-12-02T00:00:00Z",
+    "updatedAt": "2026-12-02T00:00:00Z",
+    "processedBy": "agent",
+    "notes": "portrait_preflight: PLAUSIBLE (Stage B) / SUCCEEDED with a REPLACEMENT: the lead was the BnF Agence Rol photograph of 21 August 1925 (wide Arc de Triomphe scene, BnF offers reproduction for sale, no rights statement, Gallica terms bot-walled), which was dropped as an age-only route with unresolved holder terms and an extreme crop. Replacement: the Underwood & Underwood newspaper photograph (Philadelphia Inquirer clipping, Commons file, 809 x 2481, original md5 verified against the Commons upload), cropped to head and torso at native pixels (720 x 1000), grayscale. A better-quality alternative was found but NOT used: the Library of Congress Underwood & Underwood group print of 5 September 1925 (item 91738725, 'Mme. Huda Sha rawi ... posed with her daughter ... her son ... Mlle. Ceza Nabarawi ... M. Samy Pasha', stock no. LC-USZ62-104076, B&W film copy negative; the catalogue record has no rights advisory and the LoC page marks larger images as available only on site, i.e. the holder has not cleared off-site reuse, and first publication of that frame is undocumented). SITTER: printed newspaper caption names 'Mme. Hoda Charaoui'; the LoC print names her and shows her in the same cloche hat, jacket and brooch (third from left), so two independent captions agree; a Library of Congress print also bears the Underwood imprint. RIGHTS: age-only by publication before 1931 in a US newspaper (95-year term elapsed); caveat that the Inquirer page was bot-walled (403) and Commons' date field (1925) conflicts with its own citation (1929), both pre-1931. Kind likeness (lifetime press photograph, halftone reproduction, poor print quality, smiling pose). IDENTITY: QID Q2423343 verified live 2026-12-02; Korean label 후다 샤아라위 (Wikidata ko label and Korean Wikipedia title). REGION north_africa. ERA 20th_century. ATTRIBUTION: public record of founded organisations, dated offices and journals is well documented; her own conduct and motives are mostly reported through Badran-based reference literature and her memoir (read only through a scholarly paper), so rows are moderate. SOURCES READ: Britannica biography, Britannica Arab Feminist Union, Encyclopedia of Western Colonialism entry, Encyclopedia of Sex and Gender entry, Encyclopedia of the Modern Middle East and North Africa entries (Egyptian Feminist Union, Wafdist Women's Central Committee, Arab Feminist Union), the SOAS paper by Lisiecka, the Contreras Perez article, the University of Le Mans course page. NOT OPENED: her memoir (Harem Years) itself, Badran's books, Sania Sharawi Lafranchi's biography, the Emory blog (returned empty). COUNTER-VOICES: Nawal El Saadawi's elitism critique and the elite-reach limits recorded in the sources. ZERO POLITICS: scored behaviour is organising for women's rights, not party politics. RAW rows: 8; self-calibration lowered 4 rows (see rationales). COMPLEXITY NOTE for the lead (not added to profile or editorial): see handback."
+  },
+  "portrait": {
+    "status": "found",
+    "url": "/portraits/hoda-shaarawi-underwood-1925.jpg",
+    "width": 720,
+    "height": 1000,
+    "source": "Newspaper halftone photograph of Hoda Shaarawi, printed with the line 'Copyright U. & U.' and the caption 'NILE SUFFRAGETTE Mme. Hoda Charaoui, leading exponent of equal rights in Egypt, who is in America to study our political system', in The Philadelphia Inquirer, page 19, 9 September (Commons date field 1925; its own citation says 1929; the newspapers.com page returned 403 and could not be opened, so the year is not independently confirmed). Uploaded to Wikimedia Commons from that clipping (809 x 2481). The file is the original clipping image cropped to the head-and-torso region (720 x 1000), converted to grayscale, not resized and not upscaled. Sitter: the printed caption names her ('Mme. Hoda Charaoui', the French-style spelling of her name; the Bibliotheque nationale de France catalogues an August 1925 Agence Rol photograph as 'Mme Hoda Charaoui Pacha [i.e. Sharawi]'); the same outfit (cloche hat, buttoned jacket with a dark brooch) appears on the woman third from left in a Library of Congress Underwood & Underwood group portrait dated 5 September 1925 that names 'Mme. Huda Sha rawi' among the sitters.",
+    "license": "Public domain in the United States by publication date: a photograph by the American press agency Underwood & Underwood, printed with a copyright line in a United States newspaper on 9 September 1925 (or 1929 per Commons' own citation); any publication before 1 January 1931 is public domain in the United States (the 95-year term ended 1 January 2021 for 1925 and 1 January 2025 for 1929). Creator is a corporate press-photograph agency (no individual creator death date applies); source country United States. Not claimed as public domain on the strength of the Commons template alone: the basis is the printed copyright line and a publication year no later than 1929. Residual caveat: the newspaper page itself could not be opened.",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "attribution": "Underwood & Underwood, photograph of Mme. Hoda Charaoui (Hoda Shaarawi), The Philadelphia Inquirer, 9 September, p. 19, via Wikimedia Commons. A halftone newspaper reproduction of a photograph taken in her lifetime (Washington, September 1925 visit).",
+    "attributionUrl": "https://commons.wikimedia.org/wiki/File:Huda_Sha%27arawi,_1925_photo_by_Underwood_%26_Underwood.jpg",
+    "creator": "Underwood & Underwood (American press photograph agency; no individual photographer named)",
+    "date": "1925 (published 9 September; Commons' citation says 1929)",
+    "kind": "likeness",
+    "sourcePageUrl": "https://commons.wikimedia.org/wiki/File:Huda_Sha%27arawi,_1925_photo_by_Underwood_%26_Underwood.jpg"
+  }
+}

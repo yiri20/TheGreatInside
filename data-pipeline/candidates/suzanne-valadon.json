@@ -1,0 +1,163 @@
+{
+  "schemaVersion": "candidate_v1",
+  "processingVersion": "scoring_rubric_v1",
+  "slug": "suzanne-valadon",
+  "status": "evidence_approved",
+  "identity": {
+    "canonicalName": "Suzanne Valadon",
+    "aliases": [
+      "Marie-Clémentine Valadon",
+      "Suzanne Utter"
+    ],
+    "wikidataId": "Q156889",
+    "birthYear": 1865,
+    "deathYear": 1938,
+    "isLiving": false,
+    "era": "20th_century",
+    "nationalityCodes": [
+      "FR"
+    ],
+    "regionCode": "western_europe"
+  },
+  "classification": {
+    "occupationIds": [
+      "painter"
+    ],
+    "fieldIds": [
+      "art"
+    ],
+    "impactDomains": [
+      "artistic",
+      "cultural"
+    ],
+    "tagIds": [
+      "self_taught",
+      "independent",
+      "overcame_adversity"
+    ],
+    "archetypeIds": [
+      "independent_creator"
+    ],
+    "newTagProposals": []
+  },
+  "sources": [
+    {
+      "id": "src_valadon_wikidata",
+      "kind": "wikidata",
+      "title": "Suzanne Valadon (Q156889), verified live via the Wikidata API (2026-12-02): English label 'Suzanne Valadon', description 'French painter (1865-1938)', instance of human, born 1865-09-23, died 1938-04-07, citizen of France, Korean label 수잔 발라동, Korean Wikipedia article 수잔 발라동. Orientation only; not used as support for any row.",
+      "url": "https://www.wikidata.org/wiki/Q156889"
+    },
+    {
+      "id": "src_valadon_pompidou",
+      "kind": "institution",
+      "title": "Centre Pompidou, 'L'artiste et son oeuvre', teaching-resource essay on Suzanne Valadon (read in full, in French). CANONICAL SIGNIFICANCE SOURCE: daughter of a Limousin laundress who grew up in Montmartre, trained as a circus trapeze artist, became a professional model after a fall, learned to draw by watching the painters she posed for (Puvis de Chavannes, Renoir, Toulouse-Lautrec), signed her first drawings in 1883, was encouraged by Degas (who taught her engraving, and whose advice she did not follow), exhibited drawings at the Salon of the Societe nationale des Beaux-Arts from 1894, gained financial security by marrying Paul Mousis in 1896, scandalised the public with the nude self-portrait with Andre Utter, Adam and Eve (1909), kept a personal style untouched by the successive movements, and with her naked self-portraits and male nudes 'invented a new way of looking at the nude'. Museum teaching text; admiring, and it quotes her own remark that every touch is based on nature.",
+      "url": "https://www.centrepompidou.fr/en/offre-aux-professionnels/enseignants/dossiers-ressources-sur-lart/suzanne-valadon/lartiste-et-son-oeuvre"
+    },
+    {
+      "id": "src_valadon_culture",
+      "kind": "institution",
+      "title": "Pascale Samuel, 'Valadon Suzanne', French Ministry of Culture, 'Les femmes artistes sortent de leur reserve' (published 4 July 2019; read in French). Short government biography: from the working class, a model from age fifteen who posed for Puvis de Chavannes and Renoir, learned to draw while posing, encouraged by Degas who saw her first nudes, taught her engraving and introduced the dealer Ambroise Vollard; first woman admitted to exhibit at the Salon of the Societe nationale des beaux-arts in 1894; left her husband for Andre Utter in 1909 and painted Adam and Eve (bought by the State in 1937); Salon d'automne societaire in 1920; Bernheim-Jeune contract in 1924; works in many French museums. Official institutional biography; celebratory.",
+      "url": "https://www.culture.gouv.fr/Thematiques/musees/Les-musees-en-France/Les-collections-des-musees-de-France/Decouvrir-les-collections/Les-femmes-artistes-sortent-de-leur-reserve/Icones/Valadon-Suzanne"
+    },
+    {
+      "id": "src_valadon_magazine",
+      "kind": "institution",
+      "title": "'Beyond gender: Suzanne Valadon, a feminist artist?', Pompidou+ magazine, Centre Pompidou (read in full). Essay that places her against women artists of family and training: she never attended the Academie Julian, Colarossi or the Ecole des Beaux-Arts, learned by watching her employers, chose the name Suzanne, claimed the nude for herself (the 1909 self-portrait as Eve with Utter, nude self-portraits at 59 and 66), was valued by critics mainly through male masters, never joined the Union des Femmes Peintres et Sculpteurs and exhibited with the Societe des Femmes Artistes Modernes only at 68, and left no known feminist declarations. Museum magazine essay with an interpretive thesis; quotes her remark that she would disappoint any woman seeking charm or prettiness.",
+      "url": "https://www.centrepompidou.fr/en/pompidou-plus/magazine/article/beyond-gender-suzanne-valadon-a-feminist-artist"
+    },
+    {
+      "id": "src_valadon_record",
+      "kind": "institution",
+      "title": "Centre Pompidou collection record for 'Adam et Eve' (1909, oil on canvas, 162 x 131 cm, inventory AM 2325 P, bought by the State in 1937), analysis by Nathalie Ernoult from the 2007 catalogue of the modern collection (read in French). Says she posed in the 1880s for Puvis, Renoir and Toulouse-Lautrec and learned painting from them, that Toulouse-Lautrec pushed her to show her work to Degas who encouraged her and taught her engraving, that after meeting the 24-year-old Andre Utter in 1909 she gave up drawing for painting, that the picture hides a self-portrait with her lover, and that a photograph of its first state shows the vine-leaf belt was repainted later, probably at the request of the organisers of the 1920 Salon. Museum catalogue record; the exhibition history in its bibliography is not consistent about venues and dates, so no venue is carded.",
+      "url": "https://www.centrepompidou.fr/en/ressources/oeuvre/coXKAML"
+    },
+    {
+      "id": "src_valadon_gale",
+      "kind": "biography",
+      "title": "Neil M. Heyman, 'Valadon, Suzanne (1865-1938)', Women in World History: A Biographical Encyclopedia (Gale), reproduced on Encyclopedia.com (read in full). Reference biography built on the biographers Warnod, Storm and Rose: a self-taught former model whose work was 'realism verging on brutality, and rich color'; the five drawings she persuaded the Salon of the Nationale to show in 1894 at Degas's insistence; Degas's etching lessons as 'the only direct teaching she ever had'; her marriage to Mousis, her 1909 liaison with Utter and the shift to painting, her 1914 marriage to Utter; her exhibiting as plain 'Valadon' from the 1920s and reluctant agreement to all-women shows under financial pressure in the 1930s; heavy spending and drinking; death while painting. Warns that many details of her biography are in dispute, that she left no diary and that her own accounts to friends were 'an uncertain mixture of fact and imagination'. Balanced; notes critics' complaints of crude colour.",
+      "url": "https://encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/valadon-suzanne-1865-1938"
+    },
+    {
+      "id": "src_valadon_ewb",
+      "kind": "biography",
+      "title": "'Valadon, Suzanne', Encyclopedia of World Biography (Gale), reproduced on Encyclopedia.com (read in full). Second reference biography, again built on Warnod, Rose and Vigue: her teenage jobs and circus fall, modelling years, first known works of 1883, Degas's encouragement and the 1894 Societe Nationale showing as the first woman, oil painting from the early 1890s, marriage to Mousis and a thinner late-1890s output while she cared for her son, the 1909 turn to Utter, election to the Salon d'Automne in 1920, the 1924 Bernheim-Jeune contract and her death at her easel in 1938; flags that her claimed 1867 birth date is not supported by records and quotes Rose that she craved 'recognition as an artist, not personal fame'. Shares its biographer base with the other Gale entry, so not independent of it.",
+      "url": "https://encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/valadon-suzanne"
+    },
+    {
+      "id": "src_valadon_artstory",
+      "kind": "press",
+      "title": "'Suzanne Valadon: Paintings, Bio, Ideas', The Art Story (non-profit art-history site; read the summary, key works and quoted sayings). Independent English-language art-history overview: calls her a groundbreaking artist who challenged the conventions of the nude, discusses Adam and Eve as the first exhibited painting by a woman to show a nude man and woman together (quoting the art historian Hewitt), the 1920 addition of leaves, and Casting the Net, and attributes to her sayings such as 'I paint with the stubbornness I need for living'. Interpretive web essay drawing on the same standard biographies; not peer reviewed.",
+      "url": "https://www.theartstory.org/artist/valadon-suzanne/life-and-legacy/"
+    }
+  ],
+  "rows": {
+    "autonomy_need": {
+      "score": 62,
+      "confidence": 0.5,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_valadon_pompidou, src_valadon_gale, src_valadon_magazine | 1894-1933 | museum teaching essay, reference biography, museum magazine essay] Degas gave her advice that she did not follow (the Centre Pompidou essay, citing his own remark), her style stayed her own through the successive movements, she never joined the Union des Femmes Peintres et Sculpteurs, from the 1920s she exhibited simply as 'Valadon', and only under financial pressure in the 1930s did she agree, reluctantly, to all-women shows (Gale); at 68 she showed with the Societe des Femmes Artistes Modernes (Pompidou magazine). Several separate choices point the same way, but the accounts are institutional and biographer-based and none records her own reasons. CONCENTRATION (agent): lowered from 66 / 0.55 to 62 / 0.5 because the museum essays and the reference entry draw on the same biographers and her motives are inferred."
+    },
+    "creative_originality": {
+      "score": 64,
+      "confidence": 0.46,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_valadon_pompidou, src_valadon_gale, src_valadon_artstory, src_valadon_record | 1883-1931 | museum teaching essay, reference biography, art-history web essay, museum collection record] The Centre Pompidou essay says her naked self-portraits and male nudes reversed the artist-model relationship and created a new look at the nude, the collection record says the repainted 1909 nude couple with Utter confirms her pioneering break with convention, and the Art Story and Gale describe unidealised female nudes in a woman's perspective; Gale also reports critics who found her colour sometimes crude and her contrasts overdramatic. The distinctiveness is consistently described, but the 'first' claims and the feminist-art framing come largely from one interpretive tradition and the judgement is partly retrospective. CONCENTRATION (agent): lowered from 68 / 0.52 to 64 / 0.46 because the originality claims share one interpretive framework and 'first' claims are repeated rather than independently tested."
+    },
+    "persistence": {
+      "score": 60,
+      "confidence": 0.44,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_valadon_gale, src_valadon_pompidou, src_valadon_ewb | 1883-1938 | reference biography, museum teaching essay, reference biography] Gale says she kept sketching nudes as a child despite her mother's beatings, signed her first drawings in 1883 and, despite the obstacles for an untrained newcomer, persuaded the Salon committee to show five drawings in 1894; the Pompidou essay has her drawing a great deal after her 1896 marriage and painting still lifes at the end of her life, and both Gale entries have her stricken by a stroke in 1938 while at work on a still life, although output thinned in the late 1890s and again while she cared for her son. The long continuity is documented; the childhood and 'stubbornness' accounts rest on her own later stories, which Gale calls an uncertain mixture of fact and imagination. SELF-CALIBRATION (agent): lowered from 64 / 0.5 to 60 / 0.44 because several of the perseverance anecdotes are her own retellings and the two Gale entries share biographers."
+    },
+    "mastery_orientation": {
+      "score": 60,
+      "confidence": 0.46,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_valadon_pompidou, src_valadon_culture, src_valadon_gale, src_valadon_magazine | 1880-1894 | museum teaching essay, government biography, reference biography, museum magazine essay] Without attending any academy she learned drawing by watching the painters she posed for, signed her first drawings in 1883, took Degas's lessons in engraving and went to him daily after 1887 (Gale), and showed work at the 1894 Salon. Four outlets agree that she taught herself by observation, but they share one biographer tradition and the observation story is partly her own telling. Concentration check: kept; two families (French institutional texts, English-language reference entries) and a documented sequence of lessons and exhibitions."
+    },
+    "risk_tolerance": {
+      "score": 54,
+      "confidence": 0.38,
+      "evidenceType": "strong_inference",
+      "impact": "dual_edged",
+      "rationale": "[src_valadon_culture, src_valadon_gale, src_valadon_pompidou | 1909-1914 | government biography, reference biography, museum teaching essay] In 1909 she left her husband Paul Mousis, whose marriage had given her financial security and a studio, for the young painter Andre Utter and painted Adam and Eve, a nude self-portrait with him that scandalised viewers when shown; Gale adds that after the divorce she lived mostly on the sales of her son's paintings, and the Centre Pompidou essay says her palette became bolder. Two choices of the same year, one personal and one artistic, carry real cost; the sources do not describe how she weighed them. SELF-CALIBRATION (agent): lowered from 58 / 0.42 to 54 / 0.38 because both choices come from one year and the reasons are inferred."
+    },
+    "experimentation": {
+      "score": 54,
+      "confidence": 0.4,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_valadon_pompidou, src_valadon_gale, src_valadon_ewb | 1883-1910 | museum teaching essay, reference biography, reference biography] She moved from pastel and drawing to etching under Degas, to oil painting from about 1892, and then to still lifes, landscapes and nude self-portraits, so that her output includes more than 475 paintings, nearly 275 drawings and 31 etchings (Encyclopedia of World Biography), while the Pompidou essay stresses that her personal style stayed constant. Change of medium and subject is documented but within a stable manner, so the score stays near the middle. Concentration check: kept at this low level; same biographer tradition throughout."
+    }
+  },
+  "localization": {
+    "displayNames": {
+      "ko-KR": "수잔 발라동"
+    }
+  },
+  "portrait": {
+    "status": "found",
+    "url": "/portraits/suzanne-valadon-unknown-1885.jpg",
+    "width": 490,
+    "height": 732,
+    "source": "Anonymous silver-print photograph captioned 'Portrait de Suzanne Valadon, vers 1885' (credit 'Domaine public', photo Centre Pompidou-MNAM/CCI-Bibliotheque Kandinsky), shown on the Centre Pompidou page 'L'artiste et son oeuvre' and in its Valadon chronology PDF (whose credit list gives 'vers 1880' for the same page while its caption says 1885). The same photograph, with a print border, is held by the Ville de Paris Bibliotheque Marguerite Durand and captioned 'Portrait au chapeau, photographie, vers 1885' (Wikimedia Commons file, whose record page at the library could not be read), so two holders identify the sitter as Valadon. Used as the 490 x 732 pixel file served by the Centre Pompidou site, unaltered: not cropped, resized or upscaled.",
+    "license": "Public domain: anonymous photograph of about 1885. The Centre Pompidou labels it 'Domaine public'; in the United States a work made about 1885 is public domain whether it was published before 1931 or, if never published, because the 120-year term from creation for anonymous unpublished works ended in 2005. The Centre Pompidou general terms of use require authorisation from rights holders where a work is protected, which does not apply to an item the holder itself marks public domain. A separate Roger-Viollet agency note on the Commons copy of the Bibliotheque Marguerite Durand print asks for permission for advertising and derived products; that is an agency scan restriction, not a copyright claim, and the Pompidou file is used instead.",
+    "licenseUrl": "https://www.centrepompidou.fr/en/gtcu",
+    "attribution": "Anonymous photographer, Portrait de Suzanne Valadon, silver print, about 1885; Centre Pompidou-MNAM/CCI-Bibliotheque Kandinsky, as shown on the Centre Pompidou website (marked Domaine public)",
+    "attributionUrl": "https://www.centrepompidou.fr/en/offre-aux-professionnels/enseignants/dossiers-ressources-sur-lart/suzanne-valadon/lartiste-et-son-oeuvre",
+    "creator": "Unknown photographer",
+    "date": "about 1885 (the Centre Pompidou chronology credit list says about 1880)",
+    "kind": "likeness",
+    "sourcePageUrl": "https://www.centrepompidou.fr/en/offre-aux-professionnels/enseignants/dossiers-ressources-sur-lart/suzanne-valadon/lartiste-et-son-oeuvre"
+  },
+  "provenance": {
+    "createdAt": "2026-12-02T00:00:00Z",
+    "updatedAt": "2026-12-02T00:00:00Z",
+    "processedBy": "agent",
+    "notes": "portrait_preflight: Stage B grade plausible; the lead (Commons file of the Bibliotheque Marguerite Durand print) did NOT survive as shipped: its holder record page is an unreadable JavaScript shell and Commons metadata carries a Roger-Viollet permission note for advertising and derived products. REPLACEMENT: the same anonymous c.1885 photograph as shown by the Centre Pompidou (Bibliotheque Kandinsky) on its own page and chronology PDF, marked 'Domaine public' by that holder; sitter identified by two holders' captions (Centre Pompidou and the Bibliotheque Marguerite Durand via Commons); file used unaltered at 490 x 732. Terms checked: Centre Pompidou general terms of use read (no restriction beyond law and rights holders; item marked public domain); Bibliotheque Marguerite Durand item record NOT read (bot/JS wall, recorded separately from the Roger-Viollet note). Age path: anonymous photograph of about 1885, public domain in the United States by age; French status relied on the holder's statement. Caveats: caption date differs inside the Centre Pompidou documents (1885 versus 1880); small image. The self-portrait 'Autoportrait au miroir' (1927, Commons CC BY-SA photo of a Musee de Montmartre painting) fallback was not needed. ATTRIBUTION: limited_but_usable. Valadon left no diary and her own tales to friends are called an uncertain mixture of fact and imagination (Gale); the acrobat injury, the first meetings with Degas, Renoir and Lautrec, the venue of the Adam and Eve scandal (the Centre Pompidou pages disagree), nude self-portrait dates and her birth date claim (1867 versus 1865) are disputed or inconsistent and none is scored or carded as fact. Scored behaviour rests on dated, institution-recorded acts: Salon 1894, engraving lessons from Degas, 1909 change of partner and medium, exhibiting as plain Valadon and refusing women-only groups until 1933. Source families: French museum and ministry texts, the two Gale entries (shared biographers Warnod, Rose, Storm) and the Art Story web essay; no letters or diaries exist, so all behavioural evidence is secondary. Six rows by design, all moderate, no extreme scores. Not scored: sexual relationships, her son's illness and her drinking and spending, her marriage finances, the Utter marriage and his behaviour. Counts: 6 rows initial and final, 2 lowered by concentration, 2 by self-calibration, 0 raised."
+  }
+}

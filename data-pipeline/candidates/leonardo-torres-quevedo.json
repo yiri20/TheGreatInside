@@ -1,0 +1,192 @@
+{
+  "schemaVersion": "candidate_v1",
+  "processingVersion": "scoring_rubric_v1",
+  "slug": "leonardo-torres-quevedo",
+  "status": "evidence_approved",
+  "identity": {
+    "canonicalName": "Leonardo Torres Quevedo",
+    "aliases": [
+      "Leonardo Torres y Quevedo",
+      "Leonardo Torres-Quevedo"
+    ],
+    "wikidataId": "Q716862",
+    "birthYear": 1852,
+    "deathYear": 1936,
+    "isLiving": false,
+    "era": "20th_century",
+    "nationalityCodes": [
+      "ES"
+    ],
+    "regionCode": "southern_europe"
+  },
+  "classification": {
+    "occupationIds": [
+      "engineer",
+      "inventor",
+      "mathematician"
+    ],
+    "fieldIds": [
+      "engineering",
+      "mathematics",
+      "technology",
+      "computing"
+    ],
+    "impactDomains": [
+      "engineering",
+      "technological",
+      "innovation",
+      "scientific"
+    ],
+    "tagIds": [
+      "innovator",
+      "cross_disciplinary",
+      "early_computing"
+    ],
+    "archetypeIds": [
+      "technical_innovator",
+      "cross_disciplinary_generalist"
+    ],
+    "newTagProposals": []
+  },
+  "sources": [
+    {
+      "id": "src_torres_wikidata",
+      "kind": "wikidata",
+      "title": "Leonardo Torres Quevedo (Q716862), verified live via the Wikidata API (2026-12-02): English label 'Leonardo Torres Quevedo', description 'Spanish engineer and mathematician (1852-1936)', human, born 28 December 1852, died 18 December 1936, citizen of Spain; no Korean label. Orientation only; not used as support for any row.",
+      "url": "https://www.wikidata.org/wiki/Q716862"
+    },
+    {
+      "id": "src_torres_dsb",
+      "kind": "biography",
+      "title": "Complete Dictionary of Scientific Biography entry 'Torres Quevedo, Leonardo' by J. Vernet (Gale, reproduced on Encyclopedia.com; read in full). CANONICAL SIGNIFICANCE SOURCE: civil-engineering training 1870-1876; his inaugural lecture to the Madrid Royal Academy of Sciences on algebraic machines (1901) and the endless spindle; the Telekino, a remote-control system patented 10 December 1902, with the note that he never resolved the interference problem; a cable-braced airship system developed 1902-1909 and licensed to the French firm Astra; the 1912 chess endgame machine and the 1913 essay on automatics, which acknowledges Babbage; the electromechanical calculating machine of 26 June 1920; the Monte Ulia and Niagara cableways with counterweighted cables; the remark that he disliked writing. Reference-work biography by a Spanish historian of science; admiring but dated and sometimes differing from other sources (it dates Monte Ulia to 1909 and the Niagara opening to 10 February 1916).",
+      "url": "https://encyclopedia.com/science/dictionaries-thesauruses-pictures-and-press-releases/torres-quevedo-leonardo"
+    },
+    {
+      "id": "src_torres_randell",
+      "kind": "biography",
+      "title": "Brian Randell, 'From Analytical Engine to Electronic Digital Computer: The Contributions of Ludgate, Torres, and Bush', Annals of the History of Computing vol. 4 no. 4 (1982), pp. 327-341 (read in full, section on Torres y Quevedo, from the Trinity College Dublin copy). INDEPENDENT NON-SPANISH SCHOLARLY VOICE: describes the 1913 essay on automatics as containing a complete design, which Torres regarded as theoretical, for an automatic calculator controlled by a read-only program on a rotating cylinder with conditional branching, and what Randell believes was the first proposal of floating-point arithmetic; the 1920 Paris demonstration of an arithmometer linked to a typewriter, which Torres apparently never meant to commercialise; the chess machine; the 1906 radio-controlled boat; the airship used by both sides in the First World War; and Randell's own judgment that his work had little discernible effect on later computer developments and that he could have built a general-purpose electromechanical computer had need and money been present (a counterfactual opinion).",
+      "url": "https://treasures.scss.tcd.ie/miscellany/TCD-SCSS-X.20121208.002/Randell-Contributions-of-Ludgate-Torres-and-Bush-IEEEAnnals-1982-4-4.pdf"
+    },
+    {
+      "id": "src_torres_itefi",
+      "kind": "institution",
+      "title": "Spanish National Research Council (CSIC), Institute of Physical and Information Technologies 'Leonardo Torres Quevedo' (ITEFI), 'Biografia de D. Leonardo Torres Quevedo' by Juan Carlos Fernandez-Gallardo Alia, 2014 (read in full, in Spanish). COMMEMORATIVE INSTITUTIONAL BIOGRAPHY (the institute descends from the laboratory he directed, so admiring): the 1889 aerial-ferry patent, early lines in his home valley and the Swiss rejection and press ridicule of 1890 after which he set the ferry aside for the algebraic machines; the favourable Madrid Academy report on his 1893 memoir and Paris commission report; the Telekino trials with a tricycle, boats and a dinghy and the refusal to let him test on torpedoes; airship trials at Guadalajara with Captain Kindelan and the sale to Astra; the 1913-14 essay on automatics; the two chess machines, the second finished under his direction by his son Gonzalo; the Niagara company directed by Gonzalo.",
+      "url": "https://www.itefi.csic.es/en/content/biografia-leonardo-torres-quevedo"
+    },
+    {
+      "id": "src_torres_gdp",
+      "kind": "biography",
+      "title": "Francisco Gonzalez de Posada and Francisco A. Gonzalez Redondo, 'En torno al Astra-Torres XIV, el automata ajedrecista y los Ensayos sobre Automatica: Leonardo Torres Quevedo, 1913-2013', Gaceta de la Real Sociedad Matematica Espanola vol. 36 no. 78 (2013), pp. 457-466 (read in full, in Spanish). Scholarly commemorative note by two historians of Torres Quevedo's work: the multi-cable ferry (patent 1889, Swiss mockery, Monte Ulia 1907, the Niagara company of 1914 with Spanish capital and the opening in 1916), the algebraic machines, the 1902 and 1906 airship patents and Astra's 1909-1910 acquisition, the Basque investors' engineering company, instruments he built for Ramon y Cajal and Blas Cabrera, the 1913 essay on automatics, the chess machine, the 1920 arithmometer. Strongly admiring ('the most prodigious inventor of his time', quoting d'Ocagne) and uses 'first in the world' language that is not repeated here.",
+      "url": "https://documat.unirioja.es/descarga/articulo/4533642.pdf"
+    },
+    {
+      "id": "src_torres_ethw",
+      "kind": "institution",
+      "title": "IEEE Engineering and Technology History Wiki, 'Milestones: Early Developments in Remote-Control, 1901' (IEEE Spain Section; dedicated 15 March 2007; text excerpted from Perez Yuste and Salazar Palma in Proceedings of the IEEE, July 2005; read in full). Professional-society milestone page: Telekine development from 1901-02, patents 1902-1903, tests with a tricycle and boats in 1905-1906 including a dinghy with a crew of eight over more than a mile, the application to steer torpedoes that the government denied, airship model work from 1905 with Captain Kindelan and tests at Guadalajara, the exclusive rights granted to Astra in 1910 with Spain reserved, and the use of Astra-Torres airships by French and British forces in the First World War. Written by Spanish engineers, so close to the national tradition.",
+      "url": "https://ethw.org/Milestones:Early_Developments_in_Remote-Control%2C_1901"
+    },
+    {
+      "id": "src_torres_niagara",
+      "kind": "institution",
+      "title": "Niagara Parks, 'Whirlpool Aero Car' history page (read): says the cable car was designed by Leonardo Torres Quevedo, proposed in 1913 by a group of Spanish businessmen, built from 1915 with the carriage made overseas, and opened in 1916 and in continuous operation since, refurbished in 2023 with the yellow arch recreated to his original design. Current operator's own heritage page, so promotional, but independent of the Spanish commemorative literature and the only non-Spanish operator source for the Niagara line.",
+      "url": "https://niagaraparks.com/things-to-do/history-of-the-aero-car"
+    },
+    {
+      "id": "src_torres_chessbase",
+      "kind": "press",
+      "title": "ChessBase, 'Torres y Quevedo's rook endgame automaton' (online article; read): built in 1912 and shown at the 1914 Paris world fair; used a mechanical arm and electrical sensors, could mate with king and rook against a lone king from any start but did not always use the shortest route; a second, magnet-driven machine followed around 1920 and some sources credit his son Gonzalo; both still work in Madrid; the article judges the machines modest by modern standards and says circumstances limited the influence of his ideas. Chess-press source, not peer reviewed.",
+      "url": "https://en.chessbase.com/post/torres-y-quevedo-s-rook-endgame-automaton/2"
+    }
+  ],
+  "rows": {
+    "creative_originality": {
+      "score": 70,
+      "confidence": 0.54,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_torres_dsb, src_torres_randell, src_torres_gdp, src_torres_ethw | 1887-1920 | reference biography, scholarly article, scholarly note, professional-society page] Four sources describe designs that were new in method: a multi-cable aerial ferry with counterweighted cables so that a broken cable adds no load to the others, an endless-spindle algebraic calculator, a cable-braced trilobed airship that Astra built under licence, a wireless remote-control device and an electromechanical endgame chess machine; Randell calls his earliest calculators of impressive originality. SELF-CALIBRATION (agent): lowered from 74 / 0.58 to 70 / 0.54 because the priority claims come mostly from Spanish commemorative sources and, in Randell's judgment, the calculating work had little discernible effect on later computing, so originality is shown by design rather than by influence."
+    },
+    "cross_domain_range": {
+      "score": 72,
+      "confidence": 0.56,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_torres_dsb, src_torres_randell, src_torres_gdp, src_torres_itefi | 1887-1920 | reference biography, scholarly article, scholarly note, institutional biography] Over about three decades he produced work in aerial transport, mathematical calculating machines, wireless remote control, airships, automata and a digital calculator design, a notation for describing machines (DSB), and laboratory instruments for other scientists, including microtomes for Ramon y Cajal and an X-ray spectrograph for Blas Cabrera (Spanish scholarly note). The range is wide but stays within the mechanics, electricity and mathematics of machines, which holds the score in the low 70s. SELF-CALIBRATION (agent): lowered from 74 / 0.58 to 72 / 0.56 because the fields are adjacent engineering fields and the full list rests on one national scholarly tradition."
+    },
+    "systems_abstraction": {
+      "score": 68,
+      "confidence": 0.52,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_torres_randell, src_torres_dsb, src_torres_itefi, src_torres_gdp | 1906-1914 | scholarly article, reference biography, institutional biography, scholarly note] The DSB records a 1906 paper proposing a notation and symbols for describing machines in general; his 1913 essay on automatics defines automata as devices with senses, limbs, energy and the ability to choose between options (institute page, Spanish note) and, in Randell's reading, works through a complete design with digit storage, arithmetic from built-in tables, comparison and a cylinder-borne read-only program with conditional branching. The sources agree on the content; none describes how he reasoned. SELF-CALIBRATION (agent): lowered from 72 / 0.56 to 68 / 0.52 because two of the four sources retell the same essay."
+    },
+    "analytical_rigor": {
+      "score": 66,
+      "confidence": 0.5,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_torres_dsb, src_torres_randell, src_torres_itefi | 1893-1914 | reference biography, scholarly article, institutional biography] A mathematician-engineer whose algebraic machines were built to solve equations of any degree (DSB); the institute page reports a favourable Madrid Academy report on his 1893 memoir and a Paris commission report (Deprez, Poincare, Appell) on his 1900 work; Randell describes the 1913 essay as a fully worked design that almost casually proposes floating-point arithmetic. The evidence shows competence in design and mathematics more than how carefully he checked his claims. SELF-CALIBRATION (agent): lowered from 68 / 0.54 to 66 / 0.50 because the favourable commissions are institutional praise and Randell's counterfactual that he could have built a computer is a historian's opinion."
+    },
+    "persistence": {
+      "score": 64,
+      "confidence": 0.5,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_torres_itefi, src_torres_gdp, src_torres_niagara, src_torres_ethw | 1887-1916 | institutional biography, scholarly note, operator heritage page, professional-society page] He patented the multi-cable ferry in 1887-1889, built early lines in his home valley, presented it in Switzerland in 1890 where it was ridiculed, shelved it, and saw it built at Monte Ulia (1907) and Niagara (1916), the latter by a Spanish-funded company directed by his son Gonzalo. Against this, ETHW says he abandoned Telekino development after the government refused torpedo trials, so the pattern holds for some projects, not all. SELF-CALIBRATION (agent): lowered from 68 / 0.54 to 64 / 0.50 because three of the four sources share one national tradition and the Telekino was dropped."
+    },
+    "experimentation": {
+      "score": 66,
+      "confidence": 0.52,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_torres_ethw, src_torres_itefi, src_torres_dsb, src_torres_gdp | 1904-1908 | professional-society page, institutional biography, reference biography, scholarly note] He tested the Telekino at increasing scale, first a tricycle, then boats in Madrid and in the Bilbao estuary (a dinghy with a crew of eight over more than a mile), and built airship models tested at the military aerostatic park at Guadalajara from 1905-1908 with Captain Kindelan; sources differ on years and sequence but agree on staged trials. The DSB adds that he never solved the interference problem. SELF-CALIBRATION (agent): lowered from 70 / 0.56 to 66 / 0.52 because three sources share the same Spanish commemorative account of the trials."
+    },
+    "independent_thinking": {
+      "score": 62,
+      "confidence": 0.48,
+      "evidenceType": "inference",
+      "impact": "advantage",
+      "rationale": "[src_torres_dsb, src_torres_randell | 1913-1915 | reference biography, scholarly article] The DSB says that in 1913 he established that a machine could proceed by trial and error, in contrast with current belief, at least where the rules are precisely known; Randell quotes the 1915 Scientific American account of the chess machine, in which the inventor says the limits within which thought is really necessary need to be better defined and that automata can do many things popularly classed with thought. Both are one inventor's published position, the second reaching us through a magazine paraphrase. SELF-CALIBRATION (agent): lowered from 66 / 0.52 strong_inference to 62 / 0.48 inference because it is one position seen through two retellings."
+    },
+    "collaboration": {
+      "score": 58,
+      "confidence": 0.46,
+      "evidenceType": "inference",
+      "impact": "advantage",
+      "rationale": "[src_torres_gdp, src_torres_itefi, src_torres_ethw | 1905-1920 | scholarly note, institutional biography, professional-society page] Working relationships are documented, not a working style: Captain Kindelan on the airship models (ETHW), the French firm Astra which took over the airship patent and built the craft, a company of Basque investors that financed the Monte Ulia ferry, his son Gonzalo who finished the second chess machine under his direction and directed the Niagara company, and instruments made in his laboratory for Ramon y Cajal, Blas Cabrera and others. The sources do not describe how he worked with these partners. SELF-CALIBRATION (agent): lowered from 62 / 0.50 strong_inference to 58 / 0.46 inference because the records show relationships rather than behaviour and come from one tradition."
+    },
+    "adaptability": {
+      "score": 56,
+      "confidence": 0.44,
+      "evidenceType": "inference",
+      "impact": "advantage",
+      "rationale": "[src_torres_itefi, src_torres_ethw, src_torres_dsb | 1890-1906 | institutional biography, professional-society page, reference biography] After the 1890 Swiss rebuff he set the ferry aside and moved to the algebraic calculating machines; after the Spanish authorities refused torpedo trials the Telekino work ended (ETHW) and the DSB notes the interference problem was never resolved; the later airship and automata work drew on electromechanical ideas he had already developed. Two redirections are documented, but they read as abandonment as much as adaptation and no source attributes either to a deliberate choice. SELF-CALIBRATION (agent): lowered from 60 / 0.50 strong_inference to 56 / 0.44 inference for the same reason."
+    }
+  },
+  "localization": {
+    "displayNames": {
+      "ko-KR": "레오나르도 토레스 케베도"
+    }
+  },
+  "portrait": {
+    "status": "found",
+    "url": "/portraits/leonardo-torres-quevedo-auguste-leon-1921.jpg",
+    "width": 800,
+    "height": 1006,
+    "source": "Autochrome on glass (9 x 12 cm), 'Monsieur Leonardo Torres Guevedo', taken by the Albert Kahn operator Auguste Leon on 1 October 1921 at Albert Kahn's property in Boulogne, inventory number A28815, in the Archives de la Planete at the Musee departemental Albert-Kahn (Departement des Hauts-de-Seine). The holder's own item record (read) gives rights 'Domaine public' and licence 'Librement reutilisable (CC-00) - Domaine Public'. The image is the 1519 x 2048 original (via the Wikimedia Commons copy of the same item) cropped to remove the plate border and the label strip and downscaled to 800 x 1006 with no upscaling.",
+    "license": "CC0 1.0 Universal Public Domain Dedication, stated on the holder's item record (rights field 'Domaine public', licence 'Librement reutilisable (CC-00)'); the holder's general terms of use apply the licence with a request to credit title, author, inventory number and museum and to respect the author's moral rights (no distortion of the work)",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "attribution": "Auguste Leon, 'Monsieur Leonardo Torres Guevedo' (as titled by the museum), autochrome, 1 October 1921, inventory A28815, Archives de la Planete, Musee departemental Albert-Kahn / Departement des Hauts-de-Seine; cropped and downscaled.",
+    "attributionUrl": "https://collections.albert-kahn.hauts-de-seine.fr/document/monsieur-leonardo-torres-guevedo/617a7a44cf8b8968b33833cc",
+    "creator": "Auguste Leon (Leon, Auguste), operator of the Archives de la Planete",
+    "date": "1 October 1921",
+    "kind": "likeness",
+    "sourcePageUrl": "https://collections.albert-kahn.hauts-de-seine.fr/document/monsieur-leonardo-torres-guevedo/617a7a44cf8b8968b33833cc"
+  },
+  "provenance": {
+    "createdAt": "2026-12-02T00:00:00Z",
+    "updatedAt": "2026-12-02T00:00:00Z",
+    "processedBy": "agent",
+    "notes": "portrait_preflight: PLAUSIBLE (Stage B) / LEAD SURVIVED: the Albert-Kahn autochrome A28815 (the lead) was re-verified at the holder. Stage B had recorded the item page as 403; on this pass the holder's item record opened and shows rights 'Domaine public' and licence 'Librement reutilisable (CC-00) - Domaine Public', creator operator Leon Auguste, shot date 1 October 1921, size 9 x 12, legend 'France, Boulogne, Portraits, Mr Leonardo Torres y Guevedo' and sitter field 'Torres Quevedo, Leonardo'. The holder's general terms of use (cgu_media) were also read: CC0 permits any use without permission; the museum asks for credit of title, author, inventory number and museum name and respect of moral rights, and invites (does not require) notification; HD download needs an account, so the Commons copy of the same file (1519 x 2048, uploaded 2026-06-04 by a bot citing 'musee Albert Kahn A28815') was used, no account created and no message sent. The glass plate itself carries lettering at the foot reading the sitter's name correctly spelled ('Leonardo TORRES QUEVEDO') with the number A28815 (misspelled 'Guevedo' only in the museum title and legend), which settles the sitter. Kind likeness. The creator's death year was not established, so no age-based path is claimed; the rights basis is the holder's CC0 statement for the item. The wrong-sitter risk is nil. PREFLIGHT: QID VERIFIED LIVE (2026-12-02) Q716862 label 'Leonardo Torres Quevedo', English description 'Spanish engineer and mathematician (1852-1936)', human (Q5), born 1852-12-28, died 1936-12-18, citizen of Spain, no ko label; ko Wikipedia has no article. ERA 20th_century (principal inventions 1902-1920; born 1852, precedent Kuroda Seiki). Region southern_europe. Nationality ES. ZERO POLITICS: his student-years volunteer service in the defence of Bilbao, his Academy and Junta roles and royal honours are context only; the torpedo and airship uses are described as factual applications, not scored. ATTRIBUTION: attributable (patents, published essays, dated public trials, physical machines in Madrid); his work is mostly design and licensing, so achievement cards say who built what (Astra built the airships, his son Gonzalo directed the Niagara company and finished the second chess machine). CANONICAL SIGNIFICANCE SOURCE: Dictionary of Scientific Biography entry by J. Vernet (https://encyclopedia.com/science/dictionaries-thesauruses-pictures-and-press-releases/torres-quevedo-leonardo). READ: DSB (full); Randell 1982 (full Torres section); CSIC ITEFI biography (full); Gonzalez de Posada and Gonzalez Redondo 2013 (full); ETHW milestone page (full); Niagara Parks history page; ChessBase article (summary through a fetch tool); the IEEE Computer Society pioneers page was read but is an extract of Randell and is not cited. Not opened: Rodriguez Alcalde biographies, Santesmases 1980, Torres Quevedo's own essays, Britannica (403) and the Scientific American 1915 article (text unavailable). PERSPECTIVES: reference biography; British computing historian; Spanish research-council institute; Spanish mathematical-society historians; IEEE professional page; Canadian park operator; chess press. NON-SELF BEHAVIOURAL: all are non-self, but five of the seven substantive sources belong to one Spanish commemorative tradition (ITEFI, Gonzalez de Posada and Gonzalez Redondo, ETHW excerpt, and DSB leaning on the same Spanish biographers), so confidence is capped near 0.5 and no row is documented. CONTRADICTIONS: Monte Ulia opening 1907 (ITEFI, Spanish note) vs 1909 (DSB); Niagara opening 9 August 1916 (Spanish note), 10 February 1916 (DSB), 'opened in 1916' (Niagara Parks) so only the year is used; chess machine built 1911 (Randell), 1912 (DSB, ChessBase, ITEFI), first public showing June 1913 (Spanish note) or Paris 1914 (ITEFI, ChessBase) so cards say 1913-1914; Telekino patents 1902 (DSB) and 1902-1903 (ETHW), first tests 1904 (ITEFI) vs 1905-06 (ETHW); the essay on automatics is dated 1913 (DSB, Spanish note) or January 1914 (institute); Telekino 'first remote control' and chess 'first AI' claims from Spanish sources are not repeated. Randell's counterfactual (could have built a general-purpose computer) and the claim of the first floating-point proposal are his belief and are marked as such. COMPLEXITY: none material found (see handback). MAJOR ACHIEVEMENT GATE: four cards (cableways incl. Niagara Aero Car; Telekino; automatics and calculating machines; trilobed airship system), no side projects. SELF-CALIBRATION: all nine rows lowered; see handback."
+  }
+}

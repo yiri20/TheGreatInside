@@ -1,0 +1,175 @@
+{
+  "schemaVersion": "candidate_v1",
+  "processingVersion": "scoring_rubric_v1",
+  "slug": "ira-aldridge",
+  "status": "evidence_approved",
+  "identity": {
+    "canonicalName": "Ira Aldridge",
+    "aliases": [
+      "Ira Frederick Aldridge",
+      "The African Roscius",
+      "Ira F. Aldridge"
+    ],
+    "wikidataId": "Q520060",
+    "birthYear": 1807,
+    "deathYear": 1867,
+    "isLiving": false,
+    "era": "19th_century",
+    "nationalityCodes": [
+      "US",
+      "GB"
+    ],
+    "regionCode": "north_america"
+  },
+  "classification": {
+    "occupationIds": [
+      "actor"
+    ],
+    "fieldIds": [
+      "theater",
+      "performing_arts"
+    ],
+    "impactDomains": [
+      "artistic",
+      "cultural",
+      "social",
+      "historical"
+    ],
+    "tagIds": [
+      "overcame_adversity",
+      "advocate",
+      "sustained_excellence"
+    ],
+    "archetypeIds": [
+      "creative_creator",
+      "social_influencer"
+    ],
+    "newTagProposals": []
+  },
+  "sources": [
+    {
+      "id": "src_aldridge_wikidata",
+      "kind": "wikidata",
+      "title": "Ira Aldridge (Q520060), verified live via the Wikidata API (2026-12-02): English label 'Ira Aldridge', description 'American-British stage actor (1807-1867)', instance of human, born 1807-07-24 in New York City, died in August 1867 in Lodz (the record carries both 7 and 10 August), citizen of the United States; no Korean label and no Korean Wikipedia page. Orientation only; not used as support for any row.",
+      "url": "https://www.wikidata.org/wiki/Q520060"
+    },
+    {
+      "id": "src_aldridge_britannica",
+      "kind": "biography",
+      "title": "Encyclopaedia Britannica, 'Ira Frederick Aldridge' (short entry, read in full). CANONICAL SIGNIFICANCE SOURCE: American-born English tragedian considered one of the greatest interpreters of his day; acted as a teenager at the African Grove Theatre in New York, then widely in Britain and Ireland; replaced Edmund Kean as Othello at the Theatre Royal, Covent Garden in 1833 (which it calls a highly successful debut, whereas the Folger and Salem accounts describe a poorly received two-night run); billed as the 'African Roscius'; toured Europe in Othello, King Lear and Macbeth, mostly on the Continent after 1853, with honours from the Emperor of Austria, in Switzerland and in Russia; became an English citizen in 1863. Brief reference article, celebratory in tone.",
+      "url": "https://www.britannica.com/biography/Ira-Frederick-Aldridge"
+    },
+    {
+      "id": "src_aldridge_ebsco",
+      "kind": "biography",
+      "title": "EBSCO Research Starters (Salem Press) biography 'Ira Frederick Aldridge' (read in full; summarises the Marshall and Stock 1958 and Lindfors 2007 biographies). Reference biography: childhood at the African Free School, apprenticeship at the African Grove, emigration to England in 1824 as the Wallacks' assistant, London debut in October 1825 at the Royal Coburg Theatre as 'Mr. Keene', seven years in the provinces, the African Roscius billing from 1831, white roles in Pizarro, Macbeth and The Merchant of Venice (Shylock in whiteface), his own adaptation of The Black Doctor, two nights at Covent Garden in 1833, nineteen more years in the provinces, antislavery oratory on closing nights, the first continental tour in 1852 and Russia in 1858, and the minstrel-style song 'Opossum Up a Gum Tree' for which he was also known. Secondary summary resting on the same two biographers as most other accounts.",
+      "url": "https://www.ebsco.com/research-starters/biography/ira-frederick-aldridge/"
+    },
+    {
+      "id": "src_aldridge_folger_firsts",
+      "kind": "institution",
+      "title": "Folger Shakespeare Library, 'A Man of Firsts: Black Shakespearean Actor Ira Aldridge' (library blog built on its Aldridge holdings; read in full). Describes the playbill for his April 1833 Covent Garden appearance, a letter in which he proposes to perform 'immediately' in Southampton while engaged at Hull, outlining logistics and pay and signing himself 'The African Roscius', his request around 1850 for membership of the General Theatrical Fund (first Black member), the Mr. Keene and African Roscius personas and the period when he promoted the idea that he was the son of a Senegalese prince, and the critics' praise for the originality of his Othello. Institutional page by the curators of the collection; admiring, and open about the invented parentage.",
+      "url": "https://www.folger.edu/blogs/shakespeare-and-beyond/black-shakespearean-actor-ira-aldridge/"
+    },
+    {
+      "id": "src_aldridge_folger_2017",
+      "kind": "institution",
+      "title": "Folger Shakespeare Library, 'Shakespearean actor Ira Aldridge, a pioneering Othello' (Shakespeare and Beyond, 17 February 2017; read in full). Library blog with playbills: his 1825 debut at the Royal Coburg as 'Mr. Keene', Edmund Kean's support, the two Covent Garden performances in 1833 in which critics objected to his race, youth and inexperience, the later German playbills that still advertised him as of Covent Garden, his turn to the Continent when his English career had gone as far as it could, performances in English beside German and Swedish casts, acclaimed return to London in 1855, and the later roles of Shylock, Richard III and King Lear. Same institution as the other Folger page, so not independent of it; it differs on the date of his London return.",
+      "url": "https://shakespeareandbeyond.folger.edu/2017/02/17/ira-aldridge/"
+    },
+    {
+      "id": "src_aldridge_kinealy",
+      "kind": "press",
+      "title": "Christine Kinealy, 'Ira Aldridge: An African Roscius in Ireland', Irish America, October 2021 (read in full). Historian of Black abolitionists in Ireland: Aldridge in Wexford in 1835 as a young, outspoken critic of slavery who saw Black struggles as part of a wider movement for justice, returning to Ireland many times over three decades to full houses, and putting himself at the centre of high art at a time of minstrel caricature, which she says undercut ideas of Black inferiority and supported the abolitionists. Dates his Covent Garden Othello to 1825, which conflicts with the Folger, EBSCO and Britannica accounts (1833), so her dates are not relied on. Magazine essay by a specialist; sympathetic, interpretive.",
+      "url": "https://www.irishamerica.com/2021/10/ira-aldridge-an-african-roscius-in-ireland/"
+    },
+    {
+      "id": "src_aldridge_lindfors",
+      "kind": "institution",
+      "title": "Bernth Lindfors, 'The Lost Life of Ira Daniel Aldridge (Part 1)', Text Matters 2(2), Lodz University Press, 2012 (open-access scholarly article, DOI 10.2478/v10231-012-0064-5; read in full). COUNTER-VOICE: the leading Aldridge biographer's archival study of his eldest son, drawing on letters, census returns, ship manifests and court reports: Aldridge's long absences, a successful adultery suit against him in the mid-1850s, a second family with the Swedish singer Amanda Brandt while his first wife Margaret was alive and ill, the 1863 British naturalisation he sought so that he could buy and bequeath property, his marriage to Amanda in April 1865, his 30 November 1866 letter calling his son a hypocrite, and the son's departure for Australia in February 1867. Lindfors calls him in essence a polygamist and not a faithful husband but one who kept loving contact with his dependants; he writes that the cause of the final rupture is not known.",
+      "url": "https://czasopisma.uni.lodz.pl/textmatters/article/view/6927"
+    },
+    {
+      "id": "src_aldridge_kyivpost",
+      "kind": "press",
+      "title": "Bohdan Nahaylo, 'Shevchenko and Aldridge: Unbound Prometheans who Bonded', Kyiv Post (read in full). Journalist's account of the winter 1858-59 friendship in St Petersburg: Aldridge invited by the Russian Imperial Theatre, Shevchenko moved to tears at his Othello though he knew no English, the two meeting at an aristocrat's house through interpreters, Shevchenko's portrait of him, and Aldridge's later tours of Kyiv, Odesa, Kharkiv, Poltava, Zhytomyr and Elizavetgrad between 1861 and 1865. Secondary, warm in tone; follows the eyewitness memoir quoted in the Shevchenko edition.",
+      "url": "https://www.kyivpost.com/post/14050"
+    },
+    {
+      "id": "src_aldridge_junge",
+      "kind": "archive",
+      "title": "Taras Shevchenko, Complete Works in ten volumes, vol. 10 (Kyiv, 1963), catalogue entry no. 33 'Portrait of Ira Aldridge', as published online by the Litopys library (read in full, in Ukrainian and Russian). Scholarly catalogue entry that quotes the eyewitness memoir of Katerina Junge (daughter of Count Fyodor Tolstoy): the sittings in Shevchenko's studio, in which Aldridge could not sit still, made faces, asked to sing, sang a sad Black melody that turned into a lively jig, acted whole comic scenes, and talked with Shevchenko about the common features of peoples and their traditions. Also records the drawing's signature and date, the sitter's own ink autograph, its size (35.6 x 28.3 cm) and its holder (the Shevchenko Museum, inventory 285). Primary eyewitness account, one family (Junge) even though the Kyiv Post follows it.",
+      "url": "http://litopys.org.ua/shevchenko/shev10033.htm"
+    }
+  ],
+  "rows": {
+    "persistence": {
+      "score": 72,
+      "confidence": 0.56,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_aldridge_ebsco, src_aldridge_folger_firsts, src_aldridge_folger_2017, src_aldridge_lindfors, src_aldridge_kinealy | 1824-1867 | reference biography, library blogs, scholarly article, specialist essay] After the African Grove was closed he left for England in 1824; EBSCO says London theatres would not give him leading roles and that after his two nights at Covent Garden in 1833 he toured the provinces for about nineteen more years before his first continental tour; the Folger says prejudice confined him to provincial theatres in England, Scotland, Wales and Ireland and that he toured tirelessly, arranging the next contract while playing the current one; Kinealy says he went back to Ireland many times over three decades; Lindfors shows him still travelling to Russia and elsewhere in 1865-66. The pattern is consistent, but the sources share one biographical lineage and none records his own account of why he continued. CONCENTRATION CORRECTION (agent): lowered from 78 / 0.62 to 72 / 0.56 because most of these accounts draw on the same two biographers."
+    },
+    "adaptability": {
+      "score": 72,
+      "confidence": 0.54,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_aldridge_ebsco, src_aldridge_folger_2017, src_aldridge_folger_firsts, src_aldridge_britannica | 1825-1853 | reference biography, library blogs, encyclopedia] Having used up the Black parts then written, he took white roles beside white casts, beginning with Rolla in Pizarro, and later played Macbeth and Shylock (in whiteface) and adapted The Black Doctor himself (EBSCO); he dropped the billing 'Mr. Keene' for 'The African Roscius' by 1831; when his career in England had gone as far as it could, he turned to Continental Europe, first with an English company and later performing in English beside local casts speaking German or Swedish (Folger 2017), and played mostly on the Continent after 1853 (Britannica). The changes are documented in more than one place, but the accounts overlap and the billing change was also commercial. CONCENTRATION CORRECTION (agent): lowered from 76 / 0.60 to 72 / 0.54 because the biographical sources overlap."
+    },
+    "proactive_agency": {
+      "score": 72,
+      "confidence": 0.58,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_aldridge_folger_firsts, src_aldridge_ebsco, src_aldridge_lindfors | c.1830s-1863 | library blog, reference biography, scholarly article] A surviving letter written from Hull proposes to perform 'immediately' in Southampton and sets out the logistics and pay, signed as the African Roscius, and the Folger notes that he arranged future engagements while playing the present one; around 1850 he asked to join the General Theatrical Fund, which made him its first Black member; EBSCO says he wrote plays for himself (none survive) and adapted The Black Doctor; Lindfors says he applied for British citizenship, granted on 7 November 1863, so that he could buy property in Upper Norwood and leave it to his heirs, and then acquired several houses. The letter and the Fund request are undated or approximate and come from one library; the citizenship and property steps come from one scholar. SELF-CALIBRATION (agent): lowered from 74 / 0.62 to 72 / 0.58 because the letter is undated and each strand rests on one holder or one scholar."
+    },
+    "impact_motivation": {
+      "score": 62,
+      "confidence": 0.46,
+      "evidenceType": "inference",
+      "impact": "advantage",
+      "rationale": "[src_aldridge_ebsco, src_aldridge_kinealy, src_aldridge_folger_firsts | 1830s-1860s | reference biography, specialist essay, library blog] EBSCO says that on the last night of an engagement he began to give oratories denouncing slavery in his native country and sometimes sang antislavery songs to his own guitar; the Folger says he campaigned against slavery; Kinealy calls him an outspoken critic of slavery who saw Black struggles as part of a wider movement for justice. None of the sources read gives a dated speech or the words he used, EBSCO also records that he became known for a minstrel-style slave song, and Kinealy's reading that his work answered minstrel caricature is her interpretation. CONCENTRATION CORRECTION AND SELF-CALIBRATION (agent): lowered from 68 / 0.52 strong inference to 62 / 0.46 inference because the three sources summarise the same literature and no dated antislavery statement was read."
+    },
+    "achievement_drive": {
+      "score": 60,
+      "confidence": 0.42,
+      "evidenceType": "inference",
+      "impact": "advantage",
+      "rationale": "[src_aldridge_ebsco, src_aldridge_folger_firsts | 1830s-1850s | reference biography, library blog] EBSCO says his dream of leading roles in London's finest theatres eluded him and that he was warmly received on the Continent; the Folger calls him a savvy businessman who sought admission to a professional benefit fund for the legitimacy it conferred and who cultivated personas to stand out. These are indications of ambition rather than documented acts of striving, and honours and fame are not counted. SELF-CALIBRATION (agent): lowered from 64 / 0.46 to 60 / 0.42 because ambition is inferred from a biographer's phrase and the Folger's characterisation."
+    },
+    "opportunity_sensing": {
+      "score": 60,
+      "confidence": 0.46,
+      "evidenceType": "inference",
+      "impact": "dual_edged",
+      "rationale": "[src_aldridge_folger_2017, src_aldridge_folger_firsts, src_aldridge_ebsco | 1825-1852 | library blogs, reference biography] He first appeared as 'Mr. Keene', which EBSCO suggests may have traded on Edmund Kean's name; German playbills of his first continental tour still advertised him as of the Covent Garden theatre although he had played there only twice in 1833 (Folger 2017); the Folger says he for a time promoted the idea that he was the son of a Senegalese prince; and he moved to the Continent once his English prospects were exhausted. Each is an instance of using or presenting an opening to advantage, but one is hedged by the source, the playbill is advertising rather than a documented decision of his, and the prince story is a misstatement of his origins, so the impact is dual-edged. CONCENTRATION CORRECTION AND SELF-CALIBRATION (agent): lowered from 68 / 0.52 strong inference to 60 / 0.46 inference because the evidence is two library blogs and one hedged guess, not independent behavioural accounts."
+    }
+  },
+  "localization": {
+    "displayNames": {
+      "ko-KR": "아이라 올드리지"
+    }
+  },
+  "portrait": {
+    "status": "found",
+    "url": "/portraits/ira-aldridge-paine-1852.jpg",
+    "width": 840,
+    "height": 1000,
+    "source": "Head-and-torso crop of the engraving 'Mr. Ira Aldridge as Aaron' (printed caption below the picture: 'Mr. Ira Aldridge as Aaron', with the lines from Titus Andronicus, Act 4, scene 2, and the legend 'From a Daguerreotype by Paine of Islington'; publisher's line The London Printing and Publishing Company), London, [1852?], Library of Congress Prints and Photographs Division, call number LOT 8521 [item] [P&P] BIOG FILE - Aldridge, Ira Frederick (reproduction numbers LC-DIG-ppmsca-08977 and LC-USZ62-39869). Cropped from the Library's 4521 x 6831 pixel master file and downscaled to 840 x 1000, never upscaled. It is an engraving after another image, a lifetime daguerreotype of the sitter in the costume of Aaron, not a photograph of a sitting.",
+    "license": "Public domain by age: engraving published in London about 1852 (the Library of Congress gives [1852?]), before 1931, so out of copyright in the United States; the engraver is unnamed and the daguerreotype is credited only to Paine of Islington, so there is no creator-death basis, but any plausible maker of a work published around 1852 died more than 70 years ago (UK and similar terms). The Library's rights advisory reads 'No known restrictions on publication'; the Library says that phrase does not itself mean public domain and that it generally does not own the rights, so the age basis above is what is relied on.",
+    "licenseUrl": "https://www.loc.gov/item/99471607/",
+    "attribution": "Engraving after a daguerreotype by Paine of Islington, 'Mr. Ira Aldridge as Aaron', The London Printing and Publishing Company, London, [1852?]; Library of Congress Prints and Photographs Division (LC-DIG-ppmsca-08977); cropped and downscaled. A contemporary engraved depiction in stage costume, not a photograph of the sitting.",
+    "attributionUrl": "https://www.loc.gov/item/99471607/",
+    "creator": "Unidentified engraver; published by The London Printing and Publishing Company, after a daguerreotype by Paine of Islington",
+    "date": "c. 1852 (Library of Congress: [1852?])",
+    "kind": "historical_depiction",
+    "sourcePageUrl": "https://www.loc.gov/item/99471607/"
+  },
+  "provenance": {
+    "createdAt": "2026-12-02T00:00:00Z",
+    "updatedAt": "2026-12-02T00:00:00Z",
+    "processedBy": "agent",
+    "notes": "portrait_preflight: PLAUSIBLE (Stage B, downgraded from strong) / LEAD DID NOT SURVIVE: the lead, Shevchenko's signed 1858 drawing (Commons file, 1150 x 1452), was verified on the image (white-pencil '1858 T. Shevchenko 25. Dekabrya' and the sitter's ink autograph visible) and in the 1963 Shevchenko Complete Works catalogue (no. 33; colored paper, Italian and white pencil, 35.6 x 28.3 cm; holder Shevchenko Museum, inventory 285; earlier owners the Tolstoy family, Junge and the Tretyakov Gallery), so sitter, creator, date and age-based public domain (Shevchenko d. 1861) are sound; it was NOT shipped because the holder's own item record and reuse terms could not be found (the Kyiv museum's current site, museumshevchenko.org.ua, has no collection page or reuse statement; the old domain is parked) and the Commons scan has no stated source ('Copy from own file'). The replacement is the Library of Congress engraving 'Mr. Ira Aldridge as Aaron' (record read through the Library's JSON interface; the picture-record HTML page is behind a bot wall, not bypassed): rights advisory 'No known restrictions on publication', printed caption naming him, from a daguerreotype by Paine of Islington, [London, 1852?]. Kind historical_depiction (engraving after another image). Three New York Public Library items were checked and not used (rights undetermined for two; the Lear item is dated only 1850-1959, approximately). CANONICAL SIGNIFICANCE SOURCE: Britannica (with EBSCO). QID VERIFIED LIVE (2026-12-02) Q520060. KOREAN NAME: no Korean Wikipedia page and no Wikidata ko label; 아이라 올드리지 is a transliteration, flagged for lead review. ATTRIBUTION: attributable but with a thin independent base: most accounts draw on Marshall and Stock (1958) and Lindfors; the dates conflict in places (Covent Garden 1825 in BlackPast and Kinealy versus 1833 in Folger, EBSCO and Britannica; Encyclopedia of Ukraine gives birth 1805 and debut 1826), and the 1833 version is followed. READ: Britannica, EBSCO, both Folger pages, Kinealy, Lindfors (PDF), Kyiv Post, the Litopys 1963 catalogue entry, BlackPast (not cited because of its 1825 Covent Garden date), Ukrainian Museum-Archives page and Encyclopedia of Ukraine (not cited). NOT OPENED: Marshall and Stock 1958, Lindfors's book volumes, his own memoir and letters, review texts. NOT SCORED: family and private life (second family, adultery suit, estrangement of his eldest son) and honours; see handback complexity. VOCABULARY: occupation actor; fields theater, performing_arts; impact domains artistic, cultural, social, historical. SELF-CALIBRATION and CONCENTRATION CHECK recorded in the row rationales and the handback."
+  }
+}

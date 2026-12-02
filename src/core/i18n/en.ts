@@ -860,6 +860,8 @@ export const en = {
   // production economist -- added the same way this set is always
   // extended, per missingOccupationCoverage().
   "occupation.economist": "economist",
+  "occupation.anthropologist": "anthropologist",
+  "occupation.educator": "educator",
   "occupation.computer_scientist": "computer scientist",
   "occupation.conservationist": "conservationist",
   "occupation.crystallographer": "crystallographer",
@@ -1062,6 +1064,7 @@ export const en = {
   "field.social_reform": "Social Reform",
   "field.religion": "Religion",
   "field.dance": "Dance",
+  "field.performing_arts": "Performing arts",
   "field.journalism": "Journalism",
   "field.jazz": "Jazz",
   "field.agriculture": "Agriculture",

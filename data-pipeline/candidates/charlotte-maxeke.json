@@ -1,0 +1,185 @@
+{
+  "schemaVersion": "candidate_v1",
+  "processingVersion": "scoring_rubric_v1",
+  "slug": "charlotte-maxeke",
+  "status": "evidence_approved",
+  "identity": {
+    "canonicalName": "Charlotte Maxeke",
+    "aliases": [
+      "Charlotte Manye Maxeke",
+      "Charlotte Mannya Maxeke",
+      "Charlotte Makgomo Mannya",
+      "Charlotte Manye",
+      "Charlotte Mmakgomo Manye"
+    ],
+    "wikidataId": "Q5086065",
+    "birthYear": 1871,
+    "deathYear": 1939,
+    "isLiving": false,
+    "era": "20th_century",
+    "nationalityCodes": [
+      "ZA"
+    ],
+    "regionCode": "sub_saharan_africa"
+  },
+  "classification": {
+    "occupationIds": [
+      "activist",
+      "teacher"
+    ],
+    "fieldIds": [
+      "civil_rights",
+      "education",
+      "social_reform",
+      "religion"
+    ],
+    "impactDomains": [
+      "social",
+      "educational",
+      "historical"
+    ],
+    "tagIds": [
+      "advocate",
+      "founder",
+      "organizer"
+    ],
+    "archetypeIds": [
+      "social_influencer",
+      "institution_builder"
+    ],
+    "newTagProposals": []
+  },
+  "sources": [
+    {
+      "id": "src_maxeke_wikidata",
+      "kind": "wikidata",
+      "title": "Charlotte Maxeke (Q5086065), verified live via the Wikidata API (2026-12-02): English label Charlotte Maxeke, English description 'South African activist', human, citizen of South Africa, born 7 April 1871 per Wikidata, the same date she gave herself in 1891 (the South African government and history-site pages read here give 1874, and the Wikipedia article calls the date disputed: 1871, 1872 or 1874), died 16 October 1939; no Korean label and no Korean Wikipedia article. Orientation only; not used as support for any row.",
+      "url": "https://www.wikidata.org/wiki/Q5086065"
+    },
+    {
+      "id": "src_maxeke_saho",
+      "kind": "institution",
+      "title": "South African History Online, 'Charlotte Maxeke (nee Manye)' (biography page, read in full). CANONICAL SIGNIFICANCE SOURCE: calls her an activist, one of the first Black women graduates in South Africa and one of the first Black South Africans to fight the exploitation of African women; says she toured England with the African Jubilee Choir from 1891, stayed in the United States after a second tour collapsed and studied at Wilberforce University, returned in 1901, founded a school at Evaton with her husband, attended the 1912 launch of the South African Native National Congress, helped organise the 1913 anti-pass movement in Bloemfontein, founded the Bantu Women's League in 1918 and led a delegation to Prime Minister Louis Botha, took part in forming the Industrial and Commercial Workers' Union in 1920, was elected president of the Women's Missionary Society and became the first Black woman parole officer for juvenile offenders; the page discusses openly that her birthplace and date of birth are uncertain (given as 7 April 1874). Admiring site article, itself drawn from secondary books.",
+      "url": "https://www.sahistory.org.za/people/charlotte-maxeke-nee-manye"
+    },
+    {
+      "id": "src_maxeke_govza",
+      "kind": "award_body",
+      "title": "Government of South Africa, citation for the Order of Luthuli in Gold (posthumous) awarded to Charlotte Maxeke (one-page citation PDF, read in full): says she led a campaign against passes for women in the Orange Free State in 1913, was a leading figure in founding the Bantu Women's League, led its 1918 delegation to Prime Minister Louis Botha and a protest the next year, and took part in founding the Industrial and Commercial Workers' Union in 1920; calls her 'Mother of Black Freedom in South Africa'. Award copy; it repeats the same summary found on other pages and adds no independent evidence.",
+      "url": "https://www.gov.za/sites/default/files/maxeke.pdf"
+    },
+    {
+      "id": "src_maxeke_wcpp",
+      "kind": "institution",
+      "title": "Western Cape Provincial Parliament, 'Charlotte Maxeke (1874-1939): the Mother of Black Freedom in SA', Fact Sheet 25, March 2021 (two-page fact sheet, read in full): gives schooling in the Eastern Cape, teaching in Kimberley, the 1891 choir tour, the United States tour and studies at Wilberforce University (graduated in 1901 on its dating), her work as the first African teacher at Pietersburg and her mission-committee service in the African Methodist Episcopal Church, marriage to Marshall Maxeke in 1903, the founding of Wilberforce Institute at Evaton in 1908, the 1912 to 1920 political steps, testimony to government commissions on African education, the 1935 All-African Convention and the National Council of African Women, and work as a probation and court welfare officer. Institutional fact sheet that follows the same account as the History Online page.",
+      "url": "https://wcpp.gov.za/sites/default/files/Fact%20Sheet%2025_Charlotte%20Maxeke%20ENG.pdf"
+    },
+    {
+      "id": "src_maxeke_blackpast",
+      "kind": "biography",
+      "title": "BlackPast.org (Global African History), 'Charlotte Maxeke (Manye) (1874-1939)' by Racquel West (encyclopedia entry, read in full): recounts the choir tours, the stranding in the United States, the Wilberforce scholarship, her bachelor of science degree, the Wilberforce Institute at Evaton, the 1912 Congress convention, the 1913 Bloemfontein anti-pass movement, the 1918 League, her presidency of the Women's Missionary Society, her work as head teacher at Lota High School from 1926 and as a parole and court welfare officer after her husband's death in 1928, and her backing of the future Malawian leader Hastings Banda's passport and scholarship; its dates differ in places from the other pages.",
+      "url": "https://blackpast.org/global-african-history/maxeke-manye-charlotte-1874-1939"
+    },
+    {
+      "id": "src_maxeke_mg",
+      "kind": "press",
+      "title": "Mail & Guardian, 'The mother of freedom' by Yolanda Botha, a member of the national executive of the ANC Women's League (3 September 2008; short article, read in full): says she studied at Wilberforce and was believed to be the first African woman from South Africa to earn a bachelor's degree in science, led women demonstrators against extending passes to women and founded the Bantu Women's League in the same year, led a women's delegation to the prime minister in 1918, and in an address at the University of Fort Hare in 1930 spoke on the effects of the migrant labour system, family disintegration and the land question; quotes Dr A. B. Xuma calling her 'the mother of African freedom'. Written by a party women's-league officer and so partisan.",
+      "url": "https://mg.co.za/article/2008-09-03-the-mother-of-freedom/"
+    },
+    {
+      "id": "src_maxeke_masola",
+      "kind": "institution",
+      "title": "Athambile Masola, 'The Politics of the 1920s Black Press: Charlotte Maxeke and Nontsizi Mgqwetho's Critique of Congress', International Journal of African Renaissance Studies (2018), doi 10.1080/18186874.2018.1522933 (peer-reviewed article, University of Pretoria repository copy; read in full): a close reading of Maxeke's letter in the newspaper Umteteli wa Bantu of 12 June 1920, in which she reports that the Bantu Women's League in Pietersburg was in better health than the Johannesburg branch, says its women had raised money for Congress, protests that a 'clique' of leaders had issued a decree about the League without consulting it, defends the League's autonomy and calls for leaders who lead by example; notes that she testified before the Inter-Departmental Pass Committee for the League, that Marshall Maxeke edited the paper and led a more moderate organisation, and that her 'hypervisibility' contrasts with the obscurity of other women. Independent scholarly reading of a primary text; the article's own sources are mostly secondary.",
+      "url": "https://doi.org/10.1080/18186874.2018.1522933"
+    },
+    {
+      "id": "src_maxeke_iln",
+      "kind": "archive",
+      "title": "The Illustrated London News, 29 August 1891, p. 283, 'The African Native Choir' (magazine page, read in full through the Internet Archive scan of the issue): prints engraved portraits of members of the choir, captioned 'Miss Makhomo Manye' for her, taken from photographs by the London Stereoscopic Company, with short life stories the singers wrote themselves; hers says she was the best linguist in the choir (five languages), born at Blinkwater near Fort Beaufort on 7 April 1871 to a Basuto father and a Fingo mother, schooled at Uitenhage and Port Elizabeth, an assistant teacher and sewing mistress at a Wesleyan school in Kimberley and conductor's assistant and leading voice in local concerts before she joined the African Choir. Contemporary primary document; the life story is her own account, so it is used for identity and background only.",
+      "url": "https://archive.org/details/sim_illustrated-london-news_1891-08-29_99_2732"
+    },
+    {
+      "id": "src_maxeke_pitzer",
+      "kind": "archive",
+      "title": "Pitzer College 'New Africa' reading page, 'Charlotte Manye Maxeke' (short web dossier, read in full): quotes the 1930 pamphlet by Dr A. B. Xuma ('Charlotte Manye (Maxeke) or What An Educated African Girl Can Do'), the educator D. D. T. Jabavu, W. E. B. Du Bois (who recalled her as a student at Wilberforce from 1894 and 'a pioneer in one of the greatest of human causes') and Z. K. Matthews's 1961 appraisal ('an eloquent speaker and a fearless denouncer of the disabilities under which her people laboured'; she often gave evidence before government commissions; for many years president of the Women's League). Collection of admiring contemporary tributes by colleagues and friends, not neutral evidence; the dossier's own framing is interpretive.",
+      "url": "https://pzacad.pitzer.edu/NAM/newafrre/writers/maxeke/maxekeS.htm"
+    }
+  ],
+  "localization": {
+    "displayNames": {
+      "ko-KR": "샬럿 막세케"
+    }
+  },
+  "provenance": {
+    "createdAt": "2026-12-02T00:00:00Z",
+    "updatedAt": "2026-12-02T00:00:00Z",
+    "processedBy": "agent",
+    "notes": "portrait_preflight: PLAUSIBLE (Stage B, weak) / SUCCEEDED with a REPLACEMENT: the lead was the Kansas Spencer Research Library card (Commons 'Charlotte Manye, Ohio, 1890s', taken from a blog; no digital object, no creator, no publication record, never shown to be the same item as the Kansas folder), which was not used. The Stage B fallback (the Illustrated London News plate, 29 August 1891) survived and was verified end to end from the original page rather than the 321 x 419 Commons copy: the issue is on the Internet Archive (microfilm scan); the page was opened, the caption 'MISS MAKHOMO MANYE.' read under the bottom-left engraving, and her own life story printed on the same page read. Identity: printed caption plus the story (Basuto, Kimberley assistant teacher, choir member), consistent with Charlotte Makgomo Mannya in the History Online and Western Cape pages; the printed page does not say 'Charlotte' (Makhomo is her Sotho name). Kind recorded as likeness (lifetime engraved portrait made from a photograph); note for the lead that it is an engraving after a photograph, so a stricter reading would label it a historical depiction. Rights: age-only, UK 1891 publication and US pre-1931 publication; the Internet Archive and Commons are not the basis; no holder terms apply. IDENTITY: QID Q5086065 verified live 2026-12-02 (label Charlotte Maxeke, description 'South African activist', human, born 7 April 1871 per Wikidata, died 16 October 1939); birth year 1871 kept because it is her own printed 1891 statement and the Wikidata value, but South African government and history pages give 1874 and Wikipedia calls it disputed, so the lead should confirm the display form. No Korean label or Korean Wikipedia article exists; Korean name is a transliteration (flagged). REGION sub_saharan_africa. ERA 20th_century. ATTRIBUTION limited_but_usable: facts of her offices and schools come from one repeated account (History Online and its copies) plus one independent scholarly article and admiring tributes; dates conflict (degree year 1901 or 1903, Women's Missionary Society presidency 1920 or 1924, National Council of African Women 1928 or 1935, birthplace and birth year). SOURCES READ: History Online biography, government Order of Luthuli citation, Western Cape Parliament fact sheet, BlackPast entry, Mail & Guardian article, Masola's journal article (full), Pitzer dossier of tributes, the Illustrated London News page, plus the Heritage Portal article (read, not cited, derivative). NOT OPENED: Jaffer's biography, April's thesis (repository returned 503), the Kansas finding aid and Dictionary of African Biography entry. COUNTER-VOICES: Masola's reading of her place within 1920s Congress factions; admiring tributes noted as such. ZERO POLITICS: scored behaviour is organising, schooling and welfare work. ROWS: 7, sparse by design; 3 rows lowered (see rationales). COMPLEXITY: none recommended (see handback). | lead 2026-12-02: portrait kind changed from likeness to historical_depiction (an engraving after a photograph, made in her lifetime; precedent Somerville and Koch)."
+  },
+  "rows": {
+    "leadership_drive": {
+      "score": 72,
+      "confidence": 0.58,
+      "evidenceType": "documented",
+      "impact": "advantage",
+      "rationale": "[src_maxeke_saho, src_maxeke_govza, src_maxeke_wcpp, src_maxeke_masola, src_maxeke_mg | 1913-1935 | history-site biography, government citation, institutional fact sheet, scholarly article, press] She helped organise the 1913 Bloemfontein campaign against passes for women, founded the Bantu Women's League in 1918 and led its delegation to Prime Minister Louis Botha, led a protest the next year, was elected president of the Women's Missionary Society, and is said to have had a leading part in forming the National Council of African Women; a scholarly article reads her 1920 letter as the League's leader defending its autonomy. The offices are documented, but most pages repeat one account (the history-site biography), only the scholarly article is independent of it, and dates differ between pages. CONCENTRATION CORRECTION (agent): lowered from 76 / 0.64 to 72 / 0.58 because four of five sources repeat one account."
+    },
+    "proactive_agency": {
+      "score": 66,
+      "confidence": 0.5,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_maxeke_saho, src_maxeke_wcpp, src_maxeke_blackpast | 1901-1935 | history-site biography, institutional fact sheet, encyclopedia entry] She and her husband founded the Wilberforce Institute at Evaton (1908 on the fact sheet's dating), she organised the Women's Mite Missionary Society and opened the church's mission field at Pietersburg, and set up an employment agency. Several separate starts are named, but all come from one repeated account with no second family and the husband shared the school. CONCENTRATION CORRECTION (agent): evidence type lowered from documented to strong_inference and score from 70 / 0.56 to 66 / 0.5 because the founding acts are reported by one repeated account."
+    },
+    "persistence": {
+      "score": 64,
+      "confidence": 0.5,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_maxeke_wcpp, src_maxeke_blackpast, src_maxeke_saho, src_maxeke_govza | 1894-1919 | institutional fact sheet, encyclopedia entry, history-site biography, government citation] After the choir tour collapsed she stayed in the United States to study and took the scholarship offered to her, and from 1913 she kept up the campaign against passes for women through the 1918 delegation and the protest of 1919. Two separate episodes show effort over time; the sources give no direct statement of her own hardships or reasons."
+    },
+    "conflict_tolerance": {
+      "score": 66,
+      "confidence": 0.52,
+      "evidenceType": "documented",
+      "impact": "advantage",
+      "rationale": "[src_maxeke_masola, src_maxeke_pitzer, src_maxeke_saho | 1918-1920 | scholarly article, archive of tributes, history-site biography] In her 1920 newspaper letter she accused a 'clique' within Congress of issuing a decree about the Women's League without consulting it, defended the League's independence and called for leaders who put others before themselves (scholarly reading of the letter); in 1918 she led a delegation to the prime minister, and Z. K. Matthews later called her a fearless denouncer of the disabilities her people suffered. The letter is a concrete documented act, but it is one letter read by one scholar, and the tributes are admiring recollections. SELF-CALIBRATION (agent): lowered from 70 / 0.58 to 66 / 0.52 because the specific evidence is a single letter and the rest is later praise."
+    },
+    "collaboration": {
+      "score": 62,
+      "confidence": 0.46,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_maxeke_wcpp, src_maxeke_saho, src_maxeke_masola | 1903-1935 | institutional fact sheet, history-site biography, scholarly article] She worked with her husband Marshall Maxeke on the Wilberforce Institute and in mission work, joined the Joint Council of Europeans and Bantus and the Women's Reform Club, took part in forming the Industrial and Commercial Workers' Union in 1920, and her League's women raised money for Congress (1920 letter). Joint undertakings are documented, but how she shared decisions is not described and the sources overlap, so the score is modest."
+    },
+    "impact_motivation": {
+      "score": 66,
+      "confidence": 0.5,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_maxeke_saho, src_maxeke_wcpp, src_maxeke_mg | 1908-1939 | history-site biography, institutional fact sheet, press] Her work ran through schools and teaching, mission work, anti-pass and wage protests, an address in 1930 on migrant labour, family break-up and land, work as a probation and court welfare officer for young offenders, and an employment agency for Africans. The long record of service-oriented posts points to a steady aim of improving others' conditions; no source gives her own stated aims in her own words, and the account is largely one repeated narrative."
+    },
+    "adaptability": {
+      "score": 64,
+      "confidence": 0.48,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_maxeke_saho, src_maxeke_wcpp, src_maxeke_blackpast, src_maxeke_iln | 1885-1935 | history-site biography, institutional fact sheet, encyclopedia entry, 1891 magazine] She moved from teacher in Kimberley to choir singer in Europe and North America, stranded student at Wilberforce, missionary teacher, school founder, anti-pass campaigner, head teacher in the Transkei and, after her husband's death in 1928, probation and court welfare officer, and she gave evidence to government commissions. The changes of role and place are documented; whether they show flexibility or circumstance is not settled by the sources, so the reading stays at strong inference."
+    }
+  },
+  "portrait": {
+    "status": "found",
+    "url": "/portraits/charlotte-maxeke-london-stereoscopic-1891.jpg",
+    "width": 754,
+    "height": 1000,
+    "source": "Engraved portrait captioned 'MISS MAKHOMO MANYE.' (bottom left of the page), printed on page 283 of The Illustrated London News, 29 August 1891, in the article 'The African Native Choir', whose footnote says 'Our portraits are from photographs by the London Stereoscopic Company, Regent Street, London'. The same page prints her own life story under the name Miss Makhomo Manye (assistant teacher and sewing mistress in Kimberley, conductor's assistant and leading voice, then member of the African Choir), which matches the account of Charlotte Makgomo Mannya (Maxeke) in the History Online and Western Cape Parliament pages. Taken from the Internet Archive scan of the issue (item sim_illustrated-london-news_1891-08-29_99_2732, a microfilm scan, PDF page 19, rendered at 400 dpi): the engraving was cropped inside its frame (1018 x 1350 pixels) and downscaled to 754 x 1000 pixels, grayscale; no upscaling. The 321 x 419 Commons copy (from a Tumblr and picture-library post) was not used.",
+    "license": "Public domain by age. The underlying work is an engraving published in London in The Illustrated London News on 29 August 1891; the engraver is not named on the page and the photographs it follows are by the London Stereoscopic Company (a corporate studio, no individual photographer named). United States: published in 1891, so public domain (anything published before 1931 is public domain, and the 95-year term for 1891 ended long ago). United Kingdom: an anonymous engraving published in 1891 (70 years from publication expired in 1961), and photographs of 1891 had a 50-year term from making under the Copyright Act 1911 (expired in 1941, before the 1995 extension). The Internet Archive scan is a faithful microfilm copy of a flat two-dimensional public-domain page; the Internet Archive item metadata carries no rights statement and its hosting terms are not the basis. No holder (library or museum) item record with rights terms exists for this page.",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "attribution": "Engraving of Miss Makhomo Manye (Charlotte Manye, later Charlotte Maxeke), after a photograph by the London Stereoscopic Company, in The Illustrated London News, 29 August 1891, p. 283; scan courtesy of the Internet Archive. A contemporary engraved reproduction of a photograph, made in her lifetime (aged about 17 to 20), not a photograph itself.",
+    "attributionUrl": "https://archive.org/details/sim_illustrated-london-news_1891-08-29_99_2732",
+    "creator": "Engraver not named, after a photograph by the London Stereoscopic Company (published in The Illustrated London News)",
+    "date": "29 August 1891",
+    "kind": "historical_depiction",
+    "sourcePageUrl": "https://archive.org/details/sim_illustrated-london-news_1891-08-29_99_2732"
+  }
+}

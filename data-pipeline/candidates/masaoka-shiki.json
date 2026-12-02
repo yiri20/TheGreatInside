@@ -1,0 +1,217 @@
+{
+  "schemaVersion": "candidate_v1",
+  "processingVersion": "scoring_rubric_v1",
+  "slug": "masaoka-shiki",
+  "status": "evidence_approved",
+  "identity": {
+    "canonicalName": "Masaoka Shiki",
+    "aliases": [
+      "Shiki Masaoka",
+      "Masaoka Tsunenori",
+      "Masaoka Noboru",
+      "正岡子規"
+    ],
+    "wikidataId": "Q315152",
+    "birthYear": 1867,
+    "deathYear": 1902,
+    "isLiving": false,
+    "era": "19th_century",
+    "nationalityCodes": [
+      "JP"
+    ],
+    "regionCode": "east_asia"
+  },
+  "classification": {
+    "occupationIds": [
+      "poet",
+      "writer",
+      "editor"
+    ],
+    "fieldIds": [
+      "literature",
+      "journalism"
+    ],
+    "impactDomains": [
+      "literary",
+      "cultural"
+    ],
+    "tagIds": [
+      "innovator",
+      "overcame_adversity",
+      "mentor"
+    ],
+    "archetypeIds": [
+      "creative_creator"
+    ],
+    "newTagProposals": []
+  },
+  "sources": [
+    {
+      "id": "src_shiki_wikidata",
+      "kind": "wikidata",
+      "title": "Masaoka Shiki (Q315152), verified live via the Wikidata API (2026-12-02): label in Japanese 正岡子規, English description 'Japanese poet, author, and literary critic in Meiji period Japan (1867-1902)', born 14 October 1867, died 19 September 1902, instance of human, citizen of Japan, Korean label 마사오카 시키. Orientation only; not used as support for any row.",
+      "url": "https://www.wikidata.org/wiki/Q315152"
+    },
+    {
+      "id": "src_shiki_britannica",
+      "kind": "biography",
+      "title": "Encyclopaedia Britannica, 'Masaoka Shiki' (reference biography, read in full). CANONICAL SIGNIFICANCE SOURCE: calls him a poet, essayist and critic who revived the haiku and tanka; from 1892 he felt a new literary spirit was needed to free poetry from centuries-old rules on topics and vocabulary; in the 1900 essay 'Jojibun' he introduced the word shasei ('delineation from nature') for his theory that a poet should present things as they are in contemporary speech; he stirred new interest in the Man'yoshu and in Buson; tuberculosis, first contracted in 1889, worsened during a brief spell as a war correspondent in the Sino-Japanese War and he was almost constantly an invalid afterwards, yet kept a prominent place in literary life, writing of his illness with detachment in essays such as 'Byosho rokushaku' (1902).",
+      "url": "https://www.britannica.com/biography/Masaoka-Shiki"
+    },
+    {
+      "id": "src_shiki_ndl",
+      "kind": "institution",
+      "title": "National Diet Library, Japan, 'MASAOKA Shiki', Portraits of Modern Japanese Historical Figures (English page read, short biography), with the library's 'Zosho-in no sekai' (world of collectors' seals) page on Shiki (Japanese, read): a samurai's son from Matsuyama who left the Imperial University and, after joining the Nihon Shimbun company in 1892, promoted a movement to reform haiku and tanka and advocated realism; after serving in the Sino-Japanese War he became ill and spent his life in bed coughing blood, yet wrote Haikai Taiyo (serialized from 1895, published 1899), encouraged the haiku magazine Hototogisu, began the serial 'Utayomi ni atauru sho' to reform tanka in 1898 and presided over the Negishi Tanka Society; disciples included Takahama Kyoshi and Ito Sachio. The seals page adds that his book collection (about 840 titles, 1,400 volumes by his own list of 1891) was largely bought in his student years, centered on late-Edo literature, and that he went to the Tokyo library to copy old haiku books by hand.",
+      "url": "https://www.ndl.go.jp/portrait/e/datas/329.html"
+    },
+    {
+      "id": "src_shiki_haikufoundation",
+      "kind": "institution",
+      "title": "Charles Trumbull, 'Masaoka Shiki and the Origins of Shasei' (essay for the Haiku Foundation, Juxtapositions 2:1, from a 2009 Haiku North America paper; read in full). Scholarly essay that leans on Janine Beichman's biography, Makoto Ueda and Burton Watson: sets Shiki's career against the Meiji Westernization of art and literature, gives a dated life outline (father's death in 1872, university from 1890, haiku editor of Nippon, the 1895 China trip that ended in a lung hemorrhage, Hototogisu from 1897 under his aegis, spinal tuberculosis and surgery, the 1898 tanka reform), says shasei came to him through the Western-trained painter Nakamura Fusetsu and that Shiki later widened strict shasei into 'selective realism' and 'makoto' (poetic truth), notes that he often contradicted himself, and distinguishes his shasei from the stiffer 'objective shasei' later taught by Takahama Kyoshi and from the New Trend movement of Kawahigashi Hekigoto. The author calls his own theory of a Ruskin origin unproven. Some of its early dates differ from other sources (it dates the first haemorrhage to 1880; Britannica, the Tohoku University page and Shiki-an say 1889), so no such date is used from it.",
+      "url": "https://thehaikufoundation.org/juxta/juxta-2-1/masaoka-shiki-and-the-origins-of-shasei/"
+    },
+    {
+      "id": "src_shiki_tohoku",
+      "kind": "institution",
+      "title": "Tohoku University Library, Natsume Soseki Collection, 'Soseki's Life' (English chronology, read in full; includes Soseki's own later recollections of his friend Shiki and recollections by Soseki's pupils and by Takahama Kyoshi). Third-party view of Shiki's conduct: Soseki remembered him as very fastidious, wanting to be in charge of everything and deciding where they walked, correcting Soseki's poems as if he were his teacher, and ordering food without asking; it records that Shiki left the university (1892-93; sources differ on the year) despite Soseki's urging to reconsider, entered the Nippon newspaper company in December 1892, went to China as a war correspondent on 10 April 1895 and returned ill, lived on the ground floor of Soseki's Matsuyama lodging for about 50 days while Matsuyama pupils gathered to be taught haiku, held haiku and tanka meetings at his Negishi house (Shiki-an), was bedridden from about 1896 with spinal caries (two operations in 1897), wrote a letter to Kyoshi in May 1897 saying there could not be a man as ambitious as he who was dying, and serialized 'Bokuju itteki' in 1901 and 'Byosho rokushaku' from May 1902 until just before his death; it also quotes Soseki on Shiki's small, awkward flower sketches.",
+      "url": "https://www.library.tohoku.ac.jp/en/collections/soseki/life.html"
+    },
+    {
+      "id": "src_shiki_japantimes",
+      "kind": "press",
+      "title": "Roger Pulvers, 'Revealing the Japanese sensibility: modernity', The Japan Times (28 November 2004; read in full). Critical essay by a translator and writer, first of a five-part series, on Shiki's 'reality sketches': says he attacked much of Basho's work in 'Small Talk about Basho' as too expository and prosaic and lacking genuineness, placed the individual observer at the center of his poems, was praised in his lifetime by Mori Ogai as a great literary reformer, and that his work was not translated in versions foreign writers could see until long after the Second World War. Opinionated, but separate from the scholarly biographers used elsewhere.",
+      "url": "https://www.japantimes.co.jp/life/2004/11/28/general/revealing-the-japanese-sensibility-modernity"
+    },
+    {
+      "id": "src_shiki_president",
+      "kind": "press",
+      "title": "Tomioka Koichiro, extract from 'Business Elite no tame no Kyoyo to shite no Bungo' (Diamond), published as 'Byo ni ikita Masaoka Shiki ga saigo ni nokoshita kotoba' in PRESIDENT Woman Online (25 December 2024; read in Japanese). Popular-press account by a literary critic: says he gave up university after a haemorrhage, went directly to the Nippon founder Kuga Katsunan to ask for work as a reporter and was supported by Kuga until his death, played and taught baseball, shared Soseki's Matsuyama house for 52 days, and kept the 'Byosho rokushaku' serial going until two days before his death, quoting his May 1902 letter to Furushima Ichinen that his life that day lay in the serial. Popular retelling with some rough points (it gives the newspaper's end as 1914, which is wrong), so used only for the episodes that other sources confirm.",
+      "url": "https://president.jp/articles/woman-print/89430"
+    },
+    {
+      "id": "src_shiki_shikian",
+      "kind": "institution",
+      "title": "Shiki-an (the preserved house in Negishi, Tokyo), 'Masaoka Shiki' (English profile page, read): says he was born into a Matsuyama samurai family, lost his father young, moved to Tokyo at 16, coughed blood at 21, left the Imperial University at 25, wrote for the Nippon newspaper until two days before he died there on 19 September 1902, developed spinal caries from tuberculosis and risked his life, with help from those around him, to reform haiku, tanka and prose, and drew flowers and fruit until the end. Short institutional profile.",
+      "url": "https://shikian.or.jp/masaoka-shiki"
+    }
+  ],
+  "rows": {
+    "creative_originality": {
+      "score": 70,
+      "confidence": 0.58,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_shiki_britannica, src_shiki_ndl, src_shiki_haikufoundation, src_shiki_japantimes | 1892-1900 | reference biography, national library biography, scholarly essay, critical essay] Britannica, the National Diet Library and Trumbull agree that from 1892 he set out to free haiku and tanka from fixed rules on topics and vocabulary and that in 1900 he put the painting term shasei (sketching from life) at the centre of his method; Trumbull adds that the idea came to him through the painter Nakamura Fusetsu and that he later widened it to selective realism and poetic truth, so the originality lies in carrying a visual-art method into short poetry and reworking it, not in inventing realism. Pulvers independently reads his placing of the individual observer at the centre of the poem as new for Japanese verse. SELF-CALIBRATION (agent): The method came from a painter's concept and the sources credit him with carrying it into poetry and reworking it, not with a wholly new idea; the novelty claim in the critical essay is the writer's opinion."
+    },
+    "independent_thinking": {
+      "score": 72,
+      "confidence": 0.6,
+      "evidenceType": "documented",
+      "impact": "advantage",
+      "rationale": "[src_shiki_japantimes, src_shiki_haikufoundation, src_shiki_tohoku, src_shiki_ndl | 1892-1893 | critical essay, scholarly essay, university library chronology, national library biography] Pulvers and Trumbull both report that in his Nippon articles he published a sharp criticism of Basho's work (too expository and prosaic, lacking genuineness) at a time when the master was revered; the Tohoku chronology records that he left the university to pursue haiku although his close friend Soseki wrote asking him to think again; the National Diet Library says he advocated realism against the prevailing manner. These are separate episodes reported by different kinds of source. SELF-CALIBRATION (agent): Leaving the university may reflect illness and the wish to write as much as independence, so the weight rests on the published criticism of Basho."
+    },
+    "proactive_agency": {
+      "score": 72,
+      "confidence": 0.6,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_shiki_president, src_shiki_tohoku, src_shiki_ndl, src_shiki_haikufoundation | 1892-1898 | popular press, university library chronology, national library biography, scholarly essay] After leaving the university he went straight to the Nippon founder Kuga Katsunan to ask for newspaper work (President Woman), joined the company in December 1892 and began a haiku column there (Tohoku); he set out for the war front as a correspondent in 1895 (Tohoku, Trumbull), and in 1898, bedridden, started the serial 'Utayomi ni atauru sho' to reform tanka and presided over the Negishi Tanka Society (National Diet Library). Each step is a self-started move; the direct-request story rests on one popular account. SELF-CALIBRATION (agent): The direct request to Kuga rests on one popular account."
+    },
+    "persistence": {
+      "score": 76,
+      "confidence": 0.62,
+      "evidenceType": "documented",
+      "impact": "advantage",
+      "rationale": "[src_shiki_tohoku, src_shiki_shikian, src_shiki_president, src_shiki_britannica, src_shiki_haikufoundation | 1897-1902 | university library chronology, house-museum profile, popular press, reference biography, scholarly essay] From about 1896 he was bedridden with spinal caries (two operations in 1897) yet went on writing: he began the tanka reform in 1898, serialized 'Bokuju itteki' in 1901 and 'Byosho rokushaku' from May 1902, and the serial continued until two days before he died on 19 September 1902; a May 1902 letter quoted by President Woman says the serial was what kept him alive and begs the editor to print even half of it. Britannica notes he kept a prominent place in literary life as an almost constant invalid. SELF-CALIBRATION (agent): The late-life writing is told mostly by the institutional and reference summaries and by recollections and letters of Shiki's circle; the one critical outside essay adds only the length of his illness. Lead review lowered this row: the late-life writing is told mostly by institutional and reference summaries and by his circle's recollections."
+    },
+    "achievement_drive": {
+      "score": 66,
+      "confidence": 0.5,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_shiki_tohoku, src_shiki_haikufoundation, src_shiki_ndl | 1892-1897 | university library chronology, scholarly essay, national library biography] The Tohoku chronology quotes his May 1897 letter to Takahama Kyoshi saying there could not be a man as ambitious as he who was dying; Trumbull describes a final decade of changing directions and, on the scholarly reading, a drive to finish his life's work with little time left; the National Diet Library lists the large works (Haikai Taiyo, the tanka reform) written while ill. The ambition is largely stated in his own letter and read by later writers, so confidence is moderate. SELF-CALIBRATION (agent): The ambition is stated mainly in his own letter and in later writers' readings of it; output volume and reputation are not counted."
+    },
+    "social_assertiveness": {
+      "score": 55,
+      "confidence": 0.4,
+      "evidenceType": "inference",
+      "impact": "dual_edged",
+      "rationale": "[src_shiki_tohoku | 1889-1895 | university library chronology quoting Soseki's recollections] Soseki, his closest friend, later recalled that Shiki wanted to be in charge of everything and chose where they walked, corrected Soseki's poems as if he were his teacher, and in 1895 ordered a meal without consulting him while Matsuyama pupils crowded the house arguing about haiku. All of it comes from one friend's affectionate, joking memory, so it supports only a modest, low-confidence reading. SELF-CALIBRATION (agent): A single friend's joking recollections are an inference-level signal and belong in the 45-55 band."
+    },
+    "leadership_drive": {
+      "score": 68,
+      "confidence": 0.54,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_shiki_ndl, src_shiki_tohoku, src_shiki_haikufoundation | 1895-1902 | national library biography, university library chronology, scholarly essay] The National Diet Library says he presided over the Negishi Tanka Society and had disciples including Takahama Kyoshi and Ito Sachio; the Tohoku chronology records him teaching Matsuyama pupils in 1895 and holding haiku and tanka meetings at his Negishi house with Kyoshi, Hekigoto, Soseki and others; Trumbull records that Hototogisu began under his aegis in 1897 and that Kyoshi and Hekigoto carried his ideas on in different directions."
+    },
+    "collaboration": {
+      "score": 60,
+      "confidence": 0.48,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_shiki_haikufoundation, src_shiki_tohoku, src_shiki_ndl | 1894-1902 | scholarly essay, university library chronology, national library biography] Trumbull says he used the Western-style painter Nakamura Fusetsu's pictures to illustrate his haiku column and took the idea of shasei from him; Tohoku records that he turned Soseki's London letters into the 'News from London' pieces for Hototogisu and that his house was a centre of shared writing meetings (a scholar's phrase, 'core of mutual creation', is quoted there); the National Diet Library names the society and disciples. The evidence shows exchange with a circle, but also that Soseki remembered him as domineering."
+    },
+    "risk_tolerance": {
+      "score": 64,
+      "confidence": 0.5,
+      "evidenceType": "strong_inference",
+      "impact": "dual_edged",
+      "rationale": "[src_shiki_tohoku, src_shiki_britannica, src_shiki_haikufoundation, src_shiki_president | 1892-1895 | university library chronology, reference biography, scholarly essay, popular press] He left the university without a degree against a friend's advice, and in April 1895, already ill with tuberculosis, he went to China as a war correspondent; Britannica and Tohoku say his illness worsened from that service and he suffered a lung hemorrhage on the voyage home. The choices were risky and cost him his health; the sources do not say how he weighed the risk. SELF-CALIBRATION (agent): The sources do not show how he weighed the risks, and the cost to his health is outcome the reader sees afterwards."
+    },
+    "cross_domain_range": {
+      "score": 62,
+      "confidence": 0.5,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_shiki_haikufoundation, src_shiki_tohoku, src_shiki_shikian, src_shiki_president, src_shiki_britannica | 1888-1902 | scholarly essay, university library chronology, house-museum profile, popular press, reference biography] Across his short life he moved from politics to philosophy to aesthetics to literature, wrote haiku, tanka and prose sketches, drew flowers and fruit in watercolour until the end, played and taught baseball, and drew a method from Western painting for his poetry (Trumbull, Tohoku, Shiki-an, President Woman, Britannica). The range is documented; how deep it ran outside poetry varies (Soseki found his drawings awkward). SELF-CALIBRATION (agent): Most of the fields are forms of literature; painting and baseball are avocations for which the sources cite no output."
+    },
+    "mastery_orientation": {
+      "score": 62,
+      "confidence": 0.5,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_shiki_ndl, src_shiki_britannica, src_shiki_haikufoundation | 1891-1899 | national library biography and collectors' seals page, reference biography, scholarly essay] The National Diet Library records that his own 1891 list ran to about 840 titles, centered on late-Edo literature, and that he went to the Tokyo library to copy old haiku books by hand; Trumbull says that in 1892 he began a deep study of haiku and waka; Britannica says he revived interest in the Man'yoshu and in Buson, and the library lists his book on haiku fundamentals, Haikai Taiyo (1899). The study is documented; the sources give less on how he judged his own progress. SELF-CALIBRATION (agent): The study details come mostly from one institution's pages."
+    },
+    "aesthetic_sensitivity": {
+      "score": 62,
+      "confidence": 0.46,
+      "evidenceType": "inference",
+      "impact": "advantage",
+      "rationale": "[src_shiki_tohoku, src_shiki_shikian, src_shiki_haikufoundation | 1889-1902 | university library chronology, house-museum profile, scholarly essay] In his own words, quoted by Tohoku, flowers were his world from childhood and the small garden at Shiki-an became his only material for poetry; Shiki-an says he kept drawing flowers and fruit until the end; Trumbull, quoting Beichman, says he was overjoyed on finding that aesthetics could treat literature and painting in philosophical terms and made it his aim. The garden remark is his own statement, supported by the drawings and the repeated turn to aesthetics. SELF-CALIBRATION (agent): The garden and flower remarks are his own statements and a poet's sensitivity must not be inferred from his occupation."
+    },
+    "belief_updating": {
+      "score": 54,
+      "confidence": 0.38,
+      "evidenceType": "inference",
+      "impact": "advantage",
+      "rationale": "[src_shiki_haikufoundation | 1892-1902 | scholarly essay] Trumbull, drawing on Ueda, Gurga and Beichman, says Shiki soon found strict sketching from life too limiting and allowed imagination and subjectivity for advanced poets (selective realism, then poetic truth), that he frequently contradicted himself, and that in 'Byosho rokushaku' he returned to a plainer defence of sketching. This is one scholar's account of a changing theory with no case where Shiki himself describes changing his mind, so it is a low-confidence reading. SELF-CALIBRATION (agent): One scholar's account of a changing theory is an inference-level signal and belongs in the 45-55 band."
+    }
+  },
+  "localization": {
+    "displayNames": {
+      "ko-KR": "마사오카 시키"
+    }
+  },
+  "portrait": {
+    "status": "found",
+    "url": "/portraits/masaoka-shiki-unknown-1890.jpg",
+    "width": 557,
+    "height": 824,
+    "source": "Studio-style photograph of Masaoka Shiki as a student in school uniform (photographer not named; taken about 1890), shown on the National Diet Library site 'Portraits of Modern Japanese Historical Figures' (entry for MASAOKA Shiki) and drawn from a plate on page 9 of the book Soseki no Omoide (Natsume Kyoko, as told to Matsuoka Yuzuru; Tokyo: Kaizosha, 1928), digitised in the NDL Digital Collections (item 1226187, permission rule 'out of copyright'). The same photograph appears on the Tohoku University Library's Natsume Soseki Collection chronology page under the caption 'Shiki in school days (1890)'. The image is the NDL site's 557 x 824 pixel file, used as is: not resized and not upscaled.",
+    "license": "Public domain: photograph printed in a book published in Japan in 1928 (published before 1958, so its Japanese copyright had expired and was not restored in the United States; published before 1931, so also public domain in the United States by age); the National Diet Library item record marks it out of copyright and the library's reuse page says images in its Portraits of Modern Japanese Historical Figures exhibition are public domain and may be reused freely with credit",
+    "licenseUrl": "https://www.ndl.go.jp/en/use/reproduction/index.html",
+    "attribution": "Photographer unknown; plate in Soseki no Omoide (Kaizosha, 1928); National Diet Library, Japan, Portraits of Modern Japanese Historical Figures",
+    "attributionUrl": "https://www.ndl.go.jp/portrait/e/datas/329.html",
+    "creator": "Unknown photographer; reproduced in Soseki no Omoide",
+    "date": "about 1890 (published no later than 1928)",
+    "kind": "likeness",
+    "sourcePageUrl": "https://dl.ndl.go.jp/pid/1226187"
+  },
+  "provenance": {
+    "createdAt": "2026-12-02T00:00:00Z",
+    "updatedAt": "2026-12-02T00:00:00Z",
+    "processedBy": "agent",
+    "notes": "portrait_preflight: PLAUSIBLE (lead) / lead SURVIVED: the lead's 'Shiki Masaoka.jpg' (NDL entry 329, 557 x 824) is the photograph used. Holder checks done by me: the NDL Portraits entry names Masaoka Shiki and lists two photographs with their NDL Digital Collections items (pid 1146801, Meiji Bungaku Kenkyu vol. 2, Sankaido, 1933; pid 1226187, Soseki no Omoide, Kaizosha, 1928, plate p. 9, which is the student photograph used here); the NDL item API for pid 1226187 reads permission rule 'ooc' (out of copyright), search and OAI allowed, rights code empty (not 'undetermined'); the NDL reuse page (read) lists Portraits of Modern Japanese Historical Figures among digital exhibitions whose images are public domain and freely reusable with NDL credit. The page image itself returned 401 from the NDL viewer path, so the printed plate caption could not be read and was not bypassed; sitter identity rests on the NDL Portraits record plus an independent holder, the Tohoku University Library Soseki Collection, which prints the same photograph as 'Shiki in school days (1890)', and a visual match of the face and the school uniform. Photographer unknown; legal basis does not depend on the photographer (published in Japan in 1928, so PD in Japan as a photograph published before 1958 and PD in the United States as published before 1931). Kind likeness. The second NDL photograph (profile, shaved head, 603 x 684; Tohoku captions it as his last photograph) was not used. QID VERIFIED LIVE (2026-12-02): Q315152 label Masaoka Shiki, description 'Japanese poet, author, and literary critic in Meiji period Japan (1867-1902)', human, born 14 October 1867, died 19 September 1902, Korean label 마사오카 시키 (Korean Wikipedia title the same). ERA 19th_century (Higuchi Ichiyo precedent: died before 1903; Natsume Soseki, 20th_century, wrote mostly after 1905). REGION east_asia. KOREAN NAME 마사오카 시키 (Wikidata ko label and Korean Wikipedia title: class authoritative-label). Date caveats: sources disagree on the year he left the university (1892 or 1893) and Trumbull's 1880 first haemorrhage is wrong (others say 1889); neither date is carded.\n SCORING: 13 rows drafted; 11 lowered in concentration and self-calibration review (7 for source-family concentration, 4 for borrowed-concept, confound, outcome-bias and range-inflation reasons); no row raised. Non-self behavioral sources: the Tohoku University Library Soseki chronology (Soseki's and Kyoshi's recollections, Shiki's letters) and the Trumbull essay on Beichman, Ueda and Watson; the Japan Times essay is a separate critical view. No Historical Complexity needed. Hototogisu is credited only as NDL words it (encouraged; Trumbull: began under his aegis, Kyoshi took it over). | lead 2026-12-02: RUBRIC_CORRECTION persistence lowered; the late-life writing is told mostly by institutional and reference summaries and by his circle's recollections."
+  }
+}

@@ -1,0 +1,179 @@
+{
+  "schemaVersion": "candidate_v1",
+  "processingVersion": "scoring_rubric_v1",
+  "slug": "anna-botsford-comstock",
+  "status": "evidence_approved",
+  "identity": {
+    "canonicalName": "Anna Botsford Comstock",
+    "aliases": [
+      "Anna Comstock",
+      "Anna Botsford",
+      "Mrs. John Henry Comstock"
+    ],
+    "wikidataId": "Q929588",
+    "birthYear": 1854,
+    "deathYear": 1930,
+    "isLiving": false,
+    "era": "20th_century",
+    "nationalityCodes": [
+      "US"
+    ],
+    "regionCode": "north_america"
+  },
+  "classification": {
+    "occupationIds": [
+      "naturalist",
+      "teacher",
+      "writer"
+    ],
+    "fieldIds": [
+      "biology",
+      "education"
+    ],
+    "impactDomains": [
+      "educational",
+      "scientific"
+    ],
+    "tagIds": [
+      "communicator",
+      "mentor"
+    ],
+    "archetypeIds": [
+      "scholarly_specialist"
+    ],
+    "newTagProposals": []
+  },
+  "sources": [
+    {
+      "id": "src_comstock_wikidata",
+      "kind": "wikidata",
+      "title": "Anna Botsford Comstock (Q929588), verified live via the Wikidata API (2026-12-02): English label 'Anna Botsford Comstock', description 'American academic, artist, educator, conservationist (1854-1930)', instance of human, born 1854-09-01, died 1930-08-24, citizen of the United States; no Korean label and no Korean Wikipedia article. Orientation only; not used as support for any row.",
+      "url": "https://www.wikidata.org/wiki/Q929588"
+    },
+    {
+      "id": "src_comstock_kohlstedt",
+      "kind": "biography",
+      "title": "Sally Gregory Kohlstedt, 'Comstock, Anna Botsford', in American Women Writers: A Critical Reference Guide (Gale; reproduced on Encyclopedia.com, read in full). CANONICAL SIGNIFICANCE SOURCE by a historian of science education: began as her husband's assistant, then illustrator and wood engraver; in the 1890s joined the nature-study movement with leaflets and lectures; first appointed assistant professor for the 1898 summer session, rank changed to lecturer after protest by some trustees, assistant professor again in 1913 and professor in 1920; her single most important volume was the 900-page Handbook of Nature Study (1911), compiled from earlier work despite the skepticism of her husband and Liberty Hyde Bailey, later in 24 editions and eight languages; says her work was accurate and often used taxonomic terms, that her several careers were unplanned, that she accepted her role as helpmate without much question and stayed detached from suffrage. Scholarly reference entry; draws on her memoir.",
+      "url": "https://www.encyclopedia.com/arts/news-wires-white-papers-and-books/comstock-anna-botsford"
+    },
+    {
+      "id": "src_comstock_wwh",
+      "kind": "biography",
+      "title": "Kristie Miller, 'Comstock, Anna Botsford (1854-1930)', Women in World History: A Biographical Encyclopedia (Gale; reproduced on Encyclopedia.com, read in full). Detailed biography drawing on her memoir, Needham (1946) and Ruby Bell Smith's history of the New York extension service: she was the only Cornell person at the New York conference on farm decline, was drafted to start the nature-study programme at first as a volunteer, wrote leaflets and negotiated its entry into the schools, was ranked first among extension courses in 1897, was made assistant professor in 1899 but lost the title the next year when trustees objected, wrote a novel under a pseudonym because it would be 'scandalous for a scientific woman', began the Handbook in 1909 when no commercial publisher would take it, and regained an assistant professorship in 1913 and a full chair in 1920. Admiring in tone and dependent on the same family of sources as the memoir.",
+      "url": "https://www.encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/comstock-anna-botsford-1854-1930"
+    },
+    {
+      "id": "src_comstock_handbook",
+      "kind": "archive",
+      "title": "Anna Botsford Comstock, Handbook of Nature-Study for Teachers and Parents, Based on the Cornell Nature-Study Leaflets (Ithaca: Comstock Publishing Company, 1911; Internet Archive scan of the 1912 printing, preface and opening chapters read). PRIMARY AND SELF-REPORTED: her own preface gives the history of the Cornell nature-study movement (the New York committee, Powell, Bailey as leader, Spencer, Mary Rogers Miller) and says the leaflet course fell to her in 1903; states that the lessons were rewritten from leaflets published 1903-1911, thanks the colleagues who contributed lessons and chapters, and admits 'inconsistencies, inaccuracies, and even blunders'. Used for what she did and for shared credit, not for how others saw her.",
+      "url": "https://archive.org/details/handbookofnatur00coms"
+    },
+    {
+      "id": "src_comstock_memoir",
+      "kind": "biography",
+      "title": "Anna Botsford Comstock, The Comstocks of Cornell: John Henry Comstock and Anna Botsford Comstock (Cornell University Press, 1953; open-access text read from the Internet Archive copy of the OAPEN edition, key chapters). PRIMARY, SELF-REPORTED AND EDITED: her memoir as shortened and edited by Glenn W. Herrick and Ruby Green Smith (Cornell Alumni Magazine reports the editor de-emphasised controversy and shifted the focus to her husband). Used for her own account of the 10 November 1898 appointment as assistant professor, the trustees' objection and her lecturer title at the same salary, the winter-1909 decision to write the Handbook against the discouragement of publishers, Bailey and her husband, its publication on 30 September 1911 and her full professorship (dated 1919 in the memoir, 1920 in the reference entries).",
+      "url": "https://archive.org/details/oapen-20.500.12657-62173"
+    },
+    {
+      "id": "src_comstock_stclair",
+      "kind": "institution",
+      "title": "Karen Penders St. Clair, 'Finding Anna: The Archival Search for Anna Botsford Comstock', project paper for the PhD in Horticulture, Cornell University, August 2017 (Cornell eCommons; searched in full and the chapters on the Handbook, the manuscript and the early nature-study educators read). INDEPENDENT ARCHIVAL SCHOLARSHIP from the Comstock papers: quotes the unpublished manuscript for the 10 November 1898 appointment as assistant professor, rescinded in 1899 by the trustees, and her lecturer title at the same salary; shows that the 1953 book heavily edited her manuscript and that the chapter behind the Handbook account is lost, so the 'defiant courage' wording survives only in the edited book; notes Bailey and her husband had said the Handbook would not profit and that its royalties later sustained the couple; records that Alice McCloskey, Spencer and others worked in the same programme and that some colleagues credited Spencer rather than Comstock with its spirit, and that there were conflicts between McCloskey and Comstock. Graduate project paper, not peer-reviewed, by the editor of the 2020 edition of her memoir.",
+      "url": "https://hdl.handle.net/1813/56958"
+    },
+    {
+      "id": "src_comstock_cam",
+      "kind": "press",
+      "title": "Beth Saulnier, 'Her Own Words', Cornell Alumni Magazine, March/April 2020 (read in full). Alumni-magazine feature on the 2020 restoration of her memoir by Karen Penders St. Clair: says the 1953 edition was heavily edited, quotes Morris Bishop's A History of Cornell describing her as 'a very intelligent person, original, decided, and humorous', quotes The 100 Most Notable Cornellians that Bailey was named head of the nature-study movement 'but Anna Comstock did much of the work', and reports that trustees objected to a woman professor. Institutional press, admiring and from the university she served.",
+      "url": "https://cornellalumnimagazine.com/her-own-words/"
+    },
+    {
+      "id": "src_comstock_bhl",
+      "kind": "institution",
+      "title": "Biodiversity Heritage Library blog, 'The Conservationism of a Nature Educator: Anna Botsford Comstock' (April 2020, read in full). Library-blog biography: describes her Quaker upbringing, the Cornell leaflets and her teaching method of observation with the five senses, and the Handbook of Nature Study as still in print in its 24th edition; frames her as a conservation educator. Interpretive and admiring; used only for the leaflet and Handbook context.",
+      "url": "https://blog.biodiversitylibrary.org/2020/08/anna-botsford-comstock"
+    },
+    {
+      "id": "src_comstock_britannica",
+      "kind": "biography",
+      "title": "Encyclopaedia Britannica, 'Anna Botsford Comstock' (read): illustrator, writer and educator; assistant to her husband (formally appointed during his USDA years 1879-81); degree in natural history 1885, wood engraving at Cooper Union, among the first four women admitted to Sigma Xi in 1888; engravings for the Manual for the Study of Insects (1895, more than 600 plates); appointed in 1895 to the New York State Committee for the Promotion of Agriculture, planned an experimental nature-study course, taught nature study at Cornell from 1897, lectured to teachers' and farmers' institutes, edited Nature-Study Review 1917-23. Short reference article, celebratory.",
+      "url": "https://www.britannica.com/biography/Anna-Botsford-Comstock"
+    }
+  ],
+  "rows": {
+    "persistence": {
+      "score": 62,
+      "confidence": 0.46,
+      "evidenceType": "inference",
+      "impact": "advantage",
+      "rationale": "[src_comstock_memoir, src_comstock_stclair, src_comstock_kohlstedt, src_comstock_wwh | 1898-1913 | autobiography (edited), archival thesis, reference biography, reference biography] After trustees ended her professorial title in 1898-99 she accepted the post of lecturer at the same salary and kept teaching and writing; she then wrote the Handbook of Nature Study in 1909-11 after publishers gave no encouragement and Bailey and her husband doubted it would pay, and she regained an assistant professorship in 1913. St. Clair confirms the appointment and demotion from her unpublished manuscript and the Handbook discouragement from the edited book (the manuscript chapter for it is lost). Both episodes still reach us through her own memoir and reference entries that rely on it. CONCENTRATION CORRECTION (agent): lowered from 66 / 0.54 strong inference to 62 / 0.46 inference because the evidence is one source family."
+    },
+    "proactive_agency": {
+      "score": 64,
+      "confidence": 0.5,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_comstock_wwh, src_comstock_handbook, src_comstock_memoir, src_comstock_kohlstedt | 1893-1911 | reference biography, her own preface, edited memoir, reference biography] She was the only Cornell person at the New York conference on farm decline and sat on the resulting Committee for the Promotion of Agriculture, began the nature-study work as a volunteer, took over the Home Nature-Study Course leaflets in 1903, and conceived the Handbook herself in winter 1909. Credit was shared: Bailey headed the programme, and Cornell's own account says she did much of the work. SELF-CALIBRATION (agent): lowered from 68 / 0.54 to 64 / 0.50 because several acts rest on her own preface and memoir and some were assignments, not self-started."
+    },
+    "independent_thinking": {
+      "score": 58,
+      "confidence": 0.4,
+      "evidenceType": "inference",
+      "impact": "advantage",
+      "rationale": "[src_comstock_memoir, src_comstock_stclair, src_comstock_kohlstedt | 1909-1911 | edited memoir, archival thesis, reference biography] She went ahead with the Handbook of Nature Study although Bailey and her husband doubted it would sell, writing in the 1953 edited memoir that she disagreed with their judgment (St. Clair notes the manuscript chapter is lost, so the wording survives only in the edited book), and Kohlstedt says she was not discouraged by their skepticism. One episode, mostly in her own account; the book's later success is not evidence about how she reasoned. CONCENTRATION CORRECTION (agent): lowered from 62 / 0.46 to 58 / 0.40 because a single self-reported episode supports it."
+    },
+    "collaboration": {
+      "score": 64,
+      "confidence": 0.5,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_comstock_wwh, src_comstock_kohlstedt, src_comstock_handbook, src_comstock_memoir | 1879-1911 | reference biography, reference biography, her own preface, edited memoir] She worked as her husband's assistant at the Department of Agriculture, illustrated his textbooks, was credited as junior author of the Manual for the Study of Insects and co-wrote Insect Life and How to Know the Butterflies; her Handbook preface credits colleagues who wrote lessons and chapters (Wilson, Hill, Straith, Spencer, Bailey). The 1953 memoir was edited toward her husband's story, so the picture of the partnership may be tilted. SELF-CALIBRATION (agent): lowered from 68 / 0.56 to 64 / 0.50 because the partnership is described mostly by admiring sources and her own preface."
+    },
+    "detail_orientation": {
+      "score": 60,
+      "confidence": 0.44,
+      "evidenceType": "inference",
+      "impact": "advantage",
+      "rationale": "[src_comstock_kohlstedt, src_comstock_wwh, src_comstock_britannica | 1885-1911 | reference biography, reference biography, reference article] Kohlstedt says her work was accurate, unlike much natural-history writing of the period, and often included taxonomic terms; she is quoted saying 'I always worked with the insect before me'. The number of engraved plates is output, not counted. CONCENTRATION CORRECTION (agent): lowered from 66 / 0.50 strong inference to 60 / 0.44 inference because the accuracy claim is one scholar's judgment plus her own statement."
+    },
+    "impact_motivation": {
+      "score": 64,
+      "confidence": 0.48,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_comstock_kohlstedt, src_comstock_wwh, src_comstock_handbook, src_comstock_britannica | 1893-1911 | reference biography, reference biography, her own preface, reference article] She began the nature-study work as a volunteer, travelled to teachers' institutes, summer schools and normal schools, wrote the Handbook for untrained teachers (preface), and in 1903 taught teachers from a Black high school in Lynchburg, Virginia; Kohlstedt quotes her aim to give pupils an outlook on all forms of life. Her motives come from her own statements and admiring biographers. SELF-CALIBRATION (agent): lowered from 68 / 0.52 to 64 / 0.48 because motive is inferred from admiring accounts."
+    },
+    "adaptability": {
+      "score": 58,
+      "confidence": 0.42,
+      "evidenceType": "inference",
+      "impact": "advantage",
+      "rationale": "[src_comstock_kohlstedt, src_comstock_memoir, src_comstock_britannica | 1879-1917 | reference biography, edited memoir, reference article] She moved from assistant and clerk to illustrator and wood engraver in the 1880s, to nature-study educator in the 1890s, and to editor of Nature-Study Review in 1917; in the memoir she writes that nature-study work 'engulfed' her time and upset her plans for drawing and engraving, so she let other things go. Kohlstedt calls the careers unplanned; no source shows how she handled setbacks within them. CONCENTRATION CORRECTION (agent): lowered from 62 / 0.48 strong inference to 58 / 0.42 inference because the characterization rests on one scholar and her own memoir."
+    }
+  },
+  "localization": {
+    "displayNames": {
+      "ko-KR": "안나 보츠퍼드 콤스톡"
+    }
+  },
+  "provenance": {
+    "createdAt": "2026-12-02T00:00:00Z",
+    "updatedAt": "2026-12-02T00:00:00Z",
+    "processedBy": "agent",
+    "notes": "portrait_preflight: PLAUSIBLE (Stage B) / lead DID NOT SURVIVE, REPLACED: the lead was the Library of Congress Bain Collection print (Commons 'Anna Botsford Comstock LCCN94508340.jpg'). The LOC item record, read through the public loc.gov JSON API (the item page returns 403), gives title 'Anna Botsford Comstock', note 'Autographed', created '[between 1904 and 1924]', rights 'No known restrictions on publication' and the Library's statement that it owns no rights, so the Commons date '1904' is unsupported and no first publication is documented (a photograph unpublished and made as late as 1924 would not yet be public domain); a second Bain negative (LCCN 2014716055) is dated between about 1920 and 1925. Also tried: the Cornell 'Nature Study Portrait' c.1900 (Cornell pages bot-walled, rights unread, unpublished), Technical World Magazine October 1906 (HathiTrust bot wall, not on the Internet Archive, Commons crop only 283 x 303), Nature-Study Review volumes and the Handbook (no portrait). REPLACEMENT: the photograph printed with her obituary in Cornell Alumni News vol. 33 no. 1, 18 September 1930, page 6, caption 'ANNA BOTSFORD COMSTOCK' directly under it, found through the Cornell eCommons item API (no bot wall). Rights basis (age only): published in the United States in 1930, so copyright ran 95 years and expired 31 December 2025; source country and United States are the same; photographer unknown (not credited) so there is no creator-death basis; any earlier publication would also be before 1931. HOLDER: eCommons item record has no licence or rights field; eCommons terms (read) say the site gives no default licence and users must comply with copyright; Cornell University Library's published policy (Hirtle 2009, read) no longer requires permission to publish public-domain items. The scan adds no claim. Sitter identity: the printed caption and the obituary beside it; the Library of Congress autographed print (thumbnail only) shows a similar white-haired woman. Limitations: small halftone (309 x 436 pixels, native, no upscaling); photograph undated. The same issue's obituary has errors (death date 31 August where other sources say 24 August, full professorship 1910), so it is used only for the portrait and not as a source for facts. KIND likeness. PREFLIGHT: QID VERIFIED LIVE (2026-12-02, Wikidata API) Q929588, human, label 'Anna Botsford Comstock', description 'American academic, artist, educator, conservationist (1854-1930)', born 1854-09-01, died 1930-08-24, citizen of the United States, no ko label or Korean Wikipedia article. REGION north_america, ERA 20th_century (career 1890s to 1920s; precedent Annie Jump Cannon, Aletta Jacobs), nationality US. KO NAME 안나 보츠퍼드 콤스톡 is a transliteration (none found): flagged for lead review. ATTRIBUTION: attributable (dated publications and appointments, her own memoir and preface, independent reference and archival scholarship), with SHARED CREDIT: Bailey led the Cornell nature-study movement, Spencer, Powell and Mary Rogers Miller built parts of it, and colleagues wrote lessons for the Handbook. CANONICAL SIGNIFICANCE SOURCE: Kohlstedt's entry in American Women Writers (via Encyclopedia.com). READ (8 sources besides Wikidata): Kohlstedt entry; Miller entry in Women in World History; Handbook of Nature-Study preface and opening chapters (1912 printing); The Comstocks of Cornell (1953 text, key chapters; heavily edited by Herrick); St. Clair 2017 'Finding Anna' (searched, key chapters read); Cornell Alumni Magazine 2020; Biodiversity Heritage Library blog; Britannica. Also read for context and not cited: Cornellians article by the same author, Entomology Today, NYBG blog (which gives a conflicting 1908 date). Bot-walled and not read: Cornell digital collections and finding aid, OAPEN, HathiTrust, JSTOR/Isis (Kohlstedt 2005), USDA blog, the 2020 definitive edition itself. INDEPENDENT BEHAVIOURAL FAMILIES: about 3 (Kohlstedt and Miller reference scholarship that rests on her memoir, Needham and Smith; St. Clair's archival work on the unpublished manuscript; Cornell institutional voice via Bishop and Notable Cornellians), plus her own preface and memoir as self-report. Sparse 7-row profile by design. CONFLICTS: first professor appointment 10 November 1898 (memoir, St. Clair's manuscript quote; trustee minutes 8 November 1898 per editor's footnote) versus 1899 (Miller, Cornell Alumni Magazine, St. Clair says rescinded 1899) versus 1897 (Entomology Today); full professorship 1920 (Kohlstedt, Miller, Cornell) versus 31 July 1919 (her memoir) versus 1910 (1930 obituary, wrong); Handbook 'almost 1,000' pages (Miller) versus 938 (editor's note). ZERO POLITICS: her detachment from suffrage is context only, unscored. SELF-CALIBRATION: all 7 rows lowered (4 for source concentration, 3 on self-calibration); nothing raised. Complexity: none needed (no well-documented harmful conduct found); her own preface admits inaccuracies in the Handbook."
+  },
+  "portrait": {
+    "status": "found",
+    "url": "/portraits/anna-botsford-comstock-unknown-1930.jpg",
+    "width": 309,
+    "height": 436,
+    "source": "Halftone photograph of Anna Botsford Comstock printed with the caption 'ANNA BOTSFORD COMSTOCK' beside her obituary on page 6 of Cornell Alumni News, vol. 33, no. 1 (Ithaca, N.Y., 18 September 1930), digitised by Cornell University Library in eCommons (hdl.handle.net/1813/26968). The portrait was cropped at its native size (309 x 436 pixels) from the 1278 x 1727 page image embedded in the PDF; not resized and not upscaled. The photographer is not credited and the photograph is undated.",
+    "license": "Public domain by age: published in the United States no later than 18 September 1930, so its United States copyright term (95 years from publication) ended on 31 December 2025; source country United States; photographer unknown; the digitised scan adds no copyright claim and the Cornell eCommons item carries no restriction or licence statement",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "attribution": "Photographer not credited; portrait of Anna Botsford Comstock printed in Cornell Alumni News, vol. 33, no. 1 (18 September 1930), p. 6; digitised by Cornell University Library (eCommons).",
+    "attributionUrl": "https://hdl.handle.net/1813/26968",
+    "creator": "Unknown photographer; reproduced in Cornell Alumni News (Ithaca, N.Y.)",
+    "date": "photograph undated (taken before 1930, probably in her later years); published 18 September 1930",
+    "kind": "likeness",
+    "sourcePageUrl": "https://hdl.handle.net/1813/26968"
+  }
+}

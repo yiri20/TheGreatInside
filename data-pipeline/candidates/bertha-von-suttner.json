@@ -1,0 +1,215 @@
+{
+  "schemaVersion": "candidate_v1",
+  "processingVersion": "scoring_rubric_v1",
+  "slug": "bertha-von-suttner",
+  "status": "evidence_approved",
+  "identity": {
+    "canonicalName": "Bertha von Suttner",
+    "aliases": [
+      "Bertha Freifrau von Suttner",
+      "Baroness Bertha von Suttner",
+      "Bertha Kinsky",
+      "Countess Bertha Kinsky von Wchinitz und Tettau"
+    ],
+    "wikidataId": "Q18456",
+    "birthYear": 1843,
+    "deathYear": 1914,
+    "isLiving": false,
+    "era": "19th_century",
+    "nationalityCodes": [
+      "AT"
+    ],
+    "regionCode": "central_europe"
+  },
+  "classification": {
+    "occupationIds": [
+      "writer",
+      "activist",
+      "editor"
+    ],
+    "fieldIds": [
+      "literature",
+      "social_reform",
+      "journalism"
+    ],
+    "impactDomains": [
+      "social",
+      "literary",
+      "cultural"
+    ],
+    "tagIds": [
+      "advocate",
+      "communicator",
+      "nobel_laureate",
+      "nonviolence",
+      "organizer"
+    ],
+    "archetypeIds": [
+      "social_influencer",
+      "institution_builder"
+    ],
+    "newTagProposals": []
+  },
+  "sources": [
+    {
+      "id": "src_suttner_wikidata",
+      "kind": "wikidata",
+      "title": "Bertha von Suttner (Q18456), verified live via the Wikidata API (2026-12-02): English label 'Bertha von Suttner', description 'Austrian novelist, radical (organizational) pacifist, editor', Korean label 베르타 폰 주트너, instance of human, born 1843-06-09, died 1914-06-21, citizenship Austria-Hungary and Austria; Korean Wikipedia article '베르타 폰 주트너'. Orientation only; not used as support for any row.",
+      "url": "https://www.wikidata.org/wiki/Q18456"
+    },
+    {
+      "id": "src_suttner_nobel",
+      "kind": "award_body",
+      "title": "Nobel Foundation, 'Bertha von Suttner - Biographical' on NobelPrize.org (read in full; a biographical note drawn from Irwin Abrams, Beatrix Kempf and Caroline Playne). CANONICAL SIGNIFICANCE SOURCE: raised in an aristocratic militaristic tradition she accepted without question for the first half of her life; the novel Die Waffen nieder (1889) made her an active leader of the peace movement; in 1891 she initiated the Austrian Peace Society and started the fund for the Bern Peace Bureau; from 1892 she edited with A. H. Fried the peace journal Die Waffen Nieder until 1899; she worked for the 1899 Hague conference and continued after her husband's death in 1902; Nobel Peace Prize 1905; a second lecture tour in the United States at almost seventy; honoured as 'generalissimo' at the 1913 congress in The Hague; died 21 June 1914. The Nobel Foundation also says her friendship with Alfred Nobel had an impact on the contents of his will. Award-body biography, admiring.",
+      "url": "https://www.nobelprize.org/prizes/peace/1905/suttner/biographical/"
+    },
+    {
+      "id": "src_suttner_oebl",
+      "kind": "biography",
+      "title": "Austrian Academy of Sciences, Oesterreichisches Biographisches Lexikon (ÖBL), 'Suttner, Bertha Freifrau von' by J. G. Lughofer, 2012 (German national biographical dictionary, read in full): upbringing, the Caucasus years and the writing there, the 1889 breakthrough with Die Waffen nieder, the 1891 call for an Austrian peace society that drew 2,000 members, her speech in Rome as the first woman in the great council hall on the Capitol and election as vice-president of the Bern Peace Bureau, editing the journal with Fried (1892-99), help with the German (1892) and Hungarian (1895) peace societies, forced sale of the family estate after her husband's death in 1902, lecture tours (United States 1904 and 1912, Germany 1905, Scandinavia 1906), Nobel Peace Prize 1905 and Andrew Carnegie's pension in 1912. Scholarly reference biography, independent of the Nobel Foundation text.",
+      "url": "https://www.biographien.ac.at/oebl/oebl_S/Suttner_Bertha_1843_1914.xml"
+    },
+    {
+      "id": "src_suttner_gale",
+      "kind": "biography",
+      "title": "Niles Holt, 'Suttner, Bertha von (1843-1914)', Women in World History: A Biographical Encyclopedia (Gale), on Encyclopedia.com (read in full). Her research for Die Waffen nieder (newspaper accounts of recent wars, interviews with veterans, government documents), publisher after publisher rejecting the novel, Nobel's letters to her and her correspondence urging him to fund peace work, her pacifism diverging from his belief that an arms race might bring peace, Fried's remark that she braved ridicule as a 'naive woman', her complaints that the Hague conferences were run by diplomats and soldiers, her publicity against anti-Semitism with her husband's league, her warnings about air war, and her travels to raise funds. Reference biography drawing on Kempf and Lengyel; it has two slips (it dates the Memoirs to 1901 and the second Hague conference to 1908) that are not used.",
+      "url": "https://www.encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/suttner-bertha-von-1843-1914"
+    },
+    {
+      "id": "src_suttner_ebsco",
+      "kind": "biography",
+      "title": "George Javor, 'Bertha von Suttner', EBSCO Research Starters, History, 2024 (read in full): early life and money troubles, the Caucasus years, Das Maschinenzeitalter published under the pseudonym 'Jemand', the publisher who demanded cuts and a new title for Die Waffen nieder and was refused, Tolstoy's comparison with Uncle Tom's Cabin, her election as president of the Austrian Peace Society in 1891 and the monthly journal with Fried, the first Hague Peace Conference, the Austrian union against anti-Semitism led day to day by her husband, her American tour of 1904 and the 1905 Nobel Peace Prize. Encyclopedia article; its account of the publisher episode follows her own Memoirs, and it says the journal was founded in 1891 where other sources say 1892.",
+      "url": "https://ebsco.com/research-starters/history/bertha-von-suttner"
+    },
+    {
+      "id": "src_suttner_snl",
+      "kind": "biography",
+      "title": "Anne Synnøve Simensen, 'Bertha von Suttner', Store norske leksikon (Norwegian national encyclopedia, read in full): the 1889 novel and the research behind it, its sales and translation, Tolstoy's comparison with Uncle Tom's Cabin, the Austrian peace society (1891) and the German one (1892), her invitation as the only woman to the annual meetings of the Inter-Parliamentary Union, where she was elected a vice-president, about eighty letters with Nobel in which she gave concrete advice on supporting the peace cause, and her role in his decision to include a peace prize. Independent Scandinavian encyclopedia written by the author of a book on Suttner and Nobel; it says she was 'medvirkende' (contributing), not decisive, in the prize.",
+      "url": "https://snl.no/Bertha_von_Suttner"
+    },
+    {
+      "id": "src_suttner_uw",
+      "kind": "institution",
+      "title": "University of Washington, 'Vienna 1900' course site, 'Bertha von Suttner: Biography' and 'Chronology' (both read in full). Biography based in part on Jutta Landa's study: the abuse she drew in Vienna ('Jew Bertha', 'Red Bertha', 'Peace Bertha'), the thirty novels and monthly journal, the Austrian Peace Society, the Hague conference in which she was marginalised and her description of the second Hague conference as no peace conference, her wide travel and the Carnegie pension of 1913. University course pages for students, with several date slips (Memoirs dated 1909, pension dated 1913) so used only for context and for the nature of the criticism she faced.",
+      "url": "https://depts.washington.edu/vienna/literature/suttner/suttner_bio.htm"
+    },
+    {
+      "id": "src_suttner_memoirs",
+      "kind": "archive",
+      "title": "Memoirs of Bertha von Suttner: The Records of an Eventful Life, authorized translation, volume I (Boston and London: Ginn and Company for the International School of Peace, 1910; copyright 1910 by Ginn and Company), scan of the Princeton Theological Seminary Library copy at the Internet Archive (title page, copyright page and frontispiece read in this scan; the chapter 'Die Waffen nieder' read in the Internet Archive text of the same edition). PRIMARY SOURCE and the sitter's own account: the frontispiece portrait is signed in facsimile 'Bertha v. Suttner'. In the chapter she says that her publisher asked her to have a statesman strike offensive passages and then to change the title, that she refused both, and that he gave way. Self-authored, so used only for the portrait and as a check on the publisher episode, not as independent behavioural evidence.",
+      "url": "https://archive.org/details/memoirsofberthav01sutt_0"
+    }
+  ],
+  "rows": {
+    "impact_motivation": {
+      "score": 78,
+      "confidence": 0.62,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_suttner_nobel, src_suttner_oebl, src_suttner_gale, src_suttner_ebsco, src_suttner_snl | 1889-1914 | award-body biography, reference biographies, encyclopedia articles] From 1889 she devoted a great part of her time, energy and writing to the peace cause: congresses, lecturing, recruiting members and writing only for peace after 1902, and a second American lecture tour at almost seventy (Nobel Foundation, ÖBL). Fried said she could have lived in luxury but chose to brave ridicule (Gale). SELF-CALIBRATION (agent): lowered from 82 / 0.68 to 78 / 0.62 because the encyclopedias all draw on the same few biographies (Kempf, Hamann, Playne) and her own Memoirs, so the sources are less independent than their number suggests."
+    },
+    "persistence": {
+      "score": 72,
+      "confidence": 0.56,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_suttner_nobel, src_suttner_oebl, src_suttner_gale, src_suttner_ebsco | 1889-1913 | award-body biography, reference biographies, encyclopedia articles] Publisher after publisher rejected her antiwar novel before it appeared (Gale, EBSCO); after her husband's death in 1902 and the forced sale of the family estate she moved to Vienna and carried on with arduous speaking tours until a congress at The Hague in 1913 (Nobel Foundation, ÖBL). Two distinct episodes in two decades. SELF-CALIBRATION (agent): lowered from 76 / 0.62 to 72 / 0.56 because the rejection story and the post-1902 narrative both come back to her Memoirs and the same biographies."
+    },
+    "proactive_agency": {
+      "score": 78,
+      "confidence": 0.62,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_suttner_nobel, src_suttner_oebl, src_suttner_snl, src_suttner_gale | 1889-1900 | award-body biography, reference biographies, encyclopedia] She started the Austrian Peace Society in 1891 (2,000 members followed her call), began the fund for the Bern Peace Bureau, helped found the German (1892) and Hungarian (1895) peace groups, and launched the journal Die Waffen Nieder with Fried in 1892 (Nobel Foundation, ÖBL). After the 1899 Hague conference she wrote articles and called meetings to promote the Permanent Court. SELF-CALIBRATION (agent): lowered from 80 / 0.66 to 78 / 0.62 because several of these were shared undertakings (the journal with Fried, the societies with local allies) and the sources do not separate her share."
+    },
+    "persuasiveness": {
+      "score": 66,
+      "confidence": 0.46,
+      "evidenceType": "inference",
+      "impact": "advantage",
+      "rationale": "[src_suttner_gale, src_suttner_snl, src_suttner_nobel | 1889-1905 | reference biography, encyclopedia, award-body biography] Her letters to Nobel gave concrete advice on peace work, and sources credit her with a part in his decision to include a peace prize, but they differ on how large it was (Gale: the individual most responsible; Nobel Foundation: friendship had an impact on the will; Store norske leksikon: contributing). Fried noted she spoke quietly and was invited for her ideas and sincerity (Gale). SELF-CALIBRATION (agent): lowered from 74 / 0.58 strong_inference to 66 / 0.46 inference because the main claim is an outcome (the prize) with disputed attribution, not a documented instance of her persuading a particular audience."
+    },
+    "conflict_tolerance": {
+      "score": 66,
+      "confidence": 0.52,
+      "evidenceType": "strong_inference",
+      "impact": "dual_edged",
+      "rationale": "[src_suttner_gale, src_suttner_ebsco, src_suttner_uw, src_suttner_memoirs | 1889-1907 | reference biography, encyclopedia article, university course site, own memoir] She refused a publisher's demand to cut the antiwar novel and to change its title (EBSCO, Gale, and her own Memoirs), wrote publicity for her husband's league against anti-Semitism (Gale), and faced name-calling in Vienna ('Jew Bertha', 'Red Bertha', 'Peace Bertha') while criticising the Hague conferences as run by diplomats and soldiers (Gale, University of Washington). Her stand cost her standing in some circles, so impact is dual-edged. SELF-CALIBRATION (agent): lowered from 70 / 0.58 to 66 / 0.52 because the publisher episode is self-reported (EBSCO paraphrases her memoir) and the anti-Semitism work is credited mainly to her husband."
+    },
+    "social_assertiveness": {
+      "score": 68,
+      "confidence": 0.54,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_suttner_oebl, src_suttner_gale, src_suttner_snl, src_suttner_uw | 1891-1907 | reference biographies, encyclopedia, university course site] She spoke in Rome in 1891 as the first woman in the great council hall on the Capitol and was elected vice-president of the Bern Peace Bureau (ÖBL), was often the only woman among diplomats, officers and jurists at congresses (ÖBL, Store norske leksikon), and said publicly that the Hague conference agenda had been set by diplomats and military men and that the second was no peace conference (Gale, University of Washington). Several settings and decades."
+    },
+    "independent_thinking": {
+      "score": 70,
+      "confidence": 0.54,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_suttner_nobel, src_suttner_gale, src_suttner_oebl, src_suttner_snl | 1883-1905 | award-body biography, reference biographies, encyclopedia] Born into a militaristic aristocratic family, she came to oppose its tradition and wrote critically about nationalism, the aristocracy, the schools and the double standard in Das Maschinenzeitalter (Gale, Store norske leksikon); she also differed from Alfred Nobel's view that an arms race could bring peace, holding that weapons only multiply death (Gale). SELF-CALIBRATION (agent): lowered from 74 / 0.60 to 70 / 0.54 because the departure from her family tradition is told mainly through her own writing and the disagreement with Nobel through one encyclopedia."
+    },
+    "belief_updating": {
+      "score": 66,
+      "confidence": 0.50,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_suttner_nobel, src_suttner_gale, src_suttner_ebsco, src_suttner_oebl | 1860s-1889 | award-body biography, reference biographies, encyclopedia article] She accepted the military tradition of her class without question for the first half of her life and opposed it in the second half (Nobel Foundation); after reading evolutionist authors and learning of the London peace association she added peace material to her book in 1889 and turned to the cause, and ÖBL places the formation of her pacifist belief in the Caucasus years. SELF-CALIBRATION (agent): lowered from 70 / 0.56 to 66 / 0.50 because the change of mind is known almost entirely from her own recollection as relayed by the biographers, and the sources place the key encounter differently (through a friend; in Paris)."
+    },
+    "leadership_drive": {
+      "score": 66,
+      "confidence": 0.52,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_suttner_nobel, src_suttner_oebl, src_suttner_gale, src_suttner_snl | 1891-1913 | award-body biography, reference biographies, encyclopedia] She was president of the Austrian Peace Society for a long time, vice-president of the Bern Peace Bureau (ÖBL) and a vice-president of the Inter-Parliamentary Union (Store norske leksikon), and by 1905 was thought to share leadership of the movement with Frederic Passy; in 1913 she was honoured as its 'generalissimo' (Nobel Foundation). SELF-CALIBRATION (agent): lowered from 70 / 0.56 to 66 / 0.52 because the strongest phrases ('generalissimo', shared leadership) are honorific descriptions rather than documented efforts to take or hold leadership."
+    },
+    "collaboration": {
+      "score": 66,
+      "confidence": 0.52,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_suttner_oebl, src_suttner_nobel, src_suttner_gale, src_suttner_snl | 1889-1913 | reference biographies, award-body biography, encyclopedia] She worked closely with the journalist Alfred Hermann Fried on the journal for seven years (ÖBL, Nobel Foundation), worked with her husband on the peace campaign and the Hague conference publicity, kept up a long correspondence with Alfred Nobel (about eighty letters, Store norske leksikon), and took part in joint committees such as the Anglo-German friendship committee (Nobel Foundation). Documented joint work; little on how she handled disagreement."
+    },
+    "resourcefulness": {
+      "score": 62,
+      "confidence": 0.48,
+      "evidenceType": "inference",
+      "impact": "advantage",
+      "rationale": "[src_suttner_nobel, src_suttner_oebl, src_suttner_gale | 1873-1912 | award-body biography, reference biographies] With the family fortune gone she worked as a governess and then in the Caucasus gave language and music lessons and began to sell stories and articles to papers, and later she travelled partly to raise funds for peace work and accepted a pension from Andrew Carnegie (ÖBL, Gale). SELF-CALIBRATION (agent): lowered from 66 / 0.52 strong_inference to 62 / 0.48 inference because the evidence is of circumstances she had to meet and funds she received, not of unusual improvisation, and rests on a few sources."
+    },
+    "adaptability": {
+      "score": 60,
+      "confidence": 0.46,
+      "evidenceType": "inference",
+      "impact": "advantage",
+      "rationale": "[src_suttner_nobel, src_suttner_oebl, src_suttner_ebsco | 1873-1905 | award-body biography, reference biography, encyclopedia article] She moved from governess to secretary to teacher and writer in exile in the Caucasus and, after the sale of the estate in 1902, began a new life in Vienna of travel and lecturing (Nobel Foundation, ÖBL). SELF-CALIBRATION (agent): lowered from 62 / 0.50 strong_inference to 60 / 0.46 inference because many of these moves were forced by family circumstances rather than chosen adjustments, and the sources do not describe how she handled them."
+    }
+  },
+  "localization": {
+    "displayNames": {
+      "ko-KR": "베르타 폰 주트너"
+    }
+  },
+  "portrait": {
+    "status": "found",
+    "url": "/portraits/bertha-von-suttner-unknown-1910.jpg",
+    "width": 718,
+    "height": 900,
+    "source": "Halftone frontispiece portrait of Bertha von Suttner in Memoirs of Bertha von Suttner: The Records of an Eventful Life, authorized translation, volume I (Boston and London: Ginn and Company for the International School of Peace, 1910; 'Copyright, 1910, by Ginn and Company, entered at Stationers' Hall'), above a facsimile signature reading 'Bertha v. Suttner'. The file is cropped from the Internet Archive page image (1578 x 2584 pixels) of the Princeton Theological Seminary Library copy (identifier memoirsofberthav01sutt_0, scanned by the Internet Archive in 2017) and downscaled to 718 x 900 with no upscaling. The photographer is not named in the book.",
+    "license": "Public domain in the United States: published in Boston in 1910 (before 1931) with a 1910 United States copyright notice by the publisher; the photographer is unidentified; the Internet Archive record for the Princeton copy states no rights of its own. No claim is made about the photograph's status in Austria or Germany, where the earliest publication (the German Memoiren, Stuttgart, 1909) and the photographer are not established.",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "attribution": "Unidentified photographer, frontispiece portrait of Bertha von Suttner in Memoirs of Bertha von Suttner, vol. 1 (Boston and London: Ginn and Company, 1910), signed in facsimile 'Bertha v. Suttner'. Scan of the Princeton Theological Seminary Library copy at the Internet Archive; cropped and downscaled.",
+    "attributionUrl": "https://archive.org/details/memoirsofberthav01sutt_0",
+    "creator": "Unidentified photographer (halftone printed in the book published by Ginn and Company, Boston and London)",
+    "date": "published 1910 (photograph from the sitter's lifetime, undated)",
+    "kind": "likeness",
+    "sourcePageUrl": "https://archive.org/details/memoirsofberthav01sutt_0"
+  },
+  "provenance": {
+    "createdAt": "2026-12-02T00:00:00Z",
+    "updatedAt": "2026-12-02T00:00:00Z",
+    "processedBy": "agent",
+    "notes": "portrait_preflight: PLAUSIBLE (Stage B) / LEAD REPLACED BY ITS NAMED FALLBACK: the Pietzner 1903/1906 photographs sit behind the bot-walled ANNO and Bildarchiv Austria records, which were not opened and were not bypassed; the Stage B fallback, the frontispiece of the 1910 Ginn Memoirs, was opened and verified. I first found it in the Google scan of the University of California copy (memoirsberthavo00unkngoog, 3184 x 4784 page, frontispiece after the blank leaves), then switched to a non-Google scan to avoid Google's scan guidelines: the Princeton Theological Seminary Library copy scanned by the Internet Archive (memoirsofberthav01sutt_0, 1578 x 2584 page, frontispiece followed by the title page and the copyright page 'Copyright, 1910, by Ginn and Company, entered at Stationers' Hall'). Sitter identity: the frontispiece carries a facsimile signature 'Bertha v. Suttner' in her own authorized memoir; the portrait agrees with the sitter's other published photographs seen at preflight. Photographer unidentified (the Commons note that it may be Pietzner was not verified and is not asserted). Rights basis: US publication 1910 with a US copyright notice by Ginn, so public domain in the United States by age; no creator-death basis; the Austrian and German status of the photograph is not established and no claim is made. The Internet Archive Princeton item states no rights; the Google copy's metadata says possible copyright status NOT_IN_COPYRIGHT, US, which is not relied on. KIND likeness. PREFLIGHT: QID VERIFIED LIVE (2026-12-02, Wikidata API) Q18456, label 'Bertha von Suttner', human, born 1843-06-09, died 1914-06-21, citizenship Austria-Hungary and Austria; ko label and Korean Wikipedia title 베르타 폰 주트너. REGION central_europe (precedent: Czech and Austrian entries), ERA 19th_century (novel 1889, peace work 1889-1914), nationality AT. VOCABULARY: occupations writer, activist, editor; fields literature, social_reform, journalism; tags advocate, communicator, nobel_laureate, nonviolence, organizer; archetypes social_influencer, institution_builder; impact domains social, literary, cultural. ATTRIBUTION: attributable (extensive published and archival record). CANONICAL SIGNIFICANCE SOURCE: Nobel Foundation biographical note (https://www.nobelprize.org/prizes/peace/1905/suttner/biographical/), cross-checked against ÖBL and Store norske leksikon. READ (7 sources besides Wikidata): Nobel Foundation (full), ÖBL (full), Gale Women in World History (full), EBSCO Research Starters (full), Store norske leksikon (full), University of Washington biography and chronology (full), Memoirs vol. I (front matter and the Die Waffen nieder chapter). Not opened: Hamann 2002 and 1996, Kempf, Playne, Abrams 1962, Biedermann (Nobel letters), Britannica (blocked), Cambridge Austrian History Yearbook article by Laurence (paywalled), ANNO. PERSPECTIVES: award-body biography; Austrian national biographical dictionary; US university-press-style encyclopedia (Gale) and EBSCO; Norwegian national encyclopedia by a Suttner-Nobel biographer; a university course site that records the abuse she drew in Vienna. Non-self behavioural sources: all except the Memoirs, but most share the lineage of Kempf, Hamann and the Memoirs. CONTRADICTIONS AND LIMITS: Fried's journal founding is 1891 in EBSCO, 1892 elsewhere; second Hague conference 1907 (Nobel Foundation, University of Washington) versus 1908 (Gale); Memoirs date 1901 (Gale), 1909 (ÖBL, University of Washington); United States tours 1904 and 1912 (ÖBL, Nobel Foundation) versus 1911 (Gale); Carnegie pension 1912 (ÖBL) versus 1913 (University of Washington); where she learned of the London peace association (through a friend, Nobel Foundation; in Paris, Gale and EBSCO); how large her part was in Nobel's decision to include a peace prize. The cards avoid these. No adversarial biography was read; the criticism she met is documented at the level of abuse (University of Washington) and complaints that she was marginalised at the Hague. MAJOR ACHIEVEMENT GATE: cards (1) Die Waffen nieder (1889), (2) the Austrian Peace Society and the journal with Fried, (3) the 1905 Nobel Peace Prize. SELF-CALIBRATION: 12 rows scored; 10 lowered (impact motivation, persistence, proactive agency, persuasiveness, conflict tolerance, independent thinking, belief updating, leadership drive, resourcefulness, adaptability). No row raised."
+  }
+}
