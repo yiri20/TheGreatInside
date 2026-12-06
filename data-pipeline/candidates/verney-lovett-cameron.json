@@ -1,0 +1,193 @@
+{
+  "schemaVersion": "candidate_v1",
+  "processingVersion": "scoring_rubric_v1",
+  "slug": "verney-lovett-cameron",
+  "status": "evidence_approved",
+  "identity": {
+    "canonicalName": "Verney Lovett Cameron",
+    "aliases": [
+      "Verney Cameron",
+      "Lovett Cameron",
+      "V. L. Cameron"
+    ],
+    "wikidataId": "Q919145",
+    "birthYear": 1844,
+    "deathYear": 1894,
+    "isLiving": false,
+    "era": "19th_century",
+    "nationalityCodes": [
+      "GB"
+    ],
+    "regionCode": "western_europe"
+  },
+  "classification": {
+    "occupationIds": [
+      "explorer",
+      "writer"
+    ],
+    "fieldIds": [
+      "exploration",
+      "business"
+    ],
+    "impactDomains": [
+      "historical",
+      "scientific"
+    ],
+    "tagIds": [
+      "explorer",
+      "field_researcher"
+    ],
+    "archetypeIds": [
+      "scientific_explorer"
+    ],
+    "newTagProposals": []
+  },
+  "sources": [
+    {
+      "id": "src_cameron_wikidata",
+      "kind": "wikidata",
+      "title": "Verney Lovett Cameron (Q919145), verified live via the Wikidata API (2026-12-05): English label 'Verney Lovett Cameron', description 'traveller from England (1844-1894)', instance of human, citizen of the United Kingdom, born 1 July 1844, died 24 March 1894 (Wikidata also carries year-only values), no Korean label and no Korean Wikipedia article. Orientation only; not used as support for any row.",
+      "url": "https://www.wikidata.org/wiki/Q919145"
+    },
+    {
+      "id": "src_cameron_dnb",
+      "kind": "biography",
+      "title": "Dictionary of National Biography, 1901 supplement, 'Cameron, Verney Lovett' by Charles Alexander Harris (Wikisource transcription; read in full). CANONICAL SIGNIFICANCE SOURCE: naval career and slave-trade suppression on the East African coast; volunteered to the Royal Geographical Society from Sheerness and was chosen in 1872 to lead the relief expedition to Livingstone; news of Livingstone's death at Unyanyembe altered his plans, Dillon and Murphy took the body to the coast and he went on alone; surveyed the southern part of Lake Tanganyika, sent Livingstone's papers and his own journals to the coast, reached Nyangwe on the Lualaba (which he took to be the Congo), was induced by Tippu Tip's presence to turn south, discovered the sources of the Zambezi, endured the 'enforced company of slavers', reached Katombela on 28 November 1875 and is named the first traveller to cross the breadth of Africa from sea to sea; later a journey through Asiatic Turkey (1878), the Gold Coast mission with Richard Burton (1882), company directorships, and death from a fall while hunting in March 1894. Period reference biography, admiring in tone (it calls his character 'remarkably unselfish' and his exploring 'marked by intense philanthropy') and drawn largely from his own writings, the Times and an interview.",
+      "url": "https://en.wikisource.org/wiki/Dictionary_of_National_Biography,_1901_supplement/Cameron,_Verney_Lovett"
+    },
+    {
+      "id": "src_cameron_eb1911",
+      "kind": "biography",
+      "title": "Encyclopaedia Britannica, eleventh edition (1911), 'Cameron, Verney Lovett' (Wikisource transcription and the same text on Cambridge Core; read in full). Reference entry: naval service and slave-trade suppression, command of the 1873 relief expedition, discovery of the Lukuga outlet of Lake Tanganyika, his belief that the Lualaba was the main stream of the Congo, the failure to obtain canoes at Nyangwe which it attributes to his refusal to countenance slavery, the tracing of the Congo-Zambezi watershed, arrival at the coast on 28 November 1875, the 1877 book with its suggestions for opening the continent (including the great lakes as a Cape-to-Cairo link), the 1878-79 Euphrates journey, the 1882 Burton mission, and death on 24 March 1894. Short, celebratory and derived from the same published accounts as the national biography.",
+      "url": "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Cameron,_Verney_Lovett"
+    },
+    {
+      "id": "src_cameron_mom",
+      "kind": "biography",
+      "title": "Thompson Cooper, biographical notice 'Commander Verney Lovett Cameron, C.B., D.C.L., African Explorer', in Men of Mark: a gallery of contemporary portraits, Third Series (London: Sampson Low, Marston, Searle and Rivington, 1878; Internet Archive scan of the Getty Research Institute copy, notice number 32; read). Contemporary notice written within two years of his return: first-class in all subjects in the lieutenant's examination, passed as French interpreter in 1865, senior lieutenant of HMS Star in the Abyssinian campaign, personally engaged in the capture of twenty slave dhows, leader of the Livingstone East Coast Expedition whose companions Dillon and Murphy and Moffat dropped out, a journey of nearly 3,000 miles on foot that found the central lake-and-river chain to be connected with the Congo, and the honours that followed. Laudatory period notice with no critical voice.",
+      "url": "https://archive.org/details/menofmarkgallery03lock"
+    },
+    {
+      "id": "src_cameron_across",
+      "kind": "archive",
+      "title": "Verney Lovett Cameron, Across Africa (2 vols, London: Daldy, Isbister, 1877; American edition New York: Harper and Brothers, 1877; Internet Archive full text of the Harper edition, read for the episodes cited). PRIMARY, SELF-AUTHORED NARRATIVE: the Nyangwe canoe negotiation in which he refused to pay in slaves (p. 266-267), his description of Tippu Tip's camp and its chained slaves (p. 280-281), his punishments of porters for theft, the chapters on Alvez and Coimbra and the slave raiding he saw in the caravan he travelled with (p. 349-353), the Lukuga chapter, the scurvy at the end of the journey and his closing chapter on the slave trade, commerce and colonisation of the Zambezi lands. Everything in it about his own conduct is his own account.",
+      "url": "https://archive.org/details/acrossafrica00came"
+    },
+    {
+      "id": "src_cameron_princeton",
+      "kind": "institution",
+      "title": "Princeton University Library, Rare Books Division, 'Verney Lovett Cameron, 1844-1894' (map and exploration web page on Across Africa, read in full). Library summary: naval service from age 13, the RGS decision to send him as an aid mission after Stanley found Livingstone, the hiring delays before leaving Kikoka in March 1873, learning of Livingstone's death at Tabora in October 1873, surveying Lake Tanganyika, the hostile Arab traders who blocked the way to testing the Lualaba-Congo question, the turn to the Congo-Zambezi watershed, scurvy on reaching the coast and the French hospital doctor at Benguela, and his book's proposal of commerce as a way to end the slave trade. Gives the Katombela arrival as 7 November 1875 where the national biography gives 28 November, so no day is carded. Library page drawn from the book.",
+      "url": "https://static-prod.lib.princeton.edu/visual_materials/maps/websites/africa/cameron/cameron.html"
+    },
+    {
+      "id": "src_cameron_ebsco",
+      "kind": "institution",
+      "title": "William Gahan, 'Exploration of Africa's Congo Basin', EBSCO Research Starters (2023; read). Modern research summary placing Cameron within Congo-basin exploration: sent in 1872 to find Livingstone, the Lukuga outlet, his correct conclusion that the Lualaba flowed into the Congo, the 1875 watershed journey noting copper in Katanga, agreements from several chiefs ceding land rights in return for protection, Britain's lack of interest and the use King Leopold II made of his exploration in forming the International African Association. Short reference overview, not an independent archival study.",
+      "url": "https://www.ebsco.com/research-starters/history/exploration-africas-congo-basin/"
+    },
+    {
+      "id": "src_cameron_rossi",
+      "kind": "institution",
+      "title": "Benedetta Rossi, 'An Abolitionist Vicious Circle: Slaving, Antislavery, and Violence on the Shores of Lake Tanganyika at the Onset of Colonial Occupation', Slavery and Abolition 45 (2024), pp. 870-910 (open-access scholarly article; read the passages on Tippu Tip and Cameron). INDEPENDENT SCHOLARLY VOICE: says Tippu Tip, in his own autobiography, agreed in 1874 to Cameron's request to accompany him and defend him against the people of Nyangwe and gave him men, and that Cameron's book confirms it; calls it paradoxical that 'the famous abolitionist' Cameron wrote apologetically of the chains on slaves in Tippu Tip's camp, quoting his sentence that they had a tolerably easy life and were well fed. Cites Tippu Tip's Maisha, the other side's account of the same encounter.",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11601041/"
+    }
+  ],
+  "rows": {
+    "persistence": {
+      "score": 72,
+      "confidence": 0.56,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_cameron_dnb, src_cameron_eb1911, src_cameron_princeton, src_cameron_across | 1873-1875 | period reference biography, reference encyclopedia, library page, self-authored narrative] After the relief mission lost its purpose with Livingstone's death and his two European companions went back to the coast, he went on alone for two more years, kept surveying Lake Tanganyika, and in the last stage made forced marches of 160 miles in four days to save his own life and send relief to his men (national biography); the library page and his own book add scurvy on arrival. Two separate episodes, but every source rests on his own narrative or accounts drawn from it, so the score is moderate. SELF-CALIBRATION (agent): lowered from 76 / 0.62 to 72 / 0.56 because all four sources derive from one narrative."
+    },
+    "adaptability": {
+      "score": 66,
+      "confidence": 0.5,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_cameron_dnb, src_cameron_eb1911, src_cameron_mom, src_cameron_princeton | 1873-1875 | period reference biography, reference encyclopedia, contemporary notice, library page] Two documented changes of plan: the news of Livingstone's death at Unyanyembe altered his plans and he chose to cross the continent instead of returning (national biography, Men of Mark, library page), and when no canoes could be had at Nyangwe he turned south-west along the Congo-Zambezi watershed (national biography, encyclopedia). The outcomes are well attested; the sources do not describe how he weighed the alternatives."
+    },
+    "risk_tolerance": {
+      "score": 62,
+      "confidence": 0.46,
+      "evidenceType": "inference",
+      "impact": "dual_edged",
+      "rationale": "[src_cameron_dnb, src_cameron_across | 1873-1875 | period reference biography, self-authored narrative] He pushed west of Tanganyika into country with no European route with a party of about sixty men, after leaving the coast with an incomplete carrier convoy, and he marched on through scurvy until he reached the coast; the narrative records heavy cost to his men and himself. Exposure is documented but he was acting under an official expedition, and no source describes his own weighing of risk. SELF-CALIBRATION (agent): lowered from 66 / 0.52 strong_inference to 62 / 0.46 inference because the evidence is a single long expedition told by one narrator."
+    },
+    "proactive_agency": {
+      "score": 66,
+      "confidence": 0.52,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_cameron_dnb, src_cameron_princeton, src_cameron_eb1911 | 1870-1882 | period reference biography, library page, reference encyclopedia] From a quiet posting at Sheerness he volunteered to the Royal Geographical Society to search for Livingstone, and when Stanley found Livingstone first the society still sent him on an aid mission; in 1878 he obtained leave to examine an overland route to India through Asiatic Turkey, and in 1882 joined the Gold Coast mission with Burton. The volunteering is stated by the national biography and the library page, the later journeys by the national biography and encyclopedia. SELF-CALIBRATION (agent): lowered from 70 / 0.58 to 66 / 0.52 because the 1870 volunteering and the 1878 leave rest on the national biography, itself drawn from his writings."
+    },
+    "curiosity": {
+      "score": 58,
+      "confidence": 0.44,
+      "evidenceType": "inference",
+      "impact": "advantage",
+      "rationale": "[src_cameron_dnb, src_cameron_eb1911, src_cameron_mom | 1873-1882 | period reference biography, reference encyclopedia, contemporary notice] He spent considerable time fixing the true shape of the southern part of Lake Tanganyika, traced its outflow to the Lukuga, and followed the Congo-Zambezi watershed rather than returning by the known route; in 1882 he collected specimens for Kew and the Natural History Museum (most spoiled or lost). The exploration was the task he was sent to do and the sources do not describe his own questions. SELF-CALIBRATION (agent): lowered from 62 / 0.5 strong_inference to 58 / 0.44 inference because the geographic work was his official brief."
+    },
+    "analytical_rigor": {
+      "score": 56,
+      "confidence": 0.42,
+      "evidenceType": "inference",
+      "impact": "advantage",
+      "rationale": "[src_cameron_dnb, src_cameron_mom, src_cameron_eb1911 | 1865-1882 | period reference biography, contemporary notice, reference encyclopedia] Men of Mark records a first-class in every subject at the lieutenant's examination and survey work in the Abyssinian campaign; the national biography records his determination of the lake's southern position, the plotting of the Ankobra river in 1882 and a route survey to Tarkwa. These are documented survey tasks, but no source describes how he tested his conclusions, and the Lualaba-Congo identification was a belief he did not follow to the sea."
+    },
+    "opportunity_sensing": {
+      "score": 58,
+      "confidence": 0.42,
+      "evidenceType": "inference",
+      "impact": "advantage",
+      "rationale": "[src_cameron_dnb, src_cameron_eb1911, src_cameron_ebsco | 1876-1894 | period reference biography, reference encyclopedia, research summary] After the crossing he proposed using the great lakes as a Cape-to-Cairo link, examined a Euphrates route to India in 1878-79, joined the 1882 mining mission to the Gold Coast, chaired two African companies, and claimed in 1894 to have originated the Cape-to-Cairo railway idea (the national biography reports the claim without testing it). Leopold II took up the Congo possibilities his journey opened (research summary). The claim to originality is his own and the sources do not show the schemes succeeding. SELF-CALIBRATION (agent): lowered from 62 / 0.46 to 58 / 0.42 because the originality claim is self-reported."
+    },
+    "collaboration": {
+      "score": 54,
+      "confidence": 0.4,
+      "evidenceType": "inference",
+      "impact": "advantage",
+      "rationale": "[src_cameron_rossi, src_cameron_across, src_cameron_dnb | 1873-1883 | scholarly article, self-authored narrative, period reference biography] A scholar working from Tippu Tip's own autobiography reports that in 1874 Cameron asked him to accompany him and defend him against the people of Nyangwe and that Tippu Tip agreed and gave him men, which Cameron's book confirms; he also wrote the 1883 Gold Coast book jointly with Burton. The Tippu Tip arrangement is a dependence on a slave-trading partner rather than a shared enterprise, and the other co-leader episodes show little detail."
+    },
+    "leadership_drive": {
+      "score": 60,
+      "confidence": 0.44,
+      "evidenceType": "inference",
+      "impact": "advantage",
+      "rationale": "[src_cameron_dnb, src_cameron_mom, src_cameron_across | 1873-1875 | period reference biography, contemporary notice, self-authored narrative] He was selected to lead the 1873 expedition, dismissed or flogged porters caught stealing, gave the men the option of turning back before the push west of Tanganyika and then marched on with sixty-two or sixty-three men (national biography and his own account). Leadership was a given of the post; the sources record his handling of men mainly in his own words. SELF-CALIBRATION (agent): lowered from 64 / 0.5 to 60 / 0.44 because command was assigned and the conduct is told by the leader himself."
+    },
+    "impact_motivation": {
+      "score": 58,
+      "confidence": 0.4,
+      "evidenceType": "inference",
+      "impact": "dual_edged",
+      "rationale": "[src_cameron_mom, src_cameron_across, src_cameron_eb1911, src_cameron_rossi | 1868-1877 | contemporary notice, self-authored narrative, reference encyclopedia, scholarly article] He served in suppressing the slave trade on the East African coast (Men of Mark counts twenty dhows), told Nyangwe canoe-owners who offered canoes for slaves that an Englishman could not deal in slaves, and ended his book asking whether the slave trade would be allowed to continue. Against this, the same narrative records his travelling in the caravans of slave traders and his mild words on chained slaves in Tippu Tip's camp, which a modern scholar calls paradoxical for an abolitionist. The national biography's 'intense philanthropy' is period praise, not an independent observation. SELF-CALIBRATION (agent): lowered from 62 / 0.44 to 58 / 0.4 because the stated aims rest on his own book and the national biography's praise."
+    }
+  },
+  "localization": {
+    "displayNames": {
+      "ko-KR": "버니 러빗 캐머런"
+    }
+  },
+  "portrait": {
+    "status": "found",
+    "url": "/portraits/verney-lovett-cameron-lock-and-whitfield-1878.jpg",
+    "width": 650,
+    "height": 1000,
+    "source": "Woodburytype photograph of Commander Verney Lovett Cameron by Lock and Whitfield (named on the object), printed on the plate captioned 'Commander Cameron' and facing the notice 'Commander Verney Lovett Cameron, C.B., D.C.L., African Explorer' (notice 32) in Men of Mark, Third Series, written by Thompson Cooper (London: Sampson Low, Marston, Searle and Rivington, 1878). Rijksmuseum, Amsterdam, object RP-F-2001-7-235C-32 (photomechanical print, page; Rijksmuseum dates it c. 1873 to in or before 1878). The file is the oval portrait and its printed caption cropped from the Rijksmuseum's 7214 x 4534 pixel scan of the open page spread and downscaled to 650 x 1000, with no upscaling.",
+    "license": "Public domain: published in London in 1878 (before 1931 in the United Kingdom and the United States; the photographers are a studio firm and the Rijksmuseum item record carries the Public Domain Mark and its policy lets such items be reused freely, including commercially, without permission)",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "attribution": "Lock and Whitfield, Commander Cameron, Woodburytype, in Thompson Cooper, Men of Mark, Third Series (London, 1878); Rijksmuseum, Amsterdam, RP-F-2001-7-235C-32 (cropped and downscaled).",
+    "attributionUrl": "http://hdl.handle.net/10934/RM0001.COLLECT.623314",
+    "creator": "Lock and Whitfield (London photographers); Woodburytype printed for Sampson Low, Marston, Searle and Rivington",
+    "date": "1878 (Men of Mark, Third Series; taken after his return in 1876)",
+    "kind": "likeness",
+    "sourcePageUrl": "http://hdl.handle.net/10934/RM0001.COLLECT.623314"
+  },
+  "provenance": {
+    "createdAt": "2026-12-05T00:00:00Z",
+    "updatedAt": "2026-12-05T00:00:00Z",
+    "processedBy": "agent",
+    "notes": "portrait_preflight: PLAUSIBLE (Stage B) / REPLACED by a holder-verified route. The lead was the St Andrews copy of the Lock and Whitfield print on Commons, whose source link is dead and which has no holder record. Replacement: the same Men of Mark Third Series plate in the Rijksmuseum (object RP-F-2001-7-235C-32, linked-art record read: title on object 'Commander Cameron', photographer 'Lock & Whitfield (mentioned on object)', Woodburytype, Public Domain Mark, metadata CC0, part of volume RP-F-2001-7-235C 'Men of mark'); the Rijksmuseum data policy page (data.rijksmuseum.nl/policy) was read and says freely usable public-domain material can be used including for commercial purposes without permission. IDENTITY: the printed caption 'COMMANDER CAMERON' sits under the portrait and the facing page is the notice for Commander Verney Lovett Cameron (visible in the Rijksmuseum scan); the Third Series title page (Internet Archive scan of the Getty copy, read) is dated 1878, says 'photographed from life by Lock and Whitfield' and lists Cameron as number 32 (the Getty copy's photographic plate is missing, a faint oval impression only, so the Rijksmuseum was the image source). The Rijksmuseum dates the print c. 1873 to in or before 1878; the 1878 publication is the date used, and the photograph itself cannot predate his 1876 return given his 1876 rank on the notice. AGE-ONLY PATH: earliest publication 1878, London, in Men of Mark Third Series; jurisdictions UK and US (pre-1931 publication); creators Lock and Whitfield (Samuel Robert Lock died 1881; the other partner's death year not established), the photograph was a studio publication so the term does not rest on a creator's death; the Rijksmuseum record and policy add no restriction and no claim of its own. A fee-for-reuse holder (NPG, BnF Gallica) was not used. KIND likeness: a Woodburytype of a lifetime sitting. REGION western_europe (British precedent). ERA 19th_century. KOREAN NAME: no Korean Wikipedia article or Wikidata ko label exists; 버니 러빗 캐머런 is a standard NIKL-style transliteration (Verney 버니, Lovett 러빗, Cameron 캐머런 as in 데이비드 캐머런), flagged for lead review. ATTRIBUTION: attributable (dated expedition, own narrative plus Tippu Tip's account via Rossi, contemporary reference notices). CANONICAL SIGNIFICANCE SOURCE: Dictionary of National Biography 1901 supplement entry by C. A. Harris (src_cameron_dnb). READ: DNB entry (full), 1911 Britannica entry (full), Men of Mark notice and title page (full), Princeton library page, EBSCO research starter, Rossi 2024 article (the Cameron passages and footnotes), and Across Africa (Internet Archive full text, the Lukuga, Nyangwe canoe, Tippu Tip camp, Alvez and Coimbra chapters and closing chapter). Wikipedia and Britannica online (403) not used. NOT OPENED: Riffenburgh's ODNB entry (paywalled), the Nature 1877 review (paywalled preview only), Tippu Tip's Maisha itself, Stanley, Pakenham, the RGS obituary. INDEPENDENT FAMILIES: (1) Cameron's own narrative and the library, encyclopedia and research-summary pages derived from it; (2) Victorian reference notices (DNB, Men of Mark, 1911 Britannica) built from his writings, the Times and official records; (3) modern scholarship (Rossi) working from Tippu Tip's own autobiography. Nearly all behavioural evidence for his conduct in Africa is therefore his own account, so every row is moderate and there is no row above 72. CONTRADICTIONS AND LIMITS: arrival date at Katombela (28 November in the DNB and 1911 Britannica, 7 November in the Princeton page and EBSCO) is not carded; Livingstone crossed Africa in 1854-56 at more southern latitudes, so the first-crossing claim is stated for the equatorial or central latitudes. COMPLEXITY (not in the file; reported to the lead): his own narrative records travelling with slave-raiding caravans and wording about chained slaves that a modern scholar finds paradoxical for an abolitionist. ZERO POLITICS: only exploration, writing and commercial schemes scored; his Congo and Cape-to-Cairo advocacy is not scored as colonial politics. SELF-CALIBRATION: persistence, risk_tolerance, proactive_agency, curiosity, opportunity_sensing, leadership_drive and impact_motivation lowered; adaptability, analytical_rigor and collaboration reviewed and kept. Initial values in notes/verney-lovett-cameron/rows_initial.json."
+  }
+}

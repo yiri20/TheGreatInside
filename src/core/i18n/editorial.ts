@@ -16661,6 +16661,516 @@ export const EDITORIAL_EN: Record<string, string> = {
     "Acting within the year, rather than only protesting, is consistent with the profile's proactive agency.",
   "yoshioka-yayoi.complexities.1":
     "During the Second World War, Yoshioka held leading posts in state-aligned women's organisations, including the national federation of young women's groups, and the scholar Yoko Watanabe describes her as a strong supporter of Japan's expansion who urged women to serve state policy. After the war she was purged from public office and teaching, from 1947 to 1951 according to Haiying Hou, and she returned as head of her university in 1952. Her university's own chronology does not mention the purge.",
+  "alice-hamilton.achievement.1":
+    "From 1910 Alice Hamilton directed the survey of industrial poisons for the Illinois Commission on Occupational Diseases, concentrating on lead. Her team traced cases through hospital and pharmacy records, home visits and factory inspections, and an Illinois law requiring safeguards and medical examinations in the lead trades followed. From 1911 she carried out a national study of lead hazards for the federal labor bureau, visiting all but three of the 25 white-lead works in the United States.",
+  "alice-hamilton.achievement.2":
+    "In 1919 Harvard appointed Hamilton assistant professor of industrial medicine, making her the first woman on its faculty. Colleagues asked her to accept conditions such as staying off the commencement platform and out of male-only clubs, and when she retired in 1935 she was still an assistant professor.",
+  "alice-hamilton.achievement.3":
+    "Her Industrial Poisons in the United States (1925) is described as the first American textbook on the subject, written mainly for physicians; it argued that occupational disease came from workplace exposure, not from the supposedly unhygienic habits of immigrant workers. Her Industrial Toxicology (1934) became a standard reference for workplace inspectors and was revised with Harriet Hardy in 1949.",
+  "alice-hamilton.moment.1":
+    "At the Surgeon General's May 1925 conference on leaded gasoline, Hamilton told the meeting she doubted that the public could be protected the way conditions inside a single factory could be controlled, and in a commentary afterward she wrote that she did not believe leaded gasoline could ever be made safe. The company suspended sales, and an expert committee found seven months later that there were no good grounds for prohibiting the fuel if its use were regulated. Daniel Stone's retellings add that she accused the fuel's promoters of murder, but they report her words differently.",
+  "alice-hamilton.interpretation.moment.1":
+    "Opposing the industry's leading figures in public, and by later accounts continuing after the committee's finding, is consistent with some tolerance for conflict; her own autobiography describes the same conference in conciliatory terms, so the confrontational details rest on later retellings.",
+  "alice-hamilton.moment.2":
+    "In her autobiography Hamilton recalls inspecting a new white-lead works that had fallen into poor housekeeping within months. When the manager took her criticism badly and the company's elderly head lived in another city, she wrote to his daughter, a friend of a schoolmate, asking whom she should appeal to. A representative of the firm called soon after, and she says the plant was put in order. This is her own account of an episode from her early survey years.",
+  "alice-hamilton.interpretation.moment.2":
+    "Finding an indirect route to someone with authority is consistent with the profile's resourcefulness, though the story is told only in her autobiography.",
+  "alice-hamilton.turning_point.1":
+    "A reference biography says that Hamilton, then a bacteriologist and Hull-House resident, had begun to doubt she would achieve anything significant in science when she read Sir Thomas Oliver's Dangerous Trades (1907). It showed her that Germany and England already inspected factories while the United States had almost no research on occupational disease. In 1908 she was appointed to the Illinois Commission on Occupational Diseases, and by 1915 she was regarded as the leading American authority on industrial disease.",
+  "alice-hamilton.interpretation.turning_point.1":
+    "Redirecting a research career toward a field with almost no American study is consistent with the profile's proactive agency, though the account of her doubts comes from a single reference biography.",
+  "alice-masaryk.achievement.1":
+    "In February 1919 Alice Masaryk became the first president of the new Czechoslovak Red Cross and led it until the German occupation in March 1939. Under her it moved beyond war relief into peacetime welfare work, beginning with a social survey of Prague carried out with American and Czech social workers. Sources differ on whether she was appointed by her father or elected as chairman at the 1 February 1919 preparatory meeting.",
+  "alice-masaryk.achievement.2":
+    "She helped build sociology and social work in the Czech lands. In 1911 she played a leading role in creating a Sociological Section at Charles University, with public lectures on urban problems such as housing, neglected children and alcoholism, and from 1916 she worked with Anna Berkovcova to establish the region's first school of social work. Berkovcova, who headed the school, credited Masaryk as its founder.",
+  "alice-masaryk.achievement.3":
+    "In 1928 she was elected president of the first International Conference of Social Work, the Social Work Fortnight in Paris, after chairing its organising committee in 1926 and 1927, and in 1932 she presided over the second conference in Frankfurt. A 2013 scholarly article describes the 1928 meeting as a precursor of later international social work organisations.",
+  "alice-masaryk.moment.1":
+    "In October 1915 Austrian authorities searching for her father's political papers arrested Alice Masaryk in Prague on a treason charge; after questioning she was taken to a prison in Vienna and released on 3 July 1916. The editor of her prison letters says she taught English and German to her cellmates. Accounts give eight or nine months of imprisonment and credit a letter campaign by American settlement leaders and United States diplomatic pressure for her release.",
+  "alice-masaryk.interpretation.moment.1":
+    "Held on a charge that carried the death penalty, she kept teaching in the cell; this is consistent with the profile's persistence, although the surviving accounts say little about her own reasoning.",
+  "alice-masaryk.moment.2":
+    "Soon after taking charge of the Red Cross she asked Mary McDowell, head resident of the University of Chicago Settlement where she had lived in 1904-05, to send an American team to help Czech welfare professionals survey the country's educational, health, recreational and welfare services. The survey was finished within about a year, and Hegar adds that Masaryk convened a council of public, university and religious leaders and wrote the introduction to the multi-volume report.",
+  "alice-masaryk.interpretation.moment.2":
+    "Drawing on Chicago colleagues, Czech professionals and public bodies at once is consistent with the profile's collaboration, although the accounts come mostly from a small group of sympathetic biographers and 1921 contemporaries.",
+  "alice-masaryk.turning_point.1":
+    "After her release in July 1916 the Austrian authorities barred her from teaching for the rest of the war, and she tutored privately. After the republic was proclaimed in October 1918 she sat in the Revolutionary National Assembly, and in February 1919 she took charge of the new Red Cross; Hegar says she soon left parliament to concentrate on it and that her father appointed her to the voluntary post. She moved from teacher and lecturer to head of a national organisation.",
+  "alice-masaryk.interpretation.turning_point.1":
+    "This is consistent with the profile's proactive agency, but the move owed much to her family position and to the new state's needs, so it is one reading among several.",
+  "amy-beach.achievement.1":
+    "On 30 October 1896 the Boston Symphony Orchestra, conducted by Emil Paur, premiered Amy Beach's \"Gaelic\" Symphony, which is widely described as the first symphony by an American woman. It draws on Irish folk tunes and dances, and the premiere drew divided reviews: one Boston critic derided the third movement, while the composer George Chadwick wrote that she would have to be counted among \"the boys\" of American composers.",
+  "amy-beach.achievement.2":
+    "Her Mass in E-flat was premiered by Boston's Handel and Haydn Society on 7 February 1892, the society's first performance of a work by a woman; the reference biography calls it the first mass by an American woman. She was then commissioned to write the Festival Jubilate for the dedication of the Woman's Building at the 1893 Chicago exposition, performed on 1 May 1893 with orchestra and a chorus of 300.",
+  "amy-beach.achievement.3":
+    "Beach premiered her Piano Concerto in C-sharp minor as soloist with the Boston Symphony on 6 April 1900; most Boston critics disliked it, including Philip Hale, though German critics later praised it. She also wrote chamber works such as the Violin Sonata (1896) and Piano Quintet (1907), which a concert-institution biography calls important markers in American chamber music, and songs such as \"The Year's at the Spring\", reported as her most popular.",
+  "amy-beach.moment.1":
+    "After one year of formal harmony and counterpoint in 1881-82, Beach taught herself the rest of composition and orchestration. The reference biography, the magazine biography and the liner notes report that she translated the orchestration treatises of Berlioz and Gevaert from French, wrote out Bach fugues from memory and compared them with the originals, and memorised whole symphony movements from full score.",
+  "amy-beach.interpretation.moment.1":
+    "Years of self-directed study without a teacher are consistent with the profile's mastery orientation, though the accounts largely retell one biographical tradition and her husband is also reported to have discouraged formal study.",
+  "amy-beach.moment.2":
+    "In the summer of 1921, at the MacDowell residency in New Hampshire, Beach transcribed the song of a hermit thrush into musical notation and built two piano pieces on it, \"A Hermit Thrush at Eve\" and \"A Hermit Thrush at Morn\". A note on her score says the bird calls are exact notations in the original keys, an octave lower, and the residency says she was the first to transcribe this song.",
+  "amy-beach.interpretation.moment.2":
+    "Careful notation of birdsong is consistent with a strong sensitivity to sound and its qualities; the residency's account of a childhood habit of transcribing birdsong comes from the residency itself and a scholar it quotes.",
+  "amy-beach.turning_point.1":
+    "On 2 December 1885 the 18-year-old Amy Cheney married the Boston surgeon Henry Harris Aubrey Beach, 24 years her senior, and began to use the name Mrs. H. H. A. Beach professionally. Accounts agree that she then limited her public playing and gave fees to charity while he encouraged her composing, though they differ on how strict the limit was; she began her Mass in 1886 and from then on her career centred on large-scale composition until she resumed concertising after his death in 1910.",
+  "amy-beach.interpretation.turning_point.1":
+    "Rebuilding a career around composition under outside limits is consistent with the profile's adaptability; sources differ on whether she chose or was instructed, so this shows a documented change of direction rather than her own preference.",
+  "amy-johnson.achievement.1":
+    "In May 1930 Amy Johnson, a 26-year-old former legal secretary with about 75 hours of flying experience, flew alone from Croydon to Darwin in a second-hand Gipsy Moth named Jason, covering roughly 11,000 miles in about 19 and a half days. She did not beat Bert Hinkler's 1928 record time, but she became the first woman to fly solo from England to Australia.",
+  "amy-johnson.achievement.2":
+    "In July 1931 she and her mentor Jack Humphreys flew from London to Tokyo in record time, reaching Moscow in about a day on the way. In November 1932 she flew solo from London to Cape Town faster than her husband Jim Mollison's earlier time, and in May 1936 she regained the Cape records, including the London-Cape Town-London round trip.",
+  "amy-johnson.achievement.3":
+    "By the end of 1929 she had qualified as a ground engineer, the first woman in Britain to do so, after learning aircraft maintenance from the London Aeroplane Club's chief mechanic Jack Humphreys. She later served as president of the Women's Engineering Society, which the Institution of Engineering and Technology's archive dates to 1935-37.",
+  "amy-johnson.moment.1":
+    "During the May 1930 flight, landing in monsoon weather, she came down on the playing fields of a technical college near Rangoon instead of the racecourse, breaking the propeller and a strut and tearing a wing. A forestry officer made a new strut overnight and students gave their shirts to recover the wing; she flew on, though the delay cost her the chance of beating Hinkler's time.",
+  "amy-johnson.interpretation.moment.1":
+    "Her decision to fly on after repeated damage, with repairs that depended largely on help from local people, is consistent with persistence under setbacks.",
+  "amy-johnson.moment.2":
+    "In December 1934 she told members of the Women's Engineering Society why the Comet had failed in the England-Melbourne air race and what ground organisation Britain needed. In January 1935 she proposed a debate motion that record-breaking flights no longer served a useful purpose, and her husband Jim Mollison spoke against it.",
+  "amy-johnson.interpretation.moment.2":
+    "This episode is consistent with a shift in her attention from personal records toward the infrastructure of aviation, though a debate proposer does not necessarily hold the proposed view.",
+  "amy-johnson.turning_point.1":
+    "Her landing at Darwin in May 1930 made her an international celebrity almost overnight, and the Daily Mail paid her 10,000 pounds on the understanding that she would undertake a long publicity tour of Britain. After about a month of public appearances she collapsed and the tour was abandoned. The reference biography adds that the fame gave her the financial independence to choose her aircraft and funding for later flights.",
+  "amy-johnson.interpretation.turning_point.1":
+    "The episode is consistent with her using fame to fund and choose later flights, while also showing that the public side of celebrity was a strain.",
+  "bert-williams.achievement.1":
+    "Bert Williams and his partner George Walker starred in In Dahomey, which opened in 1902 and is described as the first full-length Broadway musical written and performed by African Americans. The show reached London, where the pair performed for King Edward VII (sources give 1903 or 1904). A scholarly reference says it signalled a break from stereotypical images, while the reference biography adds that it still dealt in racial comedy that modern audiences find uncomfortable.",
+  "bert-williams.achievement.2":
+    "In 1910, after Walker became too ill to perform, Florenz Ziegfeld hired Williams for the Ziegfeld Follies, and the scholarly reference describes him as the first African American to appear in a regular full-length Broadway show. He appeared in the Follies in several editions through 1919 as one of its biggest stars, despite resistance from some of the white performers, and in 1918 he topped the bill at the New York Palace.",
+  "bert-williams.achievement.3":
+    "Working alone after Walker's illness, Williams built a hard-luck stage character and introduced songs such as \"I'm a Jonah Man\" and \"Nobody\" (words by Alex Rogers, music by Williams), and he became known for a silent pantomime poker game. He recorded for Victor from 1901 and made popular Columbia records in the 1910s; the Village Voice calls him the first Black artist to become a recording star, while the Library of Congress notes that other African American artists had also recorded in those years.",
+  "bert-williams.moment.1":
+    "At an 1895 performance in Detroit, according to the reference biography, Williams adopted burnt-cork blackface and sang a song of his own composition. It quotes his later recollection that the song \"went like a house on fire\" and that his sense of humour developed only when he could see himself as another person; another reference places his first use of burnt cork earlier, with the Mastodon Minstrels.",
+  "bert-williams.interpretation.moment.1":
+    "Turning a convention he did not choose into a stage character of his own is consistent with the profile's creative originality, though it worked inside the blackface convention, which scholars read in different ways, and the account is his own recollection as quoted by a biographer.",
+  "bert-williams.moment.2":
+    "In early 1922, touring in Under the Bamboo Tree, Williams was reportedly too ill to dress himself but would not close the show, fearing it would put the rest of the company out of work, according to American Heritage. The scholarly reference says his performance had to be cut short on 27 February, and he died of pneumonia on 4 March.",
+  "bert-williams.interpretation.moment.2":
+    "Continuing to work while seriously ill is consistent with the profile's persistence, which here also carried a cost; the account rests on one magazine profile and a scholarly summary.",
+  "bert-williams.turning_point.1":
+    "Walker's illness ended the Williams and Walker partnership of about 16 years: sources differ on when it began (about 1907 or 1909), and Walker died in January 1911. Williams went on alone, developed a fuller solo stage character, and in 1910 joined the Ziegfeld Follies, moving from an all-Black company to a mainly white Broadway revue.",
+  "bert-williams.interpretation.turning_point.1":
+    "Rebuilding his act and entering a new setting after losing his partner is consistent with the profile's adaptability; the sources differ on dates, and the Follies offer also depended on Ziegfeld's decision.",
+  "bert-williams.complexities.1":
+    "Williams performed in burnt-cork blackface throughout his career, in a stage tradition built on racial stereotypes that many people find uncomfortable today. Sources disagree about how to read this: one reference calls him in many ways a tragic figure who worked in a genre meant to degrade Black Americans, while others say his stage character moved away from the most degrading elements toward a more human comedy.",
+  "bhikaiji-cama.achievement.1":
+    "At the International Socialist Congress in Stuttgart in August 1907, Bhikaiji Cama, a Parsi woman from Bombay then living in Europe, addressed the delegates against British rule and displayed a flag of Indian independence. She is credited with the first display of an Indian national flag abroad, and the flag is described as part of the template for the later tricolour.",
+  "bhikaiji-cama.achievement.2":
+    "From 1909 she made her Paris home a base for Indian exiles. She launched the paper Bande Mataram with Har Dayal, had it printed in Geneva to avoid prosecution for sedition, and helped pay for the second printing of Savarkar's book on the 1857 rising and for the campaign over his return to British custody.",
+  "bhikaiji-cama.achievement.3":
+    "She tied the Indian cause to European socialists and feminists. She joined the French Socialist Party, kept contact with Irish, Egyptian, Polish and Russian exiles, and became a friend of the Russian exile Mikhail Pavlovich and, through him, of Maxim Gorky, who asked her in September 1912 to write on the role of Indian women in the freedom struggle.",
+  "bhikaiji-cama.moment.1":
+    "In an article printed in a New York magazine in December 1907, she wrote that she had once belonged to the Moderate party, as her husband and some relatives still did, and had come to believe that Britain held too much power. The editor's note introducing it said she was visiting the United States to create feeling against British rule in India.",
+  "bhikaiji-cama.interpretation.moment.1":
+    "Breaking openly with moderate relatives and saying so before an American audience is consistent with tolerance for conflict, though this is her own account.",
+  "bhikaiji-cama.moment.2":
+    "In 1910 the British government asked France to extradite her. France refused, and her property in India was confiscated. Her paper kept appearing, and a 1918 British Indian government inquiry quotes its issues of 1911.",
+  "bhikaiji-cama.interpretation.moment.2":
+    "Carrying on after the extradition request and the loss of her property is consistent with an ability to keep going under official pressure, though part of the record comes from hostile official files.",
+  "bhikaiji-cama.turning_point.1":
+    "She nursed plague patients in Bombay and fell ill herself, and in 1901-02 she went to Britain for treatment. There she met Dadabhai Naoroji and Shyamji Krishnavarma, worked on Naoroji's unsuccessful 1906 election campaign, and moved toward the more radical Indian Home Rule Society and India House.",
+  "bhikaiji-cama.interpretation.turning_point.1":
+    "The move from relief work to political commitment is consistent with a strong motivation to change conditions for others, though the plague service rests partly on her own statement.",
+  "bhikaiji-cama.complexities.1":
+    "Her Paris paper Bande Mataram also printed calls for political violence. A 1918 British Indian government inquiry quotes its April 1911 issue as urging that Englishmen be killed wherever the chance arose, without distinction between officials and private people, and says that in July 1911 Cama herself argued that recent assassinations accorded with the Bhagavad Gita. The report is an adversarial source and does not say who wrote the April article; a historian's account of the exiles' arms-smuggling plans does not tie her to them.",
+  "carter-g-woodson.achievement.1":
+    "In September 1915 Carter G. Woodson and several colleagues founded the Association for the Study of Negro Life and History in Chicago to collect documents and promote scholarship on African American life, a subject that mainstream historical bodies of the time largely left out. In 1916 he began the Journal of Negro History, which he edited until his death in 1950; the association and the journal continue today as ASALH and the Journal of African American History.",
+  "carter-g-woodson.achievement.2":
+    "In February 1926 he launched Negro History Week, timed to the birthdays of Abraham Lincoln and Frederick Douglass, and worked with teachers and school boards, preparing curriculum materials and \"Negro History Kits\" for classrooms. The observance was extended to a full month in 1976 and became Black History Month.",
+  "carter-g-woodson.achievement.3":
+    "In 1921 he founded the Associated Publishers to issue books by Black authors that other publishers would not take on. His The Negro in Our History (1922) was later adapted for elementary and high school readers, and The Mis-Education of the Negro (1933) criticised the education given to Black Americans. In 1937 he added the Negro History Bulletin for schoolchildren and teachers.",
+  "carter-g-woodson.moment.1":
+    "At Howard University, where he was dean of liberal arts in 1919-20, the president, J. Stanley Durkee, wanted him to monitor attendance at chapel. According to Charles H. Wesley's recollection, written in 1975, Woodson refused and Durkee became angry.",
+  "carter-g-woodson.interpretation.moment.1":
+    "This rests on a single recollection written decades later, so it offers a modest illustration of tolerance for conflict with authority rather than a measure of how he handled disagreements generally.",
+  "carter-g-woodson.moment.2":
+    "During the 1920s the association received thousands of dollars from the Carnegie and Rosenwald funds and three Rockefeller trusts. Historian Pero Gaglo Dagbovie writes that Woodson formally severed ties with white philanthropists in 1933 and turned to Black readers and communities for support; in a 1936 letter to Arthur Spingarn he wrote that few whites now helped because he and the association were too independent.",
+  "carter-g-woodson.interpretation.moment.2":
+    "The episode is consistent with a strong need for autonomy; Dagbovie also links the decision to the association's financial strain after his death, so the independence carried a cost.",
+  "carter-g-woodson.turning_point.1":
+    "In 1922 Woodson retired from teaching, after serving as a dean at West Virginia Collegiate Institute, to devote himself fully to the association, research, writing and mentoring younger historians. On 18 July 1922 he bought the house at 1538 Ninth Street NW in Washington, which became the association's headquarters, with his own rooms on the third floor, where he lived until his death in 1950.",
+  "carter-g-woodson.interpretation.turning_point.1":
+    "The change from a salaried academic career to running the association full time is consistent with a strong motivation to have an effect through history rather than personal advancement; the sources describe the choice but not his reasons beyond his own statements.",
+  "christina-rossetti.achievement.1":
+    "Goblin Market and Other Poems, published by Macmillan in 1862, was Christina Rossetti's first commercially published volume and established her as a significant voice in Victorian poetry. Its title poem, a fairy-tale narrative of two sisters tempted by goblin fruit, is her best known; critics have read it as a moral and religious allegory and in many other ways. The book drew favourable notices in many periodicals.",
+  "christina-rossetti.achievement.2":
+    "Rossetti's sonnet sequence Monna Innominata, in A Pageant and Other Poems (1881), is a set of fourteen sonnets titled 'A Sonnet of Sonnets'. It reverses the medieval tradition of the silent beloved by letting the unnamed lady speak her own love. Poetry Foundation counts it among the most important poems of her maturity.",
+  "christina-rossetti.achievement.3":
+    "Beyond her adult lyrics, Rossetti wrote Sing-Song (1872), verse for children illustrated by Arthur Hughes, and six volumes of devotional prose, from Annus Domini (1874) to The Face of the Deep (1892). Poetry Foundation says more than half of her poetry is devotional, and that in her lifetime opinion was divided over whether she or Elizabeth Barrett Browning was the greatest woman poet of the age.",
+  "christina-rossetti.moment.1":
+    "In early 1859 Rossetti began volunteering at the St Mary Magdalene Penitentiary in Highgate, a charity shelter that sought to reform 'fallen' women. She was known there as 'Sister Christina', wore a black habit-like uniform with a veil and lived at the house while on duty. A scholarly note says she volunteered until 1870 and that the work influenced poems including Goblin Market and Cousin Kate.",
+  "christina-rossetti.interpretation.moment.1":
+    "More than a decade of volunteer service is consistent with a sense of duty toward others, though in 1870 she wrote that it was not in her to turn to politics or philanthropy, so her motive is left open.",
+  "christina-rossetti.moment.2":
+    "In March 1865 Rossetti answered her brother Dante Gabriel's harsh criticism of her poem 'The Iniquity of the Fathers upon the Children', about illegitimacy, with a letter defending a woman poet's right to such subjects, while agreeing that women's writing on social matters often seems unreal. The poem appeared in The Prince's Progress and Other Poems (1866).",
+  "christina-rossetti.interpretation.moment.2":
+    "Standing by a poem against her brother's objection is consistent with some tolerance for disagreement, though the exchange was private correspondence with a close relative.",
+  "christina-rossetti.turning_point.1":
+    "In January 1861 John Ruskin told Dante Gabriel Rossetti that Goblin Market was too full of 'quaintnesses and offences' to publish and that his sister should practise regular metre. Almost simultaneously Macmillan's Magazine accepted her poem 'Up-hill', and in 1862 Macmillan published Goblin Market and Other Poems with its irregular metre, which established her as a significant Victorian poet.",
+  "christina-rossetti.interpretation.turning_point.1":
+    "Going on to publish the book with its irregular metre is consistent with persistence after a hostile judgement, though her brother carried the submission and the magazine's interest opened the way.",
+  "delia-akeley.achievement.1":
+    "After her 1923 divorce from Carl Akeley, Delia Akeley led two Brooklyn Museum expeditions to Africa, in 1924-25 and from November 1929. On the first trip she travelled with a small party of African porters and no white companion and spent months in an Ituri forest Pygmy village recording heights, weights, diet and customs and sent her findings to the museum. Reference biographies date the end of the first journey to 3 September 1925, when she reached the west coast; the second trip was cut short by five months of rain.",
+  "delia-akeley.achievement.2":
+    "On the Field Museum's 1905-06 Kenya expedition she shot the larger of the two bull elephants that Carl Akeley later mounted as the Fighting African Elephants, which still stand in Stanley Field Hall. On the American Museum of Natural History expedition of 1909-11 she shot a young bull in March 1911 that became the 'Rear Guard' of the museum's African Hall herd, according to a 2023 scholarly article.",
+  "delia-akeley.achievement.3":
+    "Her observations of a pet vervet monkey became J.T., Jr.: The Biography of an African Monkey, published by Macmillan in 1928, and her African travels the book Jungle Portraits (1930). A reference biography says her efforts to communicate with monkeys anticipated later primate research, though she was not a trained scientist.",
+  "delia-akeley.moment.1":
+    "In June 1910 an elephant mauled Carl Akeley on Mount Kenya. In his own 1923 account, runners brought word to Delia in camp, she sent for a doctor and set out around midnight, her guides lost the way, and she reached him after daybreak, guided by the sound of his signal gun. She then nursed him through roughly three months in bed.",
+  "delia-akeley.interpretation.moment.1":
+    "The episode, told by her husband and checked by a scholar against his journals, is consistent with the profile's perseverance, though the later accounts by Delia and by Mary Jobe Akeley differ in what they credit to whom.",
+  "delia-akeley.moment.2":
+    "In planning her 1924 Brooklyn Museum expedition she wrote that a woman who travelled without an armed escort and lived in the villages could befriend the women and gather reliable information on tribal customs. She set out with a small party of African porters and no white companion, and after two months without word a Brooklyn newspaper reported her lost.",
+  "delia-akeley.interpretation.moment.2":
+    "The plan rests largely on her own account of her reasoning; it sits alongside the profile's need for autonomy and its tolerance of risk, without showing how she weighed the dangers.",
+  "delia-akeley.turning_point.1":
+    "Delia and Carl Akeley separated in 1918, the year she went to Europe to assist the war effort, and their divorce was finalised on 23 March 1923. Soon afterwards the Brooklyn Museum announced that she would lead its next African expedition, and she moved from assisting on her husband's expeditions to directing her own.",
+  "delia-akeley.interpretation.turning_point.1":
+    "A 2023 scholarly article suggests that without the divorce she would probably have remained a partner rather than a leader; that reading is consistent with the profile's proactive agency but is one interpretation among others.",
+  "elsie-inglis.achievement.1":
+    "In August 1914 she proposed to the Scottish Federation of Women's Suffrage Societies that it equip a hospital staffed entirely by women. When the War Office declined, the plan was offered to the Allies instead, and as the Scottish Women's Hospitals for Foreign Service it grew into a network of women-run units serving in France, Serbia, Corsica, Russia and Romania. She launched the national appeal at the Kingsway Hall in London on 20 October 1914, and the official history records about 449,000 pounds raised by the end of the war.",
+  "elsie-inglis.achievement.2":
+    "In Edinburgh she opened a nursing home for working women in 1901 and, in 1904, the Hospice in the High Street, a maternity hospital staffed by women doctors with an operating theatre and eight beds, placed close to the homes of the poor mothers it served. It became a training centre for midwives, and the 1918 memoir calls it the only maternity centre in Scotland run by women.",
+  "elsie-inglis.achievement.3":
+    "In 1915 she led a unit in Serbia. When Austro-German forces overran the country that autumn, she and her colleagues chose to stay with the sick and wounded and were taken prisoner; they worked in a Serbian military hospital until they were sent home in February 1916. She then raised a new unit of about eighty women for the Serbian division on the Romanian-Russian front, sailed by way of Archangel in 1916, and was still directing it when she left Russia with the Serbian troops in the autumn of 1917. She died at Newcastle on 26 November 1917, the day after landing.",
+  "elsie-inglis.moment.1":
+    "In late 1915, in the Serbian town of Krushevatz, Dr. Hutchison, leader of another Scottish unit, found Inglis's unit working in hospital corridors with its equipment gone, more than twenty people living and sleeping in one room. Inglis's own letter from the same weeks reports that her unit and Dr. Hollway's had taken charge of an overflow ward of about 300 wounded and that the Serbian director had put the hospital's sanitation and laundry into their hands.",
+  "elsie-inglis.interpretation.moment.1":
+    "The scene is consistent with making do with whatever was at hand, though it is reported by a fellow unit leader who was admiring and by Inglis's own letter.",
+  "elsie-inglis.moment.2":
+    "Mrs. Haverfield, who saw her work, recalled in Balfour's memoir that at Galatz, at the end of the Romanian retreat of late 1916, Inglis and her doctors and nurses operated and dressed wounds for fifty-eight hours out of sixty-three. When told how long she had worked, Inglis said it was all due to Mrs. Milne, the cook, who kept them supplied with hot soup.",
+  "elsie-inglis.interpretation.moment.2":
+    "The episode is consistent with sustained endurance under pressure and with sharing credit, but it is one witness's recollection in a memoir written by her admirers.",
+  "elsie-inglis.turning_point.1":
+    "After war broke out in 1914 she tried to put women doctors at the service of the army. In her biographer's account, an official told her, 'My good lady, go home and sit still'; the Edinburgh university page says the reply came from the army medical service in Edinburgh. By 12 August the Scottish suffrage federation's minutes show her proposing a women-staffed hospital, and by October the plan had been taken up by the National Union of Women's Suffrage Societies and offered to the French and Serbian authorities, who accepted it. Her work moved from the Edinburgh practice and the suffrage campaign to leading women's hospitals abroad.",
+  "elsie-inglis.interpretation.turning_point.1":
+    "The sequence is consistent with proactive agency: when one route closed she opened another through the suffrage organisations she already worked with. The organising was shared with a large committee, and the main accounts come from that circle.",
+  "henry-ossawa-tanner.achievement.1":
+    "Working in France from 1891, Henry Ossawa Tanner became the first African American painter to win international acclaim, chiefly through religious paintings that curators describe as giving biblical scenes a modern, intimate treatment. His Resurrection of Lazarus won a medal at the 1897 Paris Salon and was bought by the French state for the Musée du Luxembourg.",
+  "henry-ossawa-tanner.achievement.2":
+    "In 1893 and 1894 Tanner painted The Banjo Lesson and The Thankful Poor, quiet scenes of an older Black man with a boy. They are among the few pictures of African American life he made and remain his best known; The Banjo Lesson is now at Hampton University Museum. Curator Anna Marley says such paintings were not well received in the Paris salons, and he built his career on religious subjects.",
+  "henry-ossawa-tanner.achievement.3":
+    "France made Tanner a chevalier of the Legion of Honor in 1923, and in 1927 he became a full academician of the National Academy of Design, the first African American to receive that honor. Young Black artists, among them Palmer Hayden and William H. Johnson, visited him in Paris during his later years.",
+  "henry-ossawa-tanner.moment.1":
+    "In the fall of 1890 an exhibition of Tanner's work in Cincinnati sold nothing, and his patrons Bishop and Mrs. Hartzell bought the whole collection. With that money he sailed on 4 January 1891 intending to study in Rome, but after a week in Paris he stayed there and enrolled at the Académie Julian.",
+  "henry-ossawa-tanner.interpretation.moment.1":
+    "Crossing the Atlantic after a failed sale and a barely paying business is consistent with willingness to stake his chances on study abroad, though his patrons' purchase cushioned the risk.",
+  "henry-ossawa-tanner.moment.2":
+    "In 1917, during the First World War, Tanner became a lieutenant in the Farm Service Bureau of the American Red Cross and led a campaign to plant a vegetable garden around a military hospital so recovering soldiers could help grow the food. In the fall of 1918 he joined the Bureau of Publicity and sketched scenes of the war.",
+  "henry-ossawa-tanner.interpretation.moment.2":
+    "Taking up hospital garden work at an age that kept him from soldiering is consistent with a wish to be useful beyond his own painting, though this account rests on a single biographical thread.",
+  "henry-ossawa-tanner.turning_point.1":
+    "Tanner's first official recognition came with an honorable mention at the 1896 Salon for Daniel in the Lions' Den. He later wrote that it gave him courage and settled his choice to bring a few pictures to a finished state rather than produce many. The next year The Resurrection of Lazarus won a Salon medal and was bought by the French state, and his career turned to religious painting.",
+  "henry-ossawa-tanner.interpretation.turning_point.1":
+    "His own account of preferring a few finished pictures to many is consistent with a mastery-minded approach to his work, though it is his recollection and curators also point to market and Salon success.",
+  "hermila-galindo.achievement.1":
+    "Hermila Galindo, a stenography teacher from Durango who became Venustiano Carranza's private secretary, was the most prominent feminist of the Mexican Revolution. In September 1915 she founded and directed the weekly Mujer Moderna, which defended women's rights, including the vote, and the Constitutionalist cause.",
+  "hermila-galindo.achievement.2":
+    "In December 1916 she sent the Constituent Congress at Queretaro a petition asking that women's political rights be recognised in the new constitution. It was read on 12 December and rejected, but historian Gabriela Cano notes that, apart from one proposal by General Silvestre Gonzalez, hers was the only one to put women's suffrage before the Congress.",
+  "hermila-galindo.achievement.3":
+    "She stood as a candidate for federal deputy in Mexico City's fifth electoral district, the first woman in Mexico to contest an elected office, at a time when women had no recognised right to vote or stand. She was never seated, and Cano says her stated aims were to show public demand for the vote and to leave a precedent.",
+  "hermila-galindo.achievement.4":
+    "In 1919 she published La Doctrina Carranza y el acercamiento indolatino, which presents the foreign-policy principles of Carranza's government (non-intervention, the equality and autonomy of nations, Latin American unity) as a continental doctrine. An Oxford blog post calls it the first analysis of Mexican foreign policy written by a woman; earlier she had given six lectures in Havana for the Constitutionalist government.",
+  "hermila-galindo.moment.1":
+    "Her paper 'La mujer en el porvenir', read at the First Feminist Congress in Yucatan in January 1916 in her absence, called for sex education and equal rights and was condemned as immoral. For the Second Congress that November she wrote a text four times as long, mostly defending herself, which Elena Torres read. Scholar Laura Orellana shows that the first paper rests on long passages taken from August Bebel's book, as she acknowledged in her defence.",
+  "hermila-galindo.interpretation.moment.1":
+    "The episode is consistent with tolerance for conflict, since she answered the charge at length rather than withdrawing. But both texts reached the congresses through other readers, so her conduct face to face is not documented.",
+  "hermila-galindo.moment.2":
+    "In February 1917 she wrote to the voters of Mexico City's fifth district that she had chosen that district over the eighth because she wanted opponents strong enough that their strength would honour a victory or ennoble a defeat. She called the task dangerous, named customs and traditions as her strongest adversaries, and began her programme with the interests of mothers and children.",
+  "hermila-galindo.interpretation.moment.2":
+    "Choosing a contest she could lose is consistent with a willingness to take social risk. It is her own campaign address, so rhetoric may be mixed in.",
+  "hermila-galindo.turning_point.1":
+    "In August 1914 she gave the welcome speech to Carranza for the Club Abraham Gonzalez as he entered Mexico City, and he invited her to become his private secretary and took her to Veracruz. There she began writing for the Constitutionalist paper El Pueblo and, in March 1915, declared her feminism in a lecture.",
+  "hermila-galindo.interpretation.turning_point.1":
+    "Her platform opened through Carranza's patronage: scholars note lecture tours paid by his government and by governors, and argue that her feminism cannot be separated from her backing for his faction. After his murder in May 1920 she withdrew from public life. This is consistent with initiative that was entangled with outside patronage.",
+  "hilma-af-klint.achievement.1":
+    "From 1906 to 1915 Hilma af Klint painted The Paintings for the Temple, a cycle of 193 large works of spirals, circles, letters and symbols that give up representation for abstraction. Museum and scholarly accounts date the cycle several years before the first abstract paintings of Wassily Kandinsky, Kazimir Malevich and Piet Mondrian. Whether she was the first abstract painter is debated: she credited spirit guides with the work, and the spiritualist Georgiana Houghton made abstract drawings in the 1860s.",
+  "hilma-af-klint.achievement.2":
+    "She kept the abstract works out of public view, and in a will of 1932 she asked that they not be shown until at least twenty years after her death. They were first shown in public in 1986 in a Los Angeles exhibition of spiritual abstraction, were the subject of a Moderna Museet retrospective in Stockholm in 2013, and drew about 600,000 visitors to the Guggenheim Museum in 2018-19, a record for the museum.",
+  "hilma-af-klint.moment.1":
+    "In 1931 she sketched a spiral-shaped temple to be built on the island of Ven to house the paintings, and in 1932 she marked her notebooks, including the Blue Books that hold miniature copies of every Temple painting, with an X to show they were not to be opened until twenty years after her death. Her will also asked that the roughly 1,300 abstract works be kept together.",
+  "hilma-af-klint.interpretation.moment.1":
+    "The steps are consistent with long-range planning for how the work would be received, though they also kept it from view for decades. The reason given, that the world was not yet ready, comes from her own notes as reported by the Foundation.",
+  "hilma-af-klint.moment.2":
+    "In 1920 she travelled to Dornach, Switzerland, with her companion Thomasine Andersson, taking ten Blue Books with miniature copies of the Temple paintings to show Rudolf Steiner. In 1924 she wrote to him asking where her paintings could be of use; according to her own lecture notes he told her not to destroy them because they could be of use. In 1928 she showed Temple works at a spiritual-science conference in London, but the Art Newspaper reports that neither the Dornach copies nor the London showing led to sustained interest.",
+  "hilma-af-klint.interpretation.moment.2":
+    "The attempts are consistent with an active effort to find a home for the work within the one community she trusted. They were aimed at that community alone, and the Foundation chronology, which records most of them, is itself partisan.",
+  "hilma-af-klint.turning_point.1":
+    "By April 1908 she had painted 111 of the Temple paintings in about seventeen months. That year her mother went blind and she gave up her studio, and she met Rudolf Steiner in Stockholm; later accounts say he advised her not to show the works for fifty years, though they differ on what was said and when. She stopped work on the cycle for years (the Foundation and the London Review of Books say four, the Swedish lexicon one), then resumed in 1912 and completed all 193 paintings in 1915.",
+  "hilma-af-klint.interpretation.turning_point.1":
+    "The resumption is consistent with persistence over a long project. The sources disagree on how long she paused and why, so the pause itself is not read as a trait.",
+  "isadora-duncan.achievement.1":
+    "Duncan danced barefoot in loose tunics, in solo, plotless dances set to concert music by composers such as Beethoven and Gluck, and she rejected the corset, the point shoe and ballet's set combinations of steps. Reference works count her among the founders of modern dance, and a scholarly study of her 1908-1911 concerts with Walter Damrosch's orchestra judges that her insistence on dancing to concert masterworks cleared a path for later dance and choreography.",
+  "isadora-duncan.achievement.2":
+    "In 1904 she opened a school for young girls at Grunewald, near Berlin, and paid much of its budget from her own earnings (about 12,000 of 26,000 marks in 1906-07). She later ran schools at Bellevue, near Paris, and in Moscow. None of the schools lasted, but her most gifted Grunewald pupils, called the Isadorables, toured with her, and the first school produced students who stayed with her and carried on her work.",
+  "isadora-duncan.moment.1":
+    "After a Broadway run in August 1908 that she later called a flat failure, Duncan broke her contract with her manager. Walter Damrosch then came to her loft and offered a contract of his own; she arranged passage to Europe for the day after the first concerts in case they failed, but the 6-7 November 1908 concerts with his New York Symphony Orchestra at the Metropolitan Opera House were sold out. She went on to fifteen more concerts in eight cities, ending in Hartford on 30 December.",
+  "isadora-duncan.interpretation.moment.1":
+    "The episode is consistent with a willingness to try again after a public failure, though she had also arranged a way out, and the second chance was Damrosch's offer rather than her own initiative.",
+  "isadora-duncan.moment.2":
+    "On her American tour of 1922-23, after dancing Marche Slave in Boston, Duncan seized the red scarf on her costume, baring more of her body than usual, and shouted, \"This is red! So am I!\" Boston's mayor, James Curley, banned further performances in the city, and the federal Departments of Labor, Justice and State looked into whether she had Soviet ties.",
+  "isadora-duncan.interpretation.moment.2":
+    "The scene is consistent with a readiness to answer official disapproval with open defiance. It rests on one reference biography relaying press reports, and she later told reporters they had ruined her tour.",
+  "isadora-duncan.turning_point.1":
+    "In spring 1921 Duncan accepted an invitation from Leonid Krasin, head of the Soviet trade commission, to set up a school in Russia, writing that she wanted a studio for her pupils and to dance for working people for nothing. She reached Moscow in July 1921 and was given a mansion and about fifty pupils, but the government withdrew its support within a month. In May 1922 she married the poet Sergei Esenin in a civil ceremony that made her a Soviet citizen, and on reaching the United States that autumn she was held by immigration officers who suspected her of being a Communist spy.",
+  "isadora-duncan.interpretation.turning_point.1":
+    "The move is consistent with a strong commitment to having a school even at the cost of her standing in the West. The sources show her stated hopes but do not establish all of her reasons.",
+  "isadora-duncan.complexities.1":
+    "Duncan's own writing includes racial language. In My Life (1927) she wrote that the American dance she imagined would have nothing in it of 'the sensual convulsion of the Negro', and she described a 1915 New York jazz orchestra as making 'barbarous yaps and cries'. The scholar Anne Gittinger argues that such passages limited her stated aim of dance for 'the masses' to people she saw as worthy by race and class.",
+  "ishikawa-takuboku.achievement.1":
+    "Ishikawa Takuboku's A Handful of Sand (1910), a collection of 551 poems, made him a popular poet. The poems keep the traditional tanka form but use vivid, untraditional language, and everyday modern objects such as trains take the place of conventional seasonal imagery. A college bulletin article adds that he printed every poem in three lines, two poems to a page.",
+  "ishikawa-takuboku.achievement.2":
+    "His Romaji Diary, written in Roman letters during his Tokyo years and first published in full in 1954, is regarded as his most famous prose work and records his emotional and intellectual life with unusual candor. Sad Toys, his last collection of poems, appeared in 1912, two months after he died of tuberculosis at 26.",
+  "ishikawa-takuboku.moment.1":
+    "In 1906 he became a substitute teacher at the school in his home village of Shibutami. According to a Japan Society review summarizing Donald Keene's biography, he was dissatisfied with how the school was run and called on the principal to resign; when the principal refused, he resigned himself and went to Hokkaido in 1907.",
+  "ishikawa-takuboku.interpretation.moment.1":
+    "The episode is consistent with a willingness to press a workplace dispute, though it rests on one reviewer's summary and another account says he left the village as if driven out.",
+  "ishikawa-takuboku.moment.2":
+    "A magazine column says he was always short of money and made a memo of 64 debts totalling 1,372.50 yen (the date of the memo is not given). It adds that at the Asahi Shimbun he was paid about 25 yen a month as a proofreader, about 30 with the night allowance, and from 1910 earned 10 yen more for selecting poems for the paper's new poetry column.",
+  "ishikawa-takuboku.interpretation.moment.2":
+    "The memo is consistent with this profile's low rating for discipline, though it also shows he kept an exact written record of what he owed.",
+  "ishikawa-takuboku.turning_point.1":
+    "In 1902, shortly before graduating from Morioka Middle School, Takuboku left and went to Tokyo, where he met the poets Yosano Tekkan and Akiko; that year his tanka appeared in the magazine Myojo. Sources give different reasons for leaving: the National Diet Library column links it to a cheating incident, while the Poetry Foundation and a timeline say he left to pursue poetry. He never finished formal education and afterwards lived by writing and odd jobs.",
+  "ishikawa-takuboku.interpretation.turning_point.1":
+    "Leaving school for a literary life is consistent with the profile's tolerance for risk, though the sources disagree on his reasons, and later moves also reflect need.",
+  "jack-johnson.achievement.1":
+    "On 26 December 1908 in Sydney, Jack Johnson stopped the Canadian champion Tommy Burns in the 14th round to become the first African American heavyweight champion of the world. Earlier champions had refused to meet Black challengers, and Burns agreed only after a promoter guaranteed him $30,000, of which Johnson's share was reported as $5,000.",
+  "jack-johnson.achievement.2":
+    "On 4 July 1910 in Reno, Nevada, he defended the title against the retired former champion Jim Jeffries, who had been brought back to win it for white fighters; the fight ended in the 15th round and deadly race riots followed across the country. Historian Gerald Early writes that while he was champion the American press covered him more than all other notable Black men combined.",
+  "jack-johnson.moment.1":
+    "In early 1901 the veteran Joe Choynski was brought to Galveston and knocked Johnson out in the third round; both men were arrested because boxing was illegal in Texas and spent 23 days in jail, where they sparred for visitors. According to the Burns site, Choynski told him that a man who could move like that should never have to take a punch.",
+  "jack-johnson.interpretation.moment.1":
+    "Only one quoted remark supports this episode, so it offers a modest illustration of the profile's mastery orientation rather than a firm measure of how he trained.",
+  "jack-johnson.moment.2":
+    "In the years before the 1908 title fight Johnson and his manager Sam Fitzpatrick followed Tommy Burns from America to England and then to Australia, after Burns had avoided a match, until the promoter Hugh McIntosh offered Burns $30,000. A 1909 pamphlet published by the Police Gazette's owner said no boxer had shown such perseverance in following a champion, though it credits Fitzpatrick with much of the chase.",
+  "jack-johnson.interpretation.moment.2":
+    "The pursuit was shared with his manager and described by a pro-Johnson promoter, so it is consistent with the profile's perseverance without showing it was his alone.",
+  "jack-johnson.turning_point.1":
+    "In May 1913 an all-white federal jury in Chicago convicted Johnson under the Mann Act of transporting Belle Schreiber from Pittsburgh to Chicago in 1910, and on 4 June he was sentenced to a year and a day. Free pending appeal, he left the United States in late June, spent seven years abroad, lost the title to Jess Willard in Havana in April 1915, and surrendered on 20 July 1920 to serve his sentence at Leavenworth. President Donald Trump granted him a posthumous pardon on 24 May 2018.",
+  "jack-johnson.interpretation.turning_point.1":
+    "The sources describe how he left but not how he weighed the choice. Historians read the prosecution as racially motivated, and the pardon followed that view; his departure is consistent with this profile's risk tolerance, but it is only one reading of the episode.",
+  "jack-johnson.complexities.1":
+    "Johnson's 1913 Mann Act conviction is widely seen by historians as a racially motivated prosecution, and he was pardoned in 2018. His private conduct is also documented: the biography behind the Ken Burns film reports that in December 1910 he beat his partner Etta Duryea badly enough that she was hospitalised, though the couple later blamed her injuries on a fall from a streetcar, and that another companion, Belle Schreiber, left him twice after violent quarrels.",
+  "jane-digby.achievement.1":
+    "From her marriage under Muslim law to the Mezrab sheikh Medjuel in 1854 until her death at Damascus in 1881, she lived as a Western woman inside a Bedouin tribe's world, dividing the year between a house at Damascus and the tribe's desert tents. Isabel Burton, who knew her as a friend in 1870, describes this life first-hand, and Edwin Pears, who visited in 1876, was told that her husband's Bedouins were devoted to her.",
+  "jane-digby.achievement.2":
+    "She was a linguist and a painter. The biography credits her with nine languages, and in Syria she painted watercolours; Pears, a keen watercolourist himself, saw her desert paintings in her Damascus house in 1876 and was told by the painter Karl Haag that she had considerable talent in watercolours.",
+  "jane-digby.moment.1":
+    "In late 1876 Edwin Pears called at her Damascus house with a banker who came to pay her income. Pears, told she had refused to see Europeans for two or three years, looked at the paintings on the wall, praised one that caught the atmosphere of the desert, and she told him she had painted it. She then invited him to tea every day for the week he stayed.",
+  "jane-digby.interpretation.moment.1":
+    "The exchange is consistent with her taking her own painting seriously enough to engage a visitor who understood it, though it is one brief visit recorded by the visitor himself.",
+  "jane-digby.moment.2":
+    "Isabel Burton, the British consul's wife at Damascus in 1870, wrote that Lady Ellenborough lived half the year in a house just within the city gates and the other half in the Bedouin tents, where she milked the camels and served her husband, while at Damascus she lived a semi-European life.",
+  "jane-digby.interpretation.moment.2":
+    "The account is consistent with an ability to live fully in two quite different settings. It comes from a friendly first-hand witness who also records her own prejudiced reaction to the husband.",
+  "jane-digby.turning_point.1":
+    "In April 1853, at 46, she sailed to Syria on a horse-buying journey, landed at Beirut and set out by caravan toward Damascus and Palmyra. The terms of the Bedouin escort she hired from the Mezrab tribe were negotiated with Medjuel, whom she married under Muslim law in 1854, and she made Syria her home for the rest of her life.",
+  "jane-digby.interpretation.turning_point.1":
+    "The journey is consistent with a self-directed change of life, though the sources do not say whether she planned to stay and the account comes largely from one biographical tradition.",
+  "kishida-toshiko.achievement.1":
+    "From 1882 Kishida Toshiko, a former tutor in Chinese classics to Empress Haruko and the first commoner in that post, toured Japan speaking for women's rights and girls' education within the Freedom and People's Rights Movement. Her April 1882 Osaka debut is reported to have drawn more than 2,000 listeners, and she is widely described as modern Japan's first woman orator.",
+  "kishida-toshiko.achievement.2":
+    "In 1884 she published 'To My Sisters', a ten-part essay in the Liberal Party newspaper Jiyu no Tomoshibi, which one scholar counts as the first Japanese essay on women's rights. It argued for equal rights and took up women's suffrage, a subject that the better-known male advocates of women's education of the time avoided.",
+  "kishida-toshiko.achievement.3":
+    "After marrying the Liberal Party leader Nakajima Nobuyuki in 1884 she taught at girls' schools, including the Ferris school in Yokohama, and wrote essays, novels and diaries. Her novels include Zenaku no Chimata (1887) and Sankan no Meika (1889); her diaries were published after her death in 1903.",
+  "kishida-toshiko.moment.1":
+    "On 12 October 1883 at Otsu she gave the speech known as 'Daughters in Boxes' at a meeting notified as an academic lecture. Police treated it as a political speech in breach of the Assembly Ordinance and as an insult to an official, sent her that night to a pretrial prison, and she was later fined. At trial she accepted the general sense of the police transcript but contested details and maintained that she had not made a political speech; the widely quoted pamphlet of the same title is probably not hers.",
+  "kishida-toshiko.interpretation.moment.1":
+    "Disputing the political charge in court rather than yielding is consistent with tolerance for conflict, though the record shows one confrontation rather than a pattern.",
+  "kishida-toshiko.moment.2":
+    "Fukuda Hideko, later an activist for women's rights herself, recalled that Kishida's lecture tour reached her town in Okayama with a three-day meeting in a hall with no space left, and that during Kishida's stay local women organised a women's association.",
+  "kishida-toshiko.interpretation.moment.2":
+    "The recollection is consistent with persuasive public speaking, but it is one admiring memoir written about twenty years afterwards.",
+  "kishida-toshiko.turning_point.1":
+    "After the 1883 arrest, and as later rules barred women from political activity, she moved from the platform to writing and teaching. The ten-part essay of 1884 followed her release, and from 1887 she taught at the Ferris school and wrote for the women's magazine Jogaku zasshi.",
+  "kishida-toshiko.interpretation.turning_point.1":
+    "Changing the means once one was closed, while keeping the aim, is consistent with an ability to adapt, although one scholar warns against reading the shift as a retreat from her views.",
+  "lewis-latimer.achievement.1":
+    "In 1882 Lewis Latimer patented a process for manufacturing carbon filaments (U.S. Patent 252,386), a process he developed while working for the U.S. Electric Lighting Company under Hiram Maxim. It is reported as wrapping the filaments in cardboard envelopes to reduce breakage during manufacture. The Lemelson-MIT profile stresses that he did not invent the light bulb but a process that made carbon filaments more practical and affordable.",
+  "lewis-latimer.achievement.2":
+    "Latimer began as a draftsman at a Boston patent firm and from about 1885 worked for the Edison electric companies, moving to their legal department around 1889, where he made drawings for court exhibits, inspected plants and testified in patent cases. He recalled drawing for a Bell telephone application at the Boston firm, but the Rutgers essay notes that it is unclear which patent he meant and that no supporting evidence has been found in Bell's papers or the patents.",
+  "lewis-latimer.achievement.3":
+    "In 1890 Latimer published Incandescent Electric Lighting: A Practical Description of the Edison System, a plain-language account of how the lamp works. The Rutgers essay says he was chosen to revise and update an earlier 1881 book on the subject. In 1918 he became a founding member of the Edison Pioneers, the only Black member of the original group.",
+  "lewis-latimer.moment.1":
+    "In 1882 he was sent to London to set up a lamp factory for the Maxim company's partner. According to the USPTO feature and IEEE Spectrum, many workers resented being trained and supervised by a Black man; in his own words, quoted there, he and his assistant were 'in hot water from the first moment to the end'. IEEE Spectrum says he had the factory running in about nine months.",
+  "lewis-latimer.interpretation.moment.1":
+    "Finishing the assignment under open resistance is consistent with the profile's persistence, though the accounts rely on his own recollection and a museum-based retelling.",
+  "lewis-latimer.moment.2":
+    "As an office boy at a Boston patent firm after the Civil War, Latimer watched the firm's draftsmen, bought his own drafting tools and practised in his free time, according to the USPTO feature and IEEE Spectrum. IEEE adds that he showed his employers a set of patent sketches, and the partners made him their draftsman when the previous one resigned.",
+  "lewis-latimer.interpretation.moment.2":
+    "Teaching himself a skilled trade outside working hours is consistent with the profile's mastery orientation; the origin story is largely his own account, repeated by later writers.",
+  "lewis-latimer.turning_point.1":
+    "In 1879 or 1880 (sources differ), Latimer was doing a short drafting job at a machine shop in Bridgeport, Connecticut, when Hiram Maxim, chief engineer of the U.S. Electric Lighting Company, hired him as draftsman and private secretary. The Rutgers essay calls the Bridgeport period a turning point in his career: he moved from patent drawings in Boston into the new electric lighting industry, which led to his own patents and later to the Edison companies.",
+  "lewis-latimer.interpretation.turning_point.1":
+    "Taking a chance opening and learning a new industry within a few years is consistent with the profile's adaptability, although the account of the meeting comes from his own later recollection.",
+  "lottie-dod.achievement.1":
+    "Lottie Dod won the Wimbledon ladies' singles five times, in 1887, 1888, 1891, 1892 and 1893, and lost only five matches in a brief tennis career that ended in 1893. Her first title came at 15 years 285 days, when she beat the defending champion Blanche Bingley 6-2, 6-0, and she remains the youngest Wimbledon singles champion.",
+  "lottie-dod.achievement.2":
+    "After leaving competitive tennis she won the British Ladies Amateur golf championship at Troon in 1904, played hockey for England against Ireland in 1899 and 1900, and took the silver medal in archery at the 1908 London Olympics. She is also recorded as passing skating tests at St Moritz and riding the Cresta Run.",
+  "lottie-dod.achievement.3":
+    "She played an unusually aggressive game for a woman of her time. An 1892 portrait-series sketch said no other lady volleyed so well and that she came nearer to the standard of men's play than any rival, and at her first Wimbledon she played in the shorter clothing allowed to players under 18.",
+  "lottie-dod.moment.1":
+    "In 1888, after her second Wimbledon title, the leading men's player Ernest Renshaw agreed to play her while conceding two points in every game. The 1892 Cassell sketch says he won only after a prolonged contest. Later reviews of a 2020 biography add that she invited three leading men and beat two of them, Harry Grove and William Renshaw; the 1892 sketch mentions only the Ernest Renshaw match.",
+  "lottie-dod.interpretation.moment.1":
+    "The match is consistent with a preference for testing herself against stronger opposition; the handicap and the later accounts of the other matches come from different sources and should be read with that in mind.",
+  "lottie-dod.moment.2":
+    "After the family moved to Berkshire in 1905 she and her brother William joined the Welford Park archery club; she finished fifth at the 1906 Grand National meeting, and led the 1908 Olympic women's event at the halfway stage before Queenie Newall overtook her on the second day. Her silver medal was overshadowed by her brother William's unexpected win in the men's event.",
+  "lottie-dod.interpretation.moment.2":
+    "The rise from fifth place in 1906 to an Olympic silver medal in 1908 is consistent with rapid progress in a comparatively new discipline.",
+  "lottie-dod.turning_point.1":
+    "Her last competitive tennis season was 1893, when she was 21. A tennis-promotion article says she explained that the endless pursuit of titles no longer interested her, and a magazine review says she grew bored with tennis for lack of real competition; she turned to skating, golf, mountaineering and later archery.",
+  "lottie-dod.interpretation.turning_point.1":
+    "This is consistent with a pattern of leaving a sport once it no longer tested her; the stated reasons come from later writers rather than from her own surviving words.",
+  "lucretia-mott.achievement.1":
+    "In 1833 Lucretia Mott and nearly 30 other women, including Mary Ann M'Clintock, organized the Philadelphia Female Anti-Slavery Society, whose members included several Black women, and she helped organize the Anti-Slavery Conventions of American Women of 1837 and 1838. A Quaker minister, she argued for immediate abolition with no compensation to slave owners and opened her home to fugitives from slavery.",
+  "lucretia-mott.achievement.2":
+    "On 19 and 20 July 1848 Mott, Elizabeth Cady Stanton, Mary Ann M'Clintock, Martha Coffin Wright and Jane Hunt organized the first Woman's Rights Convention at Seneca Falls, New York. Mott was much better known than the other organizers and, according to one reference biography, gave the opening address; the convention adopted a Declaration of Sentiments, modelled on the Declaration of Independence, which Stanton presented.",
+  "lucretia-mott.achievement.3":
+    "In May 1866 she became the first president of the American Equal Rights Association, formed to win equality for both African Americans and women, and she presided again over its meetings in 1867 and 1868. She later tried without success to heal the split that divided the women's movement into two rival organizations.",
+  "lucretia-mott.moment.1":
+    "On 17 May 1838, during the second Anti-Slavery Convention of American Women, a mob burned Pennsylvania Hall, which the Motts had helped raise money to build, while, according to Swarthmore curator Chris Densmore, police and firemen looked on. Lucretia Mott and her husband James then waited at home for the mob, and the house was spared when a friend sent the crowd in the wrong direction.",
+  "lucretia-mott.interpretation.moment.1":
+    "The episode put a real threat on her own home rather than one she chose, so it is consistent with a willingness to carry personal risk for the cause, though the sources describe her exposure more than any deliberate weighing of the risk.",
+  "lucretia-mott.moment.2":
+    "In the 1840s Quaker elders, angered by her occasional sermons in Unitarian churches, questioned whether her theology was more Unitarian than Quaker. According to one reference biography they lacked grounds to disown her but made her ministry difficult by turning her away from meetings or ordering her not to speak, and she was charged with heresy after holding that every day should be equally a day of worship.",
+  "lucretia-mott.interpretation.moment.2":
+    "The account is consistent with independence of thought under pressure from her own religious community, though it comes from a single reference work and says little about how she weighed the criticism.",
+  "lucretia-mott.turning_point.1":
+    "In 1840 Mott travelled to London as a delegate to the World Anti-Slavery Convention, where the credentials of the women delegates were not honoured and she sat in the visitors' gallery without speaking. There she began a friendship with Elizabeth Cady Stanton, and the two agreed to hold a women's rights convention on their return, which took place at Seneca Falls eight years later.",
+  "lucretia-mott.interpretation.turning_point.1":
+    "The museum biography describes the London exclusion as leading her into women's rights; the eight years between the 1840 agreement and the 1848 convention are consistent with follow-through that she shared with Stanton rather than carried alone.",
+  "marie-stopes.achievement.1":
+    "On 17 March 1921 she and her husband, Humphrey Verdon Roe, opened the Mothers' Clinic at Holloway in north London, the first birth-control clinic in the United Kingdom, aimed at working-class married women. The same year she founded the Society for Constructive Birth Control and became its president. The Embryo Project says the clinic moved to central London in 1925 and was later reorganised into the organisation Marie Stopes International.",
+  "marie-stopes.achievement.2":
+    "Her book Married Love (1918) discussed sexual happiness in marriage in plain language and sold widely, bringing thousands of letters from readers, and the practical sequel Wise Parenthood (1918) explained methods of contraception. Reference works say they helped make books on sexuality publicly acceptable, though doctors criticised her confident advice, in particular her preference for the cervical cap, and she had no medical training.",
+  "marie-stopes.achievement.3":
+    "Before this she was a working palaeobotanist. She took a doctorate at Munich in 1904 on the reproduction of cycads and became the first woman on the science staff of the University of Manchester. With D. M. S. Watson she showed that the plant-bearing 'coal balls' were mineralised peat, and a Royal Society grant took her to Japan in 1907 to look for early flowering plants. A palaeobotanist who has written about her credits her monograph for the Geological Survey of Canada with settling the age of its rocks.",
+  "marie-stopes.moment.1":
+    "In 1923 she sued the Catholic physician Halliday Sutherland over a passage in his 1922 book that described her Holloway clinic as exposing the poor to experiment. She chose to give evidence herself, though she was not required to, and was cross-examined. The High Court found for Sutherland in February 1923, the Court of Appeal awarded her 100 pounds in July 1923, and the House of Lords decided for Sutherland in November 1924. Accounts of who won differ because the stages went different ways.",
+  "marie-stopes.interpretation.moment.1":
+    "The episode is consistent with a willingness to take a dispute into open court on her own terms. The case also put her methods and her wider aims before the public, and the account of its stages comes mainly from a source hostile to her.",
+  "marie-stopes.moment.2":
+    "In 1907 she persuaded the Royal Society to fund an eighteen-month journey to Japan, the first such grant for a young woman according to her authorized biography. In Hokkaido the authorities sent porters and policemen to protect her, and the palaeobotanist Howard Falcon-Lang writes that she later slipped away and explored rural Japan alone by bicycle. She brought back Cretaceous plant and insect fossils, which she deposited at the Manchester Museum in 1909.",
+  "marie-stopes.interpretation.moment.2":
+    "The journey is consistent with a self-directed research plan carried out far from home; the account of her motives and the bicycle episode rest on her biographer and one lecture.",
+  "marie-stopes.turning_point.1":
+    "She published Married Love in 1918 and, according to the Embryo Project, resigned her lectureship at University College London in 1920 largely to spend more time on social activism, though she continued scientific work privately. The next year she opened the Mothers' Clinic. Her career moved from palaeobotany to public campaigning on sexuality and contraception.",
+  "marie-stopes.interpretation.turning_point.1":
+    "The shift is consistent with an orientation toward social effect over a settled academic career; it was only one of several pressures on her at the time and the sources describe it only from outside.",
+  "marie-stopes.complexities.1":
+    "Stopes was an active supporter of eugenics. In Radiant Motherhood (1920) she wrote that she would like to see the sterilisation of those she judged 'totally unfit for parenthood' made compulsory, and her Society for Constructive Birth Control and Racial Progress and her bequest of the clinics to the Eugenics Society reflect the same outlook, which she shared with many people of her time. Historians disagree about how central it was to her work.",
+  "millicent-fawcett.achievement.1":
+    "Millicent Garrett Fawcett was a leader of the constitutional campaign for women's suffrage in Britain for about fifty years. She headed the National Union of Women's Suffrage Societies, a non-militant federation of hundreds of local societies founded in 1897, until she stepped down in 1919, and she kept it to peaceful methods while distancing it from the militant suffragettes. In 1917 she urged its members to accept a compromise that would enfranchise only women over 30 who met a property qualification, and the 1918 Representation of the People Act enfranchised about six million women.",
+  "millicent-fawcett.achievement.2":
+    "Fawcett helped found Newnham College, Cambridge, one of the first English university colleges for women, in the 1870s. Her textbook Political Economy for Beginners, first published in 1870, was according to Britannica still in use at her death.",
+  "millicent-fawcett.moment.1":
+    "At a public meeting at Kingsway Hall in February 1915, speaking for herself as president of the suffrage union, Fawcett said that until the German armies were driven from France and Belgium she thought it akin to treason to talk of peace. In March the union's officers, except the president and treasurer, resigned, and ten more executive committee members followed; a union Council in June voted overwhelmingly in her favour, according to her biographer Ray Strachey. The editors of her Selected Writings add that her support for the war cost her many pacifist colleagues and friends.",
+  "millicent-fawcett.interpretation.moment.1":
+    "Holding a public line that cost her close colleagues is consistent with some tolerance for conflict; Strachey, a sympathetic biographer, also writes that she felt no doubt, which fits a fixed view as well, so the episode can be read either way.",
+  "millicent-fawcett.moment.2":
+    "In January 1917 the Speaker's Conference recommended votes for women householders and the wives of householders above a high age limit, a basis her biographer calls not logically defensible. Fawcett held that it was better to support an incomplete measure that could be won than to stand out for a perfect one that could not. According to Strachey, she assured Labour women and MPs that this was only a first instalment and they believed her; the editors of her Selected Writings say she urged the union to accept the compromise.",
+  "millicent-fawcett.interpretation.moment.2":
+    "Accepting a partial measure is consistent with a preference for winnable gains over risky maximal demands, though the account of how Labour reacted comes from her sympathetic biographer.",
+  "millicent-fawcett.turning_point.1":
+    "In March 1912 the Conciliation Bill, which would have given the vote to some women, was defeated in Parliament. Fawcett wrote later that she felt what beavers feel when their dam is destroyed: that they must begin again from the beginning. According to Strachey, the union's societies then agreed to change its election policy and support Labour candidates, the only party then backing women's suffrage as a whole; Fawcett had not originated the policy but supported it warmly and defended it to hesitant members.",
+  "millicent-fawcett.interpretation.turning_point.1":
+    "Answering a defeat by changing the union's electoral method is consistent with some adaptability, though the 'beaver' image is her own recollection and the policy detail comes from her sympathetic biographer, who says the idea was not hers.",
+  "millicent-fawcett.complexities.1":
+    "In 1901 Fawcett led the government's commission of six women that toured the South African camps for Boer civilians. Its recommendations were adopted and conditions improved, but critics then and since, including the editors of her collected writings, say it blamed the inmates' hygiene for some of the deaths and did not visit the camps for African prisoners. She had called the camps part of the fortune of war and never changed that view.",
+  "miyazawa-kenji.achievement.1":
+    "Miyazawa Kenji was a poet and children's-story writer whose reputation came almost entirely after his death. In 1924 he paid to publish the poetry collection Spring and Ashura and the story collection The Restaurant of Many Orders, and he left unpublished the novel Night on the Galactic Railroad, reworked over about ten years in several manuscript versions, and the poem 'Ame ni mo makezu'. He was virtually unknown when he died in 1933.",
+  "miyazawa-kenji.achievement.2":
+    "In 1926 he left his teaching post and formed the Rasuchijin Society for young farmers near Hanamaki. It offered lectures on agricultural science and art, record concerts and a small orchestra, and, according to nippon.com, free instruction on fertilizer use; he hoped to unite agriculture, art, science and religion. It lasted only about two years, ending with his illness and, according to an alumni bulletin, a police round-up of suspected leftists.",
+  "miyazawa-kenji.achievement.3":
+    "His reputation grew after his Complete Works appeared in 1934. The Encyclopedia of Science Fiction says his stories remain in the Japanese school curriculum and that his work has shaped later fantasy writers and anime, including adaptations of Night on the Galactic Railroad; it also notes that a translator found much of the posthumously published material uneven.",
+  "miyazawa-kenji.moment.1":
+    "After leaving teaching in 1926 he ran an informal fertilizer-design advice service in villages near Hanamaki; an alumni bulletin says he is said to have drawn more than 2,000 plans. The same bulletin quotes a staff member of the local farm association who said the association did the same work, and a former colleague who said some of his designs contained mistakes.",
+  "miyazawa-kenji.interpretation.moment.1":
+    "The episode is consistent with a real wish to help farmers in practical ways, though the accounts disagree on how far his work went beyond what others were already doing.",
+  "miyazawa-kenji.moment.2":
+    "According to a scholarly article, Night on the Galactic Railroad was written over about ten years, from the early 1920s to 1932, and survives in four manuscript layers. In an earlier draft a professor helps the boy Giovanni at the end; the final version removes him. A 1933 letter to a former pupil says he was still working on a story every day, which the article suggests may be this one.",
+  "miyazawa-kenji.interpretation.moment.2":
+    "Reworking one text for a decade is consistent with the profile's persistence, though the surviving versions were assembled by later editors and the 1933 letter may refer to another story.",
+  "miyazawa-kenji.turning_point.1":
+    "On 31 March 1926 Kenji resigned from the Hanamaki Agricultural School after about four years and four months as a teacher and from 1 April began a self-reliant farming life in a detached house at Shimoneko; in August he founded the Rasuchijin Society. An alumni bulletin says he had told pupils a year earlier that he would leave to become a 'real farmer', and that he later recalled his four teaching years as happy.",
+  "miyazawa-kenji.interpretation.turning_point.1":
+    "Leaving a salaried post for farm life is consistent with the profile's proactive agency; the same bulletin argues he never became a tenant farmer and that the society ended in 1928, so the change was real but its results were limited.",
+  "paul-laurence-dunbar.achievement.1":
+    "Dunbar became one of the first African American poets to reach a national readership. After he self-published Oak and Ivy in 1893 and issued a second collection, Majors and Minors, printed in Toledo, William Dean Howells reviewed it in Harper's Weekly on 27 June 1896, and Dodd, Mead then published Lyrics of Lowly Life (1896) with an introduction by Howells.",
+  "paul-laurence-dunbar.achievement.2":
+    "He wrote in standard English and in Black dialect, and beyond poetry he published four novels and four collections of short stories. He also worked with the composer Will Marion Cook on the musical comedy Clorindy.",
+  "paul-laurence-dunbar.achievement.3":
+    "He gave public readings across the United States and, in 1897, in London. The National Park Service biography says his poetry influenced Harlem Renaissance writers including James Weldon Johnson, Langston Hughes and Claude McKay.",
+  "paul-laurence-dunbar.moment.1":
+    "In 1893 Dunbar, then working as an elevator operator in Dayton's Callahan Building, had Oak and Ivy printed and sold copies to the people who rode his elevator for a dollar each. Sources report that he recovered his 125 dollar outlay; his biographer adds that a sympathetic printer had arranged the printing on credit.",
+  "paul-laurence-dunbar.interpretation.moment.1":
+    "This is consistent with a readiness to build his own route to readers rather than wait for a publisher, although the venture also depended on a printer who was willing to extend credit.",
+  "paul-laurence-dunbar.moment.2":
+    "In autumn 1900 Dunbar arrived about half an hour late for an advertised reading at Evanston, Illinois, with a nurse, a physician and his half-brother, and was widely reported to be drunk. In a letter to the organizer he wrote that he had been drinking, that he had suffered a severe hemorrhage shortly before and had concealed it from his family, and that he did not think the cause excused what he had done.",
+  "paul-laurence-dunbar.interpretation.moment.2":
+    "The episode is consistent with a pattern of putting commitments ahead of his health, and with the heavy drinking that later biographies record; his own letter accepts responsibility rather than offering the illness as an excuse.",
+  "paul-laurence-dunbar.turning_point.1":
+    "Howells's review of Majors and Minors in Harper's Weekly on 27 June 1896, Dunbar's twenty-fourth birthday, brought him national attention. In his introduction to Lyrics of Lowly Life Howells wrote that several people might have written the standard-English poems but that no one else could have written the dialect pieces.",
+  "paul-laurence-dunbar.interpretation.turning_point.1":
+    "Later accounts say Dunbar resented being known mainly for dialect and wanted his standard-English verse judged on its merits, which is consistent with an independent view of his own work, although his published output kept supplying the dialect poems the market rewarded.",
+  "paul-laurence-dunbar.complexities.1":
+    "Dunbar's marriage to the writer Alice Ruth Moore Dunbar ended in 1902. The National Park Service says she left after he assaulted her in January 1902, and that his heavy drinking and continued abuse led her to go; she never saw him again and they did not divorce. The earliest biography of him, by Lida Keck Wiggins (1907), does not mention this.",
+  "princess-isabel-of-brazil.achievement.1":
+    "On 13 May 1888, acting as regent while her father Pedro II was in Europe for his health, Princess Isabel signed the Golden Law, which in two articles ended slavery in Brazil at once and without compensation to slaveholders, making Brazil the last major country in the Americas to abolish it. In March she had brought down the conservative Cotegipe government and appointed one under Joao Alfredo that introduced the bill on 8 May, and it became law within days. Historians stress that abolitionists, enslaved people who fled the plantations and earlier laws had prepared the ground, so she was one decisive actor among many.",
+  "princess-isabel-of-brazil.achievement.2":
+    "During her first regency, which began in May 1871, she sanctioned the Law of the Free Womb on 28 September 1871, the first of Brazil's abolition laws, which declared children born to enslaved women free when they came of age. The Senate's historian credits the prime minister, the Viscount of Rio Branco, as the real author of the law and says that she was then a young regent and that the prime minister held the real power.",
+  "princess-isabel-of-brazil.moment.1":
+    "In her third regency, as the conservative government held back, she received white camellias from the Leblon quilombo, a refuge for fugitives, and wore them in public. In February 1888 she rode in an open carriage through Petropolis as crowds showered it with camellias to celebrate the freeing of all enslaved people in the city. O'Rourke adds that, according to the abolitionist Andre Rebouças's diary, fourteen fugitives were fed in her Petropolis palace.",
+  "princess-isabel-of-brazil.interpretation.moment.1":
+    "O'Rourke reads the camellias as a way for a regent barred from using her formal powers to signal support for abolition; this is one historian's reading, consistent with the profile's resourcefulness.",
+  "princess-isabel-of-brazil.moment.2":
+    "In March 1888 Prime Minister Cotegipe, who had resisted abolition, resigned after she sent sharp letters to the Minister of Justice over police violence against a sailor. She refused his choice of successor, appointed the conservative abolitionist Joao Alfredo, and insisted that abolition be immediate and without compensation. She wrote to her father on 14 March that she did not regret what she had done. Slaveholders and some senators called it a coup.",
+  "princess-isabel-of-brazil.interpretation.moment.2":
+    "Her choice to force the issue despite a warning that it could endanger the monarchy is consistent with the profile's tolerance for conflict, which the profile treats as dual-edged because the monarchy fell eighteen months later, although the sources give several causes for that fall.",
+  "princess-isabel-of-brazil.turning_point.1":
+    "In November 1889 a bloodless military coup ended the empire, and Isabel, until then heir to the throne, was banished with her family to Europe. She spent the rest of her life in Europe and died in exile on 14 November 1921. Slaveholders had turned against the monarchy after abolition, but historians also point to the emperor's failing health, military discontent and republican opinion.",
+  "princess-isabel-of-brazil.interpretation.turning_point.1":
+    "The sudden loss of the throne is the cost the profile's dual-edged risk tolerance points to, but it is not a verdict on her choices, since the end of the monarchy had several causes.",
+  "princess-isabel-of-brazil.complexities.1":
+    "The Golden Law ended slavery at once but made no provision for the people it freed, who were released without pay, land or schooling, and many became indebted sharecroppers. Credit for abolition is shared with abolitionists, the enslaved who fled plantations, earlier laws and her ministers, and historians disagree on how decisive her own intervention was.",
+  "tsuda-sen.achievement.1":
+    "Tsuda Sen, a former shogunate interpreter, founded the private society Gakunosha in Tokyo on 1 September 1875 with an agricultural school and a farm and, from 1876, the journal Nogyo Zasshi, which ran until 1920 and introduced Western farming methods and crops to Japanese farmers. The school closed in 1884 for lack of funds, but it opened before the state agricultural schools at Sapporo and Komaba.",
+  "tsuda-sen.achievement.2":
+    "He brought Western vegetables and fruit to Japanese growers. He began growing asparagus in 1872 while a director of the Tsukiji Hotel company, wrote the bestselling Nogyo Sanji (1874) after learning from the agronomist Daniel Hooibrenk at the 1873 Vienna Exposition, and in 1876 advertised corn seed in his journal in what is regarded as Japan's first mail-order sale.",
+  "tsuda-sen.achievement.3":
+    "A lay Christian leader, he was baptised in 1875 and chaired the first Christian conference in Tokyo in 1878. Doshisha historian Honi Yasuhiro credits him with a large contribution to the founding of Aoyama Gakuin, with exchanging teachers and students between Gakunosha and Doshisha, and with promoting settlement in Hokkaido. Shimomura adds that he also took part in the temperance movement, women's and blind education, and the Ashio mine pollution protest.",
+  "tsuda-sen.moment.1":
+    "By his own later account, with no farming book at hand he copied the encyclopedia entry on asparagus at the American legation and read it overnight. In 1872 he grew it on 50 tsubo with 50 yen of capital and sold it to foreigners for over 300 yen. When he expanded the next year, too few Japanese or foreign guests wanted Western vegetables and he lost heavily.",
+  "tsuda-sen.interpretation.moment.1":
+    "The anecdote is consistent with practical ingenuity and initiative, but it rests on his own memoir and also shows that his market judgment was not always right.",
+  "tsuda-sen.moment.2":
+    "In the first issue of Nogyo Zasshi in January 1876 he argued that farming was wrongly despised as a lowly trade, that Japan's exports lagged its imports, and that farming knowledge from Western books was needed. Each issue carried George Washington's line that agriculture is the most healthful, useful and noble employment of man.",
+  "tsuda-sen.interpretation.moment.2":
+    "The stated aim is consistent with a motive to benefit farmers and the country, and with his later work in temperance, education and settlement. It is his own statement of purpose, not an outside judgment.",
+  "tsuda-sen.turning_point.1":
+    "In 1867 he went to the United States as an interpreter with the shogunate mission and was struck by large-scale farming and the prosperity of farmers. After the Meiji Restoration he lost his official post, became a director of the Tsukiji Hotel company in 1869, and began growing Western vegetables, which the thesis calls the start of his career as an agricultural scientist.",
+  "tsuda-sen.interpretation.turning_point.1":
+    "The shift from official interpreter to private farm enlightener is consistent with initiative after losing his post. The claim that the American trip shaped his view of farming comes from his later writings as quoted in the thesis.",
+  "verney-lovett-cameron.achievement.1":
+    "Sent by the Royal Geographical Society in 1873 to relieve Livingstone, he continued after Livingstone's death and crossed central Africa from the east coast to the Atlantic, reaching Katombela in November 1875. The national biography and the 1911 Britannica name him the first European to make that crossing in the equatorial latitudes, in a journey Men of Mark put at nearly 3,000 miles on foot.",
+  "verney-lovett-cameron.achievement.2":
+    "He fixed the shape of the southern end of Lake Tanganyika and found that the lake drains through the Lukuga River, then reached Nyangwe on the Lualaba and judged it to be the main stream of the Congo, a conclusion later confirmed by Stanley. He also sent Livingstone's papers from Ujiji safely to the coast.",
+  "verney-lovett-cameron.achievement.3":
+    "His two-volume Across Africa (1877) gave the account of the crossing and argued for opening the interior to commerce, with the great lakes as a possible Cape-to-Cairo link and trade as a way to end the slave trade. He spent most of his later life on African commercial schemes, including the 1882 Gold Coast mission with Richard Burton.",
+  "verney-lovett-cameron.moment.1":
+    "At Nyangwe in August 1874, by his own account, some canoe-owners said they would supply canoes only if he paid in slaves, and he replied that as an Englishman he could not deal in slaves; he offered cowries instead, even double the value, which they declined. He did not obtain canoes and turned south instead. The 1911 Britannica attributes the failure to his refusal to countenance slavery, while his own narrative also records a Wagenya elder's advice to refuse canoes to any stranger.",
+  "verney-lovett-cameron.interpretation.moment.1":
+    "The refusal is consistent with a limit he was willing to hold at a cost to the expedition. His own narrative, however, also shows him travelling with slave-trading partners and writing mildly of chained slaves in Tippu Tip's camp, so the episode is one instance of his stated aims, not a full measure of them.",
+  "verney-lovett-cameron.moment.2":
+    "After leaving Bihe in the last stage of the crossing in 1875, he pushed on by forced marches of 160 miles in four days to save his own life and to send relief back to his men. On the last march toward the coast he noticed purple spots on his body and a bleeding mouth, which he did not yet know were signs of scurvy.",
+  "verney-lovett-cameron.interpretation.moment.2":
+    "The episode is consistent with a pattern of pressing on under severe physical strain, though it comes almost entirely from his own narrative and the summaries drawn from it.",
+  "verney-lovett-cameron.turning_point.1":
+    "In October 1873 at Unyanyembe (Tabora), news that Livingstone had died ended the purpose of the relief expedition. Dillon and Murphy set out with the body, and Cameron, after hearing of Dillon's death, decided to go on alone, eventually crossing the continent.",
+  "verney-lovett-cameron.interpretation.turning_point.1":
+    "The decision to carry on rather than return is consistent with a willingness to redefine the mission after its original aim was lost. The sources do not record how he weighed the choice.",
+  "verney-lovett-cameron.complexities.1":
+    "Cameron's own account shows that he crossed Africa partly in the company of slave-trading caravans, whose raids on villages he condemned in his book. At Tippu Tip's camp he described the chained slaves as having a tolerably easy life, wording a modern scholar calls paradoxical for an abolitionist. He also relied on Tippu Tip for men and protection at Nyangwe, and later argued for European commercial and administrative control of the Congo and Zambezi river systems. Most of this evidence is his own narrative.",
 };
 
 export const EDITORIAL_KO: Record<string, string> = {
@@ -33175,6 +33685,516 @@ export const EDITORIAL_KO: Record<string, string> = {
     "항의에 그치지 않고 그해 안에 실제로 학교를 세운 일은 이 프로필의 주도적 행동력과 일치한다.",
   "yoshioka-yayoi.complexities.1":
     "제2차 세계대전 중 요시오카는 전국 여자청년단 연합 등 국가 정책에 맞춘 여성 단체에서 요직을 맡았고, 연구자 와타나베 요코는 그를 일본의 팽창 정책을 강하게 지지하며 여성들에게 국가 정책에 따르라고 독려한 인물로 서술한다. 전쟁이 끝난 뒤 그는 공직과 교직에서 추방되었고, 하이잉 호우에 따르면 그 기간은 1947년부터 1951년까지였으며, 1952년에 대학 학장으로 복귀했다. 그가 세운 대학의 연보에는 이 추방이 나오지 않는다.",
+  "alice-hamilton.achievement.1":
+    "1910년부터 앨리스 해밀턴은 일리노이주 직업병위원회의 산업 독물 조사를 이끌며 특히 납에 집중했다. 그의 조사팀은 병원과 약국 기록, 가정 방문, 공장 점검을 통해 환자를 추적했고, 이어서 납을 다루는 업종에 안전 장치와 건강검진을 의무화하는 일리노이주 법이 제정되었다. 1911년부터는 연방 노동 관련 기관을 위해 전국 규모의 납 위험 조사를 맡아, 미국 내 백연 제조 공장 25곳 가운데 세 곳을 뺀 모두를 방문했다.",
+  "alice-hamilton.achievement.2":
+    "1919년 하버드는 해밀턴을 산업의학 조교수로 임용했고, 그는 이 대학 교수진에 오른 첫 여성이 되었다. 동료들은 졸업식 단상에 오르지 않고 남성 전용 클럽에 출입하지 않는 등의 조건을 받아들이라고 요구했으며, 1935년 은퇴할 때까지도 그는 조교수 신분이었다.",
+  "alice-hamilton.achievement.3":
+    "그의 『미국의 산업 독물』(1925)은 이 분야 최초의 미국 교과서로 평가되며 주로 의사를 독자로 삼았다. 이 책은 직업병이 이민 노동자의 비위생적인 습관이 아니라 작업장의 노출에서 비롯된다고 논증했다. 『산업 독성학』(1934)은 작업장 감독관들의 표준 참고서가 되었고, 1949년에 해리엇 하디와 함께 개정판을 냈다.",
+  "alice-hamilton.moment.1":
+    "1925년 5월 공중보건국장이 소집한 유연 휘발유 회의에서 해밀턴은 공장 한 곳의 작업 환경을 통제하듯 일반 대중을 보호하기는 어렵다고 말했고, 회의 뒤 쓴 논평에서는 유연 휘발유가 결코 안전해질 수 있다고 믿지 않는다고 밝혔다. 회사는 판매를 중단했고, 전문가 위원회는 7개월 뒤 사용을 규제한다면 금지할 만한 충분한 근거가 없다고 결론지었다. 대니얼 스톤의 글은 그가 이 연료를 밀어붙인 이들을 살인자라고 비난했다고 덧붙이지만, 두 글이 전하는 말은 서로 다르다.",
+  "alice-hamilton.interpretation.moment.1":
+    "업계의 핵심 인물들에게 공개적으로 맞서고, 후대의 서술에 따르면 위원회의 결론 이후에도 문제 제기를 이어간 모습은 갈등을 감수하는 면모와 어긋나지 않는다. 다만 본인의 자서전은 같은 회의를 훨씬 온건하게 서술하므로, 대립 장면의 세부는 후대의 재서술에 기댄 것이다.",
+  "alice-hamilton.moment.2":
+    "해밀턴은 자서전에서 새로 지은 백연 공장을 점검했을 때 몇 달 만에 정리 정돈이 엉망이 되어 있었다고 회고한다. 공장장이 그의 지적에 기분 상해 했고 회사 대표는 나이가 많은 데다 다른 도시에 살았기에, 그는 학교 친구의 친구인 대표의 딸에게 편지를 써 누구에게 호소해야 할지 물었다. 얼마 뒤 회사 대표 한 사람이 찾아왔고, 그의 말로는 공장이 정비되었다. 이는 초기 조사 시절의 일화에 대한 본인의 서술이다.",
+  "alice-hamilton.interpretation.moment.2":
+    "권한을 가진 사람에게 우회로로 닿는 방식은 이 프로필의 임기응변과 어긋나지 않는다. 다만 이 일화는 본인의 자서전에만 실려 있다.",
+  "alice-hamilton.turning_point.1":
+    "한 참고 전기에 따르면 당시 세균학자이자 헐 하우스 거주자였던 해밀턴은 과학에서 이렇다 할 성과를 내지 못할지 모른다는 의심을 품기 시작했을 무렵 토머스 올리버 경의 『위험한 직업』(1907)을 읽었다. 이 책은 독일과 영국이 이미 공장을 감독하는 반면 미국에는 직업병 연구가 거의 없다는 사실을 보여 주었다. 그는 1908년 일리노이주 직업병위원회에 임명되었고, 1915년에는 미국 산업병 분야의 일인자로 인정받았다.",
+  "alice-hamilton.interpretation.turning_point.1":
+    "미국에서 연구가 거의 없던 분야로 연구 경력의 방향을 돌린 점은 이 프로필의 주도적 행동과 어긋나지 않는다. 다만 그가 품었던 의심에 관한 서술은 하나의 참고 전기에서 나온 것이다.",
+  "alice-masaryk.achievement.1":
+    "앨리스 마사리크는 1919년 2월 신설된 체코슬로바키아 적십자사의 초대 총재가 되어 1939년 3월 독일 점령 때까지 이끌었다. 그의 지도 아래 적십자사는 전쟁 구호를 넘어 평시의 복지 사업으로 활동 범위를 넓혔고, 그 출발점은 미국과 체코의 사회복지사들이 함께 수행한 프라하 사회 조사였다. 그가 아버지의 임명으로 자리에 올랐는지, 아니면 1919년 2월 1일 준비 회의에서 의장으로 선출되었는지는 자료마다 다르다.",
+  "alice-masaryk.achievement.2":
+    "마사리크는 체코 지역의 사회학과 사회사업이 자리 잡는 데 힘을 보탰다. 1911년에는 카렐 대학에 사회학 분과를 만드는 일에 주도적으로 참여하여 주택, 방치된 아동, 알코올 중독 같은 도시 문제를 다루는 공개 강연을 열었고, 1916년부터는 안나 베르코프초바와 함께 이 지역 최초의 사회사업 학교를 세우는 일에 매달렸다. 이 학교를 이끈 베르코프초바는 마사리크를 학교의 설립자로 꼽았다.",
+  "alice-masaryk.achievement.3":
+    "1928년 마사리크는 파리에서 열린 제1회 국제사회사업회의, 곧 사회사업 주간의 의장으로 선출되었다. 그 전에 1926년과 1927년에 조직위원회 위원장을 맡았다. 1932년에는 프랑크푸르트에서 열린 제2회 회의의 의장도 맡았다. 2013년의 한 학술 논문은 1928년 회의를 이후 국제 사회사업 단체들의 선구로 설명한다.",
+  "alice-masaryk.moment.1":
+    "1915년 10월 오스트리아 당국은 아버지의 정치 문서를 찾는다며 앨리스 마사리크를 프라하에서 반역 혐의로 체포했고, 조사를 받은 그는 빈의 감옥으로 옮겨져 1916년 7월 3일 풀려났다. 그의 옥중 편지를 엮은 편집자는 그가 감방 동료들에게 영어와 독일어를 가르쳤다고 전한다. 수감 기간은 자료에 따라 8개월 또는 9개월로 다르며, 석방은 미국 사회복지관 지도자들의 편지 운동과 미국의 외교적 압력 덕분이라는 설명이 있다.",
+  "alice-masaryk.interpretation.moment.1":
+    "사형이 가능한 혐의로 갇혀 있으면서도 감방에서 가르치는 일을 이어 갔다는 점은 이 프로필의 끈기와 부합한다. 다만 남아 있는 기록은 그 자신의 판단 과정을 거의 알려 주지 않는다.",
+  "alice-masaryk.moment.2":
+    "적십자사를 맡은 지 얼마 되지 않아 마사리크는 1904~05년에 머물렀던 시카고 대학 사회복지관의 책임자 메리 맥도웰에게 미국 조사단을 보내 달라고 요청했다. 체코의 복지 전문가들이 교육, 보건, 여가, 복지 서비스를 조사하는 일을 돕게 하려는 것이었다. 조사는 약 1년 만에 끝났고, 헤가르는 마사리크가 공공 부문, 대학, 종교계 지도자들로 협의회를 꾸리고 여러 권으로 된 보고서의 서문을 썼다고 덧붙인다.",
+  "alice-masaryk.interpretation.moment.2":
+    "시카고의 동료, 체코의 전문가, 공공 기관을 한꺼번에 끌어들였다는 점은 이 프로필의 협력 성향과 부합한다. 다만 이 기록들은 대부분 우호적인 소수 전기 작가와 1921년의 동시대인에게서 나온 것이다.",
+  "alice-masaryk.turning_point.1":
+    "1916년 7월 석방된 뒤 오스트리아 당국은 전쟁이 끝날 때까지 그가 가르치는 일을 금지했고, 그는 집에서 개인 교습을 했다. 1918년 10월 공화국이 선포된 뒤에는 혁명 국민의회 의원이 되었고, 1919년 2월에는 새 적십자사를 맡았다. 헤가르에 따르면 그는 곧 의회를 떠나 적십자사 일에 전념했으며, 아버지가 그를 이 무보수 직책에 임명했다. 그렇게 그는 교사이자 강연자에서 전국 조직의 책임자로 옮겨 갔다.",
+  "alice-masaryk.interpretation.turning_point.1":
+    "이는 이 프로필의 주도적 행동성과 부합한다. 그러나 이 이동에는 그의 집안 배경과 새 국가의 필요가 크게 작용했으므로, 여러 해석 가운데 하나로 읽어야 한다.",
+  "amy-beach.achievement.1":
+    "1896년 10월 30일 보스턴 심포니 오케스트라가 에밀 파우어의 지휘로 에이미 비치의 「게일릭」 교향곡을 초연했다. 이 곡은 미국 여성이 쓴 최초의 교향곡으로 널리 알려져 있다. 아일랜드 민속 선율과 춤곡을 끌어다 썼고, 초연에 대한 평은 엇갈렸다. 보스턴의 한 비평가는 3악장을 조롱했지만, 작곡가 조지 채드윅은 그녀를 미국 작곡가 동료 가운데 한 사람으로 꼽을 수밖에 없다고 편지에 썼다.",
+  "amy-beach.achievement.2":
+    "1892년 2월 7일 보스턴의 헨델 앤 하이든 협회가 비치의 「내림마장조 미사」를 초연했다. 이 협회가 여성이 쓴 작품을 연주한 것은 처음이었고, 참고 전기는 이 곡을 미국 여성이 쓴 최초의 미사라고 부른다. 이어 그녀는 1893년 시카고 박람회 여성관 개관식을 위한 「축제 유빌라테」를 의뢰받았으며, 이 곡은 1893년 5월 1일 관현악과 300명의 합창단으로 연주되었다.",
+  "amy-beach.achievement.3":
+    "비치는 1900년 4월 6일 보스턴 심포니와 함께 직접 독주자로 나서 「올림다단조 피아노 협주곡」을 초연했다. 필립 헤일을 포함한 보스턴의 비평가 대부분은 이 곡을 좋게 보지 않았으나, 독일 비평가들은 나중에 호평했다. 그녀는 바이올린 소나타(1896)와 피아노 오중주(1907) 같은 실내악도 썼고, 한 연주 단체의 전기는 이 곡들을 미국 실내악의 중요한 이정표로 평가한다. 가곡 「The Year's at the Spring」은 그녀의 가장 인기 있는 노래로 전해진다.",
+  "amy-beach.moment.1":
+    "비치는 1881~82년에 화성법과 대위법을 1년간 정식으로 배운 뒤, 나머지 작곡과 관현악법은 독학으로 익혔다. 참고 전기와 잡지 전기, 음반 해설은 그녀가 베를리오즈와 제바에르트의 관현악법 논문을 프랑스어에서 직접 번역하고, 바흐의 푸가를 기억으로 써 낸 뒤 원곡과 견주어 보고, 교향곡 악장 전체를 총보로 외웠다고 전한다.",
+  "amy-beach.interpretation.moment.1":
+    "스승 없이 여러 해 동안 스스로 공부한 모습은 이 프로필의 숙달 지향과 어긋나지 않는다. 다만 이 이야기들은 대체로 하나의 전기 전통을 되풀이한 것이고, 남편이 정식 교육을 말렸다는 기록도 함께 있다.",
+  "amy-beach.moment.2":
+    "1921년 여름 비치는 뉴햄프셔의 맥도웰 예술인 레지던시에서 작업실 밖에서 노래하던 허미트 스러시(hermit thrush)라는 새의 소리를 악보로 옮겨 적고, 이를 바탕으로 피아노 소품 두 곡 「A Hermit Thrush at Eve」와 「A Hermit Thrush at Morn」을 만들었다. 악보에 적힌 그녀의 메모는 새소리가 원래 조성 그대로, 한 옥타브 낮춰 기록한 정확한 채보라고 밝히며, 레지던시는 그녀가 이 새의 노래를 처음 채보했다고 설명한다.",
+  "amy-beach.interpretation.moment.2":
+    "새소리를 이처럼 꼼꼼히 채보한 일은 소리와 그 특질에 대한 예민한 감각과 어긋나지 않는다. 어린 시절부터 새소리를 채보했다는 설명은 레지던시 자신과 그곳이 인용한 학자에게서 나온 것이다.",
+  "amy-beach.turning_point.1":
+    "1885년 12월 2일 열여덟 살의 에이미 체니는 스물네 살 연상의 보스턴 외과 의사 헨리 해리스 오브리 비치와 결혼했고, 이후 직업적으로 '미시즈 H. H. A. 비치'라는 이름을 썼다. 여러 기록은 그녀가 이후 공개 연주를 제한하고 연주료를 자선에 내놓았으며 남편은 작곡을 격려했다고 일치되게 전하지만, 그 제한이 얼마나 엄격했는지는 기록마다 다르다. 그녀는 1886년에 미사 작곡을 시작했고, 1910년 남편이 세상을 떠나 다시 연주 활동에 나설 때까지 경력의 중심은 대규모 작곡이었다.",
+  "amy-beach.interpretation.turning_point.1":
+    "바깥에서 주어진 제약 속에서 경력의 중심을 작곡으로 옮긴 모습은 이 프로필의 적응력과 어긋나지 않는다. 그녀가 선택한 것인지 지시를 따른 것인지는 기록마다 달라서, 이 일화는 그녀 자신의 선호라기보다 기록으로 확인되는 방향 전환을 보여 줄 뿐이다.",
+  "amy-johnson.achievement.1":
+    "1930년 5월 에이미 존슨은 비행 경력이 약 75시간에 불과한 26세의 전직 법률 사무소 비서로서, 중고 집시 모스 '제이슨'을 타고 크로이던에서 다윈까지 혼자 날아갔다. 약 1만 1천 마일을 19일 반 남짓 만에 비행했다. 버트 힝클러의 1928년 기록 시간은 넘지 못했지만, 영국에서 오스트레일리아까지 단독 비행한 최초의 여성이 되었다.",
+  "amy-johnson.achievement.2":
+    "1931년 7월 그녀는 멘토 잭 험프리스와 함께 런던에서 도쿄까지 기록적인 시간에 비행했으며, 도중에 약 하루 만에 모스크바에 도착했다. 1932년 11월에는 런던에서 케이프타운까지 단독 비행해 남편 짐 몰리슨의 이전 기록보다 빠른 시간을 세웠고, 1936년 5월에는 런던-케이프타운-런던 왕복을 포함한 케이프 노선 기록을 되찾았다.",
+  "amy-johnson.achievement.3":
+    "1929년 말까지 그녀는 영국 여성으로는 처음으로 지상 정비사 자격을 땄다. 런던 항공 클럽의 정비 책임자 잭 험프리스에게서 항공기 정비를 배운 결과였다. 이후 여성공학자협회 회장을 지냈는데, 공학기술협회(IET) 기록보관소는 그 기간을 1935~37년으로 적고 있다.",
+  "amy-johnson.moment.1":
+    "1930년 5월의 비행 중 몬순 날씨 속에서 착륙하던 그녀는 랑군의 경마장 대신 인근 기술대학 운동장에 내렸고, 프로펠러와 버팀대가 부러지고 날개가 찢어졌다. 산림 관리관이 밤새 새 버팀대를 만들고 학생들이 셔츠를 내놓아 날개를 수리했으며, 그녀는 다시 날아올랐다. 다만 이 지연으로 힝클러의 기록을 넘을 기회는 사라졌다.",
+  "amy-johnson.interpretation.moment.1":
+    "거듭된 파손에도 계속 날아간 선택은, 현지인들의 도움에 크게 의존한 수리와 함께 볼 때 좌절 속에서도 끈기를 보였다는 해석과 부합한다.",
+  "amy-johnson.moment.2":
+    "1934년 12월 그녀는 여성공학자협회 회원들에게 영국-멜버른 항공 경주에서 코멧기가 왜 실패했는지, 그리고 영국에 어떤 지상 지원 체계가 필요한지를 설명했다. 1935년 1월에는 기록 경신 비행이 더 이상 유용하지 않다는 토론 동의안을 직접 제안했고, 남편 짐 몰리슨이 반대 토론에 나섰다.",
+  "amy-johnson.interpretation.moment.2":
+    "이 일화는 개인 기록에서 항공 기반 시설 쪽으로 관심이 옮겨 갔다는 해석과 부합한다. 다만 토론의 제안자가 반드시 그 견해를 개인적으로 지녔다고 볼 수는 없다.",
+  "amy-johnson.turning_point.1":
+    "1930년 5월 다윈 착륙으로 그녀는 거의 하루아침에 세계적인 유명 인사가 되었고, 데일리 메일은 영국 순회 홍보 일정을 수행한다는 조건으로 1만 파운드를 지급했다. 그러나 한 달가량 공개 행사를 이어 가던 끝에 그녀는 쓰러졌고 순회는 중단되었다. 참고 전기는 이 명성이 이후 비행에서 항공기와 자금을 스스로 고를 수 있는 경제적 독립을 주었다고 덧붙인다.",
+  "amy-johnson.interpretation.turning_point.1":
+    "이 일화는 그녀가 명성을 이후 비행의 자금과 선택에 활용했다는 해석과 부합하며, 동시에 유명세의 대외 활동이 부담이었음도 보여 준다.",
+  "bert-williams.achievement.1":
+    "버트 윌리엄스와 동료 조지 워커는 1902년 막을 올린 「인 다호메이」에서 주연을 맡았다. 이 작품은 아프리카계 미국인이 쓰고 연기한 최초의 장편 브로드웨이 뮤지컬로 설명된다. 이 쇼는 런던까지 건너가 에드워드 7세 앞에서도 공연했다(시기는 자료에 따라 1903년 또는 1904년이다). 학술 참고 자료는 이 작품이 전형적인 이미지에서 벗어나는 계기였다고 보고, 참고 전기는 그래도 오늘날 관객에게는 불편한 인종 코미디를 여전히 다루었다고 덧붙인다.",
+  "bert-williams.achievement.2":
+    "1910년 워커가 무대에 설 수 없을 만큼 병세가 깊어지자 플로렌즈 지그펠드는 윌리엄스를 「지그펠드 폴리스」에 영입했다. 학술 참고 자료는 그를 정규 장편 브로드웨이 쇼에 출연한 최초의 아프리카계 미국인으로 설명한다. 그는 일부 백인 출연자의 반발에도 불구하고 1919년까지 여러 편의 폴리스에서 간판 스타로 활약했고, 1918년에는 뉴욕 팰리스 극장의 간판 출연자 자리에 올랐다.",
+  "bert-williams.achievement.3":
+    "워커가 병든 뒤 혼자 무대에 선 윌리엄스는 불운한 인물이라는 무대 캐릭터를 만들었고, 「아임 어 조나 맨」과 「노바디」(작사 앨릭스 로저스, 작곡 윌리엄스) 같은 노래를 선보였으며 대사 없이 펼치는 포커 판 팬터마임으로도 이름을 알렸다. 그는 1901년부터 빅터 음반사에서 녹음했고 1910년대에는 컬럼비아에서 인기 음반을 냈다. 빌리지 보이스는 그를 음반 스타가 된 최초의 흑인 예술가라고 부르지만, 미국 의회도서관은 같은 시기에 다른 아프리카계 미국인 예술가들도 녹음했다고 지적한다.",
+  "bert-williams.moment.1":
+    "참고 전기에 따르면 윌리엄스는 1895년 디트로이트 공연에서 불에 태운 코르크로 얼굴을 검게 칠하는 블랙페이스 분장을 택하고 자신이 만든 노래를 불렀다. 이 전기는 그가 훗날 그 노래가 불붙은 집처럼 터져 나왔다고 회고했고, 자신을 다른 사람처럼 바라볼 수 있게 되고서야 유머 감각이 자랐다고 말했다고 인용한다. 다른 참고 자료는 그가 코르크 분장을 처음 쓴 시기를 마스토돈 민스트럴스 시절로 더 앞당겨 본다.",
+  "bert-williams.interpretation.moment.1":
+    "자신이 고르지 않은 관습을 자기만의 무대 인물로 바꿔 낸 모습은 이 프로필의 창의적 독창성과 어긋나지 않는다. 다만 이 인물은 블랙페이스라는 관습 안에서 만들어졌고 학자들은 이를 서로 다르게 해석하며, 이 이야기는 전기 작가가 인용한 그 자신의 회고이다.",
+  "bert-williams.moment.2":
+    "1922년 초 「언더 더 뱀부 트리」 순회공연 중이던 윌리엄스는 『아메리칸 헤리티지』에 따르면 스스로 옷을 입을 수 없을 만큼 아팠으면서도 극단 동료들이 일자리를 잃을까 봐 공연을 접지 않았다. 학술 참고 자료는 2월 27일 그의 공연이 도중에 중단되었고 그가 3월 4일 폐렴으로 숨졌다고 전한다.",
+  "bert-williams.interpretation.moment.2":
+    "중병에도 일을 이어 간 모습은 이 프로필의 끈기와 어긋나지 않으며, 이 경우 그 끈기는 대가도 따랐다. 이 이야기는 잡지 인물 기사 한 편과 학술 요약에 기대고 있다.",
+  "bert-williams.turning_point.1":
+    "워커의 병으로 약 16년간 이어진 윌리엄스와 워커의 동업이 끝났다. 병이 시작된 시기는 자료마다 달라 1907년경 또는 1909년경으로 나뉘며, 워커는 1911년 1월에 세상을 떠났다. 윌리엄스는 홀로 무대에 서서 한층 깊이 있는 독자적 인물을 만들었고 1910년 「지그펠드 폴리스」에 합류해, 흑인 극단에서 주로 백인이 이끄는 브로드웨이 레뷔로 활동 무대를 옮겼다.",
+  "bert-williams.interpretation.turning_point.1":
+    "동료를 잃은 뒤 공연을 새로 짜고 낯선 무대로 들어간 모습은 이 프로필의 적응력과 어긋나지 않는다. 다만 자료마다 날짜가 다르고, 폴리스 출연은 지그펠드의 결정에도 달려 있었다.",
+  "bert-williams.complexities.1":
+    "윌리엄스는 평생 동안 불에 태운 코르크로 얼굴을 검게 칠하는 블랙페이스 분장으로 공연했으며, 이는 인종적 고정관념에 기댄 무대 전통이었고 오늘날 많은 사람에게 불편하게 읽힌다. 이를 어떻게 볼지는 자료마다 다르다. 한 참고 자료는 그를 흑인을 비하하려는 장르에서 일한 여러 면에서 비극적인 인물이라고 부르고, 다른 자료들은 그의 무대 인물이 가장 모욕적인 요소에서 벗어나 더 인간적인 희극으로 나아갔다고 말한다.",
+  "bhikaiji-cama.achievement.1":
+    "1907년 8월 슈투트가르트 국제 사회주의자 대회에서 당시 유럽에 살던 봄베이 출신 파르시 여성 비카이지 카마는 대표들 앞에서 영국의 지배를 비판하는 연설을 하고 인도 독립의 깃발을 펼쳐 보였다. 그녀는 외국에서 인도의 국기를 처음 선보인 인물로 평가되며, 이 깃발은 훗날 삼색기의 원형 가운데 하나로 설명된다.",
+  "bhikaiji-cama.achievement.2":
+    "1909년부터 그녀는 파리의 자택을 인도 망명자들의 거점으로 삼았다. 하르 다얄과 함께 신문 『반데 마타람』을 창간했고, 선동죄 기소를 피하려고 제네바에서 인쇄하게 했으며, 사바르카르의 1857년 봉기 관련 저서의 두 번째 인쇄와 그가 영국 당국에 다시 넘겨진 사건을 둘러싼 운동의 비용을 대는 데 큰 몫을 했다.",
+  "bhikaiji-cama.achievement.3":
+    "그녀는 인도의 독립 문제를 유럽의 사회주의자와 여성운동가들에게 이어 주었다. 프랑스 사회당에 가입했고 아일랜드, 이집트, 폴란드, 러시아 망명자들과 교류했으며, 러시아 망명객 미하일 파블로비치와 친구가 되고 그를 통해 막심 고리키와도 가까워졌다. 고리키는 1912년 9월 그녀에게 독립 투쟁 속 인도 여성의 역할에 관한 글을 써 달라고 청했다.",
+  "bhikaiji-cama.moment.1":
+    "1907년 12월 뉴욕의 잡지에 실린 글에서 그녀는 자신도 한때 온건파였고 남편과 일부 친척은 지금도 그렇다고 밝히며, 영국이 지나치게 큰 힘을 쥐고 있다고 믿게 되었다고 썼다. 글머리의 편집자 주는 그녀가 인도에 대한 영국의 지배에 반감을 일으키려고 미국을 방문 중이라고 소개했다.",
+  "bhikaiji-cama.interpretation.moment.1":
+    "온건파인 가족과 갈라서고 그 사실을 미국 독자 앞에서 밝힌 것은 갈등을 견디는 성향과 일치한다. 다만 이는 본인의 진술이라는 점을 감안해야 한다.",
+  "bhikaiji-cama.moment.2":
+    "1910년 영국 정부는 프랑스에 그녀의 인도를 요구했으나 프랑스는 거부했고, 인도에 있던 그녀의 재산은 몰수되었다. 그녀의 신문은 그 뒤에도 계속 발행되었고, 1918년의 영국령 인도 정부 조사 보고서는 1911년 호의 내용을 인용한다.",
+  "bhikaiji-cama.interpretation.moment.2":
+    "송환 요구와 재산 몰수 뒤에도 활동을 이어 간 것은 공권력의 압박 속에서도 버티는 성향과 일치한다. 다만 기록의 일부는 적대적인 관변 문서에서 나왔다.",
+  "bhikaiji-cama.turning_point.1":
+    "그녀는 봄베이에서 페스트 환자를 돌보다 병을 얻었고, 1901~02년에 치료를 위해 영국으로 건너갔다. 그곳에서 다다바이 나오로지와 슈암지 크리슈나바르마를 만났고, 1906년 나오로지의 낙선한 선거운동을 도왔으며, 더 급진적인 인도자치협회와 인디아 하우스 쪽으로 기울었다.",
+  "bhikaiji-cama.interpretation.turning_point.1":
+    "구호 활동에서 정치적 헌신으로 옮겨 간 흐름은 타인의 처지를 바꾸려는 강한 동기와 일치한다. 다만 페스트 구호 활동은 일부가 그녀 자신의 진술에 의존한다.",
+  "bhikaiji-cama.complexities.1":
+    "그녀의 파리 신문 『반데 마타람』은 정치적 폭력을 부추기는 글도 실었다. 1918년 영국령 인도 정부 조사 보고서는 1911년 4월호가 기회가 닿는 곳이면 어디서든 영국인을 죽여야 하며 관리와 민간인을 구별해서는 안 된다고 촉구했다고 인용하고, 같은 해 7월에는 카마 본인이 최근의 암살들이 『바가바드 기타』의 가르침에 부합한다고 주장하려 했다고 적는다. 이 보고서는 적대적인 자료이며 4월호의 글을 누가 썼는지는 밝히지 않는다. 한 역사가가 서술한 망명자들의 무기 밀반입 계획은 그녀와 연결되지 않는다.",
+  "carter-g-woodson.achievement.1":
+    "1915년 9월 카터 G. 우드슨은 몇몇 동료와 함께 시카고에서 흑인 생활·역사 연구 협회(ASNLH)를 창립해 아프리카계 미국인의 삶에 관한 문헌을 모으고 연구를 장려했다. 당시 주류 역사학 단체들은 이 주제를 대체로 다루지 않았다. 1916년에는 『흑인사 저널(Journal of Negro History)』을 창간해 1950년 사망할 때까지 편집했으며, 협회와 저널은 오늘날 ASALH와 『아프리카계 미국인 역사 저널』로 이어지고 있다.",
+  "carter-g-woodson.achievement.2":
+    "1926년 2월 그는 에이브러햄 링컨과 프레더릭 더글러스의 생일에 맞춰 '흑인사 주간(Negro History Week)'을 시작했고, 교사 및 교육위원회와 협력해 교과 자료와 학급용 '흑인사 키트'를 만들었다. 이 행사는 1976년 한 달 전체로 확대되어 흑인 역사의 달(Black History Month)이 되었다.",
+  "carter-g-woodson.achievement.3":
+    "1921년 그는 다른 출판사들이 맡지 않으려던 흑인 저자들의 책을 내기 위해 어소시에이티드 퍼블리셔스를 세웠다. 『우리 역사 속의 흑인(The Negro in Our History)』(1922)은 이후 초등학생과 고등학생용으로 개작되었고, 『흑인의 오도된 교육(The Mis-Education of the Negro)』(1933)은 흑인 미국인이 받은 교육을 비판했다. 1937년에는 학생과 교사를 위한 『흑인사 회보(Negro History Bulletin)』를 더했다.",
+  "carter-g-woodson.moment.1":
+    "1919~1920년 교양학부 학장을 지낸 하워드 대학교에서 총장 J. 스탠리 더키는 우드슨에게 예배 출석을 점검해 달라고 요구했다. 찰스 H. 웨슬리가 1975년에 쓴 회고에 따르면 우드슨은 이를 거부했고 더키는 화를 냈다.",
+  "carter-g-woodson.interpretation.moment.1":
+    "이 일화는 수십 년 뒤에 쓰인 회고 하나에 의존하므로, 그가 의견 충돌을 대체로 어떻게 다루었는지를 재는 척도라기보다 권위와의 갈등을 감수하는 면을 약하게 예시하는 정도로 읽는 편이 알맞다.",
+  "carter-g-woodson.moment.2":
+    "1920년대에 협회는 카네기 재단, 로젠월드 재단, 록펠러 계열 세 재단에서 수천 달러를 받았다. 역사가 페로 가글로 다그보비는 우드슨이 1933년 백인 자선 단체들과의 관계를 공식적으로 끊고 흑인 독자와 공동체의 후원에 의지하게 되었다고 쓴다. 1936년 아서 스핑건에게 보낸 편지에서 우드슨은 자신과 협회가 너무 독립적이어서 이제 돕는 백인이 거의 없다고 적었다.",
+  "carter-g-woodson.interpretation.moment.2":
+    "이 일화는 자율성에 대한 강한 욕구와 맞아떨어진다. 다그보비는 이 결정이 그의 사후 협회의 재정난과도 이어졌다고 보므로, 그 독립에는 대가가 따랐다.",
+  "carter-g-woodson.turning_point.1":
+    "1922년 우드슨은 웨스트버지니아 콜리지에이트 인스티튜트의 학장을 지낸 뒤 교직에서 물러나 협회 활동, 연구, 집필, 젊은 역사학자 지도에 전념했다. 같은 해 7월 18일 그는 워싱턴 D.C. 나인스 스트리트 NW 1538번지의 집을 사서 협회 본부로 삼았고, 3층에 자신의 방을 두어 1950년 사망할 때까지 그곳에서 살았다.",
+  "carter-g-woodson.interpretation.turning_point.1":
+    "봉급을 받는 학계 경력에서 협회 운영에 전념하는 삶으로 옮겨 간 것은 개인의 출세보다 역사를 통한 영향력을 중시하는 동기와 맞아떨어진다. 다만 자료는 선택 자체를 기술할 뿐, 그의 직접 진술 외에 이유까지 보여 주지는 않는다.",
+  "christina-rossetti.achievement.1":
+    "1862년 맥밀런에서 나온 『고블린 마켓과 다른 시들』은 크리스티나 로세티가 처음으로 상업 출판한 시집으로, 그녀를 빅토리아 시대의 중요한 시인으로 자리매김하게 했다. 표제작은 고블린이 파는 과일의 유혹에 빠지는 두 자매를 그린 동화풍의 서사시로 그녀의 대표작이며, 비평가들은 이를 도덕적·종교적 알레고리를 비롯해 여러 방식으로 읽어 왔다. 이 시집은 많은 정기간행물에서 호평을 받았다.",
+  "christina-rossetti.achievement.2":
+    "로세티의 소네트 연작 「이름 없는 여인」은 1881년 『가장행렬과 다른 시들』에 실린 열네 편의 소네트로, '소네트 중의 소네트'라는 부제가 붙어 있다. 이 연작은 중세 연애시에서 침묵하던 연인의 자리를 뒤집어, 이름 없는 여인이 직접 자신의 사랑을 말하게 한다. 포이트리 파운데이션은 이를 그녀의 원숙기를 대표하는 중요한 시로 꼽는다.",
+  "christina-rossetti.achievement.3":
+    "로세티는 성인 독자를 위한 서정시 외에도 아서 휴스가 삽화를 그린 어린이 시집 『싱송』(1872)과, 『안누스 도미니』(1874)부터 『심연의 얼굴』(1892)까지 여섯 권의 신앙 산문을 썼다. 포이트리 파운데이션에 따르면 그녀의 시 가운데 절반 이상이 신앙시이며, 생전에는 그녀와 엘리자베스 배럿 브라우닝 가운데 누가 당대 최고의 여성 시인인지를 두고 의견이 갈렸다.",
+  "christina-rossetti.moment.1":
+    "1859년 초 로세티는 '타락한' 여성들을 교화하려는 자선 시설인 하이게이트의 성 마리아 막달레나 수용소에서 자원봉사를 시작했다. 그곳에서 그녀는 '크리스티나 수녀'로 불렸고, 수도복 같은 검은 제복에 베일을 쓰고 근무 중에는 시설에서 지냈다. 한 학술 해설은 그녀가 1870년까지 봉사했으며 이 경험이 「고블린 마켓」과 「사촌 케이트」 같은 시에 영향을 주었다고 설명한다.",
+  "christina-rossetti.interpretation.moment.1":
+    "10년 넘게 이어진 자원봉사는 타인에 대한 책임감과 부합하지만, 1870년에 그녀가 정치나 박애 활동에 나서는 것은 자신의 천성이 아니라고 썼기 때문에 동기는 열린 문제로 남는다.",
+  "christina-rossetti.moment.2":
+    "1865년 3월 로세티는 사생아 문제를 다룬 자신의 시 「아버지들의 죄악이 자식들에게」를 오빠 단테 가브리엘이 혹독하게 비판하자, 여성 시인에게도 그런 주제를 다룰 권리가 있다고 옹호하는 편지로 답했다. 다만 사회 문제를 다룬 여성의 글이 흔히 비현실적으로 보인다는 오빠의 의견에는 동의했다. 이 시는 1866년 『왕자의 행로와 다른 시들』에 실렸다.",
+  "christina-rossetti.interpretation.moment.2":
+    "오빠의 반대에도 자신의 시를 옹호한 것은 의견 충돌을 어느 정도 감수하는 태도와 부합하지만, 이는 가까운 가족과 주고받은 사적인 편지였다.",
+  "christina-rossetti.turning_point.1":
+    "1861년 1월 존 러스킨은 단테 가브리엘 로세티에게 「고블린 마켓」이 '기벽과 거슬리는 부분'으로 가득해 출판할 수 없으며 그의 누이가 정형적인 운율을 연습해야 한다고 말했다. 거의 같은 시기에 『맥밀런 매거진』은 그녀의 시 「오르막길」을 받아들였고, 1862년 맥밀런은 불규칙한 운율을 그대로 살린 『고블린 마켓과 다른 시들』을 출간했다. 이 시집으로 그녀는 빅토리아 시대의 중요한 시인으로 자리 잡았다.",
+  "christina-rossetti.interpretation.turning_point.1":
+    "혹독한 평가 뒤에도 불규칙한 운율을 그대로 둔 채 시집을 낸 것은 끈기와 부합하지만, 원고를 전달한 것은 오빠였고 잡지의 관심이 길을 열어 주었다.",
+  "delia-akeley.achievement.1":
+    "1923년 칼 에이클리와 이혼한 뒤 델리아 에이클리는 브루클린 박물관의 아프리카 탐사를 두 차례, 곧 1924~25년과 1929년 11월부터 이끌었다. 첫 여정에서 그녀는 백인 동행 없이 소규모 아프리카인 짐꾼 일행만 데리고 이투리 숲의 피그미 마을에서 여러 달 머물며 신장과 체중, 식생활, 관습을 기록해 박물관에 보냈다. 참고 전기들은 첫 여정이 1925년 9월 3일 서해안 도착으로 끝났다고 전하며, 두 번째 탐사는 다섯 달 동안 이어진 비 때문에 중단되었다.",
+  "delia-akeley.achievement.2":
+    "델리아는 시카고 필드 박물관의 1905~06년 케냐 탐사에서 수컷 코끼리 두 마리 가운데 더 큰 개체를 쏘았다. 이 코끼리들은 훗날 칼 에이클리가 '싸우는 아프리카코끼리' 전시로 제작했으며 지금도 스탠리 필드 홀에 서 있다. 2023년의 한 학술 논문에 따르면 그녀는 미국 자연사박물관의 1909~11년 탐사에서도 1911년 3월 어린 수컷 한 마리를 쏘았고, 이 개체는 박물관 아프리카관 코끼리 무리의 '후미 경비' 표본이 되었다.",
+  "delia-akeley.achievement.3":
+    "델리아는 키우던 버빗원숭이를 관찰한 기록을 바탕으로 『J.T., Jr.: 아프리카 원숭이의 전기』(맥밀런, 1928)를 썼고, 아프리카 여행 경험은 『정글 초상』(1930)으로 펴냈다. 한 참고 전기는 원숭이와 소통하려던 그녀의 시도가 훗날의 영장류 연구를 앞섰다고 평가하지만, 그녀는 훈련받은 과학자는 아니었다.",
+  "delia-akeley.moment.1":
+    "1910년 6월 케냐 산에서 코끼리가 칼 에이클리를 덮쳐 중상을 입혔다. 1923년에 쓴 칼 자신의 기록에 따르면, 전령이 야영지의 델리아에게 소식을 전하자 그녀는 의사를 부른 뒤 자정 무렵 길을 나섰고, 안내인들이 길을 잃었으나 그의 신호 총소리를 듣고 날이 밝은 뒤 그에게 닿았다. 이후 그녀는 약 석 달 동안 병상의 그를 간호했다.",
+  "delia-akeley.interpretation.moment.1":
+    "남편이 직접 쓰고 한 연구자가 그의 일지와 대조한 이 일화는 이 프로필의 끈기와 부합한다. 다만 델리아와 메리 조브 에이클리가 훗날 남긴 기록은 누구의 공으로 돌릴지에서 서로 다르다.",
+  "delia-akeley.moment.2":
+    "1924년 브루클린 박물관 탐사를 준비하면서 그녀는 무장 호위 없이 홀로 여행하며 마을에서 지내는 여성이라면 현지 여성들과 친해져 부족 관습에 관한 믿을 만한 정보를 얻을 수 있다고 썼다. 그녀는 소규모 아프리카인 짐꾼 일행만 데리고 백인 동행 없이 길을 떠났고, 두 달 동안 소식이 끊기자 브루클린의 한 신문은 그녀가 실종되었다고 보도했다.",
+  "delia-akeley.interpretation.moment.2":
+    "이 계획은 대체로 그녀 자신이 밝힌 생각에 의존한다. 이는 이 프로필이 보여 주는 자율성에 대한 욕구와 위험을 받아들이는 성향과 함께 놓고 볼 수 있으나, 그녀가 위험을 어떻게 가늠했는지까지 알려 주지는 않는다.",
+  "delia-akeley.turning_point.1":
+    "델리아와 칼 에이클리는 1918년, 곧 그녀가 전쟁 지원을 위해 유럽으로 간 해에 별거에 들어갔고, 1923년 3월 23일 이혼이 확정되었다. 얼마 뒤 브루클린 박물관은 그녀가 다음 아프리카 탐사를 이끌 것이라고 발표했으며, 그녀는 남편의 탐사를 돕던 역할에서 스스로 탐사를 지휘하는 역할로 옮겨 갔다.",
+  "delia-akeley.interpretation.turning_point.1":
+    "2023년의 한 학술 논문은 이혼이 없었다면 그녀가 지도자가 아닌 동반자로 남았을 가능성이 크다고 본다. 이 해석은 이 프로필의 주도성과 부합하지만 여러 해석 가운데 하나일 뿐이다.",
+  "elsie-inglis.achievement.1":
+    "1914년 8월 그녀는 스코틀랜드 여성참정권협회 연합에 여성만으로 꾸려진 병원을 마련하자고 제안했다. 육군성이 이를 거절하자 계획은 연합국 쪽으로 넘어갔고, 이는 스코틀랜드 여성병원(해외 근무)으로 자라 프랑스, 세르비아, 코르시카, 러시아, 루마니아에서 활동한 여성 운영 부대망이 되었다. 그녀는 1914년 10월 20일 런던 킹스웨이 홀에서 전국적인 모금 호소의 문을 열었고, 공식 역사서는 종전까지 약 44만 9천 파운드가 모였다고 기록한다.",
+  "elsie-inglis.achievement.2":
+    "에든버러에서 그녀는 1901년 노동계급 여성을 위한 요양원을 열었고, 1904년에는 하이 스트리트에 여성 의사들이 맡는 산부인과 병원인 호스피스를 세웠다. 수술실과 8개의 병상을 갖춘 이 병원은 돌봄을 받을 가난한 산모들의 집 가까이에 자리했다. 이곳은 조산사 훈련 기관이 되었고, 1918년의 회고록은 이곳을 스코틀랜드에서 여성이 운영하는 유일한 산부인과 센터라고 부른다.",
+  "elsie-inglis.achievement.3":
+    "1915년 그녀는 세르비아에서 한 부대를 이끌었다. 그해 가을 오스트리아·독일군이 세르비아를 점령했을 때 그녀와 동료들은 환자와 부상병 곁에 남기로 하여 포로가 되었고, 1916년 2월 본국으로 보내지기까지 세르비아 군병원에서 일했다. 이어 그녀는 루마니아-러시아 전선의 세르비아 사단을 위해 80명가량의 여성으로 새 부대를 꾸려 1916년 아르한겔스크를 거쳐 떠났고, 1917년 가을 세르비아 병사들과 함께 러시아를 떠날 때까지 이 부대를 지휘했다. 그녀는 뉴캐슬에 도착한 다음 날인 1917년 11월 26일 세상을 떠났다.",
+  "elsie-inglis.moment.1":
+    "1915년 말 세르비아의 크루셰바츠에서 다른 스코틀랜드 부대를 이끌던 허치슨 박사는 잉글리스의 부대가 장비를 모두 잃은 채 병원 복도에서 일하고, 스무 명이 넘는 사람이 한 방에서 먹고 자는 모습을 보았다. 같은 무렵 잉글리스가 직접 쓴 편지에는 자신의 부대와 홀웨이 박사의 부대가 부상자 약 300명이 있는 별관 병동을 맡았고, 세르비아인 병원장이 병원의 위생과 세탁 업무를 이들에게 맡겼다고 적혀 있다.",
+  "elsie-inglis.interpretation.moment.1":
+    "이 장면은 손에 있는 것으로 꾸려 나가는 모습과 부합한다. 다만 기록자가 호의적인 동료 부대장이고 나머지 한 자료는 잉글리스 본인의 편지라는 점을 감안해야 한다.",
+  "elsie-inglis.moment.2":
+    "그녀가 일하는 모습을 지켜본 해버필드 부인은 발푸어의 회고록에서, 1916년 말 루마니아 퇴각이 끝나던 갈라츠에서 잉글리스와 의사, 간호사들이 63시간 중 58시간 동안 수술과 붕대 처치를 했다고 회상했다. 얼마나 오래 일했는지를 듣자 잉글리스는 모두 따뜻한 수프를 계속 대 준 요리사 밀른 부인 덕분이라고 말했다고 한다.",
+  "elsie-inglis.interpretation.moment.2":
+    "이 일화는 압박 속에서도 오래 버티는 모습, 그리고 공을 나누는 태도와 부합한다. 다만 존경하던 이들이 쓴 회고록에 실린 한 목격자의 기억이라는 한계가 있다.",
+  "elsie-inglis.turning_point.1":
+    "1914년 전쟁이 일어나자 그녀는 여성 의사들을 군에 투입하자고 나섰다. 전기 작가의 기록에 따르면 한 관리가 '부인, 집에 돌아가 가만히 앉아 계시오'라고 말했고, 에든버러 대학의 소개 글은 이 답이 에든버러의 육군 의무대에서 나왔다고 전한다. 8월 12일 스코틀랜드 참정권 연합의 회의록에는 이미 그녀가 여성만으로 구성된 병원을 제안한 기록이 남아 있고, 10월에는 이 계획을 전국여성참정권협회 연합이 받아들여 프랑스와 세르비아 당국에 제안했으며 두 곳이 이를 수락했다. 그녀의 활동은 에든버러의 진료와 참정권 운동에서 해외 여성 병원을 이끄는 일로 옮겨 갔다.",
+  "elsie-inglis.interpretation.turning_point.1":
+    "이 흐름은 적극적인 주도성과 부합한다. 한 길이 막히자 그녀는 이미 함께 일하던 참정권 단체들을 통해 다른 길을 열었다. 다만 조직 작업은 많은 위원회 구성원이 나누어 맡았고, 주요 기록도 그 집단에서 나왔다.",
+  "henry-ossawa-tanner.achievement.1":
+    "헨리 오사와 태너는 1891년부터 프랑스에서 활동하며 아프리카계 미국인 화가로는 처음으로 국제적 명성을 얻었다. 그 명성은 주로 종교화에서 나왔는데, 큐레이터들은 그가 성서 장면에 현대적이고 친밀한 해석을 담았다고 평가한다. 「나사로의 부활」은 1897년 파리 살롱에서 메달을 받았고 프랑스 국가가 사들여 뤽상부르 미술관에 걸렸다.",
+  "henry-ossawa-tanner.achievement.2":
+    "태너는 1893년과 1894년에 노인과 소년의 고요한 모습을 그린 「밴조 수업」과 「감사하는 가난한 이들」을 그렸다. 두 작품은 그가 남긴 아프리카계 미국인의 삶을 다룬 몇 안 되는 그림이면서 지금도 가장 널리 알려져 있으며, 「밴조 수업」은 현재 햄프턴 대학교 박물관에 있다. 큐레이터 애나 말리는 이런 그림이 파리 살롱에서 좋은 반응을 얻지 못했다고 말하며, 그는 이후 종교적 주제로 경력을 쌓았다.",
+  "henry-ossawa-tanner.achievement.3":
+    "프랑스는 1923년 태너에게 레지옹 도뇌르 슈발리에 훈장을 수여했고, 1927년 그는 미국 국립디자인아카데미의 정회원이 되어 이 영예를 받은 최초의 아프리카계 미국인이 되었다. 만년에는 팔머 헤이든과 윌리엄 H. 존슨 같은 젊은 흑인 화가들이 파리로 그를 찾아왔다.",
+  "henry-ossawa-tanner.moment.1":
+    "1890년 가을 신시내티에서 열린 태너의 전시에서는 작품이 하나도 팔리지 않았고, 후원자인 하첼 주교 부부가 작품 전체를 사들였다. 그는 그 돈으로 1891년 1월 4일 로마에서 공부할 생각으로 배를 탔지만, 파리에서 일주일을 지낸 뒤 그곳에 눌러앉아 쥘리앙 아카데미에 등록했다.",
+  "henry-ossawa-tanner.interpretation.moment.1":
+    "작품이 팔리지 않고 사업도 겨우 유지되던 상황에서 대서양을 건넌 것은 해외 유학에 승부를 거는 태도와 부합하지만, 후원자들의 구매가 위험을 어느 정도 덜어 주었다.",
+  "henry-ossawa-tanner.moment.2":
+    "제1차 세계대전 중인 1917년 태너는 미국 적십자사 농장봉사국의 중위가 되어, 회복 중인 병사들이 직접 작물을 키울 수 있도록 군 병원 주변에 채소밭을 만드는 활동을 이끌었다. 1918년 가을에는 홍보국으로 옮겨 전쟁 장면을 스케치했다.",
+  "henry-ossawa-tanner.interpretation.moment.2":
+    "나이 때문에 군에 복무할 수 없던 시기에 병원 채소밭 일을 맡은 것은 자신의 그림을 넘어 쓸모 있는 일을 하려는 마음과 부합하지만, 이 기록은 하나의 전기적 서술에 의존한다.",
+  "henry-ossawa-tanner.turning_point.1":
+    "태너가 처음 공식적인 인정을 받은 것은 1896년 살롱에서 「사자 굴 속의 다니엘」로 가작을 받았을 때였다. 그는 훗날 이 일이 자신에게 용기를 주었고, 많은 그림을 내놓기보다 소수의 그림을 완성도 있게 마무리하겠다는 선택을 굳혔다고 적었다. 이듬해 「나사로의 부활」이 살롱에서 메달을 받고 프랑스 국가에 팔리면서 그의 경력은 종교화로 방향을 잡았다.",
+  "henry-ossawa-tanner.interpretation.turning_point.1":
+    "많은 그림보다 소수의 완성작을 택했다는 그의 회고는 작업에서 숙련을 중시하는 태도와 부합하지만, 이는 그 자신의 회상이며 큐레이터들은 시장과 살롱에서의 성공도 함께 지적한다.",
+  "hermila-galindo.achievement.1":
+    "에르밀라 갈린도는 두랑고 출신의 속기 교사로, 베누스티아노 카란사의 개인 비서가 되었고 멕시코 혁명기에 가장 두드러진 페미니스트로 꼽힌다. 1915년 9월 주간지 《무헤르 모데르나》를 창간해 이끌며 참정권을 포함한 여성의 권리와 카란사 헌정파의 대의를 옹호했다.",
+  "hermila-galindo.achievement.2":
+    "1916년 12월 케레타로 제헌의회에 새 헌법에서 여성의 정치적 권리를 인정해 달라는 청원을 보냈다. 청원은 12월 12일 낭독되었으나 거부되었다. 역사학자 가브리엘라 카노는 실베스트레 곤살레스 장군의 제안을 제외하면 케레타로에서 여성 참정권 문제를 안건으로 올린 것은 그의 청원뿐이었다고 평가한다.",
+  "hermila-galindo.achievement.3":
+    "멕시코시티 제5 선거구에서 연방 하원의원 후보로 출마했다. 여성에게 투표권과 피선거권이 인정되지 않던 시기에 멕시코에서 선출직에 도전한 최초의 여성으로 평가된다. 끝내 의석을 얻지는 못했으며, 카노는 그의 목표가 여성 참정권에 대한 대중의 요구를 보여 주고 선례를 남기는 것이었다고 쓴다.",
+  "hermila-galindo.achievement.4":
+    "1919년에는 《카란사 독트린과 인도라틴 접근》을 펴냈다. 이 책은 불간섭, 국가의 평등과 자율, 라틴아메리카의 단결이라는 카란사 정부의 외교 원칙을 대륙 차원의 독트린으로 제시한다. 옥스퍼드 대학의 한 블로그 글은 이를 여성이 쓴 최초의 멕시코 외교 분석이라고 평가하며, 그는 앞서 헌정파 정부를 대표해 아바나에서 여섯 차례 강연했다.",
+  "hermila-galindo.moment.1":
+    "1916년 1월 유카탄 제1차 페미니스트 대회에서 그의 논문 〈미래의 여성〉이 본인이 불참한 채 낭독되었다. 이 글은 성교육과 평등한 권리를 요구해 부도덕하다는 비난을 받았다. 같은 해 11월 제2차 대회를 위해 네 배 길이의 글을 써서 대부분 자신을 변호했고, 엘레나 토레스가 이를 낭독했다. 연구자 라우라 오렐라나는 첫 논문이 아우구스트 베벨의 저서에서 가져온 긴 대목에 의존했으며 그가 변호문에서 이를 숨기지 않았다고 밝힌다.",
+  "hermila-galindo.interpretation.moment.1":
+    "그가 물러서지 않고 장문으로 반박했다는 점에서 이 일화는 갈등에 대한 내성과 부합한다. 다만 두 글 모두 다른 사람이 대신 읽었기 때문에, 대면한 상황에서의 태도는 기록으로 확인되지 않는다.",
+  "hermila-galindo.moment.2":
+    "1917년 2월 그는 제5 선거구 유권자에게 보내는 글에서 제8 선거구가 아닌 이곳을 택한 이유를 밝혔다. 승리를 빛내거나 패배를 고귀하게 해 줄 만큼 강한 상대와 겨루고 싶다는 것이었다. 그는 이 일을 위험한 과업이라 부르며 풍습과 전통이 가장 강한 적수가 될 것이라고 썼고, 공약은 어머니와 아이들의 이익을 지키는 일로 시작했다.",
+  "hermila-galindo.interpretation.moment.2":
+    "패배할 수도 있는 싸움을 택했다는 점은 사회적 위험을 감수하려는 태도와 부합한다. 다만 후보 본인의 선거용 글이므로 수사가 섞였을 수 있다.",
+  "hermila-galindo.turning_point.1":
+    "1914년 8월 클럽 아브라함 곤살레스를 대표해 멕시코시티에 입성하는 카란사를 환영하는 연설을 했고, 카란사는 그를 개인 비서로 불러 베라크루스로 데려갔다. 그곳에서 헌정파 기관지 《엘 푸에블로》에 글을 쓰기 시작했고 1915년 3월에는 강연에서 페미니즘에 대한 지지를 밝혔다.",
+  "hermila-galindo.interpretation.turning_point.1":
+    "그의 무대는 카란사의 후원으로 열렸다. 연구자들은 카란사 정부와 주지사들이 비용을 댄 강연 순회를 언급하며 그의 페미니즘이 카란사 진영에 대한 지지와 떼어 놓기 어렵다고 본다. 1920년 5월 카란사가 살해된 뒤 그는 공적 무대에서 물러났다. 이는 주도적 행동이 외부 후원과 얽혀 있었음과 부합한다.",
+  "hilma-af-klint.achievement.1":
+    "힐마 아프 클린트는 1906년부터 1915년까지 나선과 원, 글자와 상징으로 이루어진 대형 작품 193점의 연작 '신전을 위한 그림'을 그렸다. 이 연작은 구상을 버리고 추상으로 나아갔으며, 미술관과 학계의 설명은 이를 바실리 칸딘스키, 카지미르 말레비치, 피트 몬드리안의 첫 추상화보다 몇 해 앞선 것으로 본다. 그녀가 최초의 추상 화가인지는 논쟁이 있다. 그녀는 이 작업을 영적 안내자들 덕으로 돌렸고, 심령술사 조지아나 호턴은 1860년대에 이미 추상 드로잉을 남겼다.",
+  "hilma-af-klint.achievement.2":
+    "그녀는 추상 작품을 공개하지 않았고, 1932년의 유언장에서 자신이 세상을 떠난 뒤 적어도 20년 동안은 보이지 말라고 요청했다. 이 작품들은 1986년 로스앤젤레스의 영적 추상 전시에서 처음 공개되었고, 2013년 스톡홀름 현대미술관에서 회고전이 열렸으며, 2018~19년 구겐하임 미술관에서는 약 60만 명이 찾아 이 미술관의 관람 기록을 세웠다.",
+  "hilma-af-klint.moment.1":
+    "1931년 그녀는 그림들을 보관할 나선형 신전의 스케치를 그려 벤 섬에 세울 계획을 세웠고, 1932년에는 '신전을 위한 그림' 전체의 축소 복제를 담은 '푸른 책'을 비롯한 공책들에 X 표시를 하여 자신이 죽은 뒤 20년이 지나기 전에는 열지 말라고 했다. 유언장은 또한 약 1,300점의 추상 작품을 한데 보존해 달라고 요청했다.",
+  "hilma-af-klint.interpretation.moment.1":
+    "이 조치들은 작품이 어떻게 받아들여질지를 멀리 내다본 계획과 부합하지만, 그 때문에 작품은 수십 년간 공개되지 못했다. 세상이 아직 준비되지 않았다는 이유는 재단이 전하는 그녀 자신의 기록에서 나온 것이다.",
+  "hilma-af-klint.moment.2":
+    "1920년 그녀는 동반자 토마시네 안데르손과 함께 스위스 도르나흐로 가서 루돌프 슈타이너에게 보여 주려고 '신전을 위한 그림'의 축소 복제를 담은 '푸른 책' 열 권을 가져갔다. 1924년에는 슈타이너에게 편지를 보내 자신의 그림이 어디에 쓰일 수 있는지 물었고, 그녀 자신의 강연 메모에 따르면 그는 그림이 쓸모가 있을 테니 없애지 말라고 답했다. 1928년에는 런던의 정신과학 대회에 '신전을 위한 그림'의 일부를 선보였지만, 아트 뉴스페이퍼는 도르나흐의 복제본도 런던 전시도 지속적인 관심으로 이어지지 않았다고 전한다.",
+  "hilma-af-klint.interpretation.moment.2":
+    "이 시도들은 그녀가 신뢰한 한 공동체 안에서 작품이 자리 잡을 곳을 찾으려는 적극적인 노력과 부합한다. 다만 그 노력은 그 공동체에만 향했고, 대부분을 기록한 재단의 연표는 그 자체로 한쪽 입장에 선 자료이다.",
+  "hilma-af-klint.turning_point.1":
+    "1908년 4월까지 그녀는 약 열일곱 달 동안 '신전을 위한 그림' 111점을 그렸다. 그해 어머니가 시력을 잃어 작업실을 포기했고, 스톡홀름에서 루돌프 슈타이너를 만났다. 이후의 기록들은 그가 오십 년 동안은 작품을 보이지 말라고 조언했다고 전하지만, 무슨 말이 오갔는지와 언제였는지는 엇갈린다. 그녀는 연작 작업을 몇 해 동안 멈추었다가(재단과 런던 리뷰 오브 북스는 4년, 스웨덴 여성 전기 사전은 1년이라고 한다) 1912년에 다시 시작해 1915년에 193점을 모두 완성했다.",
+  "hilma-af-klint.interpretation.turning_point.1":
+    "작업을 다시 시작한 일은 긴 프로젝트를 끝까지 밀고 나가는 끈기와 부합한다. 자료들이 중단의 기간과 이유에서 엇갈리므로, 중단 자체를 성향으로 해석하지는 않는다.",
+  "isadora-duncan.achievement.1":
+    "덩컨은 맨발에 헐렁한 튜닉을 입고, 베토벤과 글루크 같은 작곡가의 연주회용 음악에 맞추어 줄거리 없는 독무를 추었으며, 코르셋과 포인트 슈즈, 발레의 정해진 스텝 조합을 거부했다. 참고 문헌들은 그녀를 현대 무용의 창시자 가운데 한 명으로 꼽고, 월터 담로슈의 관현악단과 함께한 1908~1911년 연주회를 다룬 학술 연구는 연주회용 명곡에 맞추어 춤추겠다는 그녀의 고집이 이후 무용과 안무의 길을 열었다고 평가한다.",
+  "isadora-duncan.achievement.2":
+    "1904년 그녀는 베를린 근교 그루네발트에 어린 소녀들을 위한 학교를 열고, 1906~07년에는 학교 예산 2만 6천 마르크 가운데 약 1만 2천 마르크를 자신의 공연 수입으로 댔다. 그 뒤 파리 근교 벨뷔와 모스크바에서도 학교를 운영했다. 어느 학교도 오래 이어지지 못했지만, 그루네발트의 가장 뛰어난 제자들은 '이사도러블스'라 불리며 그녀와 함께 순회공연을 했고, 첫 학교에서 나온 제자들은 그녀 곁에 남아 그녀의 작업을 이어 갔다.",
+  "isadora-duncan.moment.1":
+    "1908년 8월 브로드웨이 공연이 완전한 실패였다고 훗날 스스로 말한 덩컨은 매니저와의 계약을 깼다. 그러자 월터 담로슈가 그녀의 작업실로 찾아와 계약을 제안했다. 그녀는 첫 공연이 실패할 경우를 대비해 이튿날 유럽으로 떠나는 배편을 마련해 두었지만, 1908년 11월 6~7일 메트로폴리탄 오페라 하우스에서 그의 뉴욕 심포니 오케스트라와 가진 공연은 매진되었다. 이어 여덟 개 도시에서 열다섯 차례 공연을 더 했고, 12월 30일 하트퍼드에서 순회를 마쳤다.",
+  "isadora-duncan.interpretation.moment.1":
+    "이 일화는 공개적인 실패 뒤에도 다시 시도하는 자세와 부합한다. 다만 그녀는 빠져나갈 길도 마련해 두었고, 두 번째 기회는 그녀 자신의 주도가 아니라 담로슈의 제안에서 비롯되었다.",
+  "isadora-duncan.moment.2":
+    "1922~23년 미국 순회공연 중 보스턴에서 '슬라브 행진곡'을 추고 난 덩컨은 의상에 달린 붉은 스카프를 움켜쥐어 평소보다 몸을 더 드러내며 \"이것은 붉다! 나도 그렇다!\"라고 외쳤다. 보스턴 시장 제임스 컬리는 이후 시내 공연을 금지했고, 연방 노동부·법무부·국무부는 그녀가 소련과 연계되어 있는지 조사했다.",
+  "isadora-duncan.interpretation.moment.2":
+    "이 장면은 당국의 비난에 공개적인 도전으로 맞서는 태도와 부합한다. 다만 하나의 참고 전기가 언론 보도를 전한 내용에 의존하며, 그녀는 나중에 기자들이 자신의 순회공연을 망쳤다고 말했다.",
+  "isadora-duncan.turning_point.1":
+    "1921년 봄 덩컨은 소련 무역위원회 위원장 레오니트 크라신의 초청을 받아들여 러시아에 학교를 세우기로 했고, 제자들을 위한 작업실을 원하며 노동자들을 위해 무료로 춤추고 싶다고 썼다. 그녀는 1921년 7월 모스크바에 도착해 저택 한 채와 약 쉰 명의 학생을 받았으나, 정부는 한 달 만에 지원을 거두었다. 1922년 5월 그녀는 시인 세르게이 예세닌과 혼인했는데, 이 민사 혼인으로 그녀는 소련 시민이 되었다. 그해 가을 미국에 도착했을 때 그녀는 공산주의 스파이로 의심한 이민 당국에 억류되었다.",
+  "isadora-duncan.interpretation.turning_point.1":
+    "이 이주는 서방에서의 입지를 잃더라도 학교를 갖겠다는 강한 의지와 부합한다. 다만 자료는 그녀가 밝힌 기대를 보여 줄 뿐, 그녀의 모든 이유를 확정해 주지는 않는다.",
+  "isadora-duncan.complexities.1":
+    "덩컨 자신의 글에는 인종적 표현이 들어 있다. 그녀는 『나의 인생』(1927)에서 자신이 그린 미국의 춤에는 '흑인의 관능적인 경련'이 조금도 없을 것이라고 썼고, 1915년 뉴욕의 재즈 악단이 '야만적인 외침'을 낸다고 묘사했다. 학자 앤 기팅거는 이런 대목들이 '대중을 위한' 춤이라는 그녀의 목표를 인종과 계급으로 가치 있다고 본 사람들에게 한정했다고 논한다.",
+  "ishikawa-takuboku.achievement.1":
+    "이시카와 다쿠보쿠의 『한 줌의 모래』(1910)는 551수를 실은 시집으로, 그를 인기 시인으로 만들었다. 시들은 전통 단카의 형식을 지키면서도 생생하고 낯선 언어를 썼고, 계절의 상투적 이미지 대신 기차 같은 일상의 근대 사물을 소재로 삼았다. 한 대학 기요 논문은 그가 모든 시를 세 줄로 나누고 한 쪽에 두 수씩 실었다고 덧붙인다.",
+  "ishikawa-takuboku.achievement.2":
+    "도쿄 시절에 로마자로 쓴 『로마자 일기』는 1954년에야 전문이 출간되었으며, 그의 가장 유명한 산문으로 여겨진다. 이 일기는 그의 감정과 지적 생활을 보기 드물게 솔직하게 기록한다. 마지막 시집 『슬픈 장난감』은 그가 결핵으로 26세에 세상을 떠난 지 두 달 뒤인 1912년에 나왔다.",
+  "ishikawa-takuboku.moment.1":
+    "1906년 그는 고향 시부타미 마을 학교의 대용교원이 되었다. 도널드 킨의 평전을 요약한 일본협회(Japan Society)의 서평에 따르면, 그는 학교 운영에 불만을 품고 교장에게 사임을 요구했으나 교장이 거부하자 스스로 그만두고 1907년 홋카이도로 떠났다.",
+  "ishikawa-takuboku.interpretation.moment.1":
+    "이 일화는 직장 안의 갈등을 정면으로 제기하는 태도와 어긋나지 않는다. 다만 한 서평의 요약에 근거한 것이고, 다른 설명은 그가 마을에서 쫓기듯 떠났다고 전한다.",
+  "ishikawa-takuboku.moment.2":
+    "한 잡지 칼럼은 그가 늘 돈에 쪼들렸고 64건, 합계 1,372엔 50전에 이르는 빚의 메모를 남겼다고 전한다(메모를 작성한 시기는 밝혀져 있지 않다). 같은 글에 따르면 아사히신문에서 그의 교정원 월급은 약 25엔, 야근 수당을 합쳐 약 30엔이었고, 1910년부터는 신문의 새 단가란 선자로서 10엔을 더 받았다.",
+  "ishikawa-takuboku.interpretation.moment.2":
+    "이 메모는 이 프로필의 낮은 절제력 평가와 어긋나지 않는다. 다만 그가 자신의 빚을 정확히 적어 두었다는 점도 보여 준다.",
+  "ishikawa-takuboku.turning_point.1":
+    "1902년 다쿠보쿠는 모리오카 중학교 졸업을 앞두고 학교를 그만두고 도쿄로 가서 시인 요사노 뎃칸과 아키코를 만났고, 그해 그의 단가가 잡지 『묘조』에 실렸다. 학교를 떠난 이유는 자료마다 다르다. 일본 국립국회도서관의 칼럼은 부정행위 사건을 계기로 들고, 미국 시 재단(Poetry Foundation)과 한 연표는 시를 쓰기 위해 떠났다고 한다. 그는 끝내 정규 교육을 마치지 못했고, 이후 글쓰기와 이런저런 일자리로 생계를 이었다.",
+  "ishikawa-takuboku.interpretation.turning_point.1":
+    "학교를 떠나 문필의 길로 들어선 일은 이 프로필의 위험 감수와 어긋나지 않는다. 다만 자료마다 이유가 다르고, 이후의 이동에는 생계상의 필요도 작용했다.",
+  "jack-johnson.achievement.1":
+    "1908년 12월 26일 시드니에서 잭 존슨은 캐나다 출신 챔피언 토미 번스를 14라운드에 꺾고 최초의 아프리카계 미국인 세계 헤비급 챔피언이 되었다. 앞선 챔피언들은 흑인 도전자와의 대결을 거부해 왔고, 번스는 한 흥행사가 3만 달러를 보장한 뒤에야 응했으며 존슨의 몫은 5천 달러였다고 전해진다.",
+  "jack-johnson.achievement.2":
+    "1910년 7월 4일 네바다주 리노에서 그는 백인 선수들을 위해 타이틀을 되찾으려 은퇴 생활에서 복귀한 전 챔피언 짐 제프리스를 상대로 타이틀을 지켰다. 경기는 15라운드에 끝났고 이후 전국에서 인명 피해를 낳은 인종 폭동이 일어났다. 역사가 제럴드 얼리는 그가 챔피언이던 시기에 미국 언론이 당대의 다른 저명한 흑인들을 모두 합친 것보다 그를 더 많이 다루었다고 쓴다.",
+  "jack-johnson.moment.1":
+    "1901년 초 노련한 조 초인스키가 갤버스턴에 와서 존슨을 3라운드에 눕혔다. 텍사스에서 권투는 불법이었기에 두 사람은 모두 체포되어 23일간 수감되었고, 그곳에서 찾아온 구경꾼들 앞에서 스파링을 했다. 켄 번스 사이트에 따르면 초인스키는 그처럼 움직일 줄 아는 사람은 주먹을 맞을 일이 없어야 한다고 말했다.",
+  "jack-johnson.interpretation.moment.1":
+    "이 일화를 뒷받침하는 것은 인용된 한마디뿐이므로, 그가 어떻게 훈련했는지를 확실히 보여 주기보다는 이 프로필의 숙달 지향을 약하게 예시하는 정도로 읽는 편이 알맞다.",
+  "jack-johnson.moment.2":
+    "1908년 타이틀전 이전 몇 해 동안 존슨과 매니저 샘 피츠패트릭은 경기를 피하던 토미 번스를 미국에서 영국으로, 다시 오스트레일리아로 뒤쫓았고, 마침내 흥행사 휴 매킨토시가 번스에게 3만 달러를 제시했다. 『폴리스 가제트』 발행인이 낸 1909년의 소책자는 챔피언을 이처럼 끈질기게 쫓은 권투 선수는 없었다고 썼지만, 추격의 상당 부분은 피츠패트릭의 공으로 돌린다.",
+  "jack-johnson.interpretation.moment.2":
+    "이 추격은 매니저와 함께 한 것이고 존슨에게 우호적인 흥행업자가 서술한 것이어서, 이 프로필의 끈기와 부합하지만 그만의 특성이었음을 보여 주지는 않는다.",
+  "jack-johnson.turning_point.1":
+    "1913년 5월 시카고의 전원 백인 연방 배심원단은 존슨이 1910년 벨 슈라이버를 피츠버그에서 시카고로 데려갔다는 이유로 맨 법(Mann Act) 위반 유죄 평결을 내렸고, 6월 4일 그는 징역 1년 하루를 선고받았다. 항소 중 보석 상태이던 그는 6월 말 미국을 떠나 7년 동안 해외에서 지냈고, 1915년 4월 아바나에서 제스 윌러드에게 타이틀을 잃었으며, 1920년 7월 20일 자진 출두해 레번워스에서 형을 살았다. 도널드 트럼프 대통령은 2018년 5월 24일 그를 사후 사면했다.",
+  "jack-johnson.interpretation.turning_point.1":
+    "자료들은 그가 어떻게 떠났는지는 전하지만 그 선택을 어떻게 저울질했는지는 전하지 않는다. 역사가들은 이 기소를 인종적 동기에서 비롯된 것으로 보며 사면도 그런 평가를 따랐다. 그의 출국은 이 프로필의 위험 감수 성향과 부합하지만 이 사건에 대한 여러 해석 가운데 하나일 뿐이다.",
+  "jack-johnson.complexities.1":
+    "존슨의 1913년 맨 법(Mann Act) 유죄 판결은 많은 역사가가 인종적 동기에서 비롯된 기소로 보며, 그는 2018년 사면되었다. 그의 사적 행동도 기록되어 있다. 켄 번스 다큐멘터리의 바탕이 된 전기는 1910년 12월 그가 동반자 에타 듀리아를 입원할 정도로 심하게 폭행했으나 부부는 나중에 그 부상을 전차에서 떨어진 탓으로 돌렸다고 하고, 또 다른 동반자 벨 슈라이버가 격한 다툼 끝에 두 차례 그를 떠났다고 전한다.",
+  "jane-digby.achievement.1":
+    "1854년 메즈랍 부족의 족장 메주엘과 이슬람 율법에 따라 혼인한 때부터 1881년 다마스쿠스에서 세상을 떠날 때까지, 그녀는 한 해를 다마스쿠스의 집과 부족의 사막 천막에서 나누어 지내며 서양 여성으로서 베두인 세계 안에서 살았다. 1870년 그녀와 친구로 지낸 이사벨 버턴은 이 생활을 직접 보고 적었고, 1876년 그녀를 방문한 에드윈 피어스는 남편의 베두인들이 그녀를 따랐다는 이야기를 들었다.",
+  "jane-digby.achievement.2":
+    "그녀는 언어에 능했고 그림도 그렸다. 전기는 그녀가 아홉 개 언어를 구사했다고 하며, 시리아에서는 수채화를 그렸다. 스스로 수채화를 즐기던 피어스는 1876년 다마스쿠스의 그녀 집에서 사막을 그린 그림들을 보았고, 화가 카를 하크에게서 그녀의 수채화 솜씨가 상당하다는 이야기를 들었다.",
+  "jane-digby.moment.1":
+    "1876년 말 에드윈 피어스는 그녀의 수입을 지급하러 가는 은행가와 함께 다마스쿠스의 그녀 집을 찾았다. 그녀가 2, 3년 동안 유럽인을 만나기를 거절해 왔다는 말을 들은 피어스는 벽에 걸린 그림들을 살펴보다가 사막의 분위기를 잘 잡아낸 한 점을 칭찬했고, 그녀는 그것이 자기가 그린 그림이라고 말했다. 그 뒤 그녀는 그가 머문 한 주 동안 매일 차를 마시러 오라고 청했다.",
+  "jane-digby.interpretation.moment.1":
+    "이 장면은 그녀가 자신의 그림을 진지하게 여기며 그것을 알아본 방문객과 대화를 나누었음과 부합하지만, 방문객 자신이 남긴 짧은 방문 한 번의 기록일 뿐이다.",
+  "jane-digby.moment.2":
+    "1870년 다마스쿠스 주재 영국 영사의 아내였던 이사벨 버턴은 엘렌버러 부인이 한 해의 절반은 성문 바로 안쪽의 집에서, 나머지 절반은 베두인 천막에서 지냈다고 적었다. 천막에서는 낙타젖을 짜고 남편의 시중을 들었고, 다마스쿠스에서는 반쯤 유럽식으로 생활했다고 한다.",
+  "jane-digby.interpretation.moment.2":
+    "이 기록은 서로 매우 다른 두 환경에서 각각 온전하게 생활할 수 있는 능력과 부합한다. 다만 친구의 증언이고, 기록자 자신이 남편에게 편견 섞인 반응을 보인 점도 함께 적혀 있다.",
+  "jane-digby.turning_point.1":
+    "1853년 4월 마흔여섯 살의 그녀는 말을 사러 시리아로 건너가 베이루트에 내려 대상 행렬로 다마스쿠스와 팔미라를 향해 떠났다. 그녀가 고용한 메즈랍 부족의 베두인 호위대와의 협상은 메주엘이 맡았고, 그녀는 1854년 그와 이슬람 율법에 따라 혼인했으며 이후 평생 시리아를 삶의 터전으로 삼았다.",
+  "jane-digby.interpretation.turning_point.1":
+    "이 여행은 스스로 방향을 정한 삶의 전환과 부합하지만, 그녀가 처음부터 머물 계획이었는지는 자료에 나와 있지 않으며 서술의 대부분이 하나의 전기 계통에 의존한다.",
+  "kishida-toshiko.achievement.1":
+    "기시다 도시코는 황후 하루코에게 한문을 가르친 궁중 강사였고, 평민 출신으로는 처음 그 자리를 맡았다. 1882년부터 그녀는 자유민권운동 안에서 전국을 돌며 여성의 권리와 여학생 교육을 주장했다. 같은 해 4월 오사카 첫 연설에는 2천 명이 넘는 청중이 모였다고 전해지며, 그녀는 근대 일본 최초의 여성 연설가로 널리 불린다.",
+  "kishida-toshiko.achievement.2":
+    "1884년 그녀는 자유당 계열 신문 『자유의 등불』에 열 차례에 걸쳐 「동포 자매에게 고한다」를 연재했다. 한 연구자는 이 글을 일본 최초의 여성 권리 논설로 꼽는다. 이 글은 남녀평등을 주장하고 여성 참정권까지 다루었는데, 당시 여성 교육을 옹호하던 이름난 남성 지식인들은 이 문제를 피했다.",
+  "kishida-toshiko.achievement.3":
+    "1884년 자유당 지도자 나카지마 노부유키와 결혼한 뒤 그녀는 요코하마의 페리스 와영여학교 등 여학교에서 가르치며 평론과 소설, 일기를 썼다. 소설로는 『선악의 갈림길』(1887)과 『산간의 명화』(1889)가 있고, 일기는 그녀가 세상을 떠난 뒤인 1903년에 출간되었다.",
+  "kishida-toshiko.moment.1":
+    "1883년 10월 12일 그녀는 학술 강연으로 신고된 오쓰의 집회에서 「상자 속 딸」이라는 연설을 했다. 경찰은 이를 집회조례를 어긴 정치 연설이자 관리 모욕으로 보아 그날 밤 그녀를 미결감으로 보냈고, 뒤에 벌금형이 내려졌다. 재판에서 그녀는 경찰이 남긴 방청 기록의 대체적인 취지는 인정하면서도 세부 표현을 다투었고 정치 연설을 하지 않았다고 주장했다. 같은 제목으로 널리 인용되는 소책자는 그녀가 쓴 것이 아닐 가능성이 크다.",
+  "kishida-toshiko.interpretation.moment.1":
+    "법정에서 정치 연설이라는 혐의를 받아들이지 않고 맞선 태도는 갈등을 견디는 성향과 일치한다. 다만 기록에 남은 대립은 이 한 번뿐이라 하나의 사례에 그친다.",
+  "kishida-toshiko.moment.2":
+    "훗날 여성 권리 운동가가 된 후쿠다 히데코는 기시다의 순회 강연이 오카야마의 자기 고장에 이르러 사흘 동안 빈자리 없는 회장에서 열렸고, 기시다가 머무는 동안 지역 여성들이 부인회를 조직했다고 회고했다.",
+  "kishida-toshiko.interpretation.moment.2":
+    "이 회고는 사람을 설득하는 연설 능력과 일치하지만, 약 20년 뒤에 쓰인 호의적인 회고록 하나라는 한계가 있다.",
+  "kishida-toshiko.turning_point.1":
+    "1883년 체포 이후, 그리고 훗날 여성의 정치 활동을 막는 규정이 생기면서 그녀는 연단에서 글쓰기와 교육으로 활동의 중심을 옮겼다. 1884년에 열 편짜리 논설이 이어졌고, 1887년부터는 페리스 학교에서 가르치며 여성 잡지 『여학잡지』에 글을 실었다.",
+  "kishida-toshiko.interpretation.turning_point.1":
+    "하나의 길이 막히자 목표는 유지한 채 수단을 바꾼 것은 적응하는 성향과 일치한다. 다만 한 연구자는 이 변화를 그녀가 입장에서 물러난 것으로 읽어서는 안 된다고 경고한다.",
+  "lewis-latimer.achievement.1":
+    "1882년 루이스 래티머는 탄소 필라멘트 제조 공정으로 특허(미국 특허 252,386호)를 받았다. 이는 그가 히럼 맥심 밑에서 미국전등회사에 근무하던 시기에 개발한 공정이다. 필라멘트를 종이 봉투에 싸서 제조 중 파손을 줄이는 방식이라고 전해진다. MIT 레멜슨 프로그램의 소개는 그가 전구를 발명한 것이 아니라 탄소 필라멘트를 더 실용적이고 값싸게 만든 공정을 발명했다고 분명히 밝힌다.",
+  "lewis-latimer.achievement.2":
+    "래티머는 보스턴의 특허 사무소에서 제도사로 일을 시작했고, 1885년경부터 에디슨 계열 전기회사에서 일하다 1889년경 법무부서로 옮겨 법정 증거 도면을 그리고 시설을 점검하며 특허 소송에서 증언했다. 그는 보스턴 사무소에서 벨의 전화 특허 출원용 도면을 그렸다고 회고했지만, 러트거스 대학의 에세이는 어느 특허를 가리키는지 분명하지 않고 벨의 문서나 특허 서류에서도 뒷받침하는 증거를 찾지 못했다고 지적한다.",
+  "lewis-latimer.achievement.3":
+    "1890년 래티머는 전구가 작동하는 원리를 쉬운 말로 설명한 『백열 전등: 에디슨 방식의 실용 해설』을 펴냈다. 러트거스 대학의 에세이는 그가 같은 주제를 다룬 1881년의 책을 고쳐 새로 쓰도록 선택되었다고 전한다. 1918년에는 에디슨 파이어니어스의 창립 회원이 되었으며, 초기 구성원 가운데 유일한 흑인이었다.",
+  "lewis-latimer.moment.1":
+    "1882년 그는 맥심 회사의 제휴사를 위해 런던에 램프 공장을 세우러 파견되었다. 미국 특허청 기사와 『IEEE 스펙트럼』에 따르면 많은 직원이 흑인 감독자에게 교육받고 지휘받는 것을 못마땅해했고, 거기 인용된 그의 말로는 그와 조수는 처음부터 끝까지 '곤경'에 처해 있었다. 『IEEE 스펙트럼』은 그가 약 아홉 달 만에 공장을 가동시켰다고 전한다.",
+  "lewis-latimer.interpretation.moment.1":
+    "공공연한 반발 속에서도 임무를 끝낸 모습은 이 프로필의 끈기와 어긋나지 않는다. 다만 이 이야기는 그 자신의 회고와 박물관 측 설명에 기대고 있다.",
+  "lewis-latimer.moment.2":
+    "남북전쟁이 끝난 뒤 보스턴 특허 사무소의 사환이던 래티머는 미국 특허청 기사와 『IEEE 스펙트럼』에 따르면 사무소 제도사들이 일하는 모습을 지켜보고 제도 도구를 직접 사서 여가 시간에 연습했다. IEEE는 그가 고용주들에게 특허 도면 스케치를 보여 주었고, 앞선 제도사가 그만두자 사무소 책임자들이 그를 제도사로 삼았다고 덧붙인다.",
+  "lewis-latimer.interpretation.moment.2":
+    "일과 시간 밖에서 숙련 기술을 스스로 익힌 모습은 이 프로필의 숙달 지향과 어긋나지 않는다. 이 일화는 대체로 그 자신의 이야기를 후대 필자들이 되풀이한 것이다.",
+  "lewis-latimer.turning_point.1":
+    "1879년 또는 1880년(자료마다 다르다), 래티머는 코네티컷주 브리지포트의 기계 공장에서 잠시 제도 일을 하던 중 미국전등회사의 수석 기술자 히럼 맥심에게 제도사 겸 개인 비서로 고용되었다. 러트거스 대학의 에세이는 브리지포트 시기를 그의 경력의 전환점이라고 부른다. 그는 보스턴의 특허 도면 일에서 새로 열린 전등 산업으로 옮겨 갔고, 이는 그 자신의 특허와 이후 에디슨 계열 회사로 이어졌다.",
+  "lewis-latimer.interpretation.turning_point.1":
+    "우연히 찾아온 기회를 잡아 몇 해 안에 새 산업을 익힌 점은 이 프로필의 적응력과 어긋나지 않는다. 다만 만남의 경위는 그 자신의 후일 회고에서 나온 것이다.",
+  "lottie-dod.achievement.1":
+    "로티 도드는 1887년, 1888년, 1891년, 1892년, 1893년에 윔블던 여자 단식에서 우승했으며, 1893년에 끝난 짧은 테니스 경력 동안 패한 경기는 다섯 번뿐이었다. 첫 우승은 15세 285일 때였는데, 당시 현 챔피언 블랜치 빙리를 6-2, 6-0으로 꺾었고, 지금도 윔블던 단식 최연소 우승자로 남아 있다.",
+  "lottie-dod.achievement.2":
+    "경쟁 테니스를 떠난 뒤 그녀는 1904년 트룬에서 열린 영국 여자 아마추어 골프 선수권에서 우승했고, 1899년과 1900년에는 잉글랜드 대표로 아일랜드와의 하키 경기에 출전했으며, 1908년 런던 올림픽 양궁에서 은메달을 땄다. 생모리츠의 스케이팅 시험을 통과하고 크레스타 런을 탔다는 기록도 있다.",
+  "lottie-dod.achievement.3":
+    "그녀는 당대 여성으로서는 보기 드물게 공격적인 경기를 했다. 1892년의 한 인물 사진집 소개문은 그녀만큼 발리를 잘하는 여성이 없고 어느 경쟁자보다 남성 경기 수준에 가깝다고 평했으며, 첫 윔블던 출전 때 그녀는 18세 미만 선수에게 허용된 짧은 옷차림으로 경기했다.",
+  "lottie-dod.moment.1":
+    "1888년 두 번째 윔블던 우승 뒤, 당대 최고 남자 선수 가운데 한 명인 어니스트 렌쇼가 매 게임 두 점을 먼저 내주는 조건으로 그녀와 경기하는 데 응했다. 1892년 카셀 출판사의 소개문은 그가 오랜 접전 끝에야 이겼다고 적고 있다. 2020년 출간된 전기의 서평은 그녀가 남자 선수 세 명을 직접 초청해 해리 그로브와 윌리엄 렌쇼를 꺾었다고 덧붙이는데, 1892년 소개문은 어니스트 렌쇼와의 경기만 언급한다.",
+  "lottie-dod.interpretation.moment.1":
+    "이 경기는 더 강한 상대를 찾아 자신을 시험하려는 성향과 부합한다. 다만 핸디캡 조건과 나머지 경기에 관한 설명은 출처가 서로 다르므로 그 점을 감안해 읽어야 한다.",
+  "lottie-dod.moment.2":
+    "1905년 가족이 버크셔로 이사한 뒤 그녀는 오빠 윌리엄과 함께 웰퍼드 파크 양궁 클럽에 가입했고, 1906년 그랜드 내셔널 대회에서 5위를 했으며, 1908년 올림픽 여자부에서는 중반까지 선두를 달리다 둘째 날 퀴니 뉴얼에게 추월당했다. 그녀의 은메달은 남자부에서 뜻밖에 우승한 오빠 윌리엄의 성적에 가려졌다.",
+  "lottie-dod.interpretation.moment.2":
+    "1906년 5위에서 1908년 올림픽 은메달까지 이른 과정은 비교적 새로운 종목에서 빠르게 실력을 키웠다는 해석과 부합한다.",
+  "lottie-dod.turning_point.1":
+    "그녀의 마지막 경쟁 테니스 시즌은 21세 때인 1893년이었다. 한 테니스 홍보 기사는 끝없이 타이틀을 좇는 일에 더는 흥미가 없다고 그녀가 설명했다고 전하고, 한 잡지 서평은 진짜 경쟁 상대가 없어 테니스에 싫증이 났다고 쓴다. 이후 그녀는 스케이팅, 골프, 등산, 나중에는 양궁으로 옮겨 갔다.",
+  "lottie-dod.interpretation.turning_point.1":
+    "이는 더 이상 자신을 시험하지 못하는 종목을 떠나는 패턴과 부합한다. 다만 밝혀진 이유는 그녀가 직접 남긴 말이 아니라 후대 필자들의 전언이다.",
+  "lucretia-mott.achievement.1":
+    "1833년 루크리셔 모트는 메리 앤 매클린톡을 비롯한 30명 가까운 여성들과 함께 필라델피아 여성 반노예제 협회를 조직했다. 이 협회에는 흑인 여성 몇 명도 회원으로 있었고, 모트는 1837년과 1838년 미국 여성 반노예제 대회의 조직에도 참여했다. 퀘이커 목사였던 그는 노예 소유주에 대한 보상 없는 즉각적 노예제 폐지를 주장했고, 노예 상태에서 도망친 사람들에게 자기 집을 열어 주었다.",
+  "lucretia-mott.achievement.2":
+    "1848년 7월 19일과 20일 모트는 엘리자베스 케이디 스탠턴, 메리 앤 매클린톡, 마사 코핀 라이트, 제인 헌트와 함께 뉴욕주 세니커폴스에서 최초의 여성 권리 대회를 조직했다. 모트는 다른 주최자들보다 훨씬 널리 알려진 인물이었고, 한 인명 사전에 따르면 개회 연설을 했다. 대회는 독립 선언문을 본뜬 '감정 선언'을 채택했는데, 이를 대회에 제출한 사람은 스탠턴이었다.",
+  "lucretia-mott.achievement.3":
+    "1866년 5월 모트는 아프리카계 미국인과 여성 모두의 평등을 위해 만들어진 미국 평등권 협회의 초대 회장이 되었고, 1867년과 1868년에도 이 협회의 회의를 주재했다. 그는 이후 여성 운동이 두 경쟁 조직으로 갈라진 틈을 메우려 했으나 성공하지 못했다.",
+  "lucretia-mott.moment.1":
+    "1838년 5월 17일 제2회 미국 여성 반노예제 대회가 열리는 동안 폭도들이 펜실베이니아 홀에 불을 질렀다. 이 건물은 모트 부부가 건립 기금 모금에 앞장섰던 곳이었고, 스워스모어 대학 프렌즈 역사 도서관의 큐레이터 크리스 덴스모어에 따르면 경찰과 소방관은 지켜보고만 있었다. 루크리셔 모트와 남편 제임스는 집에서 폭도를 기다렸고, 한 친구가 군중을 엉뚱한 방향으로 보낸 덕에 집은 화를 면했다.",
+  "lucretia-mott.interpretation.moment.1":
+    "이 일화는 그가 선택한 위협이 아니라 자기 집에 닥친 실제 위협이었으므로, 대의를 위해 개인적 위험을 감수하는 면과 맞아떨어진다. 다만 자료는 그가 위험을 따져 보았다기보다 위험에 노출되었다는 점을 기술한다.",
+  "lucretia-mott.moment.2":
+    "1840년대에 퀘이커 장로들은 그가 이따금 유니테리언 교회에서 설교한 데 화가 나, 그의 신학이 퀘이커보다 유니테리언에 가깝지 않으냐고 물었다. 한 인명 사전에 따르면 장로들은 그를 제명할 근거는 없었지만 그를 모임에서 돌려보내거나 발언하지 말라고 명령해 그의 사역을 어렵게 만들었고, 그가 모든 날이 똑같이 예배의 날이어야 한다고 주장하자 이단이라는 비난이 따랐다.",
+  "lucretia-mott.interpretation.moment.2":
+    "이 기록은 자신이 속한 종교 공동체의 압박 속에서도 독자적으로 사고하는 면과 맞아떨어진다. 다만 하나의 인명 사전에서 나온 서술이며, 그가 비판을 어떻게 저울질했는지는 거의 말해 주지 않는다.",
+  "lucretia-mott.turning_point.1":
+    "1840년 모트는 세계 반노예제 대회의 대표로 런던에 갔으나 여성 대표들의 자격이 인정되지 않아 발언하지 못한 채 방청석에 앉아 있었다. 그곳에서 엘리자베스 케이디 스탠턴과 우정을 쌓기 시작했고, 두 사람은 귀국하면 여성 권리 대회를 열기로 뜻을 모았으며, 그 대회는 8년 뒤 세니커폴스에서 열렸다.",
+  "lucretia-mott.interpretation.turning_point.1":
+    "국립 여성사 박물관의 전기는 런던에서의 배제가 그를 여성 권리 운동으로 이끌었다고 설명한다. 1840년의 합의와 1848년 대회 사이의 8년은 그가 혼자가 아니라 스탠턴과 함께 이어 간 실행력과 맞아떨어진다.",
+  "marie-stopes.achievement.1":
+    "1921년 3월 17일 그녀는 남편 험프리 버던 로와 함께 런던 북부 홀러웨이에 마더스 클리닉을 열었다. 이는 노동계급 기혼 여성을 대상으로 한 영국 최초의 산아제한 진료소였다. 같은 해 그녀는 건설적 산아제한 협회를 세우고 회장을 맡았다. 엠브리오 프로젝트 백과에 따르면 이 진료소는 1925년 런던 중심부로 옮겼고 훗날 마리 스톱스 인터내셔널이라는 기구로 재편되었다.",
+  "marie-stopes.achievement.2":
+    "그녀의 책 《결혼한 사랑》(1918)은 결혼 생활의 성적 행복을 쉬운 말로 다루어 널리 팔렸고 독자들의 편지가 수천 통 쏟아졌으며, 실용적인 속편 《현명한 부모 되기》(1918)는 피임 방법을 설명했다. 참고 문헌들은 이 책들이 성을 다루는 책이 대중에게 받아들여지도록 도왔다고 평가한다. 다만 그녀가 자신 있게 권한 조언, 특히 자궁경부 캡에 대한 선호는 의사들의 비판을 받았고, 그녀에게는 의학 교육이 없었다.",
+  "marie-stopes.achievement.3":
+    "이 일 이전에 그녀는 현역 고식물학자였다. 1904년 뮌헨에서 소철의 생식에 관한 연구로 박사 학위를 받았고, 맨체스터 대학교 이학부 최초의 여성 교수진이 되었다. 그녀는 D. M. S. 왓슨과 함께 식물이 들어 있는 '석탄 구상체'가 광물화된 이탄임을 보였으며, 왕립학회의 지원금으로 1907년 일본에 가서 초기 속씨식물을 찾았다. 그녀를 다룬 한 고식물학자는 캐나다 지질조사소를 위한 그녀의 논문이 그 지역 암석의 연대를 정리했다고 평가한다.",
+  "marie-stopes.moment.1":
+    "1923년 그녀는 가톨릭 의사 홀리데이 서덜랜드가 1922년 저서에서 그녀의 홀러웨이 진료소가 가난한 사람들을 실험 대상으로 삼는다고 쓴 대목을 문제 삼아 그를 명예훼손으로 고소했다. 그녀는 의무가 없었는데도 직접 증언대에 섰고 반대 신문을 받았다. 1923년 2월 고등법원은 서덜랜드의 손을 들어 주었고, 같은 해 7월 항소법원은 그녀에게 100파운드를 인정했으며, 1924년 11월 상원은 서덜랜드의 손을 들어 주었다. 심급마다 결과가 달라 누가 이겼는지에 대한 설명이 엇갈린다.",
+  "marie-stopes.interpretation.moment.1":
+    "이 일화는 분쟁을 자기 방식대로 공개 법정으로 끌고 가려는 태도와 부합한다. 이 소송은 그녀의 방법과 더 넓은 목적도 대중 앞에 드러냈으며, 심급별 경과에 관한 서술은 주로 그녀에게 적대적인 출처에서 나온다.",
+  "marie-stopes.moment.2":
+    "1907년 그녀는 왕립학회를 설득해 18개월간의 일본 여행 비용을 지원받았는데, 그녀의 공인 전기에 따르면 젊은 여성에게 주어진 이런 지원은 처음이었다. 홋카이도에서는 당국이 그녀를 보호하려고 짐꾼과 경찰을 붙였고, 고식물학자 하워드 팰컨랭은 그녀가 나중에 이들을 따돌리고 혼자 자전거로 일본 농촌을 돌아다녔다고 쓴다. 그녀는 백악기 식물과 곤충 화석을 가져와 1909년 맨체스터 박물관에 맡겼다.",
+  "marie-stopes.interpretation.moment.2":
+    "이 여행은 집에서 멀리 떨어진 곳에서 스스로 세운 연구 계획을 실행한 것과 부합한다. 다만 그녀의 동기와 자전거 일화에 관한 서술은 전기 작가 한 사람과 강연 한 편에 의존한다.",
+  "marie-stopes.turning_point.1":
+    "그녀는 1918년 《결혼한 사랑》을 출간했고, 엠브리오 프로젝트 백과에 따르면 1920년에는 사회 운동에 더 많은 시간을 쓰려고 유니버시티 칼리지 런던의 강사직을 사임했다. 다만 과학 연구는 개인적으로 계속했다. 이듬해 그녀는 마더스 클리닉을 열었다. 그녀의 경력은 고식물학에서 성과 피임에 관한 공개 운동으로 옮겨 갔다.",
+  "marie-stopes.interpretation.turning_point.1":
+    "이 전환은 안정된 학계 경력보다 사회적 영향을 우선하는 지향과 부합한다. 다만 당시 그녀에게 작용한 여러 요인 가운데 하나일 뿐이고, 자료들은 이를 외부에서만 서술한다.",
+  "marie-stopes.complexities.1":
+    "스톱스는 우생학을 적극 지지했다. 《빛나는 모성》(1920)에서 그녀는 자신이 '부모가 되기에 전적으로 부적합하다'고 판단한 사람들의 불임 시술을 의무화하기를 바란다고 썼으며, '건설적 산아제한과 인종 진보 협회'라는 그녀의 단체 이름과 진료소를 우생학 협회에 남긴 유언도 같은 시각을 보여 준다. 이는 당시 많은 사람과 공유한 생각이었다. 그것이 그녀의 활동에서 얼마나 중심적이었는지는 역사가들 사이에 의견이 갈린다.",
+  "millicent-fawcett.achievement.1":
+    "밀리센트 가렛 포셋은 약 50년 동안 영국의 헌정적 여성 참정권 운동을 이끈 지도자였다. 그는 1897년에 결성된 수백 개 지역 단체의 비폭력 연합체인 전국여성참정권단체연합을 1919년 물러날 때까지 이끌었고, 협회가 평화적 방법을 지키도록 하며 과격파 서프러제트와 거리를 두었다. 1917년에는 재산 요건을 갖춘 30세 이상 여성에게만 선거권을 주는 타협안을 받아들이라고 회원들에게 촉구했으며, 1918년 국민대표법은 약 600만 명의 여성에게 선거권을 주었다.",
+  "millicent-fawcett.achievement.2":
+    "포셋은 1870년대에 영국 최초의 여자 대학 가운데 하나인 케임브리지 뉴넘 칼리지의 설립에 참여했다. 1870년에 처음 나온 그의 교재 『초심자를 위한 정치경제학』은 브리태니커에 따르면 그가 세상을 떠날 때까지도 쓰였다.",
+  "millicent-fawcett.moment.1":
+    "1915년 2월 킹스웨이 홀의 공개 집회에서 포셋은 참정권 연합의 회장으로서 개인 자격으로, 독일군이 프랑스와 벨기에에서 쫓겨나기 전까지 평화를 말하는 것은 반역에 가깝다고 생각한다고 말했다. 3월에는 회장과 재무 담당을 뺀 연합의 임원들이 사임했고 집행위원 열 명이 뒤따랐으며, 그의 전기 작가 레이 스트레이치에 따르면 6월의 연합 총회는 압도적으로 그의 편을 들었다. 『선집』의 편집자들은 그가 전쟁을 지지한 탓에 평화주의 성향의 동료와 친구를 많이 잃었다고 덧붙인다.",
+  "millicent-fawcett.interpretation.moment.1":
+    "가까운 동료를 잃으면서도 공개적 입장을 지킨 모습은 갈등을 감수하는 면모와 어긋나지 않는다. 다만 호의적인 전기 작가 스트레이치는 그가 조금도 의심하지 않았다고도 쓰는데, 이는 굳어진 견해로도 읽히므로 이 일화는 두 가지로 해석될 수 있다.",
+  "millicent-fawcett.moment.2":
+    "1917년 1월 하원 의장 회의는 높은 연령 제한을 둔 가장 여성과 가장의 아내에게 선거권을 주자고 권고했는데, 그의 전기 작가는 이 기준이 논리적으로 옹호하기 어렵다고 평한다. 포셋은 이룰 수 없는 완전한 것을 고집하기보다 얻을 수 있는 불완전한 것을 지지하는 편이 훨씬 낫다고 보았다. 스트레이치에 따르면 그는 노동당 여성과 의원들에게 이것이 첫 단계일 뿐이라고 장담했고 그들은 그를 믿었으며, 『선집』의 편집자들은 그가 연합에 타협안을 받아들이라고 촉구했다고 말한다.",
+  "millicent-fawcett.interpretation.moment.2":
+    "부분적 조치를 받아들인 점은 위험을 무릅쓴 최대 요구보다 얻을 수 있는 성과를 택하는 성향과 어긋나지 않는다. 다만 노동당의 반응에 관한 서술은 호의적인 전기 작가에게서 나온 것이다.",
+  "millicent-fawcett.turning_point.1":
+    "1912년 3월 일부 여성에게 선거권을 줄 조정 법안이 의회에서 부결되었다. 포셋은 훗날 둑이 무너진 비버처럼 처음부터 다시 쌓아야 한다고 느꼈다고 썼다. 스트레이치에 따르면 연합의 지부들은 이어서 선거 방침을 바꾸어 당시 여성 참정권을 당 차원에서 지지하던 유일한 정당인 노동당 후보를 돕기로 했고, 포셋은 이 방침을 처음 내놓지는 않았지만 적극 지지하며 주저하는 회원들을 설득했다.",
+  "millicent-fawcett.interpretation.turning_point.1":
+    "패배에 연합의 선거 방식을 바꾸어 대응한 점은 어느 정도의 적응력과 어긋나지 않는다. 다만 '비버'의 비유는 그 자신의 회고이고 방침에 관한 세부는 호의적인 전기 작가에게서 나왔으며, 전기 작가는 그 구상이 그의 것이 아니었다고 말한다.",
+  "millicent-fawcett.complexities.1":
+    "1901년 포셋은 남아프리카의 보어인 민간인 수용소를 조사하는 여성 여섯 명의 정부 위원회를 이끌었다. 위원회의 권고는 받아들여져 수용소 환경이 나아졌지만, 당시와 이후의 비판자들은 그가 일부 사망의 원인을 수용자들의 위생 탓으로 돌렸고 아프리카인 수감자들의 수용소는 찾지 않았다고 지적하며, 그의 글을 엮은 편집자들도 같은 견해를 밝힌다. 그는 수용소를 전쟁에 따르는 불가피한 일이라고 말했고 이 견해를 끝내 바꾸지 않았다.",
+  "miyazawa-kenji.achievement.1":
+    "미야자와 겐지는 사후에야 널리 평가받은 시인이자 동화 작가이다. 1924년 시집 『봄과 수라』와 동화집 『주문이 많은 요리점』을 자비로 출간했고, 약 10년에 걸쳐 여러 원고본으로 고쳐 쓴 『은하철도의 밤』과 시 「비에도 지지 않고」는 발표하지 못한 채 남겼다. 1933년에 세상을 떠날 때 그는 거의 알려지지 않은 작가였다.",
+  "miyazawa-kenji.achievement.2":
+    "1926년 그는 교직을 떠나 하나마키 인근에서 청년 농민을 위한 라스치진 협회를 만들었다. 이곳에서는 농학과 예술 강의, 음반 감상회, 작은 관현악단 활동이 이루어졌고, nippon.com에 따르면 비료 사용법을 무료로 가르치기도 했다. 그는 농업, 예술, 과학, 종교를 하나로 합치기를 바랐다. 협회는 약 2년 만에 끝났는데, 그의 병과 함께 한 동문회보가 전하는 좌파 혐의자 검거도 이유로 꼽힌다.",
+  "miyazawa-kenji.achievement.3":
+    "그의 명성은 1934년 전집이 나온 뒤 커졌다. 『과학소설 백과사전』은 그의 이야기가 지금도 일본 학교 교육에 들어 있고, 『은하철도의 밤』 각색을 비롯한 후대 판타지 작가와 애니메이션에 영향을 주었다고 전한다. 한편 한 번역가는 사후에 출간된 글 가운데 상당 부분이 고르지 못하다고 평했다는 점도 함께 밝힌다.",
+  "miyazawa-kenji.moment.1":
+    "1926년 교직을 떠난 뒤 그는 하나마키 인근 마을에서 비공식 비료 설계 상담을 했다. 한 동문회보는 그가 2천 장이 넘는 비료 설계도를 그렸다고 전해진다고 적는다. 같은 회보는 지역 농회 직원이 농회도 같은 일을 하고 있었다고 말했고, 옛 동료는 그의 설계에 잘못도 있었다고 말했다고 인용한다.",
+  "miyazawa-kenji.interpretation.moment.1":
+    "이 일화는 농민을 실제로 돕고자 한 뜻과 어긋나지 않는다. 다만 그의 활동이 다른 이들이 이미 하던 일을 얼마나 넘어섰는지에 대해서는 기록마다 평가가 갈린다.",
+  "miyazawa-kenji.moment.2":
+    "한 학술 논문에 따르면 『은하철도의 밤』은 1920년대 초부터 1932년까지 약 10년에 걸쳐 쓰였고 네 겹의 원고본이 남아 있다. 앞선 원고에서는 한 교수가 결말에서 소년 조반니를 돕지만, 최종본에서는 그가 사라진다. 1933년에 옛 제자에게 보낸 편지에서 그는 여전히 매일 한 이야기를 쓰고 있다고 말했는데, 논문은 이것이 이 작품일 수 있다고 본다.",
+  "miyazawa-kenji.interpretation.moment.2":
+    "한 작품을 10년 동안 고쳐 쓴 모습은 이 프로필의 끈기와 어긋나지 않는다. 다만 남아 있는 판본은 후대 편집자들이 정리한 것이고, 1933년 편지가 다른 이야기를 가리킬 수도 있다.",
+  "miyazawa-kenji.turning_point.1":
+    "1926년 3월 31일 겐지는 약 4년 4개월 일한 하나마키 농학교를 사직하고, 4월 1일부터 시모네코의 별채에서 자급 농사 생활을 시작했으며 8월에는 라스치진 협회를 세웠다. 한 동문회보는 그가 한 해 전에 학생들에게 '진짜 농부'가 되기 위해 학교를 떠나겠다고 말했고, 훗날 교사로 보낸 4년을 즐거웠다고 회고했다고 전한다.",
+  "miyazawa-kenji.interpretation.turning_point.1":
+    "월급이 나오는 자리를 떠나 농촌 생활로 들어간 일은 이 프로필의 주도적 행동과 어긋나지 않는다. 다만 같은 회보는 그가 끝내 소작농이 되지 않았고 협회도 1928년에 끝났다고 보므로, 변화는 실제였으나 성과는 제한적이었다.",
+  "paul-laurence-dunbar.achievement.1":
+    "던바는 전국적인 독자층을 얻은 최초의 아프리카계 미국인 시인 가운데 한 사람이 되었다. 그는 1893년 시집 『오크와 아이비』를 자비로 출간했고, 톨레도에서 인쇄한 두 번째 시집 『메이저스 앤드 마이너스』를 냈다. 윌리엄 딘 하웰스가 1896년 6월 27일 『하퍼스 위클리』에 이 시집의 서평을 실었고, 이어 도드 미드 출판사가 하웰스의 서문을 붙여 『낮은 삶의 서정시』(1896)를 펴냈다.",
+  "paul-laurence-dunbar.achievement.2":
+    "그는 표준 영어와 흑인 방언으로 시를 썼고, 시 외에도 장편소설 네 편과 단편집 네 권을 냈다. 또 작곡가 윌 매리언 쿡과 함께 뮤지컬 코미디 「클로린디」를 만들었다.",
+  "paul-laurence-dunbar.achievement.3":
+    "그는 미국 각지에서, 그리고 1897년에는 런던에서 공개 낭독회를 열었다. 미국 국립공원관리청의 전기는 그의 시가 제임스 웰던 존슨, 랭스턴 휴스, 클로드 매케이 같은 할렘 르네상스 작가들에게 영향을 주었다고 적고 있다.",
+  "paul-laurence-dunbar.moment.1":
+    "1893년 던바는 데이턴의 캘러핸 빌딩에서 엘리베이터 운전원으로 일하면서 『오크와 아이비』를 인쇄해, 엘리베이터 승객들에게 한 권에 1달러씩 팔았다. 여러 자료는 그가 들인 125달러를 되찾았다고 전하며, 그의 전기 작가는 한 인쇄업자가 외상으로 인쇄를 주선해 주었다고 덧붙인다.",
+  "paul-laurence-dunbar.interpretation.moment.1":
+    "이는 출판사를 기다리지 않고 독자에게 닿는 길을 스스로 만들려는 태도와 부합한다. 다만 이 일은 외상을 허락한 인쇄업자의 호의에도 기대고 있었다.",
+  "paul-laurence-dunbar.moment.2":
+    "1900년 가을 던바는 일리노이주 에번스턴에서 열릴 예정이던 낭독회에 간호사, 의사, 이복형과 함께 삼십 분쯤 늦게 도착했고, 술에 취했다는 소문이 널리 퍼졌다. 그는 행사 주최자에게 보낸 편지에서 술을 마셨다는 것, 직전에 심한 각혈을 했으나 가족에게 숨겼다는 것, 그리고 그 사정이 자신의 행동을 변명해 주지는 못한다고 생각한다는 것을 적었다.",
+  "paul-laurence-dunbar.interpretation.moment.2":
+    "이 일화는 건강보다 약속을 앞세운 그의 모습, 그리고 후대 전기들이 기록한 과음과 부합한다. 그의 편지는 병을 변명으로 내세우지 않고 스스로 책임을 인정한다.",
+  "paul-laurence-dunbar.turning_point.1":
+    "1896년 6월 27일, 던바의 스물네 번째 생일에 『하퍼스 위클리』에 실린 하웰스의 『메이저스 앤드 마이너스』 서평은 그를 전국적으로 알렸다. 하웰스는 『낮은 삶의 서정시』 서문에서 표준 영어 시는 여러 사람이 쓸 수 있었겠지만 방언 시는 다른 누구도 쓸 수 없었을 것이라고 썼다.",
+  "paul-laurence-dunbar.interpretation.turning_point.1":
+    "후대의 기록은 던바가 방언 시인으로만 알려지는 것을 못마땅해하며 표준 영어 시도 제대로 평가받기를 바랐다고 전한다. 이는 자기 작품에 대한 독자적인 시각과 부합하지만, 그의 출간물은 시장이 보상하는 방언 시를 계속 내놓았다.",
+  "paul-laurence-dunbar.complexities.1":
+    "던바와 작가 앨리스 루스 무어 던바의 결혼은 1902년에 끝났다. 미국 국립공원관리청은 그가 1902년 1월 그녀를 폭행한 뒤 그녀가 떠났으며, 그의 과음과 계속된 학대가 원인이었다고 전한다. 그녀는 이후 그를 다시 만나지 않았고 두 사람은 이혼하지 않았다. 그의 가장 이른 전기인 리다 케크 위긴스의 1907년 책은 이 사실을 언급하지 않는다.",
+  "princess-isabel-of-brazil.achievement.1":
+    "1888년 5월 13일 이사벨 공주는 아버지 페드루 2세가 건강 때문에 유럽에 가 있는 동안 섭정으로서 황금법에 서명했다. 이 법은 두 개 조항으로 브라질의 노예제를 즉시, 그리고 노예 소유주에 대한 보상 없이 폐지했고, 브라질은 미주 대륙에서 마지막으로 노예제를 없앤 주요 국가가 되었다. 그는 3월에 보수적인 코테지피 내각을 무너뜨리고 조앙 알프레두가 이끄는 새 내각을 세웠으며, 이 내각이 5월 8일 법안을 제출하자 며칠 만에 법으로 확정되었다. 역사가들은 노예제 폐지론자들, 농장을 탈출한 노예들, 앞선 법들이 길을 닦았다는 점을 강조하므로, 그는 여러 행위자 가운데 결정적인 한 사람이었다고 할 수 있다.",
+  "princess-isabel-of-brazil.achievement.2":
+    "1871년 5월에 시작된 첫 섭정 기간에 이사벨은 1871년 9월 28일 자유 출생법을 재가했다. 이 법은 브라질 최초의 노예제 폐지 관련 법으로, 노예 여성에게서 태어난 아이는 성년이 되면 자유인이 된다고 규정했다. 상원 소식지에 실린 역사가의 설명에 따르면 이 법의 실제 입안자는 총리인 히우 브랑쿠 자작이었고, 이사벨은 당시 젊은 섭정이었고 실권은 총리가 쥐고 있었다고 한다.",
+  "princess-isabel-of-brazil.moment.1":
+    "세 번째 섭정 기간에 보수 정부가 개혁을 미루자 이사벨은 도망 노예들의 피난처였던 레블롱 킬롬부에서 보낸 흰 동백꽃을 받아 공개 석상에서 달기도 했다. 1888년 2월에는 페트로폴리스에서 도시의 모든 노예가 해방된 것을 기념하는 행사에서 지붕 없는 마차를 타고 시내를 지났고, 군중은 마차 위로 동백꽃을 뿌렸다. 오루크는 노예제 폐지론자 안드레 헤보우사스의 일기를 근거로, 도망 노예 열네 명이 페트로폴리스 궁전에서 음식을 얻어먹었다고 덧붙인다.",
+  "princess-isabel-of-brazil.interpretation.moment.1":
+    "오루크는 이 동백꽃을 공식 권한을 쓸 수 없던 섭정이 폐지 지지를 드러내는 방식으로 읽는다. 이는 한 역사가의 해석이며 이 프로필의 임기응변 능력과 부합한다.",
+  "princess-isabel-of-brazil.moment.2":
+    "1888년 3월 노예제 폐지에 저항해 온 코테지피 총리는 이사벨이 경찰이 한 선원을 폭행한 일을 두고 법무장관에게 날카로운 편지를 보낸 뒤 사임했다. 이사벨은 그가 추천한 후임을 거부하고 보수파이면서 폐지에 찬성하는 조앙 알프레두를 임명했으며, 폐지는 즉각적이고 보상이 없어야 한다고 못박았다. 그는 3월 14일 아버지에게 자신이 한 일을 후회하지 않는다고 썼다. 노예 소유주들과 일부 상원의원은 이를 쿠데타라고 불렀다.",
+  "princess-isabel-of-brazil.interpretation.moment.2":
+    "군주제가 위태로워질 수 있다는 경고에도 문제를 밀어붙인 선택은 이 프로필의 갈등 감수 성향과 부합한다. 군주제가 18개월 뒤 무너졌기 때문에 이 프로필은 이를 양면적으로 보지만, 자료들은 그 몰락에 여러 원인이 있었다고 설명한다.",
+  "princess-isabel-of-brazil.turning_point.1":
+    "1889년 11월 무혈 군사 쿠데타로 제국이 끝나면서 그때까지 왕위 계승자였던 이사벨은 가족과 함께 유럽으로 추방되었다. 그는 남은 생을 유럽에서 보내다 1921년 11월 14일 망명지에서 세상을 떠났다. 노예 소유주들은 폐지 이후 군주제에 등을 돌렸지만, 역사가들은 황제의 병환, 군부의 불만, 공화주의 여론도 함께 지적한다.",
+  "princess-isabel-of-brazil.interpretation.turning_point.1":
+    "갑작스러운 왕위 상실은 이 프로필의 양면적인 위험 감수 성향이 가리키는 대가이다. 그러나 군주제의 종말에는 여러 원인이 있었으므로 그의 선택에 대한 평결로 읽어서는 안 된다.",
+  "princess-isabel-of-brazil.complexities.1":
+    "황금법은 노예제를 즉시 끝냈지만 해방된 사람들을 위한 대책은 마련하지 않았다. 이들은 임금, 토지, 교육 없이 풀려났고 많은 이가 빚에 묶인 소작인이 되었다. 폐지의 공은 노예제 폐지론자들, 농장을 탈출한 노예들, 앞선 법들, 그리고 그의 각료들과 나누어야 하며, 그의 개입이 얼마나 결정적이었는지에 대해서는 역사가들의 견해가 갈린다.",
+  "tsuda-sen.achievement.1":
+    "쓰다 센은 막부의 통역관을 지낸 인물로, 1875년 9월 1일 도쿄에 민간 결사 학농사를 세웠다. 학농사는 농학교와 농장을 운영했고 1876년부터는 《농업잡지》를 발행했는데, 이 잡지는 1920년까지 이어지며 일본 농민에게 서양 농법과 작물을 소개했다. 농학교는 자금난으로 1884년 문을 닫았지만, 삿포로와 고마바의 관립 농학교보다 먼저 열렸다.",
+  "tsuda-sen.achievement.2":
+    "그는 서양 채소와 과일을 일본의 재배자들에게 퍼뜨렸다. 쓰키지 호텔 회사의 이사로 있던 1872년 아스파라거스 재배를 시작했고, 1873년 빈 만국박람회에서 농학자 다니엘 호이브렝크에게 배운 내용을 『농업삼사』(1874)로 엮어 베스트셀러로 만들었다. 1876년에는 《농업잡지》에 옥수수 씨앗 광고를 실었는데, 이는 일본 최초의 통신판매로 알려져 있다.",
+  "tsuda-sen.achievement.3":
+    "독실한 기독교 평신도였던 그는 1875년 세례를 받았고 1878년 도쿄에서 열린 제1회 기독교도 대친목회에서 의장을 맡았다. 도시샤 대학의 모토이 야스히로는 그가 아오야마 학원 설립에 크게 기여했고, 학농사와 도시샤 사이에서 교사와 학생이 오가게 했으며, 홋카이도 이주를 장려했다고 설명한다. 시모무라 아키노리는 그가 금주 운동, 여성 교육, 맹인 교육, 아시오 광독 반대 운동에도 관여했다고 덧붙인다.",
+  "tsuda-sen.moment.1":
+    "쓰다 자신의 훗날 회고에 따르면, 그는 농서가 한 권도 없어 미국 공사관에서 백과사전의 아스파라거스 항목을 베껴 와 밤새 읽었다. 1872년 50엔의 자본으로 50평 땅에 재배해 외국인에게 팔아 300엔이 넘는 이익을 얻었다. 이듬해 재배를 넓히자 서양 채소를 찾는 일본인도 외국인 손님도 적어 큰 손실을 보았다.",
+  "tsuda-sen.interpretation.moment.1":
+    "이 일화는 변통 능력과 주도성에 부합하지만 본인의 회고에 의존하며, 시장 판단이 늘 정확하지는 않았음도 보여 준다.",
+  "tsuda-sen.moment.2":
+    "1876년 1월 《농업잡지》 창간호에서 그는 농업을 천한 일로 여기는 풍조를 비판하고, 수출이 수입을 따르지 못하는 무역 불균형을 지적하며, 서양 책의 농학을 들여와야 한다고 주장했다. 잡지는 매호 조지 워싱턴의 '농업은 인간의 가장 건강하고 유용하며 고귀한 직업'이라는 말을 실었다.",
+  "tsuda-sen.interpretation.moment.2":
+    "밝힌 취지는 농민과 나라에 이바지하려는 동기와 부합하며, 이후의 금주·교육·이주 활동과도 이어진다. 다만 이는 외부의 평가가 아니라 본인이 밝힌 목적이다.",
+  "tsuda-sen.turning_point.1":
+    "1867년 막부 사절단의 통역으로 미국에 건너가 대규모 농업과 농민의 풍요로운 생활에 깊은 인상을 받았다. 메이지 유신으로 관직을 잃은 뒤 1869년 쓰키지 호텔 회사의 이사가 되었고 서양 채소를 재배하기 시작했는데, 시모무라의 논문은 이를 농학자로서의 출발이라고 본다.",
+  "tsuda-sen.interpretation.turning_point.1":
+    "관직을 잃은 뒤 관료 통역에서 민간 농업 계몽가로 옮겨 간 것은 주도적 행동과 부합한다. 다만 미국 방문이 농업관을 형성했다는 설명은 훗날 그의 글을 인용한 논문에 의존한다.",
+  "verney-lovett-cameron.achievement.1":
+    "1873년 왕립지리학회의 파견으로 리빙스턴을 구조하러 떠난 그는 리빙스턴이 죽은 뒤에도 탐험을 이어 아프리카 중부를 동해안에서 대서양까지 가로질러 1875년 11월 카톰벨라에 닿았다. 인명사전과 1911년판 브리태니커는 그를 적도 부근 위도에서 이 횡단을 해낸 최초의 유럽인으로 꼽으며, 《맨 오브 마크》는 그 여정을 걸어서 거의 3,000마일로 적는다.",
+  "verney-lovett-cameron.achievement.2":
+    "그는 탕가니카 호수 남쪽 끝의 형태를 확정하고 호수의 물이 루쿠가 강으로 빠져나간다는 사실을 밝혔으며, 이어 루알라바 강변의 냥궤에 이르러 이 강이 콩고 강의 본류라고 판단했다. 이 결론은 뒤에 스탠리가 확인했다. 그는 우지지에서 리빙스턴의 문서를 해안으로 무사히 보내기도 했다.",
+  "verney-lovett-cameron.achievement.3":
+    "두 권으로 된 《아프리카 횡단》(1877)은 횡단의 기록을 전했고, 내륙을 상업에 개방해야 한다고 주장하면서 큰 호수들을 이용한 카이로-케이프 연결 구상과 교역을 통한 노예무역 종식을 제안했다. 그는 이후 생애 대부분을 아프리카 상업 사업에 쏟았으며, 1882년 리처드 버턴과 함께 골드코스트 조사 여행에 나선 것도 그 가운데 하나이다.",
+  "verney-lovett-cameron.moment.1":
+    "그의 기록에 따르면 1874년 8월 냥궤에서 일부 카누 주인들은 노예로 값을 치러야만 카누를 내주겠다고 했고, 그는 영국인으로서 노예 거래를 할 수 없다고 답하며 대신 값의 두 배에 이르는 조가비 화폐를 내놓았으나 거절당했다. 그는 카누를 얻지 못하고 방향을 남쪽으로 돌렸다. 1911년판 브리태니커는 이 실패의 원인을 노예제를 용인하지 않으려던 그의 태도로 설명하지만, 그의 기록에는 낯선 이에게는 카누를 팔지 말라는 와게냐 노인의 충고도 함께 적혀 있다.",
+  "verney-lovett-cameron.interpretation.moment.1":
+    "이 거절은 탐험에 손실이 되더라도 지키려 한 한계가 있었음과 부합한다. 그러나 그의 기록은 노예 상인들과 길을 함께 가고 티푸 팁의 야영지에서 사슬에 묶인 노예들을 담담하게 적은 모습도 보여 주므로, 이 사건은 그가 밝힌 뜻을 보여 주는 한 사례일 뿐 그 전체를 재는 잣대는 아니다.",
+  "verney-lovett-cameron.moment.2":
+    "1875년 횡단의 마지막 구간에서 비에를 떠난 그는 자신의 목숨을 구하고 뒤처진 부하들에게 구호를 보내기 위해 나흘 동안 160마일을 강행군했다. 해안에 닿기 직전의 행군 중에 그는 몸에 번진 보라색 반점과 피가 나는 입을 알아차렸으나, 그것이 괴혈병의 징후라는 것은 아직 알지 못했다.",
+  "verney-lovett-cameron.interpretation.moment.2":
+    "이 사건은 극심한 신체적 부담 속에서도 앞으로 나아간 행동과 부합하지만, 내용은 거의 전부 그 자신의 기록과 거기서 따온 요약에 의존한다.",
+  "verney-lovett-cameron.turning_point.1":
+    "1873년 10월 우냐냄베(타보라)에서 리빙스턴이 죽었다는 소식이 전해지면서 구조 원정의 목적이 사라졌다. 딜런과 머피는 시신을 모시고 해안으로 떠났고, 캐머런은 딜런의 사망 소식을 들은 뒤에도 혼자 계속 가기로 하여 결국 대륙을 가로질렀다.",
+  "verney-lovett-cameron.interpretation.turning_point.1":
+    "원래의 목적이 사라진 뒤 돌아가지 않고 계속 가기로 한 결정은 임무를 다시 정의하려는 태도와 부합한다. 그가 이 선택을 어떻게 저울질했는지는 자료에 기록되어 있지 않다.",
+  "verney-lovett-cameron.complexities.1":
+    "캐머런 자신의 기록에 따르면 그는 노예 상인들의 대상(隊商)과 함께 길을 가며 아프리카를 가로지른 구간이 있었고, 책에서는 그 상인들의 마을 습격을 비판했다. 그러나 티푸 팁의 야영지에서는 사슬에 묶인 노예들이 비교적 편한 생활을 한다고 적었는데, 한 현대 연구자는 노예제 폐지론자로서는 모순적인 서술이라고 평했다. 그는 냥궤에서 티푸 팁에게 인력과 보호를 의지했고, 훗날에는 콩고와 잠베지 수계를 유럽이 상업적, 행정적으로 통제해야 한다고 주장했다. 이 증거는 대부분 그 자신의 기록에 의존한다.",
 };
 
 const BUNDLES: Partial<Record<Locale, Record<string, string>>> = {

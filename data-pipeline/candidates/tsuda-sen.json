@@ -1,0 +1,170 @@
+{
+  "schemaVersion": "candidate_v1",
+  "processingVersion": "scoring_rubric_v1",
+  "slug": "tsuda-sen",
+  "status": "evidence_approved",
+  "identity": {
+    "canonicalName": "Tsuda Sen",
+    "aliases": [
+      "Sen Tsuda",
+      "Tsuda Senya",
+      "津田仙"
+    ],
+    "wikidataId": "Q2600702",
+    "birthYear": 1837,
+    "deathYear": 1908,
+    "isLiving": false,
+    "era": "19th_century",
+    "nationalityCodes": [
+      "JP"
+    ],
+    "regionCode": "east_asia"
+  },
+  "classification": {
+    "occupationIds": [
+      "agronomist",
+      "teacher",
+      "editor"
+    ],
+    "fieldIds": [
+      "agriculture",
+      "education"
+    ],
+    "impactDomains": [
+      "educational",
+      "social",
+      "innovation"
+    ],
+    "tagIds": [
+      "founder",
+      "mentor",
+      "communicator"
+    ],
+    "archetypeIds": [
+      "institution_builder"
+    ],
+    "newTagProposals": []
+  },
+  "sources": [
+    {
+      "id": "src_ts_wikidata",
+      "kind": "wikidata",
+      "title": "Tsuda Sen (Q2600702), verified live via the Wikidata API (2026-12-06): label 'Tsuda Sen' (Japanese 津田仙, Korean 쓰다 센), human, citizen of Japan, born 6 August 1837, died 24 April 1908 (a second death statement of 1 January 1908 is a less precise duplicate); the English description 'Japanese politician (1837-1908)' is looser than the Japanese description (agronomist). Orientation only; not used as support for any row.",
+      "url": "https://www.wikidata.org/wiki/Q2600702"
+    },
+    {
+      "id": "src_ts_shimomura",
+      "kind": "institution",
+      "title": "Shimomura Akinori, 'Tsuda Sen to keimoteki nogyo kessha Gakunosha ni kansuru kenkyu' (doctoral thesis, Tokyo University of Agriculture, 2021): study of Tsuda Sen and the farming society Gakunosha (read in Japanese: the introduction, chapter 2 on his early life and Gakunosha's school and journal, and the conclusion). CANONICAL SIGNIFICANCE SOURCE: describes him as a pioneering farm enlightener who founded Gakunosha on 1 September 1875 with an agricultural school (ahead of the state Sapporo and Komaba schools, closed in 1884 for lack of funds), the journal Nogyo Zasshi (1876-1920, 1,221 issues, 4,000-5,000 copies per issue) and Japan's first mail-order seed sales, and as the introducer of Western vegetables and fruit; gives his career (shogunate interpreter 1861, US mission 1867, Tsukiji Hotel company director 1869, Vienna Exposition 1873, Nogyo Sanji 1874), quotes his own 1908 memoir and 1876 editorial, notes the failure of his pollination rope in official tests, his later criticism of state farm policy, and his retirement in 1898. Scholarly agricultural-history thesis; the biographical overview leans on Takasaki Soji's 2008 biography.",
+      "url": "https://nodai.repo.nii.ac.jp/record/876/files/2020-828%E8%AA%B2%E7%A8%8B%E5%8D%9A%E5%A3%AB-%E4%B8%8B%E6%9D%91%E6%98%8E%E5%BE%B7.pdf"
+    },
+    {
+      "id": "src_ts_honi",
+      "kind": "institution",
+      "title": "Honi Yasuhiro (Doshisha University), special contribution 'Doshisha no kansei wa sanbyaku-nen: Niijima Jo to Tsuda Sen', Doshisha University publication (PDF, about 2012; read in full, Japanese): independent account of his Christian and educational networks: baptised by J. Soper in 1875, chaired the first Christian conference in Tokyo in 1878, general contact and go-between for Niijima Jo (passport, introductions, meetings with Katsu Kaishu), sent both sons to Doshisha, staffed and fed Gakunosha with Doshisha men, made a large contribution to Aoyama Gakuin's founding and took part in the founding ceremony of the Shinsakana-cho church (now Reinanzaka), published a Hokkaido settlement magazine in 1880, and sent his six-year-old daughter Umeko to the United States in 1871, for which he was criticised as a cruel father; also says research on him lags and that, like Umeko, he was critical of missions and missionaries. Sympathetic Doshisha view; leans heavily on Takasaki's 2008 biography.",
+      "url": "https://www.doshisha.ac.jp/attach/page/OFFICIAL-PAGE-JA-1547/8884/file/133_058.pdf"
+    },
+    {
+      "id": "src_ts_kano",
+      "kind": "institution",
+      "title": "Kano Hirokatsu, 'Tsuda Sen no Nogyo Zasshi to chiiki e no hirogari: Meiji 10-nendai to 20-nendai no dokusha ni chumoku shite', Kokusai Kankeigaku Kenkyu no. 45 (Tsuda College, 2018), pp. 1-17 (read the introduction and conclusion, Japanese): quantitative and qualitative study of about 9,400 reader contributions to the journal; says Gakunosha's three businesses were on the whole successful (graduates sent to prefectural agriculture offices, seed sales that created orchards and seed farms, a journal with many contributing readers), that readers were mostly wealthy farmers, and that its reach weakened when parasitic landlordism grew and official farm-talk meetings spread; notes Yi Su-jong's 1882 contact with Tsuda about Christianity. Independent of Tsuda's own telling because it follows readers.",
+      "url": "https://tsuda.repo.nii.ac.jp/record/199/files/%E5%9B%BD%E9%9A%9B%E9%96%A2%E4%BF%82%E5%AD%A6%E7%A0%94%E7%A9%B645_01%E5%8A%A0%E7%B4%8D.pdf"
+    },
+    {
+      "id": "src_ts_ndl",
+      "kind": "institution",
+      "title": "National Diet Library, Japan, 'TSUDA Sen', Portraits of Modern Japanese Historical Figures (English and Japanese pages read, short biography): agricultural scientist and educator, born to a Sakura domain samurai, studied Dutch and English in Edo, interpreter for the foreign magistrate in 1861, went to the United States in 1867, worked at the Tsukiji Hotel, attended the Vienna Exposition in 1873 and learned agriculture from Hooibrenk, wrote Nogyo Sanji, founded the Gakunosha agricultural school (the page says 1876; the thesis says 1875, so no founding year is carded from this page) and worked to spread Western farming; Umeko was his second daughter. Short library summary built from reference dictionaries, not an independent behavioural source.",
+      "url": "https://www.ndl.go.jp/portrait/e/datas/6004.html"
+    },
+    {
+      "id": "src_ts_noji",
+      "kind": "archive",
+      "title": "National Diet Library Digital Collections item record for the journal Noji Zappo no. 112 (Noji Zappo-sha, Tokyo, August 1907; record read through the NDL item API): permission rule 'ooc' (out of copyright), no item-level rights statement; the contents index lists the frontispiece 'Tanaka Yoshio sensei to Tsuda Sen sensei' (kuchie). Used only for the portrait.",
+      "url": "https://dl.ndl.go.jp/pid/1520479"
+    }
+  ],
+  "rows": {
+    "proactive_agency": {
+      "score": 72,
+      "confidence": 0.58,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_ts_shimomura, src_ts_honi | 1872-1880 | doctoral thesis, scholarly essay] He started growing asparagus in 1872 from an encyclopaedia entry, founded the private society Gakunosha on 1 September 1875 with a school, a farm and a journal, ran what is described as Japan's first mail-order seed sale in 1876, launched a Hokkaido settlement magazine in 1880 and contributed to the founding of Aoyama Gakuin and a Tokyo church network (Honi). Dated and independently reported across both accounts, but Gakunosha had seven other founding members and both accounts lean on the same recent biography (Takasaki 2008). SELF-CALIBRATION (agent): lowered from 76 / 0.64 (documented) for shared credit and one biographical family."
+    },
+    "experimentation": {
+      "score": 62,
+      "confidence": 0.46,
+      "evidenceType": "inference",
+      "impact": "advantage",
+      "rationale": "[src_ts_shimomura | 1872-1879 | doctoral thesis] His 1872 asparagus trial on 50 tsubo with 50 yen of capital is told in his own 1908 memoir; the school rules required about nine hours of practical work a week, more than at the Sapporo or Komaba schools; his pollination rope was sold on his own method and judged cost-ineffective in official tests (from 1879 buyers fell away). One account, mixed results. SELF-CALIBRATION (agent): lowered from 70 / 0.55 (strong inference); the central anecdote is self-report."
+    },
+    "resourcefulness": {
+      "score": 54,
+      "confidence": 0.36,
+      "evidenceType": "inference",
+      "impact": "advantage",
+      "rationale": "[src_ts_shimomura | 1869-1873 | doctoral thesis] By his own later account he had no farming book, copied the encyclopaedia entry on asparagus at the American legation and read it overnight, then grew a profitable crop for foreign hotel guests; his expansion in 1873 then lost heavily. A single self-reported anecdote supports only a modest score. SELF-CALIBRATION (agent): lowered from 60 / 0.42."
+    },
+    "impact_motivation": {
+      "score": 66,
+      "confidence": 0.5,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_ts_shimomura, src_ts_honi, src_ts_kano | 1876-1898 | doctoral thesis, scholarly essay, scholarly article] The first issue of the journal (1876) states his aim of raising Japanese agriculture and farmers' standing so that exports would catch up with imports; he kept criticising state farm policy, promoted Hokkaido settlement, and took part in temperance, women's and blind education and the Ashio pollution campaign. Several distinct facts, but the aim is largely read from his own editorials. SELF-CALIBRATION (agent): lowered from 72 / 0.58."
+    },
+    "collaboration": {
+      "score": 62,
+      "confidence": 0.48,
+      "evidenceType": "inference",
+      "impact": "advantage",
+      "rationale": "[src_ts_shimomura, src_ts_honi | 1875-1890 | doctoral thesis, scholarly essay] Gakunosha was set up with seven co-founders; Honi reports staff and students moving between Gakunosha and Doshisha, his two sons sent to Doshisha, the Shinsakana-cho church founding ceremony with Kozaki Hiromichi and marriages he arranged; he was also Niijima Jo's contact and go-between. Documented network, but how work was shared is thinly described and Honi leans on one biography. SELF-CALIBRATION (agent): lowered from 68 / 0.54 (strong inference)."
+    },
+    "leadership_drive": {
+      "score": 60,
+      "confidence": 0.46,
+      "evidenceType": "inference",
+      "impact": "advantage",
+      "rationale": "[src_ts_honi, src_ts_shimomura | 1875-1883 | scholarly essay, doctoral thesis] Honi says he chaired the first Christian conference in Tokyo in 1878 and shows him at the centre of the 1883 conference photograph; he headed Gakunosha as its owner. Position-holding and seating in a photograph are weak evidence of drive. SELF-CALIBRATION (agent): lowered from 66 / 0.52 (strong inference)."
+    },
+    "autonomy_need": {
+      "score": 58,
+      "confidence": 0.44,
+      "evidenceType": "inference",
+      "impact": "advantage",
+      "rationale": "[src_ts_shimomura, src_ts_honi | 1875-1890 | doctoral thesis, scholarly essay] He built a purely private farming society, criticised government farm policy and the official Dai Nippon Nokai in 1888 and 1890, and, like his daughter Umeko, was critical of missions and missionaries (Honi). Three scattered signals from two accounts. SELF-CALIBRATION (agent): lowered from 64 / 0.50 (strong inference)."
+    },
+    "opportunity_sensing": {
+      "score": 56,
+      "confidence": 0.4,
+      "evidenceType": "inference",
+      "impact": "dual_edged",
+      "rationale": "[src_ts_shimomura | 1869-1876 | doctoral thesis] He saw demand for fresh Western vegetables among foreign hotel guests and in 1876 advertised corn seed by mail; but the market proved too small when he expanded (heavy loss, his own account) and corn and onions turned out more profitable than the other Western vegetables because foreigners alone bought the rest. One source, mixed outcome. SELF-CALIBRATION (agent): lowered from 62 / 0.46."
+    }
+  },
+  "localization": {
+    "displayNames": {
+      "ko-KR": "쓰다 센"
+    }
+  },
+  "portrait": {
+    "status": "found",
+    "url": "/portraits/tsuda-sen-unknown-1907.jpg",
+    "width": 657,
+    "height": 1000,
+    "source": "Photograph of Tsuda Sen in old age, the frontispiece of the journal Noji Zappo no. 112 (Tokyo: Noji Zappo-sha, August 1907; NDL Digital Collections item 1520479, page 7, contents index 'Tanaka Yoshio sensei to Tsuda Sen sensei'), as cropped and shown by the National Diet Library on 'Portraits of Modern Japanese Historical Figures' (image 6004_1.jpg, 937 x 1426). The file here is that image downscaled to 657 x 1000 (no upscaling).",
+    "license": "Public domain: photograph first published in Japan in August 1907, far earlier than the 1 January 1957 cutoff, so Japanese copyright long expired and not restored in the United States; as a 1907 publication also public domain in the United States by age; photographer not named. The NDL item record gives permission rule 'ooc' (out of copyright), and the NDL portrait site states that all its images are copyright-expired and may be reused, including commercially, without application (credit requested).",
+    "licenseUrl": "https://www.ndl.go.jp/portrait/about",
+    "attribution": "Unknown photographer; frontispiece of Noji Zappo no. 112, Tokyo, August 1907; image from the National Diet Library, Japan, Portraits of Modern Japanese Historical Figures",
+    "attributionUrl": "https://www.ndl.go.jp/portrait/datas/6004",
+    "creator": "Unknown photographer (reproduced in Noji Zappo, August 1907)",
+    "date": "1907 (published August 1907)",
+    "kind": "likeness",
+    "sourcePageUrl": "https://dl.ndl.go.jp/pid/1520479"
+  },
+  "provenance": {
+    "createdAt": "2026-12-06T00:00:00Z",
+    "updatedAt": "2026-12-06T00:00:00Z",
+    "processedBy": "agent",
+    "notes": "portrait_preflight: PLAUSIBLE (Stage B, low hold risk) / lead REPLACED: the Stage B lead was the NDL Portraits image taken from the 1966 book Nihon no josei-shi vol. 4 (NDL Digital Collections pid 3045078, Commons 'Tsuda Sen 1966.jpg'); I read that item record and it is marked 'internal NDL use only after an availability survey (2026-04-22)', so a 1966 book plate is a poor base. The NDL item data for entry 6004 lists two source images; the other one, 6004_1.jpg (937 x 1426), comes from the 1907 journal Noji Zappo no. 112 (item 1520479, permission rule 'ooc', published in Tokyo August 1907, photographer unnamed), which makes the age-based path clear: published in Japan in 1907 (Japan PD, not restored by the URAA; United States PD as a pre-1931 publication). The NDL Portraits 'About' page (read) says all images are copyright-expired and may be reused without application, commercial use included, with credit. Shipped: that image downscaled to 657 x 1000, not upscaled. CAVEAT for lead: the printed page caption itself could not be viewed (the NDL viewer is script-only and the IIIF manifest is not offered for this item); sitter identity rests on the NDL Portraits entry titled with his name, the NDL contents index naming the frontispiece 'Tanaka Yoshio sensei and Tsuda Sen sensei', and visual agreement with the second NDL image of him (the 1966 plate: bald, white goatee); the other person on the frontispiece is Tanaka Yoshio. Kind likeness (photograph from about his last year). IDENTITY: Wikidata Q2600702 verified live 2026-12-06 (human, citizen of Japan, born 6 August 1837, died 24 April 1908). REGION east_asia (Japanese precedent, Tsuda Umeko). ERA 19th_century (born 1837, Gakunosha founded 1875). KOREAN NAME: Wikidata ko label '쓰다 센' (no Korean Wikipedia article). ATTRIBUTION attributable: dated institutions, publications and teaching records in a scholarly thesis, plus an independent Doshisha account and a reader study. SOURCE FAMILIES: thesis (Shimomura), Honi essay (Doshisha) and Kano (readers) are separate texts, but Shimomura's overview and Honi both lean on Takasaki Soji's 2008 biography, which I did not open; his own 1908 memoir and journal editorials are quoted second-hand through the thesis and are self-report. DISCREPANCIES not carded: founding year of Gakunosha (1875 in the thesis, 1876 on the NDL page), Hooibrenk's nationality (Dutch in the thesis, Austrian on the NDL page), whether he chaired the 1883 conference (Honi: first conference 1878 certain, third shown at the centre of the photograph), the Aoyama Gakuin role (Honi: great contribution; details not read). NOT OPENED: Takasaki 2008 biography, Tsuda Umeko papers, Ogawa Isao 2008 paper on Tsuda Sen (title suggests a critical view), Kim Mun-gil 2003 'Tsuda Sen and Korea'. SELF-CALIBRATION: all 8 rows lowered (score and confidence), 5 evidence types lowered, none raised. Not scored: religion or conversion, temperance and blind-school roles beyond what Honi and the thesis state, family life."
+  }
+}

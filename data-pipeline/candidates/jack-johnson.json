@@ -1,0 +1,196 @@
+{
+  "schemaVersion": "candidate_v1",
+  "processingVersion": "scoring_rubric_v1",
+  "slug": "jack-johnson",
+  "status": "evidence_approved",
+  "identity": {
+    "canonicalName": "Jack Johnson",
+    "aliases": [
+      "John Arthur Johnson",
+      "Arthur John Johnson",
+      "Galveston Giant",
+      "Papa Jack"
+    ],
+    "wikidataId": "Q316689",
+    "birthYear": 1878,
+    "deathYear": 1946,
+    "isLiving": false,
+    "era": "20th_century",
+    "nationalityCodes": [
+      "US"
+    ],
+    "regionCode": "north_america"
+  },
+  "classification": {
+    "occupationIds": [
+      "athlete"
+    ],
+    "fieldIds": [
+      "sport"
+    ],
+    "impactDomains": [
+      "athletic",
+      "social",
+      "cultural",
+      "historical"
+    ],
+    "tagIds": [
+      "competitor",
+      "nonconformist",
+      "overcame_adversity"
+    ],
+    "archetypeIds": [
+      "competitive_performer",
+      "social_influencer"
+    ],
+    "newTagProposals": []
+  },
+  "sources": [
+    {
+      "id": "src_johnson_wikidata",
+      "kind": "wikidata",
+      "title": "Jack Johnson (Q316689), verified live via the Wikidata API (2026-12-05): English label 'Jack Johnson', description 'American boxer (1878-1946)', human, citizen of the United States, born 1878-03-31, died 1946-06-10, Korean label 잭 존슨, Korean Wikipedia article '잭 존슨 (권투 선수)'. Orientation only; not used as support for any row.",
+      "url": "https://www.wikidata.org/wiki/Q316689"
+    },
+    {
+      "id": "src_johnson_pbs",
+      "kind": "institution",
+      "title": "PBS, Unforgivable Blackness: The Rise and Fall of Jack Johnson (Ken Burns film site, based on Geoffrey C. Ward's biography), pages 'Johnson's Early Life', 'Johnson's Rise', 'Johnson's Contemporaries', 'Johnson's Arrest', 'The Mann Act', 'The Women in Johnson's Life', 'A Pardon' and 'Ghost in the House' (all read in full). CANONICAL SIGNIFICANCE SOURCE: first African American heavyweight champion of the world (won in Sydney on 26 December 1908 from Tommy Burns, beat Jim Jeffries at Reno on 4 July 1910); the 1913 Mann Act conviction (all-white jury, sentence of a year and a day), his flight in June 1913 and seven years abroad, the loss to Jess Willard in Havana in 1915, his surrender in 1920 and imprisonment at Leavenworth, the 2018 pardon; also records, from the Ward biography, that he beat Etta Duryea on Christmas Day 1910 and that Belle Schreiber left him twice after violent quarrels, and that after winning the title he refused to fight Black challengers. Single production family (Burns and Ward); admiring of the champion and critical of the prosecution; contains internal date inconsistencies (his release from Leavenworth is given as 9 July 1921 on one page and 9 July 1920 on another).",
+      "url": "https://www.pbs.org/kenburns/unforgivable-blackness/about-johnson"
+    },
+    {
+      "id": "src_johnson_early",
+      "kind": "institution",
+      "title": "Gerald Early, 'Rebel of the Progressive Era', essay for the PBS Unforgivable Blackness site (Early is Merle Kling Professor of Modern Letters at Washington University in St. Louis; read in full). Independent scholarly interpretation: Johnson as the first African American pop-culture icon; he never let his white managers control him and fired them when they failed him; he did not become dissipated despite the sporting world around him; he was not humble with whites, gloated and taunted, and did not care what Black critics thought of his private life; the Mann Act as Progressive Era moral reform; his marriage to Lucille Cameron after Etta Duryea's suicide as partly a way to prevent her testifying; the Willard fight lost (Early thinks cleanly) in poor condition; the shabby later years. Interpretive essay on a documentary site, not neutral.",
+      "url": "https://www.pbs.org/kenburns/unforgivable-blackness/rebel-of-the-progressive-era"
+    },
+    {
+      "id": "src_johnson_ae",
+      "kind": "institution",
+      "title": "PBS American Experience, 'The Fight: Jack Johnson (1878-1946)' (biographical article, read in full). Short biography: sparring partner and battle-royal fighter, left Texas in 1901, the 1908 Burns fight ('a taunt behind every punch'), the Ketchel knockdown and knockout, the Jeffries fight and deadly riots, the Mann Act conviction and flight, the Willard loss and rumours that he threw it, Leavenworth, a post-boxing string of jobs (restaurant, films, memoirs, wrench patent), the 1946 car accident; quotes historians Lawrence Levine and Jeffrey Sammons and notes that W. E. B. Du Bois found his relations with white women alienating. Gives dates that differ in detail from the Burns site (Burns fight 'on Christmas Day').",
+      "url": "https://www.pbs.org/wgbh/americanexperience/features/fight-jack-johnson-1878-1946/"
+    },
+    {
+      "id": "src_johnson_ebsco",
+      "kind": "biography",
+      "title": "Wendy L. Hicks, 'Boxer Jack Johnson Is Imprisoned for Abetting Prostitution', EBSCO Research Starters (2022; read in full). Reference article on the Mann Act case: the vague wording of the 1910 law, the case built on Belle Schreiber, the sentence of a year and a day and a fine of $1,000, the flight and the 1920 surrender, his arrival at Leavenworth as prisoner 15461 and refusal of a Black cab driver's offer to drive him to the penitentiary, the 1922 wrench patent, and the 2004-era pardon campaign. Dates its conviction to 13 May 1913 (the Burns site has the trial opening on 7 May). Derived from the standard biographies (Ward, Roberts).",
+      "url": "https://www.ebsco.com/research-starters/history/boxer-jack-johnson-imprisoned-abetting-prostitution/"
+    },
+    {
+      "id": "src_johnson_fox",
+      "kind": "biography",
+      "title": "Richard K. Fox, The Life and Battles of Jack Johnson, Champion Pugilist of the World (New York, R. K. Fox, copyright 1909; Smithsonian Libraries copy on the Internet Archive; OCR text and the portrait plate read). Contemporary promoter-publisher's pamphlet from the Police Gazette: Johnson's early record, the Choynski fight and arrest, his championing of himself against Tommy Burns, and its statement that no boxer had shown such perseverance in following a champion, with his manager Sam Fitzpatrick chasing Burns from America to England and on to Australia until a promoter guaranteed Burns $30,000 and Johnson accepted $5,000. Pro-Johnson and commercial; written before the Mann Act case.",
+      "url": "https://archive.org/details/lifebattlesofja00foxr"
+    },
+    {
+      "id": "src_johnson_chron",
+      "kind": "press",
+      "title": "Houston Chronicle, 'Galveston still reluctant to embrace boxer Jack Johnson' (local-history article, read in full). Press summary of his career and of Galveston's ambivalence toward him: his Galveston homecoming parade cancelled after the 1908 title because he planned to bring a white companion, the Mann Act arrest, flight and return, boxing for money into the late 1930s, the account of his fatal 1946 car crash after a segregated North Carolina diner refused to serve him, and the 2018 pardon. Secondary press piece.",
+      "url": "https://www.chron.com/gulf-coast/article/galveston-jack-johnson-boxer-history-19200521.php"
+    },
+    {
+      "id": "src_johnson_espn",
+      "kind": "press",
+      "title": "ESPN, 'Jack Johnson pardoned for violation of Mann Act in 1913' (read; 24 May 2018 news report). Reports that President Trump granted the posthumous pardon at the Oval Office after campaigning by Sylvester Stallone, Senators John McCain and Harry Reid and Ken Burns, and gives the background of the 1913 conviction by an all-white jury on the testimony of Belle Schreiber and of his flight and the loss to Willard in 1915. News report; background drawn from the standard accounts.",
+      "url": "https://www.espn.com/boxing/story/_/id/23593832/former-heavyweight-champion-jack-johnson-posthumously-pardoned"
+    }
+  ],
+  "rows": {
+    "social_assertiveness": {
+      "score": 74,
+      "confidence": 0.52,
+      "evidenceType": "strong_inference",
+      "impact": "dual_edged",
+      "rationale": "[src_johnson_pbs, src_johnson_early, src_johnson_ae | 1902-1910 | documentary site, scholarly essay, public-television biography] The Burns site says that in 1902 he told Jim Jeffries at ringside 'I can whip you, too'; Early writes that he was not humble or diffident with whites, gloated about his victories and taunted opponents in the ring; the American Experience biography has him fighting Burns 'with a taunt behind every punch'. Outspokenness was central to how he was seen and cost him standing with part of the public, so impact is dual-edged. SELF-CALIBRATION (agent): lowered from 78 / 0.58 to 74 / 0.52 because the Jeffries line rests on the Ward biography alone and the Burns site and the American Experience article draw on the same biographical literature."
+    },
+    "conflict_tolerance": {
+      "score": 70,
+      "confidence": 0.5,
+      "evidenceType": "strong_inference",
+      "impact": "dual_edged",
+      "rationale": "[src_johnson_early, src_johnson_pbs, src_johnson_ae | 1908-1937 | scholarly essay, documentary site, public-television biography] Early says he did not care what whites thought of him or what Black critics thought of his private life and fired managers who disappointed him; in the 1930s he openly criticised Joe Louis and bet heavily on Louis's opponents (Burns site); the American Experience biography records Du Bois's disapproval of his relations with white women while he continued them. He accepted sustained public hostility, with real costs, so impact is dual-edged. SELF-CALIBRATION (agent): lowered from 76 / 0.56 to 70 / 0.50 because the row overlaps heavily with the social-assertiveness and risk rows, and two of the three sources share one biographical tradition."
+    },
+    "risk_tolerance": {
+      "score": 70,
+      "confidence": 0.5,
+      "evidenceType": "strong_inference",
+      "impact": "dual_edged",
+      "rationale": "[src_johnson_pbs, src_johnson_early, src_johnson_chron, src_johnson_ebsco | 1907-1913 | documentary site, scholarly essay, press article, reference article] He continued open relationships with white women and married white women in a period when this was illegal in places and dangerous (Early), was repeatedly ticketed for speeding (Burns site), and was convicted under the Mann Act and fled the country in 1913 rather than serve the sentence. The sources describe the exposure but not how he weighed it, and the Mann Act prosecution is read by the sources as racially motivated, so the row records openness to danger, not a verdict on the offence. SELF-CALIBRATION (agent): lowered from 74 / 0.55 to 70 / 0.50 because all four sources repeat one set of facts."
+    },
+    "autonomy_need": {
+      "score": 68,
+      "confidence": 0.46,
+      "evidenceType": "inference",
+      "impact": "advantage",
+      "rationale": "[src_johnson_early, src_johnson_ebsco, src_johnson_pbs | 1899-1920 | scholarly essay, reference article, documentary site] Early writes that he never let his white managers control him and was not above firing them; the Burns site says he left Galveston and travelled to find opportunity; the reference article tells of his refusing a Black cab driver's offer and driving himself to Leavenworth in 1920. SELF-CALIBRATION (agent): lowered from 72 / 0.52 strong_inference to 68 / 0.46 inference because the manager claim is one scholar's characterisation and the cab story is a single anecdote."
+    },
+    "persistence": {
+      "score": 70,
+      "confidence": 0.52,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_johnson_fox, src_johnson_pbs, src_johnson_early | 1901-1908 | contemporary pamphlet, documentary site, scholarly essay] The 1909 pamphlet says no boxer had shown such perseverance in following a champion, with Johnson and his manager chasing Burns from America to England to Australia until a promoter guaranteed Burns $30,000; the Burns site and Early describe his years of seeking a title shot against the colour line and Jeffries's refusal, and Early says he pushed the issue. SELF-CALIBRATION (agent): lowered from 72 / 0.56 to 70 / 0.52 because the pursuit was shared with his manager Sam Fitzpatrick (the pamphlet credits Fitzpatrick with the chase) and the contemporary source is a commercial promoter."
+    },
+    "achievement_drive": {
+      "score": 68,
+      "confidence": 0.46,
+      "evidenceType": "inference",
+      "impact": "advantage",
+      "rationale": "[src_johnson_pbs, src_johnson_early, src_johnson_fox | 1902-1908 | documentary site, scholarly essay, contemporary pamphlet] By 1902 he had his sights on the heavyweight championship (Burns site), Early writes that he 'wanted to be champion', and the 1909 pamphlet says he was convinced he was the best man and fought Burns for a small share of the purse to prove it. SELF-CALIBRATION (agent): lowered from 70 / 0.50 to 68 / 0.46 because the aim is stated by commentators, not independently shown, and the title itself is an outcome."
+    },
+    "competitiveness": {
+      "score": 68,
+      "confidence": 0.46,
+      "evidenceType": "inference",
+      "impact": "dual_edged",
+      "rationale": "[src_johnson_pbs, src_johnson_ae, src_johnson_early | 1902-1915 | documentary site, public-television biography, scholarly essay] He taunted and gloated in the ring (American Experience, Early) and, after winning the title, refused to give Black challengers Sam Langford and Joe Jeanette a title fight (Burns site), which shows both rivalry and selective avoidance of dangerous opponents. SELF-CALIBRATION (agent): lowered from 72 / 0.50 to 68 / 0.46 because the evidence points in two directions and the refusal claim comes from one source."
+    },
+    "mastery_orientation": {
+      "score": 58,
+      "confidence": 0.4,
+      "evidenceType": "inference",
+      "impact": "advantage",
+      "rationale": "[src_johnson_early, src_johnson_pbs | 1901-1908 | scholarly essay, documentary site] Early says he practised his craft and improved as a fighter; the Burns site reports his 23 days sparring in jail with Joe Choynski, who told him a man who could move like him should never have to take a punch. One scholar's characterisation plus one quoted remark; the sources do not describe how he trained or studied."
+    },
+    "adaptability": {
+      "score": 60,
+      "confidence": 0.42,
+      "evidenceType": "inference",
+      "impact": "advantage",
+      "rationale": "[src_johnson_pbs, src_johnson_ae, src_johnson_early | 1913-1930s | documentary site, public-television biography, scholarly essay] After the 1913 flight he lived and fought in Europe, South America and Mexico until 1920, then earned a living from exhibitions, film bit parts, his story told in dime museums and a wrench patent (Early, American Experience). The sources describe the moves but not how well he coped, and the later years are described as shabby."
+    },
+    "resourcefulness": {
+      "score": 58,
+      "confidence": 0.38,
+      "evidenceType": "inference",
+      "impact": "advantage",
+      "rationale": "[src_johnson_early, src_johnson_ae | 1913-1940 | scholarly essay, public-television biography] Early calls him a shrewd operator always looking for an angle; the American Experience article lists a restaurant, films, memoirs, a flea-circus appearance, bull-fighting and a wrench patent after boxing. A list of ventures with little on their results, so the score stays near the middle."
+    }
+  },
+  "localization": {
+    "displayNames": {
+      "ko-KR": "잭 존슨"
+    }
+  },
+  "provenance": {
+    "createdAt": "2026-12-05T00:00:00Z",
+    "updatedAt": "2026-12-06T00:00:00Z",
+    "processedBy": "agent",
+    "notes": "portrait_preflight: STRONG (stage B) / lead SURVIVED with a better file: the stage B lead was the Commons crop of the Fox 1909 plate, which is retouched (cropped, levels adjusted, sepia added); this record uses the unretouched page image from the Smithsonian Libraries copy on the Internet Archive (lifebattlesofja00foxr, page 10 plate), where the printed caption reads 'JACK JOHNSON, CHAMPION OF THE WORLD.' and the copyright page reads 'Copyright, 1909 by Richard K. Fox'; cropped to the frame (1453 x 2357) and downscaled to 616 x 1000, no upscaling. Rights basis: first US publication in New York in 1909; the photographer is unnamed (no creator-death basis, outside-US status not established); the Internet Archive record has no rights field; the Smithsonian Libraries copyright and reuse page was read (items generally determined free of known restrictions; Smithsonian terms of use apply) but its own item record page could not be located. The Library of Congress Bain fallback was not needed. KIND likeness. QID VERIFIED LIVE 2026-12-05 (Wikidata API) Q316689 label 'Jack Johnson', description 'American boxer (1878-1946)', human, born 1878-03-31, died 1946-06-10, ko label 잭 존슨, Korean Wikipedia '잭 존슨 (권투 선수)'. REGION north_america, ERA 20th_century. ATTRIBUTION attributable. READ: PBS Unforgivable Blackness pages (early life, rise, contemporaries, arrest, Mann Act, women, pardon, Ghost in the House); Gerald Early essay; PBS American Experience article; EBSCO Research Starters (Hicks); Fox 1909 pamphlet (portions); Houston Chronicle; ESPN pardon report; Wikipedia skimmed for orientation only. Texas State Historical Association, Britannica, Library of Congress and American University pages returned 403 (not bypassed); BlackPast was read but not cited because it contains errors (death date, title-loss year). Not opened: Ward's and Roberts's books, Johnson's own autobiography. CONTRADICTIONS: Burns site gives his Leavenworth release as 9 July 1921 on one page and 9 July 1920 on another; American Experience dates the Burns fight Christmas Day, others 26 December (Sydney date); EBSCO dates the conviction 13 May 1913 and the Burns site the trial opening 7 May; Early thinks Johnson lost to Willard cleanly while American Experience mentions rumours he threw it. FAMILIES: the Ward/Burns biography dominates; Early, Fox 1909 and the news reports add partial independence. Ten rows, none above 74; seven lowered, none raised. MAJOR ACHIEVEMENT GATE: PASS (title win, Jeffries fight). COMPLEXITY (not added to the file): see handback."
+  },
+  "portrait": {
+    "status": "found",
+    "url": "/portraits/jack-johnson-fox-1909.jpg",
+    "width": 616,
+    "height": 1000,
+    "source": "Halftone photographic portrait printed as a plate with the caption 'JACK JOHNSON, CHAMPION OF THE WORLD.' (page 10) in Richard K. Fox, The Life and Battles of Jack Johnson, Champion Pugilist of the World, New York, R. K. Fox, copyright 1909 (printed on the copyright page). Scan: Smithsonian Libraries copy on the Internet Archive (lifebattlesofja00foxr). The file is cropped from the 1951 x 3215 pixel page image to the picture frame (1453 x 2357) and downscaled to 616 x 1000 with no upscaling, tinting or retouching.",
+    "license": "Public domain by age in the United States: published in New York in 1909 (before 1931); the photographer is not named in the book, so there is no creator-death basis and the status outside the United States is not established. The Internet Archive record carries no rights statement; the Smithsonian Libraries' copyright and reuse page says its digitized books are generally free of known restrictions and its terms of use apply.",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "attribution": "Unattributed photographer, 'Jack Johnson, Champion of the World', plate in R. K. Fox, The Life and Battles of Jack Johnson (New York, 1909); Smithsonian Libraries copy via the Internet Archive; cropped and downscaled. A lifetime photograph made before the 1909 publication.",
+    "attributionUrl": "https://archive.org/details/lifebattlesofja00foxr",
+    "creator": "Unattributed photographer (published by Richard K. Fox, New York)",
+    "date": "1909 (published; photograph made no later than 1909)",
+    "kind": "likeness",
+    "sourcePageUrl": "https://archive.org/details/lifebattlesofja00foxr"
+  }
+}

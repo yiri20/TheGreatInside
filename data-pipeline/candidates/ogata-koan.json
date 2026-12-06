@@ -1,0 +1,146 @@
+{
+  "schemaVersion": "candidate_v1",
+  "processingVersion": "scoring_rubric_v1",
+  "slug": "ogata-koan",
+  "status": "evidence_approved",
+  "identity": {
+    "canonicalName": "Ogata Koan",
+    "aliases": [
+      "Ogata Kōan",
+      "Koan Ogata",
+      "緒方洪庵",
+      "Ogata Sanpei"
+    ],
+    "wikidataId": "Q1187045",
+    "birthYear": 1810,
+    "deathYear": 1863,
+    "isLiving": false,
+    "era": "19th_century",
+    "nationalityCodes": [
+      "JP"
+    ],
+    "regionCode": "east_asia"
+  },
+  "classification": {
+    "occupationIds": [
+      "physician",
+      "scholar",
+      "teacher"
+    ],
+    "fieldIds": [
+      "medicine",
+      "education"
+    ],
+    "impactDomains": [
+      "medical",
+      "educational",
+      "scientific"
+    ],
+    "tagIds": [
+      "mentor",
+      "innovator"
+    ],
+    "archetypeIds": [
+      "institution_builder",
+      "scholarly_specialist"
+    ],
+    "newTagProposals": []
+  },
+  "sources": [
+    {
+      "id": "src_ogata_wikidata",
+      "kind": "wikidata",
+      "title": "Ogata Koan (Q1187045), verified live via the Wikidata API (2026-12-06): English label 'Ogata Kōan', description 'Japanese physician (1810-1863)', Korean label 오가타 코안, Japanese label 緒方洪庵, instance of human, born 1810-08-13, died 1863-07-25, citizenship Japan; Korean Wikipedia title 오가타 고안. Orientation only; not used as support for any row.",
+      "url": "https://www.wikidata.org/wiki/Q1187045"
+    },
+    {
+      "id": "src_ogata_tekijuku",
+      "kind": "institution",
+      "title": "University of Osaka, Tekijuku Commemoration Center, 'About OGATA Koan' (English institutional biography, read in full; no individual author named): born 1810 as a third son in the Ashimori domain of Bitchu; studied Western medicine in Osaka from 1826 under Naka Tenyu, in Edo under Tsuboi Shindo and others, and for two years in Nagasaki (1836-1838); opened the Tekijuku academy in Osaka in 1838 and moved it to a larger house in 1845; in 1849 helped found the Osaka vaccination clinic (later the Joto-kan) using Jenner's method; wrote the pathology text Byogaku Tsuron (1849) and in 1858 quickly published a cholera treatment guide; translated Hufeland's internal-medicine work from a Dutch translation (Fushi Keiken Ikun, from 1858); appointed a shogunate doctor and head of a Western medical institution in 1862; died 1863. Says he was often ill but saw his duties as a physician and teacher as his mission, and that his letters and poems show an honest, dutiful character. CANONICAL SIGNIFICANCE SOURCE (with the Osaka University pages). Institutional, admiring and a single family with the other university pages.",
+      "url": "https://www.tekijuku.osaka-u.ac.jp/en/tekijuku/koan"
+    },
+    {
+      "id": "src_ogata_osakau_contrib",
+      "kind": "institution",
+      "title": "University of Osaka, 'The Contributions of Koan' (page of the university's Tekijuku guide, read in full): his translations of Dutch medical books and his own writing; the 30-volume Fushi Keiken Ikun based on Hufeland's internal-medicine writings and the 12 commandments for physicians in its last volume (the first being that the medical profession is to live for others, which the page says was central to teaching at Tekijuku); Byogaku Tsuron as a widely read pathology text; and the 1849 founding of the Shuto-sho vaccination clinic with the doctors Hino Katsumin and Yamatoya Kihee, later renamed Joto-kan. Institutional summary; the ethics principle is Hufeland's, which Koan translated and taught.",
+      "url": "https://www.osaka-u.ac.jp/en/guide/tekijuku/achievements.html"
+    },
+    {
+      "id": "src_ogata_osakau_chronology",
+      "kind": "institution",
+      "title": "University of Osaka, 'The Chronology of Tekijuku' (page of the university's Tekijuku guide, read in full): Koan's dated life from his 1810 birth in Ashimori through study under Naka Tenyu (1826), Tsuboi Shindo in Edo, the move to Nagasaki (1836), the opening of Tekijuku (1838), his marriage to Yae, the purchase of the Kasho-machi house (1845), the enrolment of Omura Masujiro (1846) and Fukuzawa Yukichi (1855), his 1862 appointment as a shogunate doctor and head of a Western medical institution, his death from a massive lung hemorrhage in 1863, and the later growth of the school into a medical school. Dates differ slightly from the Commemoration Center page (for example the month Tekijuku opened and the year he went to Edo).",
+      "url": "https://www.osaka-u.ac.jp/en/guide/tekijuku/history.html"
+    },
+    {
+      "id": "src_ogata_osakau_outline",
+      "kind": "institution",
+      "title": "University of Osaka, 'The History of Tekijuku: from Tekijuku to Osaka University' (page of the university's Tekijuku guide, read in full): Tekijuku as a place of study opened by Koan in Senba, Osaka, in 1838, drawing students from across Japan; named alumni including Fukuzawa Yukichi, Ohtori Keisuke, Hashimoto Sanai, Omura Masujiro, Nagayo Sensai, Sano Tsunetami and Takamatsu Ryoun; run by his relatives and students while he was in Edo in 1862; it ended its run when the Meiji government's education system arrived. States no student count and no teaching method. Institutional and admiring.",
+      "url": "https://www.osaka-u.ac.jp/en/guide/tekijuku/outline.html"
+    },
+    {
+      "id": "src_ogata_fukuzawa",
+      "kind": "biography",
+      "title": "Fukuzawa Yukichi, Fukuo Jiden (Autobiography of Old Fukuzawa, 1899; Japanese text read in the Aozora Bunko edition, the chapters on his illness in 1856 and on his second arrival in Osaka, the 'Ogata school style' chapter and the passage on Koan's death in 1863): a student's first-hand account of Koan, who told him he could not prescribe for a patient he was attached to and so asked a colleague, Naito Kazuma, to prescribe while Koan visited daily and directed his regimen; who, when told of the copied fortification book, laughed and took him in as a boarding student commissioned to translate it, so that no one could say he was favoured; and the scene at Koan's house on the night of his death in 1863. Also describes the school's self-study routine (a single shared Dutch dictionary, six reading tests a month). A memoir written decades later by a devoted pupil about himself, so warm and partial; the one substantive first-hand account of Koan's conduct read.",
+      "url": "https://www.aozora.gr.jp/cards/000296/files/1864_61590.html"
+    },
+    {
+      "id": "src_ogata_ncsu",
+      "kind": "institution",
+      "title": "Kate McDonald (2019, revised by Maren Ehlers, 2021), 'A New Regional Network of Vaccinators', in Bodies and Structures 2.0: Deep-Mapping Modern East Asian History (NC State University Scalar site; academic web resource, read in full): Koan headed the Osaka vaccination clinic, received vaccine from Kasahara Ryosaku in 1849, and kept a record until 1869 of the physicians to whom he passed it on (168 transmissions, mostly in Osaka and nearby provinces and some as far as Edo and Nagasaki); in 1851 he sent vaccine to Ono domain, whose retainers had trained at his school. Presents the vaccinators' network as open and overlapping with the Dutch-learning network; cites 'Osaka no jotokan' without a full reference. The one non-university source on his vaccination work.",
+      "url": "https://scalar.chass.ncsu.edu/bodies-and-structures-2/a-new-regional-network-of-vaccinators.54"
+    }
+  ],
+  "rows": {
+    "mastery_orientation": {
+      "score": 64,
+      "confidence": 0.5,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_ogata_tekijuku, src_ogata_osakau_chronology, src_ogata_osakau_contrib | 1826-1858 | institutional biography, institutional chronology, institutional summary] Studied under a succession of teachers from age sixteen: Naka Tenyu in Osaka from 1826, Tsuboi Shindo and others in Edo, and two years of study in Nagasaki before opening his own school at twenty-eight; he then wrote a pathology textbook and spent years translating Hufeland's internal-medicine work from a Dutch version. Three separate study episodes are dated, but all come from one university family and are admiring. SELF-CALIBRATION (agent): lowered from 70 / 0.56 to 64 / 0.50 because the evidence is one institutional family and gives no independent view of how he studied."
+    },
+    "proactive_agency": {
+      "score": 64,
+      "confidence": 0.5,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_ogata_tekijuku, src_ogata_osakau_contrib, src_ogata_ncsu | 1838-1858 | institutional biography, institutional summary, academic web resource] Started things himself: opened Tekijuku in 1838 on returning from Nagasaki, helped found the Osaka vaccination clinic in 1849 when Jenner's method reached Japan, kept passing vaccine on to other physicians (168 transmissions on his own list), and in the 1858 cholera epidemic quickly published a treatment guide. Several distinct documented episodes, though the clinic was founded with two other doctors and the credit split is not separable. SELF-CALIBRATION (agent): lowered from 68 / 0.55 to 64 / 0.50 because the three episodes are partly shared work and mostly one institutional family."
+    },
+    "collaboration": {
+      "score": 62,
+      "confidence": 0.5,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_ogata_fukuzawa, src_ogata_osakau_contrib, src_ogata_ncsu, src_ogata_osakau_outline | 1849-1862 | student memoir, institutional summary, academic web resource, institutional history] Founded the vaccination clinic with two other doctors and ran an open record of transmissions to other physicians (the academic source describes the network as open); in the memoir he declines to prescribe for a student he was attached to and asks a colleague to do so while he supervises; and when he was summoned to Edo in 1862 his relatives and students ran the school. Three families, but each description is thin, and the memoir is a pupil's recollection of himself. SELF-CALIBRATION (agent): lowered from 66 / 0.55 to 62 / 0.50."
+    },
+    "impact_motivation": {
+      "score": 64,
+      "confidence": 0.5,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_ogata_osakau_contrib, src_ogata_tekijuku, src_ogata_fukuzawa | 1849-1858 | institutional summary, institutional biography, student memoir] Documented public-health work (the 1849 vaccination clinic, the rapid 1858 cholera guide), translation of a physicians' code whose first principle is to live for others and which the university says was central to teaching, and the pupil's account of his care for a sick student. The motive reading rests mainly on the university pages and the code is Hufeland's, not Koan's own statement. SELF-CALIBRATION (agent): lowered from 68 / 0.55 to 64 / 0.50 because the motive is the institution's interpretation."
+    },
+    "persistence": {
+      "score": 60,
+      "confidence": 0.44,
+      "evidenceType": "inference",
+      "impact": "advantage",
+      "rationale": "[src_ogata_tekijuku, src_ogata_osakau_contrib | 1838-1863 | institutional biography, institutional summary] Taught for about a quarter of a century and completed a 30-volume translation; the Commemoration Center says he was often ill but treated his duties as a mission, and he died of a lung hemorrhage in 1863 soon after taking the Edo post. How long the translation took and how he handled the illness are not described in sources read, so this is a reading of a long output record. SELF-CALIBRATION (agent): lowered from 64 / 0.52 strong_inference to 60 / 0.44 inference because it rests on one institutional family and on output rather than described effort."
+    }
+  },
+  "doNotCopyKeys": [],
+  "localization": {
+    "displayNames": {
+      "ko-KR": "오가타 고안"
+    }
+  },
+  "provenance": {
+    "createdAt": "2026-12-06T00:00:00Z",
+    "updatedAt": "2026-12-06T00:00:00Z",
+    "processedBy": "agent",
+    "notes": "portrait_preflight (Stage B): PLAUSIBLE; the lead (Commons File:Koan Ogata 1901.jpg, painter Goseda Yoshimatsu, holder Osaka University Tekijuku Memorial Center) PARTLY SURVIVED: the holder's own Koan page confirms painter and year (1901; painter died 1915 per Wikidata) but the holder's web image is only 161 x 215 px, the Commons file was not sourced from the holder, and the holder's database and information pages state an image-reproduction prohibition / application requirement. NDL portraits, Japan Search and web searches for museum or Commons alternatives found no open route. Portrait HELD (a historical_depiction, posthumous by 38 years, basis unknown); status portrait_pending. Evidence: 5 modest rows (0.44-0.50 confidence) because the substantive sources are one university family (Osaka University / Tekijuku Commemoration Center), one student's memoir (Fukuzawa, 1899, read in the Japanese original) and one academic web page on vaccination; sources differ on some dates (Edo study 1830/1831; Tekijuku opening month; birth/death calendar dates). No harmful conduct is documented in sources read. | lead 2026-12-06: status set from portrait_pending to evidence_approved with the portrait held (precedent: Roster71/72); Ogata Koan: the only likeness is a posthumous painting held by a centre that prohibits unauthorised reproduction and requires an application; no request is sent; no substitute used."
+  },
+  "portrait": {
+    "status": "held",
+    "reason": "HOLD (portrait): the only identified likeness is the posthumous painting 'Portrait of Ogata Koan' by Goseda Yoshimatsu (1901), held by the Osaka University Tekijuku Memorial Center (Commemoration Center). The holder's own English Koan page credits the painter and year (confirming Commons) but its image is only 161 x 215 px; the Commons copy (700 x 971) was not taken from the holder (its stated sources are the Center's holding, edo-g.com and a surgery-history journal article). The holder's terms: its image database carries 'unauthorised reproduction of images prohibited' with image use by application to the Center, and the Center's information page requires a separate application for loans of images of its holdings for publications or films (Web publication not mentioned) and carries a 'image reprinting prohibited' notice; the Japan Search gallery says images are excepted from its CC BY licence and to 'check each right statement', and no item-level rights statement was found. The painting itself is age-expired (painter died 1915: public domain in Japan and the United States), but the holder states a permission requirement and no independent open route was found (NDL 'Portraits of Modern Japanese Historical Figures' has no Koan entry; no photograph, print or other likeness found at Wellcome, museum or Commons routes). Per the brief, a holder permission requirement with no open fallback is a portrait hold; no request was made to the holder. If the lead decides the age-based public-domain status of a faithful reproduction of a 1901 two-dimensional painting outweighs the holder's notice, the candidate is otherwise complete (kind would be historical_depiction)."
+  }
+}

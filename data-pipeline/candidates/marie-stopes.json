@@ -1,0 +1,203 @@
+{
+  "schemaVersion": "candidate_v1",
+  "processingVersion": "scoring_rubric_v1",
+  "slug": "marie-stopes",
+  "status": "evidence_approved",
+  "identity": {
+    "canonicalName": "Marie Stopes",
+    "aliases": [
+      "Marie Charlotte Carmichael Stopes",
+      "Marie Carmichael Stopes",
+      "Dr Marie Stopes"
+    ],
+    "wikidataId": "Q442231",
+    "birthYear": 1880,
+    "deathYear": 1958,
+    "isLiving": false,
+    "era": "20th_century",
+    "nationalityCodes": [
+      "GB"
+    ],
+    "regionCode": "western_europe"
+  },
+  "classification": {
+    "occupationIds": [
+      "scientist",
+      "writer",
+      "activist"
+    ],
+    "fieldIds": [
+      "biology",
+      "natural_science",
+      "social_reform"
+    ],
+    "impactDomains": [
+      "scientific",
+      "social",
+      "historical"
+    ],
+    "tagIds": [
+      "founder",
+      "advocate",
+      "nonconformist"
+    ],
+    "archetypeIds": [
+      "social_influencer",
+      "institution_builder"
+    ],
+    "newTagProposals": []
+  },
+  "sources": [
+    {
+      "id": "src_stopes_wikidata",
+      "kind": "wikidata",
+      "title": "Marie Stopes (Q442231), verified live via the Wikidata API (2026-12-06): English label 'Marie Stopes', description 'British birth control campaigner and paleontologist (1880-1958)', instance of human, female, citizen of the United Kingdom, born 15 October 1880 (a second, imprecise value of 1881 is also listed), died 2 October 1958; no Korean label and no Korean Wikipedia article. Orientation only; not used as support for any row.",
+      "url": "https://www.wikidata.org/wiki/Q442231"
+    },
+    {
+      "id": "src_stopes_wikipedia",
+      "kind": "wikipedia",
+      "title": "Wikipedia, 'Marie Stopes' (read for orientation and leads only; it reports contested points such as her views on mixed-race marriage and a 1939 gift of her poems to Hitler, which were not used because they were not confirmed in a source read). Not used as support for any row.",
+      "url": "https://en.wikipedia.org/wiki/Marie_Stopes"
+    },
+    {
+      "id": "src_stopes_maude",
+      "kind": "biography",
+      "title": "Aylmer Maude, The Authorized Life of Marie C. Stopes (London: Williams and Norgate, 1924; Project Gutenberg e-text, chapters III, V, VII and VIII read in part). Written during the Sutherland litigation by a friend and fellow campaigner, with Stopes as the main informant ('she told me'): scientific training, her Royal Society grant for Japan, the publication of Married Love, the opposition to her clinics, and the 1923 case from her side. One sympathetic, subject-supplied tradition; useful for what she did and said she did, not for how others judged it.",
+      "url": "https://www.gutenberg.org/ebooks/78278"
+    },
+    {
+      "id": "src_stopes_falconlang",
+      "kind": "institution",
+      "title": "Howard J. Falcon-Lang (University of Bristol), 'Marie Stopes: Palaeobotanist and Coal Geologist', lecture to the East Midlands Geological Society, 12 January 2008, Mercian Geologist 17(1), pp. 61-62 (the two-page excerpt available online, read). Independent scientific perspective by a working palaeobotanist: her Munich doctorate, the 'coal ball' work with D. M. S. Watson, the Royal Society-funded journey to Japan, the Geological Survey of Canada monograph, and a candid summary of her eugenic commitments. Excerpt only; the rest of the lecture was not read.",
+      "url": "https://www.emgs.org.uk/uploads/1/4/9/1/149143154/mg17_1_2008_061_lecture-falconlang_marie_stopes_-_palaeobotanist_and_coal_geologist_1.pdf"
+    },
+    {
+      "id": "src_stopes_embryo",
+      "kind": "institution",
+      "title": "Ellen M. DuPont, 'Marie Charlotte Carmichael Stopes (1880-1958)', Embryo Project Encyclopedia, Arizona State University (2008; page read). CANONICAL SIGNIFICANCE SOURCE: a palaeobotanist best known for her campaign on sexuality and contraception and for co-founding the Mothers' Clinic in 1921, the first family planning clinic in the United Kingdom. Scholarly reference entry based on Rose's 1992 biography and other secondary works; also reports her eugenic convictions and the clinics' bequest to the Eugenics Society.",
+      "url": "https://embryo.asu.edu/pages/marie-charlotte-carmichael-stopes-1880-1958"
+    },
+    {
+      "id": "src_stopes_britannica",
+      "kind": "biography",
+      "title": "Encyclopaedia Britannica, 'Marie Stopes' (Britannica editors, page read, updated 2026): her 1904 doctorate, Manchester post, the annulled 1911 marriage, Married Love and Wise Parenthood (1918), the 1921 Holloway clinic and the Society for Constructive Birth Control, and her support for what it calls eugenic birth control. Short reference entry from the same secondary tradition as the Embryo and Gale entries.",
+      "url": "https://www.britannica.com/biography/Marie-Stopes"
+    },
+    {
+      "id": "src_stopes_gale",
+      "kind": "biography",
+      "title": "'Marie Stopes', encyclopedia entry (Gale; Encyclopedia.com copy, read in full): training and scientific career, Married Love and Wise Parenthood, the Mothers' Clinic, the Sutherland libel case, her loyalty to the cervical cap, her 1933 reply to Catholic critics, and her later isolation; calls her flamboyant and often arrogant. Reference biography built on the standard secondary literature; its account of the trial outcome is simplified compared with the Embryo entry.",
+      "url": "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/marie-stopes"
+    },
+    {
+      "id": "src_stopes_halliday",
+      "kind": "press",
+      "title": "'Marie Stopes (1880-1958): Birth Control, Eugenics and the 1923 Libel Trial', Halliday Sutherland website (online profile, read in full). ADVERSARIAL SOURCE: a referenced profile run on behalf of her opponent's side, with quotations from her 1923 evidence, from Radiant Motherhood, from the tenets of her Society, and from archival letters in the British Library; it gives the sources of each quotation but is selective and advocacy-driven, so it was used for documents and dates, not for judgement or motive.",
+      "url": "https://hallidaysutherland.com/research/eugenics/marie-stopes-1880-1958-birth-control-eugenics-the-1923-libel-trial/"
+    },
+    {
+      "id": "src_stopes_radiant",
+      "kind": "archive",
+      "title": "Marie Carmichael Stopes, Radiant Motherhood (London: G. P. Putnam's Sons, 1920; Internet Archive scan of the University of Toronto copy, pp. 218-223 and the publisher's list of her books read). PRIMARY TEXT: in the chapter 'A New and Irradiated Race' she proposes three short Acts of Parliament, says she would like compulsory sterilisation of those 'totally unfit for parenthood', and writes of the 'hopelessly rotten and racially diseased'. Her own published statement of position; also lists her scientific books (Ancient Plants, The Cretaceous Flora parts I and II).",
+      "url": "https://archive.org/details/radiantmotherhoo00stopuoft"
+    },
+    {
+      "id": "src_stopes_mixd",
+      "kind": "institution",
+      "title": "Mix-d: Museum, timeline entry 'Marie Stopes and the sterilisation of half-castes' (page read): quotes a 1920 passage in which she says she would legislate compulsory sterilisation of several groups including people of mixed ancestry, and a 1934 interview in which she is reported to hold that people of mixed ancestry should be sterilised at birth. A museum exhibition page citing a 1977 biography; the Australian magazine itself was not located.",
+      "url": "https://exhibition.mixedmuseum.org.uk/museum/timeline/marie-stopes-and-the-sterilisation-of-half-castes"
+    }
+  ],
+  "rows": {
+    "persistence": {
+      "score": 72,
+      "confidence": 0.54,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_stopes_falconlang, src_stopes_maude, src_stopes_halliday, src_stopes_embryo | 1903-1924 | scientific-history lecture, authorized biography, adversarial referenced profile, reference biography] Three distinct episodes: she completed her Munich doctorate on living cycads in about ten months, which the lecture says she did by working twelve hours a day (from her own record); in 1918 she brought Married Love out within three weeks of deciding to publish, buying scarce paper herself and keeping it in print through the wartime paper shortage (authorized biography); and after losing the February 1923 High Court libel trial she appealed and won in July 1923, then lost when her opponent appealed to the House of Lords in 1924 (adversarial profile's court chronology; the reference entry covers the trial only). The first two episodes depend on her own account; only the litigation is independently recorded. SELF-CALIBRATION (agent): lowered from 76 / 0.60 to 72 / 0.54."
+    },
+    "proactive_agency": {
+      "score": 70,
+      "confidence": 0.56,
+      "evidenceType": "documented",
+      "impact": "advantage",
+      "rationale": "[src_stopes_maude, src_stopes_falconlang, src_stopes_embryo, src_stopes_britannica | 1907-1921 | authorized biography, scientific-history lecture, reference entries] She identified a Hokkaido horizon where she predicted petrified flowering-plant remains would be found, obtained a rock sample to test the prediction and applied to the Royal Society, which funded the Japan journey (authorized biography; the lecture confirms the funding); in 1921 she and her husband opened the Mothers' Clinic in Holloway and she founded and presided over the Society for Constructive Birth Control (reference entries). The clinic and society are independently documented; the Japan reasoning is the biography's account. SELF-CALIBRATION (agent): lowered from 74 / 0.60 to 70 / 0.56."
+    },
+    "conflict_tolerance": {
+      "score": 66,
+      "confidence": 0.5,
+      "evidenceType": "strong_inference",
+      "impact": "dual_edged",
+      "rationale": "[src_stopes_embryo, src_stopes_gale, src_stopes_maude, src_stopes_falconlang | 1920-1933 | reference entries, authorized biography, scientific-history lecture] She brought a libel action in 1923 against a critic who accused her clinic of experimenting on the poor, knowing she and her methods would be put on trial (Embryo, Gale); published a rebuttal of Catholic criticism in 1933 (Gale); and continued while facing hostile campaigns, which the authorized biography describes from her side and the lecture says included death threats. The persistence of public conflict is well documented; the sources do not describe how she experienced it. SELF-CALIBRATION (agent): lowered from 70 / 0.54 to 66 / 0.50."
+    },
+    "risk_tolerance": {
+      "score": 62,
+      "confidence": 0.42,
+      "evidenceType": "inference",
+      "impact": "dual_edged",
+      "rationale": "[src_stopes_maude, src_stopes_falconlang, src_stopes_embryo | 1907-1923 | authorized biography, scientific-history lecture, reference entry] She travelled to Japan alone on a first-of-its-kind grant, and the lecture says she slipped her escort and cycled through rural Japan alone; the authorized biography reports her telling the author that she would risk her university position and be imprisoned to publish Married Love, and the libel action exposed her to heavy costs. The prison remark is her own statement reported by a friend. SELF-CALIBRATION (agent): lowered from 66 / 0.50 strong inference to 62 / 0.42 inference because the key evidence is self-report."
+    },
+    "independent_thinking": {
+      "score": 62,
+      "confidence": 0.42,
+      "evidenceType": "inference",
+      "impact": "advantage",
+      "rationale": "[src_stopes_falconlang, src_stopes_maude | 1905-1914 | scientific-history lecture, authorized biography] The lecture says she showed, against the prevailing view, that coal balls were mineralised peat formed when seawater flooded coal swamps, and that her Canadian monograph settled a dispute among the Geological Survey of Canada's own staff by showing the rocks were Carboniferous; the authorized biography lists the coal ball papers and the 1914 Survey memoir among her publications. The conclusions are credited by one scientific historian. The same sources show her adopting the ideas of the eugenics movement of her time, so the score is limited to her scientific work. SELF-CALIBRATION (agent): lowered from 66 / 0.46 to 62 / 0.42."
+    },
+    "analytical_rigor": {
+      "score": 64,
+      "confidence": 0.44,
+      "evidenceType": "inference",
+      "impact": "advantage",
+      "rationale": "[src_stopes_falconlang, src_stopes_gale, src_stopes_radiant | 1904-1920 | scientific-history lecture, reference entry, primary list of works] The lecture calls her Canadian monograph an enduring classic of systematic palaeobotany and credits the coal ball study with settling the origin of the nodules; the reference entry calls her research on angiosperms and coal well respected; she published two parts of The Cretaceous Flora with the British Museum. Praise from one scientist and a reference entry; no peer assessment of method was read. SELF-CALIBRATION (agent): lowered from 68 / 0.48 to 64 / 0.44."
+    },
+    "leadership_drive": {
+      "score": 64,
+      "confidence": 0.46,
+      "evidenceType": "inference",
+      "impact": "advantage",
+      "rationale": "[src_stopes_britannica, src_stopes_falconlang, src_stopes_embryo | 1910-1921 | reference entries, scientific-history lecture] She organised an international palaeobotany conference in May 1910 (lecture), then founded and presided over the Society for Constructive Birth Control in 1921 and co-founded the clinic (reference entries). Founding and presiding are documented roles; how she led others is not described in the sources read. SELF-CALIBRATION (agent): lowered from 68 / 0.50 strong inference to 64 / 0.46 inference."
+    },
+    "impact_motivation": {
+      "score": 62,
+      "confidence": 0.42,
+      "evidenceType": "inference",
+      "impact": "dual_edged",
+      "rationale": "[src_stopes_embryo, src_stopes_halliday, src_stopes_radiant | 1920-1921 | reference entry, adversarial profile, primary text] The clinic aimed to help poor women and the adversarial profile accepts that the humanitarian impulse was real; she also framed the clinic and her Society in terms of altering which groups had children, which her 1920 book spells out. The aim was real but mixed, so the row records an orientation toward social effect without judging its merit. SELF-CALIBRATION (agent): lowered from 66 / 0.46 to 62 / 0.42."
+    },
+    "belief_updating": {
+      "score": 34,
+      "confidence": 0.38,
+      "evidenceType": "inference",
+      "impact": "risk",
+      "rationale": "[src_stopes_gale, src_stopes_embryo, src_stopes_britannica | 1920-1958 | reference entries] The Gale entry says she supported the cervical cap as the best method and never supported another despite medical criticism, and the Embryo entry says she kept her eugenic enthusiasm to the end and left the clinics to the Eugenics Society. These are summaries from one secondary tradition about a long period; no source describes her reconsidering and refusing in a particular instance. SELF-CALIBRATION (agent): confidence lowered from 0.44 to 0.38; score kept at 34 because the evidence supports a modest lean and a lower score would be a stronger claim."
+    }
+  },
+  "localization": {
+    "displayNames": {
+      "ko-KR": "마리 스톱스"
+    }
+  },
+  "portrait": {
+    "status": "found",
+    "url": "/portraits/marie-stopes-bain-c1921.jpg",
+    "width": 806,
+    "height": 1000,
+    "source": "Library of Congress Prints and Photographs Division, George Grantham Bain Collection, 'Dr. Marie C. Stopes' (call number LC-B2- 5572-17, reproduction number LC-DIG-ggbain-33261, digital file from the original glass negative). The negative carries the handwritten caption 'DR. MARIE C. STOPES'. The file is a head-and-torso crop from the Library's 5143 x 7487 master scan, downscaled to 806 x 1000 and converted to greyscale JPEG, with no upscaling.",
+    "license": "No known restrictions on publication (the Library of Congress item-record rights statement, read through the Library's public JSON interface). A United States press-agency photograph of c. 1921 by an unnamed Bain News Service photographer; first publication of this frame is not documented and the age-based rationale (before 1931 in the United States; more than 70 years old for an anonymous agency photograph in the United Kingdom) is an inference, not a holder finding. The Library states that determining rights is the user's responsibility; its HTML item page is behind a bot challenge and was not opened",
+    "licenseUrl": "https://www.loc.gov/pictures/item/2014713413/",
+    "attribution": "Bain News Service, 'Dr. Marie C. Stopes', negative, between c. 1920 and c. 1925 (probably c. 1921), George Grantham Bain Collection, Library of Congress Prints and Photographs Division (LC-DIG-ggbain-33261); cropped and downscaled. A lifetime photograph.",
+    "attributionUrl": "https://www.loc.gov/pictures/item/2014713413/",
+    "creator": "Bain News Service (photographer not named)",
+    "date": "c. 1921 (Library of Congress: between c. 1920 and c. 1925)",
+    "kind": "likeness",
+    "sourcePageUrl": "https://www.loc.gov/pictures/item/2014713413/"
+  },
+  "provenance": {
+    "createdAt": "2026-12-06T00:00:00Z",
+    "updatedAt": "2026-12-06T00:00:00Z",
+    "processedBy": "agent",
+    "notes": "portrait_preflight: PLAUSIBLE (Stage B) / lead did NOT survive as the shipped file. The lead was the Underwood and Underwood studio portrait (LOC 97504409, c1921, note 'Copyright by Underwood & Underwood Studios, N.Y.'); its HTML record is behind a bot challenge (recorded separately, not bypassed), the Library's public JSON record (read) shows no rights statement and no restriction, and first publication of that print is not documented, so a 120-year unpublished-work term could not be excluded. REPLACEMENT: a second Library of Congress item, the Bain News Service negative 'Dr. Marie C. Stopes' (LC-DIG-ggbain-33261, call LC-B2- 5572-17), whose JSON record states 'No known restrictions on publication' and whose negative bears the handwritten caption 'DR. MARIE C. STOPES' (viewed on the 5143x7487 master). IDENTITY: that caption, plus the same hat, fur cape and gloves in the Underwood portrait titled by the Library 'Dr. Marie C. Stopes' (two agencies, two frames of one occasion). Rejected: Wellcome M0017375 (Commons CC BY 4.0 label; Wellcome item says In copyright) and the LSE 1926 photograph with her son (creator undocumented; group photograph). AGE-ONLY PATH: US agency photograph of c1921, photographer unnamed (death year unknown), first publication not documented for this frame; before 1931 in the US if published; LOC's own item statement is the holder basis. KIND likeness. REGION western_europe. ERA 20th_century. KOREAN NAME: no Korean Wikipedia article and no Wikidata ko label; 마리 스톱스 is a NIKL-style transliteration, flagged for lead review. ATTRIBUTION: attributable. Her scientific career, books, clinic and litigation are documented in an authorized contemporary biography (1924), her own 1920 book, reference entries, an independent palaeobotanist's lecture and an adversarial referenced profile. CANONICAL SIGNIFICANCE SOURCE: Embryo Project entry (src_stopes_embryo). READ: Maude (chapters III, V, VII, VIII in part), Falcon-Lang excerpt (pp. 61-62 only), Embryo, Britannica, Gale entry, the Halliday Sutherland profile (adversarial), Radiant Motherhood pp. 218-223, the Mix-d Museum page; Wikipedia for orientation. NOT OPENED: Rose 1992, Hall 1977, Debenham 2018 (abstract only), Oxford DNB, the 1923 trial transcripts, the Trove copy of the 1934 interview. INDEPENDENT FAMILIES: (1) Maude's authorized life with her own books (subject-supplied); (2) the reference tradition (Embryo, Gale, Britannica, from Rose and Hall); (3) Falcon-Lang's scientific assessment; (4) the adversarial Sutherland-side profile with archive citations. NOT SCORED: her marriages, her stillbirth, her son, her health. No diagnosis for anyone. HISTORICAL COMPLEXITY reported to the lead in the handback, not in this file: her public advocacy of compulsory sterilisation and her eugenic framing of the clinics. SELF-CALIBRATION: nine rows lowered; one initial row (persuasiveness) removed as outcome-driven; initial values in notes/marie-stopes/rows_initial.json."
+  }
+}

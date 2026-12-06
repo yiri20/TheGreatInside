@@ -1,0 +1,205 @@
+{
+  "schemaVersion": "candidate_v1",
+  "processingVersion": "scoring_rubric_v1",
+  "slug": "millicent-fawcett",
+  "status": "evidence_approved",
+  "identity": {
+    "canonicalName": "Millicent Fawcett",
+    "aliases": [
+      "Millicent Garrett Fawcett",
+      "Dame Millicent Fawcett",
+      "Mrs Henry Fawcett"
+    ],
+    "wikidataId": "Q442818",
+    "birthYear": 1847,
+    "deathYear": 1929,
+    "isLiving": false,
+    "era": "19th_century",
+    "nationalityCodes": [
+      "GB"
+    ],
+    "regionCode": "western_europe"
+  },
+  "classification": {
+    "occupationIds": [
+      "activist",
+      "writer",
+      "educator"
+    ],
+    "fieldIds": [
+      "civil_rights",
+      "social_reform",
+      "education"
+    ],
+    "impactDomains": [
+      "social",
+      "historical",
+      "educational"
+    ],
+    "tagIds": [
+      "advocate",
+      "leader",
+      "organizer"
+    ],
+    "archetypeIds": [
+      "organizational_leader",
+      "social_influencer"
+    ],
+    "newTagProposals": []
+  },
+  "sources": [
+    {
+      "id": "src_fawcett_wikidata",
+      "kind": "wikidata",
+      "title": "Millicent Garrett Fawcett (Q442818), verified live via the Wikidata API (2026-12-06): English label 'Millicent Garrett Fawcett', description 'English politician, writer, and activist (1847-1929)', instance of human, born 1847-06-11, died 1929-08-05, citizen of the United Kingdom of Great Britain and Ireland; no Korean label and no Korean Wikipedia article. Orientation only; not used as support for any row.",
+      "url": "https://www.wikidata.org/wiki/Q442818"
+    },
+    {
+      "id": "src_fawcett_britannica",
+      "kind": "biography",
+      "title": "Encyclopaedia Britannica, 'Dame Millicent Garrett Fawcett' (read in full). CANONICAL SIGNIFICANCE SOURCE: a leader for 50 years of the movement for woman suffrage in England; from 1905 she also had to overcome public hostility to the militant suffragists, whose violent methods she did not support; founder of Newnham College, Cambridge (planned from 1869, established 1871); president of the National Union of Women's Suffrage Societies from 1897 and retired from its leadership in 1919; the 1918 Representation of the People Act enfranchised about six million women; sent by the government in 1901 to investigate the British concentration camps for Boer civilians, with a report that vindicated (in the opinion of some, whitewashed) the camps' administration; dedicated her organisation to sustaining the vital forces of the nation during the First World War; Political Economy for Beginners (1870) still in use at her death. Short reference article, admiring with one hedge.",
+      "url": "https://www.britannica.com/biography/Millicent-Fawcett"
+    },
+    {
+      "id": "src_fawcett_selected",
+      "kind": "biography",
+      "title": "Melissa Terras and Elizabeth Crawford (eds), 'Millicent Garrett Fawcett: Selected Writings' (UCL Press, 2022, open access; introduction and section notes read, Internet Archive copy). INDEPENDENT SCHOLARLY VOICE, balanced and openly critical: her formal presidency of the NUWSS after its 1907 reorganisation (the union itself dated from 1897); her patriotic support for the First World War cost her many pacifist colleagues; she urged the union to accept the 1917-18 compromise; she was angered that Maori women and Black men in South Africa had more political rights than British women; her 1901 commission 'did not visit any of the camps which held African prisoners', 'ultimately upheld Hobhouse's findings' but blamed the Boer women's hygiene, in the editors' words one of the 'most problematic and disturbing aspects of her career'; her views on the camps 'never changed' (a 1929 letter to the Times Literary Supplement); 'obstinate grudges' against Emily Hobhouse and Mary Ward; a 'womanly woman' public image against her 'high energy levels and organisational and networking abilities'; at times she was 'selective in her evidence'.",
+      "url": "https://archive.org/details/oapen-20.500.12657-57811"
+    },
+    {
+      "id": "src_fawcett_strachey",
+      "kind": "biography",
+      "title": "Ray Strachey, 'Millicent Garrett Fawcett' (London: John Murray, 1931; Internet Archive scan, OCR text read for the South African, 1912, 1915 and 1917 chapters). INSIDER BIOGRAPHY by a younger suffrage colleague, sympathetic: the Ladies' Commission of 1901 and the attacks on it (Hobhouse's 'Whitewashing Commission'), the Commission's practical recommendations and their adoption; the March 1912 defeat of the Conciliation Bill and the union's switch to supporting Labour candidates, which she 'warmly supported' without originating; the February 1915 Kingsway Hall pronouncement that talk of peace was 'akin to treason', the resignation of the officers and committee majority and the June 1915 Council vote in her favour; her view in 1917 that it was 'infinitely better to support an incomplete thing which could be won'. It records her and the commission's belief in military necessity and is frank that she did not feel doubt in 1915.",
+      "url": "https://archive.org/details/in.ernet.dli.2015.210689"
+    },
+    {
+      "id": "src_fawcett_memoir",
+      "kind": "biography",
+      "title": "Millicent Garrett Fawcett, 'What I Remember' (London: T. Fisher Unwin, 1924; New York: G. P. Putnam's Sons, 1925; Internet Archive scan, OCR text read for the 1912 chapter, the illustration list and the table of contents). SELF-ACCOUNT, not independent: her recollection of the 1912 defeat ('what beavers feel when their dam has been destroyed'), her stated refusal to support a movement that used violence or lawbreaking, and her chapter on the concentration camps commission (thirty-three camps visited). Used only where marked as her own account.",
+      "url": "https://archive.org/details/whatiremember00mill"
+    },
+    {
+      "id": "src_fawcett_lse",
+      "kind": "institution",
+      "title": "Dr Gillian Murphy (Curator for Equality, Rights and Citizenship, LSE Library), 'Millicent Garrett Fawcett, Lucy Deane and the Boer War', LSE History blog, 16 March 2016 (read in full). The six-woman commission led by Fawcett, which spent four months in South Africa and visited nearly all the camps; the commission 'supported the war effort and accepted official statements of the government's good intentions'; its February 1902 report 'confirmed Emily's observations and made much the same recommendations for improvement'. Archive-curator account based on LSE Library's holdings of her and Lucy Deane's diaries; neutral in tone.",
+      "url": "https://blogs.lse.ac.uk/lsehistory/2016/03/16/millicent-garrett-fawcett-lucy-deane-and-the-boer-war/"
+    },
+    {
+      "id": "src_fawcett_dwp",
+      "kind": "institution",
+      "title": "Dangerous Women Project (University of Edinburgh), 'Millicent Garrett Fawcett' (read in full). Her 1866 work gathering signatures for the first women's suffrage petition (1,499 names), her first public speech in 1869, her address at the Oxford Union in November 1908 (the first woman to speak there; the motion was defeated by 31 votes), her recollection of the 1912 defeat, and her January 1913 appeal to the union for 'steadfastness and courage'. Scholarly public-history essay drawing on her own writings, admiring.",
+      "url": "https://dangerouswomenproject.org/2016/08/05/millicent-garrett-fawcett/"
+    },
+    {
+      "id": "src_fawcett_newnham",
+      "kind": "institution",
+      "title": "Newnham College, Cambridge, 'Women's Suffrage' (college history page, read in full). Fawcett as one of the founders of Newnham and president of the NUWSS who 'campaigned all her life'; her address to a crowd of 50,000 in Hyde Park on 26 July 1913 at the end of the five-week suffrage pilgrimage and her walking with the Great North Road contingent; a note that recent feminist history asks us to attend to the race and class politics of suffragists and the racial hierarchies of empire, citing her remark on Maori women. College history page, partly commemorative.",
+      "url": "https://newn.cam.ac.uk/feminist-radical-histories/womens-suffrage"
+    }
+  ],
+  "rows": {
+    "persistence": {
+      "score": 76,
+      "confidence": 0.6,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_fawcett_britannica, src_fawcett_selected, src_fawcett_strachey, src_fawcett_dwp, src_fawcett_memoir | 1866-1919 | reference biography, scholarly edition, insider biography, public-history essay, autobiography] Britannica calls her a leader of the suffrage movement for 50 years; the editors of her Selected Writings say she asked for one core thing for 60 years and was driven by a stubbornness that made her 'go on'; after the 1912 defeat of the Conciliation Bill she wrote that she felt what beavers feel when their dam is destroyed (her own account, repeated by Strachey and the Edinburgh essay) and by January 1913 was asking her union for 'steadfastness and courage'. SELF-CALIBRATION (agent): lowered from 80 / 0.66 to 76 / 0.60 because the central episode is her own words retold by her biographer and the essay, though Britannica and the editors independently confirm the duration."
+    },
+    "impact_motivation": {
+      "score": 72,
+      "confidence": 0.54,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_fawcett_selected, src_fawcett_britannica, src_fawcett_dwp, src_fawcett_strachey | 1866-1919 | scholarly edition, reference biography, public-history essay, insider biography] From the age of 19 she helped gather signatures for a suffrage petition, then spent five decades on suffrage and on women's education, and the editors list further campaigns on purity, prostitution and women's employment; Britannica and Strachey place the cause at the centre of her life. The sources document sustained work for a cause rather than any statement of motive other than her own. SELF-CALIBRATION (agent): lowered from 76 / 0.60 to 72 / 0.54 because the motive is largely inferred from the duration of the work and from her own writings quoted by admirers."
+    },
+    "leadership_drive": {
+      "score": 66,
+      "confidence": 0.5,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_fawcett_selected, src_fawcett_britannica, src_fawcett_strachey, src_fawcett_lse | 1893-1919 | scholarly edition, reference biography, insider biography, archive blog] She chaired the committee of London suffrage societies from 1893, which led to the NUWSS of 1897, held its presidency (formally after 1907 according to the editors), led the 1907 Mud March, was chosen to lead the 1901 commission of six women, and in 1915 kept the union's leadership when most of its officers resigned. SELF-CALIBRATION (agent): lowered from 72 / 0.56 to 66 / 0.50 because the sources describe a leader chosen for trust and steadiness (Strachey, the editors) and say little about whether she sought office; Britannica and the editors also differ on when she became president."
+    },
+    "decisiveness": {
+      "score": 62,
+      "confidence": 0.44,
+      "evidenceType": "inference",
+      "impact": "advantage",
+      "rationale": "[src_fawcett_strachey, src_fawcett_memoir, src_fawcett_selected | 1901-1917 | insider biography, autobiography, scholarly edition] Strachey says the invitation to lead the 1901 commission reached her in mid-July and she was ready in ten days (her memoir has her consenting at once and being ready within a week), that in February 1915 she made her pronouncement at once because she feared the press would call the suffragists pro-German, and that in 1917 she firmly backed the compromise. SELF-CALIBRATION (agent): lowered from 70 / 0.54 strong_inference to 62 / 0.44 inference because all three episodes come from her sympathetic biographer or her own memoir, with only the 1917 compromise independently noted by the editors."
+    },
+    "conflict_tolerance": {
+      "score": 66,
+      "confidence": 0.52,
+      "evidenceType": "strong_inference",
+      "impact": "dual_edged",
+      "rationale": "[src_fawcett_strachey, src_fawcett_selected, src_fawcett_lse, src_fawcett_britannica | 1901-1915 | insider biography, scholarly edition, archive blog, reference biography] In February 1915 she told a public meeting that talk of peace was akin to treason; the officers and a committee majority resigned and she carried on (Strachey), and the editors confirm that her support for the war lost her many pacifist colleagues; in 1901 she accepted leading a commission that critics called the 'Whitewashing Commission' (Strachey, LSE); the editors note her obstinate grudges. Britannica adds the public hostility she faced from 1905. SELF-CALIBRATION (agent): lowered from 72 / 0.58 to 66 / 0.52 because Strachey, who is admiring, supplies the detail of 1915; impact kept dual_edged because the same firmness cost her colleagues and, in the editors' view, shaped the camps episode."
+    },
+    "belief_updating": {
+      "score": 42,
+      "confidence": 0.44,
+      "evidenceType": "inference",
+      "impact": "dual_edged",
+      "rationale": "[src_fawcett_selected, src_fawcett_strachey, src_fawcett_britannica | 1901-1929 | scholarly edition, insider biography, reference biography] The editors say that her beliefs about the camps and the conduct of the British forces never changed (a letter to the Times Literary Supplement shortly before her death still corrected Emily Hobhouse), that she had made up her mind about the camps before sailing (a scholar they cite), and that she was at times selective in her evidence; Strachey says in 1915 it did not for one instant occur to her that her view might be wrong and that she could not compromise. Against this, she left the Liberals for the Liberal Unionists over Irish Home Rule in the 1880s (Strachey), and her tactics shifted (see adaptability), so the low score applies to her views of events she had judged, not to tactics. EVIDENCE NOTE (agent): the strongest statements are the editors' readings and Strachey's praise of her fixity; confidence therefore kept below 0.50 and the evidence type inference."
+    },
+    "adaptability": {
+      "score": 64,
+      "confidence": 0.5,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_fawcett_strachey, src_fawcett_selected, src_fawcett_dwp, src_fawcett_memoir | 1912-1918 | insider biography, scholarly edition, public-history essay, autobiography] After the 1912 defeat the union changed its election policy to support Labour candidates; Strachey says she had not originated this but warmly supported it and defended it to hesitant members; she redirected the union to war relief in 1914 and, in 1917-18, urged it to accept the Speaker's Conference compromise (the editors, Strachey). SELF-CALIBRATION (agent): lowered from 68 / 0.56 to 64 / 0.50 because the 1912 shift came from colleagues and the 'beaver' image is her own recollection."
+    },
+    "persuasiveness": {
+      "score": 60,
+      "confidence": 0.44,
+      "evidenceType": "inference",
+      "impact": "advantage",
+      "rationale": "[src_fawcett_dwp, src_fawcett_strachey, src_fawcett_selected | 1908-1918 | public-history essay, insider biography, scholarly edition] At the Oxford Union in 1908 she argued the case and the motion lost by 31 votes in an all-male hall, which the Edinburgh essay calls a considerable achievement; Strachey says Labour leaders had come to trust her and accepted her promise in 1917 that the compromise was a first instalment; the editors describe her as negotiating steps tactically and pragmatically. SELF-CALIBRATION (agent): lowered from 66 / 0.52 strong_inference to 60 / 0.44 inference because the one tested debate was lost, the 1917 persuasion rests on her biographer's account, and success on the vote had many causes."
+    },
+    "collaboration": {
+      "score": 58,
+      "confidence": 0.46,
+      "evidenceType": "strong_inference",
+      "impact": "dual_edged",
+      "rationale": "[src_fawcett_selected, src_fawcett_strachey, src_fawcett_newnham, src_fawcett_lse | 1871-1918 | scholarly edition, insider biography, college history page, archive blog] She helped found Newnham, led a federation of hundreds of local suffrage societies, worked closely with the other five women of the 1901 commission, who 'got on very happily' (Strachey), and brought Labour women and MPs into line in 1917; but the editors also note her 'obstinate grudges', her loss of pacifist colleagues and 'little evidence of international friendships' beyond Carrie Chapman Catt. SELF-CALIBRATION (agent): lowered from 62 / 0.50 to 58 / 0.46 because the editors' evidence on grudges and narrow friendships points the other way."
+    },
+    "risk_tolerance": {
+      "score": 36,
+      "confidence": 0.46,
+      "evidenceType": "strong_inference",
+      "impact": "dual_edged",
+      "rationale": "[src_fawcett_strachey, src_fawcett_britannica, src_fawcett_selected, src_fawcett_newnham | 1907-1917 | insider biography, reference biography, scholarly edition, college history page] She kept the union to peaceful, constitutional methods (Britannica says she did not sympathise with violent methods; the editors call the union non-militant and law-abiding), distanced the union from the Women's Social and Political Union's methods, and in 1917 held that it was 'infinitely better' to support an incomplete thing which could be won than to stand out for a perfect one that could not (Strachey). A low score means cautious, lawful tactics, not timidity: she led the 1907 Mud March and walked in the 1913 pilgrimage. SELF-CALIBRATION (agent): confidence lowered from 0.52 to 0.46 because the 1917 quotation is her biographer's and the non-militant stance is described by sources that admire it."
+    },
+    "proactive_agency": {
+      "score": 62,
+      "confidence": 0.48,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_fawcett_dwp, src_fawcett_newnham, src_fawcett_selected, src_fawcett_strachey | 1866-1913 | public-history essay, college history page, scholarly edition, insider biography] At 19 she helped collect 1,499 signatures for a suffrage petition within weeks; she became one of the founders of Newnham; from 1893 she chaired the committee that led to the NUWSS; she led the Mud March in 1907 and walked with the 1913 pilgrimage. Her memoir credits a colleague with the idea of the pilgrimage and Strachey says she did not originate the 1912 election policy. SELF-CALIBRATION (agent): lowered from 66 / 0.52 to 62 / 0.48 because several of the initiatives were shared or came from colleagues."
+    }
+  },
+  "localization": {
+    "displayNames": {
+      "ko-KR": "밀리센트 포셋"
+    }
+  },
+  "portrait": {
+    "status": "found",
+    "url": "/portraits/millicent-fawcett-elliott-and-fry-bain.jpg",
+    "width": 737,
+    "height": 1000,
+    "source": "Studio portrait of Millicent Fawcett on a glass negative handwritten 'MRS. MILLICENT FAWCETT' (Bain's negative number 166-4), publisher Bain News Service; Library of Congress Prints and Photographs Division, George Grantham Bain Collection, LC-B2- 166-4, digital file LC-DIG-ggbain-00944, LCCN 2014680940. The Library gives 'created_published: 5/24/13 (date created or published later by Bain)', so the photograph is earlier than 1913 (the sitter looks young); the negative shows a studio imprint '55 BAKER STREET', which Commons attributes to the London studio Elliott & Fry, but the Library's record names no photographer. The file is the Commons copy of the digital file (4309 x 6010) cropped to the print area and downscaled to 737 x 1000 greyscale, with no upscaling. Identity cross-check: the book What I Remember (1924/1925) prints a c.1892 photograph captioned with her name and showing the same face and hairstyle.",
+    "license": "Public domain (US): Bain News Service photograph published no later than 1913 (before 1931); Library of Congress item record states 'No known restrictions on publication'. The Library does not own or grant rights. UK: a studio photograph made no later than 1913 by an unnamed photographer of the firm; any term has long expired. Photographer not named in the holder's record.",
+    "licenseUrl": "https://www.loc.gov/item/2014680940/",
+    "attribution": "Bain News Service, 'Mrs. Millicent Fawcett, portrait bust', glass negative (Bain date 24 May 1913, 'created or published later by Bain'), Library of Congress Prints and Photographs Division, George Grantham Bain Collection (LC-DIG-ggbain-00944); studio photograph with '55 Baker Street' imprint, photographer not named in the Library's record; cropped and downscaled. A lifetime photograph.",
+    "attributionUrl": "https://www.loc.gov/item/2014680940/",
+    "creator": "Bain News Service (publisher); original studio photographer not named in the Library of Congress record ('55 Baker Street' imprint, per Commons the studio Elliott & Fry)",
+    "date": "before 1913 (Library of Congress: Bain date 24 May 1913, 'created or published later by Bain')",
+    "kind": "likeness",
+    "sourcePageUrl": "https://commons.wikimedia.org/wiki/File:Mrs._Millicent_Fawcett,_portrait_bust_LCCN2014680940.jpg"
+  },
+  "provenance": {
+    "createdAt": "2026-12-06T00:00:00Z",
+    "updatedAt": "2026-12-06T00:00:00Z",
+    "processedBy": "agent",
+    "notes": "portrait_preflight: PLAUSIBLE (stage A) / STRONG (stage B, memoir plate) / REPLACED by a holder-verified route: the Stage B lead (the c.1892 plate in What I Remember, G. P. Putnam's Sons, New York, 1925, Commons 'Portrait of Millicent Fawcett.jpg', 1555 x 2305, photographer unnamed) was re-checked and survives as a corroboration only: I opened the book's text through the Internet Archive and confirmed the printed caption 'MILLICENT GARRETT FAWCETT. From a photograph taken about 1892' and the list of illustrations, and I viewed the Commons image (same face and braided hairstyle as the Bain print). It was not shipped because its rights rest on a scan of a printed book with an unnamed photographer, whereas the Library of Congress route gives a holder item record. The shipped image is the Bain News Service glass negative captioned 'MRS. MILLICENT FAWCETT' (LCCN 2014680940, LC-DIG-ggbain-00944), whose item record I opened through the Library's JSON interface: publisher Bain News Service, 'created_published 5/24/13 (date created or published later by Bain)', rights advisory 'No known restrictions on publication', no photographer named; the studio imprint '55 BAKER STREET' is visible and Commons attributes it to Elliott & Fry (not the Library). Rights: the standard Bain precedent used for 24 other roster portraits (US public domain by age, pre-1931 publication; Library no known restrictions); the Library's collection-level Bain rights page was bot-walled and not read; the UK term for a pre-1913 studio photograph has long expired. The sitter is named by the handwritten caption on the negative, and the face matches the 1892 book plate captioned with her name. KIND likeness (lifetime studio photograph, undated, before 1913). Commons' own note questions the 1913 date because she looks much younger. QID VERIFIED LIVE (2026-12-06, Wikidata API) Q442818: label 'Millicent Garrett Fawcett', description 'English politician, writer, and activist (1847-1929)', human, born 1847-06-11, died 1929-08-05, citizen of the United Kingdom; NO Korean label and no Korean Wikipedia article; no candidate file or QID collision. REGION western_europe. ERA 19th_century (born 1847; precedents Annie Besant and Kate Sheppard, both born 1847); flag for the lead because her NUWSS leadership and the 1918 Act fall in the 20th century. CANONICAL SIGNIFICANCE SOURCE: Encyclopaedia Britannica (leader of the suffrage movement for 50 years; NUWSS; Newnham; 1918 Act) with the Selected Writings edition. ATTRIBUTION CONFIRMED: dated campaigns, dated commission, her own publications and a scholarly edition with notes. READ (substantively): Britannica; the UCL Press Selected Writings introduction, section 23 on the concentration camps with its notes, and the 1909 speech passage on South Africa and Maori women with its notes; Ray Strachey's 1931 biography (South African, Conciliation Bill, 1915 and 1917 chapters); What I Remember (1912 and militancy passages); the LSE Library blog on the Boer War commission; the Edinburgh Dangerous Women Project essay; the Newnham College suffrage page; a Soundings interview with Vron Ware (critical of the camps commission; read in part), the Cast in Stone page and South African History Online (read) and a New Humanist article (fetched, not read) were not cited. NOT OPENED (unreachable): Vron Ware's Cultural Studies article (Kingston repository DNS failure), Birgit Seibold's Tubingen dissertation on the camp reports (server refused), Oxford DNB (paywalled). PERSPECTIVES: reference biography; scholarly critical edition; insider biography (sympathetic); archive-curator blog; university public-history essay; college history page. Non-self behavioural sources: Britannica, the Selected Writings editors, LSE, Edinburgh, Newnham. COUNTER-VOICES: the editors' critique of the 1901 commission and her fixity; Hobhouse's 'Whitewashing Commission' charge (via Strachey and LSE); Britannica's 'whitewashed, in the opinion of some'. ZERO POLITICS-AS-PRIMARY NOTE: she is primarily scored on suffrage-movement leadership conduct; her party affiliations, Irish Home Rule opposition and the camps commission are not scored as political positions, except where they bear on firmness and fixity of view. VOCABULARY: occupations activist, writer, educator; fields civil_rights, social_reform, education; impact domains social, historical, educational; tags advocate, leader, organizer; archetypes organizational_leader, social_influencer. KO NAME 밀리센트 포셋 is a TRANSLITERATION (no Korean Wikipedia or Wikidata entry and no Korean source found): flagged for lead review. 11-row profile, all rows lowered after concentration/self-calibration. HISTORICAL COMPLEXITY (not in editorial or scores; see handback): the 1901 Ladies' Commission and her views on the camps and on race and empire."
+  }
+}

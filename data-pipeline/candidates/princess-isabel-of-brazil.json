@@ -1,0 +1,148 @@
+{
+  "schemaVersion": "candidate_v1",
+  "processingVersion": "scoring_rubric_v1",
+  "slug": "princess-isabel-of-brazil",
+  "status": "evidence_approved",
+  "identity": {
+    "canonicalName": "Princess Isabel of Brazil",
+    "aliases": [
+      "Isabel, Princess Imperial of Brazil",
+      "Isabel of Brazil",
+      "Princesa Isabel",
+      "Isabel de Bragança",
+      "Isabel the Redeemer"
+    ],
+    "wikidataId": "Q464449",
+    "birthYear": 1846,
+    "deathYear": 1921,
+    "isLiving": false,
+    "era": "19th_century",
+    "nationalityCodes": [
+      "BR"
+    ],
+    "regionCode": "latin_america"
+  },
+  "classification": {
+    "occupationIds": [
+      "political_leader"
+    ],
+    "fieldIds": [
+      "politics",
+      "social_reform"
+    ],
+    "impactDomains": [
+      "social",
+      "historical"
+    ],
+    "tagIds": [
+      "leader",
+      "advocate"
+    ],
+    "archetypeIds": [
+      "organizational_leader",
+      "social_influencer"
+    ],
+    "newTagProposals": []
+  },
+  "sources": [
+    {
+      "id": "src_isabel_wikidata",
+      "kind": "wikidata",
+      "title": "Isabel, Princess Imperial of Brazil (Q464449), verified live via the Wikidata API (2026-12-06): English label 'Isabel, Princess Imperial of Brazil', description 'Princess Imperial of the Empire of Brazil (1846-1921)', instance of human, born 1846-07-29, died 1921-11-14, citizenship Empire of Brazil; Korean label 브라질 황태녀 이자베우 and Korean Wikipedia article 이자베우 두 브라질 황태녀. Orientation only; not used as support for any row.",
+      "url": "https://www.wikidata.org/wiki/Q464449"
+    },
+    {
+      "id": "src_isabel_orourke",
+      "kind": "institution",
+      "title": "Shane O'Rourke, 'Monarchy, Gender and Emancipation: Grand Duchess Elena Pavlovna of Russia and Princess Isabel of Brazil and the Ending of Servile Labour', Slavery and Abolition, 2014 (peer-reviewed article, accepted manuscript read in full from the White Rose repository). CANONICAL SIGNIFICANCE SOURCE for her role: her three regencies (the third from June 1887 to August 1889); her 1874 letter hoping the arrested bishops would be freed; her private urging of the conservative prime minister Cotegipe, her public use of camellias from the Leblon quilombo, the shelter given to fugitives at the Petropolis palace, her insistence that the new government under Joao Alfredo pass immediate abolition without compensation, and the bill passed within about a week of 8 May 1888; slaveholders blamed her and some called it a coup d'etat. The author argues emancipation had many causes and no single person can claim the credit, while holding that her decisive intervention of 1887-88 shaped its form. Draws heavily on her own letters and notes and on Carolina Nabuco, so it is partly self-report and partly admiring.",
+      "url": "https://eprints.whiterose.ac.uk/124850/1/Slavery_and_Abolition_.pdf"
+    },
+    {
+      "id": "src_isabel_senado",
+      "kind": "press",
+      "title": "Paula Pimenta, 'Princesa Isabel, a regente que governou alem do machismo', Senado Noticias (Agencia Senado, Brazilian Senate), 5 November 2021, with the historian Bruno da Silva Antunes de Cerqueira and records of the Senate archive (read in full, in Portuguese). Gives her three regencies (1871, 1876, 1887-89), her sanction of the 1871 Law of the Free Womb under the prime minister Visconde do Rio Branco, whom the historian credits as the real author, her dismissal of the Cotegipe cabinet in March 1888 and appointment of Joao Alfredo, which she herself called a 'golpe', contemporary senators' criticism and defence of her, the 13 May 1888 sanction, and the point that abolitionist leaders were themselves Isabel supporters. Institutional news feature with an interviewed historian; admiring in tone, and includes a senator who said her father deserved the first credit.",
+      "url": "https://www12.senado.leg.br/noticias/especiais/arquivo-s/cem-anos-da-morte-da-princesa-isabel-a-regente-que-reinou-alem-do-machismo"
+    },
+    {
+      "id": "src_isabel_brown",
+      "kind": "institution",
+      "title": "Brown University Library, 'Abolition' (section 4.3 of 'Brazil: Five Centuries of Change', read in full). Context and counter-voice: the 1871 Law of the Free Womb and the 1885 Sexagenarian Law as earlier partial steps, the claim that she appointed a completely new cabinet to push the Golden Law through, the two-article Golden Law of 1888, her own note of December 1888 on why she refused compensation to slaveholders, and the statement that the freed people were released without pay, land, education or job opportunities, that upper-class opinion turned against the monarchy and that the monarchy fell in November 1889. Educational website drawing on Barman (2002).",
+      "url": "https://library.brown.edu/create/fivecenturiesofchange/?p=500"
+    },
+    {
+      "id": "src_isabel_gomes",
+      "kind": "institution",
+      "title": "Fabricio Romani Gomes, review of Roderick J. Barman, 'Princesa Isabel do Brasil: genero e poder no seculo XIX' (Editora UNESP, 2005), Caderno Espaco Feminino, vol. 17, no. 1, 2007 (scholarly review read in full, in Portuguese). Summarises Barman's biography: her education (nine and a half hours of study a day), her years as wife and mother, regencies in which she consulted her father and husband and followed convention, her more determined governing in the 1887-89 regency and her signature of the Golden Law, the title 'Redentora', elite fear of her Catholicism and her husband, and her exile after the 1889 republic. Secondary review of a single biography; shows the contrast between her earlier and later regencies.",
+      "url": "https://seer.ufu.br/index.php/neguem/article/download/447/416/1462"
+    },
+    {
+      "id": "src_isabel_ebsco",
+      "kind": "institution",
+      "title": "EBSCO Research Starters, 'Brazil Abolishes Slavery' (reference overview, read). Background only: the Golden Law of 13 May 1888 as the last major abolition in the Americas, the 1850 end of the transatlantic slave trade, the earlier limited laws of 1871 and 1885, the runaways and the army's refusal to pursue them, and the planters' recruitment of European immigrants afterward. Generic reference article; used for context in the achievement text only.",
+      "url": "https://ebsco.com/research-starters/history/brazil-abolishes-slavery"
+    }
+  ],
+  "rows": {
+    "proactive_agency": {
+      "score": 66,
+      "confidence": 0.52,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_isabel_orourke, src_isabel_senado, src_isabel_brown, src_isabel_gomes | 1887-1888 | peer-reviewed article, Senate news feature, university website, scholarly review] In the third regency she moved from public passivity to action: she urged the prime minister privately, accepted camellias from the Leblon quilombo, organised the February 1888 celebration in Petropolis, replaced the Cotegipe cabinet with one under Joao Alfredo that introduced a short abolition bill on 8 May 1888, and signed it on 13 May 1888 (O'Rourke; the Senate feature quotes her calling the cabinet change a 'golpe'). The earlier regencies show her guided by her ministers, her father and her husband (O'Rourke; Barman as reviewed by Gomes), so the pattern is one regency rather than a lifelong habit. CONCENTRATION AND SELF-CALIBRATION (agent): lowered from 72 / 0.60 to 66 / 0.52 because the acts belong to one campaign narrated mainly by O'Rourke from her own letters and the Nabuco family, and because the Brown page and the review both draw on Barman."
+    },
+    "risk_tolerance": {
+      "score": 64,
+      "confidence": 0.5,
+      "evidenceType": "strong_inference",
+      "impact": "dual_edged",
+      "rationale": "[src_isabel_orourke, src_isabel_senado, src_isabel_brown | 1888-1889 | peer-reviewed article, Senate news feature, university website] Cotegipe warned her that a rash act could endanger the monarchy; she nevertheless forced his fall, sheltered fugitives in the palace and signed an abolition without compensation, which slaveholders and some senators called a coup; she wrote that she did not regret it (O'Rourke). The monarchy fell in November 1889, but the sources attribute that to several causes (the emperor's health, military discontent, republicanism), so the outcome is not read back into the score. CONCENTRATION AND SELF-CALIBRATION (agent): lowered from 72 / 0.60 to 64 / 0.50 because the claim that she knew what she was risking rests on a Nabuco quotation reported by O'Rourke, and the monarchy's fall is outcome that must not drive the score."
+    },
+    "conflict_tolerance": {
+      "score": 62,
+      "confidence": 0.5,
+      "evidenceType": "strong_inference",
+      "impact": "dual_edged",
+      "rationale": "[src_isabel_orourke, src_isabel_senado | 1874-1888 | peer-reviewed article, Senate news feature] In 1874 she wrote to her father that she hoped the arrested bishops would be freed, against his government and male opinion (her own letter as reported by O'Rourke); in 1888 she confronted the prime minister who had blocked abolition, sent sharp letters to the Minister of Justice over the beating of a sailor, and accepted open attack from slaveholders and senators afterward (O'Rourke; Senate feature). The 1874 episode comes from a single letter and a single author. CONCENTRATION (agent): lowered from 68 / 0.56 to 62 / 0.50 for single-author dependence."
+    },
+    "impact_motivation": {
+      "score": 60,
+      "confidence": 0.4,
+      "evidenceType": "inference",
+      "impact": "advantage",
+      "rationale": "[src_isabel_orourke, src_isabel_brown, src_isabel_senado | 1871-1888 | peer-reviewed article, university website, Senate news feature] Her stated reasons for abolition were moral and humanitarian, as set out in her own December 1888 note quoted by O'Rourke and by the Brown page, and her speeches of 1871 and May 1888 to the General Assembly urged ending slavery (Senate feature). These are largely her own words and her own justification written after the event. SELF-CALIBRATION (agent): lowered from 66 / 0.48 to 60 / 0.40 because the motive rests on self-report and on the same note quoted twice."
+    },
+    "resourcefulness": {
+      "score": 58,
+      "confidence": 0.38,
+      "evidenceType": "inference",
+      "impact": "advantage",
+      "rationale": "[src_isabel_orourke, src_isabel_senado | 1887-1888 | peer-reviewed article, Senate news feature] Barred from using her constitutional power directly, she used the camellia and the Petropolis celebration to signal support for abolition and then used a police-brutality incident as the occasion to end the cabinet (O'Rourke's reading); the Senate historian calls the cabinet change a clever manoeuvre. These are authors' readings of her actions rather than her own account. CONCENTRATION AND SELF-CALIBRATION (agent): lowered from 64 / 0.44 to 58 / 0.38 because the interpretation is O'Rourke's and the Senate feature gives it only in one sentence."
+    }
+  },
+  "provenance": {
+    "createdAt": "2026-12-06T00:00:00Z",
+    "updatedAt": "2026-12-06T00:00:00Z",
+    "processedBy": "agent",
+    "notes": "portrait_preflight: PLAUSIBLE (Stage B) / LEAD SURVIVED with a date correction: the lead (WDL112, Pacheco, National Library of Brazil via LOC) was read through the Library of Congress JSON API (the HTML pages return a Cloudflare check and were not bypassed): title 'Isabel, Brazilian Princess' / 'Isabel, Princesa do Brasil', subject heading 'Isabel, Princess of Brazil, 1846-1921', photographer Pacheco 1830-1912, date 1883, place and publisher not identified, original 30 x 24 cm print, original at the National Library of Brazil, rights note 'The Library of Congress is unaware of any copyright or other restrictions in the World Digital Library Collection'. IDENTITY: embossed 'PACHECO PHOTOGRAPHO ... IMPERIAL' studio mark visible at the lower left of the print; the sitter, hairstyle and dress match Pacheco's carte-de-visite 'Retrato da Princesa Isabel [186-]' (Museu Historico Nacional, via Commons) and the c.1870 Pacheco portrait, so the 1883 catalogue date looks wrong and the likely date is the 1860s (not asserted). KIND likeness. RIGHTS: age-only path: Pacheco died 1912; Brazil life plus 70 expired 1983 at the latest; United States: life plus 70 for a possibly unpublished work expired by 1982, and publication is undocumented so none is inferred. National Library of Brazil terms: bndigital.bn.gov.br dossier returned 403, the gov.br terms page was not found, so BN terms are UNREAD; this is the remaining caveat. The Commons CC BY-SA 4.0 'Museu Imperial CD' copies and IMS Henschel group photo were not used. REGION latin_america (Brazil precedent Santos-Dumont, Lutz). ERA 19th_century. Nationality BR. INCLUSION NOTE FOR LEAD: her title and regency are positional, but the scored acts (1887-88) are her own decisions in office; no row rests on her rank. ATTRIBUTION: attributable (letters, notes, Senate records, three biographies). CANONICAL SIGNIFICANCE SOURCE: O'Rourke 2014 plus the Senate news feature (src_isabel_orourke, src_isabel_senado). PERSPECTIVES: peer-reviewed article built on her letters; Senate news feature with a historian; university teaching site (Barman-based) giving the post-abolition limits; scholarly review of Barman's biography. NON-SELF BEHAVIOURAL SOURCES: all four substantive sources are non-self, but O'Rourke quotes her letters and notes extensively and the Brown page quotes her December 1888 note. CONTRADICTIONS: credit for abolition is shared and disputed (a senator in 1888 said her father was first author of emancipation; the Senate historian credits the prime minister for the 1871 law; O'Rourke says no single person can claim the credit); the Brown page says she served as regent twice while other sources count three; her Catholicism and husband are given as elite objections. Not opened: Barman (2002) and its reviews behind paywalls, Daibert (2004), Lacombe, Calmon, her own memoir. Wikipedia not used. SELF-CALIBRATION: all 5 rows lowered (see handback). RAISES: none."
+  },
+  "localization": {
+    "displayNames": {
+      "ko-KR": "브라질 황태녀 이자베우"
+    }
+  },
+  "portrait": {
+    "status": "found",
+    "url": "/portraits/princess-isabel-of-brazil-insley-pacheco.jpg",
+    "width": 785,
+    "height": 1000,
+    "source": "Full-length portrait photograph of Princess Isabel by Joaquim Jose Insley Pacheco (1830-1912), Photographer to the Imperial House, from the Thereza Christina Maria Collection of the National Library of Brazil (collection of Emperor Pedro II, Memory of the World register), shown in the World Digital Library item 'Isabel, Brazilian Princess' (Library of Congress record 2021669217). The print bears Pacheco's embossed studio mark. Cropped to the print (scanner border and colour card removed) and downscaled to 785 x 1000 from the Library of Congress 1956 x 2086 derivative of a 7824 x 8341 master; no upscaling.",
+    "license": "Public domain by age: the photographer Pacheco died in 1912, so the life-plus-70-year term ended long ago in Brazil (source country) and in the United States whether the print was published or not. The Library of Congress record states it is unaware of any copyright or other restrictions in the World Digital Library collection; the National Library of Brazil's own item record and reuse terms could not be opened (bot walls).",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "attribution": "Joaquim Jose Insley Pacheco, 'Isabel, Brazilian Princess' (Princess Isabel), albumen print, National Library of Brazil, Thereza Christina Maria Collection, via the World Digital Library / Library of Congress (https://www.loc.gov/item/2021669217/). Cropped and downscaled.",
+    "attributionUrl": "https://www.loc.gov/item/2021669217/",
+    "creator": "Joaquim Jose Insley Pacheco (1830-1912)",
+    "date": "undated print; catalogued 1883 by the World Digital Library, though the costume and an identical Pacheco carte-de-visite catalogued [186-] suggest the 1860s",
+    "kind": "likeness",
+    "sourcePageUrl": "https://www.loc.gov/item/2021669217/"
+  }
+}

@@ -1,0 +1,184 @@
+{
+  "schemaVersion": "candidate_v1",
+  "processingVersion": "scoring_rubric_v1",
+  "slug": "amy-beach",
+  "status": "evidence_approved",
+  "identity": {
+    "canonicalName": "Amy Beach",
+    "aliases": [
+      "Amy Marcy Cheney Beach",
+      "Amy Cheney Beach",
+      "Mrs. H. H. A. Beach"
+    ],
+    "wikidataId": "Q235699",
+    "birthYear": 1867,
+    "deathYear": 1944,
+    "isLiving": false,
+    "era": "20th_century",
+    "nationalityCodes": [
+      "US"
+    ],
+    "regionCode": "north_america"
+  },
+  "classification": {
+    "occupationIds": [
+      "composer",
+      "musician"
+    ],
+    "fieldIds": [
+      "music"
+    ],
+    "impactDomains": [
+      "artistic",
+      "cultural"
+    ],
+    "tagIds": [
+      "prodigy",
+      "self_taught"
+    ],
+    "archetypeIds": [
+      "creative_creator"
+    ],
+    "newTagProposals": []
+  },
+  "sources": [
+    {
+      "id": "src_beach_wikidata",
+      "kind": "wikidata",
+      "title": "Amy Beach (Q235699), verified live via the Wikidata API (2026-12-06): English description 'American composer and pianist', born 5 September 1867, died 27 December 1944, human, citizen of the United States, Korean label 에이미 비치. Orientation only; not used as support for any row.",
+      "url": "https://www.wikidata.org/wiki/Q235699"
+    },
+    {
+      "id": "src_beach_wiwh",
+      "kind": "biography",
+      "title": "'Beach, Amy Cheney (1867-1944)', Women in World History: A Biographical Encyclopedia (Gale), as reproduced on Encyclopedia.com (full entry read). CANONICAL SIGNIFICANCE SOURCE: a detailed reference biography with a dated chronology: self-taught orchestration and counterpoint (translating Berlioz and Gevaert, transcribing Bach from memory, attending Boston Symphony rehearsals), the Mass in E-flat (Handel and Haydn Society, 7 February 1892, called the first mass by an American woman), the Festival Jubilate for the Woman's Building at the Chicago exposition (1 May 1893), the Gaelic Symphony (Boston Symphony Orchestra, 30 October 1896, Emil Paur conducting; called the first symphony by an American woman), the Piano Concerto soloed by herself with the Boston Symphony (6 April 1900) and the hostile Boston review by Philip Hale, the 1911-1914 European tour and return, and her later organisational roles. It records that her husband encouraged her to limit performances and give the fees to charity and that she then took up composition. Reference entry that draws on an earlier biographical study; admiring in tone but it reports unfavourable reviews.",
+      "url": "https://encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/beach-amy-cheney-1867-1944"
+    },
+    {
+      "id": "src_beach_bbc",
+      "kind": "press",
+      "title": "Anthony Burton, 'Amy Beach: the gifted American composer whose prodigious talents were stifled by social norms', BBC Music Magazine (29 August 2024; full article read). Independent magazine biography: describes the 1885 marriage conditions (her husband persuaded or instructed her not to teach and to curtail her performing, with her fees given to charity, while encouraging composition), her self-study (translating the orchestration treatises of Gevaert and Berlioz, memorising whole symphony movements from full score), the works she wrote to create her own performing opportunities (Violin Sonata 1896, Piano Concerto 1900, Variations on Balkan Themes, Piano Quintet), the Gaelic Symphony and Chadwick's 'one of the boys' letter, her 1911-1914 rebuilding of a performing career in Europe, and her later role as 'Aunt Amy' to young women musicians; raises the question whether social expectations held her back from greatness.",
+      "url": "https://www.classical-music.com/composers/amy-beach"
+    },
+    {
+      "id": "src_beach_the",
+      "kind": "press",
+      "title": "Brian Morton, 'Caught between genius and restraint', a review of Adrienne Fried Block's biography Amy Beach: Passionate Victorian, Times Higher Education (30 June 2000; the visible article read). Critical-leaning review: calls the book a patient reconstruction of a career suspended between genius and conventional restraint, notes that her apparent willingness to give up playing was countered by her husband's enthusiastic support of her composing, finds the lack of formal training shows in a tendency to over-elaborate and calls the Gaelic Symphony an odd mixture of structural maturity and naive expression, says she resisted Americanism in music in favour of a 'universal' style, and judges that her music will probably never be canonical and is better social history than musical history.",
+      "url": "https://www.timeshighereducation.com/node/91161"
+    },
+    {
+      "id": "src_beach_gerk",
+      "kind": "institution",
+      "title": "Sarah Gerk, 'Common Joys, Sorrows, Adventures, and Struggles: Transnational Encounters in Amy Beach's Gaelic Symphony', Journal of the Society for American Music 10(2), May 2016, pp. 149-180 (peer-reviewed article; the abstract and the opening, historiographic and Dvorak-controversy sections were read). Scholarly source that quotes the reviews of the October 1896 premiere (Ticknor admiring; Philip Hale deriding the third movement), Chadwick's 'one of the boys' letter, the later 1994 critics who found the work derivative (Kozinn, Davis), Dvorak's May 1893 New York Herald interview on Negro melodies and Beach's lengthy reply in the Boston Herald, in which she hesitated to name one group's music as the American style at the expense of others; revises the story that the symphony was simply a reply to Dvorak.",
+      "url": "https://doi.org/10.1017/S1752196316000055"
+    },
+    {
+      "id": "src_beach_cms",
+      "kind": "institution",
+      "title": "Chamber Music Society of Lincoln Center, 'Amy Beach (1867-1944)' composer biography (the human-written biography at the top of the page was read; the machine-style 'notes' further down were not used). Concert-institution biography: parents declined European study, 1885 marriage conditions (public performances limited, fees to charity, composing encouraged), her habit of memorising orchestral scores and approaching them 'like a medical student's dissection', the 1892 Mass and Eilende Wolken, the 1896 Gaelic Symphony, her 1912 European debut in Dresden after her husband's death, the 'Beach Clubs' and her presidency of the Society of American Women Composers, and the chamber works still performed.",
+      "url": "https://www.chambermusicsociety.org/news/who-was-amy-beach/"
+    },
+    {
+      "id": "src_beach_macdowell",
+      "kind": "institution",
+      "title": "MacDowell (artists' residency), 'The Bird Known Best by Composer Amy Beach' (article read, with the image caption of her score note). Says she came for 18 residencies, that in the summer of 1921 she became the first to transcribe the hermit thrush's song into musical notes for 'A Hermit Thrush at Eve' and 'A Hermit Thrush at Morn' (her score note says the calls are exact notations in the original keys, an octave lower), quotes the composer and scholar Emily Doolittle that she had practised transcribing birdsong since childhood and had perfect pitch, and that she mentored younger women composers who called her 'Aunt Amy'. The residency is her own long-time home institution, so the account is admiring.",
+      "url": "https://www.macdowell.org/special-projects/legacy-amy-beach"
+    },
+    {
+      "id": "src_beach_woc",
+      "kind": "biography",
+      "title": "Frances E. Willard and Mary A. Livermore (eds.), A Woman of the Century (Buffalo, N.Y.: Charles Wells Moulton, 1893), entry 'Beach, Mrs. H. H. A.' and her portrait plate (printed pages 66-67; the entry and the page image were read at Internet Archive and Wikisource). A contemporary reference-work entry written in her lifetime: says her musical powers appeared before she was a year old, that she associated colour with sound and had exact pitch, played in three concerts at seven, made her Boston debut on 24 October 1883, married in December 1885 and since then often gave her services for charitable and educational institutions, and lists her published works including the grand mass performed by the Handel and Haydn Society on 7 February 1892. Compilers' source for the early-life details is not stated and may be the subject herself.",
+      "url": "https://en.wikisource.org/wiki/Woman_of_the_Century/Mrs._H._H._A._Beach"
+    },
+    {
+      "id": "src_beach_dram",
+      "kind": "institution",
+      "title": "Liner notes for Albany Records, 'Amy Beach: Grand Mass in E flat major', Database of Recorded American Music (page read). Notes on the composer: self-taught after one year of formal harmony and counterpoint (1881-82), studied great composers on her own for twelve years including writing Bach fugues from memory and comparing them with the originals; her husband did not want her to play the piano for money but encouraged composition; she held weekly musical soirees at home at which she encouraged other composers and performers; Foote, Chadwick and Parker welcomed her as 'one of the boys'; the Mass premiere was the Handel and Haydn Society's first performance of a work by a woman. Record-label promotional notes, so favourable.",
+      "url": "https://www.dramonline.org/albums/amy-beach-grand-mass-in-e-flat-major/notes"
+    }
+  ],
+  "rows": {
+    "mastery_orientation": {
+      "score": 64,
+      "confidence": 0.5,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_beach_wiwh, src_beach_bbc, src_beach_dram, src_beach_cms | 1881-1892 | reference biography, magazine biography, label liner notes, concert-institution biography] After one year of formal harmony and counterpoint she taught herself the rest: she translated the orchestration treatises of Berlioz and Gevaert from French, wrote out Bach fugues from memory and compared them with the originals, memorised whole symphony movements from full score and attended Boston Symphony rehearsals, over about twelve to fourteen years before her large works (reference biography, magazine biography and liner notes agree on these steps). Several distinct study methods are documented, which supports a moderate lean; but the sources are one chain (a single biography and her own recollections retold) and her husband also discouraged formal study. CONCENTRATION: one biographical family; SELF-CALIBRATION: lowered from 70 / 0.56."
+    },
+    "discipline": {
+      "score": 58,
+      "confidence": 0.42,
+      "evidenceType": "inference",
+      "impact": "advantage",
+      "rationale": "[src_beach_bbc, src_beach_wiwh, src_beach_macdowell | 1886-1940 | magazine biography, reference biography, residency article] The accounts describe sustained, regular working habits: years of self-directed study, more than 150 numbered works by one count, summers given to composing at the MacDowell residency in 18 residencies, and her remark that she could not compose in New York because of distractions. These show steady output and a chosen working routine, but no source documents a daily schedule, and output volume is not itself behavioural evidence, so the reading is inferential. SELF-CALIBRATION: lowered from 62 / 0.46."
+    },
+    "adaptability": {
+      "score": 62,
+      "confidence": 0.48,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_beach_bbc, src_beach_wiwh, src_beach_cms, src_beach_the | 1885-1914 | magazine biography, reference biography, concert-institution biography, review] Two separate re-routings are documented. After the 1885 marriage conditions limited her public playing she concentrated on composition and, according to the magazine biography, deliberately wrote works with parts for herself (Violin Sonata 1896, Piano Concerto 1900, Piano Quintet 1907). After her husband's and mother's deaths she went to Europe in 1911, gave concerts in German cities from 1912, returned in 1914 and played extensively across the United States. Accounts differ on how much of the first change she chose, and both rest largely on one biographical tradition. CONCENTRATION: one family plus a critical review; SELF-CALIBRATION: lowered from 68 / 0.54."
+    },
+    "aesthetic_sensitivity": {
+      "score": 60,
+      "confidence": 0.5,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_beach_woc, src_beach_macdowell, src_beach_cms, src_beach_dram | 1893-1921 | contemporary reference entry, residency article, concert-institution biography, liner notes] The 1893 entry, in her lifetime, says she associated colours with keys and named any sounds exactly, and later biographers repeat colour-hearing and absolute pitch; in 1921 she notated hermit thrush song, with a note on her own score saying the calls are exact notations in the original keys, an act the residency (quoting a composer-scholar) places in a childhood habit of transcribing birdsong; the liner notes tie her colour-hearing to her unusual key changes. Two concrete behaviours are documented, but the early-life reports are self-reported and retold, so the claim is moderate. CONCENTRATION: self-report plus later retelling; SELF-CALIBRATION: lowered from 68 / 0.50."
+    },
+    "collaboration": {
+      "score": 54,
+      "confidence": 0.4,
+      "evidenceType": "inference",
+      "impact": "advantage",
+      "rationale": "[src_beach_dram, src_beach_bbc, src_beach_macdowell | 1880s-1930s | liner notes, magazine biography, residency article] She held weekly musical soirees at home at which she encouraged other composers and performers, was welcomed by Boston composers as 'one of the boys', and in later years mentored young women composers who called her 'Aunt Amy'. These point to supportive, community-minded musical work, but the soirees come from promotional liner notes and the mentoring from a residency's own admiring account; no source documents joint creative work in detail. CONCENTRATION: thin, partly promotional sources; SELF-CALIBRATION: lowered from 58 / 0.44."
+    },
+    "leadership_drive": {
+      "score": 56,
+      "confidence": 0.44,
+      "evidenceType": "inference",
+      "impact": "advantage",
+      "rationale": "[src_beach_wiwh, src_beach_cms, src_beach_bbc | 1921-1934 | reference biography, concert-institution biography, magazine biography] She co-founded the Society of American Women Composers and was its first president (the reference biography dates this to 1924, the concert institution to 1925), was elected first vice president of the Edward MacDowell Association in 1934, and is credited with helping set up 'Beach Clubs' that played women's music; the magazine biography says she held titles in several national musical organisations. These are formal roles that show willingness to take office and advocate, but they all come from one reference chain and say little about how she led. CONCENTRATION: one family; SELF-CALIBRATION: lowered from 60 / 0.48 and from strong_inference to inference."
+    },
+    "independent_thinking": {
+      "score": 58,
+      "confidence": 0.4,
+      "evidenceType": "inference",
+      "impact": "advantage",
+      "rationale": "[src_beach_gerk, src_beach_the | 1893-1896 | peer-reviewed article, review] In 1893 she was one of several Boston respondents to Dvorak's New York Herald interview and, in a long Boston Herald letter, declined to name one group's music as the American style, saying that the African population represents only one factor in the composition of the nation; the scholarly article reads the 1896 symphony as drawing on several models rather than answering Dvorak, and the review says she preferred a 'universal' style to an American one. The single documented public statement is consistent with forming her own view, but it is one episode, and the later critics who judged her work derivative cut the other way. SELF-CALIBRATION: lowered from 62 / 0.44."
+    },
+    "achievement_drive": {
+      "score": 56,
+      "confidence": 0.4,
+      "evidenceType": "inference",
+      "impact": "advantage",
+      "rationale": "[src_beach_wiwh, src_beach_bbc | 1912-1920 | reference biography, magazine biography] In a letter of 30 November 1912 she told her publisher that even a limited number of European performances would help her standing at home, and she then gave concerts in Germany and returned in 1914 with some 30 recitals scheduled; she also wrote works for large public occasions, including one commissioned for the 1893 Chicago exposition. These show deliberate steps to advance her professional standing, but the single quoted letter is the main direct evidence, and the profile avoids treating reputation or output as proof of drive. SELF-CALIBRATION: lowered from 62 / 0.44."
+    }
+  },
+  "localization": {
+    "displayNames": {
+      "ko-KR": "에이미 비치"
+    }
+  },
+  "portrait": {
+    "status": "found",
+    "url": "/portraits/amy-beach-unknown-1893.jpg",
+    "width": 752,
+    "height": 1053,
+    "source": "Halftone portrait plate captioned MRS. H. H. A. BEACH. on printed page 66 of Frances E. Willard and Mary A. Livermore (eds.), A Woman of the Century (Buffalo, N.Y.: Charles Wells Moulton, 1893), printed beside her biographical entry on the same page; the page image was viewed in the University of Illinois copy at the Internet Archive (item womanofcenturyfo00will, leaf 75) and the file is the crop of that plate hosted on Wikimedia Commons (752 x 1053, identical image; not resized, not upscaled).",
+    "license": "Public domain: published in the United States in 1893 (before 1 January 1931); photographer not named in the book, so no life-plus-term claim is made. The Internet Archive record (University of Illinois copy) marks the book not in copyright; the Commons PD-1923 tag was not relied on by itself, and no holder terms apply.",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/File:MRS._H._H._A._BEACH.jpg",
+    "attribution": "Photographer unknown; portrait plate in A Woman of the Century (Willard and Livermore, Buffalo: Moulton, 1893), p. 66; scan copy at the Internet Archive (University of Illinois)",
+    "attributionUrl": "https://archive.org/details/womanofcenturyfo00will",
+    "creator": "Unknown photographer; halftone plate in A Woman of the Century",
+    "date": "before 1893 (published 1893)",
+    "kind": "likeness",
+    "sourcePageUrl": "https://commons.wikimedia.org/wiki/File:MRS._H._H._A._BEACH.jpg"
+  },
+  "provenance": {
+    "createdAt": "2026-12-06T00:00:00Z",
+    "updatedAt": "2026-12-06T00:00:00Z",
+    "processedBy": "agent",
+    "notes": "portrait_preflight: STRONG (Stage B) / lead SURVIVED: the lead (Commons crop of the plate in A Woman of the Century, Buffalo: Moulton, 1893) was re-verified at the source. The page image (Internet Archive, University of Illinois copy, leaf 75 = printed page 66) was viewed: the printed caption MRS. H. H. A. BEACH. sits under the portrait beside the entry 'BEACH, Mrs. H. H. A., composer, born in Henniker, N. H.'; the Commons file is the same plate (752 x 1053, unmodified, not resized). Rights are age-based only: published in Buffalo, N.Y., 1893 (US, before 1 January 1931); photographer unknown, so no life-plus-term route is claimed; the Internet Archive record marks the book not in copyright and the Commons PD-1923 tag was not relied on alone. Caveats: halftone from a book plate; the photograph was probably taken some years before 1893 (date unknown). Kind: likeness (a photograph of her as a young woman, first seen in print in her lifetime). IDENTITY: Q235699 verified live 2026-12-06 (human, 'American composer and pianist', 5 Sep 1867 - 27 Dec 1944, citizen of US, ko label and Korean Wikipedia title 에이미 비치). ATTRIBUTION: attributable (dated premieres, a dated reference chronology, her own 1893 Boston Herald letter reported by a peer-reviewed article). SOURCES READ: Gale/Encyclopedia.com reference biography (full), BBC Music Magazine article (full), Times Higher Education review of Block's biography (visible text), Gerk JSAM 2016 (abstract and opening sections), CMS biography (human-written part), MacDowell article, A Woman of the Century entry and page image, Albany liner notes. NOT OPENED: Britannica (403), Block's biography itself, Cambridge Companion chapters beyond the summary. Most behavioural accounts descend from one biographical tradition (Block and earlier studies), so every row is lowered to moderate confidence and 8 rows is a sparse profile by design; no creative-originality row because critics are divided (naive, derivative versus a new use of Irish and birdsong material). Henry Beach's marriage conditions are reported in different degrees (a handful of concerts a year versus two a year) and the sources differ on the founding year of the Society of American Women Composers (1924 versus 1925); neither is carded as a firm date. Zero politics. SELF-CALIBRATION: all 8 rows lowered (scores and confidences), rows_initial.json kept in scratch."
+  }
+}

@@ -1,0 +1,169 @@
+{
+  "schemaVersion": "candidate_v1",
+  "processingVersion": "scoring_rubric_v1",
+  "slug": "christina-rossetti",
+  "status": "evidence_approved",
+  "identity": {
+    "canonicalName": "Christina Rossetti",
+    "aliases": [
+      "Christina Georgina Rossetti",
+      "Christina G. Rossetti",
+      "Ellen Alleyne"
+    ],
+    "wikidataId": "Q236596",
+    "birthYear": 1830,
+    "deathYear": 1894,
+    "isLiving": false,
+    "era": "19th_century",
+    "nationalityCodes": [
+      "GB"
+    ],
+    "regionCode": "western_europe"
+  },
+  "classification": {
+    "occupationIds": [
+      "poet",
+      "writer"
+    ],
+    "fieldIds": [
+      "literature"
+    ],
+    "impactDomains": [
+      "literary",
+      "cultural"
+    ],
+    "tagIds": [
+      "craft_focused"
+    ],
+    "archetypeIds": [
+      "creative_creator"
+    ],
+    "newTagProposals": []
+  },
+  "sources": [
+    {
+      "id": "src_rossetti_wikidata",
+      "kind": "wikidata",
+      "title": "Christina Rossetti (Q236596), verified live via the Wikidata API (2026-12-06): label 'Christina Rossetti', English description 'English poet (1830-1894)', Korean label 크리스티나 로제티, instance of human, born 5 December 1830, died 29 December 1894, citizen of the United Kingdom, occupations including poet. Orientation only; not used as support for any row.",
+      "url": "https://www.wikidata.org/wiki/Q236596"
+    },
+    {
+      "id": "src_rossetti_poetryfoundation",
+      "kind": "biography",
+      "title": "Poetry Foundation, 'Christina Rossetti' (long scholarly biographical essay drawing on her letters, her brother William Michael Rossetti's memoir and later biographers; read in full). CANONICAL SIGNIFICANCE SOURCE: the youngest child of a gifted London family of Italian descent, regarded in her lifetime as one of the two leading women poets of her age; Goblin Market and Other Poems (Macmillan, 1862) was a critical success, followed by The Prince's Progress (1866), A Pageant (1881) and six volumes of devotional prose; she wrote from an Anglo-Catholic faith that shaped most of her work, helped by her brother Dante Gabriel's criticism and design advice; the essay also records her volunteering from 1859 at the St Mary Magdalene Penitentiary in Highgate, her unsuccessful offer to join Florence Nightingale's nurses in 1854, rejected submissions in 1854 and Ruskin's 1861 dismissal of Goblin Market, her 1865 letter defending her right to write on illegitimacy, her 1870 remark that 'it is not in me ... to turn to politics or philanthropy', her 1878 refusal to sign a women's suffrage petition, her break with the S.P.C.K. over animal experimentation, her Dante lectures and British Museum reading, and her reluctance in company and refusal to have her poems read aloud at Pre-Raphaelite meetings. It also relays speculation by one biographer about her health and childhood, which is not used here. Scholarly and generally balanced, but a single synthesis of the same family sources.",
+      "url": "https://www.poetryfoundation.org/poets/christina-rossetti"
+    },
+    {
+      "id": "src_rossetti_poets",
+      "kind": "institution",
+      "title": "Academy of American Poets, 'About Christina Rossetti' (poets.org biography; read in full). Short biography: born 5 December 1830 in London to Italian parents; first poems written in 1842; seven poems in the Pre-Raphaelite journal The Germ in 1850 under the pseudonym Ellen Alleyne; Goblin Market and Other Poems (1862) established her as a significant Victorian voice; The Prince's Progress (1866), the children's Sing-Song (1872, illustrated by Arthur Hughes), A Pageant (1881) and devotional prose such as Seek and Find (1879) and The Face of the Deep (1892); died 29 December 1894. Brief institutional biography.",
+      "url": "https://poets.org/poet/christina-rossetti"
+    },
+    {
+      "id": "src_rossetti_cove",
+      "kind": "institution",
+      "title": "COVE (Collaborative Organization for Virtual Education), 'Christina Rossetti at St. Mary Magdalene' (scholarly note in an edition of Victorian women's writing; read in full). States that the London Diocesan Penitentiary at Highgate sheltered and aimed to reform 'fallen' women, that Rossetti volunteered there from 1859 to 1870, where she was called 'Sister Christina', and that the work influenced poems including Goblin Market and Cousin Kate. Short scholarly note; it depends on the same biographical scholarship as the Poetry Foundation essay.",
+      "url": "https://editions.covecollective.org/node/11607"
+    },
+    {
+      "id": "src_rossetti_orlando",
+      "kind": "institution",
+      "title": "Orlando: Women's Writing in the British Isles, Cambridge University Press, profile summary of 'Christina Rossetti' (only the free summary was read; the full profile is behind a subscription). Gives her names (including the nickname 'Sister Christina' and the pseudonym Ellen Alleyne) and summarises her as a poet of religious poetry, love lyrics, sonnets and narrative verse who stood in a distinctive relation to the Pre-Raphaelites through her High Anglican Oxford Movement faith, whose devotional writing intensified late in life, and who is recognised as a major Victorian poet. Scholarly reference summary; supports identity and significance only.",
+      "url": "https://orlando.cambridge.org/people/2dfb0b8c-677d-47bc-a91b-613791b7ac2a"
+    },
+    {
+      "id": "src_rossetti_bbc",
+      "kind": "press",
+      "title": "BBC Radio 4, 'In Our Time: Christina Rossetti' (programme page with the broadcaster's summary of the discussion led by Melvyn Bragg; the page text was read, the audio was not). Summary: she was born into an artistic family, contributed poems to The Germ, was a devout Anglican all her life, never married although twice engaged, spent her time writing and volunteering for charitable works, and was admired by contemporaries; mentions the story that she considered going to the Crimea with Florence Nightingale. Programme summary only.",
+      "url": "https://www.bbc.co.uk/programmes/b017mvwy"
+    },
+    {
+      "id": "src_rossetti_lithub",
+      "kind": "press",
+      "title": "Literary Hub, 'Christina Rossetti once wrote a poem calling out a suitor who would not take no for an answer' (Olivia Rutigliano, 16 April 2020; read in full). Popular essay on the poem 'No, Thank You, John', citing William Michael Rossetti's edition of the family letters and Violet Hunt's biography: the poem seems to answer a real suitor who would not accept her refusal (possibly the painter John Brett), her brother Dante Gabriel thought it foreign to her 'primary impulses', and she kept it in her first collection. Informal and partly speculative about the suitor's identity; used only for the documented refusal and publication.",
+      "url": "https://lithub.com/christina-rossetti-wrote-a-poem-calling-out-a-suitor-who-would-not-take-no-for-an-answer/"
+    },
+    {
+      "id": "src_rossetti_guardian",
+      "kind": "press",
+      "title": "The Guardian, Carol Rumens, 'Poem of the Week: Goblin Market by Christina Rossetti' (25 June 2012; read in full). A poet's close reading of Goblin Market (the tale of two sisters tempted by goblin fruit, completed in April 1859 and dedicated to her sister Maria) praising its free metre and imagery and noting its many readings (moral, religious, feminist); remarks that she felt unable to compete with her sister's and father's Dante scholarship. Critical appreciation, not a biography.",
+      "url": "https://www.theguardian.com/books/2012/jun/25/poem-week-goblin-market-rossetti"
+    },
+    {
+      "id": "src_rossetti_cassell",
+      "kind": "archive",
+      "title": "Cassell's Universal Portrait Gallery (London: Cassell and Company, 1895), entry 'Miss Christina Rossetti' on p. 24 and its photographic plate (read in full through the University of California Libraries scan on the Internet Archive). A short contemporary sketch written just after her death: youngest of a distinguished family, early verses, The Germ in 1850, Goblin Market in 1862 establishing her reputation 'as a poet of a very high order', The Prince's Progress, devotional books, the 1875 collected edition and A Pageant in 1881, 'deep rather than high seriousness' as her salient quality. Used for contemporary standing and for the portrait; it is a short tribute, not behavioural evidence.",
+      "url": "https://archive.org/details/cassellsuniversa00londiala"
+    }
+  ],
+  "rows": {
+    "impact_motivation": {
+      "score": 56,
+      "confidence": 0.44,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_rossetti_poetryfoundation, src_rossetti_cove, src_rossetti_bbc | 1854-1880s | scholarly biography essay, scholarly edition note, broadcaster summary] She offered to join Florence Nightingale's nurses in 1854 (turned down), volunteered at the Highgate penitentiary for 'fallen' women from 1859 to 1870 as 'Sister Christina', petitioned for a higher age of consent, and broke with the S.P.C.K. over a publication condoning animal experimentation. Against this, in 1870 she wrote that it was 'not in me' to turn to politics or philanthropy, and the essay says her poems favour individual salvation over social reform. The service is documented, but its motive and weight are disputed and the sources share one biographical tradition. CONCENTRATION_CHECK (agent): lowered from 64 / 0.54 to 60 / 0.50 because the Highgate and nursing-offer accounts share one scholarly tradition. SELF-CALIBRATION (agent): lowered again to 56 / 0.44 because her own 1870 disclaimer of philanthropy cuts against reading the service as a drive for impact."
+    },
+    "persistence": {
+      "score": 56,
+      "confidence": 0.42,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_rossetti_poetryfoundation, src_rossetti_cassell | 1854-1862 | scholarly biography essay, 1895 contemporary sketch] Submissions to Blackwood's and Fraser's failed in 1854 and Ruskin judged Goblin Market unpublishable in 1861 (after her brother sent it to him), yet almost simultaneously Macmillan's Magazine accepted 'Up-hill' and in 1862 Macmillan published her first book. Continued writing after rejection is documented, but the sequence rests on one essay, her brother's introductions did much of the pushing, and no direct evidence of stubborn effort is quoted. CONCENTRATION_CHECK (agent): lowered from 60 / 0.48 to 56 / 0.42 because the sequence is documented by one scholarly essay and is largely inferred from the outcome."
+    },
+    "conflict_tolerance": {
+      "score": 54,
+      "confidence": 0.42,
+      "evidenceType": "strong_inference",
+      "impact": "neutral",
+      "rationale": "[src_rossetti_poetryfoundation, src_rossetti_lithub | 1848-1878 | scholarly biography essay, popular essay] She refused James Collinson's proposal over his conversion, wrote in 1865 defending a woman poet's right to treat illegitimacy against her brother's criticism, declined to sign the 1878 suffrage petition while arguing a different line, refused to have her poems read aloud at Pre-Raphaelite meetings, and kept 'No, Thank You, John' in her first book although her brother thought it foreign to her impulses. The positions are documented, mostly in private letters, and her public manner was reserved. CONCENTRATION_CHECK (agent): lowered from 58 / 0.46 to 56 / 0.44 because the stands come from one essay quoting her letters. SELF-CALIBRATION (agent): lowered again to 54 / 0.42 because the evidence is private correspondence and a popular essay's conjecture about the suitor."
+    },
+    "collaboration": {
+      "score": 54,
+      "confidence": 0.42,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_rossetti_poetryfoundation, src_rossetti_poets | 1860s-1880s | scholarly biography essay, institutional biography] The essay says her brother Dante Gabriel critiqued her work, negotiated with publishers, helped with book design, corrected proofs and drew frontispieces for her books, that she called him 'my acute and most helpful critic', and that she answered some of his criticisms vigorously in letters; her children's books were illustrated by Arthur Hughes. A sustained working partnership is documented, mostly from one essay, and he often set the terms. CONCENTRATION_CHECK (agent): lowered from 56 / 0.44 to 54 / 0.42 because the partnership is documented mainly in one essay quoting her letters."
+    },
+    "mastery_orientation": {
+      "score": 56,
+      "confidence": 0.44,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_rossetti_poetryfoundation | 1857-1884 | scholarly biography essay] She wrote entries on Italian writers for a biographical dictionary (1857-63), attended lectures on Dante's Divine Comedy at University College London from 1878 to 1880 and then wrote a longer article on him, spent many afternoons at the British Museum, agreed to trace Dante and Petrarch allusions for an edition of Spenser, and in an 1888 letter named a 'distinct aim at conciseness' as her method. Sustained self-directed study is documented, but by one essay, and some projects were not completed. CONCENTRATION_CHECK (agent): lowered from 58 / 0.46 to 56 / 0.44 because all of it comes from one scholarly essay."
+    },
+    "social_assertiveness": {
+      "score": 36,
+      "confidence": 0.42,
+      "evidenceType": "strong_inference",
+      "impact": "neutral",
+      "rationale": "[src_rossetti_poetryfoundation | 1840s-1890s | scholarly biography essay] The essay says she refused to have her poems read at the Pre-Raphaelite meetings as unseemly display, that in later life she kept to a small circle, avoided conversation in church, felt self-conscious in interview-like talk and dreaded receiving unsolicited poems, though she grew more outspoken in print on causes. A consistent pattern of reticence is described, but by one essay relaying her brother's memoir and a congregation member's impression. CONCENTRATION_CHECK (agent): confidence lowered from 0.46 to 0.42 because the pattern comes from one essay and a family memoir; score kept at 36."
+    }
+  },
+  "localization": {
+    "displayNames": {
+      "ko-KR": "크리스티나 로세티"
+    }
+  },
+  "portrait": {
+    "status": "found",
+    "url": "/portraits/christina-rossetti-elliott-fry-1895.jpg",
+    "width": 737,
+    "height": 1000,
+    "source": "Photograph of Christina Rossetti, credited beneath the plate 'Photo: Elliott & Fry, Baker Street, W.' and carrying a facsimile of her signature 'Christina G. Rossetti', printed as the unnumbered plate following her entry on p. 24 ('Miss Christina Rossetti') of Cassell's Universal Portrait Gallery (London: Cassell and Company, 1895); University of California Libraries scan on the Internet Archive (item cassellsuniversa00londiala, 2140 x 3242 native page image). The file is a 737 x 1000 pixel greyscale crop of the photograph area only, downscaled from a 1440 x 1955 native crop (not upscaled).",
+    "license": "Public domain: photograph by the London studio Elliott & Fry first published in London in 1895 (and published in the United States before 1931); any term for a photograph of that age has long expired in the United Kingdom and the United States; sourced from the 1895 book, not from the National Portrait Gallery, which holds an Elliott & Fry print and applies its own terms to its own reproductions (its pages were bot-walled and not read)",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "attribution": "Photo: Elliott & Fry, Baker Street, London (studio photograph, probably 1880s, published 1895); printed in Cassell's Universal Portrait Gallery (Cassell and Company, London, 1895); University of California Libraries scan via the Internet Archive; cropped to the photograph.",
+    "attributionUrl": "https://archive.org/details/cassellsuniversa00londiala",
+    "creator": "Elliott & Fry (London studio)",
+    "date": "before 1895 (published 1895; made in her later life, possibly the 1880s)",
+    "kind": "likeness",
+    "sourcePageUrl": "https://archive.org/details/cassellsuniversa00londiala"
+  },
+  "provenance": {
+    "createdAt": "2026-12-06T00:00:00Z",
+    "updatedAt": "2026-12-06T00:00:00Z",
+    "processedBy": "agent",
+    "notes": "portrait_preflight (Roster73 Stage B): STRONG; the lead (Cassell's Universal Portrait Gallery, London, 1895, p. 24, via the Internet Archive / University of California Libraries scan) SURVIVED and was re-verified at the book itself, with one correction to Stage B: the preflight said the book carries no photograph credit, but the unnumbered plate following her entry carries the printed line 'Photo: Elliott & Fry, Baker Street, W.' and a facsimile signature 'Christina G. Rossetti', so the Elliott & Fry attribution is supported by the book, not only by Commons. I opened the Internet Archive PDF, found the plate on scan page 41 (immediately after the text page headed 'MISS CHRISTINA ROSSETTI', p. 24), and took the native 2140 x 3242 page image from the IA JP2 file (leaf 0043; not the 711 x 966 Commons copy); the file is a 737 x 1000 greyscale crop of the photograph downscaled from 1440 x 1955 (never upscaled). Title page: Cassell and Company, Limited, London, Paris and Melbourne, 1895, 'all rights reserved'; IA metadata gives possible-copyright-status NOT_IN_COPYRIGHT, region US, and states no rights of its own. Rights basis is age: a studio photograph by Elliott & Fry first published in London in 1895 (published in the United States before 1931; the photographer within the firm is unnamed and the founders' death years were not verified in this session, but a photograph at least 131 years old is far outside any UK term). The National Portrait Gallery holds an Elliott & Fry print of her (NPG P1700(11c), albumen, dated to the 1880s in a search summary) and charges for its own reproductions; its pages were bot-walled (403) and not read, and no NPG scan is used. Whether the NPG print is the same pose is unverified. Kind: likeness (contemporary studio photograph made in her later life, before 1895). The McClurg 1898 NYPL plate fallback was not needed. PREFLIGHT: QID VERIFIED LIVE (2026-12-06) Q236596 label 'Christina Rossetti', description 'English poet (1830-1894)', human, born 5 December 1830, died 29 December 1894, citizen of the United Kingdom, Korean label 크리스티나 로제티, Korean Wikipedia title 크리스티나 로세티. REGION western_europe (UK). ERA 19th_century (1830-1894). ATTRIBUTION: attributable (letters, dated publications and brother's memoir via a scholarly synthesis; her private life is poorly documented, so only documented acts are scored). SOURCES READ: Poetry Foundation essay (canonical, read in full), Academy of American Poets, COVE note on Highgate, Orlando free summary, BBC In Our Time page text, Literary Hub essay, Guardian poem-of-the-week essay, Cassell's 1895 entry. Read but NOT cited and not used: a New York Review of Books review and an Irish Times review of Jan Marsh's biography, and the Poetry Foundation essay's passages relaying conjectures about her health, mental state and childhood by one biographer: no diagnosis or private condition is inferred or scored. Not opened: Oxford DNB (paywall), NPG, British Library page, Britannica (bot walls or missing). Conflicts not carded: whether she was turned down by Nightingale (Poetry Foundation) or prevented by ill health (BBC); A Pageant dated 1880 and 1881 in different places (1881 used). Sparse 6-row profile by design (no creative-originality or aesthetic row, which would be achievement-led). Self-calibration and concentration checks lowered all rows (see handback); every row rests chiefly on one scholarly essay."
+  }
+}

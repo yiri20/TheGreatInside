@@ -1,0 +1,183 @@
+{
+  "schemaVersion": "candidate_v1",
+  "processingVersion": "scoring_rubric_v1",
+  "slug": "paul-laurence-dunbar",
+  "status": "evidence_approved",
+  "identity": {
+    "canonicalName": "Paul Laurence Dunbar",
+    "aliases": [
+      "Paul Dunbar"
+    ],
+    "wikidataId": "Q974678",
+    "birthYear": 1872,
+    "deathYear": 1906,
+    "isLiving": false,
+    "era": "19th_century",
+    "nationalityCodes": [
+      "US"
+    ],
+    "regionCode": "north_america"
+  },
+  "classification": {
+    "occupationIds": [
+      "poet",
+      "writer"
+    ],
+    "fieldIds": [
+      "literature"
+    ],
+    "impactDomains": [
+      "literary",
+      "cultural"
+    ],
+    "tagIds": [
+      "communicator",
+      "innovator"
+    ],
+    "archetypeIds": [
+      "creative_creator"
+    ],
+    "newTagProposals": []
+  },
+  "sources": [
+    {
+      "id": "src_dunbar_wikidata",
+      "kind": "wikidata",
+      "title": "Paul Laurence Dunbar (Q974678), verified live via the Wikidata API (2026-12-06): English label 'Paul Laurence Dunbar', description 'American poet, novelist, dramatist', Korean label 폴 로런스 던바, instance of human, born 1872-06-27, died 1906-02-09, citizenship United States. Orientation only; not used as support for any row.",
+      "url": "https://www.wikidata.org/wiki/Q974678"
+    },
+    {
+      "id": "src_dunbar_wiggins",
+      "kind": "biography",
+      "title": "Lida Keck Wiggins, 'The Life and Works of Paul Laurence Dunbar' (Naperville, Illinois, and Memphis: J. L. Nichols and Company, 1907; Internet Archive scan read in full for the biography chapters), with an introduction by William Dean Howells. A near-contemporary, admiring biography by a writer who knew him; it reproduces his letters (the 1898 marriage letter to Dr. Tobey, the 1900 explanation to Professor Pearson), a Library of Congress staff record (assistant in the Reading Room, appointed 1 October 1897, resigned 31 December 1898 to give full time to his literary work) and recollections of friends. Hagiographic in tone and period-biased (it generalises about his race), and silent on the breakdown of his marriage; used for documented episodes and his own letters, not for its praise.",
+      "url": "https://archive.org/details/lifeworksofpaull00dunb_0"
+    },
+    {
+      "id": "src_dunbar_wright",
+      "kind": "institution",
+      "title": "Wright State University Libraries (CORE Scholar online exhibit), 'Paul Laurence Dunbar: Biography' (institutional biography, read in full; no individual author named): born in Dayton on 27 June 1872 to formerly enslaved parents; elevator operator in the Callahan Building; self-published Oak and Ivy in 1893 and sold copies to riders for a dollar, recovering his 125 dollar investment; Frederick Douglass's support at the 1893 Chicago exposition; William Dean Howells's review of Majors and Minors on 27 June 1896; readings in the United States and London in 1897; a brief Library of Congress post; marriage in March 1898; tuberculosis diagnosed 1899; Alice left in 1902; death in Dayton on 9 February 1906. CANONICAL SIGNIFICANCE SOURCE (with the Poets.org and Encyclopedia.com entries). Does not mention drinking or the abuse in the marriage.",
+      "url": "https://corescholar.libraries.wright.edu/exhibit/paul-laurence-dunbar/biography/"
+    },
+    {
+      "id": "src_dunbar_nps_life",
+      "kind": "institution",
+      "title": "National Park Service, Dayton Aviation Heritage National Historical Park, 'Paul Laurence Dunbar' life story (federal park-service biography, last updated 2018, read in full; no byline): Central High School class of 1890, the Dayton Tattler printed by Orville Wright (three issues, December 1890), the 1892 Western Association of Writers address, Howells's 1896 review, a Library of Congress research post from 1897, marriage on 6 March 1898, tuberculosis diagnosed 1899, and a plain statement that he drank heavily, that his drinking and continued abuse of Alice led her to leave in 1902, and that she refused contact with him afterwards. A concise local-history account that shares the standard narrative with the other institutional biographies.",
+      "url": "https://www.nps.gov/daav/learn/historyculture/paullaurencedunbarslifestory.htm"
+    },
+    {
+      "id": "src_dunbar_nps_alice",
+      "kind": "institution",
+      "title": "National Park Service, 'Alice Ruth Moore Dunbar' (people page of the Dayton Aviation Heritage park, read in full): their two-year correspondence from April 1895, first meeting in February 1897, secret marriage in New York on 6 March 1898, her departure in 1902 after four years of what the page calls an abusive marriage and an assault by him in January 1902, and that they never divorced. Written from her side; used for the marriage facts and the complexity note only, not for any scored row.",
+      "url": "https://www.nps.gov/people/alice-ruth-moore-dunbar.htm"
+    },
+    {
+      "id": "src_dunbar_poets",
+      "kind": "institution",
+      "title": "Academy of American Poets (Poets.org), 'Paul Laurence Dunbar' (biography page, read in full; no individual author named): poems in the Dayton Herald by age fourteen, class poet at Central High School, the Dayton Tattler, Oak and Ivy sold to elevator riders, Douglass's help in Chicago, Majors and Minors and the Howells review, the 1897 England tour, the Library of Congress clerkship, marriage and the 1902 separation, a belief that library dust worsened his tuberculosis, and death at 33. Institutional summary that repeats the standard narrative; one of its dates (Majors and Minors in 1895) differs from the Wright State page.",
+      "url": "https://poets.org/poet/paul-laurence-dunbar"
+    },
+    {
+      "id": "src_dunbar_encyclopedia",
+      "kind": "biography",
+      "title": "Encyclopedia of African-American Culture and History entry 'Dunbar, Paul Laurence 1872-1906' (reference-biography entry reproduced on Encyclopedia.com, read in full; bibliography updated by Dickson D. Bruce Jr., 1996): Lyrics of Lowly Life (1896, Dodd, Mead, after Howells's championing), four novels and four story collections, the musical comedy Clorindy written with William Marion Cook, alcoholism and chronic ill health ending in tuberculosis, his ambivalence about the success of his dialect poetry and his belief that his standard-English verse mattered more, and later critics' objections that much dialect work echoed plantation-tradition stereotypes. A reference summary; some dates differ from other sources.",
+      "url": "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/dunbar-paul-laurence"
+    },
+    {
+      "id": "src_dunbar_paw_jarrett",
+      "kind": "press",
+      "title": "Princeton Alumni Weekly, 'Faculty Book: Gene Andrew Jarrett on Paul Laurence Dunbar' (magazine summary of Jarrett's biography, read in full): reads the Howells review as both a turning point and a trap, says Dunbar privately resented being fixed to dialect, that he and Alice Ruth Moore rejected the idea that Black writers must write in dialect or about race, and that his marriage involved infidelity, drinking and abuse. Secondhand summary of a modern scholarly biography by a writer who is critical of Howells; used as the independent modern-scholarship voice.",
+      "url": "https://paw.princeton.edu/article/faculty-book-gene-andrew-jarrett-97-paul-laurence-dunbar"
+    },
+    {
+      "id": "src_dunbar_booklovers",
+      "kind": "press",
+      "title": "The Booklovers Magazine, vol. II no. 1, July 1903 (Philadelphia: The Library Publishing Company), W. E. B. Du Bois, 'Possibilities of the Negro: The Advance Guard of the Race', p. 3-15 (Internet Archive scan of the bound volume; the photograph plate on page 13 and the surrounding text read): names Dunbar, Chesnutt and Tanner as the three Black American artists of recognised importance, says Dunbar sprang from slave parents and poverty, and prints his portrait with the caption 'Photograph by Baker / Paul Laurence Dunbar / Poet'. Contemporary opinion piece; used for the portrait identification and the 1903 contemporary standing, not for any scored row.",
+      "url": "https://archive.org/details/bookloversmagazi00phil"
+    }
+  ],
+  "rows": {
+    "proactive_agency": {
+      "score": 66,
+      "confidence": 0.55,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_dunbar_wright, src_dunbar_wiggins, src_dunbar_nps_life, src_dunbar_poets | 1892-1898 | institutional biographies, near-contemporary biography] Several separate self-started moves: he accepted the invitation to give the 1892 Western Association of Writers address while still working his elevator shift, published Oak and Ivy himself in 1893 and sold it to riders until the 125 dollar printing debt was repaid, went to Chicago in 1893 and obtained Douglass's job at the Haitian exhibit, and took readings and publication offers across the country. The institutional biographies repeat one standard narrative, and Wiggins is admiring, so the evidence is two families rather than four. SELF-CALIBRATION (agent): lowered from 70 / 0.60 to 66 / 0.55 because the sources are one shared story."
+    },
+    "persistence": {
+      "score": 64,
+      "confidence": 0.52,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_dunbar_wiggins, src_dunbar_wright, src_dunbar_nps_life | 1890-1900 | near-contemporary biography, institutional biographies] He kept writing and publishing while running an elevator for about four dollars a week, repaid the printing debt from hand sales, and carried on reading tours and writing through repeated pneumonia, a 1899 tuberculosis diagnosis and (his own 1900 letter, quoted by Wiggins) a hemorrhage he hid from his family to keep an engagement. Persistence in work is documented; the same letter shows the cost, and the severity of illness is described mostly by an admiring biographer. SELF-CALIBRATION (agent): lowered from 68 / 0.58 to 64 / 0.52 because the illness episodes rest on the biographer and his own letter."
+    },
+    "resourcefulness": {
+      "score": 60,
+      "confidence": 0.5,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_dunbar_wiggins, src_dunbar_wright, src_dunbar_poets | 1890-1898 | near-contemporary biography, institutional biographies] Made use of what was to hand: he read, made notes and drafted verse between elevator calls, sold his book to a captive audience of riders, found work through Douglass when a first attempt at Chicago employment failed, and relied on a network of supporters (Dr. Tobey, the actor James Herne, Colonel Ingersoll's help with the Library post as Wiggins tells it) to reach publishers and readers. Several distinct episodes, but all from the same standard story. SELF-CALIBRATION (agent): lowered from 64 / 0.52 to 60 / 0.50 because the episodes share one family of sources and the patron network is told by one biographer."
+    },
+    "cross_domain_range": {
+      "score": 54,
+      "confidence": 0.44,
+      "evidenceType": "inference",
+      "impact": "advantage",
+      "rationale": "[src_dunbar_encyclopedia, src_dunbar_wright, src_dunbar_poets | 1893-1905 | reference biography, institutional biographies] Wrote in several literary forms: poetry in standard English and in Black dialect, four novels, four collections of short stories, and the musical comedy Clorindy, written with the composer William Marion Cook, plus journalism for the school and community papers he edited. These are forms within one field of writing rather than different fields, and the list is a record of output, which is not behavioural evidence. SELF-CALIBRATION (agent): lowered from 58 / 0.50 strong_inference to 54 / 0.44 inference because it rests on a list of output in reference summaries."
+    },
+    "collaboration": {
+      "score": 56,
+      "confidence": 0.44,
+      "evidenceType": "inference",
+      "impact": "advantage",
+      "rationale": "[src_dunbar_nps_life, src_dunbar_poets, src_dunbar_encyclopedia | 1890-1898 | institutional biographies, reference biography] He edited and published the Dayton Tattler for Dayton's Black community with his former classmate Orville Wright as printer, and wrote Clorindy with a composer, which is an early documented collaboration in musical theatre; the Tattler details come from the same shared narrative and the Clorindy credit from one reference entry. SELF-CALIBRATION (agent): lowered from 58 / 0.50 strong_inference to 56 / 0.44 inference because the two instances are thinly described and each rests on a single family."
+    },
+    "independent_thinking": {
+      "score": 54,
+      "confidence": 0.38,
+      "evidenceType": "inference",
+      "impact": "dual_edged",
+      "rationale": "[src_dunbar_wiggins, src_dunbar_paw_jarrett, src_dunbar_encyclopedia | 1896-1905 | near-contemporary biography, magazine summary of a modern biography, reference biography] Said privately that he was tired of dialect and wanted to be judged by his standard-English verse (a friend's recollection of his words in Wiggins), reportedly thought of publishing under a pen name to get around editors, and, per Jarrett as summarised, rejected the idea that Black writing must use dialect or deal with race; yet his public reputation continued to rest on the dialect poems he kept supplying. The private view is documented by friends and a modern scholar, while his published practice often followed what editors wanted, hence a dual-edged, low-confidence reading. SELF-CALIBRATION (agent): lowered from 56 / 0.42 to 54 / 0.38 because the key evidence is a recollected conversation and a secondhand summary."
+    },
+    "discipline": {
+      "score": 54,
+      "confidence": 0.38,
+      "evidenceType": "inference",
+      "impact": "dual_edged",
+      "rationale": "[src_dunbar_wiggins, src_dunbar_nps_life, src_dunbar_encyclopedia | 1897-1901 | near-contemporary biography, institutional biography, reference biography] Wiggins says he wrote far into the night after Library hours, and that the stories of one collection were written within six months; against that, the park-service biography and the encyclopedia entry both record heavy drinking and alcoholism, and in autumn 1900 he arrived late and visibly impaired for an advertised reading in Evanston, Illinois (his own letter, which Wiggins prints, says he had been drinking and that the reason did not excuse the act). The evidence points both ways and rests largely on Wiggins for the working habits. SELF-CALIBRATION (agent): lowered from 58 / 0.44 to 54 / 0.38 because the working habits are told by an admiring biographer and the contrary evidence is recorded."
+    },
+    "mastery_orientation": {
+      "score": 56,
+      "confidence": 0.4,
+      "evidenceType": "inference",
+      "impact": "advantage",
+      "rationale": "[src_dunbar_wiggins, src_dunbar_wright, src_dunbar_poets | 1888-1898 | near-contemporary biography, institutional biographies] He read widely while working as an elevator operator (a copy of the Century Magazine, a lexicon, a tablet and pencil at his side, per a letter quoted by Wiggins), modelled early poems on James Whitcomb Riley and read Lowell, Keats and Wordsworth, and edited school and community papers. Self-directed learning is documented, but no source shows sustained revision or deliberate skill-building beyond this. SELF-CALIBRATION (agent): lowered from 60 / 0.45 to 56 / 0.40."
+    }
+  },
+  "doNotCopyKeys": [],
+  "localization": {
+    "displayNames": {
+      "ko-KR": "폴 로런스 던바"
+    }
+  },
+  "provenance": {
+    "createdAt": "2026-12-06T00:00:00Z",
+    "updatedAt": "2026-12-06T00:00:00Z",
+    "processedBy": "agent",
+    "notes": "portrait_preflight (Stage B): STRONG; the lead (Commons File:Paul Laurence Dunbar 1903.png from The Booklovers Magazine, July 1903) SURVIVED, re-verified at the periodical: Commons points to page image n20, which is actually the article's opening page; the portrait plate is page image n30 (printed p. 13) with the caption 'Photograph by Baker / Paul Laurence Dunbar / Poet' directly beneath it, and the article text on that page names Dunbar. I downloaded the native 3180 x 4888 page image and cropped/downscaled only (no upscaling). Rights rest on the 1903 US periodical publication, not the Internet Archive copy or the Commons template; photographer 'Baker' is not otherwise identified (a likeness from the sitter's lifetime). LoC and other holders were not needed. Evidence: 8 modest rows (confidence 0.38-0.55), several lowered at calibration; most behavioural detail comes from one admiring 1907 biography (Wiggins, which prints his letters) and institutional biographies that repeat one narrative; the Poetry Foundation, Library of Congress and Ohio History pages returned 403 and were not read. Sources disagree on some dates (Majors and Minors 1895 or 1896; The Uncalled 1898 or 1899; Oak and Ivy 1892 or 1893). The marriage-abuse and drinking record is reported in the Historical Complexities handback."
+  },
+  "portrait": {
+    "status": "found",
+    "url": "/portraits/paul-laurence-dunbar-baker-1903.jpg",
+    "width": 871,
+    "height": 1000,
+    "source": "Photograph of Paul Laurence Dunbar by Baker (first name not established), printed as a plate on p. 13 of The Booklovers Magazine, vol. II no. 1, July 1903 (Philadelphia: The Library Publishing Company), in W. E. B. Du Bois, 'Possibilities of the Negro: The Advance Guard of the Race', with the printed caption 'Photograph by Baker / Paul Laurence Dunbar / Poet'. Internet Archive scan of the bound volume (item bookloversmagazi00phil, page image n30, 3180 x 4888); the file is a greyscale crop of the photograph inside the plate border, downscaled from 1770 x 2033 to 871 x 1000 (never upscaled); halftone texture is visible.",
+    "license": "Public domain in the United States: first published in Philadelphia in July 1903 in a periodical; works published in 1903 are in the public domain (the 95-year term expired by 1999); the photographer 'Baker' is not further identified (death year unknown, not needed for a US publication-date basis); not covered by any holder rights statement (the Internet Archive scan is only a copy and makes no claim); the Wikimedia Commons file of the same plate (File:Paul Laurence Dunbar 1903.png) carries the PD-US template, which was not relied on",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "attribution": "Photograph by Baker (photographer otherwise unidentified), printed in The Booklovers Magazine, July 1903, p. 13; Internet Archive scan, cropped.",
+    "attributionUrl": "https://archive.org/details/bookloversmagazi00phil",
+    "creator": "Baker, photographer (first name not established)",
+    "date": "1903 (published July 1903; photograph made earlier or at the time, exact date not stated)",
+    "kind": "likeness",
+    "sourcePageUrl": "https://archive.org/details/bookloversmagazi00phil"
+  }
+}

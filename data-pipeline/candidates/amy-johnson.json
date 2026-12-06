@@ -1,0 +1,195 @@
+{
+  "schemaVersion": "candidate_v1",
+  "processingVersion": "scoring_rubric_v1",
+  "slug": "amy-johnson",
+  "status": "evidence_approved",
+  "identity": {
+    "canonicalName": "Amy Johnson",
+    "aliases": [
+      "Amy Johnson Mollison",
+      "Amy Mollison",
+      "Amy Johnson (aviator)"
+    ],
+    "wikidataId": "Q2998",
+    "birthYear": 1903,
+    "deathYear": 1941,
+    "isLiving": false,
+    "era": "20th_century",
+    "nationalityCodes": [
+      "GB"
+    ],
+    "regionCode": "western_europe"
+  },
+  "classification": {
+    "occupationIds": [
+      "aviator"
+    ],
+    "fieldIds": [
+      "aviation"
+    ],
+    "impactDomains": [
+      "historical",
+      "cultural"
+    ],
+    "tagIds": [
+      "explorer",
+      "competitor"
+    ],
+    "archetypeIds": [
+      "scientific_explorer"
+    ],
+    "newTagProposals": []
+  },
+  "sources": [
+    {
+      "id": "src_amyj_wikidata",
+      "kind": "wikidata",
+      "title": "Amy Johnson (Q2998), verified live via the Wikidata API (2026-12-05): English label 'Amy Johnson', description 'pioneering English aviator (1903-1941)', Korean label 에이미 존슨, instance of human, born 1 July 1903 (a second, less precise 1904 value is also listed), died 5 January 1941. Orientation only; not used as support for any row.",
+      "url": "https://www.wikidata.org/wiki/Q2998"
+    },
+    {
+      "id": "src_amyj_gale",
+      "kind": "biography",
+      "title": "Christopher Gibb (Oxford scholar), 'Johnson, Amy (1903-1941)', Women in World History: A Biographical Encyclopedia (Gale, reproduced on Encyclopedia.com; read in full, including its bibliography of Babington-Smith, her own Skyroads of the World and the Johnson family letters). CANONICAL SIGNIFICANCE SOURCE: first woman to fly solo from England to Australia (Croydon to Darwin, 5-24 May 1930, in the second-hand Gipsy Moth Jason), then a string of record flights (Tokyo 1931 with Jack Humphreys, Cape Town 1932 and 1936, the 1933 New York attempt and the 1934 England-Australia race with Jim Mollison); first woman in Britain to qualify as a ground engineer; joined the Air Transport Auxiliary and died in the Thames Estuary on 5 January 1941. Draws heavily on her own writings and letters and on Babington-Smith's 1967 biography, so it partly tells her own account; admiring in tone but records her failed record attempt, her unease with fame and the 1933-34 setbacks.",
+      "url": "https://www.encyclopedia.com/women/dictionaries-thesauruses-pictures-and-press-releases/johnson-amy-1903-1941"
+    },
+    {
+      "id": "src_amyj_histeng",
+      "kind": "institution",
+      "title": "Nicky Hughes, 'The Extraordinary Story of Pioneering Aviator Amy Johnson', The Historic England Blog (4 January 2021; read in full, using images and material from the Amy Johnson Estate): first flying lesson in September 1928, pilot's licence in July 1929, ground engineer's licence about five months later after training under chief mechanic Jack Humphreys, the long fund-raising campaign and Lord Wakefield's backing, the 1930 flight with only a compass, ruled-line maps and no radio, the Brisbane crash during the exhausting Australian tour, the Daily Mail contract and her collapse after a month of the British publicity tour, the 1931 Japan flight, the 1936 Schiaparelli flight clothes, and joining the Air Transport Auxiliary in May 1940; describes the 1941 death as contentious (weather and fuel, a rumoured secret passenger, friendly fire). Heritage-body blog; admiring.",
+      "url": "https://heritagecalling.com/2021/01/04/the-extraordinary-story-of-pioneering-aviator-amy-johnson/"
+    },
+    {
+      "id": "src_amyj_sciencemuseum",
+      "kind": "institution",
+      "title": "Science Museum Group, blog posts 'Wonderful Miss Johnson' (Heather Bennett, 5 May 2020) and 'Amy Johnson's Birthday' (Freya Barry, 30 June 2017), with the collection record for the aircraft 'Jason I' (DH.60G Gipsy Moth G-AAAH, on display in the Flight Gallery); both posts read in full: her map route drawn with a ruler, the sandstorm landing in Iraq, the Burma monsoon landing that cost her the record, the Harmon Trophy and CBE, the 'Johnson wave', the 1932 Cape Town solo record, her election as the youngest president of the Women's Engineering Society (the blog dates it to 1934; see the IET Archives source for 1935-37), and the first London-to-Moscow-in-a-day flight with Jack Humphreys. Museum institutional blog; admiring.",
+      "url": "https://blog.sciencemuseum.org.uk/wonderful-miss-johnson"
+    },
+    {
+      "id": "src_amyj_iet",
+      "kind": "archive",
+      "title": "IET Archives blog, 'Amy Johnson - New Papers Uncovered in WES Archives' (8 December 2015; read in full): describes the 85 letters and items of her correspondence with Caroline Haslett of the Women's Engineering Society (catalogued NAEST 92/13/1), her two terms as the society's president in 1935/36 and 1936/37, her December 1934 address to members on why the Comet failed in the England-Melbourne race and the ground organisation Britain needed, the January 1935 members' debate in which she proposed that record-breaking flights no longer served a useful purpose while Jim Mollison opposed, a 1937 letter written while resting in Switzerland on her doctor's orders, and Haslett's tribute after her death. Primary-document catalogue by the archive that holds them; tribute material is admiring.",
+      "url": "https://ietarchivesblog.org/2015/12/08/amy-johnson/"
+    },
+    {
+      "id": "src_amyj_pbs",
+      "kind": "press",
+      "title": "'Amy Johnson', Fly Girls, PBS American Experience (read in full): says her first instructor told her she would never be a pilot and that she needed 16 hours of dual instruction, about twice the usual, before her first solo; that she set out for Australia with about 75 hours of flying time; that she felt a failure for not beating Hinkler's time; the abandoned January 1931 Siberia attempt that ended in a crash-landing near Warsaw; the 1932 Cape record and the 1933 crash in Connecticut; and the 1941 flight in weather that would have deterred a more cautious pilot, noting that her commander Pauline Gower's statement that she never did anything reckless was 'plainly not true' given her record. Public-television feature; the most critical-leaning of the sources.",
+      "url": "https://www.pbs.org/wgbh/americanexperience/features/flygirls-amy-johnson/"
+    },
+    {
+      "id": "src_amyj_gillies",
+      "kind": "biography",
+      "title": "Midge Gillies, 'Amy Johnson - A Brief Biography', Amy Johnson Arts Trust (read in full; by the author of the 2003 biography Amy Johnson: Queen of the Air): background in Hull and at Sheffield University, her way into Stag Lane Aerodrome, the ground engineer's licence and flying lessons paid with her father's help, the meticulously planned 1930 flight on a ruled-line direct route, the Daily Mail's 'cupboard full of frocks' headline, the ten or so songs and 'Amy Johnson wave', her exhaustion and difficulty returning to normal life, the flights with Humphreys and with Mollison, her turn to journalism, business and fashion after 1936, joining the Air Transport Auxiliary in 1940, and the accounts of her death, judging the friendly-fire theory unlikely. Biographer-written summary for the Trust; admiring.",
+      "url": "https://amyjohnsonartstrust.co.uk/?p=2491"
+    },
+    {
+      "id": "src_amyj_irishtimes",
+      "kind": "press",
+      "title": "Patrick Skene Catling, review of Midge Gillies's 'Amy Johnson: Queen of the Air' (Weidenfeld & Nicolson, 2003), The Irish Times, 2 August 2003 (read in full): calls the biography relentlessly comprehensive and says it shows her navigational errors and fuel miscalculations forcing unplanned landings, credits her with dramatising worldwide commercial aviation and the cause of women pilots, and judges that she insisted on flying alone in January 1941 when snow was forecast. Critical-leaning book review of a biography; it also reports private-life material that is not used here.",
+      "url": "https://www.irishtimes.com/news/ups-and-downs-of-a-gravity-defying-woman-1.368334"
+    },
+    {
+      "id": "src_amyj_yorkshirepost",
+      "kind": "press",
+      "title": "Phil Penfold, 'Who was Amy Johnson? We look at the story of the Hull-born aviator 80 years after her tragic death', Yorkshire Post, 23 January 2021 (read in full, with comments from Sewerby Hall museum curator Janice Smith): her pilot's and ground engineer's licences, the Harmon Trophy, Gold medals from the Royal Aero Club and Society of Engineers, her discomfort with crowds and speeches, the Moscow-in-a-day flight with Humphreys, RAF refusal of combat duty and the Air Transport Auxiliary, the January 1941 flight from Blackpool in worsening weather, Lt Cdr Walter Fletcher's drowning in the attempted rescue, and the unresolved theories about her death. Regional-newspaper heritage feature.",
+      "url": "https://www.yorkshirepost.co.uk/heritage-and-retro/heritage/who-was-amy-johnson-we-look-at-the-story-of-the-hull-born-aviator-80-years-after-her-tragic-death-3109714"
+    }
+  ],
+  "rows": {
+    "persistence": {
+      "score": 74,
+      "confidence": 0.62,
+      "evidenceType": "documented",
+      "impact": "advantage",
+      "rationale": "[src_amyj_gale, src_amyj_histeng, src_amyj_pbs, src_amyj_sciencemuseum | 1928-1936 | reference biography, heritage-body blog, public-television feature, museum blog] PBS says her first instructor told her she would never be a pilot and she needed 16 hours of dual instruction, about twice the usual, before soloing; Historic England describes the long campaign to raise money for the 1930 flight; Gale, Historic England and the Science Museum record the forced landings at Jhansi and Rangoon and the delay that cost her the record, yet she reached Darwin after 19 and a half days; Gale adds that after a failed April 1936 take-off she tried again a month later and regained the Cape records. Several distinct episodes over eight years, though most sources retell the same 1930 flight. CONCENTRATION: most sources retell the single 1930 flight, and the instructor story and the 1936 retry each rest on one source; lowered for narrative concentration."
+    },
+    "risk_tolerance": {
+      "score": 70,
+      "confidence": 0.54,
+      "evidenceType": "strong_inference",
+      "impact": "dual_edged",
+      "rationale": "[src_amyj_pbs, src_amyj_histeng, src_amyj_sciencemuseum, src_amyj_gale | 1930-1941 | public-television feature, heritage-body blog, museum blog, reference biography] She set out on the 11,000-mile flight with about 75 hours of flying time, a compass, ruled-line maps and no radio, on a deliberately direct route over desert, jungle and sea; PBS adds the abandoned winter Siberia attempt of January 1931 and says she took off in January 1941 in weather that would have deterred a more cautious pilot. Documented exposures to danger, but she herself said she did not grasp what she had taken on, so the choice was partly ignorance rather than weighed risk. CONCENTRATION: the 1930 flight dominates, and the Siberia attempt and the 1941 weather judgment rest mainly on one public-television feature; lowered."
+    },
+    "proactive_agency": {
+      "score": 68,
+      "confidence": 0.55,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_amyj_gale, src_amyj_histeng, src_amyj_gillies | 1928-1930 | reference biography, heritage-body blog, biographer's summary] After a London solicitor's-office job she went to Stag Lane Aerodrome, joined the London Aeroplane Club, and by asking for a job in the workshop got herself apprenticed to the ground engineers; she then campaigned for money and obtained Lord Wakefield's backing and her father's help to buy the Moth, and fixed the May 1930 departure deadline herself. Each step is recorded by more than one source. CONCENTRATION: the workshop-apprenticeship detail comes from her own recollection as retold in one reference biography; lowered."
+    },
+    "mastery_orientation": {
+      "score": 64,
+      "confidence": 0.5,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_amyj_gale, src_amyj_histeng, src_amyj_sciencemuseum, src_amyj_iet | 1929-1934 | reference biography, heritage-body blog, museum blog, archive blog] She trained under the club's chief mechanic Jack Humphreys and became the first British woman to hold a ground engineer's licence (December 1929), pestering the club to learn why engines faltered and how instruments worked; in December 1934 she addressed the Women's Engineering Society on why the Comet failed and on the ground organisation Britain needed. Mentor Humphreys's judgment that she was a born engineer appears only in Historic England's retelling, and she was described by her instructors as never a natural pilot. SELF-CALIBRATION (agent): the born-engineer judgment is a single retelling and the 1934 address is about racing organisation rather than craft; lowered."
+    },
+    "competitiveness": {
+      "score": 62,
+      "confidence": 0.5,
+      "evidenceType": "strong_inference",
+      "impact": "dual_edged",
+      "rationale": "[src_amyj_gale, src_amyj_pbs, src_amyj_sciencemuseum, src_amyj_iet | 1930-1936 | reference biography, public-television feature, museum blog, archive blog] She set out to beat Bert Hinkler's England-Australia time and felt a failure when she did not (PBS); she wrote that she was trying to beat her husband's Cape record 'just as a sporting effort' and did so by eleven hours (PBS, Gale); she entered the 1934 England-Australia race and regained the Cape records in 1936. Against this, in January 1935 she proposed a members' debate motion that record flights no longer served a useful purpose (IET Archives), so the drive was strong but she questioned its value. SELF-CALIBRATION (agent): the eleven-hour margin and her feeling of failure each rest on one source, and her 1935 debate motion cuts the other way; lowered."
+    },
+    "impact_motivation": {
+      "score": 60,
+      "confidence": 0.46,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_amyj_gale, src_amyj_iet, src_amyj_irishtimes | 1930-1937 | reference biography, archive blog, book review] She is quoted saying that she wanted it to be recognised that women can do such things; she served two terms as president of the Women's Engineering Society (1935-37), using its meetings to press for better ground organisation for aviation; the Irish Times reviewer credits her with advancing equal rights for women pilots. The quotation is her own and the lobbying is documented in the society's papers, but the evidence is about a few years of advocacy. SELF-CALIBRATION (agent): the central quotation is her own words and the advocacy covers a few years; lowered."
+    },
+    "planning_orientation": {
+      "score": 54,
+      "confidence": 0.4,
+      "evidenceType": "inference",
+      "impact": "dual_edged",
+      "rationale": "[src_amyj_gale, src_amyj_gillies, src_amyj_sciencemuseum, src_amyj_irishtimes | 1930-1941 | reference biography, biographer's summary, museum blog, book review] Gale and Gillies call the 1930 flight meticulously planned (fuel and oil laid on at stops, a ruled-line direct route), and she argued in 1934-35 for better ground organisation; but she was forced to land when fuel ran short at Jhansi (Gale), the Irish Times review says the biography shows navigational errors and fuel miscalculations, and PBS notes the risks she took. The evidence points in both directions, so the score sits near the middle. SELF-CALIBRATION (agent): evidence is mixed and the counter-evidence comes partly from a reviewer's summary of a biography; confidence lowered."
+    },
+    "resourcefulness": {
+      "score": 54,
+      "confidence": 0.4,
+      "evidenceType": "inference",
+      "impact": "advantage",
+      "rationale": "[src_amyj_gale, src_amyj_gillies | 1930 | reference biography, biographer's summary] After the Iraqi sandstorm landing she covered the engine and sat on the tail to stop the machine blowing away; in Java she repaired torn wing fabric with sticking plaster; in Burma local people supplied a strut and shirts to recover the wing (Gale, Gillies). Most of the detail comes from her own accounts as retold by one reference biography, and several repairs were done by others, so this is a modest signal. CONCENTRATION: the improvisations come from her own accounts retold in one reference biography and several repairs were done by others; lowered."
+    }
+  },
+  "localization": {
+    "displayNames": {
+      "ko-KR": "에이미 존슨"
+    }
+  },
+  "provenance": {
+    "createdAt": "2026-12-05T00:00:00Z",
+    "updatedAt": "2026-12-06T00:00:00Z",
+    "processedBy": "agent",
+    "notes": "portrait_preflight: PLAUSIBLE (Stage B) / lead did NOT survive as the shipped file: the SLQ Thiel negatives show Johnson small in street and crash scenes and their holder records were never opened; the lead's fallback, the State Library of NSW Hood plate, was shipped after the holder record was read. PORTRAIT: SLNSW ON 145/Vol. 01/Item 31 'Studio portrait of Amy Johnson' (holder old-catalogue item, series and fonds records read through Internet Archive snapshots because archival.sl.nsw.gov.au and the new catalogue were unreachable or 403 from the research client; this is a network/bot-wall failure, not a rights conflict). Holder records state no rights restriction; the series record names Sam Hood (1872-1953) as creator and says Ted Hood compiled the contents list; Wikimedia Commons credits Ted Hood (1911-2000), a creator discrepancy not resolved by the holder records. Date: holder range 1927-1931, note refers to the May 1930 flight. Sitter: holder title and series (items 30-50 are Amy Johnson); sibling item 35 carries a handwritten plate caption 'Frank Follett & Amy Johnson'; the face matches the captioned postcard 'Miss Amy Johnson, C.B.E.'; item 31 itself has no inscription. Terms: SLNSW copyright page read (out-of-copyright catalogue material freely reusable with acknowledgement). Rights: Australian photographs made before 1955 are out of copyright; US status not independently established (publication of this plate is undocumented), and Commons also carries a Library-confirmed CC BY-SA 3.0 AU permission whose ticket could not be read, with a boilerplate 'paid employee of the Library' claim that does not fit a Hood studio photograph. Kind likeness. Not used: NLA Fairfax Mascot negative (NLA record behind a bot wall, not bypassed), Fretwell waving profile (not a face portrait), NPG Bassano 1932 (fee for commercial reuse), BnF Gallica Mondial 1932 (holder fee terms), Our Generation 1938 (US not public domain). IDENTITY: QID Q2998 verified live 2026-12-05 (human; English description pioneering English aviator 1903-1941; ko label 에이미 존슨; kowiki title 에이미 존슨); Wikidata lists two birth values (1 July 1903 and 1904), 1903 follows the biographies. REGION western_europe (British precedent). ATTRIBUTION: attributable (dated flights, her own writings and letters, an archive of her correspondence, independent museum and press accounts). Non-self behavioural sources: IET archive papers and Haslett tribute, Historic England, PBS, Irish Times review of Gillies. Wikipedia read for orientation only and not cited. Private-life material in the Gillies review (relationships, family illness, health) was deliberately not used. Disputed: circumstances of her 1941 death (weather and fuel most likely; friendly fire and a secret passenger are speculation); year she joined the Air Transport Auxiliary (1939 in Gale, May 1940 in Historic England and Gillies; not carded); WES presidency start (1934 in the Science Museum blog, 1935 in the IET archive; the IET date is used). SELF-CALIBRATION: all eight rows lowered (7 scores, 8 confidences), none raised; see handback. PORTRAIT RETRY (Roster73 bounded retry): the SLNSW Hood plate (creator Sam Hood vs Ted Hood unresolved, no documented publication, US status unverified) was replaced by the SLQ copy print of the Queenslander plate of 5 June 1930, whose holder record documents first publication in 1930 and states 'Out of copyright, free to use'; sitter identified by the holder's title and subject heading 'Johnson, Amy (Portraits)' and matches the other 1930 Brisbane photographs of her; the old Hood file was deleted. Caveats: newspaper halftone (lightly blurred to suppress the screen), photographer not credited, she is shown mid-gesture (not a studio pose)."
+  },
+  "portrait": {
+    "status": "found",
+    "url": "/portraits/amy-johnson-queenslander-1930.jpg",
+    "width": 811,
+    "height": 1000,
+    "source": "Photograph 'Aviator Amy Johnson waves to the crowd after landing at, Brisbane, 1930' (she smiles with one fist raised, holding a bouquet, on her arrival at Brisbane on 29 May 1930), reproduced as a halftone plate in The Queenslander, Brisbane, 5 June 1930; State Library of Queensland (John Oxley Library) copy print, negative number 196480, digitised 2005 (viewer record IE2837207, handle 10462/deriv/115186; catalogue record 99184004767202061: 'Copied and digitised from an image in The Queenslander, 5 June 1930'; subject 'Johnson, Amy (Portraits)'). The file is the library's own public IIIF image (6000 x 3855 pixels), cropped to the figure at head, raised arm and bouquet, lightly blurred to suppress the printing screen of the newspaper halftone, converted to greyscale and scaled down to 811 x 1000 (the crop is 1500 x 1850 source pixels, so no upscaling).",
+    "license": "Public domain / out of copyright: first published in The Queenslander (Brisbane) on 5 June 1930, per the State Library of Queensland catalogue note. Australia: a photograph taken in 1930 (before 1 January 1955) is out of copyright; the SLQ item record states 'Out of copyright' and 'You are free to use without permission. Please attribute the State Library of Queensland', and the library's copyright page says many of its digitised photographs are out of copyright and may be copied without permission. United States: published in 1930, so in the public domain (works published before 1931). The individual photographer is not named in the holder record (the studio-sibling plate in the same issue is credited to F. W. Thiel / Thiel Studios, but this one is credited only to The Queenslander).",
+    "licenseUrl": "https://www.slq.qld.gov.au/home/copyright",
+    "attribution": "Aviator Amy Johnson waves to the crowd after landing at, Brisbane, 1930; photographer not credited; halftone from The Queenslander, 5 June 1930; State Library of Queensland, John Oxley Library, negative number 196480 (cropped, lightly blurred, greyscale, downscaled)",
+    "attributionUrl": "https://collections.slq.qld.gov.au/viewer/IE2837207",
+    "creator": "Photographer not credited in the holder record; published in The Queenslander (Brisbane), 5 June 1930",
+    "date": "29 May 1930 (taken on her arrival in Brisbane); published 5 June 1930",
+    "kind": "likeness",
+    "sourcePageUrl": "https://onesearch.slq.qld.gov.au/nde/fulldisplay?vid=61SLQ_INST:SLQ_NDE&docid=alma99184004767202061",
+    "portraitTermsChecked": {
+      "checked": true,
+      "url": "https://collections.slq.qld.gov.au/viewer/IE2837207; https://www.slq.qld.gov.au/home/copyright",
+      "conclusion": "Item record: Copyright status 'Out of copyright', conditions 'You are free to use without permission. Please attribute the State Library of Queensland'; content policy open to everyone; SLQ copyright page confirms out-of-copyright digitised photographs may be copied without permission and asks for acknowledgement. No restriction."
+    },
+    "ageOnlyPath": {
+      "earliestPublication": "5 June 1930, The Queenslander, Brisbane, Australia (documented in the SLQ catalogue note)",
+      "jurisdiction": "Australia (photograph taken before 1955, out of copyright) and United States (published 1930, before 1931, public domain)",
+      "creatorDeath": "unknown (photographer not credited)",
+      "itemRightsStatement": "Out of copyright. You are free to use without permission. Please attribute the State Library of Queensland.",
+      "holderPolicyChecked": true
+    }
+  }
+}

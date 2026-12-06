@@ -1,0 +1,175 @@
+{
+  "schemaVersion": "candidate_v1",
+  "processingVersion": "scoring_rubric_v1",
+  "slug": "henry-ossawa-tanner",
+  "status": "evidence_approved",
+  "identity": {
+    "canonicalName": "Henry Ossawa Tanner",
+    "aliases": [
+      "Henry O. Tanner",
+      "H. O. Tanner"
+    ],
+    "wikidataId": "Q1374436",
+    "birthYear": 1859,
+    "deathYear": 1937,
+    "isLiving": false,
+    "era": "20th_century",
+    "nationalityCodes": [
+      "US"
+    ],
+    "regionCode": "north_america"
+  },
+  "classification": {
+    "occupationIds": [
+      "painter"
+    ],
+    "fieldIds": [
+      "art"
+    ],
+    "impactDomains": [
+      "artistic",
+      "cultural"
+    ],
+    "tagIds": [
+      "overcame_adversity",
+      "mentor"
+    ],
+    "archetypeIds": [
+      "creative_creator"
+    ],
+    "newTagProposals": []
+  },
+  "sources": [
+    {
+      "id": "src_tanner_wikidata",
+      "kind": "wikidata",
+      "title": "Henry Ossawa Tanner (Q1374436), verified live via the Wikidata API (2026-12-06): label 'Henry Ossawa Tanner', English description 'African-American painter (1859-1937)', instance of human, born 21 June 1859, died 24/25 May 1937 (two values), citizen of the United States, occupations include painter. No Korean label and no Korean Wikipedia article. Orientation only; not used as support for any row.",
+      "url": "https://www.wikidata.org/wiki/Q1374436"
+    },
+    {
+      "id": "src_tanner_saam",
+      "kind": "institution",
+      "title": "Smithsonian American Art Museum, artist biography 'Henry Ossawa Tanner' (museum page reproducing curatorial essays by Lynda Roscoe Hartigan for the National Museum of American Art; read in full). CANONICAL SIGNIFICANCE SOURCE: calls him the most distinguished African-American artist of the nineteenth century and the first of his race to achieve international acclaim; born 1859 in Pittsburgh, the son of an African Methodist Episcopal minister who later became a bishop; apprenticed to a flour business, which made him seriously ill; enrolled at the Pennsylvania Academy of the Fine Arts in 1880 where Thomas Eakins most influenced him; photography gallery and teaching in Atlanta (1888-90) that barely paid living costs; the 1890 Cincinnati show sold nothing and his patrons the Hartzells bought the whole collection, which paid for his January 1891 sailing; stayed in Paris (Academie Julian under Laurens and Benjamin-Constant); The Banjo Lesson (1893) and The Thankful Poor (1894); Brittany summers; honorable mention at the Salon for Daniel in the Lion's Den; the French state bought the Resurrection of Lazarus and Rodman Wanamaker financed the first Holy Land trip (1897); silver medals (1900, 1901), Legion of Honor (1923), first African American full academician of the National Academy of Design (1927); young Black artists visited him in Paris. Cautions: he avoided avant-garde developments after 1900, did not align with the Harlem Renaissance, and believed he could not fulfil his potential while fighting discrimination in America; the page dates some events loosely ('may have made' sketches). An admiring museum essay, but factual and dated.",
+      "url": "https://americanart.si.edu/artist/henry-ossawa-tanner-4742"
+    },
+    {
+      "id": "src_tanner_artstory",
+      "kind": "press",
+      "title": "The Art Story, 'Henry Ossawa Tanner' (non-profit art-history site; article with biography, works and legacy sections, read in full). Draws on curator Anna O. Marley, biographer Marcia Mathews, Marcus Bruce and Hélène Valance: Eakins' mutual respect and his early influence (he bought a sheep as a model); the flour-mill apprenticeship; Atlanta photography studio that failed almost as soon as it opened; Paris from 1891, Brittany summers; Salon debut with Daniel in the Lions' Den (1896, now lost) and the milestone Resurrection of Lazarus (1897 medal, state purchase); Rodman Wanamaker's sponsored Holy Land trips, then North Africa from about 1910; the artists' colony at Etaples; wartime work in 1917 as a lieutenant in the American Red Cross Farm Service Bureau and from 1918 as a sketching artist in the Bureau of Publicity; death of his wife in 1925 and his care for his son; mentoring of young Black artists such as Palmer Hayden and William H. Johnson; notes that some critics have faulted his distance from Black culture and that his Salome remains unexplained. Secondary synthesis; admiring in tone, with some critical notes.",
+      "url": "https://www.theartstory.org/artist/tanner-henry-ossawa/"
+    },
+    {
+      "id": "src_tanner_pafa",
+      "kind": "institution",
+      "title": "Pennsylvania Academy of the Fine Arts, exhibition page 'Henry Ossawa Tanner: Modern Spirit' (2012, curated by Anna O. Marley; page read in full). States that he studied at PAFA from 1879 to 1885 and describes the exhibition's themes: his Philadelphia upbringing, success as an expatriate at the highest levels of the international art world, his role as leader of an artists' colony in rural France, his contributions in aid of American servicemen to Red Cross efforts in France in the First World War, his modernist renewal of religious painting, his Holy Land and North African pictures, and the technical and scientific experimentation in his work (a first technical study by Brian Baade and Amber Kerr-Allison with the Smithsonian's Lunder Conservation Center). Institutional exhibition copy by his alma mater: promotional, but names specific activities.",
+      "url": "https://www.pafa.org/exhibitions/henry-ossawa-tanner-modern-spirit"
+    },
+    {
+      "id": "src_tanner_whyy",
+      "kind": "press",
+      "title": "WHYY (Philadelphia public media), 'Celebrating Henry Ossawa Tanner's legacy of art, inspiration' (arts article on the PAFA show, read in full). Quotes curator Anna Marley and Tanner's great-nephew Lewis Tanner Moore: Eakins saw his talent; after struggling to make a living (a brief photography studio in Atlanta) he moved to Paris as other serious American painters did; he was judged on his work there; remained devout all his life; Marley calls him the most talented religious painter of his generation who made religious art modern, and says his few paintings of African-American subjects, including The Banjo Lesson, were not well received in the Paris salons; the family says he may not have wanted the label 'father of African American art'. Journalism with curator and family voices.",
+      "url": "https://whyy.org/articles/celebrating-henry-ossawa-tanners-legacy-of-art-inspiration"
+    },
+    {
+      "id": "src_tanner_houston",
+      "kind": "press",
+      "title": "Houston Press, 'An American Artist' (22-28 November 2012; critic's review of the Museum of Fine Arts, Houston showing of 'Modern Spirit', read in full). Independent critical-appreciative review: recounts that at 13 he decided to become an artist after seeing a painter in Fairmount Park, that some Philadelphia teachers refused him because he was Black before he studied with Eakins, that Paris, 'while not devoid of racism', was a more welcoming place, that The Resurrection of Lazarus was shown at the 1897 Salon, won third place and was bought by the French government, and that his Symbolist-influenced work after 1900 is among his strongest; warns against projecting racial readings onto his work that he might have resented.",
+      "url": "https://www.houstonpress.com/arts/an-american-artist-6596340/"
+    },
+    {
+      "id": "src_tanner_worldswork",
+      "kind": "archive",
+      "title": "Henry O. Tanner, 'The Story of an Artist's Life', two instalments (I and II 'Recognition') in The World's Work, vol. 18 (June and July 1909; read in full through the Internet Archive scans of the periodical). His own account, used only to corroborate and add detail: the flour-business illness; Eakins' advice to make the study 'better or worse, no middle ground'; the unsold Atlanta and Cincinnati efforts; going to Paris in January 1891; his Salon discovery, a refusal and a skied picture before the 1896 honorable mention; his account of earning and spending in Paris (about $365 a year, typhoid, a hospital stay); his refusal to return home to paint 'American subjects' at the cost of a newspaper correspondent job; the Lazarus sale to the French state and the Holy Land trips funded by a Philadelphia friend. Self-report, written at the height of his reputation; it is not treated as independent evidence.",
+      "url": "https://archive.org/details/sim_worlds-work_1909-07_18_3"
+    },
+    {
+      "id": "src_tanner_aaa",
+      "kind": "archive",
+      "title": "Archives of American Art, Smithsonian Institution, finding aid 'Henry Ossawa Tanner papers, 1860s-1978, bulk 1890-1937' (read in full). Describes the papers (correspondence with family, friends, patrons and galleries, photographs of his Paris studio and his home at Trepied, writings, medals) donated by his son Jesse O. Tanner and gives a short biography; confirms he was born in Pittsburgh to Benjamin Tucker Tanner and Sarah Miller Tanner, who had been enslaved, and studied under Eakins. Archival description; used for identity and provenance context, not for any score.",
+      "url": "https://www.aaa.si.edu/collections/henry-ossawa-tanner-papers-9229"
+    },
+    {
+      "id": "src_tanner_yale",
+      "kind": "institution",
+      "title": "Yale-New Haven Teachers Institute, curriculum unit 'Seven Famous African-American Masters of American Art' (Maxine E. Davis, 1993), section on Henry Ossawa Tanner (read in full). A teacher-written classroom summary that is more critical than the museum sources: says he did not heed Eakins' advice to stay in America, that he was unhappy at Clark College, that he 'remained an expatriate for forty-five years' and became 'a studio recluse' after sensational publicity about his race. Mostly unsourced and partly at odds with the museum biographies (for example on teachers and honors), so it is kept only as a counter-voice and supports no score.",
+      "url": "https://teachersinstitute.yale.edu/curriculum/units/1993/4/93.04.09/5"
+    }
+  ],
+  "rows": {
+    "persistence": {
+      "score": 68,
+      "confidence": 0.56,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_tanner_saam, src_tanner_worldswork, src_tanner_artstory, src_tanner_houston | 1877-1897 | museum biography, his own 1909 memoir, art-history site, critic's review] The museum biography records that the flour-mill work made him seriously ill and he went back to painting, that the Atlanta photography venture barely covered living costs and that no picture sold at the 1890 Cincinnati show; his memoir adds that his first Salon entry was refused, a later one was hung too high to be noticed and that he had typhoid in Paris on a budget of about $365 a year, yet he stayed and won an honorable mention in 1896; the critic notes some teachers refused him because he was Black. Continued work through repeated setbacks is documented, but most of the Paris detail is his own account, and patrons and family kept him going. CONCENTRATION_CHECK (agent): lowered from 72 / 0.62 to 68 / 0.56 because the Paris years rest largely on his own memoir and the museum biography."
+    },
+    "mastery_orientation": {
+      "score": 64,
+      "confidence": 0.5,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_tanner_worldswork, src_tanner_artstory, src_tanner_pafa, src_tanner_saam | 1881-1897 | his own 1909 memoir, art-history site, exhibition page, museum biography] He recalls Eakins' demand to 'get it better, or get it worse', and that he bought a goose and a sheep to paint from and modelled lions at the Jardin des Plantes before Daniel in the Lions' Den; the art-history site (quoting curator Anna Marley) says he was devoted to animal painting under Eakins and moved from marine scenes to figures, and the exhibition page points to technical study of his methods. Sustained work on technique is plausible, but the specific anecdotes are his own and a curator's summary, and an academy training is expected of a painter. CONCENTRATION_CHECK (agent): lowered from 68 / 0.55 to 64 / 0.50 because the concrete study habits come from his memoir and one curatorial family."
+    },
+    "adaptability": {
+      "score": 60,
+      "confidence": 0.48,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_tanner_saam, src_tanner_artstory, src_tanner_pafa | 1888-1918 | museum biography, art-history site, exhibition page] He moved between settings and kinds of work: photography and drawing classes in Atlanta and the North Carolina mountains, Paris, Brittany summers, Holy Land and North African trips that widened his subjects, and in 1917 an American Red Cross role leading a vegetable garden at a military hospital before sketching for its publicity bureau. The moves are documented by independent summaries; many were prompted by money, health or patrons and the war role is described by one site and the exhibition page. SELF-CALIBRATION (agent): lowered from 62 / 0.50 to 60 / 0.48 because several relocations were driven by circumstance and the wartime evidence is thin."
+    },
+    "proactive_agency": {
+      "score": 58,
+      "confidence": 0.46,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_tanner_saam, src_tanner_worldswork, src_tanner_artstory | 1888-1896 | museum biography, his own 1909 memoir, art-history site] He sold his photograph gallery to work in the mountains, taught drawing in Atlanta, put his ambition for study abroad to his patrons, who arranged the Cincinnati show, and in Paris pursued Salon entry after first seeing the Salon crowds; in his memoir he also describes giving up a paid correspondent job rather than come home to paint 'American subjects'. The museum biography and the art-history site document the moves; the initiative behind them is mostly in his own telling. CONCENTRATION_CHECK (agent): lowered from 62 / 0.52 to 58 / 0.46 because the self-directed steps are mostly from his memoir."
+    },
+    "risk_tolerance": {
+      "score": 52,
+      "confidence": 0.42,
+      "evidenceType": "strong_inference",
+      "impact": "neutral",
+      "rationale": "[src_tanner_saam, src_tanner_worldswork | 1888-1891 | museum biography, his own 1909 memoir] He left a failing photography business, sailed for Europe in January 1891 intending to study in Rome and instead stayed in Paris, living on a very small budget; the museum biography notes his patrons bought his unsold Cincinnati collection to pay for the voyage, so the exposure was cushioned. Documented by two sources but by a single family of facts, and softened by patronage, so the lean is slight. CONCENTRATION_CHECK (agent): lowered from 56 / 0.46 to 52 / 0.42 because the Paris decision is documented mainly by one biography family and by his memoir, and it was patron-funded."
+    },
+    "experimentation": {
+      "score": 58,
+      "confidence": 0.46,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_tanner_pafa, src_tanner_artstory, src_tanner_saam | 1893-1930 | exhibition page, art-history site, museum biography] The exhibition page highlights technical and scientific experimentation in his work, supported by a technical study of his materials and methods; the art-history site describes his willingness to move between realism, symbolism, impressionist-influenced light and orientalist subjects, and the museum biography says he later abandoned his subdued palette under impressionist influence. The pattern is documented by three summaries that draw on the same curatorial scholarship; he also avoided the avant-garde after 1900, which limits the score."
+    },
+    "impact_motivation": {
+      "score": 52,
+      "confidence": 0.4,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_tanner_artstory, src_tanner_pafa, src_tanner_saam | 1917-1930s | art-history site, exhibition page, museum biography] In 1917 he took an American Red Cross lieutenant's role to build a vegetable garden around a military hospital so recovering soldiers could help grow food, and later sketched for its publicity bureau; he met and advised young Black artists who visited him in Paris, such as Palmer Hayden and William H. Johnson. The service is documented by one biographer's account and the exhibition page; the mentoring by a general museum line and the same site. CONCENTRATION_CHECK (agent): lowered from 56 / 0.44 to 52 / 0.40 because wartime service and mentoring each rest on one curatorial or biographical family."
+    }
+  },
+  "localization": {
+    "displayNames": {
+      "ko-KR": "헨리 오사와 태너"
+    }
+  },
+  "portrait": {
+    "status": "found",
+    "url": "/portraits/henry-ossawa-tanner-unknown-1909.jpg",
+    "width": 687,
+    "height": 1000,
+    "source": "Full-page halftone photograph of Henry O. Tanner printed in The World's Work, vol. 18 no. 3 (New York: Doubleday, Page & Company, July 1909), under the printed caption 'MR. H. O. TANNER, AN AMERICAN WHOSE RELIGIOUS PICTURES HAVE WON HIM FAME' with the cross-reference 'See page 11769' (the first page of his own article in the same issue); the issue's contents page lists 'full-page portraits of ... Mr. H. O. Tanner'. Seen on page image 9 of the Internet Archive microfilm scan sim_worlds-work_1909-07_18_3 (native page image 2764 x 4068); the file is a 687 x 1000 pixel greyscale crop of the photograph area only, downscaled from a 2008 x 2924 native crop (not upscaled). The print has moire and halftone grain.",
+    "license": "Public domain in the United States: first published in New York in July 1909 (published before 1 January 1931); photograph carries no photographer credit and no copyright line on its page; the Internet Archive scan states no rights of its own and is not relied on as a rights basis",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "attribution": "Photographer unknown; printed in The World's Work, July 1909, vol. 18, no. 3 (Doubleday, Page & Company, New York); Internet Archive scan of the periodical (microfilm); cropped to the photograph.",
+    "attributionUrl": "https://archive.org/details/sim_worlds-work_1909-07_18_3",
+    "creator": "Unknown photographer (published by Doubleday, Page & Company, New York)",
+    "date": "published July 1909 (photograph made before then; Tanner aged about 50)",
+    "kind": "likeness",
+    "sourcePageUrl": "https://archive.org/details/sim_worlds-work_1909-07_18_3"
+  },
+  "provenance": {
+    "createdAt": "2026-12-06T00:00:00Z",
+    "updatedAt": "2026-12-06T00:00:00Z",
+    "processedBy": "agent",
+    "notes": "portrait_preflight (Roster73 Stage B): STRONG; the lead (Commons 'Henry Ossawa Tanner 1903.png', an illustrator's drawing by V. Floyd Campbell in The Booklovers Magazine, July 1903, printed caption never seen) was NOT used; REPLACED by the Stage B fallback route 1, a real photograph, re-verified at the periodical itself: I downloaded the Internet Archive microfilm scan of The World's Work, July 1909 (sim_worlds-work_1909-07_18_3), found the full-page portrait on scan page 9 with the printed caption 'MR. H. O. TANNER, AN AMERICAN WHOSE RELIGIOUS PICTURES HAVE WON HIM FAME' and the cross-reference 'See page 11769' (the start of Tanner's own article in that issue; the contents page lists 'full-page portraits of ... Mr. H. O. Tanner'). The cover page names Doubleday, Page & Company, New York, as publisher (the Internet Archive publisher field 'Open Court' is wrong and not used). Other portraits in that issue carry photographer credit lines; Tanner's carries none, so the photographer is unknown and no copyright line is printed. Rights basis is the underlying 1909 US periodical (published before 1 January 1931, so public domain in the United States; photographer unknown, so any life-based term cannot be computed, but an anonymous work first published in 1909 is well past 70 years from publication everywhere relevant); the Internet Archive item states no rights of its own and was not relied on; no institutional holder is involved (no holder terms to read). File: 687 x 1000 greyscale crop of the photograph area from the native 2764 x 4068 page image (cropped to 2008 x 2924, downscaled, never upscaled); moire and halftone grain visible. Kind: likeness (contemporary photograph of him at about 50). The 1903 Campbell drawing and the AIC oil portrait by Hermann Dudley Murphy (c. 1896, not read, bot wall) were not used. PREFLIGHT: QID VERIFIED LIVE (2026-12-06) Q1374436 label 'Henry Ossawa Tanner', description 'African-American painter (1859-1937)', human, born 21 June 1859, died 24/25 May 1937, citizen of the United States; no Korean label or Korean Wikipedia article, so the Korean name is a transliteration flagged for lead review. REGION north_america (US). ERA 20th_century (career 1891-1937; born 1859). ATTRIBUTION: attributable (dated works, records and his own dated memoir corroborated by museum biographies). SOURCES READ: Smithsonian American Art Museum biography (canonical), The Art Story, PAFA exhibition page, WHYY article, Houston Press review, Tanner's own 1909 World's Work memoir (self, corroboration only), Archives of American Art finding aid, a Yale teachers' unit (counter-voice, unsupported scores). Not opened or blocked: Metropolitan Museum essay, National Gallery of Art, Britannica, Musee d'Orsay, Art Institute of Chicago (403 or script walls). The 1893 Philadelphia visit is dated 1893 by the museum biography but its place in the sequence is unclear in the White House copy of the same text, so it is not carded; the Banjo Lesson place of painting (Paris vs Philadelphia) differs between sources and is not carded. Sparse 7-row profile by design (no creative-originality row because achievement-based claims would be outcome-led; no conflict row because avoidance of confrontation over discrimination would blame the sitter for circumstances he did not choose). Self-calibration and concentration checks lowered six rows (see handback). Historical complexity: none materially harmful found; criticism that he distanced himself from Black culture is an interpretive debate, not conduct."
+  }
+}
