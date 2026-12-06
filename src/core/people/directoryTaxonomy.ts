@@ -122,7 +122,7 @@ export const PROFESSION_CATEGORIES: readonly ProfessionCategory[] = [
   {
     id: "arts_culture",
     labelKey: "people.directory.profession_category.arts_culture",
-    fieldIds: ["literature", "music", "jazz", "art", "film", "design", "architecture", "dance", "journalism"],
+    fieldIds: ["literature", "music", "jazz", "art", "film", "design", "architecture", "dance", "performing_arts", "journalism"],
   },
   {
     id: "leadership_society",

@@ -1,0 +1,193 @@
+{
+  "schemaVersion": "candidate_v1",
+  "processingVersion": "scoring_rubric_v1",
+  "slug": "granville-t-woods",
+  "status": "evidence_approved",
+  "identity": {
+    "canonicalName": "Granville T. Woods",
+    "aliases": [
+      "Granville Woods",
+      "Granville Tailer Woods"
+    ],
+    "wikidataId": "Q3115447",
+    "birthYear": 1856,
+    "deathYear": 1910,
+    "isLiving": false,
+    "era": "19th_century",
+    "nationalityCodes": [
+      "US"
+    ],
+    "regionCode": "north_america"
+  },
+  "classification": {
+    "occupationIds": [
+      "inventor",
+      "engineer"
+    ],
+    "fieldIds": [
+      "technology",
+      "engineering"
+    ],
+    "impactDomains": [
+      "technological",
+      "engineering",
+      "innovation"
+    ],
+    "tagIds": [
+      "innovator",
+      "self_taught",
+      "overcame_adversity"
+    ],
+    "archetypeIds": [
+      "technical_innovator"
+    ],
+    "newTagProposals": []
+  },
+  "sources": [
+    {
+      "id": "src_woods_wikidata",
+      "kind": "wikidata",
+      "title": "Granville T. Woods (Q3115447), verified live via the Wikidata API (2026-12-02): English label 'Granville Tailer Woods', description 'American inventor', instance of human, born 1856-04-23, died 1910-01-30, citizen of the United States, no Korean label and no Korean Wikipedia article. Orientation only; not used as support for any row.",
+      "url": "https://www.wikidata.org/wiki/Q3115447"
+    },
+    {
+      "id": "src_woods_gale",
+      "kind": "biography",
+      "title": "'Woods, Granville T.', Encyclopedia of World Biography (Gale), reproduced on Encyclopedia.com (read in full). CANONICAL SIGNIFICANCE SOURCE and the fullest critical account: a self-taught Black inventor of the late nineteenth century who 'contributed key inventions' to railroad braking, electric railways, telephony and telegraphy; it follows the research of the biographer Rayvon Fouché (census records, a death certificate, 1890s journalism and about 3,000 pages of patent-interference testimony): his Synchronous Multiplex Railway Telegraph (patented 1887) after a priority contest with Lucius J. Phelps, the sale of his telegraphony rights to Bell, repeated lawsuits against backers, the 1890s move to New York, the American Engineering Company quarrel with James Zerbe and the libel suit, and about 20 patents from 1900 to 1907 mostly assigned to General Electric and Westinghouse through H. Ward Leonard. It states that Fouché found his birthplace to be Australia, not Ohio, that many early-life details are contradictory, that his racism-versus-business-failure troubles are an open question, and that Fouché disputes the often-repeated claim that he invented the third rail. Reference biography built on one scholar's research; balanced, with its own caveats.",
+      "url": "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/woods-granville-t"
+    },
+    {
+      "id": "src_woods_simmons",
+      "kind": "biography",
+      "title": "William J. Simmons, 'Granville T. Woods, Esq.' (chapter V of Men of Mark: Eminent, Progressive and Rising, Cleveland: Geo. M. Rewell & Co., 1887, pp. 106-112; Google Books scan via the Internet Archive, OCR text read). CONTEMPORARY source written while he was alive and partly from his own account of his career (so the early-life timeline is self-reported and later disputed); it quotes the Scientific American on the induction railway telegraph and Cincinnati papers praising him, and states that the Patent Office had twice declared him prior inventor of the induction railway telegraph as against a claim by Edison (the chapter also names a 'Woods vs. Phelps' interference), and that the Edison and Phelps company was negotiating a consolidation with the Woods Railway Telegraph company. Biographical sketch by a Black clergyman-editor in an anthology of Black achievers; admiring.",
+      "url": "https://archive.org/details/menmarkeminentp00turngoog"
+    },
+    {
+      "id": "src_woods_dubois",
+      "kind": "press",
+      "title": "W. E. B. Du Bois, 'Possibilities of the Negro: The Advance Guard of the Race', The Booklovers Magazine, vol. 2 no. 1 (July 1903), pp. 3-15 (Internet Archive scan, OCR text read). Contemporary magazine essay profiling ten living Black Americans with portraits, including Woods as 'electrician': says he had patented thirty-five devices beginning with a steam boiler furnace in 1884, including four kinds of telegraphing apparatus, four electric railway improvements, two electric brakes, a telephone system, a battery and a tunnel construction, that his telephone transmitter was assigned to the Bell company, and that his electrical controller system was used on the Manhattan Elevated Railway. Independent of the Fouché research; short on behavior, and its age statement for Woods does not match other sources.",
+      "url": "https://archive.org/details/bookloversmagazi00phil"
+    },
+    {
+      "id": "src_woods_patents",
+      "kind": "archive",
+      "title": "United States Patent Office records (Google Patents scans, text read): No. 315,368, 'Apparatus for transmission of messages by electricity' (filed 9 April 1884, granted 7 April 1885, assigned to the American Bell Telephone Company); No. 373,383, static-conduction telegraphy for moving trains (filed 3 November 1886, granted 15 November 1887); No. 373,915, induction-telegraph systems (granted 29 November 1887, assigned by mesne assignments to the Woods Electric Company); No. 687,098, 'Electric railway' (filed 29 June 1900, granted 19 November 1901, assigned to General Electric Company). Primary documents showing what he claimed and to whom he assigned it; they prove authorship of these filings but say nothing about priority disputes or finances.",
+      "url": "https://patents.google.com/patent/US373915"
+    },
+    {
+      "id": "src_woods_aps",
+      "kind": "press",
+      "title": "Tess Joosse, 'Granville Woods Patents Induction Telegraph', APS News, This Month in Physics History (American Physical Society, October 2023; read in full). Science-news retelling built on Fouché's book: his early-1881 design of a railway induction telegraph, the smallpox that stopped him in August 1881, the 1885 Scientific American article on Phelps's system, his own filing in May 1885, funding from a local dentist and a ten-foot model track tested by telegraph operators, the priority contest that he won on documents and witnesses, the patent granted 29 November 1887, and Fouché's count of at least 17 of his 45 patents entering court proceedings. Says he was born on 23 April 1856 but that the place is uncertain. Secondary retelling of one scholar's research.",
+      "url": "https://aps.org/publications/apsnews/202311/history.cfm"
+    },
+    {
+      "id": "src_woods_spectrum",
+      "kind": "press",
+      "title": "Willie D. Jones, 'Granville T. Woods: Smartest Guy in the Room', IEEE Spectrum (27 August 2023; read in full). Profile with an interview of Fouché: Woods repeatedly stymied by backers who reneged on promises of pay and funds for fees and models, more than a dozen court cases over priority or the right to profit, an Edison episode in which Edison 'lost' and Woods refused a job (Fouché's account, not documented in the article), the Bell purchase of his telegraph-telephone device, conflicting early-life stories that Fouché finds impossible to settle, his death on 30 January 1910, and the statement that he was born in Perth, Australia. Secondary, drawing on one scholar; magazine tone is admiring.",
+      "url": "https://spectrum.ieee.org/granville-t-woods"
+    },
+    {
+      "id": "src_woods_ipw",
+      "kind": "press",
+      "title": "Eric W. Guttag, 'The Black Edison: Granville T. Woods', IPWatchdog (3 February 2014; first part read in full). Retelling by a patent attorney of Fouché's research that adds a practitioner's reading of the interference proceedings and a year-by-year account: the Phelps interference declared in March 1886 and won in 1887, the Woods Electric Company founded in June 1886 with John Gano and Ralph Peters and Woods's break with them in 1890, the American Engineering Company, the 1891 drawings dispute, the February 1892 warnings in the Street Railway News, a libel suit in which the jury cleared Woods in under seven minutes, two later interferences lost for lack of diligence, and 22 patents from 1900 to 1910 assigned to General Electric, Westinghouse or H. Ward Leonard. Warns that the Edison court-cases and job-offer stories may be folklore. Secondary; one author's reading of one scholar's research, with his own opinions flagged.",
+      "url": "https://ipwatchdog.com/2014/02/03/the-black-edison-granville-t-woods/"
+    },
+    {
+      "id": "src_woods_ebsco",
+      "kind": "biography",
+      "title": "Thomas D. Hubbard, 'Granville T. Woods', EBSCO Research Starters (2025; read in full). COUNTER-VOICE and cautionary example: a short reference article that repeats the popular version (born in Columbus, Ohio; school until ten; 'over sixty patents'; Edison filed a lawsuit and lost; he served a short jail term after the 1892 libel suit because he could not post bail) and so conflicts with the Fouché-based accounts on birthplace, patent count, the Edison story and the libel outcome. Used only to record those conflicts, not to support any row.",
+      "url": "https://ebsco.com/research-starters/history/granville-t-woods"
+    }
+  ],
+  "rows": {
+    "persistence": {
+      "score": 64,
+      "confidence": 0.52,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_woods_aps, src_woods_gale, src_woods_ipw, src_woods_patents, src_woods_simmons | 1881-1907 | science-news article, reference biography, practitioner article, patent records, contemporary biography] After smallpox stopped him in August 1881 he rebuilt and refined his induction telegraph, filed in May 1885 and went through about two years of interference proceedings against Lucius Phelps, producing documents and witnesses until the Patent Office found for him in 1887; after the American Engineering Company collapsed he kept filing, and about 20 patents followed in 1900-1907, many assigned to General Electric and Westinghouse (the 1901 General Electric patent No. 687,098 was read). The setbacks are documented by one scholar's research relayed by four outlets while the patent records independently show sustained filing, so the perseverance itself is inferred. CONCENTRATION (agent): lowered from 68 / 0.58 to 64 / 0.52 because the account of the setbacks rests on one scholar's research relayed by four outlets."
+    },
+    "conflict_tolerance": {
+      "score": 60,
+      "confidence": 0.46,
+      "evidenceType": "strong_inference",
+      "impact": "dual_edged",
+      "rationale": "[src_woods_gale, src_woods_ipw, src_woods_simmons, src_woods_aps, src_woods_ebsco | 1886-1892 | reference biography, practitioner article, contemporary biography, science-news article] He contested priority with Lucius Phelps in a patent interference from 1886 (Simmons in 1887 reports that the Patent Office twice found him prior inventor in contests involving a claim by Edison); in 1892, believing James Zerbe had taken his drawings, he confronted Zerbe (Gale and Guttag both describe an altercation with Zerbe and his son) and published warnings in trade papers, and Zerbe sued him for libel; Guttag says the jury cleared him in under seven minutes, Gale says he was vindicated after a long case that drained his savings, while a short reference article says he spent time in jail because he could not post bail. The disputes are documented but the Zerbe episode comes from one scholar's reading of testimony and the sources disagree on the outcome, and the escalation cost him dearly, so the score is moderate. CONCENTRATION (agent): lowered from 66 / 0.55 to 60 / 0.46 because the Zerbe episode rests on one scholar's research relayed by several outlets that disagree on the libel outcome."
+    },
+    "autonomy_need": {
+      "score": 56,
+      "confidence": 0.42,
+      "evidenceType": "strong_inference",
+      "impact": "dual_edged",
+      "rationale": "[src_woods_gale, src_woods_ipw, src_woods_spectrum | 1890-1907 | reference biography, practitioner article, magazine profile] He severed his ties with the Cincinnati backers John Gano and Ralph Peters in 1890 after they disagreed with him over the purpose of the Woods Electric Company (Guttag: manufacturer or patent-holding company) and left the American Engineering Company in 1891-92 after the drawings dispute; Fouche, in the IEEE Spectrum interview, reads his refusal of a job from Edison as 'I don't need to work for you', although Guttag treats the Edison job story as possible folklore and the 1887 contemporary account speaks only of consolidation talks. In his last decade he assigned many patents to General Electric and Westinghouse through H. Ward Leonard, so his independence was not absolute. Two partnership breaks are documented; the Edison anecdote is not relied on. CONCENTRATION (agent): lowered from 60 / 0.48 to 56 / 0.42 because the partnership breaks rest on one scholar's research and the Edison anecdote is contested."
+    },
+    "resourcefulness": {
+      "score": 60,
+      "confidence": 0.46,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_woods_gale, src_woods_aps, src_woods_spectrum | 1881-1887 | reference biography, science-news article, magazine profile] Gale reports that he built a working model of the railway telegraph with a borrowed battery at the Cincinnati Medicated Mud Bath Company and that, lacking the $15 filing fee, he relied on Cincinnati investors and attorneys to advance it; APS adds that a local dentist funded a ten-foot model track on which telegraph operators tested the system; Spectrum says he often lacked money for filing fees and models. The shortage of money is repeatedly documented and the improvising is attested by three outlets that all draw on Fouche's research; no independent source describes it. CONCENTRATION (agent): lowered from 64 / 0.52 to 60 / 0.46 because every account comes from one scholar's research."
+    },
+    "proactive_agency": {
+      "score": 60,
+      "confidence": 0.46,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_woods_aps, src_woods_gale, src_woods_ipw | 1884-1892 | science-news article, reference biography, practitioner article] After reading a February 1885 Scientific American article on Phelps's train telegraph he filed his own application in May 1885, found a backer and built a test track; he formed the Woods Electric Company (with his brother Lyates in 1884 by one account, in June 1886 with Gano and Peters by another) and in 1890 moved to New York to pitch an electric-railway system while working as a porter. The moves are documented but the sources date the company foundings differently and all draw on one scholar. CONCENTRATION (agent): lowered from 62 / 0.5 to 60 / 0.46 because all accounts come from one scholar's research and the dating of the foundings is inconsistent."
+    },
+    "experimentation": {
+      "score": 58,
+      "confidence": 0.46,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_woods_aps, src_woods_gale, src_woods_ipw, src_woods_patents | 1880-1887 | science-news article, reference biography, practitioner article, patent records] An induction elevator-signalling scheme at a Washington Court House hotel in 1880 (drawn from his later interference testimony), several models of the induction telegraph built after his 1881 illness, a ten-foot test track on which telegraph operators tried the system, and a working model in Cincinnati; the two 1887 patents read, No. 373,383 (static conduction) and No. 373,915 (induction), cover two different ways of signalling to moving trains. Model-building and trial are documented, but the Fouche-based accounts dominate. CONCENTRATION (agent): lowered from 62 / 0.5 to 58 / 0.46 because the model-building accounts all derive from one scholar's research."
+    },
+    "cross_domain_range": {
+      "score": 56,
+      "confidence": 0.5,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_woods_patents, src_woods_dubois, src_woods_gale | 1884-1903 | patent records, 1903 magazine essay, reference biography] The patents read span a telephone-and-telegraph message system (No. 315,368, assigned to American Bell, 1885), railway telegraphy (Nos. 373,383 and 373,915, 1887) and an electric railway (No. 687,098, General Electric, 1901); Du Bois in 1903 lists patents for a steam boiler furnace, four kinds of telegraph apparatus, four electric-railway improvements, two electric brakes, a telephone system, a battery and a tunnel construction, and Gale adds an egg incubator in 1900. The range is genuine across mechanical and electrical devices but mostly within electric railway and communication engineering, so the score is moderate. Concentration check: three independent families (patent records, the 1903 essay, the Fouche-based biography), so kept."
+    },
+    "curiosity": {
+      "score": 52,
+      "confidence": 0.34,
+      "evidenceType": "inference",
+      "impact": "advantage",
+      "rationale": "[src_woods_simmons, src_woods_gale, src_woods_ipw | 1872-1880 | contemporary biography, reference biography, practitioner article] Simmons (1887, from Woods's own account) says he studied electricity as a pastime while working on a Missouri railroad and later took night classes, while Gale and Guttag say a telegraph operator at Washington Court House, Ohio, taught him the basics around 1879-80 and that the source of his electrical knowledge cannot be established; his 1880 elevator-signalling idea followed. The self-teaching is attested, but largely through his own accounts, which his biographers treat as unreliable in detail. SELF-CALIBRATION (agent): lowered from 54 / 0.4 to 52 / 0.34 because the evidence is mostly his own testimony."
+    },
+    "adaptability": {
+      "score": 56,
+      "confidence": 0.42,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_woods_ipw, src_woods_gale, src_woods_patents | 1883-1907 | practitioner article, reference biography, patent records] When the induction telegraph stalled for lack of money, Guttag says he turned by 1883 to other patentable devices (a steam boiler furnace and telephone and telegraph apparatus) for income; after the failures of his own companies he shifted in his last decade to supplying control devices to large firms, and about half of his patents were assigned to General Electric, Westinghouse or H. Ward Leonard (patent No. 687,098 is assigned to General Electric on its face). Two documented changes of approach; the reasons for the shifts are inferred and the outcome may reflect opportunity as much as flexibility. SELF-CALIBRATION (agent): lowered from 58 / 0.46 to 56 / 0.42 because the shifts are documented but their reasons are inferred."
+    }
+  },
+  "localization": {
+    "displayNames": {
+      "ko-KR": "그랜빌 우즈"
+    }
+  },
+  "portrait": {
+    "status": "found",
+    "url": "/portraits/granville-t-woods-campbell-1903.jpg",
+    "width": 881,
+    "height": 1000,
+    "source": "Tinted portrait drawing captioned 'GRANVILLE T. WOODS, ELECTRICIAN' with the printed credit 'From photograph by Eddowes Brothers', plate on page 4 of The Booklovers Magazine, vol. 2 no. 1 (July 1903), published by the Library Publishing Company, Philadelphia, accompanying W. E. B. Du Bois, 'Possibilities of the Negro: The Advance Guard of the Race'; the page text names Woods and his patents. The drawing carries an illustrator's signature (it appears to read V. Floyd Campbell; not confirmed by any printed credit). Image is the Wikimedia Commons scan (1605 x 1879) of the Internet Archive copy (Wellesley College Library volume), cropped to the framed plate and downscaled to 881 x 1000; never upscaled.",
+    "license": "Public domain: first published in the United States in July 1903 (copyright notice 1903 on the volume's title page), so its US copyright expired long ago; creator and photographer are US-published 19th/early-20th-century works, the signing illustrator (apparently V. Floyd Campbell) is recorded as dying in 1906, and a faithful scan or crop of a flat public-domain drawing adds no copyright claim of its own in the US",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/File:Granville_T_Woods_1903.png",
+    "attribution": "A tinted drawing made in Woods's lifetime (1903) by an illustrator after a studio photograph by Eddowes Brothers; it is a depiction after a photograph, not the photograph itself. The Booklovers Magazine, July 1903 (Library Publishing Company, Philadelphia), p. 4; Internet Archive copy from the Wellesley College Library",
+    "attributionUrl": "https://archive.org/details/bookloversmagazi00phil",
+    "creator": "Illustrator (signed drawing, signature appears to read V. Floyd Campbell) after a photograph by Eddowes Brothers, photographers",
+    "date": "1903",
+    "kind": "historical_depiction",
+    "sourcePageUrl": "https://commons.wikimedia.org/wiki/File:Granville_T_Woods_1903.png"
+  },
+  "provenance": {
+    "createdAt": "2026-12-02T00:00:00Z",
+    "updatedAt": "2026-12-02T00:00:00Z",
+    "processedBy": "agent",
+    "notes": "portrait_preflight: Stage B grade strong (Stage A plausible); the lead survived with a correction: the 1903 Booklovers Magazine plate is a signed tinted illustrator's drawing 'from photograph by Eddowes Brothers', not a photograph, so it is classed historical_depiction (precedent: Babbage's engraving after a photograph). Sitter confirmed on the printed page (caption 'GRANVILLE T. WOODS, ELECTRICIAN' under the plate and Du Bois's text about his patents on the same page); copyright notice 1903 on the title page; US first publication, pre-1931, so public domain by age in the US; the Internet Archive terms page needs JavaScript and was not read, the IA record states no rights, the volume is from Wellesley College Library, and no holder item record or reuse terms were found, so rights rest on the age of the underlying 1903 US publication only. Illustrator signature appears to read V. Floyd Campbell (not confirmed by any printed credit). The fallback (1887 engraving in Men of Mark) was not needed. ATTRIBUTION: limited_but_usable. Early life is contested (Columbus, Ohio in popular accounts versus Australia in Fouche's research; his own timeline of schooling and early jobs is unverified), patent counts range from 35 (1903) to over 60 (45 by Fouche), the popular Edison lawsuit and job-offer story and the third-rail claim are unsupported or disputed, and the libel-trial outcome differs between sources; none of these is scored and none is used as a fact in the editorial. Fouche-based accounts (APS, Spectrum, Gale, IPWatchdog) are one source family; independent families are the 1887 contemporary chapter, the 1903 Du Bois essay and the patent records. Nine rows by design, all moderate; no extreme scores. Korean name transliteration (no ko label or article) flagged for lead review. Not scored: birthplace and race narrative, Edison disputes, the third-rail claim, family and health, the Zerbe altercation. Counts: 9 rows initial and final, 6 lowered by concentration, 2 by self-calibration, 0 raised."
+  }
+}

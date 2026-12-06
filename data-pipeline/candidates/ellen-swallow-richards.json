@@ -1,0 +1,205 @@
+{
+  "schemaVersion": "candidate_v1",
+  "processingVersion": "scoring_rubric_v1",
+  "slug": "ellen-swallow-richards",
+  "status": "evidence_approved",
+  "identity": {
+    "canonicalName": "Ellen Swallow Richards",
+    "aliases": [
+      "Ellen Henrietta Swallow Richards",
+      "Ellen H. Richards",
+      "Ellen Henrietta Swallow",
+      "Ellen Swallow"
+    ],
+    "wikidataId": "Q7273",
+    "birthYear": 1842,
+    "deathYear": 1911,
+    "isLiving": false,
+    "era": "19th_century",
+    "nationalityCodes": [
+      "US"
+    ],
+    "regionCode": "north_america"
+  },
+  "classification": {
+    "occupationIds": [
+      "chemist",
+      "teacher"
+    ],
+    "fieldIds": [
+      "chemistry",
+      "environmental_science",
+      "education"
+    ],
+    "impactDomains": [
+      "scientific",
+      "educational",
+      "social"
+    ],
+    "tagIds": [
+      "founder",
+      "organizer",
+      "communicator"
+    ],
+    "archetypeIds": [
+      "organizational_leader",
+      "cross_disciplinary_generalist"
+    ],
+    "newTagProposals": []
+  },
+  "sources": [
+    {
+      "id": "src_richards_wikidata",
+      "kind": "wikidata",
+      "title": "Ellen Swallow Richards (Q7273), verified live via the Wikidata API (2026-12-02): English label 'Ellen Swallow Richards', English description 'American chemist (1842-1911)', Korean label 엘런 스월로 리처즈 and Korean Wikipedia title 엘런 스왈로 리처즈, instance of human, born 3 December 1842, died 30 March 1911, citizen of the United States, educated at Vassar College and MIT. Orientation only; not used as support for any row.",
+      "url": "https://www.wikidata.org/wiki/Q7273"
+    },
+    {
+      "id": "src_richards_hunt",
+      "kind": "biography",
+      "title": "Caroline L. Hunt, The Life of Ellen H. Richards (Boston: Whitcomb & Barrows, 1912), authorised biography by a colleague, published with the copyright in her husband's name and a publishers' note thanking Richards for her goodwill (Internet Archive full text read, all seventeen chapters; the Science History Institute holds the scanned copy). Admiring and drawn partly from her letters, but it also quotes contemporaries' reports: Professor William Nichols's 1874 acknowledgement of her accuracy, Thomas Drown's report crediting the accuracy of the state water survey to her vigilance, the Woman's Laboratory (1876-1883, unpaid), the 1887-89 state water survey and Normal Chlorine Map, the New England Kitchen (1890) and its failure with the poor, the Rumford Kitchen (1893), Boston school lunches (1894), the Lake Placid conferences (from 1899) and the American Home Economics Association (1908), the euthenics argument with Davenport. Hunt says it is unclear who first drew the chlorine map and that credit for the survey was shared.",
+      "url": "https://archive.org/details/lifeofellenhrich00huntrich"
+    },
+    {
+      "id": "src_richards_allitt",
+      "kind": "biography",
+      "title": "Patrick Allitt, 'Richards, Ellen Swallow (1842-1911)', Women in World History: A Biographical Encyclopedia (Gale; read in full on Encyclopedia.com). Reference biography by a university historian, built on Robert Clarke (1973), Hunt (1912) and Laura Shapiro's Perfection Salad (1986). CANDID COUNTER-VOICE: says she wrote to reassure professors she was no radical, was not an advocate of admitting large numbers of women, declined to join a separate women's exhibit at the 1893 fair, held women in low esteem ('harangued her sex relentlessly', quoting Shapiro), saw the New England Kitchen fail with its working-class audience, and was 'no deep ecologist'; also records the Women's Laboratory, the Normal Chlorine Map with Nichols, the Lake Placid conferences and her first presidency of the American Home Economics Association.",
+      "url": "https://encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/richards-ellen-swallow-1842-1911"
+    },
+    {
+      "id": "src_richards_munns",
+      "kind": "institution",
+      "title": "David P. D. Munns, 'Not by a Decree of Fate: Ellen Richards, Euthenics, and the Environment in the Progressive Era', Journal of the History of Biology vol. 56 (2023), pp. 525-557 (peer-reviewed article, read in full text). Scholarly article built on her published addresses and the writings of eugenicists: she introduced 'euthenics' at the 1904 Lake Placid conference, wrote Euthenics (1910), argued that environment, education and sanitation mattered more than heredity, cautioned against coercive measures, and pressed the Collegiate Alumnae to study euthenics rather than eugenics; shows that eugenicists such as Davenport answered her. Independent scholarly reading of her ideas; says little about her laboratory work.",
+      "url": "https://link.springer.com/article/10.1007/s10739-023-09733-9"
+    },
+    {
+      "id": "src_richards_shi",
+      "kind": "institution",
+      "title": "Science History Institute, 'Ellen H. Swallow Richards' (Scientific Biographies, updated 11 October 2024; read in full). CANONICAL SIGNIFICANCE SOURCE: calls her the most prominent female American chemist of the 19th century, a pioneer in sanitary engineering and a founder of home economics, and the first woman admitted to MIT; says the 1887 state survey of inland waters, run by her laboratory, led to the first state water-quality standards in the US, that she volunteered $1,000 a year and her services to the Woman's Laboratory (1876-1883), set up the New England Kitchen and a Boston school lunch programme, and was first president of the American Home Economics Association (1908); contrasts euthenics with eugenics. Institutional summary built on Hunt and later biographers; the institute also holds the digitised 1912 biography.",
+      "url": "https://www.sciencehistory.org/education/scientific-biographies/ellen-h-swallow-richards/"
+    },
+    {
+      "id": "src_richards_techreview",
+      "kind": "press",
+      "title": "'Ellencyclopedia', MIT Technology Review (15 August 2007; alumni-magazine profile, read in full). Draws on her letters and Clarke's and Hunt's biographies: how MIT admitted her as an experiment with fees waived, her letters about being careful to 'roil no waters' and mending professors' suspenders, the Woman's Laboratory, the Society to Encourage Study at Home, the 1882 Association of Collegiate Alumnae, the Summer Seaside Laboratory, food adulteration studies, the state water survey, the New England Kitchen and Rumford Kitchen, school lunches, her 1892 proposal for a science of 'oekology' that the scientific establishment dismissed, and the Lake Placid conferences. Celebratory in tone; sample counts and some 'firsts' differ from other sources.",
+      "url": "https://www.technologyreview.com/2007/08/15/36578/ellencyclopedia/"
+    },
+    {
+      "id": "src_richards_vassar",
+      "kind": "institution",
+      "title": "Vassar College, 'Ellen Swallow Richards 1870', Vassar Encyclopedia (read in full). College biography quoting her 1872 letter ('I hope that I am winning a way which others will keep open ... not a radical'), her work with Nichols, her Vassar trusteeship (she advised on sewage disposal), the Lake Placid conferences, the 1924 Vassar euthenics programme set up after her death, and her lifelong advocacy of women's education. Admiring alumni source.",
+      "url": "https://vcencyclopedia.vassar.edu/?p=159"
+    },
+    {
+      "id": "src_richards_lindahall",
+      "kind": "institution",
+      "title": "William B. Ashworth Jr., 'Ellen Swallow Richards', Scientist of the Day, Linda Hall Library (3 December 2024; read in full). Short history-of-science essay: records that MIT admitted her on the proviso that it set no precedent, that she led the 1887 water-testing laboratory, and that she founded a national association for home management; sceptical that she was a founder of ecology in the modern sense ('better living through chemistry'). Used for the limit on the ecology claim only.",
+      "url": "https://www.lindahall.org/about/news/scientist-of-the-day/ellen-swallow-richards"
+    }
+  ],
+  "rows": {
+    "persistence": {
+      "score": 70,
+      "confidence": 0.58,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_richards_hunt, src_richards_shi, src_richards_allitt, src_richards_techreview | 1870-1894 | authorised biography, institutional biography, reference biography, alumni magazine] After industrial chemists turned her down she entered MIT as an unpaid special student; she then taught in the Woman's Laboratory for about seven years without a salary while giving roughly $1,000 a year to it; and on the state water survey she worked, by her own 1904 letter quoted by Hunt, fourteen hours a day on five or seven days a week. When the New England Kitchen failed to change the diets of the poor she moved the work to school lunches (Hunt, Science History Institute). The four sources share one biographical base. SELF-CALIBRATION (agent) / CONCENTRATION: lowered from 74 / 0.64 documented to 70 / 0.58 strong inference because the pattern comes through one family of sources and partly her own letter."
+    },
+    "discipline": {
+      "score": 68,
+      "confidence": 0.54,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_richards_hunt, src_richards_allitt, src_richards_techreview | 1887-1911 | authorised biography, reference biography, alumni magazine] Hunt quotes her 1904 letter that during the survey she worked fourteen hours a day and did the analysis at night when the heat made day work impossible, and quotes the state chemist's report that the accuracy of the work and records was mainly due to her zeal and vigilance; Hunt adds that in her last three years she gave advice to nearly two hundred institutions; Allitt says she wore herself out with overwork. The hours rest on her own account and one colleague's report, and the sample counts differ between sources (20,000 to 40,000). SELF-CALIBRATION (agent) / CONCENTRATION: lowered from 72 / 0.60 to 68 / 0.54 because the evidence is one biographical conduit and her own letter."
+    },
+    "detail_orientation": {
+      "score": 66,
+      "confidence": 0.52,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_richards_hunt | 1874-1893 | authorised biography] Nichols's 1874 report to the Board of Health said he had confidence in the accuracy of the results she obtained, and the state chemist's survey report put the accuracy of the work and records mainly down to her vigilance; Hunt also records that samples had to be examined within hours or discarded, her remark to a student that she was 'wasting motions', and the calorie-computed menus at the Rumford Kitchen. The two official statements are contemporary and independent of her, but both reach us through Hunt. SELF-CALIBRATION (agent) / CONCENTRATION: lowered from 70 / 0.58 to 66 / 0.52 because everything comes through a single biography."
+    },
+    "proactive_agency": {
+      "score": 76,
+      "confidence": 0.64,
+      "evidenceType": "documented",
+      "impact": "advantage",
+      "rationale": "[src_richards_hunt, src_richards_shi, src_richards_allitt, src_richards_techreview, src_richards_vassar | 1870-1908 | authorised biography, institutional biography, reference biography, alumni magazine, college encyclopedia] She paid her own way through Vassar, wrote to a chemical company and then applied to MIT; secured MIT's space and the Women's Education Association's money for the Woman's Laboratory (1876); opened the New England Kitchen with Mary Hinman Abel and Pauline Shaw's funding (1890); ran the Rumford Kitchen at the 1893 fair; started the Lake Placid conferences (1899) and became the first president of the American Home Economics Association (1908). Funders, Abel, Atkinson and the Deweys shared these projects, so credit is collective. SELF-CALIBRATION (agent) / CONCENTRATION: lowered from 80 / 0.70 to 76 / 0.64 for shared credit and a single biographical base."
+    },
+    "leadership_drive": {
+      "score": 66,
+      "confidence": 0.52,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_richards_hunt, src_richards_allitt, src_richards_munns | 1899-1910 | authorised biography, reference biography, peer-reviewed article] She chaired the Lake Placid conferences from 1899 and, in Hunt's words, 'of necessity dominated' the older organisation; she was elected first president of the American Home Economics Association in 1908 and left office in 1910 on her own insistence; Allitt adds that she tried to keep the association from becoming a women's organisation. The offices are documented; her wish to lead is inferred, and Hunt is an admiring colleague. SELF-CALIBRATION (agent) / CONCENTRATION: lowered from 70 / 0.58 to 66 / 0.52."
+    },
+    "collaboration": {
+      "score": 66,
+      "confidence": 0.54,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_richards_hunt, src_richards_allitt, src_richards_techreview | 1872-1909 | authorised biography, reference biography, alumni magazine] She worked with Nichols and later Drown on the water surveys, set up the New England Kitchen with Abel and Atkinson, helped found the Association of Collegiate Alumnae (1882), and organised the Lake Placid group with Melvil Dewey and his wife; Hunt and Allitt report that she preferred work in which men and women were in accord and welcomed state-university departments into the home economics association. Allitt also reports that she held women in low esteem and 'harangued her sex relentlessly' (quoting Laura Shapiro), so the score is moderate. SELF-CALIBRATION (agent) / CONCENTRATION: lowered from 70 / 0.58 to 66 / 0.54 because the partnerships are reported mainly by Hunt and by later writers who follow her."
+    },
+    "impact_motivation": {
+      "score": 70,
+      "confidence": 0.52,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_richards_hunt, src_richards_techreview, src_richards_shi | 1865-1911 | authorised biography, alumni magazine, institutional biography] Technology Review quotes her letters (at 23, 'that I may be of some use in this sinful world'; in June 1870, 'my life is to be one of active fighting') and says she chose chemistry for its practical uses; Hunt reports that she gave water analyses free to friends, schools and struggling enterprises and nursed a student with tuberculosis in her own home; the Science History Institute describes her aim of freeing women's time through efficient housekeeping. Mostly her own letters and an admiring colleague's account. SELF-CALIBRATION (agent): lowered from 76 / 0.60 to 70 / 0.52 because the motive is evidenced mainly by her own statements."
+    },
+    "cross_domain_range": {
+      "score": 70,
+      "confidence": 0.58,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_richards_hunt, src_richards_shi, src_richards_allitt, src_richards_techreview, src_richards_lindahall | 1872-1910 | authorised biography, institutional biography, reference biography, alumni magazine, history-of-science essay] Over four decades her recorded work covered water and sewage analysis, a method for nickel in ores (1877) and membership of a mining-engineers' institute, lubricating-oil tests for a fire insurance company, food adulteration and nutrition, school lunches, an 1892 proposal for a science of 'oekology', and the education field she helped name home economics. The sources agree on the range but differ on which claims are firsts, and Linda Hall doubts that her 'ecology' was ecology in the modern sense. Most of it lies within applied chemistry and public health. SELF-CALIBRATION (agent): lowered from 72 / 0.60 to 70 / 0.58."
+    },
+    "adaptability": {
+      "score": 66,
+      "confidence": 0.54,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_richards_hunt, src_richards_allitt, src_richards_techreview, src_richards_shi | 1871-1899 | authorised biography, reference biography, alumni magazine, institutional biography] She fitted herself to MIT's terms as an unpaid special student whose admission was framed as an experiment, keeping the laboratory tidy and mending professors' suspenders to be useful (her letters, quoted by Allitt and Technology Review); when the Woman's Laboratory became unnecessary in 1883 she took up her post in the new sanitary chemistry laboratory (1884); after the New England Kitchen failed with the poor she turned to Boston school lunches (Hunt, Science History Institute); and when her 1892 proposal for a science of 'oekology' was dismissed she put her effort into home economics (Technology Review). REVIEWED (agent), kept: four sources agree on the shifts, though the first rests on her own letters."
+    },
+    "conflict_tolerance": {
+      "score": 40,
+      "confidence": 0.46,
+      "evidenceType": "inference",
+      "impact": "dual_edged",
+      "rationale": "[src_richards_hunt, src_richards_allitt, src_richards_vassar, src_richards_techreview | 1871-1893 | authorised biography, reference biography, college encyclopedia, alumni magazine] Her letters of 1871-72, quoted by three of the sources, say she was careful to 'roil no waters' and hoped that not being a radical was winning her allies; Hunt says she worked, often so as to hide her own part, to keep women students from attracting unfavourable notice; Allitt adds that she declined to join a separate women's exhibit at the 1893 fair and was not an advocate of admitting large numbers of women, while Hunt records her vigorous protests against special concessions to women. The pattern is avoidance of open confrontation in order to keep access open, at some cost to wider advocacy, so impact is dual-edged. SELF-CALIBRATION (agent) / CONCENTRATION: confidence lowered from 0.50 to 0.46 and evidence type from strong inference to inference because the 1871-72 evidence is the same few letters quoted three times and the 1893 refusal rests on Allitt alone; score kept at 40."
+    },
+    "independent_thinking": {
+      "score": 62,
+      "confidence": 0.5,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_richards_hunt, src_richards_munns, src_richards_techreview | 1892-1910 | authorised biography, peer-reviewed article, alumni magazine] In 1892 she proposed a science of 'oekology' that the scientific establishment dismissed (Technology Review); in 1904-06 she introduced 'euthenics' and argued that environment and education counted for more than heredity, pressing the Collegiate Alumnae to study euthenics rather than eugenics in what Hunt calls a friendly controversy with Davenport and others, and cautioning against coercive measures (Hunt, Munns). SELF-CALIBRATION (agent) / CONCENTRATION: lowered from 66 / 0.54 to 62 / 0.50 because the Davenport exchange is reported by Hunt and Munns, who both read it through her own texts."
+    }
+  },
+  "localization": {
+    "displayNames": {
+      "ko-KR": "엘런 스왈로 리처즈"
+    }
+  },
+  "portrait": {
+    "status": "found",
+    "url": "/portraits/ellen-swallow-richards-unknown-1912.jpg",
+    "width": 906,
+    "height": 1200,
+    "source": "Frontispiece portrait photograph of Ellen H. Richards (photographer not named; undated, taken before 1912, showing her in later life), printed as the oval frontispiece plate captioned 'Ellen H. Richards .... Frontispiece' in the book's list of illustrations, in Caroline L. Hunt, The Life of Ellen H. Richards (Boston: Whitcomb & Barrows, 1912; copyright 1912 by Robert H. Richards). Scan: Science History Institute Digital Collections, work bu08e7l (rights label Public Domain Mark 1.0; credit line 'Courtesy of Science History Institute'); the full-size page scan (2371 x 3514) was cropped to the plate and reduced to 906 x 1200, never enlarged.",
+    "license": "Public domain by age: first published in the United States in 1912 (before 1931); the photographer is unknown and the Science History Institute item record carries a Public Domain Mark. The Institute states it holds no copyright to grant, offers no licences and asks for the credit 'Courtesy of Science History Institute'.",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "attribution": "Photographer unknown, portrait of Ellen H. Richards, frontispiece of Caroline L. Hunt, The Life of Ellen H. Richards (Boston, 1912); Courtesy of Science History Institute",
+    "attributionUrl": "https://digital.sciencehistory.org/works/bu08e7l",
+    "creator": "Unknown photographer (reproduced in Hunt's 1912 biography)",
+    "date": "before 1912 (published 1912)",
+    "kind": "likeness",
+    "sourcePageUrl": "https://digital.sciencehistory.org/works/bu08e7l"
+  },
+  "provenance": {
+    "createdAt": "2026-12-02T00:00:00Z",
+    "updatedAt": "2026-12-02T00:00:00Z",
+    "processedBy": "agent",
+    "notes": "portrait_preflight: STRONG (Stage B) / lead SURVIVED: the lead's frontispiece photograph of Ellen H. Richards in Caroline L. Hunt, The Life of Ellen H. Richards (Boston: Whitcomb & Barrows, 1912) was used from the Science History Institute scan (work bu08e7l; item rights label Public Domain Mark 1.0, credit line 'Courtesy of Science History Institute'); the full-size page scan (2371 x 3514) was cropped to the oval plate and reduced to 906 x 1200 (no upscaling). Identity: the book's list of illustrations names 'Ellen H. Richards .... Frontispiece' and the SHI record describes a frontispiece portrait of her; the plate has no printed caption of its own. Rights: published in the United States in 1912 (copyright notice by Robert H. Richards), so public domain by age (before 1931); photographer unknown; SHI policy and FAQ (read) say the Institute holds no copyright to grant, offers no licences and asks for the credit line, with no fee or restriction for public-domain items. KIND likeness (a photograph of her in later life, date unknown). The Commons 'Vassar 1870' file with a CC BY-SA tag was not used. PREFLIGHT: QID VERIFIED LIVE (2026-12-02, Wikidata API) Q7273 label 'Ellen Swallow Richards', description 'American chemist (1842-1911)', ko label 엘런 스월로 리처즈, Korean Wikipedia title 엘런 스왈로 리처즈, human, born 3 Dec 1842, died 30 Mar 1911, citizen of the United States; no collision. REGION north_america. ERA 19th_century. KO NAME 엘런 스왈로 리처즈 (Korean Wikipedia title; differs from the Wikidata label in one syllable). ZERO POLITICS: scored only as a chemist, teacher and organiser; her views on suffrage or immigration are not scored. VOCABULARY: occupations chemist, teacher; fields chemistry, environmental_science, education; impact domains scientific, educational, social; tags founder, organizer, communicator; archetypes organizational_leader, cross_disciplinary_generalist. ATTRIBUTION: attributable (dated reports, publications, institutions), but a large share of the personal detail comes from Hunt's authorised biography and her own letters. CANONICAL SIGNIFICANCE SOURCE: Science History Institute, 'Ellen H. Swallow Richards'. READ (7 sources besides Wikidata): Hunt 1912 (full text, key chapters read closely), Allitt (Women in World History), Munns 2023 (J. Hist. Biol.), SHI biography, MIT Technology Review, Vassar Encyclopedia, Linda Hall essay. Also read but not cited: Egan 2011 (WSQ), MIT Libraries exhibit, ASCE page, Britannica (blocked). Wikipedia not used. PERSPECTIVES: authorised colleague biography; candid reference biography; scholarly reading of her euthenics; institutional and alumni summaries; sceptical history-of-science note. NON-SELF BEHAVIOURAL SOURCES: Allitt, Munns, SHI; but much of the behavioural evidence reaches us through Hunt and Clarke-derived summaries, hence the concentration lowerings. CONTRADICTIONS AND LIMITS: sample counts (20,000 vs 40,000), survey date (1887 vs 1890) and several 'firsts' differ by source and are not carded; 'founder of ecology' is not carded (Linda Hall doubts it); the number of school-lunch students and its date differ (within a year vs at her death). SELF-CALIBRATION: eleven initial rows, ten lowered, none raised. MAJOR ACHIEVEMENT GATE: PASS (cards: the state water survey and sanitary chemistry; home economics movement; first woman at MIT and the Woman's Laboratory). Complexity note proposed in the handback only (euthenics and race-improvement language). Not match-eligible on count (11 attributes); sparse by design."
+  }
+}

@@ -1,0 +1,202 @@
+{
+  "schemaVersion": "candidate_v1",
+  "processingVersion": "scoring_rubric_v1",
+  "slug": "sutan-sjahrir",
+  "status": "evidence_approved",
+  "identity": {
+    "canonicalName": "Sutan Sjahrir",
+    "aliases": [
+      "Soetan Sjahrir",
+      "Sutan Syahrir",
+      "Sjahrir"
+    ],
+    "wikidataId": "Q2470857",
+    "birthYear": 1909,
+    "deathYear": 1966,
+    "isLiving": false,
+    "era": "20th_century",
+    "nationalityCodes": [
+      "ID"
+    ],
+    "regionCode": "south_asia"
+  },
+  "classification": {
+    "occupationIds": [
+      "political_leader",
+      "statesman",
+      "political_activist"
+    ],
+    "fieldIds": [
+      "politics",
+      "diplomacy"
+    ],
+    "impactDomains": [
+      "historical",
+      "social"
+    ],
+    "tagIds": [
+      "leader",
+      "endured_imprisonment"
+    ],
+    "archetypeIds": [
+      "organizational_leader",
+      "social_influencer"
+    ],
+    "newTagProposals": []
+  },
+  "sources": [
+    {
+      "id": "src_sjahrir_wikidata",
+      "kind": "wikidata",
+      "title": "Sutan Sjahrir (Q2470857), verified live via the Wikidata API (2026-12-02): English label 'Sutan Sjahrir', description 'Prime Minister of Indonesia (1909-1966)', Korean label 수탄 샤리르, human, born 1909-03-05, died 1966-04-09, citizenship Indonesia. Orientation only; not used as support for any row.",
+      "url": "https://www.wikidata.org/wiki/Q2470857"
+    },
+    {
+      "id": "src_sjahrir_anderson",
+      "kind": "biography",
+      "title": "Benedict R. O'G. Anderson, 'Introduction', and George McT. Kahin, 'Preface', in Sutan Sjahrir, 'Our Struggle' (Cornell Modern Indonesia Project, Translation Series, 1968; both read in full). CANONICAL SIGNIFICANCE SOURCE: scholarly account of his Dutch education, his Pendidikan Nasional Indonesia years, arrest and exile in 1934, his refusal to cooperate with the Japanese, the 1945 pamphlet 'Perdjuangan Kita' that helped bring him to power as the first prime minister, the Linggadjati agreement, the 1948 founding of the Socialist Party (PSI), its 5 seats in 1955, its banning in 1960 and his arrest without trial in 1962. Kahin knew him personally and writes with admiration; Anderson also gives an explicit critique (an elitist, institutional rather than sociological view of politics; failure to build an effective organization; a pamphlet that was also 'a bid for power' and made lasting enemies). Same Cornell project, so treated as one source family.",
+      "url": "https://pustaka.taratsa.id/download/518/pdf/518.pdf"
+    },
+    {
+      "id": "src_sjahrir_yamamoto",
+      "kind": "institution",
+      "title": "Nobuto Yamamoto, 'War Cannot Be Localized: Sjahrir, Cosmopolitanism, Global Visibility', Hogaku Kenkyu (Keio University) vol. 98 no. 6, 2025 (open PDF, read in full). Independent scholarly study built on his Dutch-language letters from exile and other sources: his 1931 expulsion from the Perhimpoenan Indonesia, his reading in exile, his May 1936 and March 1938 letters on fascism and the need for allies, his pledge of no political activity before transfer to Banda Neira, his refusal to work with the Japanese while Hatta cooperated, and the April 1942 note on Indonesia's postwar position; it also states that his wife Maria Duchateau selected, rearranged and partly rewrote the letters for publication (so the letters are a self source edited by a second person) and that he missed Dutch wartime preparations. Scholarly but built largely on his own letters.",
+      "url": "https://aslp.law.keio.ac.jp/pdf/AN00224504-20250628-0078.pdf"
+    },
+    {
+      "id": "src_sjahrir_britannica",
+      "kind": "biography",
+      "title": "Encyclopaedia Britannica, 'Sutan Sjahrir' (reference article read in full, revised April 2026). Short reference biography: Dutch education and Leiden law faculty, secretary of Perhimpunan Indonesia, return in 1931, exile with Hatta in 1934, refusal to resist the Japanese actively, pressing for independence before the Japanese surrender, the pamphlet 'Perdjuangan Kita' and the shift of executive power to the prime minister at his instigation, the Linggadjati agreement, resignation in February 1946 and, permanently, in June 1947, the UN delegation, the 1948 Socialist Party that failed to win popular support and was banned in 1960, and his arrest in 1962 and release for treatment in Switzerland in 1965.",
+      "url": "https://www.britannica.com/biography/Sutan-Sjahrir"
+    },
+    {
+      "id": "src_sjahrir_loc",
+      "kind": "institution",
+      "title": "U.S. Library of Congress Country Studies, Indonesia, 'The Growth of National Consciousness' and 'The National Revolution, 1945-50' (both pages read; hosted copy of the Library of Congress text). National-library synthesis: the Minangkabau Sutan Syahrir and Mohammad Hatta as social democrats more rational than Sukarno, the 1931 PNI-Baru, his refusal to cooperate with the Japanese and campaign against retaining wartime institutions such as Peta, the November 1945 parliamentary form of government, three short-lived cabinets and his ouster in June 1947, and the British-brokered Linggajati agreement (initialled 12 November 1946, signed 25 May 1947) with which neither side was happy; leftists saw the republic's compromises as unforgivable.",
+      "url": "https://countrystudies.us/indonesia/16.htm"
+    },
+    {
+      "id": "src_sjahrir_jakartapost",
+      "kind": "press",
+      "title": "'The little known prime minister', The Jakarta Post, 10 March 2009 (centenary commemoration report, read in full). Newspaper report of the 100th anniversary event in Jakarta, with remarks by his daughter Siti Rabyah Parvati Sjahrir and a line from his prison diary of 3 June 1963: his education and Leiden studies, his socialist leanings, the 1934 arrest and exile, the clandestine movement under the Japanese, his time as prime minister, the Socialist Party's poor showing in 1955, his arrest in January 1962 and death in Zurich in 1966. Family testimony and commemorative tone, so approving.",
+      "url": "https://www.thejakartapost.com/news/2009/03/10/the-little-known-prime-minister.html"
+    },
+    {
+      "id": "src_sjahrir_voi",
+      "kind": "press",
+      "title": "'Sutan Sjahrir Kidnapped By The Perjoeangan Persatoean Group In Today's History, 26 June 1946', VOI (voi.id), 26 June 2022 (read in full). Indonesian news-history feature: the June 1946 kidnapping in Solo by the group opposed to his negotiating policy, Sukarno's reaction, and quotations from the journalist Rosihan Anwar (Memories of Sjahrir, 2013), who first doubted and later justified his diplomacy, and from Yudi Latif (2014). Popular retelling with quoted retrospectives; the date of the kidnapping differs between sources (26 or 27 June) and is not used in the cards.",
+      "url": "https://voi.id/en/memori/183193"
+    },
+    {
+      "id": "src_sjahrir_tirto",
+      "kind": "press",
+      "title": "Andika Yudhistira Pratama, 'Hari-Hari Sutan Sjahrir di Boven Digoel, Tak Ada Perlawanan', tirto.id (Indonesian, read in full). Indonesian news-history feature drawing on Rudolf Mrazek's biography and on a fellow internee's memoir (Burhanuddin): his journey to Boven Digoel, arrival at Tanah Merah on 28 January 1935, his choice of the paid non-working category, football and visiting fellow internees, malaria, the fellow internees' charge that he had given in to the authorities after signing a declaration of political inactivity to receive more money (dropped after Hatta explained the money paid for his correspondence), and the transfer to Banda Neira. Popular retelling of Mrazek and one memoir; draws on his own letters too.",
+      "url": "https://tirto.id/hari-hari-sutan-sjahrir-di-boven-digoel-gRz2"
+    }
+  ],
+  "rows": {
+    "independent_thinking": {
+      "score": 72,
+      "confidence": 0.56,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_sjahrir_anderson, src_sjahrir_yamamoto, src_sjahrir_britannica, src_sjahrir_loc | 1931-1948 | Cornell introduction and preface, scholarly article, reference article, national library study] Yamamoto says he and Hatta were expelled from the Perhimpoenan Indonesia in 1931 when it became a front for the Dutch Communist Party, which strengthened his scepticism of communist orthodoxy; Anderson, Britannica and the Library of Congress agree that he was among the small minority who refused to work with the Japanese while Sukarno and Hatta cooperated; Kahin says he looked at every theory, Marxian or otherwise, with a fresh eye, and Anderson that in 1948 he broke with Amir Sjarifuddin and formed his own party. Anderson also says he was left alone partly because of his passivity. SELF-CALIBRATION (agent): lowered from 76 / 0.62 to 72 / 0.56 because the 'fresh eye' remark is one admiring acquaintance's view and refusal to cooperate was low-risk compared with active resistance."
+    },
+    "analytical_rigor": {
+      "score": 72,
+      "confidence": 0.54,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_sjahrir_anderson, src_sjahrir_yamamoto | 1936-1945 | Cornell introduction and preface, scholarly article] Anderson calls 'Perdjuangan Kita' a thoroughgoing analysis of the situation with a critique of government policy and a rational programme, and Kahin describes a 'dispassionate analysis'; Yamamoto shows that in exile he followed Dutch newspapers and radio, wrote in May 1936 that war could not be localized and in March 1938 that an independent Indonesia without allies would be defenceless, and in April 1942 noted that postwar outcomes would be set by the four major Allied powers. Yamamoto also says he did not know of Dutch war preparations. CONCENTRATION AND SELF-CALIBRATION (agent): lowered from 78 / 0.60 to 72 / 0.54 because the exile letters are his own words, edited by his wife, and the Cornell praise comes from one project family."
+    },
+    "curiosity": {
+      "score": 66,
+      "confidence": 0.5,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_sjahrir_yamamoto, src_sjahrir_anderson | 1934-1938 | scholarly article, Cornell introduction] Yamamoto lists the works he read and reread in exile (the Bible, Plato, Dante, Kant, Hegel, Goethe, Marx, Engels, Nietzsche, Hume, Comte, Mill, Spencer, Russell, Huizinga, Ter Braak, Ortega y Gasset), says his letters show he wanted to write a biography of Engels and criticised Huizinga harshly; Anderson's note on the letters speaks of an inquiring young nationalist set on sustained reflection during enforced leisure. CONCENTRATION AND SELF-CALIBRATION (agent): lowered from 72 / 0.58 to 66 / 0.50 because the reading list comes from his own letters, which his wife selected and partly rewrote, and the second source describes the same letters."
+    },
+    "persuasiveness": {
+      "score": 62,
+      "confidence": 0.48,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_sjahrir_anderson, src_sjahrir_britannica, src_sjahrir_jakartapost | 1945-1947 | Cornell introduction, reference article, newspaper report] Anderson says the pamphlet's impact was immediate: militant youth in the capital were stirred by its attacks and their support helped him come to power; Britannica says it won him the support of militant nationalists in the capital and the office of prime minister, and the Jakarta Post credits his diplomacy with international recognition. Anderson adds that the youth paid little attention to its subtleties and that older nationalists were alienated. SELF-CALIBRATION (agent): lowered from 68 / 0.55 to 62 / 0.48 because the pamphlet's reach came partly from its attacks and from the moment, and the other two sources repeat the same outcome."
+    },
+    "leadership_drive": {
+      "score": 60,
+      "confidence": 0.48,
+      "evidenceType": "strong_inference",
+      "impact": "dual_edged",
+      "rationale": "[src_sjahrir_anderson, src_sjahrir_britannica, src_sjahrir_loc | 1945-1948 | Cornell introduction, reference article, national library study] Anderson calls the pamphlet effective political writing in support of his bid for power; Britannica says executive power was moved to the prime minister at his instigation and that he then led the new government, and the Library of Congress says he headed three cabinets; he also formed the Socialist Party in 1948. Against that, Anderson says he gave the chairmanship of the earlier party to the older Hatta and was an 'uncommitted observer' before November 1945, so the drive is documented mostly for one episode."
+    },
+    "conflict_tolerance": {
+      "score": 58,
+      "confidence": 0.46,
+      "evidenceType": "strong_inference",
+      "impact": "dual_edged",
+      "rationale": "[src_sjahrir_anderson, src_sjahrir_loc, src_sjahrir_britannica, src_sjahrir_voi | 1945-1948 | Cornell introduction, national library study, reference article, news feature] Anderson says his bitter and caustic attacks on older nationalists as 'running dogs of the Japanese' earned the implacable hostility of many older colleagues, including Sukarno, and that during the Madiun affair of 1948 he strongly supported the Hatta government's suppression of the old Socialist Party; the news feature says he was kidnapped in 1946 by a group that opposed his negotiating policy, and Britannica says his conciliatory policies did not fit the temper of the times and forced his resignations. CONCENTRATION AND SELF-CALIBRATION (agent): lowered from 60 / 0.48 to 58 / 0.46 because the attack on colleagues rests on Anderson's reading of one pamphlet and the rest records opposition to him, not his own conduct."
+    },
+    "persistence": {
+      "score": 62,
+      "confidence": 0.5,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_sjahrir_anderson, src_sjahrir_britannica, src_sjahrir_yamamoto, src_sjahrir_jakartapost | 1934-1962 | Cornell introduction, reference article, scholarly article, newspaper report] He wrote at least 111 letters in exile and kept reading and reflecting through about seven and a half years of exile (Yamamoto, Anderson), continued as the Republic's chief advocate at the United Nations after resigning (Anderson), kept the Socialist Party going through its poor 1955 result and opposed Sukarno's growing power until his arrest in 1962 (Anderson, Britannica, Jakarta Post). SELF-CALIBRATION (agent): lowered from 66 / 0.55 to 62 / 0.50 because exile and later detention were imposed rather than chosen and the political record is mixed (the party stayed small)."
+    },
+    "adaptability": {
+      "score": 62,
+      "confidence": 0.48,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_sjahrir_yamamoto, src_sjahrir_anderson, src_sjahrir_tirto | 1935-1946 | scholarly article, Cornell introduction, news feature] Yamamoto quotes his March 1938 letter saying that cooperation with the Netherlands had become the urgent task of the nationalist movement against fascism, and says he and Hatta turned in Banda Neira to more pragmatic ways of keeping up resistance after signing a pledge of no political activity; Anderson says his programme called for a flexible attitude toward Western capital to avoid its enmity, and the Tirto feature records that fellow internees briefly accused him of giving in for signing a similar declaration at Boven Digoel. CONCENTRATION AND SELF-CALIBRATION (agent): lowered from 66 / 0.52 to 62 / 0.48 because the 1938 shift rests on his own edited letters and fellow internees read the earlier move as surrender."
+    },
+    "systems_abstraction": {
+      "score": 60,
+      "confidence": 0.44,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_sjahrir_anderson, src_sjahrir_yamamoto | 1936-1945 | Cornell introduction, scholarly article] Anderson describes the pamphlet's argument from the world power balance (the weakness of the new state against the Western powers, the polarization between the Soviet Union and the United States, Indonesia's place in the Anglo-Saxon sphere) down to a diplomatic and democratic programme; Yamamoto shows the same habit in his letters on fascism, the Pacific balance and the need for allies. Anderson notes the categories were largely inherited from Marxist thought shared by his generation. CONCENTRATION AND SELF-CALIBRATION (agent): lowered from 64 / 0.48 to 60 / 0.44 because both sources describe the same arguments in his own writing."
+    },
+    "impact_motivation": {
+      "score": 60,
+      "confidence": 0.44,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_sjahrir_anderson, src_sjahrir_jakartapost | 1945-1963 | Cornell introduction and preface, newspaper report] Kahin writes of a deep sympathy for fellow men and a powerful desire to improve their condition, and Anderson that the pamphlet pleaded for humane treatment of Chinese, Eurasians and other minorities; the Jakarta Post quotes his daughter saying he fought for people's freedom rather than for power or wealth, and a prison-diary line wishing his children to be honest and not obsessed with titles. CONCENTRATION AND SELF-CALIBRATION (agent): lowered from 66 / 0.50 to 60 / 0.44 because the character judgments come from an admiring acquaintance and a daughter, and the documented act is one pamphlet's appeal."
+    },
+    "opportunity_sensing": {
+      "score": 58,
+      "confidence": 0.42,
+      "evidenceType": "inference",
+      "impact": "advantage",
+      "rationale": "[src_sjahrir_britannica, src_sjahrir_anderson | 1945 | reference article, Cornell introduction] Britannica says he pressed for independence to be declared before the Japanese surrender and moved executive power to the prime minister because he feared Sukarno's wartime cooperation would hurt the Republic's image abroad; Anderson says the change improved the Republic's standing with the Allies and answered Dutch claims that it was a Japanese creation. The sources describe one set of decisions in 1945, so the score stays modest."
+    }
+  },
+  "localization": {
+    "displayNames": {
+      "ko-KR": "수탄 샤리르"
+    }
+  },
+  "portrait": {
+    "status": "found",
+    "url": "/portraits/sutan-sjahrir-zijlstra-1948.jpg",
+    "width": 560,
+    "height": 1000,
+    "source": "Photograph by J. Zijlstra for the Dienst voor Legercontacten Indonesie (DLC), 19 December 1948, Yogyakarta: four men standing in front of the residency, captioned by the Nationaal Archief 'Vlnr Sjahrir, luitenant-kolonel Van Beek, ir. Soekarno en Mohammed Hatta' (Nationaal Archief, Fotocollectie Dienst voor Legercontacten Indonesie, inventory 2.24.04.02, item 5411, 'De T-brigade in Djokja'). The shipped file is the left-hand figure (Sjahrir) cropped from the holder's original scan (3792 x 2500) and downscaled to 560 x 1000; no upscaling.",
+    "license": "Public domain (Nationaal Archief item record: rights holder 'Publiek Domein', download 'Direct beschikbaar'; Nationaal Archief terms: images with a download button marked Public Domain or CC0 are free to reuse without restrictions)",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "attribution": "J. Zijlstra / Dienst voor Legercontacten Indonesie, 19 December 1948. Nationaal Archief, the Netherlands, Fotocollectie DLC, NL-HaNA 2.24.04.02, item 5411. Public Domain; cropped from a group photograph and downscaled.",
+    "attributionUrl": "https://www.nationaalarchief.nl/onderzoeken/fotocollectie/d317ac12-4f02-588f-9f2f-2391ebff80d4",
+    "creator": "J. Zijlstra / Dienst voor Legercontacten Indonesie",
+    "date": "1948-12-19",
+    "kind": "likeness",
+    "sourcePageUrl": "https://www.nationaalarchief.nl/onderzoeken/fotocollectie/d317ac12-4f02-588f-9f2f-2391ebff80d4"
+  },
+  "provenance": {
+    "createdAt": "2026-12-02T00:00:00Z",
+    "updatedAt": "2026-12-02T00:00:00Z",
+    "processedBy": "agent",
+    "notes": "portrait_preflight: PLAUSIBLE (Stage B) / lead SURVIVED with a better crop: Nationaal Archief item d317ac12-4f02-588f-9f2f-2391ebff80d4 (Fotocollectie Dienst voor Legercontacten Indonesie, inv. 2.24.04.02, item 5411, photographer J. Zijlstra / DLC, dated 1948-12-19, Yogyakarta) was re-read: the holder record now shows Download \"Direct beschikbaar\" and Auteursrechthebbende (rights holder) \"Publiek Domein\" in its embedded metadata, which the Stage B page extract had missed; the National Archives terms page (read) says images with a download button marked Public Domain or CC0 are free to reuse without restrictions and credit to the photographer and the Nationaal Archief is appreciated. I downloaded the holder original (3792 x 2500 TIFF), viewed it, and cropped the left-hand figure (560 x 1000 after downscaling the 667 x 1191 crop; no upscaling). SITTER: the holder caption reads left to right Sjahrir, Lieutenant-Colonel Van Beek (commander Korps Speciale Troepen), Ir. Soekarno and Mohammed Hatta; the original shows four men, the second a European officer in camouflage and beret, the third in a peci and uniform, the fourth in glasses, so the caption order matches the picture and Sjahrir is the leftmost man in a white shirt. No lettering on the print. KIND likeness (1948 lifetime photograph, he was 39). RIGHTS: rests on the holder dedication; no age-only path was established (photographer death year unknown, publication date not established) and the DLC was a Dutch army service, so the holder statement, not a Commons template, is the basis. IDENTITY: Q2470857 verified live (2026-12-02): label Sutan Sjahrir, description Prime Minister of Indonesia (1909-1966), human, born 1909-03-05, died 1966-04-09, citizenship Indonesia; ko label and Korean Wikipedia title 수탄 샤리르. REGION south_asia (Southeast Asian precedent Rizal, Aquino, Tan Kah Kee). ERA 20th_century. ATTRIBUTION: attributable (dated pamphlet, cabinet record, agreements, a scholarly study of his letters). CANONICAL SIGNIFICANCE SOURCE: Anderson introduction (with Kahin preface) to Our Struggle, Cornell 1968. READ: Anderson and Kahin (full), Yamamoto 2025 (full), Britannica (full), Library of Congress Indonesia study (two chapters), Jakarta Post 2009, VOI 2022, Tirto feature. NOT READ: Mrazek biography (restricted; only its table of contents and publisher summary), Kahin 1952 and Anderson 1972 (lending only), Poeze and Schulte Nordholt Merdeka (Open Access but the OAPEN and publisher hosts returned 403 or reset; not bypassed), Sjahrir letters themselves (read only as quoted by Yamamoto). SELF SOURCE: his exile letters were selected, rearranged and partly rewritten by his wife (Yamamoto), so rows resting on them were lowered. COUNTER-VOICES: Anderson critique (elitist, institutional view, no effective organization), opponents of his negotiations (the 1946 kidnappers, Tan Malaka camp), Britannica on failure to win popular support. Not scored: marriage and family, the 1962 detention as such, party finances. SELF-CALIBRATION: 9 rows lowered (score and confidence), 2 kept, none raised. Candidate JSON, editorial draft and handback are final."
+  }
+}

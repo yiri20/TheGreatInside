@@ -1,0 +1,179 @@
+{
+  "schemaVersion": "candidate_v1",
+  "processingVersion": "scoring_rubric_v1",
+  "slug": "mahmud-tarzi",
+  "status": "evidence_approved",
+  "identity": {
+    "canonicalName": "Mahmud Tarzi",
+    "aliases": [
+      "Mahmud Beg Tarzi",
+      "Mahmoud Tarzi",
+      "Mahmud Tarzi Beg",
+      "Mahmoud Beg Tarzi",
+      "Sardar Ala Mahmud Tarzi",
+      "Mahmud-e Tarzi",
+      "محمود طرزی"
+    ],
+    "wikidataId": "Q153640",
+    "birthYear": 1865,
+    "deathYear": 1933,
+    "isLiving": false,
+    "era": "20th_century",
+    "nationalityCodes": [
+      "AF"
+    ],
+    "regionCode": "central_asia"
+  },
+  "classification": {
+    "occupationIds": [
+      "editor",
+      "writer",
+      "diplomat",
+      "statesman"
+    ],
+    "fieldIds": [
+      "journalism",
+      "diplomacy",
+      "literature",
+      "education",
+      "politics"
+    ],
+    "impactDomains": [
+      "cultural",
+      "educational",
+      "literary",
+      "social",
+      "historical"
+    ],
+    "tagIds": [
+      "advocate",
+      "communicator",
+      "founder",
+      "mentor"
+    ],
+    "archetypeIds": [
+      "social_influencer"
+    ],
+    "newTagProposals": []
+  },
+  "sources": [
+    {
+      "id": "src_tarzi_wikidata",
+      "kind": "wikidata",
+      "title": "Mahmud Tarzi (Q153640), verified live via the Wikidata API (2026-12-02): English label 'Mahmud Tarzi', English description 'Afghan politician, secular activist and journalist (1865-1933)', instance of human, born 23 August 1865, died 22 November 1933, citizen of Afghanistan, labels in Persian, Pashto and French and no Korean label. Orientation only; not used as support for any row.",
+      "url": "https://www.wikidata.org/wiki/Q153640"
+    },
+    {
+      "id": "src_tarzi_iranica",
+      "kind": "biography",
+      "title": "May Schinasi, 'Tarzi, Mahmud', Encyclopaedia Iranica (published 28 July 2008, updated 14 May 2018; read in full including its bibliography). CANONICAL SIGNIFICANCE SOURCE: calls him a writer, journalist, politician and prominent figure in Afghanistan in the first quarter of the 20th century; tells his birth at Ghazni in 1865 into the Muhammadzai Barakzai family, some twenty years of exile in Damascus and Istanbul after his father fell out with Amir Abd al-Rahman, his 1897 meeting with Jamal al-Din al-Afghani, his return to Kabul in 1905, the Young Afghans around him, his work running a translation office and teaching history and geography at the military school, the newspaper Seraj al-akhbar (1911-18), the First World War disagreement with Amir Habibullah, his appointment as foreign minister in April 1919 under his son-in-law Amanullah, the Anglo-Afghan talks at Mussoorie (1920) and Kabul (1921), his criticism of the pace of reform, the Paris legation (1922-24), exile after 1928 and death in Istanbul in 1933, and his writings (new prose genres, new-style poetry, translations from Turkish). Scholarly reference entry, admiring in tone; the same author wrote the newspaper entry below, so the two entries are one source family.",
+      "url": "https://www.iranicaonline.org/articles/tarzi-mahmud/"
+    },
+    {
+      "id": "src_tarzi_iranica_seraj",
+      "kind": "biography",
+      "title": "May Schinasi, 'Seraj al-akhbar-e Afghaniya', Encyclopaedia Iranica (published 7 April 2008, updated 14 May 2018; read in full). Reference entry on the newspaper: a bi-monthly Persian-language paper in Kabul, first issue 9 October 1911 and last issue 19 December 1918, about 1,600 copies, lithographed in its first year and then typeset with illustrations; preceded by two short-lived papers (1873 and 1906); Tarzi was responsible for the whole operation and all unsigned articles while a small team of translators and young Afghan and Ottoman journalists wrote the signed ones; covered education, women's place, corruption, science and the compatibility of Islam with progress, and spread Pan-Islamism; supported by Amir Habibullah until the First World War, when it refused to act as an official paper, kept foreign news to bare facts and showed hostility to Afghan neutrality, which led to its closure. Same author as the Tarzi entry (one source family).",
+      "url": "https://www.iranicaonline.org/articles/seraj-al-akbar-e-afganiya/"
+    },
+    {
+      "id": "src_tarzi_accord",
+      "kind": "institution",
+      "title": "Amin Tarzi, 'Transformative politics in 20th century Afghanistan: Lessons for today', Conciliation Resources, Accord issue 27 (June 2018; read in full). Policy-research essay by a historian who shares the sitter's surname (any relationship is not stated on the page): describes his return from Ottoman Damascus, the Young Afghans and the newspaper Siraj al-akhbar (1911-18) published without direct criticism of the monarchy, his access to the court through the marriages of his daughters, a Pashtun-centred nationalism with Persian as the official language, his opposition to the clergy, and why the reform project failed (ideas alien to most Afghans, no support from tribal leaders or clergy, a royal patron without the power to enforce change, rivalries at court). Critical in its analysis of the reform project, but the author's surname makes it partly a family-adjacent voice.",
+      "url": "https://www.c-r.org/accord/afghanistan/transformative-politics-20th-century-afghanistan-lessons-today"
+    },
+    {
+      "id": "src_tarzi_beattie",
+      "kind": "institution",
+      "title": "Hugh Beattie, 'Afghanistan', 1914-1918-online: International Encyclopedia of the First World War (version 1.0, 2 September 2016; read in full). Scholarly handbook article: says Tarzi's exposure to the cosmopolitan culture of the late Ottoman Empire convinced him that Afghanistan had to modernise, that Habibullah allowed him to return, that his newspaper took an anti-British line and helped form the 'Young Afghans', and that he and Prince Amanullah were among those who wanted Afghanistan to support the Central Powers while the Amir kept it neutral. Gives different dates from the Iranica entries (his life as 1866-1935 and the newspaper from 1909), so the Iranica dates are used and this source supports only the wartime stance and the paper's line. Independent of the Iranica author.",
+      "url": "https://encyclopedia.1914-1918-online.net/article/afghanistan/"
+    },
+    {
+      "id": "src_tarzi_eurodocs",
+      "kind": "institution",
+      "title": "'Anglo-Afghan Treaties', EuroDocs, Brigham Young University Library (page read in full). Library reference page on the 1905, 1919 and 1921 Anglo-Afghan treaties: says the Treaty of Kabul was negotiated and signed at Kabul on 22 November 1921 by the British envoy Henry Dobbs and Mahmud Tarzi, chief of the Afghan delegation, after eleven months of negotiation in four phases, that the two governments certified each other's rights of internal and external independence, and that legations were to be opened in London and Kabul; also records the 1920 Mussoorie conference. Institutional summary with no named author.",
+      "url": "https://eudocs.lib.byu.edu/index.php/Anglo-Afghan_Treaties"
+    },
+    {
+      "id": "src_tarzi_khan_amin",
+      "kind": "institution",
+      "title": "Sarfraz Khan and Noor Ul Amin, 'The contribution of Indian Muslims in developing print media and spreading enlightenment in Afghanistan (1870-1930)', Central Asia (University of Peshawar), issue 75 (read in full online). Scholarly paper: says Tarzi edited Sirajul Akhbar Afghania from 1911 to 1918 as the mouthpiece of the 'Young Afghans', that circulation reached 1,600 in 1912 with government offices subscribing, that the paper carried anti-British and pro-German news from mid-1915 and closed in 1918, and describes earlier short-lived Afghan papers (1873, 1906) and the Indian Muslim editors and translators who worked on them. Independent of the Iranica author; it says little else about Tarzi.",
+      "url": "http://asc-centralasia.edu.pk/old_site/Issue_75/05_Sarfraz&Amin_a.html"
+    },
+    {
+      "id": "src_tarzi_chua",
+      "kind": "institution",
+      "title": "Andrew Chua, 'The Promise and Failure of King Amanullah's Modernisation Program in Afghanistan', The ANU Undergraduate Research Journal, volume 5 (ANU Press, 2013; read in full). Undergraduate research paper, used only for background: says Habibullah allowed the return of exiles including Tarzi, who founded the newspaper Siraj al-Akhbar, that students of Habibia College drew on his ideas and a reform movement called the Young Afghans had emerged by 1909, that Amanullah grew close to him and married his daughter, and that Amanullah followed Tarzi's proposals for a conscript army. Secondary source of limited weight, citing Gregorian and Saikal.",
+      "url": "https://press-files.anu.edu.au/downloads/press/n1673/pdf/andrew_chua.pdf"
+    }
+  ],
+  "rows": {
+    "proactive_agency": {
+      "score": 70,
+      "confidence": 0.55,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_tarzi_iranica, src_tarzi_iranica_seraj, src_tarzi_khan_amin, src_tarzi_accord, src_tarzi_beattie | 1905-1918 | reference entries, scholarly paper, policy essay, handbook article] After his return to Kabul in 1905 he was appointed to run a translation office, taught history and geography at the new military school for a year and, from October 1911, published and edited the bi-monthly Seraj al-akhbar in a country where most people could not read; the Iranica entry says he was responsible for the whole operation and every unsigned article, while noting that a small team wrote the signed ones. The Peshawar paper and the handbook article confirm that he edited the paper, and the policy essay says he formed the Young Afghans group. The initiatives are documented by several sources, but the detail of how he ran the paper comes from one Iranica author. SELF-CALIBRATION (agent): this row was lowered from 72 / 0.58 to 70 / 0.55 because both Iranica entries share one author and carry most of the detail of how the paper was run."
+    },
+    "impact_motivation": {
+      "score": 68,
+      "confidence": 0.52,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_tarzi_iranica, src_tarzi_iranica_seraj, src_tarzi_accord, src_tarzi_khan_amin, src_tarzi_eurodocs | 1905-1929 | reference entries, policy essay, scholarly paper, library page] For two decades his documented work was aimed at changing Afghan society and its place in the world rather than at personal office: the paper campaigned for schooling, scientific knowledge, women's education and independence and argued that progress was compatible with Islam (Iranica entries), the Young Afghans carried these ideas (policy essay, Peshawar paper), and as foreign minister he headed the Afghan delegation that signed the 1921 treaty with Britain (library page). The Iranica entry and the policy essay both describe a lifelong aim to modernise Afghanistan within Islam. The strongest statements of lifelong purpose come from an admiring encyclopedia author and from an essay by a historian who shares his surname, so the score is moderate. SELF-CALIBRATION (agent): this row was lowered from 74 / 0.6 to 68 / 0.52 because the statements of lifelong purpose rest on a sympathetic Iranica entry and a family-surname essay, and the episodes behind them are shared with the proactive-agency row."
+    },
+    "cross_domain_range": {
+      "score": 60,
+      "confidence": 0.44,
+      "evidenceType": "inference",
+      "impact": "advantage",
+      "rationale": "[src_tarzi_iranica, src_tarzi_iranica_seraj | 1892-1933 | reference entries] The Iranica entry lists his work as journalist, poet, essayist, travel writer, translator from Turkish (a five-volume history of the Russo-Japanese war and four novels by Jules Verne), author of a short general geography, teacher of history and geography at the military school, head of a translation office and foreign minister, and the newspaper entry says the paper carried articles on meteorology, cosmography, medicine, philosophy, history and geography. The range of roles is documented, but almost all of it comes from the one Iranica author and little of it is described in action by other sources. SELF-CALIBRATION (agent): this row was lowered from 68 / 0.52 strong_inference to 60 / 0.44 inference because the range rests on a single source family (one Iranica author) and the other sources describe only his journalism and diplomacy."
+    },
+    "leadership_drive": {
+      "score": 60,
+      "confidence": 0.5,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_tarzi_iranica, src_tarzi_accord, src_tarzi_eurodocs, src_tarzi_beattie, src_tarzi_chua | 1905-1925 | reference entry, policy essay, library page, handbook article, undergraduate paper] A group of 'Young Afghans' formed around his ideas at court (Iranica, handbook article, undergraduate paper); the policy essay says he formed the group and led the pro-reform camp at Amanullah's court; the library page names him chief of the Afghan delegation at Kabul in 1921 and Iranica says he also led the Mussoorie talks. Against this, Iranica records that from 1922 he repeatedly tried to retire from office (the Paris legation, an offered resignation in 1925, departure for Switzerland in 1927), and the policy essay says he relied heavily on his closeness to the crown. Leadership of a circle and of a delegation is documented; his drive to hold power is not. SELF-CALIBRATION (agent): this row was lowered from 66 / 0.54 to 60 / 0.5 because the documented attempts to step back from office cut against a strong drive to lead."
+    },
+    "conflict_tolerance": {
+      "score": 56,
+      "confidence": 0.5,
+      "evidenceType": "strong_inference",
+      "impact": "dual_edged",
+      "rationale": "[src_tarzi_iranica, src_tarzi_iranica_seraj, src_tarzi_accord, src_tarzi_beattie, src_tarzi_khan_amin | 1914-1925 | reference entries, policy essay, handbook article, scholarly paper] During the First World War his paper refused to act as an official one and kept to an anti-British line while Amir Habibullah kept Afghanistan neutral, and the tension helped end the paper (Iranica entries, handbook article, Peshawar paper); the policy essay says he viewed the clergy with extreme suspicion and stood in direct opposition to them; Iranica says he criticised the pace of Amanullah's reforms and was rejected. Against this, the policy essay says he refrained from direct criticism of the monarchy and Iranica shows him choosing to withdraw rather than press the argument. The disagreements are documented in several places, but his handling of them was mixed. SELF-CALIBRATION (agent): this row was lowered from 60 / 0.52 to 56 / 0.5 because the evidence is mixed (open stance on the war and clergy, avoidance of direct criticism of the king)."
+    },
+    "persuasiveness": {
+      "score": 58,
+      "confidence": 0.42,
+      "evidenceType": "inference",
+      "impact": "dual_edged",
+      "rationale": "[src_tarzi_iranica, src_tarzi_iranica_seraj, src_tarzi_accord | 1905-1925 | reference entries, policy essay] He won the Amir's support for the paper and, through his daughters' marriages, the backing of princes who convinced their father that reform was a safeguard of the monarchy, and Amanullah became his protege (policy essay, Iranica); the paper was a deliberate tool for persuading Afghan elites. But the policy essay says he failed to win over tribal leaders or the clergy, and Iranica records that Amanullah rejected his call for a slower pace of reform. The evidence shows persuasion that worked within the court and failed beyond it, so the score is only a modest lean. SELF-CALIBRATION (agent): this row was lowered from 62 / 0.46 to 58 / 0.42 because the documented persuasion was mostly within a small court circle and was rejected by the king on the pace of reform."
+    }
+  },
+  "localization": {
+    "displayNames": {
+      "ko-KR": "마흐무드 타르지"
+    }
+  },
+  "portrait": {
+    "status": "found",
+    "url": "/portraits/mahmud-tarzi-auguste-leon-1922.jpg",
+    "width": 825,
+    "height": 1000,
+    "source": "Autochrome on glass (9 x 12 cm), 'Le sardar Mahmoud Tarzi et son epouse Asma' (original caption: 'Sardar Ala Mahmoud Tarzi, Ministre Plenipotre du Gouvt d'Afghanistan en France et Madame (57, avenue Henri Martin)'), taken by the Albert Kahn operator Auguste Leon on 27 December 1922 at Albert Kahn's property in Boulogne, inventory A35819, Archives de la Planete, Musee departemental Albert-Kahn (Departement des Hauts-de-Seine). The holder's own item record (read 2 December 2026) gives rights 'Domaine public', licence 'Librement reutilisable (CC-00) - Domaine Public', and lists 'Tarzi, Mahmoud' and 'Tarzi, Asma' as the persons represented. The plate shows two people: Tarzi is the man at right (round glasses, moustache, grey beard); the label strip on the glass reads 'A35819 . M.me Mahmoud TARZI'. The image is the 2560 x 1899 file (the Wikimedia Commons copy of the museum's large format, same pixel size as the holder's 'Grand' download) cropped to the man alone, which removes his wife, the plate border and the label, and downscaled to 825 x 1000 with no upscaling.",
+    "license": "CC0 1.0 Universal Public Domain Dedication, stated on the holder's item record (rights field 'Domaine public', licence 'Librement reutilisable (CC-00)'); the holder's general terms of use (read) apply the licence for any use, commercial or not, without permission, with a request to credit title, author, inventory number and museum and to respect the author's moral rights (no distortion of the work)",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "attribution": "Auguste Leon, 'Le sardar Mahmoud Tarzi et son epouse Asma' (as titled by the museum), autochrome, 27 December 1922, inventory A35819, Archives de la Planete, Musee departemental Albert-Kahn / Departement des Hauts-de-Seine; cropped to the man and downscaled.",
+    "attributionUrl": "https://collections.albert-kahn.hauts-de-seine.fr/document/le-sardar-mahmoud-tarzi-et-son-epouse-asma/617a7a44cf8b8968b3385dd1",
+    "creator": "Auguste Leon (Leon, Auguste), operator of the Archives de la Planete",
+    "date": "27 December 1922",
+    "kind": "likeness",
+    "sourcePageUrl": "https://collections.albert-kahn.hauts-de-seine.fr/document/le-sardar-mahmoud-tarzi-et-son-epouse-asma/617a7a44cf8b8968b3385dd1"
+  },
+  "provenance": {
+    "createdAt": "2026-12-02T00:00:00Z",
+    "updatedAt": "2026-12-02T00:00:00Z",
+    "processedBy": "agent",
+    "notes": "portrait_preflight: PLAUSIBLE (Stage B) / LEAD SURVIVED: the Albert-Kahn autochrome A35819 (Auguste Leon, 27 December 1922) was the lead. Stage B had recorded the holder item page as 403 and the terms unread; on this pass the holder's item record opened (200) and was read: rights 'Domaine public', licence 'Librement reutilisable (CC-00) - Domaine Public', operator 'Leon, Auguste', date 27/12/1922, inventory A35819, 12 x 9, persons represented 'Tarzi, Mahmoud' and 'Tarzi, Asma', original caption naming 'Sardar Ala Mahmoud Tarzi, Ministre Plenipotre du Gouvt d'Afghanistan en France et Madame'. The museum's general terms page (collections portal, cgu_media) was also read: CC0 images may be used for any purpose without permission, credit of title, author, inventory number and museum is requested, moral rights (no distortion of the work) must be respected, HD download needs an account (none created; the Commons copy of the same 2560 x 1899 file was used, size matches the holder's 'Grand' format; no message sent). No contradiction with Commons (CC0, same operator, date and inventory). Rights basis is the holder's CC0 statement, not age (unpublished archive plate; US/France age route not claimed). Image: two-person plate; Tarzi is the man at right (round glasses, moustache, grey beard); the label strip on the glass reads 'A35819 . M.me Mahmoud TARZI' and the museum names both spouses, and the man matches the separate 1920 official portrait on Commons (resemblance check only, that image not used). Cropped to the man, downscaled to 825 x 1000 (no upscaling); the crop removes the wife and the plate border. Kind likeness (autochrome taken in Paris when he was minister in France). Caveat: the identification of which figure is Tarzi rests on the museum caption, the label and the resemblance check, not on a lettered arrow. PREFLIGHT: QID VERIFIED LIVE (2026-12-02) Q153640 label 'Mahmud Tarzi', description 'Afghan politician, secular activist and journalist (1865-1933)', human, born 23 August 1865, died 22 November 1933, citizen of Afghanistan; no Korean label and no Korean Wikipedia article. REGION central_asia (lead assignment; no earlier Afghan record). KOREAN NAME 마흐무드 타르지 is a transliteration for lead review (no Korean-language usage found). SOURCES READ: both Encyclopaedia Iranica entries (one author, one family), the Accord essay by Amin Tarzi (shares his surname), the First World War encyclopedia article by Hugh Beattie, the BYU EuroDocs page on the Anglo-Afghan treaties, the Peshawar paper by Sarfraz Khan and Noor Ul Amin, and an undergraduate ANU paper (background only). Wikipedia was not cited. DATE CONFLICTS: Beattie gives 1866-1935 and a newspaper from 1909, the Iranica entries 1865-1933 and 1911-1918; the Iranica dates are used and Beattie is cited only for the wartime stance. 'First newspaper' is not claimed: the Iranica newspaper entry and the Peshawar paper both list earlier short-lived Afghan papers. ATTRIBUTION: attributable (dated publications, dated treaty and appointments). Sparse six-row profile by design: most behavioural detail comes from one Iranica author and one surname-sharing essay, with few independent behavioural accounts, so scores were kept moderate; the independent-thinking and adaptability rows were drafted and removed as unsupported by behaviour that was not circumstance or borrowed ideas. SELF-CALIBRATION: all six kept rows were lowered (see row rationales); nothing was raised. Not scored: his Pashtun-centred nationalism and politics as such (context only)."
+  }
+}

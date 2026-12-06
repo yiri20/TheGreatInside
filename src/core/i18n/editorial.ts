@@ -16133,6 +16133,534 @@ export const EDITORIAL_EN: Record<string, string> = {
     "Debt from years of expansion, risky loans among affiliated firms and a turn in cotton and yarn prices brought Dasheng close to bankruptcy in 1922. According to Goetzmann and Köll, a bank consortium took over in 1924, brought in the first external audit and removed Zhang as director; he died two years later.",
   "zhang-jian.interpretation.turning_point.1":
     "The reversal sits alongside this profile's reading of a founder who stretched finances across many ventures; market conditions also played a large part, so it should not be traced to any single trait.",
+  "alice-milliat.achievement.1":
+    "In October 1921 Alice Milliat, then president of the French women's sports federation, led the founding of the Federation Sportive Feminine Internationale in Paris, after the IOC and the athletics federation had declined to take up women's track and field. The new body joined national women's organisations to set rules and organise international competition. It grew from five member nations in 1921 to about thirty by the mid-1930s, and she presided over it for most of its existence.",
+  "alice-milliat.achievement.2":
+    "On 20 August 1922 the federation staged the first Women's Olympic Games at the Pershing Stadium near Paris, an athletics meeting of 77 young women from the United States, France, Great Britain, Switzerland and Czechoslovakia. Under pressure from the IOC and the athletics federation the series was renamed the Women's World Games and was held again in 1926, 1930 and 1934, with other sports added in the last two.",
+  "alice-milliat.achievement.3":
+    "Historians Mary Leigh and Therese Bonin argue that without Milliat's federation and its Games, women's track and field would have entered the Olympics much later. It did so in 1928 at Amsterdam with five events, fewer than the federation had asked for, and in return the federation accepted the athletics federation's authority. In 1936 the athletics federation took over women's athletics, and the women's federation never met again.",
+  "alice-milliat.moment.1":
+    "After a March 1921 women's meeting at Monte-Carlo, run by Monaco's sporting club and a vice-president of the French athletics federation, Milliat's federation launched its own monthly review in May and announced a future international federation in June. Over the summer and autumn it arranged exchange meetings and visits with Geneva, Brussels, Spain and England, and it held the founding congress in Paris on 31 October 1921. This is the sequence reconstructed by historian Florence Carpentier.",
+  "alice-milliat.interpretation.moment.1":
+    "Carpentier reads these steps as a response to a rival event, not as a follow-up to a meeting Milliat herself had organised. The sequence is consistent with a strong proactive agency, though the federation had several officers and Carpentier relies largely on its own bulletin.",
+  "alice-milliat.moment.2":
+    "In 1935, with the IOC reluctant to allow women a full athletics programme, Milliat wrote asking it to exclude women from the Olympics altogether, so that women could hold their own games every four years in all the sports her federation governed. According to Leigh and Bonin the letter had to be referred to the international federations concerned and was not discussed further.",
+  "alice-milliat.interpretation.moment.2":
+    "The letter illustrates a willingness to press an all-or-nothing, confrontational position, which is consistent with a high tolerance for conflict. It was not accepted, and the same sources record that she had accepted a compromise in 1926, so it is one stance among several.",
+  "alice-milliat.turning_point.1":
+    "In 1926 the IOC and the athletics federation objected to the word 'Olympic' for the federation's Games. The federation accepted the athletics federation's authority over women's athletics and held its Games under another name, in return for a women's programme at the 1928 Olympics. Its members approved the terms with Great Britain voting against, and only five events were held at Amsterdam. After 1928 the athletics federation's claim grew until it took full control in 1936.",
+  "alice-milliat.interpretation.turning_point.1":
+    "Leigh and Bonin present the 1928 entry as a result of the federation's pressure, while Wamsley and Schultz read the same agreement as the start of its absorption by the athletics federation. The compromise is consistent with a pragmatic adaptability that opened the Olympics to women's athletics and, over time, cost women control of their own competition.",
+  "anna-ancher.achievement.1":
+    "Anna Ancher is counted among the great painters of Danish art for her command of people, light and colour. The Lex article says light and colour became the most important elements of her art, and the Dansk Biografisk Leksikon says that in interiors with few or no figures, such as Sunlight in the Blue Room (1891), she turned even a bare whitewashed wall into rich painterly beauty. That picture won a silver medal at the Paris Exposition of 1900.",
+  "anna-ancher.achievement.2":
+    "She was the only painter of the Skagen colony born in the town, where her parents' inn, Brøndums Hotel, became a gathering place for Nordic painters. At 20 she made her debut at the Charlottenborg Spring Exhibition in 1880, and with works such as the 1882 painting of a blind woman and Girl in the Kitchen (1883-86) she took part in the Scandinavian Modern Breakthrough. In 1891 her large composition A Funeral became the first of her works bought by what is now the National Gallery of Denmark.",
+  "anna-ancher.achievement.3":
+    "As a woman she could not enrol at the Royal Danish Academy of Fine Arts, but in 1904 she received the Academy's Eckersberg Medal, which made her a member of its plenary assembly, and in 1913 she was the first woman to receive the Danish Ingenio et Arti medal. Her Skagen home, Anchers Hus, later became a museum.",
+  "anna-ancher.moment.1":
+    "After her marriage to the painter Michael Ancher in 1880 and the birth of their daughter in 1883, Anna Ancher kept painting. The Lex article says that although her husband repeatedly urged her to work harder, she calmly asserted her independence by deciding her own pace and subjects.",
+  "anna-ancher.interpretation.moment.1":
+    "This is consistent with this profile's modest reading of a need for autonomy, though the evidence is a single reference-work sentence and her family's support also made it possible.",
+  "anna-ancher.moment.2":
+    "While Michael Ancher and P. S. Krøyer painted Skagen's fishermen and beaches, Anna Ancher painted neither; her subjects were interiors, village streets and, in works such as Harvesters (1905), rye fields. The Dansk Biografisk Leksikon says she rarely painted pathetic or heroic scenes of popular life, as several Skagen painters did, and a 2013 review argues that her small canvases reflect choice rather than a lack of training.",
+  "anna-ancher.interpretation.moment.2":
+    "The pattern offers one example of the independent judgement in this profile, although the sources record her choices more than her reasons for them.",
+  "anna-ancher.turning_point.1":
+    "After about half a year in Paris in 1889, where she studied under Pierre Puvis de Chavannes, Anna Ancher turned to larger, more complex compositions, according to the Lex article: A Funeral (1891), Vaccination (1899) and a large group painting of 1903. The Dansk Biografisk Leksikon says neither Puvis nor her earlier teacher left a direct influence she could be traced to, and most of her later work remained small interiors.",
+  "anna-ancher.interpretation.turning_point.1":
+    "The move to larger work is consistent with this profile's modest reading of mastery-seeking, but it was limited in scale and sources disagree on how much the Paris teaching mattered.",
+  "anna-botsford-comstock.achievement.1":
+    "In 1911 Anna Botsford Comstock published the Handbook of Nature-Study for Teachers and Parents, a 938-page guide that rewrote and extended her Cornell nature-study leaflets for untrained teachers: each lesson gives the teacher the facts first and then questions that lead pupils to observe the plant, animal or object for themselves. It ran to 24 editions and eight translations, and she later wrote that teachers across the United States came to call it their 'Nature Bible'.",
+  "anna-botsford-comstock.achievement.2":
+    "From the 1890s she was a central worker in the Cornell nature-study movement, which New York State funded to interest rural children and their teachers in nature and farm life and which Liberty Hyde Bailey led. She wrote leaflets for rural teachers, taught teachers at institutes and summer schools, and negotiated the programme's entry into the schools; a university account says Bailey was its head but that she did much of the work.",
+  "anna-botsford-comstock.achievement.3":
+    "She was also the wood engraver and illustrator of her husband John Henry Comstock's entomology textbooks, cutting the illustrations for An Introduction to Entomology (1888) and the Manual for the Study of Insects (1895), where she appears as junior author, and she co-wrote Insect Life (1897) with him.",
+  "anna-botsford-comstock.moment.1":
+    "In the winter of 1909 she decided to compile her leaflets into a handbook. Publishers gave no encouragement, and Liberty Hyde Bailey and her husband both doubted that it would pay; the 1953 edited version of her memoir has her saying that she disagreed with them and set to work 'with defiant courage'. The book was published by the Comstocks' own company in autumn 1911.",
+  "anna-botsford-comstock.interpretation.moment.1":
+    "This is consistent with sticking to a task despite doubt from people she trusted; the account comes only from the edited memoir, whose underlying manuscript chapter is lost, so how others saw it is less clear.",
+  "anna-botsford-comstock.moment.2":
+    "In late June 1903, while teaching a summer school for teachers at the University of Virginia, she was told by the Lynchburg school superintendent that he had no money to pay for lessons for the Black teachers at the city's high school for Black students and that she was under no obligation. She lectured to them anyway, and later wrote that she found them better nature observers than the white teachers.",
+  "anna-botsford-comstock.interpretation.moment.2":
+    "This is consistent with a readiness to teach without pay when asked; her comparison of the two groups of teachers is her own impression.",
+  "anna-botsford-comstock.turning_point.1":
+    "In November 1898 Cornell appointed her assistant professor of nature study in its Extension Division, the first time a woman had held the title of professor there. The title lapsed at the end of the appointment because some trustees objected to a woman professor, and the president named her lecturer at the same salary; she regained an assistant professorship in 1913 and became a full professor in 1920 (her memoir dates this to 1919).",
+  "anna-botsford-comstock.interpretation.turning_point.1":
+    "The episode marks an institutional limit on her rank rather than on her work. It is consistent with carrying on within a constraint she did not control, since she stayed on at the same salary and continued the programme, although her own reaction is recorded only briefly.",
+  "anna-julia-cooper.achievement.1":
+    "In 1892 Cooper published A Voice from the South, a collection of essays and speeches that scholars regard as one of the earliest book-length analyses of the position of Black women in the United States. It argued that the Black woman faced both a 'woman question' and a 'race problem' and was acknowledged in neither, and it made education central to the case.",
+  "anna-julia-cooper.achievement.2":
+    "Cooper was principal of M Street High School in Washington, D.C., a public high school for Black students, until 1906. She kept a demanding academic and classical course while the school board favoured vocational training, and her students went on to colleges such as Harvard, Yale, Brown and Oberlin.",
+  "anna-julia-cooper.achievement.3":
+    "In March 1925 Cooper defended a doctoral thesis at the Sorbonne on France's attitude toward slavery during the French Revolution, a study that treats the French and Haitian revolutions together. She was about 66 and became the fourth Black American woman to earn a doctorate, after working toward it for more than a decade while teaching and raising five children.",
+  "anna-julia-cooper.moment.1":
+    "As a student at St. Augustine's Normal School in Raleigh, Cooper petitioned to be admitted to the advanced classical courses that were offered only to boys, and she was admitted.",
+  "anna-julia-cooper.interpretation.moment.1":
+    "This is consistent with a readiness to speak up against an exclusion even as a young student, although the sources give no detail on how she made her case.",
+  "anna-julia-cooper.moment.2":
+    "In 1924, while she was away from her teaching post to work on the Sorbonne doctorate, the school told her to return within sixty days or be dropped. She returned, then finished the thesis in Washington, researching at the Library of Congress in the evenings and on weekends, and defended it in March 1925.",
+  "anna-julia-cooper.interpretation.moment.2":
+    "The episode is consistent with perseverance through an interruption: the research continued alongside a full teaching job.",
+  "anna-julia-cooper.turning_point.1":
+    "In 1906 Cooper left the principalship of M Street after a public controversy over the school's academic course; the sources describe it as a dismissal, a failure to reappoint or a forced resignation. She taught for several years at Lincoln Institute in Missouri, returned to M Street as a teacher, and began working toward a doctorate soon after the loss.",
+  "anna-julia-cooper.interpretation.turning_point.1":
+    "The sequence is consistent with an ability to adjust: she answered a professional defeat with new work and a new academic goal. The sources disagree on the exact circumstances of her departure.",
+  "annie-turnbo-malone.achievement.1":
+    "Annie Turnbo Malone built the Poro business, which began as door-to-door sales of hair products for Black women in Illinois and grew, after she moved to St. Louis in 1902 and trademarked the Poro name in 1906, into a national network of sales agents and Poro College branches in fifteen cities by 1922. Sources describe it as work and training for Black women at a time when Black women were largely restricted to the most menial jobs.",
+  "annie-turnbo-malone.achievement.2":
+    "In 1918 Malone opened Poro College in St. Louis, a block-sized building in the Ville that combined a cosmetology training school, laboratories, offices, dormitories, an auditorium and a roof garden. Sources describe it as a gathering place for the city's Black residents, who were denied many white-owned venues, and Marian Anderson, Roland Hayes and Ethel Waters performed on its stage in 1920.",
+  "annie-turnbo-malone.achievement.3":
+    "Malone gave steadily to Black schools and charities. She was president of the board of the St. Louis Colored Orphans Home from 1919 to 1943, and her $10,000 gift helped the home move to a new building in 1922. The home was renamed for her in 1946 and is now the Annie Malone Children and Family Service Center.",
+  "annie-turnbo-malone.moment.1":
+    "In the early 1900s, kept out of regular distribution channels as a Black woman, Malone and a few assistants sold her hair products door to door and gave free treatments on the spot, according to the State Historical Society of Missouri and Contemporary Black Biography.",
+  "annie-turnbo-malone.interpretation.moment.1":
+    "This is consistent with a resourceful, hands-on way of reaching customers when ordinary sales channels were closed to her.",
+  "annie-turnbo-malone.moment.2":
+    "In 1927 Aaron Malone, whom she had made president of Poro, filed for divorce and asked for half the company, arguing that her success owed to contacts he had brought. She contested the case, which drew wide public attention, called prominent African Americans as character witnesses and settled by paying him $200,000, and Poro remained largely intact under her control.",
+  "annie-turnbo-malone.interpretation.moment.2":
+    "The episode is consistent with a willingness to fight a public dispute to keep control of her company, though sources describe lasting financial strain after the case and the cause of her later tax troubles is reported in more than one way.",
+  "annie-turnbo-malone.turning_point.1":
+    "In 1930, three years after the divorce settlement, Malone moved Poro's headquarters from St. Louis to Chicago, where the business already had a strong branch. The St. Louis college building was sold under foreclosure in 1937 and the company went into federal receivership in 1951 over unpaid taxes, but Poro still had 32 branches in the mid-1950s.",
+  "annie-turnbo-malone.interpretation.turning_point.1":
+    "The move is consistent with some adaptability in relocating the business, though sources link it to financial losses and do not describe how she weighed the choice.",
+  "antenor-firmin.achievement.1":
+    "In 1885, while posted in Paris as Haiti's diplomat and a member of the Société d'anthropologie de Paris, Anténor Firmin published De l'égalité des races humaines (subtitled 'positive anthropology'), a book of about 660 pages in twenty chapters. Working from the measurements and classifications of the leading anthropologists and from Egyptian and Haitian history, it argued that the human races are equal, took apart the rankings of races based on skull measurements and language, answered Gobineau's thesis of racial inequality, and defined anthropology as the study of man in his physical, intellectual and moral dimensions. It was largely ignored at the time and was not translated into English until 2000.",
+  "antenor-firmin.achievement.2":
+    "The book stayed known in Haiti and among Pan-Africanist scholars. Jean Price-Mars, who founded ethnology and folklore studies in Haiti, took up its argument for the equality of the races in early public lectures, and President Nord Alexis accused him of being a 'Firminist'. Firmin himself attended the First Pan-African Conference in London in 1900. After the English translation by Asselin Charles, introduced by Carolyn Fluehr-Lobban, some scholars began to call Firmin a founder of anthropology, noting that his argument came several decades before similar ones by Franz Boas.",
+  "antenor-firmin.achievement.3":
+    "In 1889 Firmin became Haiti's minister of finance and foreign relations and left the post about two years later. The Fondation pour la mémoire de l'esclavage says he worked to modernize the management of the Treasury and rejected foreign interference, notably American. Fluehr-Lobban, citing Price-Mars's biography, and BlackPast describe his handling of the United States' request for the Môle Saint-Nicolas, which Haiti did not cede.",
+  "antenor-firmin.moment.1":
+    "Firmin was elected a full member of the Société d'anthropologie de Paris on 17 July 1884, presented by Dr Auburtin, de Mortillet and Janvier. In the preface to his 1885 book he wrote that he could have asked the Society for a discussion of why its members divide the human species into superior and inferior races, but expected to be seen as an intruder and turned away before his request was examined, so he decided to write a book instead.",
+  "antenor-firmin.interpretation.moment.1":
+    "This is consistent with a preference for making his case in a form he controlled rather than in open confrontation. It sits beside a report, from one scholar's reading of the Society's proceedings, that he stood his ground when challenged at a meeting, so the sources show both restraint and resistance.",
+  "antenor-firmin.moment.2":
+    "In the fifth chapter of his book Firmin wrote that the five cranial classification procedures of the leading anthropologists, applied one after another, give contradictory results within a group and often on the same individual, as those authors themselves acknowledge, yet they hold that the truth must emerge from the procedures taken together.",
+  "antenor-firmin.interpretation.moment.2":
+    "Building the argument from the field's own admissions is consistent with an analytical, evidence-first method, though the point rests on his reading of their tables and the book itself admits it was written in haste.",
+  "antenor-firmin.turning_point.1":
+    "Firmin went to Paris in 1883 as Haiti's diplomat. In the preface of his book he wrote that he had not planned to write on anthropology: as a lawyer he expected to take up moral and political questions, and he risked being treated as a layman in the field. Becoming a member of the Société d'anthropologie de Paris and finding the ranking of races taken for granted among its members made the question seem more incomprehensible to him. The result was a book of about 660 pages, written in roughly eighteen months, that remains his main work in anthropology.",
+  "antenor-firmin.interpretation.turning_point.1":
+    "Moving into a field where he had no formal training is consistent with wide-ranging interests; the preface also shows that he saw himself as an outsider to the field.",
+  "bertha-von-suttner.achievement.1":
+    "In 1889 Suttner published Die Waffen nieder! (Lay Down Your Arms!), an antiwar novel set in the European wars of 1859 to 1871 and told through a woman's experience of them. She researched it from newspaper reports, veterans' accounts and official documents. It became one of the century's biggest book successes, Leo Tolstoy compared it to Uncle Tom's Cabin, and it made her a leading figure of the peace movement.",
+  "bertha-von-suttner.achievement.2":
+    "In 1891 Suttner started the Austrian Peace Society and was its president for many years. In 1892 she and the journalist Alfred Hermann Fried began the peace journal Die Waffen Nieder, which she edited until 1899. She also started the fund that set up the Bern Peace Bureau, became its vice-president, and helped form peace societies in Germany and Hungary.",
+  "bertha-von-suttner.achievement.3":
+    "In 1905 Suttner received the Nobel Peace Prize, the first woman to do so. She had kept up a long correspondence with Alfred Nobel, and the Nobel Foundation says her friendship with him had an impact on the contents of his will; sources differ on how large her part was.",
+  "bertha-von-suttner.moment.1":
+    "When her publisher asked her to have the manuscript of Die Waffen nieder! cut by a statesman and then to change its title, she refused both. The publisher gave way, and the book appeared unchanged.",
+  "bertha-von-suttner.interpretation.moment.1":
+    "This is consistent with holding a position under pressure from a publisher, though the account comes mainly from her own memoir.",
+  "bertha-von-suttner.moment.2":
+    "After her husband Arthur died in 1902 and the family estate was sold to settle debts, Suttner moved to Vienna and kept working for peace, leaving home mainly for speaking tours. In 1912, at almost seventy, she made a second lecture tour in the United States.",
+  "bertha-von-suttner.interpretation.moment.2":
+    "The episode is consistent with perseverance after a personal loss, as the sources describe it.",
+  "bertha-von-suttner.turning_point.1":
+    "Raised in an aristocratic military tradition that she accepted in her youth, Suttner came to oppose war during her years in the Caucasus and after reading evolutionist authors. In the late 1880s she learned of a peace association in London, added a peace theme to her 1889 book The Machine Age and then wrote Die Waffen nieder!. From then on she worked mainly for peace.",
+  "bertha-von-suttner.interpretation.turning_point.1":
+    "The sources are consistent with a real change of view, from accepting her class's military tradition to opposing war, but it is known mostly from her own account and they place it at different points.",
+  "charlotte-maxeke.achievement.1":
+    "Charlotte Maxeke founded the Bantu Women's League in 1918, a women's body within the South African Native National Congress, and led its delegation to Prime Minister Louis Botha against extending passes to women. A protest followed the next year. She had already helped organise the 1913 campaign against passes for women in Bloemfontein, and she is remembered as a founding figure of the women's movement in the national congress that became the ANC.",
+  "charlotte-maxeke.achievement.2":
+    "After touring Europe and North America with a choir she stayed in the United States, studied at Wilberforce University and earned a bachelor of science degree; she is described as the first Black South African woman to earn a university degree. Back in South Africa she and her husband Marshall Maxeke founded the Wilberforce Institute at Evaton, and she opened a mission field for the African Methodist Episcopal Church at Pietersburg.",
+  "charlotte-maxeke.achievement.3":
+    "After her husband died in 1928 she gave evidence to government commissions on African education and became a probation and court welfare officer for young offenders in Johannesburg, described as the first Black woman in that post. Sources also credit her with a leading part in founding the National Council of African Women and with running an employment agency for Africans.",
+  "charlotte-maxeke.moment.1":
+    "In a letter to the newspaper Umteteli wa Bantu on 12 June 1920, Maxeke wrote that the Bantu Women's League's Pietersburg branch was doing well and that its women had raised money for Congress. She protested that a 'clique' of Congress leaders had issued a decree about the League without consulting it, defended the League's autonomy and said Africa needed leaders who lead by example. A scholarly reading of the letter calls it a direct political critique of Congress.",
+  "charlotte-maxeke.interpretation.moment.1":
+    "The letter is consistent with a willingness to criticise her own movement's leaders in public. It is a single document read by one scholar, so it shows one instance of that stance rather than a pattern.",
+  "charlotte-maxeke.moment.2":
+    "Accounts say the choir she had joined was left stranded and without money in the United States after its European organiser abandoned it. Charlotte Manye then took up a scholarship offered to her at Wilberforce University, a church-run institution, where she studied for a bachelor of science degree.",
+  "charlotte-maxeke.interpretation.moment.2":
+    "The episode is consistent with turning an abrupt setback into an opening. The sources describe the facts of the stranding and the scholarship but not her own reasoning.",
+  "charlotte-maxeke.turning_point.1":
+    "Her husband Marshall Maxeke died in 1928, aged 53. After a period of mourning she gave evidence to government commissions on African education and took a post as probation and court welfare officer for the Johannesburg juvenile magistrate. Her work shifted from church and Congress organising, which she had shared with her husband, to direct welfare work with young people and the unemployed.",
+  "charlotte-maxeke.interpretation.turning_point.1":
+    "The change of role is consistent with an aim of improving conditions for others that found new forms after 1928. The sources do not say why she chose welfare work.",
+  "eleanor-ormerod.achievement.1":
+    "From 1877 Eleanor Ormerod built a national network of observers with a seven-page questionnaire on injurious insects and turned their notes into twenty-four annual reports (1877-1900), printed largely at her own expense and distributed widely to correspondents and public bodies at home and abroad. Without an official post she became the person British farmers turned to for advice on insect pests, and she has been described as Britain's unofficial government entomologist.",
+  "eleanor-ormerod.achievement.2":
+    "She served as unpaid consulting entomologist to the Royal Agricultural Society of England from 1882 to 1892 and taught the subject to farmers and students, with lectures at the Royal Agricultural College in Cirencester (1881-84) and at South Kensington that became her Guide to the Methods of Insect Life (1884) and later her Text-Book of Agricultural Entomology (1892). In 1889-90 she helped make agricultural entomology an examination subject for the Society and the College.",
+  "eleanor-ormerod.achievement.3":
+    "She led specific pest-control campaigns: a long effort against the ox-warble fly, gathered in her 1900 book Flies Injurious to Stock, and, from 1890, advice to fruit-growers on spraying orchards with Paris green, an arsenic-based insecticide already widely used in North America, which she helped bring into wider use in Britain with Canadian and American advice.",
+  "eleanor-ormerod.moment.1":
+    "In 1890 a committee of Evesham fruit-growers asked for her advice on orchard caterpillars. She referred them to the Canadian entomologist James Fletcher, who recommended Paris green, and she later wrote to him that she had 'quite sheltered myself behind your name as an active referee' and doubted she could have 'driven the nail home' without him.",
+  "eleanor-ormerod.interpretation.moment.1":
+    "The episode is consistent with a resourceful use of whatever authority was at hand, and with a habit of crediting other experts, though it is known mainly from her own letter.",
+  "eleanor-ormerod.moment.2":
+    "In April 1901, months before her death, she learned that a friend was trying to obtain a government pension for her. She wrote at once that such a grant would be misplaced for someone so well off and that she would feel 'inexpressibly lowered' if she accepted one, and the effort was stopped at her request.",
+  "eleanor-ormerod.interpretation.moment.2":
+    "This is consistent with her stated wish to stay independent of paid or official obligation, a stance that Clark also links to her standing as a woman of the landed gentry, for whom taking money for scientific work was thought improper.",
+  "eleanor-ormerod.turning_point.1":
+    "After her father died in October 1873 the family home at Sedbury Park broke up, and Eleanor and her sister Georgiana moved first to Torquay and then to Isleworth, near Kew Gardens. Her entomological work had until then been carried on without the approval of some of her elders; in the spring of 1877 she issued the questionnaire that began her public career.",
+  "eleanor-ormerod.interpretation.turning_point.1":
+    "Both Clark and the University of Edinburgh tie the start of her public work to the end of her parents' household; this is one reading of a change that also needed her own decision to act.",
+  "elizabeth-garrett-anderson.achievement.1":
+    "In 1865 Elizabeth Garrett Anderson became the first woman to qualify as a doctor in Britain, passing the Society of Apothecaries' licensing examination after medical schools and universities had refused her; her name went on the Medical Register, and the Society then revised its rules so that other women could not follow the same route. In 1870 she took the Paris M.D. with a thesis on migraine, the first woman to receive that degree from the Paris faculty.",
+  "elizabeth-garrett-anderson.achievement.2":
+    "In 1866 she opened St Mary's Dispensary for Women and Children in London, which had become the New Hospital for Women by 1872; English Heritage describes it as the first hospital in Britain staffed entirely by women, and it was renamed the Elizabeth Garrett Anderson Hospital in 1918. Gale adds that in 1878 she became the first woman in Europe to perform an ovariotomy successfully, an operation then regarded as dangerous.",
+  "elizabeth-garrett-anderson.achievement.3":
+    "In 1874 she joined Sophia Jex-Blake and others in founding the London School of Medicine for Women, where she lectured for more than two decades and served as dean from 1883 until about 1902. She had also been elected to the London School Board in 1870, the first woman to win a seat there, and in 1908 she became mayor of Aldeburgh, the first woman to hold that office in Britain according to English Heritage.",
+  "elizabeth-garrett-anderson.moment.1":
+    "In July 1861 Garrett was made to leave Middlesex Hospital after male students petitioned against her, and Oxford, Cambridge and the University of London then refused her. In 1862 St Andrews let her matriculate and then moved to take the ticket back; she refused to return it. In 1865 the Society of Apothecaries at first declined to examine her, and reversed itself only after her father threatened to sue.",
+  "elizabeth-garrett-anderson.interpretation.moment.1":
+    "A run of refusals, each followed by a new route, is consistent with a high degree of persistence in this profile, though the English episodes come mostly from one biographical tradition.",
+  "elizabeth-garrett-anderson.moment.2":
+    "Admitted 'inadvertently' to the British Medical Association's Paddington branch in 1873, Garrett was due to read a paper at the association's 1875 Edinburgh meeting when its president, Sir Robert Christison, learned of the error. Gale says he could not annul or expel her and she read her paper; a clause excluding women was added in 1878 and stood until 1892, leaving her the association's only woman member for 19 years.",
+  "elizabeth-garrett-anderson.interpretation.moment.2":
+    "Standing her ground in a hostile room is consistent with some tolerance for conflict in this profile, although the sources do not record her own reasons, and Gale says that in other controversies she kept a quiet, professional position.",
+  "elizabeth-garrett-anderson.turning_point.1":
+    "After qualifying in 1865 Garrett began practice at 20 Upper Berkeley Street in Marylebone. Gale says her goal was a hospital for women staffed by women, and in 1866 she opened St Mary's Dispensary for Women and Children, where within a few weeks 60 to 90 women and children came on each consulting afternoon.",
+  "elizabeth-garrett-anderson.interpretation.turning_point.1":
+    "The move from securing her own licence to building institutions for other women is consistent with a motivation to widen access to medicine, though the stated aim reaches us through the biographical tradition.",
+  "ellen-swallow-richards.achievement.1":
+    "In 1887 the Massachusetts State Board of Health began a sanitary survey of the state's inland waters, and Ellen Swallow Richards was put in charge of the MIT laboratory and its team of chemists under chemist Thomas Drown. The survey ran for nearly two years, with monthly analyses of samples from the water supplies of most of the state's population, and it fed the first state water-quality standards in the United States and the Normal Chlorine Map, a way of telling natural chlorine from pollution. She went on teaching sanitary chemistry at MIT until her death in 1911.",
+  "ellen-swallow-richards.achievement.2":
+    "From 1899 Richards led the annual Lake Placid conferences on home economics, which aimed to bring science into the running of the home, and in 1908 the group became the American Home Economics Association, which elected her its first president. Earlier she had set up the New England Kitchen in Boston (1890, with Mary Hinman Abel), which failed to win the working-class customers it was built for but led to the Rumford Kitchen at the 1893 Chicago fair and to Boston school lunches from 1894.",
+  "ellen-swallow-richards.achievement.3":
+    "In 1870 MIT admitted Ellen Swallow as a special student, with fees waived and her admission presented as an experiment, and in 1873 she became its first woman graduate. In 1876 she secured space from MIT and money from the Women's Education Association for a Woman's Laboratory, where she taught science to women without pay for about seven years while giving roughly $1,000 a year herself.",
+  "ellen-swallow-richards.moment.1":
+    "At MIT in 1871-72 Swallow described herself as careful to 'roil no waters'. She kept the laboratory tidy and mended professors' suspenders, and in 1872 she wrote to a friend that not being 'a radical' and not scorning womanly duties might be winning her stronger allies than anything else.",
+  "ellen-swallow-richards.interpretation.moment.1":
+    "These remarks are consistent with a deliberate low-confrontation strategy for keeping a door open for other women. The historian Patrick Allitt reads the same gestures as symbolic submission, and notes that she later favoured educating a small number of women to a high standard over admitting many.",
+  "ellen-swallow-richards.moment.2":
+    "The New England Kitchen, opened in Boston on 1 January 1890 to give working people scientifically prepared food, did not win its intended customers; Hunt quotes Richards recalling a woman who said she would rather eat what she preferred than what was good for her. In 1894 Boston's school committee turned to the Kitchen to supply high-school lunches, and the project later served thousands of students.",
+  "ellen-swallow-richards.interpretation.moment.2":
+    "The sequence is consistent with adaptability: she kept the nutrition work and changed its audience. Hunt, a colleague, presents the school lunches and the Rumford Kitchen as outgrowths that outweighed the Kitchen's failure, while Allitt records the failure more bluntly.",
+  "ellen-swallow-richards.turning_point.1":
+    "In September 1898 Richards spoke at the Lake Placid Club on the problem of domestic service, and out of the discussion came a plan for an annual conference on home problems. The first Lake Placid Conference on Home Economics met on 19 September 1899, and after ten annual meetings it became the American Home Economics Association in December 1908, with Richards as president.",
+  "ellen-swallow-richards.interpretation.turning_point.1":
+    "The change was from expert analyst to organiser of a new field. Hunt calls the movement the crowning labour of her life, while Technology Review presents the turn to home economics as a pragmatic choice after her 1892 proposal for a science of 'oekology' was dismissed. The episode is consistent with leadership drive, though Melvil Dewey and his wife helped found the conferences with her.",
+  "florence-mills.achievement.1":
+    "Florence Mills became one of the best-known Black performers of the 1920s. In 1921 she replaced Gertrude Saunders as the lead of the all-Black musical Shuffle Along, and Langston Hughes recalled that she skyrocketed to fame in its second act. The producer Lew Leslie then staged Plantation Revue (1922), which starred her, and From Dixie to Broadway (1924), and in June 1925 she headlined at New York's Palace Theatre, which one biographical entry calls a first for an African American woman.",
+  "florence-mills.achievement.2":
+    "Her signature number was 'I'm a Little Blackbird Looking for a Bluebird', which she introduced in Dixie to Broadway in October 1924. The song was written for her by others, but scholars say she delivered it as a plea for racial tolerance, and she described it herself as showing how Black people looked at life, like a small boy with his nose pressed to a pastry-cook's window.",
+  "florence-mills.achievement.3":
+    "In 1923 she went to London with Dover Street to Dixie, and in 1926 she took the all-Black revue Blackbirds to Harlem's Alhambra, Paris and, from September 1926, the London Pavilion. Bressey and Romain describe a 'Blackbirds mania' in Britain, with sold-out houses, royal attention and a run that reached into 1927, when she fell ill and returned to New York.",
+  "florence-mills.moment.1":
+    "When Dover Street to Dixie opened in London in 1923, British performers' and musicians' unions had lobbied against an all-Black cast. The compromise put an all-white cast in the first half and left Mills and her company to the second half only. Bressey and Romain say many reviewers still preferred her company, and a fan wrote to her that he admired the way she kept performing despite the racist press criticism.",
+  "florence-mills.interpretation.moment.1":
+    "Carrying on under organised opposition is consistent with the profile's persistence, though the sources say little about how she decided or felt.",
+  "florence-mills.moment.2":
+    "In Britain Mills told a Daily News reporter that she liked working on stage because it was the quickest way of showing white people that Black people are really very like them. She also told the London press that she wanted to help coloured people and that her own success made people think better of them.",
+  "florence-mills.interpretation.moment.2":
+    "Her own words tie her stage work to a wish to change how Black people were seen, which is consistent with a drive to have an impact beyond performing; they are statements as quoted by scholars, not independent observation.",
+  "florence-mills.turning_point.1":
+    "After about a decade in touring vaudeville acts and cabaret, Mills was hired in 1921 to replace Gertrude Saunders in the lead of Shuffle Along. The show made her a star in New York, and the next year Lew Leslie built the Plantation Revue around her, which took her from the Black vaudeville circuit to Broadway and then to London.",
+  "florence-mills.interpretation.turning_point.1":
+    "A breakthrough after a long apprenticeship is consistent with the profile's persistence, though a vacancy in a hit show and good timing also played a part.",
+  "frances-harper.achievement.1":
+    "Harper's best-known poetry collection, Poems on Miscellaneous Subjects (1854), appeared with an introduction by William Lloyd Garrison and treated religion, women's rights, motherhood, temperance and slavery. It was reprinted about twenty times and enlarged in later editions, and she read from it at her antislavery lectures. A Library of America profile judges that her verse did not match Phillis Wheatley's aesthetic genius but was effective in advancing social and political change.",
+  "frances-harper.achievement.2":
+    "She began lecturing in August 1854 at New Bedford on the education and elevation of Black Americans, toured Maine for the state Anti-Slavery Society, and spoke across the East and Midwest until about 1860. After the Civil War she lectured through nearly every Southern state, all but Texas and Arkansas, speaking in schools, churches and legislative halls and teaching freed people.",
+  "frances-harper.achievement.3":
+    "Her story 'The Two Offers' (Anglo-African Magazine, 1859) is said to be the first short story published by an African American; sources differ on whether the claim covers all African Americans or only women. Her 1892 novel Iola Leroy, one of the first novels published by a Black woman in the United States, was written, according to a Library of America profile, as a corrective to the plantation-tradition novels of white authors.",
+  "frances-harper.achievement.4":
+    "In 1866 she addressed the National Woman's Rights Convention in New York in the speech 'We Are All Bound Up Together', urging the women's movement to include Black women. From 1883 to 1890 she led work among Black women for the national Woman's Christian Temperance Union, and in 1896 she helped organize the National Association of Colored Women, of which she became a vice president in 1897.",
+  "frances-harper.moment.1":
+    "Letters printed by William Still in 1872 show Harper, lecturing in Ohio in the late 1850s, sending money for the Underground Rail Road, five dollars for imprisoned rescuers, a box of food for John Brown's captured men and a few dollars to his wife. In one letter she told Still that she was able and willing to give, and in another that if there was rough work to be done he should call on her.",
+  "frances-harper.interpretation.moment.1":
+    "These letters, her own words as published by a colleague, are consistent with putting her lecture earnings behind the causes she spoke for; they do not show the full extent of her giving.",
+  "frances-harper.moment.2":
+    "In a letter of May 1867 printed by Still, Harper wrote from South Carolina that the mayor and a newspaper editor had invited her to speak at Sumter, that some friends did not want her to go because of recent violence in the district, and that she went because she had promised. She also described a crowd at Darlington so large that about half of it stood outside the church. Still adds that she never let fear make her disappoint an audience, although she was often warned of danger.",
+  "frances-harper.interpretation.moment.2":
+    "The episode is consistent with a willingness to accept personal risk in order to keep a commitment; the danger is described by Harper and Still, and this profile cites no independent report of an incident.",
+  "frances-harper.turning_point.1":
+    "In about 1853 Maryland passed a law that endangered free Black people entering the state from the North, so Harper, then teaching in Little York, Pennsylvania, could not safely return home. According to Still, after a free man sold under such a law died following an escape attempt, she wrote that upon his grave she pledged herself to the anti-slavery cause. She moved to Philadelphia, made her home at an Underground Rail Road station, and gave her first lecture in August 1854.",
+  "frances-harper.interpretation.turning_point.1":
+    "The sequence is consistent with a pivot from teaching to public advocacy driven by a personal stake and a specific event; the pledge is her own recollection as reported by Still.",
+  "granville-t-woods.achievement.1":
+    "Woods devised a railway telegraph that used electrical induction between wires beside the track and equipment on the train, so that telegraph messages could pass to and from a moving train and railway staff could follow where trains were. He won the U.S. patent for his induction telegraph system (No. 373,915, granted 29 November 1887) after a priority contest with Lucius J. Phelps, and an April 1887 newspaper item described his latest device as the Synchronous Multiplex Railway Telegraph. Gale's biography treats that system as his breakthrough invention, at a time when railway collisions were a public concern.",
+  "granville-t-woods.achievement.2":
+    "In 1884-85 Woods patented telephone and telegraph devices that passed to the Bell telephone interests. Gale reports that Bell's company acquired the rights to his 'telegraphony', a process combining features of the telephone and the telegraph, his 1885 patent for an apparatus to transmit messages by electricity (No. 315,368) is assigned to the American Bell Telephone Company on its face, and a 1903 magazine essay says his telephone transmitter was also assigned to Bell and in use by the company.",
+  "granville-t-woods.achievement.3":
+    "From 1900 to 1907 Woods registered about 20 patents, mostly train-control devices, which went largely to General Electric and Westinghouse through the control-systems inventor H. Ward Leonard; a 1903 essay says his electrical controller system was used on the Manhattan Elevated Railway. Counts of his lifetime patents vary by source, from thirty-five in 1903 to over sixty, and the scholar Rayvon Fouché counts 45.",
+  "granville-t-woods.moment.1":
+    "In February 1885 Woods read in Scientific American about Lucius J. Phelps's train-telegraph system, which resembled the induction telegraph that Woods and his witnesses later dated to 1881, before smallpox kept him in bed for months. He filed his own application in May 1885, three months after Phelps; when the Patent Office declared an interference he and his lawyer produced documents and witnesses for the 1881 date, Phelps could not show a date earlier than October 1884, and the patent was granted to Woods on 29 November 1887.",
+  "granville-t-woods.interpretation.moment.1":
+    "The contest, which ran from the interference declared in 1886 until the patent was granted in November 1887, is consistent with the profile's reading of perseverance, though the record of his work between 1881 and 1885 is thin.",
+  "granville-t-woods.moment.2":
+    "While developing his railway telegraph in the 1880s, Woods had little money. Gale reports that he built a working model with a borrowed battery at the Cincinnati Medicated Mud Bath Company and that, for his earlier telephone and telegraph patents, he lacked even the $15 filing fee and relied on Cincinnati investors and attorneys to advance it; APS adds that a local dentist funded a ten-foot model track on which telegraph operators tested the system.",
+  "granville-t-woods.interpretation.moment.2":
+    "Making do with borrowed equipment and other people's money offers one example of how resourceful he was in this profile's reading, although every account of these episodes draws on one scholar's research.",
+  "granville-t-woods.turning_point.1":
+    "After years of lawsuits with backers and partners, Woods began working in the early 1900s with two large electrical firms, mostly through the control-systems inventor H. Ward Leonard. Gale reports about 20 patents between 1900 and 1907, most for train-control devices and most assigned to General Electric and Westinghouse, and says he first began to prosper under this arrangement; IPWatchdog counts 22 patents assigned to those firms or to Leonard between 1900 and 1910.",
+  "granville-t-woods.interpretation.turning_point.1":
+    "The change from promoting his own inventions to supplying devices to large firms sits alongside this profile's moderate reading of how he adapted, although the sources do not say whether it was a deliberate change of strategy.",
+  "halide-edib-adivar.achievement.1":
+    "Halide Edib Adıvar was one of the most widely read Turkish novelists of her generation, the author of some twenty novels, short stories, plays and memoirs. Her war novel Ateşten gömlek (1922) follows a young woman who works for her country's liberation, and Sinekli Bakkal, the Turkish version of The Clown and His Daughter (which she first wrote in English in 1935), won the People's Republican Party literary prize in 1942; the novel went through 25 editions.",
+  "halide-edib-adivar.achievement.2":
+    "From 1908 she wrote newspaper essays pressing for educational reform and the emancipation of women, which brought her fame and the opposition of conservatives. In 1919 she addressed a mass protest in Istanbul against the foreign occupation, described as the first time a woman had spoken at such a meeting there, and she then served in the nationalist forces during the War of Independence as a nurse and public relations officer, rising to the rank of sergeant.",
+  "halide-edib-adivar.moment.1":
+    "In a 1924 interview Halide Edib said she would support no political party that did not give women the vote. After the republic was founded she and her husband, who disagreed with Atatürk's increasingly authoritarian course, helped found the opposition Progressive Republican Party, which was banned in 1925. Her memoirs, written abroad, criticised the dictatorship of the 1920s only indirectly, comparing it with fascist Italy.",
+  "halide-edib-adivar.interpretation.moment.1":
+    "This is consistent with a willingness to hold an unpopular position against a powerful leader. Much of the evidence comes from sympathetic reference entries and a scholarly article, and her written criticism was indirect, so the reading is a cautious one.",
+  "halide-edib-adivar.moment.2":
+    "After the armistice Halide Edib supported an American mandate over Turkey in 1919-20, hoping to avoid further fighting. The Encyclopedia of World Biography says that when the defeated nations did not receive the treatment Woodrow Wilson had promised she changed her mind and took the nationalist side, joining Mustafa Kemal's movement in Anatolia. Atatürk's 1927 speech later used her advocacy of the mandate against her.",
+  "halide-edib-adivar.interpretation.moment.2":
+    "This is consistent with revising a position when circumstances changed. The same reference entry reads her wider record as ideologically inconsistent, so the episode supports only a modest reading.",
+  "halide-edib-adivar.turning_point.1":
+    "After the opposition party was banned in 1925 she and her husband Adnan Adıvar left Turkey and spent about fourteen years abroad, mostly in England and France. She wrote her memoirs in English, lectured in the United States and India and taught as a visiting professor at Columbia University. Returning in 1939, she took the chair of English literature at Istanbul University, and in 1950 she was elected to parliament as an independent.",
+  "halide-edib-adivar.interpretation.turning_point.1":
+    "This is consistent with adaptability to new settings, including writing in a second language and moving between teaching, writing and public roles. The sources list these moves more than they describe how she handled them.",
+  "halide-edib-adivar.complexities.1":
+    "During the First World War, Cemal Pasha appointed Halide Edib to direct education in Ottoman Syria, where she reformed and ran the Antoura orphanage. Many Armenian orphans there were given Muslim names and forbidden their own language. The historian Selim Deringil argues that she was personally involved in this assimilation, which her own memoirs deny; the American educator Bayard Dodge said conditions improved after she arrived.",
+  "hassanein-bey.achievement.1":
+    "In 1923 Ahmed Hassanein led a camel caravan from Sollum on the Mediterranean coast of Egypt across the Libyan Desert by way of Kufra to El Fasher in Darfur, and then on to El Obeid, a journey of about 3,300 km. With a theodolite and a compass traverse he fixed the positions of his camps, which showed that Kufra and the Zieghen wells lay about 40 and 100 km from where maps had placed them, and he located the oases of Arkenu and Ouenat, which earlier maps showed only from vague reports. The Royal Geographical Society recognised the exploration with its Founder's Medal.",
+  "hassanein-bey.achievement.2":
+    "At Ouenat a local man told him that earlier inhabitants had left drawings on the rocks, and in a valley there he found engraved lions, giraffes, ostriches, gazelles and possibly cows, and photographed them. He noted that giraffes appear and camels do not, which suggested to him that the carvings predate the camel's arrival in Africa, about 500 BC. His modern editor Michael Haag writes that Hassanein regarded this as his greatest achievement and calls it the first prehistoric rock art recorded in Egypt's deserts, although John Ball, the survey director, placed Ouenat itself just over the border in the Sudan.",
+  "hassanein-bey.achievement.3":
+    "After the expedition he served as First Secretary at the Egyptian mission in Washington and then as its second-ranking officer in London, and in 1925 was recalled to Cairo as First Chamberlain to King Fuad. When Farouk came to the throne in 1936 he became governor of the royal household, and in 1940 Chief of the Royal Cabinet, which placed him in direct contact with the British ambassador, Sir Miles Lampson. Haag writes that in the February 1942 crisis, when British troops surrounded the palace and Lampson demanded the young king's abdication, Hassanein intervened as Farouk was about to sign, after which the king gave way on the choice of prime minister but stayed on the throne. He died in a road accident in Cairo in February 1946.",
+  "hassanein-bey.moment.1":
+    "At Kufra in April 1923 Hassanein decided to strike south through unexplored country to look for the lost oases, instead of taking the usual trade route to Wadai. A Zwaya merchant warned him that a caravan led by the merchant's brother had been slaughtered on the Darfur frontier eight years earlier, and that no Bedouin had gone the way he proposed. The camel contractor, Bu Helega, refused to send his men or camels that way, citing the terms Sayed Idris had set, until Hassanein argued that the thirty-five day-stages he had contracted for could be used on any route and offered to take fewer camels. Bu Helega reluctantly agreed to supply camels, though he would not go himself. The episode is told only in Hassanein's own narrative.",
+  "hassanein-bey.interpretation.moment.1":
+    "The decision is consistent with this profile's reading of a fairly high tolerance for risk, but it is documented only in his own account. Other sources confirm that the route was taken and that it succeeded, and a success is easy to read backwards as boldness.",
+  "hassanein-bey.moment.2":
+    "In December 1920 at Jedabia, Rosita Forbes writes, Italian officers and an interpreter suspected the party, and Hassanein, who had been secretary to a wartime mission that made a treaty with the Senussi, was suspected of Pan-Islamic designs. She says the two made a point of seeming to quarrel, hid that they meant to go to Kufra and prepared a night departure with their luggage disguised as native bundles. When the camels failed to arrive and they feared discovery, she reports that he told her it had come to a fight and that he was glad, and proposed flight on two camels with the caravan to follow. She adds that he often put off simple jobs until the last moment but that in sudden emergencies his whole energy flamed out.",
+  "hassanein-bey.interpretation.moment.2":
+    "The account sits alongside this profile's moderate reading of resourcefulness, but the plan was shared with Forbes, her portrait of him mixes praise with stereotype, and Hassanein's own book speaks of friendly cooperation from the Italian authorities, so it shows one side of a picture the two accounts do not fully agree on.",
+  "hassanein-bey.turning_point.1":
+    "The 1920-21 journey to Kufra earned him a medal from King Fuad, but he brought back only compass bearings and an aneroid barometer, with no astronomical observations, and wrote that it only tempted him to explore the desert beyond. In 1922 he put a plan for a crossing from the Mediterranean to the Sudan to the king, who gave him long leave and had the cost met by the Egyptian Treasury. Before setting out he spent several weeks learning theodolite survey methods from John Ball, Director of Desert Surveys, and took the instruments the journey needed. The 1923 crossing therefore produced positions fixed by observation, which Ball's office reduced and used for the published map.",
+  "hassanein-bey.interpretation.turning_point.1":
+    "The change of method after the limits of the first journey became clear is consistent with this profile's reading of a planning orientation, though the account of what he took from the first trip is his own.",
+  "hoda-shaarawi.achievement.1":
+    "Hoda Shaarawi founded the Egyptian Feminist Union in 1923 and led it until her death in 1947. The union pressed for women's right to vote, reform of the personal status laws and equal education, ran dispensaries, schools, scholarships and literacy programs, and published the journals L'Egyptienne (French, from 1925) and Al-Misriyya (Arabic, from 1937). When she died the only family-law reform enacted was a higher minimum marriage age, and Egyptian women did not win political rights until the 1950s.",
+  "hoda-shaarawi.achievement.2":
+    "In the nationalist movement against British occupation after 1919, reference works say she led the first women's demonstration, and in 1920 she was elected president of the Wafdist Women's Central Committee. The committee organised women's demonstrations, petitions and fund-raising and kept communications going when Wafd leaders were jailed or exiled. A scholarly paper adds that the first protest of 16 March 1919 drew only aristocratic women.",
+  "hoda-shaarawi.achievement.3":
+    "She became the first president of the Arab Feminist Union in 1945 and drafted its constitution. The union grew out of the 1938 Cairo conference of Eastern women on Palestine, where she proposed that each country form its own feminist union, and out of the Arab Feminist Congress that her Egyptian union convened in December 1944. Delegates came from Trans-Jordan, Iraq, Syria, Palestine and Lebanon. The Egyptian government closed the Egyptian Feminist Union in 1956.",
+  "hoda-shaarawi.moment.1":
+    "In 1923 she and fellow delegate Saiza Nabarawi returned from the Rome meeting of the International Woman Suffrage Alliance and took off their face veils at the Cairo railway station, an act that caused a stir and was noted in the Egyptian press. One reference work says only the face cover came off, not the headscarf. A scholarly paper notes that she was already a widow with control of her own affairs and a well-known nationalist, and that the episode has since been mythicised.",
+  "hoda-shaarawi.interpretation.moment.1":
+    "The act is consistent with a willingness to defy convention in public. The scholarly paper's point that her widowhood, wealth and fame limited what she risked suggests the episode shows a calculated stand more than reckless daring.",
+  "hoda-shaarawi.moment.2":
+    "Her union joined the International Alliance of Women in 1923 and she kept raising the Palestine question at international women's conferences without result. A study of the union's own journals describes the Alliance delegates' 1935 visit to Cairo and the 1939 Copenhagen congress as giving Palestine no support, and says the Egyptian feminists then strengthened their own regional alliances. The union's partnership with the Alliance ended over its refusal to take a stand for Palestinian women.",
+  "hoda-shaarawi.interpretation.moment.2":
+    "The sequence is consistent with adjusting alliances while keeping the same aims, but the sources describe her reasons only through the union's own publications and later scholars.",
+  "hoda-shaarawi.turning_point.1":
+    "In 1920 the Wafdist Women's Central Committee, with Shaarawi as president, published a critique of the Wafd leaders for not consulting women on a proposal for independence. In March 1923 she founded the Egyptian Feminist Union, and a month later an electoral law excluded women from the vote. The union picketed the opening of parliament in 1924, and that year she left the Wafdist committee, whose remaining members renamed it the Committee of Saadist Women. From then on her main work was a feminist organisation outside party politics.",
+  "hoda-shaarawi.interpretation.turning_point.1":
+    "The break is consistent with a shift from supporting a party's cause to building an independent organisation when the party would not take women's aims up. Accounts of the 1924 departure give differing reasons, including a dispute with the Wafd over Sudan.",
+  "ira-aldridge.achievement.1":
+    "Ira Aldridge, born in New York, became one of the leading Shakespearean tragedians of his day, and the historian Christine Kinealy calls him the first actor of African American origin to succeed on an international stage. After the African Grove Theatre in New York was closed, he left for England in 1824, and over the next decades he played Othello, King Lear, Macbeth, Shylock, Richard III and Aaron in Titus Andronicus in Britain, Ireland and across Europe. He took white roles beside white casts, which one biography calls a revolutionary step, and the Folger Shakespeare Library says London critics praised his Othello for its originality, as a man in whom rage and tenderness struggled.",
+  "ira-aldridge.achievement.2":
+    "From 1852 Aldridge toured Continental Europe, and after 1853 he played mostly there, in Germany, Austria, Hungary, Sweden and Poland and, from 1858, in Russia, often in English beside local casts speaking German or Swedish. Britannica notes honours from the Emperor of Austria, in Switzerland and in Russia. Between 1861 and 1865 he also played in Kyiv, Odesa, Kharkiv, Poltava, Zhytomyr and Elizavetgrad. He became a British citizen in 1863 and died on tour in Lodz, Poland, on 7 August 1867.",
+  "ira-aldridge.achievement.3":
+    "Aldridge spoke against slavery from the stage. EBSCO's biography says that on the last night of an engagement he began to give speeches denouncing slavery in his native country, and that he sometimes sang antislavery songs to his own guitar. Kinealy describes him as an outspoken critic of slavery who, by placing himself at the centre of high art at a time of minstrel caricature, challenged ideas of Black inferiority. The same EBSCO biography notes that he also became known for a minstrel-style song, so his relation to the minstrel stage was not simple.",
+  "ira-aldridge.moment.1":
+    "In March 1833 Edmund Kean collapsed while playing Othello at Covent Garden, and Aldridge was engaged to take his place; a playbill for April 1833 advertises his appearance. According to the Folger, critics objected to his race, youth and inexperience, and he played the part only twice before the production was cancelled. His career went on in smaller theatres, and German playbills for his first continental tour later advertised him as from the Covent Garden theatre. Britannica, by contrast, calls the 1833 appearance a highly successful debut.",
+  "ira-aldridge.interpretation.moment.1":
+    "The later use of the Covent Garden name in his advertising is consistent with this profile's modest reading of sensing and using opportunity, but advertising is not the same as a documented decision of his, and the accounts disagree about how the 1833 nights went.",
+  "ira-aldridge.moment.2":
+    "In one surviving letter, written while he was engaged at Hull, Aldridge proposes to perform 'immediately' in Southampton, more than 200 miles away, and sets out the logistics and his pay, signing himself 'Ira F Aldridge The African Roscius'. The Folger, which describes the letter among its Aldridge holdings, says he toured tirelessly through England, Wales, Scotland and Ireland in the 1830s and 1840s, arranging contracts for future engagements while playing the present one.",
+  "ira-aldridge.interpretation.moment.2":
+    "The letter is consistent with this profile's reading of proactive agency in managing his own career, though it is a single undated letter described by the library, and it says nothing about whether the plan succeeded.",
+  "ira-aldridge.turning_point.1":
+    "By 1852 Aldridge had spent about nineteen years touring British provincial theatres since his two nights at Covent Garden, and the major London theatres still did not engage him. That year he began a series of tours of Continental Europe, first with an English company and later playing in English beside local casts speaking German or Swedish. He won honours in Austria, Switzerland and Russia, and the Folger says he returned to London in 1855 to great acclaim. After 1853, Britannica says, he played mostly on the Continent.",
+  "ira-aldridge.interpretation.turning_point.1":
+    "Moving abroad when his English prospects had stalled is consistent with this profile's reading of adaptability, although the sources do not say what he thought of the choice, and the account of the nineteen provincial years is summarised from the same biographies.",
+  "lady-anne-blunt.achievement.1":
+    "With her husband Wilfrid, Lady Anne Blunt founded the Crabbet Arabian Stud in Sussex to breed purebred Arabian horses brought from the Middle East, and the couple also kept an estate at Sheykh Obeyd near Cairo for their horses in Egypt. The Crabbet Heritage society credits her with selecting and buying the original stock and supervising the breeding, and Wikipedia says that most purebred Arabians today descend from at least one Crabbet ancestor.",
+  "lady-anne-blunt.achievement.2":
+    "In December 1878 she and Wilfrid set out for Najd, crossed the red Nafud desert in January 1879 and reached Ha'il, the capital of the Shammar emirate, partly to see the emir's celebrated horses. Saudi Aramco World calls her the first Western woman to reach Ha'il, and D. G. Hogarth wrote in 1904 that the party was unique among the explorers of Arabia and that her journal and her husband's notes were worth more to geography than they claimed. Her journal became the basis of the travel book A Pilgrimage to Nejd (1881), which her husband edited and largely rewrote.",
+  "lady-anne-blunt.achievement.3":
+    "After the Najd journey she studied Arabic almost daily for the rest of her life, with a Syrian teacher who often checked her translations. Her literal translations of the epic The Stealing of the Mare (1892) and of the seven pre-Islamic odes known as the Mu'allaqat (1903) were turned into English verse by Wilfrid and published under both names. Her own history of the Arabian horse was unpublished at her death, and her daughter's 1945 book The Authentic Arabian Horse printed parts of it.",
+  "lady-anne-blunt.moment.1":
+    "In the Wadi Sirhan, on the way to Jauf in the winter of 1878-79, horsemen charged the Blunts' party and a spear knocked Lady Anne down. She called out the customary surrender, and once their companion Muhammad ibn Aruk declared them Europeans and friends of the Ruwala chief Ibn Shaalan, the raiders returned the horses and guns and sat with them in a circle eating dates. Her journal says that for all their rough behaviour the young men seemed to her 'gentlemen' and were ashamed to have used spears against her, having taken her cloaked figure for a man.",
+  "lady-anne-blunt.interpretation.moment.1":
+    "Her calm, matter-of-fact account is consistent with this profile's moderate reading of tolerance for risk, though the safe outcome depended on her party's earlier friendship with a powerful sheikh, so the episode also shows how much of the danger was managed through relationships made beforehand.",
+  "lady-anne-blunt.moment.2":
+    "In 1913 Lady Anne, then 76, sent a draft of her horse book to Wilfrid, from whom she had been separated for seven years. He replied that he would be sorry to see some chapters published and proposed to write the scientific introduction himself. In her diary she noted that she would ask for her writings back and answer his remarks, adding that she could have 'no more joint work' and that whatever she did would be 'mine alone'.",
+  "lady-anne-blunt.interpretation.moment.2":
+    "The entry sits alongside this profile's modest reading of a need for autonomy, although it rests on diary quotations in a single scholarly study and follows decades in which she accepted his control of her work.",
+  "lady-anne-blunt.turning_point.1":
+    "In 1906, after 37 years of marriage, Lady Anne and Wilfrid Blunt formally separated, and the stud was divided between them after a bitter legal dispute. Her diary of 12 June 1906 says that whatever happened she would 'have no more partnership'. In December 1905 she had published a review of a history of the thoroughbred, the first piece of her own writing to appear without her husband's editing, and after the separation she spent part of each year at Sheykh Obeyd near Cairo, where she worked on her own book.",
+  "lady-anne-blunt.interpretation.turning_point.1":
+    "The break is consistent with this profile's modest reading of a need for autonomy, but it came late and followed long acquiescence, so it describes a change in her life more than a lifelong pattern.",
+  "leonardo-torres-quevedo.achievement.1":
+    "Torres Quevedo patented a multi-cable aerial ferry in 1887-1889 (sources give both years) in which counterweights keep the cable tensions independent of the load, so that a broken cable adds no load to the others. A line built at Mount Ulia near San Sebastian opened in 1907, and the Niagara Spanish Aero Car, which he designed, opened over the Niagara Whirlpool in 1916. It was built and run by a company with Spanish capital directed by his son Gonzalo, and it still operates.",
+  "leonardo-torres-quevedo.achievement.2":
+    "He patented the Telekino in 1902-1903, a device that carried out commands sent by wireless telegraph. He tested it publicly from about 1904 to 1906, first on a tricycle and then on boats in Madrid and Bilbao, including a dinghy with a crew of eight in the Bilbao estuary at distances of more than a mile. The IEEE Spain Section dedicated a milestone to it in 2007. The Spanish authorities did not allow trials on torpedoes, and the Dictionary of Scientific Biography says he never resolved the problem of interference.",
+  "leonardo-torres-quevedo.achievement.3":
+    "In his 1913 essay on automatics, Torres Quevedo defined automata as machines with senses, limbs and the ability to choose between options, and set out a complete electromechanical design for a calculator controlled by a read-only program carried on a rotating cylinder, with digit storage, arithmetic from built-in tables, comparison and conditional branching. He built a chess machine that could mate with king and rook against a lone king, shown publicly in 1913-1914 (sources differ on place and date), and in 1920 demonstrated an electromechanical arithmometer in Paris. Randell judges that his work had little discernible effect on later computer development.",
+  "leonardo-torres-quevedo.achievement.4":
+    "His airship design of 1902, refined by about 1906, braces the envelope with internal cables into a trilobed section that holds its shape under gas pressure. In 1910 the French firm Astra acquired the right to exploit it everywhere except Spain, and Astra-Torres airships were used by French and British forces in the First World War. The airships were built by Astra, not by Torres Quevedo himself.",
+  "leonardo-torres-quevedo.moment.1":
+    "In his 1913 essay on automatics, Torres Quevedo gave a short history of Babbage's Difference and Analytical Engines and treated the problem of designing such an engine as a challenge for an inventor of electromechanical devices. According to Randell, he regarded the design he then set out as theoretical rather than practical, and the Spanish sources add that he blamed Babbage's failure on the use of purely mechanical methods.",
+  "leonardo-torres-quevedo.interpretation.moment.1":
+    "The episode is consistent with working from a general statement of what a machine must do and then choosing the technology to fit; the sources describe the design but not how he reasoned his way to it.",
+  "leonardo-torres-quevedo.moment.2":
+    "In 1920, at a Paris conference marking the centenary of the arithmometer, Torres Quevedo demonstrated an electromechanical machine in which an arithmetic unit was connected to a typewriter: commands were typed in and the results were printed automatically. Randell notes that he apparently had no thought of making it commercially and treated it as a means of demonstrating his ideas.",
+  "leonardo-torres-quevedo.interpretation.moment.2":
+    "This is consistent with building working prototypes to test an idea in public rather than to launch a product, as in his earlier trials of the Telekino; Randell's reading of his motive is an inference from the record.",
+  "leonardo-torres-quevedo.turning_point.1":
+    "In 1890 Torres Quevedo presented his aerial ferry project in Switzerland and, according to Spanish sources, met incomprehension and ridicule from Swiss scientists and engineers. He set the ferry aside and turned to calculating machines, sending a memoir on algebraic machines to the Spanish authorities in 1893. He returned to the cableway later, with the Monte Ulia line of 1907 and the Niagara line of 1916.",
+  "leonardo-torres-quevedo.interpretation.turning_point.1":
+    "The pivot is consistent with a capacity to redirect effort after a rebuff while keeping an earlier idea in reserve; the sources do not say whether the move was a deliberate plan, and he also dropped the Telekino after the torpedo refusal.",
+  "mahmud-tarzi.achievement.1":
+    "From October 1911 Mahmud Tarzi edited, and wrote most of the articles for, Seraj al-akhbar, a bi-monthly Persian-language newspaper in Kabul that Encyclopaedia Iranica credits with launching the development of the Afghan press after two short-lived earlier papers. It reached about 1,600 copies and argued for schooling, scientific knowledge, women's education and independence, and for the compatibility of progress with Islam, until its last issue appeared in December 1918.",
+  "mahmud-tarzi.achievement.2":
+    "In April 1919 Amanullah, who had just become ruler of Afghanistan and was also Tarzi's son-in-law, appointed him foreign minister. Tarzi headed the Afghan delegation in the 1921 talks with Britain in Kabul and, after about eleven months of negotiation, signed the Treaty of Kabul with the British envoy Henry Dobbs on 22 November 1921; in it each government certified the other's rights of internal and external independence, and legations were to be opened in London and Kabul.",
+  "mahmud-tarzi.achievement.3":
+    "Tarzi also wrote and translated. Encyclopaedia Iranica credits him with bringing short stories and travel writing into Afghan prose and with a new kind of poetry about schools, agriculture, Europe and corruption in place of the classical Indo-Persian style, and says he translated from Turkish a five-volume history of the Russo-Japanese war and four novels by Jules Verne. A circle of Young Afghan reformers formed around his ideas, and Prince Amanullah, who married his daughter Soraya in 1913 and became king in 1919, was one of his protégés.",
+  "mahmud-tarzi.moment.1":
+    "When the First World War began, Tarzi and his Young Afghan circle favoured Afghanistan joining the German-Ottoman side, while Amir Habibullah kept the country neutral. Seraj al-akhbar refused to act as an official paper, limited its foreign news to bare facts taken from the foreign press, and kept its anti-British line; Iranica ties the growing tension with the Amir to the paper's closure in December 1918.",
+  "mahmud-tarzi.interpretation.moment.1":
+    "This episode is consistent with a readiness to hold a public line against the policy of his own royal patron. One source adds that he avoided direct criticism of the monarchy itself, so it also shows limits on how openly he opposed the throne.",
+  "mahmud-tarzi.moment.2":
+    "After 1919 Tarzi believed Amanullah's reforms should proceed at a more moderate pace and rest on a suitable political structure. Iranica says the king rejected his criticism and drew away from him, and that from 1922 Tarzi tried several times to step back: he opened the first Afghan legation in Paris (1922-24), offered his resignation in 1925 (it was refused) and left for Switzerland in 1927.",
+  "mahmud-tarzi.interpretation.moment.2":
+    "His advice on the pace of reform did not prevail with the king, even though he had earlier won the Amir's backing for his paper. This is consistent with a mixed picture of his ability to persuade: effective within a court circle and less so once the king chose a different course. The sources do not explain his reasons for withdrawing.",
+  "mahmud-tarzi.turning_point.1":
+    "In January 1905, after twenty-three years away, mostly in Damascus and Istanbul where he had met Jamal al-Din al-Afghani in 1897, Tarzi returned to Kabul under Amir Habibullah's amnesty for exiles. Iranica says no other Afghan had been steeped to the same extent in that cosmopolitan world; in the years that followed he ran a translation office, taught at the military school, became the centre of a Young Afghan circle and in 1911 launched his newspaper.",
+  "mahmud-tarzi.interpretation.turning_point.1":
+    "What he did after returning is consistent with proactive agency: he built channels for his ideas through the translation office, the Young Afghan circle and the newspaper. The amnesty, his membership of the ruling Muhammadzai clan and his later family ties to the royal house gave him access that few others had.",
+  "masaoka-shiki.achievement.1":
+    "From 1892, working mainly for the newspaper Nippon, Masaoka Shiki led a campaign to renew haiku, arguing that poets should drop centuries-old rules on topics and vocabulary and present things as they are. In an essay of 1900 he named this method shasei, 'sketching from life', a term taken from Western-style painting. One scholar writes that his ideas, or the reactions against them, dominated Japanese poetic theory for a century afterwards.",
+  "masaoka-shiki.achievement.2":
+    "In 1898 he began the serial 'Utayomi ni atauru sho' ('A Book Bestowed on Composers of Poems') to reform tanka and presided over the Negishi Tanka Society; his haiku handbook Haikai Taiyo ran as a serial from 1895 and was published in 1899. His circle included Takahama Kyoshi, who later took over the haiku magazine Hototogisu, and Ito Sachio, and his articles revived interest in the Man'yoshu and in the haiku poet Buson.",
+  "masaoka-shiki.achievement.3":
+    "Confined to bed by tuberculosis of the spine, he still serialized the essays 'Bokuju itteki' (1901) and 'Byosho rokushaku' (1902) in the newspaper. They record his illness and daily life in plain detail, and Britannica describes them as detached and almost without self-pity. The second serial began in May 1902 and continued until two days before he died.",
+  "masaoka-shiki.moment.1":
+    "In 1895, back from the Sino-Japanese War in poor health, Shiki lodged for about fifty days on the ground floor of Natsume Soseki's house in Matsuyama. Soseki later recalled that pupils from the local middle school gathered there, that Shiki taught them haiku while they argued loudly about it, and that he himself ended up writing haiku because the noise left him unable to read.",
+  "masaoka-shiki.interpretation.moment.1":
+    "A friend's recollection like this is consistent with the profile's drive to lead: he gathered and taught pupils soon after a lung hemorrhage.",
+  "masaoka-shiki.moment.2":
+    "When illness interrupted the newspaper serial 'Byosho rokushaku' in 1902, Shiki wrote to Furushima Ichinen that his mornings were close to unbearable, that seeing the serial in the paper revived him a little, and that printing even half an installment would save his life. The serial resumed and ran until two days before his death on 19 September 1902.",
+  "masaoka-shiki.interpretation.moment.2":
+    "The letter is quoted by a popular-press retelling, so it is best read as one documented episode; it is consistent with the profile's persistence in writing through severe illness.",
+  "masaoka-shiki.turning_point.1":
+    "In April 1895 Shiki went to China as a war correspondent and suffered a lung hemorrhage on the voyage home. Britannica says that from then on he was almost constantly an invalid, and by about 1896 spinal caries kept him in bed. He spent the rest of his life largely at his house in Negishi, Tokyo, and carried on the tanka reform and wrote his last essays there.",
+  "masaoka-shiki.interpretation.turning_point.1":
+    "Setting out for the front in poor health is consistent with a willingness to take risks, and the cost was severe; the sources do not show how he weighed it.",
+  "mongkut.achievement.1":
+    "In 1855 Mongkut abolished the old royal monopoly on trade and signed the Bowring Treaty with Britain, which fixed an import duty of 3 percent, opened Siamese ports to British trade and gave British subjects extraterritorial rights. Similar treaties followed with the United States, France and other powers, and Britannica says the policy cost Siam some legal and fiscal independence but spared it the conquest suffered by neighbouring states. The historian Neon Snidvongs says he shared the credit for the new policy with liberal ministers and nobles.",
+  "mongkut.achievement.2":
+    "During 27 years as a monk, Mongkut studied the Pali scriptures, judged the monastic order of his day lax, and from 1829 began a reform movement that stressed strict observance of the monastic code. It grew into a new order, the Dhammayutika, which Snidvongs says was firmly established by 1850; he headed a reformed order before he became king in 1851.",
+  "mongkut.achievement.3":
+    "He calculated the place and time of the total solar eclipse of 18 August 1868 and invited British and French officials and astronomers to watch it with him at Wakor in southern Siam. Snidvongs says his figures were correct to the minute, and a popular account gives the length of totality as 6 minutes 46 seconds. He caught malaria on the expedition and died a few weeks later.",
+  "mongkut.moment.1":
+    "In April 1855, when Sir John Bowring came to Bangkok to negotiate the treaty, Mongkut received him in private rooms furnished in English style, with many new English books on the shelves. Bowring's journal says the king asked about the discovery of the planet Neptune and gave the Latin and English names of the signs of the zodiac. Later that month the king gave him a list of instruments and models he wanted from England, including a telescope, an armillary sphere and a model screw-steamer.",
+  "mongkut.interpretation.moment.1":
+    "A diary kept by a courted envoy is a favourable witness, but these questions and the library are consistent with the profile's inquisitive streak, alongside Snidvongs's account of his Pali and Latin studies.",
+  "mongkut.moment.2":
+    "In 1858 Mongkut announced by proclamation that two vacant posts of judge would be filled by a vote of the princes and officials instead of by the king's own choice, saying the idea came from the practice of other countries. He told the voters not to consult one another and not to fear that their choice would lack royal approval. Snidvongs describes this, together with a proclamation inviting anyone to ask him to explain royal acts, as a step toward more liberal government.",
+  "mongkut.interpretation.moment.2":
+    "The episode is consistent with a willingness to share decisions with others, though the same study stresses that he depended on a few powerful officials for his position.",
+  "mongkut.turning_point.1":
+    "In 1824, aged 20, Mongkut entered a monastery for the customary short stay, and a fortnight later King Rama II died. The council chose his half-brother as king, and Mongkut, advised against it by one uncle, did not press a claim and stayed a monk. He remained one for 27 years, studying Pali and Latin, founding a reform order and befriending missionaries, until he took the throne in 1851.",
+  "mongkut.interpretation.turning_point.1":
+    "Snidvongs reads a stay meant to last three months as one he put to scholarly use, which is consistent with the profile's capacity to adjust to a changed situation, though her account of his disappointment is an inference.",
+  "mongkut.complexities.1":
+    "In a long proclamation answering missionary and consular critics, Mongkut defended polygamy, the corvée labour system and slavery as long-established institutions that could not be abolished overnight, saying that the system of retainers and slaves was complicated and sudden abolition would cause confusion. The Library of Congress study and Snidvongs both record that slavery and the dominance of the great families continued through his reign.",
+  "paula-modersohn-becker.achievement.1":
+    "Paula Modersohn-Becker, a German painter who died at 31, is described by Gale's Encyclopedia of World Biography as the first German painter to assimilate the Post-Impressionist currents she discovered for herself in Paris, using them to forge a very personal style. Gale and the Neue Deutsche Biographie place her as a forerunner of German Expressionism, and her work comprises some 400 paintings and 1,000 drawings of peasants, mothers and children, still lifes and self-portraits.",
+  "paula-modersohn-becker.achievement.2":
+    "In 1906 she painted a half-nude self-portrait, inscribed as made at age 30 on her sixth wedding day, that shows her as if pregnant; in 1907, actually pregnant, she painted Self-Portrait with Two Flowers in Her Raised Left Hand. The Museum of Modern Art says she is believed to be the first woman to paint herself pregnant and was likely the first modern woman artist to paint nude self-portraits.",
+  "paula-modersohn-becker.achievement.3":
+    "She studied at the Académie Colarossi and the École des Beaux-Arts and, over four stays in Paris between 1900 and 1907, took in the work of Cézanne, van Gogh, Gauguin and Rodin. Her first Bremen showing in 1899 was harshly reviewed; her second, in late 1906, drew a local critic's praise for a 'serious and powerful talent' with 'an exceptional power'.",
+  "paula-modersohn-becker.moment.1":
+    "Her first paintings shown in public, at the Bremen Kunsthalle in December 1899, were attacked in the Weser-Zeitung by the critic Arthur Fitger; Pauli says she kept silent, wounded, and the Deutsches Historisches Museum says she withdrew from the public but went on painting. On New Year's Eve 1899 she left for Paris, where her friend Clara Westhoff was waiting.",
+  "paula-modersohn-becker.interpretation.moment.1":
+    "Carrying on and leaving to study after harsh public criticism is consistent with persistence in this profile, though Pauli's account is admiring and much later detail comes from her own letters.",
+  "paula-modersohn-becker.moment.2":
+    "In February 1906 Modersohn-Becker left her husband and Worpswede for Paris; the Art Story says she went without telling anyone and quotes her telling her mother, 'now I am beginning a new life. Don't interfere, just let me be.' She consulted a divorce lawyer but went no further and stayed financially dependent on Otto Modersohn, who joined her in Paris in autumn 1906; they returned together to Worpswede in 1907.",
+  "paula-modersohn-becker.interpretation.moment.2":
+    "The departure is consistent with a strong need for independence in this profile, though her dependence on her husband's money and her return show its limits, and the details come mainly from her letters as quoted by biographers.",
+  "paula-modersohn-becker.turning_point.1":
+    "In January 1900 she left Worpswede for Paris, where, Gale says, she studied at the Académie Colarossi in the mornings and spent her afternoons in the Louvre and other museums; that year she discovered Cézanne's work at Vollard's gallery. Paris became the place she returned to in 1903, 1905 and 1906.",
+  "paula-modersohn-becker.interpretation.turning_point.1":
+    "Leaving a supportive artists' colony for harder training elsewhere is consistent with a strong commitment to mastery in this profile.",
+  "ranjitsinhji.achievement.1":
+    "Ranjitsinhji was one of the leading batsmen of the 1890s and early 1900s, known for an unorthodox back-foot style and for the leg glance, a stroke he is credited with inventing. In 1896 he scored more runs in a first-class season than any batsman had before, passing W. G. Grace's total of 1871, and he scored more than 3,000 runs in both 1899 and 1900.",
+  "ranjitsinhji.achievement.2":
+    "In July 1896 he played for England against Australia at Old Trafford, becoming the first Indian and the first person of colour to play Test cricket for England. He had been left out of the first Test of the series and made 62 and 154 not out on debut. He played 15 Tests in all, scoring 989 runs at an average of 44.95, the last of them in 1902.",
+  "ranjitsinhji.moment.1":
+    "During his Cambridge years, F. S. Jackson, the university captain, saw Ranjitsinhji batting against relay after relay of professional bowlers in the nets for most of a day and asked why he tired himself out. Ranjitsinhji answered, 'I must practise endurance. I find it difficult to go on after thirty minutes.' The story comes from his authorised 1934 biography, which relays Jackson's recollection.",
+  "ranjitsinhji.interpretation.moment.1":
+    "This is consistent with a practice-centred route to skill. A 1904 profile stresses his constant practice, and the same biography says he credited painstaking practice more than natural genius; all of these accounts are admiring, and the practice is documented mainly by that one authorised biography.",
+  "ranjitsinhji.moment.2":
+    "According to his authorised biographer, when Ranjitsinhji first played the leg glance at Lord's, elderly critics shook their heads and deplored the entry of a juggler's art into a dignified game, while the fours kept going into the scorebook. Wisden's 1897 profile called his batting quite individual and distinctive, and not a safe model for others.",
+  "ranjitsinhji.interpretation.moment.2":
+    "This is consistent with a willingness to keep an unorthodox method despite disapproval. The evidence is one admiring biography plus a contemporary almanack, and who first played the stroke is not settled in these sources.",
+  "ranjitsinhji.turning_point.1":
+    "In 1896 Ranjitsinhji was left out of the first Test at Lord's, the side being chosen by the MCC, whose president Lord Harris was reported to oppose Indians playing for England (a modern historian says on grounds of race). Lancashire chose the team for the next Test at Old Trafford and picked him, and he made 62 and 154 not out. From then until 1902 he played for England, and Wisden named him a Cricketer of the Year in 1897.",
+  "ranjitsinhji.interpretation.turning_point.1":
+    "The sources document the exclusion and the response on the field but not how he felt or reacted privately, so this episode is read only as consistent with persistence under obstacles, not as proof of it.",
+  "sahachiro-hata.achievement.1":
+    "In 1909 Sahachiro Hata joined Paul Ehrlich's institute in Frankfurt and took charge of the biological testing of arsenic compounds against spirochete infections, working on relapsing fever and hen spirillosis and then on syphilis in rabbits. He reported that compound 606, made by the chemist Alfred Bertheim, cleared the spirochetes from the sores of infected rabbits within a day and healed them in two to three weeks. Ehrlich, who directed the program, wrote that this result would not have been reached without Hata's exact experiments; after the Wiesbaden meeting of April 1910 the drug went on sale as Salvarsan.",
+  "sahachiro-hata.achievement.2":
+    "From 1898 Hata worked at the Institute for Infectious Diseases in Tokyo under Shibasaburo Kitasato and took up plague research. The Kitasato Memorial Museum's chronology lists him in 1899 as a temporary quarantine officer who also handled the making of a plague preventive fluid. A 1952 biography quoted by Takeda says he went with Kitasato to Japan's first plague outbreak, in Kobe in November 1899, and stayed a long time at the Wakayama outbreak of 1901 to direct prevention and treatment.",
+  "sahachiro-hata.achievement.3":
+    "In 1914 Hata left the state Institute for Infectious Diseases together with Kitasato and took part in founding the Kitasato Institute, where he became a department head and, from 1931, vice-director. From 1920 he also taught bacteriology as a professor at the Keio University medical school, and in 1933 he was elected to the Imperial Academy.",
+  "sahachiro-hata.moment.1":
+    "When Hata sought a place in Ehrlich's Frankfurt institute, his memoir (quoted by Takeda) says the answer was that there was no place and no money. He wrote that he would come anyway, spent ten days travelling in southern Germany, and then called on Ehrlich, who told him there was no time for travelling: an attendant for him had been hired days earlier and research material had arrived two days before. Ehrlich's own preface says that Hata began work with him on Kitasato's recommendation.",
+  "sahachiro-hata.interpretation.moment.1":
+    "This is consistent with a tendency to press ahead on his own initiative, but the story is Hata's own recollection and Ehrlich's preface credits Kitasato's recommendation, so the sources do not agree on what opened the door.",
+  "sahachiro-hata.moment.2":
+    "In his chapter of the 1910 book, Hata wrote that a large number of rabbits had to be inoculated each time, because syphilitic lesions in rabbits can heal on their own, and that only animals with a clearly developed, lasting disease should be used for treatment tests. He printed dated records of untreated control animals beside the treated ones, for example a rabbit whose cornea was infected on 8 June 1909.",
+  "sahachiro-hata.interpretation.moment.2":
+    "Keeping untreated controls and screening the animals is consistent with a careful, rigorous method, though the evidence is his own published report.",
+  "sahachiro-hata.turning_point.1":
+    "In 1914, when the state Institute for Infectious Diseases was transferred to the Ministry of Education, Hata resigned together with its director Kitasato and joined the founding of the Kitasato Institute, where he became a department head. He stayed with that institute for the rest of his career, becoming its vice-director in 1931. A 1940 memorial entry places the move in 1913; the Kitasato chronology and the Masuda city chronology say 1914.",
+  "sahachiro-hata.interpretation.turning_point.1":
+    "Leaving a state post to follow his teacher is consistent with strong ties to a mentor-led group; the sources name the transfer as the occasion and do not report his reasons.",
+  "sutan-sjahrir.achievement.1":
+    "From November 1945 to June 1947 Sutan Sjahrir was the first prime minister of the Indonesian Republic, heading three short-lived cabinets under a new parliamentary form of government. He negotiated the Linggadjati agreement, brokered by the British, under which the Dutch recognised the Republic's authority over Java and Sumatra; it was initialled in November 1946 and signed in May 1947, and neither side was happy with it. Benedict Anderson says that putting the author of so anti-Japanese a manifesto at the head of the government improved the Republic's standing with the Allies.",
+  "sutan-sjahrir.achievement.2":
+    "In October 1945 he wrote the pamphlet Perdjuangan Kita ('Our Struggle'), published on 10 November. It argued that the new state was too weak to defy the Western powers and called for careful diplomacy, a democratic constitution and a purge of Japanese collaborators from the state. Anderson calls it the clearest diagnosis of the country's problems in the revolution and says that Indonesian governments until 1949 more or less followed its guidelines.",
+  "sutan-sjahrir.achievement.3":
+    "After leaving office he served as the Republic's chief advocate at the United Nations, and in 1948 he founded the Indonesian Socialist Party (PSI), a democratic-socialist party that opposed the Communists. It stayed small, winning 5 of 257 seats in 1955, but George Kahin says it kept an influence far beyond its membership; Sukarno banned it in 1960.",
+  "sutan-sjahrir.moment.1":
+    "During his exile in the late 1930s Sjahrir read and reread works by authors from Plato, Dante and Kant to Marx, Engels, Nietzsche, Russell and Huizinga. Nobuto Yamamoto says his letters show that he wanted to write a biography of Engels and that he criticised Huizinga harshly. The letters reached readers in a Dutch edition of 1945 that his wife, Maria Duchateau, had selected, rearranged and partly rewritten.",
+  "sutan-sjahrir.interpretation.moment.1":
+    "A reading list known mainly from his own letters, edited by his wife, is consistent with a wide intellectual appetite, though it cannot show how deeply he read each author.",
+  "sutan-sjahrir.moment.2":
+    "On 25 March 1938, in the last letter of the published collection, Sjahrir wrote from Banda Neira that an independent Indonesia would be defenceless without allies and that cooperation with the Netherlands against fascism had become the most urgent task of the nationalist movement, more urgent than propaganda for independence. Yamamoto notes that he stayed cautious, since Indonesia was still a Dutch colony.",
+  "sutan-sjahrir.interpretation.moment.2":
+    "Shifting the emphasis of a non-cooperation stance as the world situation changed is consistent with a capacity to adjust; the evidence is his own letter as edited for publication.",
+  "sutan-sjahrir.turning_point.1":
+    "Under the Japanese occupation Sjahrir stayed out of the cooperating administration and lived in semi-obscurity, in Anderson's words an 'uncommitted observer'. After independence was proclaimed on 17 August 1945 he wrote Perdjuangan Kita, and in November executive power was shifted to the prime minister and he took the post at the age of 36. Anderson calls this the 'silent coup' of November 1945, made possible largely by the support of militant youth.",
+  "sutan-sjahrir.interpretation.turning_point.1":
+    "Anderson reads the pamphlet as writing in support of a bid for power, which is consistent with a drive to lead, though before November 1945 he had held no office and the drive is documented mainly for this episode.",
+  "suzanne-valadon.achievement.1":
+    "Valadon, a Montmartre laundress's daughter who began as an artist's model, became a painter and printmaker with no academic training, and is best known for reworking the nude: unidealised female nudes, male nudes and naked self-portraits that the Centre Pompidou says reversed the relationship between the male artist and his female model. Her portraits, still lifes, landscapes and nudes are now in many French museums.",
+  "suzanne-valadon.achievement.2":
+    "In 1894 she became the first woman admitted to exhibit at the Salon of the Société nationale des beaux-arts, where five of her drawings were shown. Edgar Degas, who had encouraged her, taught her etching and introduced her to the dealer Ambroise Vollard, who published her prints; she became a sociétaire of the Salon d'automne in 1920 and signed with the Bernheim-Jeune gallery in 1924.",
+  "suzanne-valadon.achievement.3":
+    "Adam and Eve (1909), a nude self-portrait with her partner André Utter that the Centre Pompidou's record reads as a hymn to love and the freedom of bodies, scandalised viewers; a belt of vine leaves over Adam was repainted later, probably at the request of the organisers of a 1920 Salon. The French State bought the painting in 1937 and it is now at the Centre Pompidou.",
+  "suzanne-valadon.moment.1":
+    "From the 1920s Valadon exhibited under the plain name 'Valadon', which Gale reads as presenting her work as a male artist would, and Gale says she agreed only reluctantly, under financial pressure in the 1930s, to show in all-women exhibitions. The Pompidou+ essay adds that she never joined the Union des Femmes Peintres et Sculpteurs and first exhibited with the Société des Femmes Artistes Modernes at 68.",
+  "suzanne-valadon.interpretation.moment.1":
+    "The sequence is consistent with this profile's reading of a strong need for independence, though neither source records her own reasons.",
+  "suzanne-valadon.moment.2":
+    "Valadon never attended an academy; she learned to draw by watching the painters she posed for, and signed her first drawings 'Suzanne Valadon' in 1883. Toulouse-Lautrec urged her to show her work to Degas, who encouraged her and taught her engraving, and Gale quotes her saying she dropped in at his studio every afternoon.",
+  "suzanne-valadon.interpretation.moment.2":
+    "Learning by observation and then seeking out a demanding teacher offers one example of an orientation toward mastery in this profile, although the observation story is partly her own later telling.",
+  "suzanne-valadon.turning_point.1":
+    "In 1909 Valadon, then in her mid-forties, left her husband, the businessman Paul Mousis, whose 1896 marriage had given her financial security and a studio of her own, for the young painter André Utter, whom she married in 1914. The Centre Pompidou's record calls the years that followed an important turning point in her career: she gave up drawing to devote herself to painting, and Adam and Eve dates from that year.",
+  "suzanne-valadon.interpretation.turning_point.1":
+    "Leaving a marriage that had secured her finances for a younger partner sits alongside this profile's modest reading of a willingness to take risks, although the sources do not say how she weighed the loss of that security.",
+  "yoshioka-yayoi.achievement.1":
+    "In 1900, after the Saisei Gakusha school where she had trained stopped admitting women, Yoshioka Yayoi founded the Tokyo Women's Medical School in a room of her own hospital in Tokyo. The National Archives of Japan calls it the country's first institution for training women doctors. It became a specialist school in 1912 and, in 1920, a designated school whose graduates could practise without taking a state examination; it is now Tokyo Women's Medical University.",
+  "yoshioka-yayoi.achievement.2":
+    "She served as principal of the school from 1907. In 1928 she published a count, quoted by the scholar Yoko Watanabe, saying that 1,247 of the roughly 1,500 women doctors in Japan were graduates of her school. When medical education was reorganised after the war she held to women-only teaching, and the school became Tokyo Women's Medical University under the new system in 1952.",
+  "yoshioka-yayoi.achievement.3":
+    "Yoshioka also gave women doctors a network and a public voice. In 1920 she became chair of the Japan Medical Women's Association, a post Watanabe says she held until her death in 1959, and she founded the magazine Joikai for women doctors. Watanabe counts more than 700 articles in 36 journals and 21 books from her between 1906 and 1959, many arguing that women could and should work as doctors.",
+  "yoshioka-yayoi.moment.1":
+    "To get her school designated as a specialist school, Yoshioka spent her own funds on buildings, equipment and teaching staff and called on the Ministry of Education many times, but officials were unwilling to accept the application. Watanabe says the experience convinced her that officials and the public believed doctors should be men. The school was designated in 1912.",
+  "yoshioka-yayoi.interpretation.moment.1":
+    "A long effort of this kind, paid for partly with her own money and made against official reluctance, is consistent with the profile's persistence, though the account rests mainly on one scholar.",
+  "yoshioka-yayoi.moment.2":
+    "In a 1958 article quoted on her university's website, Yoshioka wrote that after the war she was advised from many sides, officially and unofficially, that insisting on women-only medical education was a disadvantage. She refused to give up her aim, explained the situation abroad to stress the need, and a women's medical university was eventually approved.",
+  "yoshioka-yayoi.interpretation.moment.2":
+    "Her own account of holding a position against official and informal pressure is consistent with some tolerance for conflict, though it is her own telling.",
+  "yoshioka-yayoi.turning_point.1":
+    "In 1900 Saisei Gakusha, the school where Yoshioka had studied, stopped admitting women. She had been practising in Tokyo for several years, and within the year she founded a school for women doctors. Her own later account gives the closure as one of her reasons, alongside the wish to raise women's low social standing by giving them a profession.",
+  "yoshioka-yayoi.interpretation.turning_point.1":
+    "Acting within the year, rather than only protesting, is consistent with the profile's proactive agency.",
+  "yoshioka-yayoi.complexities.1":
+    "During the Second World War, Yoshioka held leading posts in state-aligned women's organisations, including the national federation of young women's groups, and the scholar Yoko Watanabe describes her as a strong supporter of Japan's expansion who urged women to serve state policy. After the war she was purged from public office and teaching, from 1947 to 1951 according to Haiying Hou, and she returned as head of her university in 1952. Her university's own chronology does not mention the purge.",
 };
 
 export const EDITORIAL_KO: Record<string, string> = {
@@ -32119,6 +32647,534 @@ export const EDITORIAL_KO: Record<string, string> = {
     "여러 해의 확장으로 쌓인 부채, 계열사 간의 위험한 대출, 원면과 면사 가격의 불리한 변화가 겹치면서 다성은 1922년 파산 직전에 이르렀다. 괴츠먼과 쾰의 연구에 따르면, 1924년 은행단이 경영을 넘겨받아 처음으로 외부 감사를 도입하고 장젠을 경영 책임자 자리에서 물러나게 했으며, 그는 2년 뒤 세상을 떠났다.",
   "zhang-jian.interpretation.turning_point.1":
     "이 반전은 여러 사업에 자금을 넓게 펼친 창업자라는 이 프로필의 해석과 맞닿아 있다. 다만 시장 상황의 영향도 컸으므로 어느 한 가지 특성의 결과로 보아서는 안 된다.",
+  "alice-milliat.achievement.1":
+    "1921년 10월 알리스 밀리아는 프랑스 여자스포츠단체연맹 회장으로서 파리에서 국제여자스포츠연맹(FSFI) 창설을 이끌었다. 국제올림픽위원회(IOC)와 국제육상연맹(IAAF)이 여자 육상을 다루려 하지 않던 때였다. 이 연맹은 각국 여자 스포츠 단체를 묶어 규칙을 정하고 국제 대회를 조직했으며, 1921년 5개국에서 1930년대 중반 약 30개국으로 커졌다. 밀리아는 연맹이 존속한 기간 대부분 회장을 맡았다.",
+  "alice-milliat.achievement.2":
+    "1922년 8월 20일 연맹은 파리 인근 퍼싱 경기장에서 첫 여자올림픽경기대회를 열었다. 미국, 프랑스, 영국, 스위스, 체코슬로바키아의 젊은 여성 77명이 참가한 육상 대회였다. IOC와 국제육상연맹의 압력으로 대회 이름은 여자세계경기대회로 바뀌었고, 1926년, 1930년, 1934년에 다시 열렸으며 뒤의 두 대회에는 육상 이외의 종목도 더해졌다.",
+  "alice-milliat.achievement.3":
+    "역사학자 메리 리와 테레즈 보냉은 밀리아의 연맹과 그 대회가 없었다면 여자 육상의 올림픽 진출이 훨씬 늦어졌을 것이라고 주장한다. 여자 육상은 1928년 암스테르담 올림픽에서 5개 종목으로 처음 채택되었는데, 연맹이 요구한 것보다 적은 수였다. 그 대가로 연맹은 국제육상연맹의 권한을 받아들였고, 1936년 국제육상연맹이 여자 육상을 넘겨받았고 연맹은 이후 다시 모이지 않았다.",
+  "alice-milliat.moment.1":
+    "1921년 3월 모나코 몬테카를로에서 모나코 스포츠 클럽과 프랑스 육상연맹 부회장이 주도한 여자 대회가 열린 뒤, 밀리아의 연맹은 5월에 자체 월간지를 창간하고 6월에 국제 연맹을 세우겠다고 알렸다. 여름과 가을에는 제네바, 브뤼셀, 스페인, 영국과 교류 경기와 방문을 주선했고, 10월 31일 파리에서 창립 총회를 열었다. 이는 역사학자 플로랑스 카르팡티에가 재구성한 순서이다.",
+  "alice-milliat.interpretation.moment.1":
+    "카르팡티에는 이 일련의 조치를 밀리아 자신이 연 대회의 후속이 아니라 경쟁 행사에 대한 대응으로 읽는다. 이 흐름은 주도적으로 움직이는 성향과 부합하지만, 연맹에는 여러 임원이 있었고 카르팡티에도 상당 부분 연맹 자체의 기관지에 기댄다.",
+  "alice-milliat.moment.2":
+    "1935년 IOC가 여자 육상의 전체 종목 채택에 소극적이던 가운데, 밀리아는 여성을 올림픽에서 모두 제외해 달라는 편지를 IOC에 보냈다. 그러면 여성들이 연맹이 관할하는 모든 종목으로 4년마다 자신들의 대회를 열 수 있다는 것이었다. 리와 보냉에 따르면 이 편지는 관련 국제 연맹들에 회부되어야 했고 더 논의되지 않았다.",
+  "alice-milliat.interpretation.moment.2":
+    "이 편지는 전부 아니면 전무를 요구하는 대결적 입장을 기꺼이 취했음을 보여 주는 한 사례로, 갈등에 대한 높은 내성과 부합한다. 이 제안은 받아들여지지 않았고 같은 자료는 그가 1926년에는 타협을 받아들였다고도 기록하므로, 여러 태도 가운데 하나일 뿐이다.",
+  "alice-milliat.turning_point.1":
+    "1926년 IOC와 국제육상연맹은 연맹의 대회에 '올림픽'이라는 이름을 쓰는 데 반대했다. 연맹은 1928년 올림픽에 여자 종목을 넣는 대신 여자 육상에 대한 국제육상연맹의 권한을 받아들이고 대회 이름을 바꾸었다. 회원국들은 영국의 반대 속에 이 조건을 승인했고, 암스테르담에서는 5개 종목만 치러졌다. 1928년 이후 국제육상연맹의 관할권은 커졌고 1936년에 전면적으로 넘어갔다.",
+  "alice-milliat.interpretation.turning_point.1":
+    "리와 보냉은 1928년의 올림픽 진출을 연맹의 압력이 낳은 결과로 제시하고, 웜슬리와 슐츠는 같은 합의를 국제육상연맹이 연맹을 흡수해 가는 출발점으로 읽는다. 이 타협은 여자 육상에 올림픽의 문을 열었지만 시간이 지나면서 여성들이 자신의 경기를 스스로 관장할 권한을 잃게 했다는 점에서, 상황에 맞춘 실용적 적응과 부합한다.",
+  "anna-ancher.achievement.1":
+    "아나 앙케르는 사람과 빛과 색을 다루는 솜씨로 덴마크 회화의 위대한 화가 가운데 한 사람으로 꼽힌다. 렉스 백과사전은 빛과 색이 그의 예술에서 가장 중요한 요소가 되었다고 설명하고, 《덴마크 인명사전》은 인물이 거의 없거나 아예 없는 실내화, 가령 《푸른 방의 햇빛》(1891)에서 그가 회칠한 맨벽조차 풍부한 회화적 아름다움으로 바꾸어 놓았다고 평한다. 이 그림은 1900년 파리 만국박람회에서 은메달을 받았다.",
+  "anna-ancher.achievement.2":
+    "그는 스카겐 화가 공동체에서 이 마을에서 태어난 유일한 화가였고, 부모가 운영한 여관 브뢴둠스 호텔은 북유럽 화가들이 모이는 곳이 되었다. 1880년 스무 살에 샤를로텐보르 봄 전시회에서 데뷔했고, 1882년의 눈먼 노파 그림과 《부엌의 소녀》(1883~86) 같은 작품으로 스칸디나비아의 '현대적 돌파' 운동에 참여했다. 1891년의 큰 구성 《장례식》은 오늘날 덴마크 국립미술관이 된 곳이 처음으로 사들인 그의 작품이었다.",
+  "anna-ancher.achievement.3":
+    "여성이라는 이유로 덴마크 왕립미술아카데미에 입학할 수 없었지만, 1904년 아카데미의 에케르스베르 메달을 받아 아카데미 총회의 구성원이 되었고, 1913년에는 덴마크의 잉에니오 에트 아르티 메달을 받은 최초의 여성이 되었다. 그가 살던 스카겐의 집 앙케르 하우스는 훗날 박물관이 되었다.",
+  "anna-ancher.moment.1":
+    "1880년 화가 미카엘 앙케르와 결혼하고 1883년 딸을 낳은 뒤에도 아나 앙케르는 그림을 계속 그렸다. 렉스 백과사전에 따르면 남편이 부지런히 작업하라고 거듭 권했지만, 그는 소란 없이 자신의 속도와 소재를 스스로 정하며 독립성을 지켰다.",
+  "anna-ancher.interpretation.moment.1":
+    "이는 이 프로필이 읽는 온건한 수준의 자율 욕구와 어울린다. 다만 근거는 사전의 한 문장이며, 가족의 지원이 이를 가능하게 한 면도 있다.",
+  "anna-ancher.moment.2":
+    "미카엘 앙케르와 P. S. 크뢰위에르가 스카겐의 어부와 해변을 그리는 동안 아나 앙케르는 그 어느 쪽도 그리지 않았고, 그의 소재는 실내와 마을 거리, 그리고 《수확하는 사람들》(1905) 같은 작품 속 호밀밭이었다. 《덴마크 인명사전》은 그가 여러 스카겐 화가와 달리 비장하거나 영웅적인 민중 생활 장면을 좀처럼 그리지 않았다고 쓰고, 2013년의 한 전시 서평은 그의 작은 화폭이 훈련 부족이 아니라 선택의 결과라고 주장한다.",
+  "anna-ancher.interpretation.moment.2":
+    "이 양상은 이 프로필이 읽는 독립적 판단의 한 사례이지만, 자료는 그의 선택을 기록할 뿐 그 이유까지 전하지는 않는다.",
+  "anna-ancher.turning_point.1":
+    "렉스 백과사전에 따르면 아나 앙케르는 1889년 파리에서 반년 가까이 퓌비 드 샤반에게 배운 뒤 더 크고 복잡한 구성에 도전했다. 《장례식》(1891)과 《예방접종》(1899), 1903년의 큰 군상화가 그 예다. 《덴마크 인명사전》은 퓌비도 이전의 스승도 그에게 직접적으로 확인되는 영향을 남기지 않았다고 쓰며, 그의 후기 작품 대부분은 여전히 작은 실내화였다.",
+  "anna-ancher.interpretation.turning_point.1":
+    "더 큰 작업으로 나아간 것은 이 프로필이 읽는 온건한 수준의 숙련 지향과 어울리지만, 규모는 제한적이었고 파리에서의 가르침이 얼마나 중요했는지에 대해서는 자료마다 견해가 다르다.",
+  "anna-botsford-comstock.achievement.1":
+    "1911년 안나 보츠퍼드 콤스톡은 『교사와 부모를 위한 자연 학습 핸드북』을 펴냈다. 코넬 자연 학습 리플릿을 다시 쓰고 보태 전문 교육을 받지 않은 교사를 위해 만든 938쪽짜리 안내서로, 각 단원은 교사가 먼저 알아야 할 사실을 정리하고 이어 학생이 식물이나 동물, 사물을 직접 관찰하도록 이끄는 질문을 담았다. 이 책은 24판을 거듭하고 8개 언어로 번역되었으며, 그는 훗날 미국 전역의 교사들이 이 책을 자신들의 '자연 성서'라 부르게 되었다고 적었다.",
+  "anna-botsford-comstock.achievement.2":
+    "1890년대부터 그는 코넬 자연 학습 운동의 중심 일꾼이었다. 뉴욕주가 농촌 아이들과 교사들에게 자연과 농촌 생활에 대한 관심을 불어넣으려고 지원한 사업으로, 책임자는 리버티 하이드 베일리였다. 그는 시골 교사를 위한 리플릿을 쓰고, 교원 강습회와 여름학교에서 교사들을 가르쳤으며, 이 프로그램이 학교에 도입되도록 교섭했다. 코넬 쪽 설명은 책임자가 베일리였지만 실무의 상당 부분을 그가 맡았다고 전한다.",
+  "anna-botsford-comstock.achievement.3":
+    "그는 남편 존 헨리 콤스톡의 곤충학 교재에 들어갈 그림을 목판화가이자 삽화가로서 직접 새기기도 했다. 『곤충학 입문』(1888년)과 『곤충 연구 안내서』(1895년)의 삽화를 맡았고, 『곤충 연구 안내서』에는 공저자로 이름을 올렸다. 『곤충의 삶』(1897년)은 남편과 함께 썼다.",
+  "anna-botsford-comstock.moment.1":
+    "1909년 겨울 그는 자신이 쓴 리플릿을 묶어 핸드북을 만들기로 마음먹었다. 출판사들은 호응하지 않았고, 리버티 하이드 베일리와 남편도 책이 수지가 맞지 않으리라 보았다. 1953년에 편집되어 나온 회고록에는 그가 두 사람의 판단에 동의하지 않았으며 '굽히지 않는 용기'로 작업에 매달렸다고 적혀 있다. 책은 콤스톡 부부의 출판사에서 1911년 가을에 나왔다.",
+  "anna-botsford-comstock.interpretation.moment.1":
+    "이는 신뢰하던 사람들의 의심 앞에서도 일을 밀고 나가는 끈기와 맞아떨어진다. 다만 이야기가 편집된 회고록에서만 나오고 원고 해당 장은 사라졌으므로 다른 사람들이 이를 어떻게 보았는지는 분명하지 않다.",
+  "anna-botsford-comstock.moment.2":
+    "1903년 6월 말 버지니아 대학교에서 교사들을 위한 여름학교 강의를 하던 중, 린치버그 교육감이 그에게 도시의 흑인 학생 고등학교에 온 흑인 교사들에게 가르칠 강의료를 마련할 돈이 없고 의무도 없다고 말했다. 그는 그래도 강의를 맡았고, 훗날 이들이 백인 교사들보다 자연을 훨씬 잘 관찰했다고 적었다.",
+  "anna-botsford-comstock.interpretation.moment.2":
+    "이는 요청을 받으면 보수 없이도 가르치려 한 태도와 맞아떨어진다. 두 교사 집단을 비교한 말은 그 자신의 인상이다.",
+  "anna-botsford-comstock.turning_point.1":
+    "1898년 11월 코넬 대학은 그를 확장부의 자연 학습 조교수로 임명했다. 여자가 교수 직함을 받은 것은 이 대학에서 처음이었다. 그러나 일부 이사들이 여성 교수에 반대해 임기가 끝나면서 직함은 소멸했고, 총장은 같은 급여로 그를 강사에 임명했다. 그는 1913년 조교수 직함을 되찾았고 1920년에 정교수가 되었다(회고록에는 1919년으로 적혀 있다).",
+  "anna-botsford-comstock.interpretation.turning_point.1":
+    "이 일은 그의 일이 아니라 직위에 가해진 제도적 한계를 보여 준다. 그는 같은 급여로 남아 프로그램을 계속했으므로 자신이 통제할 수 없는 제약 안에서 일을 이어 간 것과 맞아떨어지지만, 그 자신의 반응은 간단히만 기록되어 있다.",
+  "anna-julia-cooper.achievement.1":
+    "1892년 쿠퍼는 에세이와 연설을 모은 『A Voice from the South(남부에서 온 목소리)』를 펴냈다. 학자들은 이 책을 미국 흑인 여성의 처지를 다룬 가장 이른 단행본 분석 가운데 하나로 본다. 책은 흑인 여성이 '여성 문제'와 '인종 문제'를 동시에 안고 있으면서도 어느 쪽에서도 인정받지 못한다고 주장했고, 교육을 그 논의의 중심에 두었다.",
+  "anna-julia-cooper.achievement.2":
+    "쿠퍼는 1906년까지 워싱턴 D.C.의 흑인 학생 공립 고등학교인 M 스트리트 고등학교의 교장을 맡았다. 교육위원회가 직업 교육을 선호하던 상황에서도 그는 높은 수준의 학문과 고전 교육 과정을 유지했고, 제자들은 하버드, 예일, 브라운, 오벌린 같은 대학에 진학했다.",
+  "anna-julia-cooper.achievement.3":
+    "1925년 3월 쿠퍼는 프랑스 혁명기 프랑스의 노예제 인식을 다룬 박사 논문을 소르본에서 심사받았다. 이 연구는 프랑스 혁명과 아이티 혁명을 함께 다룬다. 당시 나이는 66세 무렵이었고, 그는 흑인 미국 여성으로서 네 번째로 박사 학위를 받았다. 가르치고 다섯 아이를 키우면서 10여 년 넘게 준비한 끝에 얻은 결과였다.",
+  "anna-julia-cooper.moment.1":
+    "롤리의 세인트 어거스틴 사범학교에 다니던 쿠퍼는 남학생에게만 열려 있던 고급 고전 과정에 들어가게 해 달라고 청원했고, 입학을 허락받았다.",
+  "anna-julia-cooper.interpretation.moment.1":
+    "이 일은 어린 학생 시절에도 부당한 배제에 맞서 목소리를 내는 태도와 부합한다. 다만 그가 어떻게 주장을 펼쳤는지는 자료에 자세히 나와 있지 않다.",
+  "anna-julia-cooper.moment.2":
+    "1924년 소르본 박사 과정을 위해 교직을 비워 두었던 쿠퍼에게 학교는 60일 안에 돌아오지 않으면 자리를 잃게 된다고 통보했다. 그는 돌아왔고, 워싱턴에서 저녁과 주말마다 의회도서관에서 자료를 조사해 논문을 마무리한 뒤 1925년 3월에 심사를 받았다.",
+  "anna-julia-cooper.interpretation.moment.2":
+    "이 일화는 중단 속에서도 끈기 있게 이어 간 모습과 부합한다. 그는 전임 교사 일을 하면서 연구를 계속했다.",
+  "anna-julia-cooper.turning_point.1":
+    "1906년 쿠퍼는 학교의 학업 과정을 둘러싼 공개 논란 끝에 M 스트리트 고등학교 교장 자리를 떠났다. 자료마다 해임, 재임명 불발, 강요된 사직으로 다르게 서술한다. 그는 미주리의 링컨 인스티튜트에서 몇 해 가르쳤고, 이후 M 스트리트로 돌아와 교사로 일했으며, 교장직을 잃은 직후부터 박사 학위를 준비하기 시작했다.",
+  "anna-julia-cooper.interpretation.turning_point.1":
+    "이 흐름은 적응력과 부합한다. 그는 직업상의 좌절에 새로운 일자리와 새로운 학문적 목표로 대응했다. 다만 그가 교장직을 떠난 정확한 경위는 자료마다 다르다.",
+  "annie-turnbo-malone.achievement.1":
+    "애니 턴보 말론은 일리노이에서 흑인 여성을 위한 헤어 제품을 집집마다 찾아다니며 파는 일로 사업을 시작했다. 1902년 세인트루이스로 옮기고 1906년 '포로(Poro)'라는 이름을 상표로 등록한 뒤, 이 사업을 전국 판매원망과 1922년까지 열다섯 개 도시에 둔 포로 칼리지 지점으로 키웠다. 자료들은 흑인 여성이 대체로 가장 허드렛일에만 머물러야 했던 시기에 이 사업이 일자리와 교육의 길을 열었다고 설명한다.",
+  "annie-turnbo-malone.achievement.2":
+    "말론은 1918년 세인트루이스의 '더 빌(the Ville)' 지역에 한 블록을 차지하는 포로 칼리지 건물을 열었다. 이곳에는 미용 교육 학교, 실험실, 사무실, 기숙사, 강당, 옥상 정원이 함께 들어 있었다. 자료들은 이곳이 백인 소유 시설 이용을 거부당하던 도시 흑인 주민들의 모임 장소였다고 설명하며, 1920년에는 매리언 앤더슨, 롤런드 헤이스, 이설 워터스가 이곳 무대에 올랐다.",
+  "annie-turnbo-malone.achievement.3":
+    "말론은 흑인 학교와 자선 단체에 꾸준히 기부했다. 1919년부터 1943년까지 세인트루이스 유색인 고아원(St. Louis Colored Orphans Home) 이사회 의장을 맡았고, 그가 낸 1만 달러는 이 고아원이 1922년 새 건물로 옮기는 데 도움이 되었다. 이 고아원은 1946년 그의 이름을 따 이름이 바뀌었고, 지금은 애니 말론 아동·가족 서비스 센터로 이어지고 있다.",
+  "annie-turnbo-malone.moment.1":
+    "20세기 초, 흑인 여성이라는 이유로 일반 유통망에 접근하지 못한 말론은 몇몇 조수와 함께 자신의 헤어 제품을 집집마다 찾아다니며 팔았고, 그 자리에서 무료 시술을 해 보였다고 미주리 주 역사학회와 『현대 흑인 인명사전』은 전한다.",
+  "annie-turnbo-malone.interpretation.moment.1":
+    "이는 일반적인 판매 경로가 막혀 있을 때 직접 발로 뛰며 고객에게 다가가는 임기응변의 방식과 맞아떨어진다.",
+  "annie-turnbo-malone.moment.2":
+    "1927년 말론이 포로의 사장 자리에 앉혔던 남편 에런 말론이 이혼 소송을 내며 회사의 절반을 요구했고, 아내의 성공이 자신이 끌어온 인맥 덕분이라고 주장했다. 말론은 큰 관심을 모은 이 소송에 맞서 저명한 흑인 인사들을 인품 증인으로 불렀고, 남편에게 20만 달러를 지급하는 합의로 마무리했으며, 포로는 대체로 온전한 채 말론의 통제 아래 남았다.",
+  "annie-turnbo-malone.interpretation.moment.2":
+    "이 사건은 회사의 주도권을 지키려고 공개적인 다툼도 마다하지 않는 태도와 맞아떨어진다. 다만 자료들은 이 소송 뒤에 이어진 재정적 부담을 전하며, 이후 세금 문제의 원인은 자료마다 다르게 설명한다.",
+  "annie-turnbo-malone.turning_point.1":
+    "이혼 합의 3년 뒤인 1930년, 말론은 포로 본사를 세인트루이스에서 이미 탄탄한 지점이 있던 시카고로 옮겼다. 세인트루이스의 칼리지 건물은 1937년 담보권 실행으로 매각되었고, 회사는 세금 체납 문제로 1951년 연방 관리 절차에 들어갔다. 그럼에도 1950년대 중반 포로는 서른두 개 지점을 두고 있었다.",
+  "annie-turnbo-malone.interpretation.turning_point.1":
+    "이 이전은 사업 기반을 옮겨 가는 어느 정도의 적응력과 맞아떨어진다. 다만 자료들은 이를 재정 손실과 연결해 설명할 뿐, 말론이 이 선택을 어떻게 저울질했는지는 전하지 않는다.",
+  "antenor-firmin.achievement.1":
+    "1885년 앙테노르 피르맹은 파리에서 아이티 외교관이자 파리 인류학회 회원으로 있으면서 『인류 종족의 평등에 관하여(실증 인류학)』를 펴냈다. 20개 장, 약 660쪽의 이 책은 당대 주요 인류학자들의 측정과 분류, 그리고 이집트와 아이티의 역사를 근거로 인류의 여러 종족이 평등하다고 주장했다. 두개골 측정과 언어에 근거한 인종 서열을 하나하나 반박하고 고비노의 인종 불평등론에 답했으며, 인류학을 인간의 신체적, 지적, 도덕적 측면을 연구하는 학문으로 규정했다. 이 책은 출간 당시 거의 주목받지 못했고 2000년에야 영어로 번역되었다.",
+  "antenor-firmin.achievement.2":
+    "이 책은 아이티와 범아프리카주의 학자들 사이에서는 계속 알려져 있었다. 아이티의 민족학과 민속학 연구를 연 장 프라이스마르는 초기 공개 강연에서 이 책의 종족 평등 논지를 이어받았고, 노르 알렉시 대통령은 그를 '피르맹주의자'라고 비난했다. 피르맹 자신도 1900년 런던의 제1회 범아프리카 회의에 참석했다. 아세랭 샤를의 영어 번역과 캐럴린 플뤼르로반의 서문이 나온 뒤에는 일부 학자들이 피르맹을 인류학의 창시자 가운데 한 사람으로 부르기 시작했고, 그의 논지가 프란츠 보아스의 비슷한 주장보다 수십 년 앞섰다고 지적한다.",
+  "antenor-firmin.achievement.3":
+    "1889년 피르맹은 아이티의 재무·외무 장관이 되었고 약 2년 뒤 그 자리를 떠났다. 프랑스 노예제 기억 재단은 그가 재무부 운영을 현대화하려 애썼고 특히 미국의 간섭을 거부했다고 적는다. 플뤼르로반은 프라이스마르의 전기를 인용해, 블랙패스트도 미국이 모르 생니콜라를 요구했을 때 그가 맡은 대응을 서술하며, 아이티는 그곳을 넘기지 않았다.",
+  "antenor-firmin.moment.1":
+    "피르맹은 1884년 7월 17일 오뷔르탱 박사, 드 모르티예, 장비에의 추천으로 파리 인류학회 정회원에 선출되었다. 1885년 책의 서문에서 그는 학회 회원들이 인류를 우월한 종족과 열등한 종족으로 나누는 이유를 두고 토론을 요청할 수도 있었지만, 침입자로 여겨져 검토도 없이 거절당할 것이라고 예상했고, 그래서 대신 책을 쓰기로 했다고 밝힌다.",
+  "antenor-firmin.interpretation.moment.1":
+    "이 일화는 공개 대결보다 자신이 통제할 수 있는 형식으로 주장을 펼치려는 성향과 일치한다. 한 연구자가 학회 회의록을 읽고 전하는 바로는 그가 회의에서 도전을 받자 물러서지 않았다고도 하므로, 자료에는 절제와 저항이 함께 나타난다.",
+  "antenor-firmin.moment.2":
+    "피르맹은 책의 제5장에서, 주요 인류학자들이 쓰는 다섯 가지 두개골 분류 방법을 차례로 적용하면 한 집단 안에서도, 심지어 같은 개인에서도 서로 모순된 결과가 나온다고 썼다. 그 학자들 스스로도 이를 인정하면서 방법들을 합치면 진실이 나와야 한다고 주장한다는 것이다.",
+  "antenor-firmin.interpretation.moment.2":
+    "학계 스스로의 인정에서 논거를 끌어낸 방식은 분석적이고 증거를 앞세우는 방법과 일치한다. 다만 이 주장은 그가 해당 표를 읽은 결과에 기대고 있고, 책 스스로도 서둘러 썼다고 인정한다.",
+  "antenor-firmin.turning_point.1":
+    "피르맹은 1883년 아이티 외교관으로 파리에 갔다. 그는 책의 서문에서 인류학에 관해 쓸 계획이 없었다고 밝힌다. 변호사인 그는 도덕과 정치 문제를 다루게 되리라 생각했고, 인류학에서는 문외한으로 여겨질 위험이 있었다. 그러나 파리 인류학회 회원이 되어 회원들 사이에서 종족 서열이 당연하게 받아들여지는 것을 보자 이 문제가 더욱 납득하기 어렵게 느껴졌다. 그 결과 약 18개월 만에 쓴 약 660쪽의 책이 나왔고, 이 책은 인류학에서 그의 대표 저작으로 남았다.",
+  "antenor-firmin.interpretation.turning_point.1":
+    "정식 훈련을 받지 않은 분야로 옮겨 간 것은 폭넓은 관심사와 일치하며, 서문은 그가 스스로를 이 학문의 외부인으로 보았음도 보여 준다.",
+  "bertha-von-suttner.achievement.1":
+    "1889년 주트너는 반전 소설 『Die Waffen nieder!(무기를 내려놓으라)』를 펴냈다. 1859년부터 1871년까지 유럽의 전쟁을 한 여성의 체험으로 풀어낸 작품이다. 그는 신문 기사, 참전 군인의 증언, 공문서를 조사해 소설을 썼다. 이 책은 19세기 최대의 베스트셀러 가운데 하나가 되었고, 레프 톨스토이는 이를 『톰 아저씨의 오두막』에 견주었으며, 주트너는 평화 운동의 대표적 인물이 되었다.",
+  "bertha-von-suttner.achievement.2":
+    "1891년 주트너는 오스트리아 평화협회를 세워 여러 해 동안 회장을 맡았다. 1892년에는 언론인 알프레트 헤르만 프리트와 함께 평화 잡지 『Die Waffen Nieder』를 창간해 1899년까지 편집했다. 또한 베른 평화사무국을 세우는 기금을 모으는 일을 시작했고 그 부회장이 되었으며, 독일과 헝가리의 평화 단체가 만들어지는 데에도 힘을 보탰다.",
+  "bertha-von-suttner.achievement.3":
+    "1905년 주트너는 여성으로서는 처음으로 노벨 평화상을 받았다. 그는 알프레드 노벨과 오랫동안 편지를 주고받았고, 노벨재단은 노벨과의 우정이 유언장의 내용에 영향을 주었다고 설명한다. 다만 그의 역할이 얼마나 컸는지는 자료마다 평가가 다르다.",
+  "bertha-von-suttner.moment.1":
+    "출판업자가 『Die Waffen nieder!』 원고를 한 정치가에게 맡겨 문제될 부분을 삭제하고 제목도 바꾸라고 요구했지만, 주트너는 둘 다 거절했다. 출판업자가 물러섰고 책은 원래대로 출간되었다.",
+  "bertha-von-suttner.interpretation.moment.1":
+    "이 일은 출판업자의 압박 속에서도 자기 입장을 지킨 모습과 부합한다. 다만 이 이야기는 주로 그의 회고록에서 나온 것이다.",
+  "bertha-von-suttner.moment.2":
+    "1902년 남편 아르투어가 세상을 떠나고 빚 때문에 가족 영지가 팔리자, 주트너는 빈으로 옮겨 평화 활동을 이어 갔고 주로 강연 여행을 위해서만 집을 나섰다. 1912년에는 일흔에 가까운 나이로 미국에서 두 번째 강연 여행을 했다.",
+  "bertha-von-suttner.interpretation.moment.2":
+    "이 일화는 자료가 서술하는 대로, 개인적 상실 이후에도 꿋꿋이 일을 이어 간 모습과 부합한다.",
+  "bertha-von-suttner.turning_point.1":
+    "군인 집안의 귀족 전통 속에서 자라 젊은 시절에는 그것을 받아들였던 주트너는 코카서스에서 지낸 시기와 진화론 저술가들을 읽은 뒤 전쟁에 반대하게 되었다. 1880년대 말 런던의 평화 단체를 알게 된 그는 1889년 책 『기계 시대』에 평화라는 주제를 더했고, 이어 『Die Waffen nieder!』를 썼다. 그때부터 그는 주로 평화를 위해 일했다.",
+  "bertha-von-suttner.interpretation.turning_point.1":
+    "자료들은 계급의 군사 전통을 받아들이던 입장에서 전쟁에 반대하는 입장으로 실제로 생각이 바뀌었다는 점과 부합한다. 다만 이는 대체로 그 자신의 서술에서 알려진 것이고, 자료마다 변화 시점을 다르게 본다.",
+  "charlotte-maxeke.achievement.1":
+    "샬럿 막세케는 1918년 남아프리카 원주민 민족회의 안의 여성 조직인 반투 여성연맹을 세우고, 여성에게까지 통행증 제도를 확대하는 데 반대하는 대표단을 이끌고 루이스 보타 총리를 찾아갔다. 이듬해에는 항의 시위가 이어졌다. 그는 이미 1913년 블룸폰테인에서 여성 통행증 반대 운동을 조직하는 데 참여했으며, 훗날 ANC가 된 이 민족회의 안에서 여성운동을 연 인물로 기억된다.",
+  "charlotte-maxeke.achievement.2":
+    "그는 합창단과 함께 유럽과 북아메리카를 순회한 뒤 미국에 남아 윌버포스 대학교에서 공부했고 이학사 학위를 받았으며, 남아프리카 흑인 여성으로는 처음 대학 학위를 받은 사람으로 소개된다. 남아프리카로 돌아온 뒤에는 남편 마샬 막세케와 함께 에바톤에 윌버포스 학원을 세웠고, 피터스버그에서 아프리카 감리교회의 선교 활동을 열었다.",
+  "charlotte-maxeke.achievement.3":
+    "1928년 남편이 세상을 떠난 뒤 그는 아프리카인 교육에 관한 정부 위원회에서 증언했고, 요하네스버그에서 소년 범죄자를 위한 보호관찰 및 법원 복지 담당관이 되었는데, 이 직책에 오른 첫 흑인 여성으로 소개된다. 자료는 또 그가 아프리카 여성 전국협의회 창설에서 중요한 역할을 했고 아프리카인을 위한 직업 소개소도 운영했다고 전한다.",
+  "charlotte-maxeke.moment.1":
+    "1920년 6월 12일 막세케는 신문 『움테텔리 와 반투(Umteteli wa Bantu)』에 보낸 편지에서 반투 여성연맹의 피터스버그 지부가 잘 운영되고 있으며 연맹 여성들이 민족회의를 위해 돈을 모았다고 썼다. 그러나 민족회의 지도부의 한 '파벌'이 연맹과 상의하지 않고 연맹에 관한 결정을 내렸다고 항의했고, 연맹의 자율성을 옹호했으며, 아프리카에는 모범을 보이며 이끄는 지도자가 필요하다고 말했다. 한 학술 논문은 이 편지를 민족회의에 대한 직접적인 정치적 비판으로 읽는다.",
+  "charlotte-maxeke.interpretation.moment.1":
+    "이 편지는 자신이 속한 운동의 지도부를 공개적으로 비판하는 것을 마다하지 않았음과 부합한다. 다만 한 학자가 읽은 한 건의 문서이므로, 어떤 양상이 아니라 그런 태도의 한 사례를 보여 줄 뿐이다.",
+  "charlotte-maxeke.moment.2":
+    "자료에 따르면 그가 속했던 합창단은 유럽인 단장이 떠나 버린 뒤 미국에서 돈도 없이 오갈 데 없는 처지가 되었다. 그러자 샬럿 마녜는 교회가 운영하는 윌버포스 대학교가 제안한 장학금을 받아 이학사 과정을 공부했다.",
+  "charlotte-maxeke.interpretation.moment.2":
+    "이 일화는 갑작스러운 불운을 기회로 바꾼 일과 부합한다. 자료는 합창단이 오갈 데 없게 된 사실과 장학금은 전하지만, 그가 어떻게 판단했는지는 전하지 않는다.",
+  "charlotte-maxeke.turning_point.1":
+    "1928년 남편 마샬 막세케가 53세로 세상을 떠났다. 애도의 시간을 보낸 뒤 그는 아프리카인 교육에 관한 정부 위원회에서 증언했고, 요하네스버그 소년 재판소의 보호관찰 및 법원 복지 담당관 자리를 맡았다. 그의 활동은 남편과 함께하던 교회와 민족회의 조직 활동에서 청소년과 실업자를 직접 돌보는 복지 활동으로 옮겨 갔다.",
+  "charlotte-maxeke.interpretation.turning_point.1":
+    "이 역할의 변화는 1928년 이후 다른 사람들의 처지를 개선하려는 목표가 새로운 형태로 이어졌음과 부합한다. 자료는 그가 복지 활동을 택한 이유를 밝히지 않는다.",
+  "eleanor-ormerod.achievement.1":
+    "1877년부터 엘리너 오머로드는 해충 관찰을 요청하는 7쪽짜리 질문지로 전국의 관찰자 네트워크를 만들었고, 그 기록을 모아 1900년까지 24권의 연례 보고서를 냈다. 보고서는 대부분 자비로 인쇄해 국내외 통신원과 공공기관에 널리 배포했다. 공식 직책이 없었는데도 그는 영국 농민들이 해충 문제를 상의하는 사람이 되었고, 영국의 비공식 정부 곤충학자로 불리기도 했다.",
+  "eleanor-ormerod.achievement.2":
+    "1882년부터 1892년까지 영국 왕립농업협회의 무급 자문 곤충학자로 일하면서 농민과 학생들에게 응용곤충학을 가르쳤다. 사이렌세스터 왕립농업대학(1881~84년)과 사우스켄싱턴에서 한 강의는 『곤충 생활 방법 안내』(1884년)로, 이어 『농업곤충학 교본』(1892년)으로 이어졌다. 1889~90년에는 농업곤충학이 협회와 대학의 시험 과목이 되는 데 힘을 보탰다.",
+  "eleanor-ormerod.achievement.3":
+    "그는 구체적인 해충 방제 운동도 이끌었다. 소 피부에 기생하는 파리(ox warble fly)에 맞선 오랜 활동은 1900년 저서 『가축에 해로운 파리』에 모였고, 1890년부터는 이미 북미에서 널리 쓰이던 비소계 살충제 파리그린을 과수 재배자들에게 권했다. 캐나다와 미국 곤충학자들의 조언을 받아 이 약제가 영국에서 더 널리 쓰이는 데 한몫했다.",
+  "eleanor-ormerod.moment.1":
+    "1890년 이브셤의 과수 재배자 위원회가 과수원 애벌레 문제로 조언을 구했다. 그는 이들을 캐나다 곤충학자 제임스 플레처에게 보냈고, 플레처는 파리그린을 권했다. 나중에 오머로드는 플레처에게 보낸 편지에 '당신의 이름 뒤에 숨어 적극적인 조언자로 내세웠다'고 쓰고, 그가 없었다면 설득을 끝내지 못했을 것이라고 적었다.",
+  "eleanor-ormerod.interpretation.moment.1":
+    "이 일화는 손에 닿는 권위를 능숙하게 활용하고 다른 전문가의 공을 밝히는 습관과 맞아떨어진다. 다만 주로 그 자신의 편지에서 알려진 이야기다.",
+  "eleanor-ormerod.moment.2":
+    "1901년 4월, 세상을 떠나기 몇 달 전에 한 친구가 그에게 정부 연금을 마련하려 한다는 사실을 알게 되었다. 그는 곧바로 편지를 써서 형편이 넉넉한 사람에게는 맞지 않는 지원이며 받으면 '말할 수 없이 품위가 떨어질 것'이라고 말했고, 그의 요청으로 추진은 중단되었다.",
+  "eleanor-ormerod.interpretation.moment.2":
+    "이는 유급이나 공식적 의무에서 독립을 지키려던 그의 뜻과 맞아떨어진다. 클라크는 이 태도가 과학 일로 돈을 받는 것을 꺼리던 지주 계급 여성이라는 처지와도 이어진다고 본다.",
+  "eleanor-ormerod.turning_point.1":
+    "1873년 10월 아버지가 세상을 떠나자 세드버리 파크의 가족 집이 해체되었고, 엘리너는 언니 조지아나와 함께 먼저 토키로, 이어 큐 식물원 근처 아이슬워스로 옮겨 갔다. 그때까지 그의 곤충학 연구는 일부 윗세대의 인정을 받지 못한 채 이어지던 일이었다. 1877년 봄 그는 질문지를 내놓았고, 이것이 공적 활동의 출발이 되었다.",
+  "eleanor-ormerod.interpretation.turning_point.1":
+    "클라크와 에든버러 대학 모두 그의 공적 활동의 시작을 부모의 집안이 끝난 시점과 연결한다. 이는 하나의 해석이며, 그 변화에는 스스로 행동하기로 한 결정도 필요했다.",
+  "elizabeth-garrett-anderson.achievement.1":
+    "1865년 엘리자베스 개릿 앤더슨은 영국에서 의사 자격을 얻은 첫 여성이 되었다. 의과대학과 대학교가 그를 받아 주지 않자 약제사협회(Society of Apothecaries)의 면허 시험에 응시해 합격했고, 이름이 영국 의사 등록부에 올랐다. 협회는 곧 규정을 고쳐 다른 여성이 같은 길을 따르지 못하게 했다. 1870년에는 편두통에 관한 논문으로 파리 의과대학에서 의학박사 학위를 받았고, 이 학부에서 그 학위를 받은 첫 여성이 되었다.",
+  "elizabeth-garrett-anderson.achievement.2":
+    "1866년 런던에 여성과 아동을 위한 성 마리아 진료소(St Mary's Dispensary for Women and Children)를 열었고, 이 진료소는 1872년까지 여성을 위한 새 병원(New Hospital for Women)으로 발전했다. 잉글리시 헤리티지는 이곳을 영국에서 직원 전원이 여성인 첫 병원이라고 설명하며, 병원은 1918년 엘리자베스 개릿 앤더슨 병원으로 이름이 바뀌었다. 게일의 사전에 따르면 그는 1878년 당시 위험하게 여겨지던 난소 절제술을 유럽에서 성공적으로 집도한 첫 여성이 되었다.",
+  "elizabeth-garrett-anderson.achievement.3":
+    "1874년 소피아 젝스블레이크(Sophia Jex-Blake) 등과 함께 런던여자의학교(London School of Medicine for Women)를 세우는 데 참여했고, 이곳에서 20여 년 동안 강의했으며 1883년부터 1902년경까지 학장을 맡았다. 1870년에는 여성으로서는 처음으로 런던 교육위원회(London School Board) 위원에 당선되었고, 1908년에는 올드버러(Aldeburgh) 시장이 되어 잉글리시 헤리티지에 따르면 영국 최초의 여성 시장이 되었다.",
+  "elizabeth-garrett-anderson.moment.1":
+    "1861년 7월 개릿은 남학생들이 그를 반대하는 청원을 내자 미들섹스 병원을 떠나야 했고, 이어 옥스퍼드와 케임브리지, 런던 대학교에서도 입학을 거절당했다. 1862년 세인트앤드루스 대학은 그의 입학 등록을 받아 주었다가 곧 등록증을 회수하려 했고, 개릿은 돌려주기를 거부했다. 1865년 약제사협회는 처음에는 그에게 시험을 치르게 하지 않으려 했으나, 그의 아버지가 소송을 내겠다고 위협하자 입장을 바꾸었다.",
+  "elizabeth-garrett-anderson.interpretation.moment.1":
+    "거절이 이어질 때마다 새로운 길을 찾아 나선 이 흐름은 이 프로필이 읽는 높은 끈기와 어울리지만, 영국에서 벌어진 일화는 대부분 하나의 전기 전통에서 나온 것이다.",
+  "elizabeth-garrett-anderson.moment.2":
+    "1873년 개릿은 영국의학협회(British Medical Association) 패딩턴 지부에 '착오로' 회원으로 받아들여졌다. 1875년 에든버러 연례 회의에서 논문을 발표할 예정이었는데, 협회장 로버트 크리스티슨 경(Sir Robert Christison)이 이 착오를 알게 되었다. 게일의 사전에 따르면 그는 개릿의 자격을 무효로 하거나 제명하지 못했고 개릿은 논문을 발표했다. 1878년 여성을 배제하는 조항이 추가되어 1892년까지 유지되었고, 그 결과 개릿은 19년 동안 협회의 유일한 여성 회원으로 남았다.",
+  "elizabeth-garrett-anderson.interpretation.moment.2":
+    "적대적인 자리에서 물러서지 않은 이 대목은 이 프로필이 읽는 어느 정도의 갈등 감내와 어울리지만, 자료는 그 자신의 이유를 기록하지 않았고 게일의 사전은 다른 논쟁에서는 조용하고 전문가다운 태도를 취했다고 전한다.",
+  "elizabeth-garrett-anderson.turning_point.1":
+    "1865년 자격을 얻은 뒤 개릿은 메릴본의 어퍼 버클리 가 20번지에서 개업했다. 게일의 사전에 따르면 그의 목표는 직원이 모두 여성인 여성 병원을 세우는 것이었고, 1866년 성 마리아 진료소(St Mary's Dispensary for Women and Children)를 열었다. 진료소에는 몇 주 만에 진료일 오후마다 여성과 아동 60명에서 90명이 찾아왔다.",
+  "elizabeth-garrett-anderson.interpretation.turning_point.1":
+    "자신의 면허를 얻는 데서 다른 여성을 위한 기관을 세우는 데로 옮겨 간 이 전환은 의학의 문호를 넓히려는 동기와 어울리지만, 그가 밝힌 목표는 전기 전통을 거쳐 전해진 것이다.",
+  "ellen-swallow-richards.achievement.1":
+    "1887년 매사추세츠주 보건위원회가 주 내륙 수계의 위생 조사를 시작했을 때, 엘런 스왈로 리처즈는 화학자 토머스 드라운 밑에서 MIT 실험실과 화학자 팀을 맡았다. 이 조사는 거의 2년간 이어지며 주 인구 대다수가 쓰는 상수의 시료를 매달 분석했고, 미국 최초의 주 단위 수질 기준과 자연 염소와 오염을 구분하게 해 주는 정상 염소 지도로 이어졌다. 리처즈는 1911년 세상을 떠날 때까지 MIT에서 위생화학을 가르쳤다.",
+  "ellen-swallow-richards.achievement.2":
+    "1899년부터 리처즈는 가정에 과학을 들여오려는 연례 레이크플래시드 가정경제학 회의를 이끌었고, 1908년 이 모임은 미국가정경제학회가 되어 그를 초대 회장으로 뽑았다. 그보다 앞서 그는 보스턴에 뉴잉글랜드 키친(1890년, 메리 힌먼 에이블과 함께)을 열었다. 이 식당은 원래 대상이던 노동자 계층 손님을 끌지 못했지만, 1893년 시카고 박람회의 럼퍼드 키친과 1894년부터 시작된 보스턴 학교 급식으로 이어졌다.",
+  "ellen-swallow-richards.achievement.3":
+    "1870년 MIT는 엘런 스왈로를 수업료를 면제한 특별 학생으로 받아들였고, 이를 하나의 실험으로 내세웠다. 그는 1873년 이 학교의 첫 여성 졸업생이 되었다. 1876년에는 MIT의 공간과 여성교육협회의 자금을 얻어 여성 실험실을 열었고, 약 7년 동안 무급으로 여성들에게 과학을 가르치면서 해마다 1,000달러 안팎을 직접 보탰다.",
+  "ellen-swallow-richards.moment.1":
+    "1871~72년 MIT에서 스왈로는 자신이 '물결을 일으키지 않으려' 조심했다고 적었다. 그는 실험실을 정돈하고 교수들의 멜빵을 꿰매 주었으며, 1872년 한 친구에게 '급진파'가 아니고 여성의 일을 얕보지 않는 것이 무엇보다 든든한 지지자를 얻게 해 줄지 모른다고 썼다.",
+  "ellen-swallow-richards.interpretation.moment.1":
+    "이런 언급은 다른 여성들을 위해 문을 열어 두려는, 의도적으로 충돌을 피하는 전략과 부합한다. 역사학자 패트릭 앨릿은 같은 행동을 상징적 복종으로 읽으며, 그가 나중에 많은 여성을 받아들이기보다 소수를 높은 수준으로 교육하는 쪽을 택했다고 덧붙인다.",
+  "ellen-swallow-richards.moment.2":
+    "노동자들에게 과학적으로 조리한 음식을 주려고 1890년 1월 1일 보스턴에 문을 연 뉴잉글랜드 키친은 목표로 한 손님을 끌지 못했다. 헌트는 리처즈가 몸에 좋은 음식보다 먹고 싶은 음식을 먹겠다고 말한 한 여성을 회상한 대목을 인용한다. 1894년 보스턴 교육위원회는 고등학교 점심 공급을 이 식당에 맡겼고, 이 사업은 나중에 수천 명의 학생에게 급식을 제공했다.",
+  "ellen-swallow-richards.interpretation.moment.2":
+    "이 흐름은 적응력과 부합한다. 영양 연구는 그대로 두고 대상만 바꾸었기 때문이다. 동료였던 헌트는 학교 급식과 럼퍼드 키친을 식당의 실패보다 큰 성과로 제시하고, 앨릿은 그 실패를 더 직설적으로 기록한다.",
+  "ellen-swallow-richards.turning_point.1":
+    "1898년 9월 리처즈는 레이크플래시드 클럽에서 가사 노동자 문제에 대해 강연했고, 이어진 토론에서 가정 문제를 다루는 연례 회의를 열자는 계획이 나왔다. 첫 레이크플래시드 가정경제학 회의는 1899년 9월 19일에 열렸고, 해마다 열려 열 번의 모임을 거친 뒤 1908년 12월 미국가정경제학회가 되었으며 리처즈가 회장을 맡았다.",
+  "ellen-swallow-richards.interpretation.turning_point.1":
+    "달라진 점은 전문 분석가에서 새로운 분야의 조직자로 옮겨 간 것이다. 헌트는 이 운동을 그의 생애 최고의 노작이라 부르고, 테크놀로지 리뷰는 1892년 '생태학'이라는 과학을 세우자던 제안이 외면당한 뒤의 실용적 선택으로 소개한다. 이 일화는 리더십 추구 성향과 부합하지만, 멜빌 듀이와 그의 아내도 회의를 함께 만들었다.",
+  "florence-mills.achievement.1":
+    "플로렌스 밀스는 1920년대에 가장 널리 알려진 흑인 공연자의 한 사람이 되었다. 1921년 그는 거트루드 손더스의 뒤를 이어 흑인 배우들로만 꾸민 뮤지컬 『셔플 얼롱』의 주연을 맡았고, 랭스턴 휴스는 그가 2막에서 일약 유명해졌다고 회상했다. 이어 제작자 루 레슬리가 그를 주연으로 한 『플랜테이션 레뷰』(1922)와 『딕시 투 브로드웨이』(1924)를 올렸고, 1925년 6월 그는 뉴욕 팰리스 극장의 간판 출연자가 되었는데, 한 인물 사전은 이를 흑인 여성 최초의 일이라고 적는다.",
+  "florence-mills.achievement.2":
+    "그의 대표곡은 1924년 10월 『딕시 투 브로드웨이』에서 처음 부른 〈나는 파랑새를 찾는 작은 검은새〉였다. 이 곡은 다른 사람들이 그를 위해 썼지만, 연구자들은 그가 이 노래를 인종 간 관용을 호소하는 노래로 불렀다고 말하며, 그 자신은 이 노래를 빵집 진열창에 코를 대고 들여다보는 어린 소년처럼 흑인이 삶을 바라보는 태도를 보여 주는 노래라고 설명했다.",
+  "florence-mills.achievement.3":
+    "1923년 그는 『도버 스트리트 투 딕시』로 런던에 갔고, 1926년에는 흑인 배우들로만 꾸민 레뷰 『블랙버즈』를 할렘의 알람브라 극장과 파리에 올린 뒤 그해 9월부터 런던 파빌리온에서 공연했다. 브레시와 로맹은 매진된 객석과 왕실의 관심 속에 영국에서 '블랙버즈 열풍'이 일었다고 서술하며, 공연은 1927년까지 이어졌고 그해 그는 병이 들어 뉴욕으로 돌아왔다.",
+  "florence-mills.moment.1":
+    "1923년 『도버 스트리트 투 딕시』가 런던에서 막을 올릴 때, 영국의 배우 단체와 음악가 노조는 흑인 배우들만의 공연에 반대하는 로비를 벌인 터였다. 타협의 결과 1부는 백인 배우들만 출연하고 밀스와 그의 일행은 2부에만 나오게 되었다. 브레시와 로맹에 따르면 많은 평론가는 그래도 그의 일행을 더 낫게 보았고, 한 팬은 인종차별적인 언론 비판 속에서도 공연을 이어 가는 모습에 감탄한다는 편지를 그에게 보냈다.",
+  "florence-mills.interpretation.moment.1":
+    "조직적인 반대 속에서도 공연을 이어 간 일은 이 프로필의 끈기와 일치하지만, 그가 어떻게 판단하고 어떻게 느꼈는지에 대해서는 자료가 거의 말해 주지 않는다.",
+  "florence-mills.moment.2":
+    "영국에서 밀스는 《데일리 뉴스》 기자에게 무대에서 일하는 것이 좋은 이유는 흑인이 백인과 실은 매우 닮았다는 것을 보여 주는 가장 빠른 길이기 때문이라고 말했다. 또 런던 언론에는 유색인을 돕고 싶으며 자신의 성공이 그들을 더 좋게 보게 만든다고 말했다.",
+  "florence-mills.interpretation.moment.2":
+    "그의 말은 무대 활동을 흑인을 보는 시선을 바꾸려는 바람과 연결하며, 이는 공연 너머로 영향을 미치려는 동기와 일치한다. 다만 이는 연구자들이 인용한 본인의 발언이지 제삼자의 관찰이 아니다.",
+  "florence-mills.turning_point.1":
+    "순회 보드빌 공연과 카바레 무대에서 십 년 가까이 일한 뒤, 밀스는 1921년 거트루드 손더스의 뒤를 이어 『셔플 얼롱』의 주연으로 발탁되었다. 이 작품은 그를 뉴욕의 스타로 만들었고, 이듬해 루 레슬리가 그를 중심으로 『플랜테이션 레뷰』를 만들면서 그는 흑인 보드빌 순회 무대에서 브로드웨이로, 이어 런던으로 나아갔다.",
+  "florence-mills.interpretation.turning_point.1":
+    "오랜 수련 끝에 찾아온 도약은 이 프로필의 끈기와 일치하지만, 흥행작의 빈자리와 시기가 맞아떨어진 점도 작용했다.",
+  "frances-harper.achievement.1":
+    "하퍼의 가장 널리 알려진 시집 『잡다한 주제의 시』(1854)는 윌리엄 로이드 개리슨의 서문을 달고 나왔으며, 종교, 여성의 권리, 모성, 절제 운동, 노예제를 다루었다. 이 시집은 스무 번가량 재인쇄되었고 이후 판에서 내용이 늘어났으며, 그는 노예제 반대 강연에서 이 시집의 시를 낭독했다. 라이브러리 오브 아메리카의 인물 소개는 그의 시가 필리스 휘틀리의 미적 천재성에는 미치지 못했으나 사회적, 정치적 변화를 이끄는 데 효과적이었다고 평가한다.",
+  "frances-harper.achievement.2":
+    "그는 1854년 8월 뉴베드퍼드에서 흑인의 교육과 향상을 주제로 처음 강연했고, 메인주 노예제 반대 협회를 위해 순회했으며, 1860년경까지 동부와 중서부 곳곳에서 연설했다. 남북전쟁이 끝난 뒤에는 텍사스와 아칸소를 뺀 남부 거의 모든 주를 돌며 학교, 교회, 의회 회의장에서 강연하고 해방 노예를 가르쳤다.",
+  "frances-harper.achievement.3":
+    "그의 단편 「두 가지 청혼」(『앵글로 아프리칸 매거진』, 1859)은 아프리카계 미국인이 발표한 첫 단편으로 알려져 있으나, 자료에 따라 이 주장이 아프리카계 미국인 전체를 가리키는지 여성에 한정되는지가 다르다. 1892년의 장편 『이올라 르로이』는 미국에서 흑인 여성이 발표한 최초의 장편 소설 가운데 하나이며, 라이브러리 오브 아메리카의 인물 소개에 따르면 백인 작가들의 농장 전통 소설을 바로잡으려는 뜻으로 쓰였다.",
+  "frances-harper.achievement.4":
+    "1866년 그는 뉴욕에서 열린 전국 여성 권리 대회에서 「우리는 모두 하나로 묶여 있다」라는 연설로 여성 운동이 흑인 여성을 포함해야 한다고 촉구했다. 1883년부터 1890년까지는 전국 기독교여성절제연합에서 흑인 여성을 위한 활동을 이끌었고, 1896년에는 전미유색인여성협회 결성에 참여해 1897년 부회장이 되었다.",
+  "frances-harper.moment.1":
+    "1872년 윌리엄 스틸이 책에 실은 편지들을 보면, 하퍼는 1850년대 후반 오하이오에서 강연하던 때에 지하철도 운동에 쓸 돈을 보냈고, 투옥된 구출 참가자들을 위해 5달러를, 존 브라운의 붙잡힌 동료들에게 음식 상자를, 브라운의 부인에게 몇 달러를 보냈다. 한 편지에서는 자신이 낼 수 있고 내고 싶다고 스틸에게 썼고, 다른 편지에서는 거친 일이 있으면 자신을 불러 달라고 썼다.",
+  "frances-harper.interpretation.moment.1":
+    "동료가 책에 실은 그의 육성인 이 편지들은 강연으로 번 돈을 자신이 연설하던 대의에 쓰는 태도와 부합한다. 다만 그가 낸 돈의 전체 규모를 보여 주지는 않는다.",
+  "frances-harper.moment.2":
+    "스틸이 책에 실은 1867년 5월의 편지에서 하퍼는 사우스캐롤라이나에서 시장과 신문 편집자가 자신을 섬터에 연설하도록 초청했고, 그 지역에서 최근 폭력 사건이 있었기 때문에 일부 친구가 가지 말기를 바랐지만 약속을 했기에 갔다고 썼다. 또한 달링턴에서는 청중이 너무 많아 절반쯤이 교회 밖에 서 있었다고 전했다. 스틸은 그가 자주 위험하다는 경고를 들었으면서도 두려움 때문에 청중을 실망시킨 적이 없다고 덧붙인다.",
+  "frances-harper.interpretation.moment.2":
+    "이 일화는 약속을 지키기 위해 개인적 위험을 감수하는 태도와 부합한다. 위험은 하퍼와 스틸이 설명한 것이며, 이 프로필은 독립적으로 보고된 사건을 인용하지 않는다.",
+  "frances-harper.turning_point.1":
+    "1853년경 메릴랜드주는 북쪽에서 주로 들어오는 자유 흑인을 위험에 빠뜨리는 법을 제정했고, 그 무렵 펜실베이니아주 리틀 요크에서 가르치던 하퍼는 안전하게 고향으로 돌아갈 수 없게 되었다. 스틸에 따르면, 이 법에 따라 노예로 팔렸던 한 자유인이 탈출을 시도한 뒤 숨졌다는 소식을 듣고 그는 그 무덤 위에서 노예제 반대 운동에 몸을 바치겠다고 맹세했다고 썼다. 그는 필라델피아로 옮겨 지하철도 거점에서 살았고, 1854년 8월 첫 강연을 했다.",
+  "frances-harper.interpretation.turning_point.1":
+    "이 흐름은 교사에서 공개적인 옹호 활동으로 방향을 바꾼 일이 개인적 이해관계와 구체적 사건에서 비롯되었다는 해석과 부합한다. 맹세는 스틸이 전한 그 자신의 회고이다.",
+  "granville-t-woods.achievement.1":
+    "우즈는 선로 옆 전선과 열차에 실은 장비 사이의 전기 유도를 이용해, 달리는 열차와 전신 메시지를 주고받고 철도 직원이 열차의 위치를 파악할 수 있게 하는 철도 전신 방식을 고안했다. 그는 루키우스 J. 펠프스와의 우선권 다툼 끝에 유도 전신 방식의 미국 특허(제373,915호, 1887년 11월 29일)를 얻었고, 1887년 4월의 한 신문 기사는 그의 최신 장치를 '동기식 다중 철도 전신기'라고 소개했다. 게일의 인물 사전은 이 방식을 그의 돌파구가 된 발명으로 보며, 당시에는 철도 충돌 사고가 사람들의 큰 걱정거리였다.",
+  "granville-t-woods.achievement.2":
+    "1884~1885년에 우즈는 전화·전신 장치로 특허를 얻었고, 그 권리는 벨 전화 쪽으로 넘어갔다. 게일의 인물 사전은 벨 회사가 전화와 전신의 특징을 합친 그의 '텔레그라포니' 권리를 사들였다고 전하고, 전기를 이용한 메시지 전송 장치에 대한 1885년 특허(제315,368호)에는 아메리칸 벨 전화 회사에 양도된 것으로 적혀 있다. 1903년의 한 잡지 글은 그의 전화 송화기도 벨 회사에 양도되어 그 회사가 쓰고 있다고 적었다.",
+  "granville-t-woods.achievement.3":
+    "1900년부터 1907년까지 우즈는 약 20건의 특허를 등록했는데, 대부분 열차 제어 장치였고 제어 장치 발명가 H. 워드 레너드를 통해 주로 제너럴 일렉트릭과 웨스팅하우스에 넘어갔다. 1903년의 한 글은 그의 전기 제어기 방식이 맨해튼 고가철도에서 쓰였다고 적었다. 평생 특허 수는 자료마다 달라서 1903년 당시 35건이라는 기록부터 60건이 넘는다는 설명까지 있고, 연구자 레이본 푸셰(Rayvon Fouché)는 45건으로 센다.",
+  "granville-t-woods.moment.1":
+    "1885년 2월 우즈는 《사이언티픽 아메리칸》에서 루키우스 J. 펠프스의 열차 전신 방식에 관한 기사를 읽었다. 그것은 우즈와 그의 증인들이 나중에 1881년의 일이라고 밝힌 유도 전신과 비슷했는데, 그는 당시 천연두로 몇 달간 앓아누워 있었다. 그는 펠프스보다 석 달 늦은 1885년 5월에 출원했고, 특허청이 저촉 심사를 열자 우즈와 변호사는 1881년을 뒷받침하는 문서와 증인을 내놓았다. 펠프스는 1884년 10월보다 앞선 날짜를 보이지 못했고, 특허는 1887년 11월 29일 우즈에게 주어졌다.",
+  "granville-t-woods.interpretation.moment.1":
+    "1886년에 시작된 저촉 심사부터 1887년 11월 특허가 나오기까지 이어진 이 다툼은 이 프로필이 읽는 끈기와 어울리지만, 1881년부터 1885년까지 그의 작업에 관한 기록은 얇다.",
+  "granville-t-woods.moment.2":
+    "1880년대에 철도 전신기를 개발하던 우즈는 돈이 거의 없었다. 게일의 사전에 따르면 그는 신시내티 메디케이티드 머드 배스 회사에서 빌린 배터리로 작동하는 모형을 만들었고, 앞선 전화·전신 특허를 낼 때는 15달러의 출원 수수료조차 없어 신시내티의 투자자와 변호사가 대신 내 주었다. APS의 글은 한 지역 치과의사가 길이 약 3미터의 모형 선로 비용을 댔고 전신 기사들이 그 위에서 이 방식을 시험했다고 덧붙인다.",
+  "granville-t-woods.interpretation.moment.2":
+    "빌린 장비와 남의 돈으로 일을 이어 간 이 대목은 이 프로필이 읽는 그의 수완을 보여 주는 한 사례이지만, 이 일화를 다룬 설명은 모두 한 연구자의 조사에 기대고 있다.",
+  "granville-t-woods.turning_point.1":
+    "후원자와 동업자를 상대로 한 소송을 여러 해 겪은 뒤, 우즈는 1900년대 초부터 주로 제어 장치 발명가 H. 워드 레너드를 통해 두 대형 전기 회사와 일하기 시작했다. 게일의 사전은 1900년부터 1907년까지 약 20건의 특허가 대부분 열차 제어 장치였고 대부분 제너럴 일렉트릭과 웨스팅하우스에 양도되었다고 전하며, 그가 이 방식에서 처음으로 형편이 풀리기 시작했다고 쓴다. IPWatchdog의 글은 1900년부터 1910년까지 22건이 이들 회사나 레너드에게 양도되었다고 센다.",
+  "granville-t-woods.interpretation.turning_point.1":
+    "자기 발명을 직접 알리던 방식에서 대기업에 장치를 공급하는 방식으로 옮겨 간 것은 이 프로필이 읽는 그의 중간 정도의 적응력과 나란히 놓고 볼 수 있으나, 그것이 의도한 전략 전환이었는지는 자료가 말해 주지 않는다.",
+  "halide-edib-adivar.achievement.1":
+    "할리데 에디프 아드와르는 자신의 세대에서 가장 널리 읽힌 튀르키예 소설가 가운데 한 명으로, 소설 20여 편과 단편, 희곡, 회고록을 썼다. 전쟁을 다룬 소설 『불의 셔츠(Ateşten gömlek)』(1922)는 조국의 해방을 위해 일하는 한 젊은 여성을 그렸고, 1935년에 영어로 먼저 쓴 『광대와 그의 딸』의 튀르키예어판 『시네클리 바칼』은 1942년 공화인민당 문학상을 받았고, 이 소설은 25판을 거듭했다.",
+  "halide-edib-adivar.achievement.2":
+    "그는 1908년부터 신문에 교육 개혁과 여성 해방을 촉구하는 글을 써서 명성을 얻었고 보수 세력의 반감도 샀다. 1919년에는 외국군의 점령에 항의하는 이스탄불 대중 집회에서 연설했는데, 이는 여성으로서 그런 집회에서 처음 연설한 일로 소개된다. 그 뒤 독립전쟁 기간에 민족주의 군대에서 간호사이자 홍보 담당으로 복무해 하사관 계급(sergeant)에 올랐다.",
+  "halide-edib-adivar.moment.1":
+    "할리데 에디프는 1924년의 한 인터뷰에서 여성에게 참정권을 주지 않는 정당은 어디도 지지하지 않겠다고 말했다. 공화국이 세워진 뒤 그와 남편은 점차 권위주의로 흐르는 아타튀르크의 노선에 동의하지 않아 야당인 진보공화당 창당에 참여했고, 이 당은 1925년에 금지되었다. 해외에서 쓴 그의 회고록은 1920년대의 독재를 직접 비판하지 않고 파시스트 이탈리아에 빗대어 간접적으로만 비판했다.",
+  "halide-edib-adivar.interpretation.moment.1":
+    "이는 강력한 지도자에 맞서 인기 없는 입장을 유지하려는 태도와 부합한다. 다만 근거의 상당 부분이 호의적인 사전 항목과 한 편의 학술 논문에서 나오고 그의 글에 담긴 비판도 간접적이어서, 이 해석은 신중하게 받아들여야 한다.",
+  "halide-edib-adivar.moment.2":
+    "휴전 뒤 할리데 에디프는 1919~1920년에 더 이상의 전투를 피하려고 튀르키예에 대한 미국의 위임통치를 지지했다. 『세계 인물 백과사전』에 따르면 패전국들이 우드로 윌슨이 약속한 대우를 받지 못하자 그는 생각을 바꾸어 민족주의 쪽에 서서 아나톨리아의 무스타파 케말 운동에 합류했다. 1927년 아타튀르크의 연설은 훗날 그의 위임통치 옹호를 그를 공격하는 데 이용했다.",
+  "halide-edib-adivar.interpretation.moment.2":
+    "이는 상황이 바뀌자 입장을 고치는 태도와 부합한다. 같은 사전 항목은 그의 전반적인 이력을 이념적으로 일관성이 없다고도 평가하므로, 이 일화는 제한적으로만 해석할 수 있다.",
+  "halide-edib-adivar.turning_point.1":
+    "1925년 야당이 금지된 뒤 그는 남편 아드난 아드와르와 함께 튀르키예를 떠나 주로 영국과 프랑스에서 14년 가까이 지냈다. 그동안 회고록을 영어로 썼고, 미국과 인도에서 강연했으며, 컬럼비아 대학교에서 객원 교수로 가르쳤다. 1939년에 돌아와 이스탄불 대학교 영문학 교수직을 맡았고, 1950년에는 무소속으로 의회에 진출했다.",
+  "halide-edib-adivar.interpretation.turning_point.1":
+    "이는 새로운 환경에 대한 적응력, 곧 제2언어로 글을 쓰고 교육, 집필, 공적 활동을 넘나든 모습과 부합한다. 다만 자료는 이러한 이동을 나열할 뿐 그가 어떻게 대처했는지는 거의 말해 주지 않는다.",
+  "halide-edib-adivar.complexities.1":
+    "제1차 세계대전 중 제말 파샤는 할리데 에디프를 오스만령 시리아의 교육 책임자로 임명했고, 그는 안투라 고아원을 개편해 운영했다. 이곳의 아르메니아인 고아 다수는 이슬람식 이름을 받았고 자신의 언어를 쓰지 못하게 되었다. 역사학자 셀림 데린길은 그가 이 동화 정책에 직접 관여했다고 주장하는데, 본인의 회고록은 이를 부인한다. 미국인 교육자 베이어드 다지는 그가 온 뒤 처우가 나아졌다고 말했다.",
+  "hassanein-bey.achievement.1":
+    "1923년 아마드 하사네인은 이집트 지중해 연안의 솔룸에서 낙타 대상을 이끌고 쿠프라를 거쳐 리비아 사막을 가로질러 다르푸르의 엘파셰르에 이르렀고, 이어 엘오베이드까지 약 3,300킬로미터를 갔다. 그는 경위의와 나침반으로 야영지의 위치를 관측했고, 그 결과 쿠프라와 지겐 우물이 지도에 표시된 곳에서 각각 약 40킬로미터, 100킬로미터 떨어져 있음이 드러났다. 또 이전 지도에는 막연한 소문으로만 나오던 아르케누와 우에나트 오아시스의 위치를 확정했다. 왕립지리학회는 이 탐험을 인정해 그에게 창립자 메달을 수여했다.",
+  "hassanein-bey.achievement.2":
+    "우에나트에서 한 현지인이 예전 거주자들이 바위에 그림을 남겼다고 말해 주었고, 하사네인은 그곳 골짜기에서 사자, 기린, 타조, 영양, 어쩌면 소로 보이는 동물이 새겨진 그림을 찾아 사진으로 남겼다. 그는 기린은 나오는데 낙타는 없다는 점에 주목했고, 이는 아프리카에 낙타가 들어온 기원전 500년경보다 앞서 새겨졌음을 시사한다고 보았다. 이 책의 현대판 편집자인 마이클 해그는 하사네인이 이를 자신의 가장 큰 성과로 여겼다고 쓰고, 이집트 사막에서 기록된 최초의 선사 시대 암각화라고 평가한다. 다만 측량국장 존 볼은 우에나트 자체가 국경 너머 수단 쪽에 있다고 보았다.",
+  "hassanein-bey.achievement.3":
+    "탐험 뒤 그는 워싱턴의 이집트 공관에서 일등 서기관으로, 이어 런던 공관에서 공관장 다음 서열로 일했고, 1925년 카이로로 불려 와 푸아드 왕의 수석 시종장이 되었다. 1936년 파루크가 즉위하자 왕실 관저를 총괄하는 직책을 맡았고, 1940년에는 왕실 내각의 수장이 되어 영국 대사 마일스 램프슨 경과 직접 접촉하는 자리에 올랐다. 해그는 1942년 2월 위기에서 영국군이 궁전을 포위하고 램프슨이 젊은 왕의 퇴위를 요구했을 때, 파루크가 서명하려는 순간 하사네인이 끼어들었다고 쓴다. 그 뒤 왕은 총리 선정에서는 양보했지만 왕위는 지켰다. 그는 1946년 2월 카이로에서 교통사고로 숨졌다.",
+  "hassanein-bey.moment.1":
+    "1923년 4월 쿠프라에서 하사네인은 와다이로 가는 통상 교역로 대신, 아무도 탐사하지 않은 땅을 남쪽으로 가로질러 '잃어버린 오아시스'를 찾기로 마음먹었다. 한 즈와야 상인은 자기 형제가 이끈 대상이 8년 전 다르푸르 국경에서 몰살당했다고 경고했고, 그가 가려는 길은 어떤 베두인도 지난 적이 없다고 말했다. 낙타를 대는 계약자 부 헬레가는 사이드 이드리스가 정한 조건을 들어 자기 사람과 낙타를 그 길로 보내기를 거부했다. 하사네인은 계약한 35일 구간을 어느 길에든 쓸 수 있다고 따졌고 낙타 수를 줄이겠다고 제안했다. 부 헬레가는 마지못해 낙타를 대 주기로 했지만 자신은 가지 않았다. 이 일화는 하사네인 자신의 서술에만 나온다.",
+  "hassanein-bey.interpretation.moment.1":
+    "이 결정은 이 프로필이 읽는 비교적 높은 위험 감수 성향과 어울리지만, 그의 자기 서술에만 근거한다. 다른 자료들은 그 길이 실제로 택해졌고 성공했다는 점만 확인해 주는데, 성공은 쉽게 거꾸로 읽혀 대담함으로 해석되기 쉽다.",
+  "hassanein-bey.moment.2":
+    "로지타 포브스는 1920년 12월 제다비아에서 이탈리아 장교들과 통역관이 일행을 의심했고, 전쟁 중 세누시와 조약을 맺은 사절단의 서기였던 하사네인이 범이슬람주의 의도를 품었다는 의심을 받았다고 쓴다. 그에 따르면 두 사람은 일부러 다투는 척하고, 쿠프라로 갈 생각이라는 것을 숨기고, 짐을 현지인의 보따리처럼 꾸며 밤에 떠날 채비를 했다. 낙타가 오지 않고 계획이 들통날까 걱정되던 때 하사네인이 싸움이 되었다면서 오히려 반갑다고 말하고, 낙타 두 마리로 먼저 달아나고 대상이 뒤따르자고 제안했다고 그는 전한다. 그는 하사네인이 사소한 일은 마지막 순간까지 미루곤 했지만 갑작스러운 위기에서는 온 힘이 터져 나왔다고도 덧붙인다.",
+  "hassanein-bey.interpretation.moment.2":
+    "이 기록은 이 프로필이 읽는 중간 수준의 임기응변 능력과 나란히 놓고 볼 수 있다. 다만 계획은 포브스와 함께 세운 것이고, 그가 하사네인을 그리는 방식에는 칭찬과 고정관념이 섞여 있으며, 하사네인 자신의 책은 이탈리아 당국의 우호적 협조를 말하므로 두 기록이 완전히 일치하지 않는 그림의 한쪽 면만 보여 준다.",
+  "hassanein-bey.turning_point.1":
+    "1920~21년의 쿠프라 여행은 푸아드 왕에게서 훈장을 받게 해 주었지만, 그가 가져온 것은 나침반 방위와 기압계 기록뿐이었고 천문 관측은 없었다. 그는 이 여행이 오히려 그 너머의 사막을 탐험하고 싶은 마음을 부추겼다고 썼다. 1922년 그는 지중해에서 수단까지 사막을 가로지르는 계획을 왕에게 올렸고, 왕은 긴 휴가를 주고 비용을 이집트 재무부가 대도록 했다. 출발 전 그는 사막측량국장 존 볼에게서 몇 주 동안 경위의 측량법을 배우고, 여행에 필요한 기구를 챙겼다. 그 결과 1923년의 횡단은 관측으로 확정한 위치 자료를 낳았고, 볼의 사무소가 이를 정리해 공표된 지도에 썼다.",
+  "hassanein-bey.interpretation.turning_point.1":
+    "첫 여행의 한계가 드러난 뒤 방법을 바꾼 것은 이 프로필이 읽는 계획 지향성과 어울리지만, 첫 여행에서 그가 무엇을 얻었는지에 대한 설명은 그 자신의 서술이다.",
+  "hoda-shaarawi.achievement.1":
+    "후다 샤아라위는 1923년 이집트 페미니스트 연합을 창설해 1947년 세상을 떠날 때까지 이끌었다. 이 연합은 여성 참정권, 개인 신분법 개혁, 평등한 교육을 요구했고, 진료소와 학교, 장학금, 문해 교육 프로그램을 운영했으며, 프랑스어 잡지 『레지프시엔(L'Egyptienne)』(1925년 창간)과 아랍어 잡지 『알미스리야(Al-Misriyya)』(1937년 창간)를 펴냈다. 그가 세상을 떠날 무렵 제정된 가족법 개혁은 혼인 최저 연령을 높인 것뿐이었고, 이집트 여성이 정치적 권리를 얻은 것은 1950년대였다.",
+  "hoda-shaarawi.achievement.2":
+    "1919년 이후 영국 점령에 맞선 민족운동에서 그는 여성의 첫 시위를 이끌었다고 여러 참고 문헌이 전하며, 1920년에는 와프드당 여성중앙위원회의 회장으로 선출되었다. 이 위원회는 여성 시위와 청원, 모금을 조직했고 와프드 지도자들이 투옥되거나 추방되었을 때 연락을 이어 갔다. 한 학술 논문은 1919년 3월 16일의 첫 시위에 참여한 여성이 귀족층에 한정되었다고 덧붙인다.",
+  "hoda-shaarawi.achievement.3":
+    "그는 1945년 아랍 페미니스트 연합의 초대 회장이 되어 연합의 헌장을 기초했다. 이 연합은 팔레스타인 문제를 다룬 1938년 카이로 동방 여성 회의에서 각국이 자국의 페미니스트 연합을 세우자고 그가 제안한 일과, 그의 이집트 연합이 1944년 12월 소집한 아랍 페미니스트 대회에서 비롯되었다. 대표단은 트랜스요르단, 이라크, 시리아, 팔레스타인, 레바논에서 왔다. 이집트 정부는 1956년 이집트 페미니스트 연합을 폐쇄했다.",
+  "hoda-shaarawi.moment.1":
+    "1923년 그는 동료 대표 사이자 나바라위와 함께 로마에서 열린 국제여성참정권동맹 회의에서 돌아와 카이로 기차역에서 얼굴 가리개를 벗었다. 이 일은 소동을 일으켰고 이집트 언론에도 보도되었다. 한 참고 문헌은 벗은 것이 얼굴 가리개뿐이고 머리 덮개는 아니었다고 전한다. 한 학술 논문은 그가 이미 과부로서 자신의 일을 스스로 결정할 수 있었고 이름난 민족운동가였으며, 이 일이 이후 신화처럼 부풀려졌다고 지적한다.",
+  "hoda-shaarawi.interpretation.moment.1":
+    "이 행동은 관습을 공개적으로 거스르는 것을 마다하지 않았음과 부합한다. 과부라는 처지와 재산, 명성이 그가 감수한 위험을 줄여 주었다는 논문의 지적을 보면, 이 일은 무모한 용기보다는 계산된 입장 표명에 가까워 보인다.",
+  "hoda-shaarawi.moment.2":
+    "그의 연합은 1923년 국제여성동맹에 가입했고, 그는 국제 여성 회의에서 팔레스타인 문제를 거듭 제기했으나 성과가 없었다. 연합의 기관지를 분석한 한 연구는 1935년 동맹 대표들의 카이로 방문과 1939년 코펜하겐 대회가 팔레스타인을 지지하지 않았다고 설명하며, 이후 이집트 페미니스트들이 자신들의 지역 동맹을 강화했다고 말한다. 연합과 동맹의 협력은 동맹이 팔레스타인 여성을 위해 입장을 밝히기를 거부하면서 끝났다.",
+  "hoda-shaarawi.interpretation.moment.2":
+    "이 흐름은 목표는 유지한 채 동맹 관계를 조정했음과 부합하지만, 자료는 그의 이유를 연합 자신의 간행물과 후대 연구자의 설명으로만 전한다.",
+  "hoda-shaarawi.turning_point.1":
+    "1920년 샤아라위가 회장을 맡은 와프드당 여성중앙위원회는 와프드 지도부가 독립안에 대해 여성과 상의하지 않았다고 비판하는 글을 발표했다. 1923년 3월 그는 이집트 페미니스트 연합을 세웠고, 한 달 뒤 선거법은 여성을 투표에서 배제했다. 연합은 1924년 의회 개원식에서 피켓 시위를 벌였고, 그해 그는 와프드당 여성위원회를 떠났다. 남은 회원들은 이 위원회를 사아드계 여성위원회로 이름을 바꾸었다. 그 뒤 그의 주된 활동은 정당 정치 밖의 페미니스트 조직이 되었다.",
+  "hoda-shaarawi.interpretation.turning_point.1":
+    "이 결별은 정당이 여성의 요구를 받아들이지 않자 정당의 대의를 돕는 일에서 독자적인 조직을 세우는 일로 옮겨 갔음과 부합한다. 1924년 탈퇴의 이유는 설명마다 달라, 수단 문제를 둘러싼 와프드와의 갈등도 그중 하나로 언급된다.",
+  "ira-aldridge.achievement.1":
+    "뉴욕에서 태어난 아이라 올드리지는 당대 손꼽히는 셰익스피어 비극 배우가 되었고, 역사학자 크리스틴 키니얼리는 그를 국제 무대에서 성공한 최초의 아프리카계 미국인 배우로 꼽는다. 뉴욕의 아프리칸 그로브 극장이 폐쇄된 뒤 그는 1824년 영국으로 건너갔고, 이후 수십 년 동안 영국과 아일랜드, 유럽 곳곳에서 오셀로, 리어 왕, 맥베스, 샤일록, 리처드 3세, 《타이터스 안드로니커스》의 아론을 연기했다. 그는 백인 배우들과 함께 백인 배역을 맡았는데, 한 전기는 이를 혁명적인 시도라고 부른다. 폴저 셰익스피어 도서관은 런던 비평가들이 분노와 부드러움이 맞서는 인간으로 그려 낸 그의 오셀로를 독창적이라고 평가했다고 전한다.",
+  "ira-aldridge.achievement.2":
+    "올드리지는 1852년부터 유럽 대륙을 순회했고, 1853년 이후에는 주로 그곳에서 공연했다. 독일, 오스트리아, 헝가리, 스웨덴, 폴란드를 거쳐 1858년부터는 러시아에서도 공연했으며, 현지 배우들이 독일어나 스웨덴어로 연기하는 무대에서 영어로 연기하는 일이 많았다. 브리태니커는 그가 오스트리아 황제와 스위스, 러시아에서 훈장과 영예를 받았다고 적는다. 1861년부터 1865년 사이에는 키이우, 오데사, 하르키우, 폴타바, 지토미르, 옐리사베트그라드에서도 공연했다. 그는 1863년 영국 시민이 되었고, 1867년 8월 7일 폴란드 우치에서 순회공연 중 숨졌다.",
+  "ira-aldridge.achievement.3":
+    "올드리지는 무대에서 노예제를 비판했다. EBSCO의 전기는 그가 공연 마지막 날 밤마다 고국의 노예제를 규탄하는 연설을 하는 관행을 시작했고, 이따금 기타를 치며 노예제 반대 노래를 불렀다고 전한다. 키니얼리는 그를 노예제를 공개적으로 비판한 사람으로 설명하며, 민스트럴 풍자가 유행하던 시대에 스스로를 고급 예술의 한가운데에 둠으로써 흑인이 열등하다는 통념에 맞섰다고 해석한다. 같은 EBSCO 전기는 그가 민스트럴 풍의 노래로도 유명했다고 적고 있어, 그와 민스트럴 무대의 관계가 단순하지는 않았음을 알 수 있다.",
+  "ira-aldridge.moment.1":
+    "1833년 3월 에드먼드 킨이 코벤트 가든에서 오셀로를 연기하던 중 쓰러지자 올드리지가 그 자리를 맡도록 계약되었고, 1833년 4월자 공연 포스터가 그의 출연을 알린다. 폴저 도서관에 따르면 비평가들은 그의 인종과 젊음, 경험 부족을 문제 삼았고, 그는 공연이 취소되기 전까지 이 역을 두 번만 연기했다. 그의 경력은 규모가 작은 극장들에서 이어졌고, 첫 대륙 순회공연의 독일어 포스터는 그를 코벤트 가든 극장 소속 배우로 소개했다. 반면 브리태니커는 1833년의 출연을 크게 성공한 데뷔라고 부른다.",
+  "ira-aldridge.interpretation.moment.1":
+    "나중에 광고에 코벤트 가든이라는 이름을 쓴 것은 이 프로필이 읽는 중간 이하 수준의 기회 포착 성향과 어울린다. 다만 광고가 곧 그 자신의 결정을 기록한 것은 아니며, 1833년의 두 밤이 어땠는지에 대해서는 기록마다 평가가 엇갈린다.",
+  "ira-aldridge.moment.2":
+    "남아 있는 편지 한 통에서 올드리지는 헐에서 공연 중이던 때에 320킬로미터 넘게 떨어진 사우샘프턴에서 '즉시' 공연하겠다고 제안하며 이동 계획과 출연료를 적고, '아프리카의 로스키우스, 아이라 F. 올드리지'라고 서명한다. 폴저 도서관은 이 편지를 소장 자료로 소개하면서, 그가 1830~40년대에 잉글랜드, 웨일스, 스코틀랜드, 아일랜드를 쉬지 않고 돌며 지금 공연하는 동안 다음 공연의 계약을 준비했다고 전한다.",
+  "ira-aldridge.interpretation.moment.2":
+    "이 편지는 이 프로필이 읽는 주도적 행동 성향, 곧 자신의 경력을 직접 관리한 모습과 어울린다. 다만 날짜 없는 편지 한 통을 도서관이 소개한 것이고, 그 계획이 성공했는지는 알려 주지 않는다.",
+  "ira-aldridge.turning_point.1":
+    "1852년까지 올드리지는 1833년 코벤트 가든 출연 이후 약 19년 동안 영국 지방 극장을 순회했고, 런던의 주요 극장들은 여전히 그를 고용하지 않았다. 그해 그는 유럽 대륙 순회를 시작했는데, 처음에는 영국 극단과 함께였고 나중에는 현지 배우들이 독일어나 스웨덴어로 연기하는 무대에서 영어로 연기했다. 그는 오스트리아, 스위스, 러시아에서 영예를 얻었고, 폴저 도서관에 따르면 1855년 런던으로 돌아와 큰 호평을 받았다. 브리태니커는 1853년 이후 그가 주로 대륙에서 공연했다고 적는다.",
+  "ira-aldridge.interpretation.turning_point.1":
+    "영국에서의 전망이 막혔을 때 해외로 무대를 옮긴 것은 이 프로필이 읽는 적응력과 어울린다. 다만 자료들은 그가 이 선택을 어떻게 생각했는지 말해 주지 않으며, 19년의 지방 순회에 대한 서술은 같은 전기들에서 요약된 것이다.",
+  "lady-anne-blunt.achievement.1":
+    "레이디 앤 블런트는 남편 윌프리드와 함께 영국 서식스에 크래빗 아라비안 종마 목장을 세워 중동에서 들여온 순종 아라비아 말을 길렀고, 이집트에 둔 말들을 위해 카이로 근교의 셰이크 우베이드 농장도 함께 운영했다. 크래빗 헤리티지 협회는 처음의 말들을 고르고 사들였으며 번식 전반을 감독한 사람이 그였다고 전한다. 위키백과는 오늘날 순종 아라비아 말 대부분이 적어도 하나의 크래빗 조상을 두고 있다고 설명한다.",
+  "lady-anne-blunt.achievement.2":
+    "1878년 12월 레이디 앤은 남편과 함께 네지드로 길을 떠나 이듬해 1월 붉은 네푸드 사막을 건넜고, 샴마르 토후국의 수도 하일에 이르렀다. 토후의 이름난 말들을 보는 것도 여행의 목적 가운데 하나였다. 사우디 아람코 월드는 그를 하일에 간 최초의 서양 여성이라고 소개하고, D. G. 호가스는 1904년에 이 일행이 아라비아 탐험가들 가운데서도 드문 경우이며 그의 일지와 남편의 주석이 스스로 내세운 것보다 지리학에 더 값지다고 썼다. 그의 일지는 여행기 《네지드 순례》(1881)의 바탕이 되었고, 남편이 이를 편집하면서 상당 부분 다시 썼다.",
+  "lady-anne-blunt.achievement.3":
+    "네지드 여행 뒤로 레이디 앤은 평생 거의 매일 아랍어를 공부했고, 시리아 출신 교사가 그의 번역을 자주 점검해 주었다. 서사시 《암말 훔치기 이야기》(1892)와 이슬람 이전 시기의 일곱 송가인 무알라카트(1903)를 그가 원문에 가깝게 옮겼고, 남편 윌프리드가 이를 영어 운문으로 바꾸어 두 사람의 이름으로 펴냈다. 그가 쓰던 아라비아 말의 역사는 생전에 출간되지 못했고, 딸의 1945년 저서 《정통 아라비아 말》이 그 일부를 실었다.",
+  "lady-anne-blunt.moment.1":
+    "1878~79년 겨울, 자우프로 가던 길에 와디 시르한에서 기병들이 블런트 일행을 덮쳤고, 창에 맞아 레이디 앤이 쓰러졌다. 그가 관례대로 항복의 말을 외치자 동행하던 무함마드 이븐 아루크가 이들이 유럽인이며 루왈라족 족장 이븐 샤알란의 친구라고 밝혔다. 그러자 습격자들은 말과 총을 돌려주고 함께 둘러앉아 대추야자를 먹었다. 그의 일지는 거친 행동에도 그 젊은이들이 '신사'로 보였다고 적고, 망토를 두른 그를 남자로 알고 창을 쓴 것을 부끄러워했다고 전한다.",
+  "lady-anne-blunt.interpretation.moment.1":
+    "침착하고 담담한 이 기록은 이 프로필이 읽는 중간 이상의 위험 감수 성향과 어울린다. 다만 무사히 끝난 것은 일행이 앞서 유력한 족장과 맺은 친분 덕이 컸으므로, 이 일화는 위험의 상당 부분이 미리 쌓아 둔 관계로 관리되었다는 점도 보여 준다.",
+  "lady-anne-blunt.moment.2":
+    "1913년 일흔여섯 살의 레이디 앤은 별거한 지 7년이 된 남편 윌프리드에게 아라비아 말 책의 초고를 보냈다. 윌프리드는 몇몇 장은 출간되는 것이 안타깝겠다고 답하고 학술적인 서문은 자신이 쓰겠다고 했다. 그의 일기에는 원고를 돌려받아 남편의 지적과 나란히 읽은 뒤 답하겠다는 말이 있고, 더는 '공동 작업'은 없을 것이며 자신이 하는 일은 '오직 나의 것'이어야 한다는 다짐이 이어진다.",
+  "lady-anne-blunt.interpretation.moment.2":
+    "이 일기는 이 프로필이 읽는 온건한 수준의 자율 욕구와 나란히 놓고 볼 수 있다. 다만 이는 한 편의 학술 연구가 인용한 일기에 근거하며, 그가 남편의 간섭을 받아들이던 수십 년 뒤에 나온 것이다.",
+  "lady-anne-blunt.turning_point.1":
+    "1906년 결혼 37년 만에 레이디 앤과 윌프리드 블런트는 공식으로 별거했고, 쓰라린 법적 다툼 끝에 종마 목장이 두 사람 사이에 나뉘었다. 그의 1906년 6월 12일 일기에는 무슨 일이 있어도 '더는 동업은 없다'는 말이 있다. 1905년 12월 그는 순종마의 역사를 다룬 책에 대한 서평을 발표했는데, 남편의 손을 거치지 않고 실린 그의 첫 글이었다. 별거 뒤에는 해마다 얼마간 카이로 근교 셰이크 우베이드에서 지내며 자신의 책을 썼다.",
+  "lady-anne-blunt.interpretation.turning_point.1":
+    "이 결별은 이 프로필이 읽는 온건한 수준의 자율 욕구와 어울리지만, 오랜 순응 뒤에 늦게 찾아왔으므로 평생의 성향이라기보다 삶의 변화를 보여 준다.",
+  "leonardo-torres-quevedo.achievement.1":
+    "토레스 케베도는 1887년에서 1889년 사이(자료마다 연도가 다르다)에 여러 가닥의 케이블로 매다는 공중 운반 장치를 특허로 냈다. 균형추로 케이블 장력을 하중과 무관하게 유지해, 케이블 한 가닥이 끊어져도 나머지에 걸리는 하중이 늘지 않도록 한 설계이다. 이 방식으로 1907년 산세바스티안 근처 몬테 울리아에 노선이 개통되었고, 그가 설계한 나이아가라 스페인 에어로 카는 1916년 나이아가라 소용돌이 위에 문을 열었다. 스페인 자본으로 세워지고 그의 아들 곤살로가 이끈 회사가 짓고 운영했으며, 지금도 운행 중이다.",
+  "leonardo-torres-quevedo.achievement.2":
+    "그는 1902~1903년에 무선 전신으로 보낸 명령을 수행하는 장치인 텔레키노를 특허로 냈다. 1904년경부터 1906년까지 처음에는 세발자전거로, 이어서 마드리드와 빌바오의 보트로 공개 시험을 했고, 빌바오 하구에서는 선원 여덟 명이 탄 소형 보트를 1마일 넘는 거리에서 조종했다. IEEE 스페인 지부는 2007년 이 장치를 기리는 마일스톤을 헌정했다. 스페인 당국은 어뢰 시험을 허락하지 않았고, 『과학 인명 사전』은 그가 전파 간섭 문제를 끝내 해결하지 못했다고 적는다.",
+  "leonardo-torres-quevedo.achievement.3":
+    "1913년의 『자동학 시론』에서 토레스 케베도는 감각과 사지를 갖추고 여러 선택지 가운데 고를 수 있는 기계를 자동장치로 정의했고, 회전하는 원통에 담긴 읽기 전용 프로그램으로 제어되는 전기기계식 계산기의 완전한 설계를 제시했다. 이 설계에는 숫자 저장, 내장 표를 이용한 연산, 값의 비교, 조건 분기가 들어 있다. 그는 킹과 룩으로 홀로 남은 킹을 체크메이트할 수 있는 체스 기계를 만들었고(공개 시연은 1913~1914년이며 장소와 날짜는 자료마다 다르다), 1920년 파리에서 전기기계식 연산 장치를 시연했다. 브라이언 랜들은 이 작업이 이후 컴퓨터 발전에 뚜렷한 영향을 주지 못했다고 평가한다.",
+  "leonardo-torres-quevedo.achievement.4":
+    "1902년에 낸 그의 비행선 설계는 1906년경 외피를 내부 케이블로 묶어 삼엽 단면을 만들고, 기체 압력으로 형태를 유지하는 방식으로 발전했다. 1910년 프랑스 아스트라사가 스페인을 제외한 모든 나라에서 이 설계를 이용할 권리를 얻었고, 아스트라-토레스 비행선은 제1차 세계대전에서 프랑스군과 영국군이 사용했다. 비행선은 토레스 케베도가 직접 만든 것이 아니라 아스트라가 제작했다.",
+  "leonardo-torres-quevedo.moment.1":
+    "1913년의 『자동학 시론』에서 토레스 케베도는 배비지의 차분기관과 해석기관의 역사를 간략히 소개하고, 그런 기관을 설계하는 일을 전기기계 장치를 만드는 발명가에게 주어진 도전으로 다루었다. 랜들에 따르면 그는 자신이 내놓은 설계를 실용적이라기보다 이론적인 것으로 보았고, 스페인 쪽 자료는 그가 배비지의 실패 원인을 순수하게 기계적인 방법만 쓴 데서 찾았다고 덧붙인다.",
+  "leonardo-torres-quevedo.interpretation.moment.1":
+    "이 일화는 기계가 해야 할 일을 먼저 일반적으로 정한 뒤 거기에 맞는 기술을 고르는 작업 방식과 부합한다. 다만 자료는 설계 내용을 설명할 뿐, 그가 어떻게 그 설계에 이르렀는지는 말해 주지 않는다.",
+  "leonardo-torres-quevedo.moment.2":
+    "1920년 파리에서 열린 계산기 발명 100주년 기념 학회에서 토레스 케베도는 연산 장치를 타자기에 연결한 전기기계식 기계를 시연했다. 명령을 타자기로 입력하면 결과가 자동으로 인쇄되었다. 랜들은 그가 이 기계를 상품으로 만들 생각이 없었던 듯하며, 자신의 아이디어를 보여 주는 수단으로 여겼다고 적는다.",
+  "leonardo-torres-quevedo.interpretation.moment.2":
+    "이는 제품을 내놓기보다 아이디어를 공개적으로 시험하려고 작동하는 시제품을 만든다는 점에서, 앞서 텔레키노를 공개 시험한 일과 부합한다. 그의 동기에 대한 랜들의 해석은 기록에서 끌어낸 추론이다.",
+  "leonardo-torres-quevedo.turning_point.1":
+    "1890년 토레스 케베도는 스위스에서 공중 운반 장치 계획을 발표했는데, 스페인 쪽 자료에 따르면 스위스 학자와 기술자들의 몰이해와 조롱을 받았다. 그는 이 장치를 접어 두고 계산 기계로 방향을 돌려, 1893년 대수 기계에 관한 논문을 스페인 당국에 제출했다. 그는 이후 1907년의 몬테 울리아 노선과 1916년의 나이아가라 노선으로 케이블 운송 사업에 돌아왔다.",
+  "leonardo-torres-quevedo.interpretation.turning_point.1":
+    "이 전환은 거절당한 뒤 노력의 방향을 바꾸면서도 앞선 아이디어를 마음속에 남겨 두는 능력과 부합한다. 다만 자료는 이 선택이 의도된 계획이었는지 말하지 않으며, 그는 어뢰 시험이 거부된 뒤 텔레키노도 접었다.",
+  "mahmud-tarzi.achievement.1":
+    "마흐무드 타르지는 1911년 10월부터 카불에서 격주로 나오던 페르시아어 신문 『시라지 알아크바르』를 편집하고 기사 대부분을 직접 썼다. 『이란 백과사전(Encyclopaedia Iranica)』은 이 신문이 단명한 앞선 신문 두 종 뒤에 아프가니스탄 언론의 발전을 열었다고 평가한다. 발행 부수는 1,600부 안팎이었고, 학교 교육과 과학 지식, 여성 교육, 독립, 그리고 진보와 이슬람이 양립할 수 있다는 주장을 펼치다가 1918년 12월에 마지막 호를 냈다.",
+  "mahmud-tarzi.achievement.2":
+    "1919년 4월 막 아프가니스탄의 통치자가 된 아마눌라는 사위이기도 한 타르지를 외무장관에 임명했다. 타르지는 1921년 카불에서 열린 영국과의 협상에서 아프가니스탄 대표단을 이끌었고, 약 11개월의 협상 끝에 영국 사절 헨리 돕스와 함께 1921년 11월 22일 카불 조약에 서명했다. 이 조약에서 두 정부는 서로의 대내외 독립의 권리를 확인했고, 런던과 카불에 공사관을 두기로 했다.",
+  "mahmud-tarzi.achievement.3":
+    "타르지는 글을 쓰고 번역하는 일도 했다. 『이란 백과사전』은 그가 아프가니스탄 산문에 단편소설과 여행기를 들여왔고, 고전적인 인도-페르시아 양식 대신 학교와 농업, 유럽, 부패 같은 주제를 다루는 새로운 시를 선보였다고 평가하며, 5권짜리 러일전쟁사와 쥘 베른의 소설 네 편을 튀르키예어에서 번역했다고 전한다. 그의 사상을 중심으로 청년 아프간 개혁가들의 모임이 생겼고, 1913년 그의 딸 소라야와 결혼해 1919년 왕이 된 아마눌라 왕자도 그의 제자로 꼽힌다.",
+  "mahmud-tarzi.moment.1":
+    "제1차 세계대전이 일어나자 타르지와 그의 청년 아프간 모임은 아프가니스탄이 독일-오스만 편에 서기를 바랐지만, 아미르 하비불라는 중립을 지켰다. 『시라지 알아크바르』는 관보 노릇을 하기를 거부했고, 외신 기사는 외국 언론에서 가져온 사실만 싣는 데 그쳤으며, 반영국 논조를 유지했다. 『이란 백과사전』은 아미르와의 갈등이 커진 것을 1918년 12월 신문이 폐간된 일과 연결해 설명한다.",
+  "mahmud-tarzi.interpretation.moment.1":
+    "이 일화는 자신의 후원자인 군주의 정책에 맞서 공개적으로 입장을 유지하려 한 태도와 부합한다. 다만 한 자료는 그가 군주제 자체를 직접 비판하는 것은 피했다고 덧붙이므로, 왕권에 얼마나 공개적으로 맞섰는지에는 한계가 있었음도 보여 준다.",
+  "mahmud-tarzi.moment.2":
+    "1919년 이후 타르지는 아마눌라의 개혁이 더 완만한 속도로, 알맞은 정치 구조의 뒷받침을 받으며 진행되어야 한다고 보았다. 『이란 백과사전』에 따르면 왕은 그의 비판을 받아들이지 않고 그에게서 멀어졌으며, 타르지는 1922년부터 여러 차례 물러나려 했다. 그는 파리에 첫 아프가니스탄 공사관을 열었고(1922-24), 1925년에 사의를 밝혔으나 반려되었으며, 1927년에는 스위스로 떠났다.",
+  "mahmud-tarzi.interpretation.moment.2":
+    "개혁 속도에 관한 그의 조언이 왕에게 받아들여지지 않았다는 점은, 일찍이 아미르의 지지를 얻어 신문을 낼 수 있었던 것과 대비된다. 이는 궁정 안의 모임에서는 효과적이었지만 왕이 다른 길을 택한 뒤에는 그렇지 못했다는, 엇갈린 설득력의 모습과 부합한다. 그가 물러나려 한 동기는 자료에 설명되어 있지 않다.",
+  "mahmud-tarzi.turning_point.1":
+    "1905년 1월, 타르지는 23년의 부재 끝에 아미르 하비불라가 망명자들에게 내린 사면을 받고 카불로 돌아왔다. 그동안 그는 주로 다마스쿠스와 이스탄불에서 지냈고, 1897년 이스탄불에서 자말 앗딘 알아프가니를 만났다. 『이란 백과사전』은 어떤 아프가니스탄인도 그만큼 그 국제적인 세계에 깊이 몸담은 적이 없었다고 쓴다. 이후 그는 번역국을 맡고 군사학교에서 가르쳤으며, 그를 따르는 청년 아프간 모임이 생겼고, 1911년에 신문을 창간했다.",
+  "mahmud-tarzi.interpretation.turning_point.1":
+    "귀국 뒤의 행보는 스스로 나서서 일을 만드는 성향과 부합한다. 그는 번역국과 청년 아프간 모임, 신문을 통해 자신의 생각을 전할 통로를 만들었다. 사면과 지배 가문인 무함마드자이 씨족 출신이라는 점, 이후 왕가와 맺은 혼인 관계는 다른 이들이 갖기 어려운 접근권을 주었다.",
+  "masaoka-shiki.achievement.1":
+    "마사오카 시키는 1892년부터 신문 『니혼』을 중심으로 활동하며 하이쿠 혁신 운동을 이끌었다. 그는 시인이 오랜 세월 굳어진 소재와 어휘의 규칙에서 벗어나 사물을 있는 그대로 그려야 한다고 주장했고, 1900년의 글에서 서양식 회화에서 빌려 온 말인 '사생(寫生)'으로 이 방법을 이름 붙였다. 한 연구자는 그의 생각, 또는 그에 대한 반발이 이후 한 세기 동안 일본의 시론을 좌우했다고 쓴다.",
+  "masaoka-shiki.achievement.2":
+    "1898년에는 단카를 개혁하려고 「가인에게 보내는 글(歌よみに与ふる書)」을 연재하기 시작했고, 네기시 단카회를 이끌었다. 하이쿠의 요체를 다룬 『하이카이 다이요(俳諧大要)』는 1895년부터 연재되어 1899년에 책으로 나왔다. 그의 문하에는 훗날 하이쿠 잡지 『호토토기스』를 맡은 다카하마 교시와 이토 사치오가 있었고, 그의 글은 『만요슈』와 부손에 대한 관심도 되살렸다.",
+  "masaoka-shiki.achievement.3":
+    "척추 결핵으로 자리에서 일어나지 못하게 된 뒤에도 그는 수필 『묵즙일적(墨汁一滴)』(1901)과 『병상육척(病牀六尺)』(1902)을 신문에 연재했다. 이 글들은 자신의 병과 일상을 있는 그대로 기록했고, 브리태니커 백과사전은 이를 담담하며 자기 연민이 거의 없다고 평한다. 『병상육척』은 1902년 5월에 연재가 시작되어 그가 숨지기 이틀 전까지 이어졌다.",
+  "masaoka-shiki.moment.1":
+    "1895년 청일전쟁 종군에서 병든 몸으로 돌아온 시키는 마쓰야마에서 나쓰메 소세키의 집 1층에 약 50일 동안 머물렀다. 소세키는 훗날 그곳에 마쓰야마 중학교 학생들이 모여 시끄럽게 하이쿠를 논했고, 시키가 그들에게 하이쿠를 가르쳤으며, 자신은 소란 때문에 책을 읽을 수 없어 하이쿠를 짓게 되었다고 회상했다.",
+  "masaoka-shiki.interpretation.moment.1":
+    "친구의 회상에 바탕을 둔 이 일화는, 시키가 각혈한 직후에도 제자들을 모아 가르쳤다는 점에서 이 프로필의 이끌려는 의욕과 일치한다.",
+  "masaoka-shiki.moment.2":
+    "1902년 병세 악화로 신문 연재 『병상육척』이 한때 중단되자, 시키는 후루시마 이치넨에게 보낸 편지에서 아침마다 죽을 만큼 괴롭지만 신문에서 이 연재를 보면 조금 되살아난다고 쓰고, 절반이라도 실어 주면 목숨을 건질 수 있다고 부탁했다. 연재는 다시 이어져 1902년 9월 19일 그가 숨지기 이틀 전까지 계속되었다.",
+  "masaoka-shiki.interpretation.moment.2":
+    "이 편지는 대중 매체의 인용으로 전해지므로 하나의 기록된 일화로 읽는 편이 적절하며, 중병 속에서도 글쓰기를 이어 가려 한 모습은 이 프로필의 끈기와 일치한다.",
+  "masaoka-shiki.turning_point.1":
+    "1895년 4월 시키는 종군 기자로 중국에 갔다가 돌아오는 길에 크게 각혈했다. 브리태니커는 이때부터 그가 거의 늘 환자였다고 적으며, 1896년 무렵부터는 척추 카리에스로 자리에 누웠다. 그는 남은 생애를 대부분 도쿄 네기시의 집에서 보냈고, 단카 혁신과 마지막 수필들을 그곳에서 썼다.",
+  "masaoka-shiki.interpretation.turning_point.1":
+    "병든 몸으로 전선에 나선 이 선택은 위험을 감수하는 성향과 일치하지만 그 대가는 컸으며, 그가 위험을 어떻게 저울질했는지는 자료에 나오지 않는다.",
+  "mongkut.achievement.1":
+    "1855년 몽꿋은 오랜 왕실 무역 독점을 없애고 영국과 보링 조약을 맺었다. 이 조약은 수입 관세를 3퍼센트로 정하고, 영국 상인에게 시암의 항구를 열었으며, 영국인에게 치외법권을 주었다. 이후 미국, 프랑스 등과도 비슷한 조약이 이어졌고, 브리태니커는 이 정책이 시암의 법적·재정적 독립을 일부 내주는 대가를 치르게 했지만 이웃 나라들이 겪은 정복은 피하게 했다고 설명한다. 역사가 네온 스니드웡스는 그가 이 새 정책의 공을 개명한 대신과 귀족들과 나누어야 한다고 본다.",
+  "mongkut.achievement.2":
+    "27년간 승려로 지내던 몽꿋은 팔리어 경전을 공부한 뒤 당시 불교 교단의 계율이 해이하다고 보고, 1829년부터 계율을 엄격히 지킬 것을 강조하는 개혁 운동을 시작했다. 이 운동은 담마윳띠까라는 새 교단으로 자랐고, 스니드웡스에 따르면 1850년에는 이미 확고히 자리를 잡았다. 그는 1851년 왕위에 오르기 전에 개혁 교단의 수장이었다.",
+  "mongkut.achievement.3":
+    "그는 1868년 8월 18일의 개기 일식이 일어날 장소와 시각을 계산하고, 영국과 프랑스의 관리와 천문학자를 시암 남부의 와꼬(Wakor)로 초대해 함께 관측했다. 스니드웡스는 그의 계산이 분 단위까지 맞았다고 쓰며, 한 대중 역사 기사는 개기 일식 지속 시간을 6분 46초로 전한다. 그는 이 원정에서 말라리아에 걸려 몇 주 뒤 세상을 떠났다.",
+  "mongkut.moment.1":
+    "1855년 4월, 존 보링 경이 조약 협상을 위해 방콕에 왔을 때 몽꿋은 영국식으로 꾸민 사적 공간에서 그를 맞았고, 그곳 서가에는 새로 나온 영어 책이 많았다. 보링의 일지에 따르면 왕은 해왕성의 발견에 대해 묻고 황도 십이궁의 라틴어와 영어 이름을 말했다. 같은 달 왕은 망원경, 혼천의, 스크루 증기선 모형 등 영국에서 받고 싶은 기구와 모형의 목록을 건넸다.",
+  "mongkut.interpretation.moment.1":
+    "초청을 받고 환대 속에서 쓴 사절의 일지는 우호적인 증언이지만, 이 질문들과 서재는 스니드웡스가 전하는 팔리어와 라틴어 공부와 함께 이 프로필의 호기심과 일치한다.",
+  "mongkut.moment.2":
+    "1858년 몽꿋은 공석이 된 재판관 두 자리를 왕이 직접 고르는 관례 대신 왕족과 관리들의 투표로 채우겠다고 포고했다. 그는 이 방식이 다른 나라의 관행에서 착안한 것이라고 밝혔고, 투표자들에게 서로 의논하지 말고 왕의 승인을 받지 못할까 두려워하지도 말라고 당부했다. 스니드웡스는 이 포고를, 누구든 왕의 조치에 대해 설명을 요구할 수 있게 한 포고와 함께 더 자유로운 통치로 향하는 한 걸음으로 묘사한다.",
+  "mongkut.interpretation.moment.2":
+    "이 일화는 결정을 다른 사람들과 나누려는 태도와 일치하지만, 같은 연구는 그가 자리를 지키기 위해 소수의 유력한 관리들에게 의존했다는 점도 강조한다.",
+  "mongkut.turning_point.1":
+    "1824년 스무 살의 몽꿋은 관례에 따라 잠시 머물 생각으로 승원에 들어갔고, 2주 뒤 라마 2세가 세상을 떠났다. 위원회는 그의 이복형을 왕으로 택했고, 한 숙부가 만류하자 몽꿋은 왕위를 주장하지 않고 승려로 남았다. 그는 이후 27년간 승려로 지내며 팔리어와 라틴어를 공부하고, 개혁 교단을 세우고, 선교사들과 사귀다가 1851년 왕위에 올랐다.",
+  "mongkut.interpretation.turning_point.1":
+    "스니드웡스는 석 달로 예정되었던 승려 생활이 뜻밖에 길어진 것을 그가 학문에 활용했다고 읽는다. 이는 이 프로필의 상황 변화에 적응하는 면과 일치하지만, 그의 실망에 대한 서술은 저자의 추론이다.",
+  "mongkut.complexities.1":
+    "선교사와 영사들의 비판에 답하는 긴 포고문에서 몽꿋은 일부다처제, 부역 제도, 노예제가 오랜 전통의 제도라서 하루아침에 없앨 수 없다고 옹호했고, 수행인과 노예의 제도가 복잡해서 갑자기 폐지하면 혼란이 생긴다고 말했다. 미국 의회도서관 연구와 스니드웡스는 그의 재위 중에 노예제와 유력 가문의 지배가 이어졌다고 기록한다.",
+  "paula-modersohn-becker.achievement.1":
+    "독일 화가 파울라 모더존베커는 31세에 세상을 떠났다. 게일의 『세계 인물 백과(Encyclopedia of World Biography)』는 그를 파리에서 스스로 발견한 후기 인상주의의 흐름을 받아들여 매우 개성적인 양식을 만들어 낸 첫 독일 화가라고 설명한다. 게일의 사전과 『신독일인명사전(Neue Deutsche Biographie)』은 그를 독일 표현주의의 선구자로 꼽으며, 그의 작품은 농민, 어머니와 아이, 정물, 자화상을 그린 회화 약 400점과 소묘 약 1,000점이다.",
+  "paula-modersohn-becker.achievement.2":
+    "1906년 그는 반라의 모습으로 마치 임신한 듯 자신을 그린 자화상을 그렸고, 여기에 서른 살에 결혼 6주년 날 그렸다는 글을 적어 넣었다. 1907년에는 실제로 임신한 몸으로 《들어 올린 왼손에 꽃 두 송이를 든 자화상》을 그렸다. 뉴욕 현대미술관(MoMA)은 그가 임신한 자신을 그린 첫 여성 화가로 여겨지며, 누드 자화상을 그린 첫 근대 여성 미술가였을 가능성이 크다고 설명한다.",
+  "paula-modersohn-becker.achievement.3":
+    "그는 아카데미 콜라로시(Académie Colarossi)와 에콜 데 보자르(École des Beaux-Arts)에서 공부했고, 1900년부터 1907년까지 파리에 네 차례 머무는 동안 세잔과 반 고흐, 고갱, 로댕의 작품을 받아들였다. 1899년 브레멘에서 처음 연 전시는 혹평을 받았지만, 1906년 말의 두 번째 전시에서는 한 지역 평론가가 '진지하고 힘 있는 재능'이며 '특별한 힘'이 있다고 평했다.",
+  "paula-modersohn-becker.moment.1":
+    "1899년 12월 브레멘 미술관(Kunsthalle)에서 처음 공개한 그의 작품은 평론가 아르투어 피트거(Arthur Fitger)가 《베저 신문(Weser-Zeitung)》에서 공격했다. 파울리는 그가 상처를 입은 채 침묵했다고 쓰고, 독일역사박물관은 그가 대중 앞에서 물러났지만 계속 그림을 그렸다고 전한다. 1899년 12월 31일 밤 그는 친구 클라라 베스트호프(Clara Westhoff)가 기다리는 파리로 떠났다.",
+  "paula-modersohn-becker.interpretation.moment.1":
+    "혹독한 공개 비판을 받고도 작업을 이어 가며 공부하러 떠난 이 대목은 이 프로필이 읽는 끈기와 어울리지만, 파울리의 서술은 찬미하는 어조이고 이후의 많은 세부 사항은 그 자신의 편지에서 나온 것이다.",
+  "paula-modersohn-becker.moment.2":
+    "1906년 2월 모더존베커는 남편과 보르프스베데를 떠나 파리로 갔다. 아트 스토리는 그가 아무에게도 알리지 않고 떠났다고 전하며, 어머니에게 '이제 새 삶을 시작한다. 간섭하지 말고 그냥 두라'고 쓴 편지를 인용한다. 그는 이혼 변호사를 찾아가 상담했지만 더 나아가지 않았고 남편 오토 모더존(Otto Modersohn)에게 경제적으로 의존한 채였으며, 오토는 1906년 가을 파리로 와서 합류했다. 두 사람은 1907년 함께 보르프스베데로 돌아갔다.",
+  "paula-modersohn-becker.interpretation.moment.2":
+    "이 출발은 이 프로필이 읽는 강한 독립 욕구와 어울리지만, 남편의 돈에 의존했고 결국 돌아갔다는 점은 그 한계를 보여 주며, 세부 사항은 대부분 전기 작가들이 인용한 그의 편지에서 나온 것이다.",
+  "paula-modersohn-becker.turning_point.1":
+    "1900년 1월 그는 보르프스베데를 떠나 파리로 갔다. 게일의 사전에 따르면 그곳에서 오전에는 아카데미 콜라로시에서 공부하고 오후에는 루브르를 비롯한 미술관에서 시간을 보냈으며, 같은 해 볼라르의 화랑에서 세잔의 작품을 처음 접했다. 파리는 그가 1903년, 1905년, 1906년에 다시 찾아간 곳이 되었다.",
+  "paula-modersohn-becker.interpretation.turning_point.1":
+    "자신을 받아 주던 예술가 마을을 떠나 더 어려운 곳에서 훈련받으려 한 선택은 이 프로필이 읽는 강한 숙련 지향과 어울린다.",
+  "ranjitsinhji.achievement.1":
+    "란지트싱지는 1890년대와 1900년대 초를 대표하는 타자 가운데 한 명이었다. 정통에서 벗어난 백풋 타법과, 그가 창안한 것으로 알려진 레그 글랜스(leg glance)로 이름을 알렸다. 1896년에는 한 시즌 first-class 경기에서 그때까지 어떤 타자도 올리지 못한 득점을 기록해 W. G. 그레이스의 1871년 기록을 넘어섰고, 1899년과 1900년에는 두 해 연속 3,000점 이상을 올렸다.",
+  "ranjitsinhji.achievement.2":
+    "1896년 7월 그는 올드 트래퍼드에서 열린 잉글랜드 대 오스트레일리아 경기에 출전해, 인도인이자 유색인으로서는 처음으로 잉글랜드 대표로 테스트 크리켓을 치렀다. 시리즈 1차전에서는 제외되었으나 이 데뷔전에서 62점과 154점(노 아웃)을 기록했다. 그는 1902년까지 통산 15번의 테스트에 출전해 989점, 평균 44.95점을 올렸다.",
+  "ranjitsinhji.moment.1":
+    "케임브리지 시절, 대학팀 주장 F. S. 잭슨은 란지트싱지가 연습장에서 하루 가까이 프로 투수들을 번갈아 상대하는 것을 보고 왜 그렇게 몸을 혹사하느냐고 물었다. 란지트싱지는 지구력을 길러야 하며 30분이 지나면 계속하기가 어렵다고 답했다. 이 일화는 잭슨의 회고를 전하는 1934년 공인 전기에 실려 있다.",
+  "ranjitsinhji.interpretation.moment.1":
+    "이는 타고난 재능보다 연습으로 기량을 쌓아 가는 방식과 부합한다. 1904년의 한 인물 소개도 그의 끊임없는 연습을 강조했고, 같은 전기는 그가 천재성보다 꾸준한 연습 덕이라고 말했다고 전한다. 다만 이들 기록은 모두 호의적이며, 연습에 관한 서술은 주로 이 공인 전기 하나에 의존한다.",
+  "ranjitsinhji.moment.2":
+    "공인 전기 작가에 따르면, 란지트싱지가 로즈 구장에서 레그 글랜스를 처음 선보였을 때 나이 든 비평가들은 고개를 저으며 품위 있는 경기에 곡예가 끼어들었다고 탄식했다. 그러는 동안에도 4점은 계속 점수판에 올랐다. 1897년 위즌 연감의 소개는 그의 타격이 매우 독특하며 다른 이들이 본보기로 삼기에는 안전하지 않다고 평했다.",
+  "ranjitsinhji.interpretation.moment.2":
+    "이는 비판에도 정통에서 벗어난 방식을 고수하는 태도와 부합한다. 근거는 호의적인 전기 한 권과 당대의 연감 한 편이며, 이 자료들만으로는 그 타법을 누가 처음 썼는지 확정할 수 없다.",
+  "ranjitsinhji.turning_point.1":
+    "1896년 란지트싱지는 MCC가 선발한 로즈 구장의 1차 테스트에서 제외되었다. MCC 회장 해리스 경이 인도인이 잉글랜드 대표로 뛰는 것에 반대했다고 전해지며, 한 현대 역사학자는 그 이유가 인종이었다고 설명한다. 다음 올드 트래퍼드 경기의 선수단은 랭커셔가 정했고 그를 뽑았으며, 그는 62점과 154점(노 아웃)을 기록했다. 이후 1902년까지 잉글랜드 대표로 뛰었고, 1897년 위즌은 그를 올해의 크리켓 선수 가운데 한 명으로 선정했다.",
+  "ranjitsinhji.interpretation.turning_point.1":
+    "자료는 제외된 사실과 경기장에서의 결과만 전할 뿐 그가 사적으로 어떻게 느끼고 대응했는지는 알려 주지 않는다. 따라서 이 사건은 장애 앞에서의 끈기와 부합하는 사례로만 읽을 수 있으며, 그것을 입증하지는 않는다.",
+  "sahachiro-hata.achievement.1":
+    "1909년 하타 사하치로는 프랑크푸르트에 있는 파울 에를리히의 연구소에 들어가, 스피로헤타 감염증에 대한 비소 화합물의 생물학적 시험을 맡았다. 회귀열과 닭 스피로헤타병을 거쳐 토끼의 매독 시험으로 나아갔고, 화학자 알프레트 베르트하임이 만든 606호 화합물이 감염된 토끼의 병변에서 하루 만에 스피로헤타를 없애고 2~3주 안에 아물게 했다고 보고했다. 연구를 지휘한 에를리히는 하타의 정확한 실험이 없었다면 이 결과에 이르지 못했을 것이라고 썼다. 이 약은 1910년 4월 비스바덴 학회 발표 뒤 살바르산이라는 이름으로 판매되었다.",
+  "sahachiro-hata.achievement.2":
+    "1898년부터 하타는 도쿄의 전염병연구소에서 기타자토 시바사부로 밑에서 일하며 페스트 연구를 시작했다. 기타자토 기념박물관의 연보는 그가 1899년에 임시 검역관으로서 페스트 예방액 제조 사무도 맡았다고 적는다. 다케다가 인용한 1952년의 전기는 그가 1899년 11월 일본에서 처음 페스트가 발생한 고베에 기타자토와 함께 갔고, 1901년 와카야마의 유행 때는 오래 현지에 머물며 예방과 치료를 지휘했다고 전한다.",
+  "sahachiro-hata.achievement.3":
+    "1914년 하타는 기타자토와 함께 국립 전염병연구소를 떠나 기타자토 연구소의 창설에 참여했고, 그곳에서 부장을 거쳐 1931년부터 부소장을 맡았다. 1920년부터는 게이오 대학 의학부 교수로 세균학을 가르쳤으며, 1933년에는 제국학사원 회원이 되었다.",
+  "sahachiro-hata.moment.1":
+    "하타가 프랑크푸르트의 에를리히 연구소에 자리를 구했을 때, 그의 회고록(다케다가 인용)에 따르면 자리도 연구비도 없다는 답이 돌아왔다. 하타는 어쨌든 가겠다고 편지를 쓰고 남독일을 열흘 동안 여행한 뒤 에를리히를 찾아갔다. 에를리히는 여행할 틈이 없다고 말했다. 그를 위한 사환이 며칠 전에 고용되었고 연구 재료도 이틀 전에 도착해 있었다. 에를리히 자신은 서문에서 하타가 기타자토의 추천으로 연구를 시작했다고 쓴다.",
+  "sahachiro-hata.interpretation.moment.1":
+    "이 일화는 스스로 앞서 나아가는 성향과 일치하지만, 하타 자신의 회상이고 에를리히의 서문은 기타자토의 추천을 이유로 들기 때문에 무엇이 문을 열었는지에 대해서는 자료가 일치하지 않는다.",
+  "sahachiro-hata.moment.2":
+    "하타는 1910년 책에 실린 자신의 장에서, 토끼의 매독 병변은 저절로 낫는 일이 있으므로 매번 많은 수의 토끼에 접종해야 하며 치료 시험에는 병이 뚜렷하게 자리 잡아 오래 이어지는 동물만 써야 한다고 썼다. 그는 치료하지 않은 대조 동물의 기록을 치료한 동물의 기록 옆에 날짜와 함께 실었는데, 한 예로 1909년 6월 8일에 각막을 감염시킨 토끼가 있다.",
+  "sahachiro-hata.interpretation.moment.2":
+    "치료하지 않은 대조군을 두고 동물을 가려 쓴 것은 신중하고 엄밀한 방법과 일치하지만, 근거는 그 자신이 발표한 보고서이다.",
+  "sahachiro-hata.turning_point.1":
+    "1914년 국립 전염병연구소가 문부성으로 이관되자 하타는 소장 기타자토와 함께 사직하고 기타자토 연구소의 창설에 참여해 부장이 되었다. 그는 남은 경력 내내 이 연구소에 머물렀고 1931년에 부소장이 되었다. 1940년의 추도 기록은 이 일을 1913년으로 적지만, 기타자토 연보와 마스다시의 연표는 1914년이라고 한다.",
+  "sahachiro-hata.interpretation.turning_point.1":
+    "국가 기관의 자리를 떠나 스승을 따른 것은 스승이 이끄는 집단과의 강한 유대와 일치하지만, 자료는 이관을 계기로만 밝힐 뿐 그의 이유는 전하지 않는다.",
+  "sutan-sjahrir.achievement.1":
+    "수탄 샤리르는 1945년 11월부터 1947년 6월까지 인도네시아 공화국의 초대 총리로서, 새로 도입된 의원내각제 아래에서 단명한 내각 세 개를 이끌었다. 그는 영국이 중재한 링가자티 협정을 협상했고, 이 협정으로 네덜란드는 자바와 수마트라에 대한 공화국의 통치를 인정했다. 협정은 1946년 11월에 가서명되어 1947년 5월에 서명되었으며, 어느 쪽도 만족하지 못했다. 베네딕트 앤더슨은 그토록 반일적인 선언문의 저자가 정부 수반이 된 것이 연합국에 대한 공화국의 입지를 높였다고 말한다.",
+  "sutan-sjahrir.achievement.2":
+    "1945년 10월 그는 소책자 『페르주앙안 키타(우리의 투쟁)』를 썼고, 이 책은 11월 10일에 출간되었다. 이 글은 신생 국가가 서방 강대국에 맞서기에는 너무 약하다고 주장하며, 신중한 외교와 민주적 헌법, 일본 협력자들을 국가기구에서 몰아내는 숙청을 요구했다. 앤더슨은 이 글을 혁명기 나라의 문제에 대한 가장 명확한 진단이라고 부르며, 1949년까지 인도네시아 정부들이 대체로 그 지침을 따랐다고 말한다.",
+  "sutan-sjahrir.achievement.3":
+    "총리직에서 물러난 뒤 그는 공화국의 유엔 대표로 활동했고, 1948년에는 공산당에 맞서는 민주사회주의 정당인 인도네시아 사회당(PSI)을 세웠다. 이 당은 규모가 작아 1955년 총선에서 257석 중 5석을 얻는 데 그쳤지만, 조지 카힌은 이 당이 당원 수를 훨씬 넘어서는 영향력을 유지했다고 말한다. 수카르노는 1960년에 이 당을 해산시켰다.",
+  "sutan-sjahrir.moment.1":
+    "1930년대 후반 유배 중에 샤리르는 플라톤, 단테, 칸트에서 마르크스, 엥겔스, 니체, 러셀, 하위징아에 이르는 저자들의 작품을 읽고 또 읽었다. 야마모토 노부토는 그의 편지에서 엥겔스의 전기를 쓰고 싶어 했고 하위징아를 혹독하게 비판했음을 알 수 있다고 말한다. 이 편지들은 아내 마리아 뒤샤토가 고르고 재배열하고 일부 고쳐 쓴 1945년 네덜란드어판으로 독자에게 전해졌다.",
+  "sutan-sjahrir.interpretation.moment.1":
+    "주로 아내가 손질한 그 자신의 편지로 알려진 독서 목록은 폭넓은 지적 욕구와 일치하지만, 각 저자를 얼마나 깊이 읽었는지는 보여 주지 못한다.",
+  "sutan-sjahrir.moment.2":
+    "1938년 3월 25일, 출간된 편지 모음의 마지막 편지에서 샤리르는 반다네이라에서, 독립한 인도네시아가 동맹 없이는 무방비 상태일 것이며 파시즘에 맞선 네덜란드와의 협력이 민족운동의 가장 시급한 과제가 되었다고 썼다. 이는 독립을 위한 선전보다 더 시급하다는 것이었다. 야마모토는 인도네시아가 아직 네덜란드의 식민지였기 때문에 그가 신중함을 잃지 않았다고 지적한다.",
+  "sutan-sjahrir.interpretation.moment.2":
+    "세계 정세가 바뀌면서 비협력 노선의 강조점을 옮긴 것은 상황에 맞게 적응하는 면과 일치하지만, 근거는 출간을 위해 손질된 그 자신의 편지이다.",
+  "sutan-sjahrir.turning_point.1":
+    "일본 점령기에 샤리르는 협력 행정에서 벗어나 거의 눈에 띄지 않게 지냈으며, 앤더슨의 표현으로는 '입장을 정하지 않은 관찰자'였다. 1945년 8월 17일 독립이 선포된 뒤 그는 『페르주앙안 키타』를 썼고, 11월에 행정권이 총리에게 넘어가면서 36세에 그 자리에 올랐다. 앤더슨은 이를 1945년 11월의 '조용한 쿠데타'라고 부르며, 이것이 주로 급진 청년들의 지지 덕에 가능했다고 말한다.",
+  "sutan-sjahrir.interpretation.turning_point.1":
+    "앤더슨은 이 글을 권력을 향한 시도를 뒷받침하는 글로 읽으며, 이는 이끌려는 의욕과 일치하지만, 1945년 11월 이전에는 그가 어떤 직책도 맡지 않았고 이 의욕은 주로 이 사건에서만 확인된다.",
+  "suzanne-valadon.achievement.1":
+    "몽마르트르 세탁부의 딸로 화가의 모델로 일을 시작한 발라동은 정규 미술 교육 없이 화가이자 판화가가 되었고, 누드를 새로 다룬 작가로 가장 널리 알려져 있다. 이상화하지 않은 여성 누드와 남성 누드, 벌거벗은 자화상은 퐁피두 센터의 설명으로는 남성 화가와 여성 모델의 관계를 뒤집은 것이었다. 그의 초상화와 정물화, 풍경화, 누드화는 지금 프랑스 여러 미술관에 소장되어 있다.",
+  "suzanne-valadon.achievement.2":
+    "1894년 발라동은 국립미술협회(Société nationale des beaux-arts) 살롱에서 전시를 허락받은 첫 여성이 되었고, 그곳에서 그의 드로잉 다섯 점이 소개되었다. 그를 격려한 에드가 드가는 에칭 기법을 가르쳤고 화상 앙브루아즈 볼라르를 소개해 주었으며, 볼라르가 그의 판화를 펴냈다. 발라동은 1920년 가을 살롱의 정회원이 되었고 1924년에는 베르넹죈 화랑과 계약했다.",
+  "suzanne-valadon.achievement.3":
+    "1909년작 《아담과 이브》는 발라동이 연인 앙드레 위테르(André Utter)와 함께 그린 누드 자화상으로, 퐁피두 센터의 작품 기록은 이를 사랑과 몸의 자유를 노래한 그림으로 읽으며, 이 그림은 관람객들을 놀라게 했다. 아담의 허리를 두른 포도잎은 나중에 덧칠한 것으로, 아마도 1920년 한 살롱 주최 측의 요청에 따른 것이었다. 프랑스 국가가 1937년 이 그림을 사들였고, 지금은 퐁피두 센터에 있다.",
+  "suzanne-valadon.moment.1":
+    "1920년대부터 발라동은 이름 없이 '발라동'이라는 성만으로 작품을 냈는데, 게일의 사전은 이를 남성 화가처럼 작품을 내놓으려는 방식으로 읽는다. 같은 사전은 1930년대에 경제적 압박을 받고서야 마지못해 여성 작가만의 전시에 참여했다고 전한다. 퐁피두+ 글은 그가 여성 화가·조각가 연합에 가입한 적이 없고 68세에야 현대 여성 예술가 협회와 함께 전시했다고 덧붙인다.",
+  "suzanne-valadon.interpretation.moment.1":
+    "이 흐름은 이 프로필이 읽는 강한 독립 욕구와 어울리지만, 두 자료 모두 그 자신의 이유는 기록하지 않았다.",
+  "suzanne-valadon.moment.2":
+    "발라동은 미술 아카데미에 다닌 적이 없고, 모델로 서 주던 화가들을 지켜보며 드로잉을 익혔으며 1883년 첫 드로잉에 '수잔 발라동'이라고 서명했다. 툴루즈로트레크가 그에게 작품을 드가에게 보여 주라고 권했고, 드가는 그를 격려하며 판화 기법을 가르쳤다. 게일의 사전은 발라동이 오후마다 드가의 작업실에 들렀다고 말한 것을 인용한다.",
+  "suzanne-valadon.interpretation.moment.2":
+    "관찰로 배우고 이어서 까다로운 스승을 찾아간 이 대목은 이 프로필이 읽는 숙련 지향의 한 사례이지만, 관찰로 배웠다는 이야기는 부분적으로 그 자신이 훗날 들려준 것이다.",
+  "suzanne-valadon.turning_point.1":
+    "1909년 마흔 중반이던 발라동은 남편인 사업가 폴 무지를 떠나 젊은 화가 앙드레 위테르(André Utter)와 함께했고, 1914년 그와 결혼했다. 1896년의 결혼은 그에게 경제적 안정과 자기만의 작업실을 주었다. 퐁피두 센터의 작품 기록은 이후의 시기를 그의 경력에서 중요한 전환점으로 보며, 그는 드로잉을 접고 회화에 전념했고 《아담과 이브》도 이해에 나왔다.",
+  "suzanne-valadon.interpretation.turning_point.1":
+    "경제적 안정을 주던 결혼을 떠나 더 젊은 동반자를 택한 것은 이 프로필이 읽는 온건한 수준의 위험 감수 성향과 나란히 놓고 볼 수 있으나, 자료들은 그가 그 안정을 잃는 일을 어떻게 저울질했는지 말해 주지 않는다.",
+  "yoshioka-yayoi.achievement.1":
+    "1900년, 자신이 공부했던 사이세이가쿠샤(済生学舎)가 여학생 입학을 중단하자 요시오카 야요이는 도쿄에 있던 자신의 병원 한 칸에서 도쿄여의학교를 세웠다. 일본 국립공문서관은 이 학교를 일본 최초의 여의사 양성 기관이라고 설명한다. 학교는 1912년에 전문학교가 되었고 1920년에는 졸업생이 국가시험 없이 개업할 수 있는 지정학교가 되었으며, 오늘날의 도쿄여자의과대학으로 이어진다.",
+  "yoshioka-yayoi.achievement.2":
+    "그는 1907년부터 학교의 교장을 맡았다. 1928년에 그가 발표한 집계에 따르면, 일본의 여의사 약 1,500명 가운데 1,247명이 이 학교 졸업생이었다고 연구자 와타나베 요코는 전한다. 전쟁이 끝나고 의학교육이 개편될 때에도 그는 여학생만 가르치는 방식을 지켰고, 학교는 1952년 새 학제의 도쿄여자의과대학이 되었다.",
+  "yoshioka-yayoi.achievement.3":
+    "요시오카는 여의사들에게 연대의 틀과 공적인 목소리도 마련해 주었다. 1920년에 일본여의사회 회장이 되었고, 와타나베에 따르면 1959년 세상을 떠날 때까지 그 자리를 지켰으며, 여의사를 위한 잡지 『여의계(女医界)』도 창간했다. 와타나베는 1906년부터 1959년 사이 그가 36종의 잡지에 쓴 700편이 넘는 글과 21권의 책을 헤아리는데, 여성도 의사로 일할 수 있고 일해야 한다고 주장하는 글이 많았다.",
+  "yoshioka-yayoi.moment.1":
+    "학교를 전문학교로 지정받기 위해 요시오카는 자기 재산을 들여 건물과 설비와 교원을 갖추었고 문부성을 여러 차례 찾아갔지만, 관리들은 신청을 받아들이려 하지 않았다. 와타나베는 이 경험으로 그가 관리와 대중이 의사는 남자여야 한다고 믿고 있음을 깨달았다고 쓴다. 학교는 1912년에 지정을 받았다.",
+  "yoshioka-yayoi.interpretation.moment.1":
+    "자기 재산을 들이고 관청의 소극적인 태도를 견디며 이어 간 이런 오랜 노력은 이 프로필의 끈기와 일치하지만, 이 이야기는 주로 한 연구자의 서술에 의존한다.",
+  "yoshioka-yayoi.moment.2":
+    "1958년의 글에서 요시오카는 전쟁이 끝난 뒤 여러 방면에서 공식, 비공식으로 여자만의 의학교육을 고집하면 불리하다는 권고를 받았다고 썼고, 이 글은 그의 대학 누리집에 인용되어 있다. 그는 뜻을 굽히지 않고 외국의 사정을 설명하며 그 필요성을 강조했으며, 결국 여자의과대학이 인가되었다고 한다.",
+  "yoshioka-yayoi.interpretation.moment.2":
+    "공식, 비공식 압력 속에서도 입장을 지켰다는 그의 서술은 어느 정도의 갈등 감내력과 일치하지만, 어디까지나 본인의 이야기이다.",
+  "yoshioka-yayoi.turning_point.1":
+    "1900년, 요시오카가 공부했던 사이세이가쿠샤가 여학생 입학을 중단했다. 그는 이미 몇 해 동안 도쿄에서 개업해 있었고, 그해 안에 여의사를 기르는 학교를 세웠다. 그의 훗날 서술은 이 중단을 이유의 하나로 들며, 여성에게 직업을 주어 낮은 사회적 지위를 끌어올리려는 뜻도 함께 꼽는다.",
+  "yoshioka-yayoi.interpretation.turning_point.1":
+    "항의에 그치지 않고 그해 안에 실제로 학교를 세운 일은 이 프로필의 주도적 행동력과 일치한다.",
+  "yoshioka-yayoi.complexities.1":
+    "제2차 세계대전 중 요시오카는 전국 여자청년단 연합 등 국가 정책에 맞춘 여성 단체에서 요직을 맡았고, 연구자 와타나베 요코는 그를 일본의 팽창 정책을 강하게 지지하며 여성들에게 국가 정책에 따르라고 독려한 인물로 서술한다. 전쟁이 끝난 뒤 그는 공직과 교직에서 추방되었고, 하이잉 호우에 따르면 그 기간은 1947년부터 1951년까지였으며, 1952년에 대학 학장으로 복귀했다. 그가 세운 대학의 연보에는 이 추방이 나오지 않는다.",
 };
 
 const BUNDLES: Partial<Record<Locale, Record<string, string>>> = {

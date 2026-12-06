@@ -1,0 +1,166 @@
+{
+  "schemaVersion": "candidate_v1",
+  "processingVersion": "scoring_rubric_v1",
+  "slug": "alice-milliat",
+  "status": "evidence_approved",
+  "identity": {
+    "canonicalName": "Alice Milliat",
+    "aliases": [
+      "Alice Josephine Marie Million",
+      "Madame Alice Milliat"
+    ],
+    "wikidataId": "Q2836621",
+    "birthYear": 1884,
+    "deathYear": 1957,
+    "isLiving": false,
+    "era": "20th_century",
+    "nationalityCodes": [
+      "FR"
+    ],
+    "regionCode": "western_europe"
+  },
+  "classification": {
+    "occupationIds": [
+      "athlete"
+    ],
+    "fieldIds": [
+      "sport",
+      "social_reform"
+    ],
+    "impactDomains": [
+      "athletic",
+      "social"
+    ],
+    "tagIds": [
+      "founder",
+      "organizer",
+      "advocate"
+    ],
+    "archetypeIds": [
+      "organizational_leader",
+      "social_influencer"
+    ],
+    "newTagProposals": []
+  },
+  "sources": [
+    {
+      "id": "src_milliat_wikidata",
+      "kind": "wikidata",
+      "title": "Alice Milliat (Q2836621), verified live via the Wikidata API (2026-12-02): English label 'Alice Milliat', English description 'pioneer of women's sport (1884-1957)', instance of human, born 5 May 1884 (Nantes), died 19 May 1957 (Paris), citizen of France, birth name Alice Josephine Marie Million, occupations listed include rower, translator and association football coach. No Korean label and no Korean Wikipedia article (Korean description only). Orientation only; not used as support for any row.",
+      "url": "https://www.wikidata.org/wiki/Q2836621"
+    },
+    {
+      "id": "src_milliat_carpentier",
+      "kind": "institution",
+      "title": "Florence Carpentier, 'Les premiers Jeux olympiques feminins (Paris, 1922): internationalisme et droit de courir', Revue d'histoire culturelle no. 4 (2022), peer-reviewed article (read in full, in French; it draws on the minutes of the 1921 and 1926 federation congresses, the federation's monthly review La Femme sportive and the daily press). CANONICAL SIGNIFICANCE SOURCE: Alice Milliat (1884-1957) organised the Women's Olympic Games of 20 August 1922 in Paris against the advice of the International Olympic Committee, bringing 77 young women from the United States, France, Great Britain, Switzerland and Czechoslovakia together; the event helped create an international women's sports movement and drew violent reactions from the press and sports leaders; the founding congress of the international federation took place in October 1921 and the Games were repeated three times before the IOC, the athletics federation and the 1930s economic crisis ended them. The article corrects the widespread claim that she organised the March 1921 Monte-Carlo meeting (it was run by the Monaco sporting club and a men's athletics official, with her federation's president only on an honorary committee) and argues that the international federation and the 1922 Games were born in reaction to it. Scholarly source; also reads the federation as modelled on men's national-based sport institutions (an 'international of nationalisms') rather than a pacifist internationalism.",
+      "url": "https://journals.openedition.org/rhc/1934"
+    },
+    {
+      "id": "src_milliat_leigh_bonin",
+      "kind": "institution",
+      "title": "Mary H. Leigh and Therese M. Bonin, 'The Pioneering Role of Madame Alice Milliat and the FSFI in Establishing International Track and Field Competition for Women', Journal of Sport History vol. 4 no. 1 (1977), pp. 72-83 (LA84 Digital Library copy, read in full). Scholarly article built on federation minutes, IAAF and IOC publications and the authors' own interviews, including with Germaine Gagneux-Bisson (FSFI secretary-treasurer) and Avery Brundage. Gives her career in the French federation (treasurer 1917, general secretary 1918, president 1919), the founding of the international federation on 31 October 1921, the 1922 Games, the IOC and IAAF talks of 1923-1926, the five-event 1928 Olympic programme, the later Women's World Games, her 1934 interview on the vote, her 1935 letter asking the IOC to exclude women from the Olympics, and the 1936 IAAF decision that ended the federation. Argues that women's track and field would have entered the Olympics much later without her federation; quotes both a friendly witness (blunt, made enemies) and Brundage ('a real nuisance'). Contains slips (it dates the IAAF rule change to 1921 and calls the 1948 Olympics '1943'), and its Monte-Carlo account is the one Carpentier later corrects; a sensational anecdote about another athlete is not used here.",
+      "url": "https://digital.la84.org/digital/collection/p17103coll10/id/85"
+    },
+    {
+      "id": "src_milliat_wamsley",
+      "kind": "institution",
+      "title": "Kevin B. Wamsley and Guy Schultz, 'Rogues and Bedfellows: The IOC and the Incorporation of the FSFI', in Bridging Three Centuries: Intellectual Crossroads and the Modern Olympic Movement (Fifth International Symposium for Olympic Research, 2000), pp. 113-118 (LA84 Digital Library copy, read in full). Scholarly paper built on IOC and IAAF minutes (1924-1930). CRITICAL COUNTER-VOICE: reads the 1926 agreement as the IOC and IAAF absorbing a rival, so that women lost the right to govern their own competition; records that the IOC accused her federation of abusing the Olympic name, that the IAAF treated the proposal as an issue of control, that the federation conceded authority in exchange for a trial programme at Amsterdam in 1928 (Britain not voting in favour), that Milliat attended the 1928 IAAF congress to lobby for the 1932 programme, and observes that she fought to remove men from leadership of women's sport in France yet did not contest the male control of the IOC.",
+      "url": "https://digital.la84.org/digital/collection/p17103coll10/id/13452"
+    },
+    {
+      "id": "src_milliat_olympedia",
+      "kind": "institution",
+      "title": "Olympedia, 'Federation Sportive Feminine Internationale' (organisation page) and 'Women's Olympic Games' (definition page), both read in full. Reference pages compiled by Olympic historians: the federation was founded in 1921 by Alice Milliat, who is listed as its president from 1921 to 1936; the Women's Olympic Games at Pershing Stadium in 1922 brought participants from five nations and 18 bettered world records; the IOC disliked the word 'Olympic'; the 1926 Gothenburg meeting used another name; the IAAF congress of 1926 voted 12-5 to put women's athletics in the 1928 Olympics under IAAF authority, the federation's congress accepted with only Great Britain against, only five events were contested and the British women's association boycotted; the federation held Women's World Games in 1930 and 1934 with other sports added; by 1936 the IAAF had almost full control and the federation and the Games ceased. Reference summary, not independent of the archival literature.",
+      "url": "https://www.olympedia.org/organizations/310"
+    },
+    {
+      "id": "src_milliat_paris",
+      "kind": "institution",
+      "title": "Ville de Paris, 'Alice Milliat, a l'avant-garde du sport feminin' (city information page, updated 7 August 2023, read in full). Short biography: born in Nantes in 1884 to shopkeeper parents, married in London in 1904 and widowed in 1908, learned football and rowing in England, left work as a teacher, practised rowing, swimming and hockey, led the campaign to open international competition to women, organised the 1922 Games in Pershing Stadium, resigned as president of the international federation because of fragile health and difficulty finding funds, returned to work as a typist and translator, and died unnoticed in 1957. Municipal commemorative text; used for biographical background only.",
+      "url": "https://www.paris.fr/pages/alice-milliat-a-l-avant-garde-du-sport-feminin-8139"
+    },
+    {
+      "id": "src_milliat_amnesty",
+      "kind": "press",
+      "title": "Bernard Debord, 'Alice Milliat, la sportive francaise qui a conjugue l'olympisme au feminin', Amnesty International France chronicle no. 452-453 (July-August 2024; the excerpt on the website was read). Popular feature: recounts her 1921 federation, the 1922 Games and renaming, the 1928 compromise, the 1930 and 1934 Games, her request for 'open the Antwerp Olympics' to women, withdrawal in 1935 through illness after subsidies were cut and her management attacked, and the later neglect of her memory (her grave bears no name). Quotes attributed to her and to Coubertin are not independently sourced in the excerpt and are not used. Used as corroboration of the 1935 withdrawal only.",
+      "url": "https://www.amnesty.fr/chronique/alice-milliat-la-sportive-francaise-qui-a-conjugue-lolympisme-au-feminin/"
+    }
+  ],
+  "rows": {
+    "persistence": {
+      "score": 76,
+      "confidence": 0.64,
+      "evidenceType": "documented",
+      "impact": "advantage",
+      "rationale": "[src_milliat_carpentier, src_milliat_leigh_bonin, src_milliat_wamsley, src_milliat_olympedia | 1919-1936 | peer-reviewed article, peer-reviewed article, symposium paper, reference page] After the IOC and the athletics federation declined to take up women's track and field (her own 1926 account, quoted by Carpentier from the congress minutes, speaks of a 'formal refusal' from Coubertin), she founded the international federation in 1921, held the 1922 Games, kept the series going under a new name in 1926, 1930 and 1934, pressed the athletics federation again at its 1928 congress and in 1932, and opposed the 1934 German proposal to hand women's athletics wholly to the IAAF (Leigh and Bonin; Wamsley and Schultz). Four sources agree on the long sequence; it ended through the IAAF taking control in 1936, not through her stopping. SELF-CALIBRATION (agent): lowered from 78 / 0.68 to 76 / 0.64 because the later chronology in Leigh and Bonin and in Wamsley and Schultz rests on the same IAAF and IOC minutes and Olympedia repeats it."
+    },
+    "proactive_agency": {
+      "score": 77,
+      "confidence": 0.66,
+      "evidenceType": "documented",
+      "impact": "advantage",
+      "rationale": "[src_milliat_carpentier, src_milliat_leigh_bonin, src_milliat_olympedia, src_milliat_paris | 1917-1922 | peer-reviewed article, peer-reviewed article, reference page, city page] Treasurer of the new French women's federation in 1917, general secretary in 1918 and president in 1919 (Leigh and Bonin); in 1921 the federation she led launched its own monthly review (May), announced a future international federation (June), arranged matches in Geneva, Brussels, Spain and England (July-October) and held the founding congress in Paris (31 October); in 1922 it staged the Games (Carpentier). The founding acts were shared with club leaders, delegates, male allies such as Emile Anthoine and a newspaper partner, so credit is collective. SELF-CALIBRATION (agent): lowered from 80 / 0.70 to 77 / 0.66 for shared credit and because the 1921-22 sequence is mostly one historian's reading of the federation's own bulletin."
+    },
+    "conflict_tolerance": {
+      "score": 72,
+      "confidence": 0.6,
+      "evidenceType": "documented",
+      "impact": "dual_edged",
+      "rationale": "[src_milliat_carpentier, src_milliat_leigh_bonin, src_milliat_wamsley | 1919-1935 | peer-reviewed article, peer-reviewed article, symposium paper] She carried on against open hostility: the IOC, its president and the athletics federation refused or deferred her requests, the French Olympic committee asserted legal control of the word 'Olympic' after the 1922 Games and much of the press ridiculed the event (Carpentier); the IOC accused her federation of abusing the Olympic name (Wamsley and Schultz); in 1935 she asked the IOC to remove women from the Olympics altogether so that women could hold their own games (Leigh and Bonin). Two witnesses interviewed by Leigh and Bonin describe her as blunt and quick to make enemies (a former federation secretary-treasurer) or as 'a real nuisance' (Avery Brundage); the authors suggest the friction cost her support, so impact is dual-edged. SELF-CALIBRATION (agent) / CONCENTRATION: lowered from 76 / 0.66 to 72 / 0.60 because the personal-style testimony comes from one pair of authors' interviews, one friendly and one hostile, and because she also accepted a compromise in 1926."
+    },
+    "leadership_drive": {
+      "score": 68,
+      "confidence": 0.56,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_milliat_leigh_bonin, src_milliat_olympedia, src_milliat_carpentier, src_milliat_wamsley | 1917-1928 | peer-reviewed article, reference page, peer-reviewed article, symposium paper] She rose from treasurer (1917) to general secretary (1918) to president (March 1919, by unanimous vote) of the French federation, which by 1920 was led only by women (Leigh and Bonin); Olympedia lists her as the international federation's president from 1921 to 1936; she proclaimed the 1922 Games open as its president (Carpentier) and attended the 1928 IAAF congress to argue for a fuller programme (Wamsley and Schultz). The offices and conduct are documented; the wish to lead is inferred from them, since no source gives her own statement on it. SELF-CALIBRATION (agent): lowered from 72 / 0.60 to 68 / 0.56 because the evidence is offices held, reported in institutional summaries that repeat each other."
+    },
+    "impact_motivation": {
+      "score": 70,
+      "confidence": 0.54,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_milliat_leigh_bonin, src_milliat_carpentier, src_milliat_paris | 1921-1935 | peer-reviewed article, peer-reviewed article, city page] Her recorded aims stay the same over years: in 1926 she told the federation's congress that the Games arose from the refusal of a women's athletics programme (Carpentier, quoting the minutes); in a 1934 interview she said women's sport lacked playing space and that women would need the vote to press their needs (Leigh and Bonin); Leigh and Bonin add that she never remarried, had no children and earned a modest living as a translator, and the City of Paris says she left teaching and later worked as a typist and translator. No source describes her private reasons beyond these statements. SELF-CALIBRATION (agent): lowered from 74 / 0.60 to 70 / 0.54 because the motive rests mainly on her own statements and a colleague's recollection, and the life details come from two sources that may share a base."
+    },
+    "adaptability": {
+      "score": 58,
+      "confidence": 0.5,
+      "evidenceType": "strong_inference",
+      "impact": "dual_edged",
+      "rationale": "[src_milliat_leigh_bonin, src_milliat_wamsley, src_milliat_olympedia, src_milliat_carpentier | 1922-1934 | peer-reviewed article, symposium paper, reference page, peer-reviewed article] After the IOC and the IAAF objected to the word 'Olympic' and claimed control, the 1926 meeting was held under another name and the federation, by a vote of its members (Britain against), accepted IAAF authority in return for a trial women's programme at Amsterdam in 1928 (Olympedia; Leigh and Bonin; Wamsley and Schultz); the 1922 programme mixed metric and imperial distances to suit the visiting teams (Carpentier); from 1930 the Games added sports beyond athletics (Olympedia). The record also shows firm positions (the federation's 1932 demand for a full programme or none, her 1935 letter), and the sources differ on how readily she conceded: Leigh and Bonin report a vote to accept, Wamsley and Schultz stress the delegates' disappointment. Mixed evidence, so a moderate score."
+    },
+    "planning_orientation": {
+      "score": 58,
+      "confidence": 0.48,
+      "evidenceType": "inference",
+      "impact": "advantage",
+      "rationale": "[src_milliat_carpentier, src_milliat_leigh_bonin | 1921-1922 | peer-reviewed article, peer-reviewed article] Carpentier's reconstruction of 1921-22 shows ordered steps: a monthly review (May 1921), exchange matches (summer-autumn 1921), a founding congress (October), a public announcement of an August 1922 meeting (1 January 1922) and national team trials (July-August 1922); she also quotes Milliat's own account that agreement with the American federation came first and that she then approached Britain, Czechoslovakia and Spain (L'Auto, 3 November 1921). Leigh and Bonin add that the new federation drew up its constitution and rules at its first meeting. These were steps of a federation with several officers and no source calls them her plan. SELF-CALIBRATION (agent) / CONCENTRATION: lowered from 62 / 0.52 (strong inference) to 58 / 0.48 (inference) because the sequence is one historian's reconstruction and the planning is inferred."
+    }
+  },
+  "localization": {
+    "displayNames": {
+      "ko-KR": "알리스 밀리아"
+    }
+  },
+  "portrait": {
+    "status": "found",
+    "url": "/portraits/alice-milliat-agence-rol-1920.jpg",
+    "width": 786,
+    "height": 1200,
+    "source": "Press photograph 'Mme [Alice] Milliat [presidente de la Federation des Societes Feminines Sportives de France]' by the Paris press-photo agency Agence Rol (the individual photographer is not named), March 1920, reference Rol 58521, glass negative 18 x 13 cm, Bibliotheque nationale de France, departement Estampes et photographie, EI-13 (700), digitised on Gallica. The BnF catalogue record (cb426436887) gives the title naming her, the subject heading 'Milliat, Alice (1884-1957) -- Portraits' and the note that the negative's photograph appeared in the weekly Eve on 21 March 1920, p. 7; the BnF Gallica OAI record for the item states the rights as 'domaine public' / 'public domain'. The negative carries the agency number 'ROL 58521', matching the record. The original scan is 6214 x 8543 pixels; this project cropped away the negative's frame and edge labels (to 5268 x 8047) and reduced it to 786 x 1200 pixels, never enlarging it.",
+    "license": "Public domain (item-level statement by the Bibliotheque nationale de France; 1920 press photograph by an agency, published in Paris in March 1920 and in the United States public domain as published before 1931). Holder terms for Gallica contents: non-commercial reuse free with the credit 'Source gallica.bnf.fr / Bibliotheque nationale de France'; commercial reuse of Gallica contents is subject to a BnF licence and fee.",
+    "licenseUrl": "https://gallica.bnf.fr/ark:/12148/btv1b530365433",
+    "attribution": "Agence Rol (photographer unknown), Mme Alice Milliat, March 1920, Bibliotheque nationale de France (Source gallica.bnf.fr / Bibliotheque nationale de France), public domain",
+    "attributionUrl": "https://gallica.bnf.fr/ark:/12148/btv1b530365433",
+    "creator": "Agence Rol (photographer unknown)",
+    "date": "1920-03",
+    "kind": "likeness",
+    "sourcePageUrl": "https://gallica.bnf.fr/ark:/12148/btv1b530365433"
+  },
+  "provenance": {
+    "createdAt": "2026-12-02T00:00:00Z",
+    "updatedAt": "2026-12-02T00:00:00Z",
+    "processedBy": "agent",
+    "notes": "portrait_preflight: PLAUSIBLE (Stage B) / lead SURVIVED: the lead's Agence Rol March 1920 press photograph (BnF Gallica btv1b530365433, Rol 58521) was kept; the Gallica HTML and terms pages are bot-walled (HTTP 403, not bypassed), so the item rights were read from the BnF Gallica OAI record (dc:rights 'domaine public' / 'public domain', title naming her, subject heading 'Milliat, Alice (1884-1957) -- Portraits'), the BnF catalogue notice cb426436887 (photograph published in Eve, 21 March 1920, p. 7) and the Commons file page (PD-France; no discrepancy with the BnF record), and the Gallica terms of use were read in an Internet Archive snapshot (10 January 2026): non-commercial reuse free with the credit 'Source gallica.bnf.fr / Bibliotheque nationale de France', commercial reuse (resale, services or any reuse generating direct revenue) payable under a BnF licence. Same Rol/Gallica basis as the Coubertin, Capablanca, Lasker and Liddell portraits already shipped; flagged for lead review because of the commercial-licence wording. Age basis: agency press photograph, photographer unnamed, published in Paris in March 1920 (France: expired; United States: published before 1931). KIND likeness (a contemporary photograph of her, taken for the press in March 1920). The negative bears only the agency number 'ROL 58521' (no name lettering), matching the record; sitter identity rests on the BnF title and subject heading. Dimensions: original 6214 x 8543, cropped to 5268 x 8047 and downscaled to 786 x 1200 (no upscaling). PREFLIGHT: QID VERIFIED LIVE (2026-12-02, Wikidata API) Q2836621 label 'Alice Milliat', description 'pioneer of women's sport (1884-1957)', instance of human, born 5 May 1884, died 19 May 1957, citizen of France; no ko label, no Korean Wikipedia article; no candidate QID or slug collision. REGION western_europe (France). ERA 20th_century (career 1915-1936). Nationality FR. ZERO POLITICS: only her work as an organiser of women's sport is scored; her views on women's suffrage appear only as part of a 1934 interview about playing space, and the presidencies she held were of sports federations. VOCABULARY: occupation athlete (rower, swimmer, hockey player; no sports-administrator id exists), fields sport and social_reform, impact domains athletic and social, tags founder, organizer, advocate, archetypes organizational_leader and social_influencer. KO NAME: transliteration 알리스 밀리아 (no Korean Wikipedia article, no Wikidata ko label; flagged for lead review). ATTRIBUTION: attributable (archival minutes, bulletins and press, two decades of dated federation acts). CANONICAL SIGNIFICANCE SOURCE: Florence Carpentier, Revue d'histoire culturelle no. 4 (2022). READ (6 sources besides Wikidata): Carpentier (full), Leigh and Bonin 1977 (full), Wamsley and Schultz 2000 (full), Olympedia federation and Women's Olympic Games pages, City of Paris page, Amnesty France excerpt. Also read for context but not cited: Nantes city page, World Athletics heritage feature, EHNE encyclopaedia entry (which mis-dates her life and mixes her with another person), RTE/University of Galway piece. Wikipedia not used. Not opened: Carpentier 2019, Terret 2010, Drevon 2005 (not accessible). PERSPECTIVES: (1) archival French cultural-history article; (2) US sports-history article built on federation and IAAF minutes and interviews with a federation officer and Avery Brundage; (3) critical IOC-power analysis; (4) reference page; (5) city and popular summaries. NON-SELF BEHAVIOURAL SOURCES: all three scholarly articles; the 1926 congress remark and the 1934 interview are her own words and are weighted accordingly. CONTRADICTIONS AND LIMITS: Monte-Carlo March 1921 - several popular and reference sources credit Milliat with organising it, Carpentier shows from the archives that the Monaco sporting club and a men's athletics official did, so it is not carded as her act; the number of 1922 events (11 vs 13), attendance, and the number of 1934 nations differ across sources and are not stated; the end of her presidency is given as 1935 (illness) or 1936; the 1926 acceptance is dated August or December by different sources and carded only as 1926; Leigh and Bonin contain slips and a sensational anecdote about another athlete that is not used. SELF-CALIBRATION: seven initial rows, six lowered (see handback); no raise. MAJOR ACHIEVEMENT GATE: PASS on all (cards: founding and leading the international federation; the 1922 Games and the Women's World Games; entry of women's athletics into the 1928 Olympics and its cost). Complexity: none needed (no serious harmful conduct documented; the attribution dispute over Monte-Carlo is a factual correction, handled in the cards). Not eligible for matching on count grounds (7 scored attributes); sparse by design."
+  }
+}

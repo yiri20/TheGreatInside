@@ -1,0 +1,173 @@
+{
+  "schemaVersion": "candidate_v1",
+  "processingVersion": "scoring_rubric_v1",
+  "slug": "isabelle-eberhardt",
+  "status": "evidence_approved",
+  "identity": {
+    "canonicalName": "Isabelle Eberhardt",
+    "aliases": [
+      "Isabelle Wilhelmine Marie Eberhardt",
+      "Si Mahmoud Saadi",
+      "Mahmoud Saadi",
+      "Nicolas Podolinsky"
+    ],
+    "wikidataId": "Q271903",
+    "birthYear": 1877,
+    "deathYear": 1904,
+    "isLiving": false,
+    "era": "19th_century",
+    "nationalityCodes": [
+      "CH",
+      "RU",
+      "FR"
+    ],
+    "regionCode": "north_africa"
+  },
+  "classification": {
+    "occupationIds": [
+      "writer",
+      "explorer"
+    ],
+    "fieldIds": [
+      "literature",
+      "exploration",
+      "journalism"
+    ],
+    "impactDomains": [
+      "literary",
+      "cultural"
+    ],
+    "tagIds": [
+      "explorer",
+      "nonconformist",
+      "independent"
+    ],
+    "archetypeIds": [
+      "independent_creator"
+    ],
+    "newTagProposals": []
+  },
+  "sources": [
+    {
+      "id": "src_eberhardt_wikidata",
+      "kind": "wikidata",
+      "title": "Isabelle Eberhardt (Q271903), verified live via the Wikidata API (2026-12-02): English label 'Isabelle Eberhardt', description 'Swiss explorer and author (1877-1904)', Korean label 이자벨 에버하르트, instance of human, born 1877-02-17, died 1904-10-21, citizenship Russian Empire, Switzerland and France. Orientation only; not used as support for any row.",
+      "url": "https://www.wikidata.org/wiki/Q271903"
+    },
+    {
+      "id": "src_eberhardt_procida",
+      "kind": "biography",
+      "title": "Mary A. Procida (Temple University), 'Eberhardt, Isabelle (1877-1904)', Women in World History: A Biographical Encyclopedia (Gale; read in full on Encyclopedia.com, with its bibliography of Kobak, Mackworth, Clancy-Smith and Hart). CANONICAL SIGNIFICANCE SOURCE: Swiss-born author, traveller and adventurer who went into little-known areas of North Africa dressed as a Muslim man and whose writings gave European readers an often romanticized picture of Muslim life; Geneva upbringing in an unconventional household, Bone in 1897 with her mother and the move into the Arab quarter, her use of the name Mahmoud Saadi and fast fluency in colloquial Arabic, the return to North Africa after her father's death in 1899, El Oued and Slimene Ehnni, initiation into the Qadiriyya, the sabre attack at Behima and her appeal for her attacker, her expulsion after his trial, her appeal to the colonial minister and the Marseille marriage of 17 October 1901, her work for the Algiers press and for General Lyautey in 1903-04, the flash flood at Ain Sefra on 21 October 1904, and Victor Barrucand's reworking of her fragments into 'Dans l'ombre chaude de l'Islam' (1905). It reports colonial officials' hostile judgements of her and says that most biographers think her disguise rarely deceived the men around her. Scholarly reference entry; frank about the romanticizing of her image. Passages on her sexuality, drinking, drug use and health are not used.",
+      "url": "https://www.encyclopedia.com/women/dictionaries-thesauruses-pictures-and-press-releases/eberhardt-isabelle-1877-1904"
+    },
+    {
+      "id": "src_eberhardt_universalis",
+      "kind": "biography",
+      "title": "Aliette Armel, 'Eberhardt, Isabelle (1877-1904)', Encyclopaedia Universalis (French reference encyclopedia; opening section read, the rest is behind a subscription wall): born in Geneva on 17 February 1877 to a father unknown; probably raised as a boy by Alexandre Trophimowsky; close to Russian anarchists in Geneva and later saying she found no liberty among the libertarians; Infernalia (1895, under the name Nicolas Podolinsky) and Vision du Maghreb; Bone in 1897; initiated in Sufi practice and meeting Slimene Ehnni in 1900; expelled from Algeria in 1901 and back in 1902; war reporter and friend of General Lyautey in the south of Oran; 1903 as her most productive year; death in the Ain Sefra flood on 21 October 1904; her work is essentially posthumous and the editors Barrucand, Doyon, Errera, Delacour and Huleu arranged texts found after her death. Short critic's entry; it gives her mother's death as 28 December 1897 where Procida's entry and the Bourcillier chronology have 28 November, so that date is not used.",
+      "url": "https://www.universalis.fr/encyclopedie/isabelle-eberhardt/"
+    },
+    {
+      "id": "src_eberhardt_letemps",
+      "kind": "press",
+      "title": "Patricia Briel, 'Nomade jusqu'au bout de soi-meme', Le Temps (Geneva, 19 July 2011; read in full, in French). Swiss newspaper biography drawing on Eberhardt's writings and on her biographer Edmonde Charles-Roux: the uncertainty about her father and her habit of inventing identities, her self-taught Arabic from 1896, the 1897 trip to Bone, the 1900 attempt to find backers in Paris that failed, the unfinished years in El Oued, the most productive period of 1902-1904 with a first major story in Le Progres de l'Est in 1902 and regular pieces in La Depeche and L'Akhbar in 1903, Victor Barrucand sending her to Ain Sefra and having to put up with her irregular work, General Lyautey letting her travel in dangerous zones and saying he valued her as a refractory spirit free of prejudice, the colonists' suspicion that she was a spy or an anti-French propagandist, and Charles-Roux's remark that she travelled with only the clothes she wore and a bag of books. Admiring in tone; calls her work an opening for women who wanted to travel and write 'thirty years before' Ella Maillart and Annemarie Schwarzenbach.",
+      "url": "https://www.letemps.ch/suisse/nomade-jusquau-bout-soimeme"
+    },
+    {
+      "id": "src_eberhardt_parisreview",
+      "kind": "press",
+      "title": "Emma Garman, 'Feminize Your Canon: Isabelle Eberhardt', The Paris Review (11 February 2019; read in full). Literary-magazine profile drawing on Annette Kobak's biography, Claude-Maurice Robert and the scholar Hedi Abdel-Jaouad: her Geneva upbringing under Trophimowsky, trousers and short hair, Arabic studied from a tutor and the Koran read at sixteen, travel as Si Mahmoud Saadi, work as a war correspondent on the Moroccan-Algerian border and as a go-between and information gatherer for General Lyautey while leaning anti-colonial and trusting that his methods would help Muslims in Morocco, the marriage that did not slow her movement, her husband and she not meeting for eight months before Ain Sefra, her serial 'Vagabond' for Al-Akhbar in 1903 with instalments often late or missing, and the soldiers who searched the flood debris for her papers on Lyautey's order. Also notes legends about her paternity (including the claim that she was Rimbaud's daughter) as unsupported. Critical essay, partly admiring; discussion of her sexual life and health is not used.",
+      "url": "https://www.theparisreview.org/blog/2019/02/11/feminize-your-canon-isabelle-eberhardt/"
+    },
+    {
+      "id": "src_eberhardt_swissinfo",
+      "kind": "press",
+      "title": "Ghania Adamo, 'The Swiss explorer who broke ground for women travel writers', swissinfo.ch (3 March 2019; read in full). News report on the 2019 exhibition 'From one to the other' at the House of Rousseau and Literature in Geneva, with the curator Karelle Menine: Eberhardt signed her dispatches 'I', often dressed as a man, grew up in a milieu watched by the Geneva police, adopted Sufism, and had manuscripts saved from the Ain Sefra flood thanks to Lyautey; the curator says Barrucand censored some of her stories and that she was forgotten in Switzerland unlike Ella Maillart and Annemarie Schwarzenbach. Short news piece; a curator's view, not a source for dates, and it captions one sailor-costume photograph as 1901 where other sources say 1895.",
+      "url": "https://www.swissinfo.ch/eng/culture/isabelle-eberhardt_the-swiss-explorer-who-broke-ground-for-women-travel-writers/44788566"
+    },
+    {
+      "id": "src_eberhardt_jstor",
+      "kind": "press",
+      "title": "Imogen Lepere, 'Isabelle Eberhardt: Travel's Rebel with a Cause', JSTOR Daily (19 June 2023; read in full). Popular article that summarises scholarship (including Hedi Abdel-Jaouad in Yale French Studies, 1993): she spent about seven years in the Tunisian and Algerian Sahara writing mostly about the effects of French colonial rule on local people, was initiated into the Qadiriyya, left some 2,000 pages of articles, journal entries and fiction, used several languages as a literary device, and was a target of colonial suspicion. Secondary summary of other people's research; its claims about her health are not used.",
+      "url": "https://daily.jstor.org/isabelle-eberhardt-travels-rebel-with-a-cause"
+    },
+    {
+      "id": "src_eberhardt_notes",
+      "kind": "archive",
+      "title": "Isabelle Eberhardt, 'Notes de route: Maroc-Algerie-Tunisie', preface by Victor Barrucand (Paris: Fasquelle, 1908; Internet Archive scan, read: the preface, the table of contents and the opening of the 'Sud-Oranais' series). PRIMARY and edited material: Barrucand states in the preface that the manuscript recovered from the mud of Ain Sefra was damaged, that he drew on it for 'Dans l'ombre chaude de l'Islam', a book that 'lends Isabelle Eberhardt the reflections of her character', and that the notes in this volume were written by her own hand; her own text says that after the fight at El Moungar she went to the Sud-Oranais as a reporter. The preface also contains a dramatised conversation and an anecdote in the editor's own voice that are not used. Her self-description is self-report; used only for what she says she did and for how her texts reached print.",
+      "url": "https://archive.org/details/notesderoutemaro00eberuoft"
+    },
+    {
+      "id": "src_eberhardt_bourcillier",
+      "kind": "biography",
+      "title": "Patricia Bourcillier, 'Isabelle Eberhardt: une femme en route vers l'islam' (Flying Publisher, 2012; free e-book, Internet Archive text; the chronology and the passages on Behima and El Oued read). Used only for the dated chronology (trial of her attacker on 18 June 1901 and her expulsion on the governor-general's order, civil marriage in Marseille on 17 October 1901) and place names. The book's psychological and religious readings of her are not used, and the chronology table's year labels are misaligned in the scan, so only dates that are repeated by Procida or Universalis are carded.",
+      "url": "https://archive.org/details/bourcillier-isabelle-eberhardt"
+    }
+  ],
+  "rows": {
+    "autonomy_need": {
+      "score": 76,
+      "confidence": 0.6,
+      "evidenceType": "strong_inference",
+      "impact": "dual_edged",
+      "rationale": "[src_eberhardt_procida, src_eberhardt_letemps, src_eberhardt_parisreview, src_eberhardt_universalis | 1897-1904 | reference biography, newspaper feature, literary magazine, reference encyclopedia] From 1897 she moved out of the European quarter of Bone into the Arab quarter and dressed in men's clothes to move about freely (Procida, Universalis); she travelled on horseback alone or with guides (Le Temps); after her marriage she kept travelling, and the Paris Review says she and her husband had not seen each other for eight months before the flood; Procida quotes her diary on living in near poverty rather than settling. The cost is documented (poverty, expulsion, police surveillance), so impact is dual-edged. SELF-CALIBRATION (agent): lowered from 82 / 0.66 to 76 / 0.60 because every source is a modern retelling from the same small circle of biographies and several of the lines about wanting freedom are her own statements."
+    },
+    "risk_tolerance": {
+      "score": 70,
+      "confidence": 0.56,
+      "evidenceType": "strong_inference",
+      "impact": "dual_edged",
+      "rationale": "[src_eberhardt_notes, src_eberhardt_procida, src_eberhardt_letemps, src_eberhardt_universalis | 1901-1904 | her own dispatches, reference biography, newspaper feature, reference encyclopedia] In her own account she went to the Sud-Oranais as a reporter after the fighting at El Moungar in 1903; Universalis calls her a war reporter, Le Temps says she followed the French army near the Moroccan border and, with Lyautey's backing, moved through dangerous zones, and Procida says she travelled through the Moroccan border region. Exposure to danger is documented; how she weighed it is not, and Lyautey's protection reduced the risk. SELF-CALIBRATION (agent): lowered from 76 / 0.60 to 70 / 0.56 because the same episode is told in every source and its main support is her own text."
+    },
+    "adaptability": {
+      "score": 68,
+      "confidence": 0.54,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_eberhardt_procida, src_eberhardt_letemps, src_eberhardt_jstor, src_eberhardt_universalis | 1897-1904 | reference biography, newspaper feature, popular article, reference encyclopedia] Procida says she became fluent in colloquial Arabic soon after settling in Bone and lived in the Arab quarter; Le Temps says she lived Algeria 'from the inside'; JSTOR Daily says her letters moved between Russian, Arabic, French, Latin and Greek; she lived in Geneva, Bone, Tunisia, El Oued, Marseille, Paris, Algiers and the south-west border region (Procida). Procida also notes that most of the men she met probably saw through her disguise and that colonial officials stayed hostile, so acceptance was partial. SELF-CALIBRATION (agent): lowered from 74 / 0.60 to 68 / 0.54 because the sources share one biographical tradition and the 'inside' reading in Le Temps is a characterisation rather than an episode."
+    },
+    "persistence": {
+      "score": 70,
+      "confidence": 0.56,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_eberhardt_procida, src_eberhardt_universalis, src_eberhardt_bourcillier, src_eberhardt_letemps | 1899-1904 | reference biography, reference encyclopedia, biography (chronology only), newspaper feature] After her father's death and with little money she returned to North Africa (Procida); after her expulsion following the 18 June 1901 trial (Bourcillier chronology) she appealed to the colonial minister to let Slimene Ehnni marry her, married him on 17 October 1901 and was back in Algeria in 1902 (Procida, Universalis); in 1900 she tried to find backers for her writing in Paris and, although she failed, returned to her work (Le Temps); she kept reporting until illness cut it short in autumn 1904 (Procida). The appeal to the minister rests on one reference entry. SELF-CALIBRATION (agent): lowered from 76 / 0.62 to 70 / 0.56 because the central episode has a single narrator and her motive for marrying is partly inferred."
+    },
+    "curiosity": {
+      "score": 64,
+      "confidence": 0.5,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_eberhardt_procida, src_eberhardt_parisreview, src_eberhardt_letemps | 1890s-1903 | reference biography, literary magazine, newspaper feature] Procida says she studied classical Arabic and read the Koran with her father and later travelled from one zawiya to another as a student; the Paris Review says she could read the Koran in Arabic by sixteen; Le Temps says she began learning Arabic in 1896, loved reading and was a polyglot. Much of this early learning was directed by her father's schooling rather than chosen by her. SELF-CALIBRATION (agent): lowered from 68 / 0.54 to 64 / 0.50 for that reason."
+    },
+    "resourcefulness": {
+      "score": 54,
+      "confidence": 0.42,
+      "evidenceType": "inference",
+      "impact": "advantage",
+      "rationale": "[src_eberhardt_procida, src_eberhardt_letemps | 1899-1904 | reference biography, newspaper feature] Procida quotes her diary saying she had no food, money or heat and went to other people's houses to eat; Le Temps, quoting her biographer Edmonde Charles-Roux, says she travelled with only the clothes she wore and a bag of books, without an escort. Both describe low means more than skill at solving problems, so the row stays near the middle. SELF-CALIBRATION (agent): lowered from 66 / 0.52 strong_inference to 54 / 0.42 inference because the evidence is hardship and her own diary, not documented problem-solving."
+    },
+    "discipline": {
+      "score": 44,
+      "confidence": 0.42,
+      "evidenceType": "inference",
+      "impact": "dual_edged",
+      "rationale": "[src_eberhardt_letemps, src_eberhardt_parisreview, src_eberhardt_procida | 1903-1904 | newspaper feature, literary magazine, reference biography] Le Temps says Barrucand had to put up with her irregular work and disordered life as a contributor; the Paris Review says she often filed instalments of her serial late or not at all; Procida says her plans for a novel and travel writing languished at times, although she also finished a novel in Paris and Marseille and left a large body of writing. The evidence on delivery is mixed and two of the three sources come from the same biographical tradition, so the score sits just below the middle."
+    }
+  },
+  "localization": {
+    "displayNames": {
+      "ko-KR": "이자벨 에버하르트"
+    }
+  },
+  "portrait": {
+    "status": "held",
+    "reason": "HOLD (portrait). The only usable likeness found is the 1895 studio photograph of Eberhardt in a sailor costume (hat band 'VENGE...') credited to Louis David. I verified that it is the frontispiece of 'Contes et paysages' (Paris, La Connaissance, 1925; ETH/Geneva scan on e-rara via Commons), so the earliest publication I could confirm is Paris 1925 (US public domain by publication before 1931). But (1) the photographer's birth and death years could not be found, so French and Swiss life-plus-70 status cannot be verified; (2) the holder's item record, IIIF manifest, OAI record and terms of use at e-rara.ch all return HTTP 403 (bot wall, not bypassed), so no holder rights statement was read; (3) the caption on the tissue guard before the plate is illegible in the scan. No rights basis is claimed on the strength of a Commons template.",
+    "sourcePageUrl": "https://commons.wikimedia.org/wiki/File:Isabelle_Eberhardt.jpg"
+  },
+  "provenance": {
+    "createdAt": "2026-12-02T00:00:00Z",
+    "updatedAt": "2026-12-02T00:00:00Z",
+    "processedBy": "agent",
+    "notes": "portrait_preflight: PLAUSIBLE (Stage B) / lead did NOT survive to a shippable state: the lead (Commons 'Isabelle Eberhardt.jpg', Louis David, 1895) is confirmed as the frontispiece plate of 'Contes et paysages' (Paris 1925, seen in the scan, page 6 of the PDF; fr.wikisource transcribes that plate with this same file) and the sitter is corroborated by the hat band and by Universalis, which says a Tunisian correspondent first saw her in a sailor photograph, but the photographer's dates are unknown and the e-rara holder record and terms are bot-walled (403 on titleinfo, DOI, IIIF and OAI), so the portrait is HELD and the status stays portrait_pending. A prepared 837 x 1151 copy sits in the scratch folder only. REGION north_africa (her work, residence and death were in Algeria and Tunisia; the repo has no Swiss or Russian-born precedent for this exact case, and the region follows where her significance lies). NATIONALITY CH, RU, FR: born in Geneva, legally a Russian subject until her marriage in 1901 gave her French citizenship (Procida; Wikidata lists all three). ERA 19th_century (active 1895-1904; Kartini precedent). ATTRIBUTION limited_but_usable: the main events are repeated across independent modern retellings and her own diaries and dispatches survive, but her posthumous books were assembled by Barrucand (who says his 'Dans l'ombre chaude de l'Islam' lends her the reflections of her character, and who is credited as co-author), several legends (paternity, 'first hippie', claims of firsts) are repeated carelessly, and the modern biographies (Kobak, Charles-Roux, Mackworth) could not be opened (borrow-only), so everything rests on encyclopedic and journalistic summaries of them. Not scored and not used: sexuality, drinking, drug use, rumoured illness and any diagnosis; her mother's death date (28 November in Procida and Bourcillier, 28 December in Universalis). Sources read (8 besides Wikidata): Procida (full), Universalis (opening section), Le Temps (full), Paris Review (full), swissinfo (full), JSTOR Daily (full), Notes de route (preface, contents, opening chapters), Bourcillier (chronology and two passages). Not opened: HLS (403), Britannica (403), Kobak, Mackworth, Charles-Roux, Clancy-Smith, Abdel-Jaouad, Behdad, Rice, Chouiten (summaries only seen via search). Independent behavioural source families: modern biographical tradition (Kobak and Charles-Roux through Procida, Le Temps, Paris Review, JSTOR Daily), her own diaries and dispatches (quoted in Procida and the Paris Review and present in Notes de route), and Lyautey's recorded remark (Le Temps, Paris Review, both second-hand). Seven rows; sparse by design (no creative, aesthetic or conflict rows: the evidence is reputation or her own words). HANDBACK: see scratch handback/isabelle-eberhardt.json. SELF-CALIBRATION: scores lowered on autonomy, risk, adaptability, persistence, curiosity, resourcefulness; two further rows (independent thinking, tolerance for ambiguity) were removed as thinly evidenced. Complexities for the lead (not added to the file): she supplied the army with information while writing against colonial abuses; Barrucand's editing. | lead 2026-12-02: status set from portrait_pending to evidence_approved with the portrait held (precedent: Roster71); an extra search found no birth or death date for the photographer Louis David, so the portrait stays held and no substitute is used."
+  }
+}

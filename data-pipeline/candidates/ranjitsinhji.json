@@ -1,0 +1,158 @@
+{
+  "schemaVersion": "candidate_v1",
+  "processingVersion": "scoring_rubric_v1",
+  "slug": "ranjitsinhji",
+  "status": "evidence_approved",
+  "identity": {
+    "canonicalName": "K. S. Ranjitsinhji",
+    "aliases": [
+      "Ranjitsinhji",
+      "Ranji",
+      "Kumar Shri Ranjitsinhji",
+      "Ranjitsinhji Vibhaji",
+      "Jam Sahib of Nawanagar"
+    ],
+    "wikidataId": "Q2757835",
+    "birthYear": 1872,
+    "deathYear": 1933,
+    "isLiving": false,
+    "era": "20th_century",
+    "nationalityCodes": [
+      "IN"
+    ],
+    "regionCode": "south_asia"
+  },
+  "classification": {
+    "occupationIds": [
+      "athlete"
+    ],
+    "fieldIds": [
+      "sport"
+    ],
+    "impactDomains": [
+      "athletic",
+      "cultural"
+    ],
+    "tagIds": [
+      "innovator",
+      "overcame_adversity"
+    ],
+    "archetypeIds": [
+      "competitive_performer"
+    ],
+    "newTagProposals": []
+  },
+  "sources": [
+    {
+      "id": "src_ranji_wikidata",
+      "kind": "wikidata",
+      "title": "K. S. Ranjitsinhji (Q2757835), verified live via the Wikidata API (2026-12-02): English label 'Ranjitsinhji', description 'Indian cricket player. (1872-1933)', instance of human, born 10 September 1872, died 2 April 1933. No Korean label. Orientation only; not used as support for any row.",
+      "url": "https://www.wikidata.org/wiki/Q2757835"
+    },
+    {
+      "id": "src_ranji_britannica",
+      "kind": "biography",
+      "title": "Encyclopaedia Britannica, 'Sir Ranjitsinhji Vibhaji, Maharaja Jam Sahib of Nawanagar' (short entry, read in full). CANONICAL SIGNIFICANCE SOURCE: one of the world's greatest cricket players and later ruler of Nawanagar; Trinity College, Cambridge 1890-93; played for Sussex 1895-97, 1899-1904, 1908 and 1912 and captained the county 1899-1903; an unorthodox but graceful batsman who scored 3,000 runs in 1899 and again in 1900; first Indian Test player; ruler from 1907, called a progressive ruler (a claim not scored here). Short reference article, admiring.",
+      "url": "https://www.britannica.com/biography/Sir-Ranjitsinhji-Vibhaji-Maharaja-Jam-Sahib-of-Nawanagar"
+    },
+    {
+      "id": "src_ranji_wisden1897",
+      "kind": "press",
+      "title": "Wisden Cricketers' Almanack 1897, 'Five Cricketers of the Year' profile of Kumar Shri Ranjitsinhji (full text read, as reprinted by Wisden.com in 2020 with an editor's introduction). CONTEMPORARY PROFILE: says the Cambridge authorities perhaps found it hard to believe an Indian could be a first-rate cricketer and that F. S. Jackson later admitted he had underestimated him; he won his place in the 1893 Cambridge eleven in his last year; in 1895 he scored 1,775 runs for the season and, rather than miss a Sussex match, declined the invitation of the MCC committee to play for the Gentlemen at Lord's; in 1896 he scored more runs in one season than anyone before him; his style is 'quite individual and distinctive', not a safe model for others, and if genius can be used of cricket it applies to his batting. The editor's note adds that he played 15 Tests for 989 runs at 44.95. Contemporary trade almanack, admiring; the 1896 total is given there with a caveat that W. G. Grace's 1871 average was higher.",
+      "url": "https://www.wisden.com/wisden-cricketers-almanack/how-ranjitsinhji-made-the-world-believe-that-an-indian-could-be-a-first-rate-cricketer-almanack"
+    },
+    {
+      "id": "src_ranji_natarch",
+      "kind": "institution",
+      "title": "The National Archives (UK), 'The story of Kumar Sri Ranjitsinhji' (collection story, read in full). COUNTER-VOICE AND CONTEXT: first person of colour to play Test cricket for England and frequently in financial difficulties; cites Anthony Bateman that Lord Harris of the MCC committee 'opposed his qualification for England on the grounds of race' and that Ranji was left out of the first 1896 Test and picked for the second at Old Trafford (62 and 154 not out); credits him with an innovative back-foot style and the leg glance; records that he lived beyond his means at Cambridge and ran up large debts, that after becoming ruler in 1907 he regularly failed to pay English bills and the India Office and Lord Winterton in the Commons took up unpaid debts, and that during the First World War, while he stayed in Europe, the administrator Colonel Berthon he left in charge implemented a modernisation programme for Nawanagar (so ruler-era reforms are not scored to him); quotes Mihir Bose that he saw cricket as a means of social advancement in England and never played professionally in India, so his impact there was limited. Archive curators' essay built on published biographies (Ross, Bose, Bateman).",
+      "url": "https://www.nationalarchives.gov.uk/explore-the-collection/stories/kumar-sri-ranjitsinhji/"
+    },
+    {
+      "id": "src_ranji_wild1934",
+      "kind": "biography",
+      "title": "Roland Wild, 'The Biography of Colonel His Highness Shri Sir Ranjitsinhji Vibhaji, Maharaja Jam Saheb of Nawanagar' (London, 1934; Internet Archive scan of the Digital Library of India copy; read in the Cambridge and early-cricket chapters, the 1896 Test selection and the 1907-1912 state chapters, and searched by keyword elsewhere). AUTHORISED, ADMIRING BIOGRAPHY, partly drawn from Ranji's own recollections: F. S. Jackson saw him taking on relays of bowlers all day in the Cambridge nets in 1893 and Ranji said 'I must practise endurance'; professionals could not make him keep his front foot down for defence; in March he would bat from eleven to four and was ridiculed for insisting on the best bowlers; elderly critics at Lord's deplored the leg glance; in 1894 he refused offers from two southern counties and chose Sussex partly because they needed new talent; Lord Harris, the MCC president, opposed playing Indians for England and called them 'birds of passage', after which Lancashire picked him for Old Trafford; he said his success owed more to painstaking practice than natural genius; and the 1907-1912 chapters on the state's finances, famine, sanitation and the hospital and school he preferred to a statue. The biographer's own later reputation as an image-maker for Ranji means its flattering parts are not treated as independent.",
+      "url": "https://archive.org/details/in.ernet.dli.2015.80538"
+    },
+    {
+      "id": "src_ranji_fifty1904",
+      "kind": "press",
+      "title": "'Kumar Shri Ranjitsinhji', in Fifty Leaders of British Sport (London, 1904; Internet Archive scan, the profile read in full). CONTEMPORARY MAGAZINE-STYLE PROFILE: says what is not generally appreciated is his untiring application and constant practice, that he is 'essentially the patient and dogged student of whatever he takes up', that his skill at billiards and shooting also rested on careful coaching and assiduous practice, that he handed the Sussex captaincy to C. B. Fry before the 1904 season, and that at one time he 'lived cricket, dreamt cricket, smoked cricket'. Admiring sporting profile of a living sitter.",
+      "url": "https://archive.org/details/fifty-leaders-in-british-sport-1904-2013565"
+    },
+    {
+      "id": "src_ranji_rover1898",
+      "kind": "press",
+      "title": "'Prince Ranjitsinhji: A Character Sketch' by 'Rover', printed in 'With Stoddart's Team in Australia' by Prince Ranjitsinhji (London, James Bowden, 1898; Royal Asiatic Society Bombay copy at the Internet Archive; the sketch read in full). The book is Ranji's own tour account, but the sketch is by a separate journalist who says he met Ranji at Cambridge: praises his modesty, says his Jubilee Book of Cricket needed no collaborator, that he never drank alcohol during a match, kept up winter exercise and was a careful, conscientious cricketer, and reports Ranji's own argued view of W. G. Grace's forward style. Promotional, admiring contemporary sketch inside a self-authored book, so partly self-report.",
+      "url": "https://archive.org/details/india.history.resource.84793"
+    },
+    {
+      "id": "src_ranji_cricketweb",
+      "kind": "press",
+      "title": "Stuart Wark, 'Kumar Shri Ranjitsinhji', Cricket Web feature (5 January 2009; read in full). Modern fan-historian overview: says cricket historians appear unanimous that he was the first to master the leg glance, that F. S. Jackson later admitted his being Indian counted against his inclusion in the 1892 Cambridge side, that he worked diligently on his technique, scored 189 in his first match in Australia in 1897-98, scored 3,159 runs in 1899 as Sussex captain and 3,065 in 1900, never played first-class cricket in India, and was dropped by England after the 1902 series for reasons that are not clear. Secondary, derived from biographies such as Wilde and Ross.",
+      "url": "https://www.cricketweb.net/?p=10123"
+    }
+  ],
+  "rows": {
+    "mastery_orientation": {
+      "score": 66,
+      "confidence": 0.5,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_ranji_fifty1904, src_ranji_rover1898, src_ranji_wild1934, src_ranji_cricketweb | 1888-1904 | contemporary profile, contemporary sketch, authorised biography, modern overview] A 1904 profile says the thing least appreciated about him is his untiring application and constant practice; Wild reports Jackson's recollection of him taking on relays of bowlers all day in 1893 and a March net routine of eleven to four against the best bowlers despite ridicule; the 1898 sketch says he kept up winter exercise and no alcohol during matches; Wild adds that he himself credited painstaking practice more than natural genius. Four sources, but the contemporary pieces are admiring and one rests on his own statement."
+    },
+    "creative_originality": {
+      "score": 64,
+      "confidence": 0.5,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_ranji_wisden1897, src_ranji_wild1934, src_ranji_natarch, src_ranji_cricketweb | 1893-1900 | contemporary almanack, authorised biography, archive essay, modern overview] Wisden in 1897 calls his style quite individual and distinctive; Wild says elderly critics at Lord's deplored the leg glance and that writers called it a stroke of his own invention; the National Archives credits him with an innovative back-foot method and the leg glance. Whether he invented the stroke is not settled in these sources ('credited with'), which keeps the score moderate; the later sources repeat a shared tradition."
+    },
+    "persistence": {
+      "score": 58,
+      "confidence": 0.46,
+      "evidenceType": "inference",
+      "impact": "advantage",
+      "rationale": "[src_ranji_wisden1897, src_ranji_wild1934, src_ranji_natarch | 1892-1896 | contemporary almanack, authorised biography, archive essay] He was kept out of the 1892 Cambridge eleven and given his place in 1893 (Wisden, Jackson's later admission), and was left out of the first Test in 1896 under Lord Harris before the Old Trafford 154 not out (Wild, National Archives). The sources document the obstacles and his continued practice but do not describe how he weighed setbacks; the link to persistence is inferred."
+    },
+    "independent_thinking": {
+      "score": 58,
+      "confidence": 0.44,
+      "evidenceType": "inference",
+      "impact": "dual_edged",
+      "rationale": "[src_ranji_wild1934, src_ranji_wisden1897, src_ranji_rover1898 | 1889-1898 | authorised biography, contemporary almanack, contemporary sketch] Wild says coaches could not persuade him to keep his foot down and play for defence, which he disliked, and that he insisted on the best bowlers and a style that defied the rules; Wisden says his style is individual and no model for others; the 1898 sketch quotes his own argued view of W. G. Grace's forward style. Mostly one authorised biography; the cost side (technical faults that took years to remove) is in the same source."
+    },
+    "adaptability": {
+      "score": 58,
+      "confidence": 0.44,
+      "evidenceType": "inference",
+      "impact": "advantage",
+      "rationale": "[src_ranji_wisden1897, src_ranji_wild1934, src_ranji_cricketweb | 1888-1898 | contemporary almanack, authorised biography, modern overview] Wisden says he arrived at Cambridge with nearly all of the science of the game to learn; Wild describes his habit of backing away from the ball and the years taken to remove it; the modern overview says he adapted his game to English conditions and scored 189 in his first match in Australia. The shift from Indian schoolboy cricket to English first-class batting is documented, but largely by retrospective retelling."
+    }
+  },
+  "localization": {
+    "displayNames": {
+      "ko-KR": "란지트싱지"
+    }
+  },
+  "portrait": {
+    "status": "found",
+    "url": "/portraits/ranjitsinhji-elliott-and-fry-1904.jpg",
+    "width": 542,
+    "height": 1000,
+    "source": "Studio photograph of Kumar Shri Ranjitsinhji at the wicket by Ernest C. Elliott (of Elliott & Fry), a collotype plate printed with the caption 'KUMAR SHRI RANJITSINHJI.' and the credit 'Elliott & Fry' in Fifty Leaders of British Sport (London and New York: John Lane, The Bodley Head, 1904; the preface says the sitters gave special sittings). The book's scan is held at the Internet Archive from the National Sporting Library and Museum copy (fifty-leaders-in-british-sport-1904-2013565). The file is the plate cropped from the Internet Archive page image (leaf 200, 2426 x 3919) and downscaled to 542 x 1000 with no upscaling.",
+    "license": "Public domain by age: first published in London and New York in 1904; photographer Ernest C. Elliott (1873-1910, per the National Portrait Gallery person listing) so UK life-plus-70 expired at the end of 1980, and a work published in the United States in 1904 is in the public domain there (before 1931). The Internet Archive record states the item is in the public domain and may be used without restriction.",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "attribution": "Ernest C. Elliott (Elliott & Fry), portrait of Kumar Shri Ranjitsinhji, in Fifty Leaders of British Sport (John Lane, 1904); Internet Archive scan from the National Sporting Library and Museum (cropped and downscaled).",
+    "attributionUrl": "https://archive.org/details/fifty-leaders-in-british-sport-1904-2013565",
+    "creator": "Ernest C. Elliott (of Elliott & Fry)",
+    "date": "1904 (published; special sitting shortly before)",
+    "kind": "likeness",
+    "sourcePageUrl": "https://archive.org/details/fifty-leaders-in-british-sport-1904-2013565"
+  },
+  "provenance": {
+    "createdAt": "2026-12-02T00:00:00Z",
+    "updatedAt": "2026-12-02T00:00:00Z",
+    "processedBy": "agent",
+    "notes": "portrait_preflight: STRONG (Stage B) / REPLACED: the lead was the 26 August 1897 Vanity Fair caricature by 'Spy' (a lifetime caricature, caption 'Ranji', 654 x 1147 Commons copy); it did not survive as the shipped portrait because it is a stylised caricature, not a photograph, and the photograph fallback (The Sketch 1900, unnamed Cambridge studio) has no named creator. The replacement is a studio photograph by Ernest C. Elliott (of Elliott & Fry) printed as a collotype plate captioned 'KUMAR SHRI RANJITSINHJI.' with the credit 'Elliott & Fry' and a copyright notice in Fifty Leaders of British Sport (London and New York: John Lane, MCMIV = 1904). The preface says the sitters gave special sittings and names Ernest Elliott as the photographer; the profile text of the same book is about Ranjitsinhji, so identity rests on printed caption, credit and the matching biographical text. I read the title page, preface and the profile text in the Internet Archive OCR and viewed the plate page (leaf 200) from the Internet Archive page image; the file is cropped from that page and downscaled 2426 x 3919 -> 542 x 1000 (no upscaling). KIND likeness (a lifetime studio photograph). RIGHTS (age only): first publication London and New York 1904; photographer Ernest C. Elliott, 1873-1910 per the National Portrait Gallery person listing seen in a search result (the NPG page itself is behind a bot wall and was not opened or bypassed), so UK life-plus-70 ran out at the end of 1980; a work published in the United States in 1904 is in the public domain there (before 1931). The National Portrait Gallery holds the Elliott & Fry negatives but the shipped image is a 1904 book plate, not an NPG print, so NPG reproduction terms were not relied on. Holder statement read: the Internet Archive item description says the original is held by the National Sporting Library and Museum and the resource is in the public domain and may be used without restriction, attribution customary. No permission, fee or restricted-reuse term was found; Internet Archive hosting terms were not relied on as the rights basis. CAVEATS: the Internet Archive metadata says 'published in 1929' in its description while the title page says MCMIV (1904); the title page governs, and even a 1929 date would be pre-1931 in the United States. Plate resolution is modest (collotype scan). QID VERIFIED LIVE (2026-12-02, Wikidata API) Q2757835, label 'Ranjitsinhji', description 'Indian cricket player. (1872-1933)', instance of human, born 1872-09-10, died 1933-04-02; no Korean label and no Korean Wikipedia article (Wikidata sitelinks: gu, hi, ja among 18). REGION south_asia; ERA 20th_century (his cricket career 1893-1912); nationality IN. ZERO POLITICS: primary identity is a cricketer. His succession as Jam Sahib of Nawanagar (1907), his role in the Chamber of Princes and the League of Nations, the military rank and the knighthoods are context only and unscored; ruler-era reforms are not scored to him because the National Archives credits the administrator Berthon with the First World War modernisation and the other accounts are the authorised biography. VOCABULARY: occupation athlete; field sport; tags innovator, overcame_adversity; archetype competitive_performer; impact domains athletic, cultural. KO NAME: no Korean Wikipedia title or Wikidata ko label found; 란지트싱지 is a reasoned transliteration (Hindi/Gujarati sinh = singh -> 싱), flagged for lead review. ATTRIBUTION: attributable (dated matches, scorebook records, contemporary 1896-1904 profiles). CANONICAL SIGNIFICANCE SOURCE: Britannica entry, with the 1897 Wisden profile and the National Archives story. READ (7 sources besides Wikidata): Britannica (full); Wisden 1897 profile reprint (full); The National Archives story (full); Roland Wild's 1934 biography (Cambridge, 1896 selection and 1907-1912 chapters, plus keyword searches); Fifty Leaders of British Sport profile (full); 'Rover' character sketch in the 1898 tour book (full); Cricket Web feature (full). Also read for orientation only and not cited: Wikipedia (heavily sourced to Simon Wilde's 1999 biography), ThePrint, The Wire, the V&A Lafayette record, a 1930 TIME note. NOT OPENED (bot walls or not available): ESPNcricinfo pages (403), Papers Past (Incapsula; only a tool summary of the 1933 New Zealand Herald obituary was seen, not cited), Project MUSE, NPG pages (Cloudflare), Wilde's biography, Ross, Sen, Rodrigues, Wisden's own 1934 obituary. PERSPECTIVES: (1) canonical reference entry; (2) contemporary almanack profile; (3) archive curators' essay built on modern scholarship (Bose, Ross, Bateman) with debts and the limits of his Indian role; (4) authorised, admiring 1934 biography; (5) two contemporary admiring profiles (1898, 1904); (6) modern fan-historian overview. NON-SELF BEHAVIOURAL SOURCES: Wisden 1897, the 1904 profile, the National Archives essay; the 1898 sketch sits inside Ranji's own book and Wild relays his recollections, so those are partly self-report. COUNTER-VOICES: Mihir Bose (via the National Archives) that Ranji saw cricket as social advancement in England and did little in India; his debts and unpaid English bills continued after he became ruler; Wisden's own caveat that Grace's 1871 average was higher than his 1896 average. No adversarial biography was available. SELF-CALIBRATION: pre-calibration scores persisted; 6 rows scored, 1 removed (opportunity sensing: one decision, one source family), 5 lowered; see handback. MAJOR ACHIEVEMENT GATE: PASS (two cards: the batting style and season records; the first Indian Test appearance for England); the ruler role is not a card because it is not his defining contribution and the reforms are contested in attribution. CONCENTRATION: all five rows draw on admiring accounts that repeat one tradition about practice, style and the 1896 selection. HANDBACK72 recorded at TGI-r72-scratch handback ranjitsinhji.json."
+  }
+}

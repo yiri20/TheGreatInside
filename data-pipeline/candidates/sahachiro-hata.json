@@ -1,0 +1,172 @@
+{
+  "schemaVersion": "candidate_v1",
+  "processingVersion": "scoring_rubric_v1",
+  "slug": "sahachiro-hata",
+  "status": "evidence_approved",
+  "identity": {
+    "canonicalName": "Sahachiro Hata",
+    "aliases": [
+      "Hata Sahachiro",
+      "Sahachirō Hata",
+      "秦佐八郎"
+    ],
+    "wikidataId": "Q901110",
+    "birthYear": 1873,
+    "deathYear": 1938,
+    "isLiving": false,
+    "era": "20th_century",
+    "nationalityCodes": [
+      "JP"
+    ],
+    "regionCode": "east_asia"
+  },
+  "classification": {
+    "occupationIds": [
+      "scientist",
+      "medical_researcher",
+      "physician"
+    ],
+    "fieldIds": [
+      "medicine",
+      "microbiology"
+    ],
+    "impactDomains": [
+      "medical",
+      "scientific"
+    ],
+    "tagIds": [
+      "detail_oriented",
+      "specialist"
+    ],
+    "archetypeIds": [
+      "scientific_explorer"
+    ],
+    "newTagProposals": []
+  },
+  "sources": [
+    {
+      "id": "src_hata_wikidata",
+      "kind": "wikidata",
+      "title": "Sahachiro Hata (Q901110), verified live via the Wikidata API (2026-12-02): English label 'Sahachiro Hata', description 'Japanese bacteriologist (1873-1938)', instance of human, born 1873-03-23, died 1938-11-22, citizen of Japan, Japanese label 秦佐八郎, Korean label 하타 사하치로 (Korean Wikipedia title the same). Orientation only; not used as support for any row.",
+      "url": "https://www.wikidata.org/wiki/Q901110"
+    },
+    {
+      "id": "src_hata_ehrlichhata",
+      "kind": "archive",
+      "title": "Paul Ehrlich and S. Hata, 'Die experimentelle Chemotherapie der Spirillosen' (Berlin: Julius Springer, 1910; Internet Archive scan of a library copy, read in German: Ehrlich's preface, Hata's chapter 'Experimentelle Grundlage der Chemotherapie der Spirillosen', and Ehrlich's closing remarks). CANONICAL SIGNIFICANCE SOURCE (a contemporary primary document by the two principals): Hata's chapter reports tests of arsenic compounds under Ehrlich's suggestion and direction on relapsing fever, hen spirillosis and syphilis in rabbits, with 606 (dioxydiamidoarsenobenzol) tried on syphilis first because it had worked best on the other two; Ehrlich's preface thanks him and says the favourable result would not have been reached without the exactness of his experiments, and the closing remarks say the chemical part was carried out by Dr Bertheim and the therapeutic-biological part by Dr Hata, and claim the right of inventor for Ehrlich, Bertheim and Hata. Ehrlich also notes that the Hoechst patent of 10 June 1909 speaks only of relapsing fever. Interested parties writing about their own work: Hata's chapter is self-report and Ehrlich's praise is a collaborator's.",
+      "url": "https://archive.org/details/dieexperimentell00ehrl"
+    },
+    {
+      "id": "src_hata_kitasato",
+      "kind": "institution",
+      "title": "Kitasato Shibasaburo Memorial Museum (Kitasato Institute), 'Hata Sahachiro hakase no ryakureki' (chronology of Dr Hata, read in Japanese; an institute founded by his teacher, so admiring). Dated entries: born 23 March 1873 in Mito village, Shimane; adopted into the Hata physician family in 1887; graduated from Okayama's Third Higher School medical department in 1895; entered the Institute for Infectious Diseases in 1898 and began plague research; in 1899 temporary plague-prevention and quarantine duties; Russo-Japanese War service 1904-05; to Germany in 1907 (Koch Institute under Wassermann), to Frankfurt and Ehrlich in 1909; 'discovered Salvarsan (606) together with Ehrlich' in 1910; doctorate 1912; resigned from the state institute and took part in founding the Kitasato Institute in 1914; professor of bacteriology at Keio from 1920; vice-director of the Kitasato Institute 1931; Imperial Academy 1933; died 22 November 1938. Lists research areas as plague, chemotherapy of syphilis, tuberculosis and disinfectants.",
+      "url": "https://www.kitasato.ac.jp/jp/kinen-shitsu/shibasaburo/pupils/hata.html"
+    },
+    {
+      "id": "src_hata_masuda",
+      "kind": "institution",
+      "title": "Masuda City (Shimane), 'Hata Sahachiro hakase no oitachi / nenpyo' (life story and chronology of the local-born scientist, read in Japanese; hometown pride, so admiring). Gives his birth as the eighth son of the Yamane family, adoption by the Hata doctor family at 14, study at the Okayama medical school, joining the Institute for Infectious Diseases under Kitasato in August 1898, the 1910 Salvarsan work with Ehrlich, an anecdote that Ehrlich wrote to Kitasato that it would not have succeeded so quickly without Dr Hata (told without a source, so not used for any row), resignation with Kitasato in November 1914, the 1928 League of Nations Salvarsan standardization conference in Germany, his Imperial Academy membership in 1933 and his death in 1938.",
+      "url": "https://www.city.masuda.lg.jp/soshikikarasagasu/somubu/mitochiikisoumuka/3187.html"
+    },
+    {
+      "id": "src_hata_takeda",
+      "kind": "press",
+      "title": "Yoshifumi Takeda, 'Hata Sahachiro: the discovery of compound 606 (Salvarsan)', Modern Media vol. 60 no. 7 (2014), pp. 232-236, series 'Bacteriologists of the Meiji, Taisho and Showa eras' (Eiken Chemical; PDF read in Japanese; the author is an officer of the Noguchi Hideyo Memorial Society). Secondary article that quotes Hata's own memoir 'Frankfurt no omoide' (printed in Marquardt's 1943 Japanese book on Ehrlich), his 1910 report in the Journal of Bacteriology (Saikingaku Zasshi), his son's account and a 1952 biography by Hata Yachiyo: the 1907 Berlin congress meeting with Ehrlich, Hata's repeated attempts to obtain a place with Ehrlich, his trip to Italy for the rabbit syphilis strain, the difficulty of buying enough male rabbits in Frankfurt, nearly a thousand substances tested, the rabbit result for 606 (spirochetes gone by the next day, sores healed in two to three weeks) and the Wiesbaden meeting of April 1910; also plague work including the 1899 Kobe and 1901 Wakayama outbreaks. Much of it is Hata's own memory, retold.",
+      "url": "https://www.eiken.co.jp/uploads/modern_media/literature/MM1407_02.pdf"
+    },
+    {
+      "id": "src_hata_ndl1940",
+      "kind": "biography",
+      "title": "Dai Nippon Shotokukai, 'Itoku kensho-roku' (Record of honoured virtue), vol. 2 (Tokyo, 1940), entry on Dr Hata Sahachiro, pp. 427-429 (National Diet Library Digital Collections; page images viewed and OCR text read, in Japanese). Posthumous memorial biography with a portrait photograph, a headline calling him the completer of Salvarsan and a one-paragraph portrait of his manner (strict and upright, a scholar to the core, humorous in lectures, blunt, scolded pupils to their faces, a heavy drinker in his prime, fond of reading and chrysanthemum growing). Tribute writing, so admiring; its dates differ slightly from the institute chronologies (for example it dates the resignation from the state institute to 1913).",
+      "url": "https://dl.ndl.go.jp/pid/1072322"
+    },
+    {
+      "id": "src_hata_wellcome",
+      "kind": "institution",
+      "title": "Wellcome Collection, 'When syphilis met its magic bullet' (online story by a Wellcome digital editor, read in full). Says the Salvarsan story is often told through Ehrlich alone, that Hata, working in Ehrlich's Frankfurt laboratory, played a central role by infecting rabbits with syphilis and testing compounds on them, and argues that his contribution has been overlooked because he was not a white European (an interpretive claim by the author, not used for any row). Its date of '1908' for the 606th test conflicts with Hata's own account that he came to Ehrlich in 1909, so that sentence is not used.",
+      "url": "https://wellcomecollection.org/stories/when-syphilis-met-its-magic-bullet"
+    },
+    {
+      "id": "src_hata_nobel",
+      "kind": "award_body",
+      "title": "NobelPrize.org Nomination Archive: record of the 1911 Chemistry nomination of Paul Ehrlich and Sachachiro Hata by Emil Kocher (comment: 'The nomination was divided between P. Ehrlich and S. Hata'), and the archive's person page for Hata listing nominations for Physiology or Medicine in 1912 (by Hayazo Ito) and 1913 (by G. Osawa). He was never awarded a Nobel Prize. The person page also lists him as a nominator in 1951, which cannot be right for a man who died in 1938, so that entry is treated as an archive error.",
+      "url": "https://www.nobelprize.org/nomination/archive/show_people.php?id=3941"
+    },
+    {
+      "id": "src_hata_proto",
+      "kind": "press",
+      "title": "Proto Magazine (Massachusetts General Hospital), 'The Salvarsan Wars' (short feature, 3 May 2010, read in full). Says Hata had found a way to infect rabbits with the syphilis spirochete and tested arsenic compounds that Ehrlich and the chemist Alfred Bertheim had developed, that 606 killed the bacterium but not the rabbits, that after launch some physicians denounced 606 for its side effects, that Ehrlich and Hata were vilified for profiting from what critics called a dangerous drug, that Ehrlich was accused of criminal negligence and exonerated, and that Neosalvarsan replaced Salvarsan in 1912. Popular summary with no references.",
+      "url": "https://protomag.com/infectious-disease/paul-ehrlich-and-the-salvarsan-wars/"
+    }
+  ],
+  "rows": {
+    "detail_orientation": {
+      "score": 64,
+      "confidence": 0.5,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_hata_ehrlichhata, src_hata_ndl1940 | 1909-1910, 1940 | primary book, memorial biography] In his preface to the 1910 book Ehrlich thanks Hata for the brilliant, attentive and scrupulously exact execution of his experiments and says the favourable result would not have been reached without it; Hata's own chapter prints dated protocols for untreated and treated animals (for example a rabbit infected on 8 June 1909, with the state of the cornea noted at each reading). The 1940 memorial entry calls him strict and upright and a scholar to the core. SELF-CALIBRATION (agent): lowered from 70 / 0.56 to 64 / 0.5 because the strongest voice is the collaborator who benefited from the work and the other is a posthumous tribute; the protocols show care but not a comparison with others."
+    },
+    "analytical_rigor": {
+      "score": 62,
+      "confidence": 0.48,
+      "evidenceType": "inference",
+      "impact": "advantage",
+      "rationale": "[src_hata_ehrlichhata, src_hata_takeda | 1909-1910 | primary book, journal article] Hata's chapter says a large number of rabbits must always be inoculated because lesions can heal spontaneously and that only animals with a clearly developed, lasting disease should be used for treatment tests; it prints untreated control animals beside treated ones, and says he tried 606 on rabbit syphilis first because it had worked best on relapsing fever and hen spirillosis (Takeda quotes the same order from his Japanese report). Both sources are Hata's own reports of his method. CONCENTRATION (agent): one source family; lowered from 68 / 0.54 strong inference to 62 / 0.48 inference."
+    },
+    "persistence": {
+      "score": 64,
+      "confidence": 0.5,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_hata_takeda, src_hata_ehrlichhata, src_hata_kitasato | 1898-1910 | journal article, primary book, institute chronology] Takeda quotes Hata's memoir that after Ehrlich's institute answered that it had no place for him he wrote that he would come anyway, and that in Frankfurt he tested nearly a thousand substances; Ehrlich's preface speaks of his tireless zeal; the Kitasato chronology shows plague research from 1898 and a later line of work on syphilis chemotherapy, and Takeda quotes a 1952 biography that he stayed a long time at the 1901 Wakayama outbreak. The accounts of effort are mostly Hata's memories and a collaborator's thanks, and the 'nearly a thousand' figure is his recollection, not a count in Ehrlich's book. CONCENTRATION (agent): lowered from 70 / 0.56 to 66 / 0.52. SELF-CALIBRATION (agent): lowered again to 64 / 0.5 because the effort claims rest on his own memoir."
+    },
+    "proactive_agency": {
+      "score": 62,
+      "confidence": 0.46,
+      "evidenceType": "inference",
+      "impact": "advantage",
+      "rationale": "[src_hata_takeda, src_hata_ehrlichhata | 1907-1909 | journal article, primary book] Takeda quotes Hata's memoir: after meeting Ehrlich at the 1907 Berlin congress he had a colleague write to Ehrlich twice, was told there was no place or money, wrote that he would come regardless and travelled in southern Germany for ten days before calling on him; he also says that when the Japanese government sent him to a Rome conference he used the trip to see the rabbit inoculation method in Italy and bring back a strain (the memoir names Verona, his 1910 chapter names Dr Truffi in Pavia, who showed him the method). Ehrlich's preface says instead that Hata began work with him on Kitasato's recommendation, so the accounts differ on what opened the door. Every instance rests on Hata's own recollection or report. CONCENTRATION (agent): lowered from 68 / 0.52 strong inference to 64 / 0.48 inference. SELF-CALIBRATION (agent): lowered again to 62 / 0.46 because Ehrlich's version credits Kitasato."
+    },
+    "resourcefulness": {
+      "score": 56,
+      "confidence": 0.38,
+      "evidenceType": "inference",
+      "impact": "advantage",
+      "rationale": "[src_hata_takeda, src_hata_ehrlichhata | 1909 | journal article, primary book] Takeda quotes Hata's memoir that male rabbits ran short in Frankfurt and that gathering them from other places took considerable effort; his 1910 chapter says he obtained a keratitis strain from the Imperial Health Office in Berlin and a scrotal strain from Dr Truffi and kept both going at the Speyer House. One memoir remark and one methods note, both his own. CONCENTRATION (agent): lowered from 60 / 0.44 to 56 / 0.38; one source family."
+    },
+    "collaboration": {
+      "score": 58,
+      "confidence": 0.46,
+      "evidenceType": "inference",
+      "impact": "advantage",
+      "rationale": "[src_hata_ehrlichhata, src_hata_takeda, src_hata_kitasato, src_hata_masuda | 1909-1914 | primary book, journal article, institute chronology, city biography] Ehrlich's preface divides the work: the chemical part by Dr Bertheim and the therapeutic-biological part by Dr Hata; Hata's chapter says he worked on Ehrlich's suggestion and under his direction; Takeda quotes his report that the first clinical tests of 606 were entrusted to carefully chosen physicians (Alt at Uchtspringe, Schreiber at Magdeburg); and two chronologies say he left the state institute together with Kitasato in 1914 to help found the Kitasato Institute. The structure of the work is documented; no source describes how he handled disagreement or shared credit. CONCENTRATION (agent): lowered from 62 / 0.5 strong inference to 58 / 0.46 inference because the evidence is a division of labour and an institutional move, not a description of working relationships."
+    }
+  },
+  "localization": {
+    "displayNames": {
+      "ko-KR": "하타 사하치로"
+    }
+  },
+  "portrait": {
+    "status": "found",
+    "url": "/portraits/sahachiro-hata-unknown-1940.jpg",
+    "width": 510,
+    "height": 470,
+    "source": "Photograph of Hata Sahachiro (photographer not named) printed as a round vignette at the head of his memorial entry, under the headline 'Hata Sahachiro, completer of Salvarsan', on page 427 of 'Itoku kensho-roku' vol. 2 (Dai Nippon Shotokukai, Tokyo, 1940), digitised in the National Diet Library Digital Collections (item 1072322, 'internet' access with rights code 'pdm'). Cropped from the Library's IIIF page image (3670 x 2604) to 510 x 470 pixels around the vignette; no resizing or upscaling. The Wikimedia Commons file 'Sahachiro Hata.jpg' (331 x 333) is a smaller extract of the same plate.",
+    "license": "Public domain: photograph by an unknown photographer first published in Japan in 1940 (before 1958, so its Japanese copyright had expired and was not restored in the United States); the National Diet Library item record carries the Public Domain Mark",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "attribution": "Photographer unknown; plate in Itoku kensho-roku vol. 2 (Dai Nippon Shotokukai, 1940); National Diet Library, Japan, Digital Collections (cropped, not resized).",
+    "attributionUrl": "https://dl.ndl.go.jp/pid/1072322",
+    "creator": "Unknown photographer; reproduced in Itoku kensho-roku (Dai Nippon Shotokukai)",
+    "date": "before 1938 (published 1940)",
+    "kind": "likeness",
+    "sourcePageUrl": "https://dl.ndl.go.jp/pid/1072322"
+  },
+  "provenance": {
+    "createdAt": "2026-12-02T00:00:00Z",
+    "updatedAt": "2026-12-02T00:00:00Z",
+    "processedBy": "agent",
+    "notes": "portrait_preflight: PLAUSIBLE (Stage B) / lead did NOT survive: the Stage A/B lead (Wellcome Collection M0013258, Ehrlich and Hata together, tagged CC BY 4.0 on Commons) is contradicted by Wellcome's own catalogue (digital location \"In copyright\", item a 1954 reproduction of a 1910 photogravure) and is also a two-sitter picture; the Popular Science Monthly 1913 two-person plate was not used for the same sitter-by-inference reason. REPLACEMENT: the single-sitter photograph printed at the head of his memorial entry on p. 427 of Itoku kensho-roku vol. 2 (Dai Nippon Shotokukai, Tokyo, 1940), found by searching the National Diet Library Digital Collections for the book that the Commons file Sahachiro Hata.jpg (331 x 333) cites. NDL item 1072322 (read through the NDL item API and IIIF manifest): permission rule internet, rights code pdm (Access Restrictions PDM), search/OAI allowed; NDL reuse page read (images whose Use status is protection-expired are public domain and may be reused freely); the per-page frame record carries no separate status, and I did not read the viewer page, so the pdm label rests on the item record. Cropped from the 3670 x 2604 page image to 510 x 470, no resizing. Identity: the vignette sits directly above the headline naming Dr Hata Sahachiro and his biography runs on pp. 427-429 (page images viewed, OCR read); the facing page belongs to a different entry. Photographer and photograph date unknown (before his death in November 1938). Rights: Japan, photograph by an unknown photographer published in 1940, before 1 January 1958, so public domain; United States, first published in Japan in 1940 and already expired in Japan before the 1996 restoration date, so not restored. KIND likeness. Not used: Commons 1923 Hori Ichiro photo (publication undocumented), Bundesarchiv 1930 group photo (small group picture), Hata Memorial Museum photos. NOT ON NDL Portraits of Modern Japanese Historical Figures (checked the index). PREFLIGHT: QID VERIFIED LIVE (2026-12-02) Q901110 label Sahachiro Hata, description Japanese bacteriologist (1873-1938), human, b. 1873-03-23, d. 1938-11-22, JP, ko label 하타 사하치로. REGION east_asia (Kitasato Shibasaburo, Hideyo Noguchi precedent). ERA 20th_century (his research career is 1898-1938; Noguchi precedent). ATTRIBUTION: attributable; credit for Salvarsan is shared and stated in the cards as follows: Ehrlich conceived and directed the chemotherapy program, Alfred Bertheim made the compounds, Hata carried out the therapeutic-biological testing, and Ehrlich claims the right of inventor for all three in his own book (read in German). Hata did not invent the rabbit syphilis model: he obtained strains from the Imperial Health Office in Berlin and from Dr Truffi in Italy. READ (8 sources besides Wikidata): the 1910 Ehrlich and Hata book (preface, Hata chapter, Ehrlich closing remarks); Kitasato Memorial Museum chronology; Masuda City biography; Takeda 2014 article (PDF text extracted); the 1940 Shotokukai memorial entry (page images and OCR); Wellcome Collection story; Nobel nomination archive records; Proto Magazine feature. Also read but not cited: Daiichi Sankyo company history (says domestic Salvarsan Arsemin came from Keimatsu Shozaemon at the South Manchuria Railway laboratory, which conflicts with the Kitasato chronology claim of a 1915 domestic Salvarsan with Suzuki Umetaro, so no domestic-production card is made), Sanyo Shimbun MEDICA plague profile, a British Journal of General Practice note, a Nature Reviews Drug Discovery editorial that omits Hata and credits Uhlenhuth for the rabbit model, and a 1910s thesis OCR. CONTRADICTIONS: Wellcome dates the 606th test to 1908 (Hata only reached Frankfurt in 1909; Ehrlich cites a 10 June 1909 patent); Takeda quoting Hata names Verona for the Italian visit while the 1910 chapter names Pavia; Ehrlich says Hata came on Kitasato's recommendation while Hata's memoir stresses his own insistence; the resignation from the state institute is 1913 in the 1940 memorial and November 1914 in the chronologies. PERSPECTIVES: principals (Ehrlich, Hata), mentor institute (Kitasato), hometown (Masuda), memorial tribute (1940), secondary journalism (Takeda, Proto), museum story (Wellcome), award body (Nobel archive). NON-SELF BEHAVIOURAL SOURCES: Ehrlich preface (collaborator), the 1940 memorial, Takeda (secondary but quoting Hata). Limits: much of the personal evidence is Hata's own memoir retold by Takeda; no adversarial biography found. ZERO POLITICS: only research and institution-building are used; his Russo-Japanese War service and later council memberships are context. SPARSE 6-row profile by design. SELF-CALIBRATION and concentration lowering recorded in rationales; initial scores in scratch rows_initial.json."
+  }
+}

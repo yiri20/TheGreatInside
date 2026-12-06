@@ -1,0 +1,215 @@
+{
+  "schemaVersion": "candidate_v1",
+  "processingVersion": "scoring_rubric_v1",
+  "slug": "anna-julia-cooper",
+  "status": "evidence_approved",
+  "identity": {
+    "canonicalName": "Anna Julia Cooper",
+    "aliases": [
+      "Anna J. Cooper",
+      "Anna Julia Haywood Cooper",
+      "Anna Haywood Cooper"
+    ],
+    "wikidataId": "Q977118",
+    "birthYear": 1858,
+    "deathYear": 1964,
+    "isLiving": false,
+    "era": "20th_century",
+    "nationalityCodes": [
+      "US"
+    ],
+    "regionCode": "north_america"
+  },
+  "classification": {
+    "occupationIds": [
+      "educator",
+      "writer",
+      "scholar",
+      "activist"
+    ],
+    "fieldIds": [
+      "education",
+      "civil_rights",
+      "literature",
+      "history"
+    ],
+    "impactDomains": [
+      "educational",
+      "social",
+      "literary"
+    ],
+    "tagIds": [
+      "advocate",
+      "communicator",
+      "mentor",
+      "overcame_adversity"
+    ],
+    "archetypeIds": [
+      "social_influencer",
+      "institution_builder"
+    ],
+    "newTagProposals": []
+  },
+  "sources": [
+    {
+      "id": "src_cooper_wikidata",
+      "kind": "wikidata",
+      "title": "Anna J. Cooper (Q977118), verified live via the Wikidata API (2026-12-02): English label 'Anna J. Cooper', description 'African-American author, educator, speaker and scholar (1858-1964)', Korean label 애나 J. 쿠퍼, instance of human, born 1858-08-10, died 1964-02-27, citizenship United States. Orientation only; not used as support for any row.",
+      "url": "https://www.wikidata.org/wiki/Q977118"
+    },
+    {
+      "id": "src_cooper_sep",
+      "kind": "institution",
+      "title": "Stanford Encyclopedia of Philosophy, 'Anna Julia Cooper' (peer-reviewed scholarly entry, first published 2015, revised 2025; read in full including the biographical sketch and the sections on A Voice from the South, the dissertation and her reception). CANONICAL SIGNIFICANCE SOURCE: A Voice from the South (1892) as an early book-length analysis of the position of Black women in the United States (the 'woman question' and the 'race problem'), her 1925 Sorbonne dissertation on French attitudes to slavery in the Revolution, her years as principal of M Street High School in Washington, D.C. (appointed 2 January 1902, not reappointed in 1906 after a controversy in which Louise Daniel Hutchinson argues the white director of Washington's high schools played a part), the sixty-day recall and Library of Congress research that preceded her 1925 defence, and her work for the Colored Settlement House, the first Black YWCA branch in Washington and the club movement. Scholarly and admiring; the biographical sketch leans on Hutchinson's biography and on Cooper's own memoir The Third Step.",
+      "url": "https://plato.stanford.edu/entries/anna-julia-cooper/"
+    },
+    {
+      "id": "src_cooper_gale",
+      "kind": "biography",
+      "title": "Gale reference biographies of Anna Julia Cooper on Encyclopedia.com: the Contemporary Black Biography entry by Carol Brennan and a second Gale entry titled 'Annie Cooper' (both read in full on one page). Education at St. Augustine's Normal School, Oberlin (1884, 1887/1888), teaching at Wilberforce and in Washington, the 1892 book, speeches from 1893 to 1900 including the Pan-African Conference in London, the M Street principalship ended in 1906 after a dispute over the curriculum for 'colored' schools, summers at the Guilde Internationale and Columbia, the telegram that recalled her from Paris in 1924 and the second thesis completed at home, the Sorbonne defence on 23 March 1925 and later work with Frelinghuysen University. Reference biographies drawn from Hutchinson, Notable American Women and Cooper's own writing; the two entries differ on her principalship dates (1901 or 1902) and on how her age at the doctorate is given.",
+      "url": "https://www.encyclopedia.com/people/history/historians-miscellaneous-biographies/annie-cooper"
+    },
+    {
+      "id": "src_cooper_nps",
+      "kind": "institution",
+      "title": "U.S. National Park Service, 'Dr. Anna Julia Cooper' people profile (read in full, with footnotes citing Hutchinson, Keller, Bailey and Carey): petitioned for admission to all courses at St. Augustine's including those offered only to boys; wrote to the Oberlin president to ask to attend tuition-free and was admitted; founding member and corresponding secretary of the Colored Women's League of Washington (1892); delegate who read a paper on organization at the 1895 national conference of colored women and chaired a committee studying the Georgia convict system, lynching and related matters; co-founder of the Colored Settlement House; fired as principal in 1906 by a board of Booker T. Washington's supporters; Sorbonne doctorate in 1925; offered her own home to Frelinghuysen University free of charge. Government institutional biography, admiring, citing the same scholarship as the other biographies.",
+      "url": "https://www.nps.gov/people/dr-anna-julia-cooper-1859-1964.htm"
+    },
+    {
+      "id": "src_cooper_nwhm",
+      "kind": "institution",
+      "title": "National Women's History Museum, 'Anna Julia Cooper' biography by Shay Dawson (read in full): early protests for access to Greek and Latin at St. Augustine's, Oberlin, her college-preparatory work at M Street and the students who went on to Yale, Mount Holyoke, Brown and Harvard, the Guilde Internationale and Columbia, adopting her brother's five grandchildren, the Sorbonne doctorate, Frelinghuysen University, and the YWCA and YMCA branches for Black members. Museum biography based largely on the NPR 2015 report, NMAAHC and Episcopal Archives pages (so not independent of them); it says she 'refused and promptly resigned' in 1906 and gives her age at the doctorate as 65, both of which differ from the other sources and are not repeated.",
+      "url": "https://womenshistory.org/education-resources/biographies/anna-julia-cooper"
+    },
+    {
+      "id": "src_cooper_npr",
+      "kind": "press",
+      "title": "NPR, 'A Child Of Slavery Who Taught A Generation' by Karen Grigsby Bates, Morning Edition, 12 March 2015 (transcript read in full; 50 Great Teachers series). Independent journalistic and historical voices: Alison Stewart (author of a history of Dunbar High School) on Cooper's battles with the all-white, all-male Board of Education over vocational training versus an academic course, Dana Goldstein (historian of teaching) on the public accusation of sexual impropriety with her nephew that she calls 'probably untrue' and says was 'really about what she stood for', the school's present principal crediting Cooper with its prestige, and Dunbar's early graduates going to Harvard, Yale and Dartmouth. Radio report; its account of the end of her principalship ('forced to resign') differs in wording from the reference biographies.",
+      "url": "https://www.npr.org/transcripts/385176497"
+    },
+    {
+      "id": "src_cooper_nchof",
+      "kind": "institution",
+      "title": "North Carolina Hall of Fame, 'Anna Julia Cooper' biography (read in full; a scholarly-style summary quoting Cooper's 1909 letter as printed in Hutchinson): the 1867 entry to St. Augustine's and her petition for the advanced classical courses, the 1896 founding of the National Association of Colored Women's Clubs, success in sending M Street students to Yale, Harvard, Brown and Oberlin, removal in 1906 for what she called her 'courageous revolt' against a 'lower colored curriculum', her 1909 letter ('my head was lost in the fray'), the immediate pursuit of a doctorate, the Sorbonne dissertation described as 'deeply archival', the Frelinghuysen University presidency, and at least 28 newspaper articles after retirement. State institutional biography, admiring, drawing on Hutchinson and on Cooper's own letters.",
+      "url": "https://nclhof.org/?p=1144"
+    },
+    {
+      "id": "src_cooper_voice",
+      "kind": "archive",
+      "title": "Anna J. Cooper, A Voice from the South (Xenia, Ohio: The Aldine Printing House, 1892), electronic edition from the University of North Carolina at Chapel Hill, Documenting the American South (title page, copyright page and frontispiece read; text read in part). PRIMARY SOURCE and the sitter's own work: the title page, the copyright notice 'COPYRIGHT 1892 BY ANNA JULIA COOPER', and a frontispiece portrait signed in facsimile 'Yours sincerely, A. J. Cooper'. Self-authored; used only for the portrait and for the book's existence and date, not as behavioural evidence for any row.",
+      "url": "https://docsouth.unc.edu/church/cooper/cooper.html"
+    }
+  ],
+  "rows": {
+    "persistence": {
+      "score": 76,
+      "confidence": 0.6,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_cooper_sep, src_cooper_gale, src_cooper_nps, src_cooper_nchof | 1867-1925 | scholarly entry, reference biography, institutional biographies] She stayed at St. Augustine's for about fourteen years while also tutoring and teaching, worked her way through Oberlin as a widow, and pursued the doctorate from 1911 (Paris summers, Columbia from 1914) through 1925 while teaching full time and raising five children; when the school gave her sixty days to return from her leave in 1924 she returned and finished the thesis from Washington with evening and weekend research at the Library of Congress, then defended in March 1925. Several distinct episodes over five decades, but the sources share one lineage (Hutchinson's biography and Cooper's own memoir The Third Step). SELF-CALIBRATION (agent): lowered from 78 / 0.66 documented to 76 / 0.60 strong_inference because the 1924 episode and the doctorate narrative come through the same biography-and-memoir family."
+    },
+    "conflict_tolerance": {
+      "score": 68,
+      "confidence": 0.56,
+      "evidenceType": "strong_inference",
+      "impact": "dual_edged",
+      "rationale": "[src_cooper_gale, src_cooper_nps, src_cooper_npr, src_cooper_sep, src_cooper_nchof | 1901-1906 | reference biography, institutional biographies, radio report, scholarly entry] As principal she kept an academic and classical course against a school board that favoured vocational training, and in 1906 she was removed or not reappointed after a public controversy; the sources agree on the clash over the curriculum but differ on its exact cause and outcome (disputed curriculum, charges about teachers and students, pressure from Booker T. Washington's supporters, 'forced to resign'). The cost to her was real, so impact is dual-edged. SELF-CALIBRATION (agent): lowered from 72 / 0.62 to 68 / 0.56 because the sources disagree on the circumstances and the main account of her motives is her own 1909 letter as printed by Hutchinson."
+    },
+    "independent_thinking": {
+      "score": 70,
+      "confidence": 0.54,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_cooper_sep, src_cooper_nps, src_cooper_nchof, src_cooper_gale | 1891-1900 | scholarly entry, institutional biographies, reference biography] She argued for collegiate rather than only vocational education against the view associated with Booker T. Washington, and in her essay 'Woman Versus the Indian' she answered an essay by Ann Shaw that set women's rights against the rights of American Indians, rejecting that framing; the scholarly entry also notes she criticised both white women's racism and Black men's sexism. The main evidence is her own published essays as read by the scholars, so the row rests on interpretation of her writing rather than on independent accounts of how she reasoned. SELF-CALIBRATION (agent): lowered from 74 / 0.60 to 70 / 0.54 because the position-taking is known mostly from her own essays and one scholarly reading of them."
+    },
+    "social_assertiveness": {
+      "score": 70,
+      "confidence": 0.56,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_cooper_nps, src_cooper_nchof, src_cooper_gale, src_cooper_sep | 1870s-1900 | institutional biographies, reference biography, scholarly entry] As a student at St. Augustine's she petitioned for access to the advanced classical courses reserved for boys (NPS, NCHOF, NWHM), at Oberlin she asked the college president for free tuition and was admitted, and she spoke at the 1893 Congress of Representative Women before a mostly white audience under the title 'I speak for the colored women of the South' and at the 1900 Pan-African Conference. Several distinct episodes in different settings."
+    },
+    "impact_motivation": {
+      "score": 76,
+      "confidence": 0.6,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_cooper_nps, src_cooper_gale, src_cooper_sep, src_cooper_nwhm, src_cooper_npr | 1887-1942 | institutional biographies, reference biography, scholarly entry, radio report] Her working life was organised around education for Black students and adults: she raised a scholarship fund among her staff for M Street students, co-founded the Colored Settlement House, helped open Black YWCA and YMCA branches, led Frelinghuysen University for working adults and offered her own home as its site free of charge (NPS). The same concern appears in her 1892 book. SELF-CALIBRATION (agent): lowered from 80 / 0.66 to 76 / 0.60 because several of the actions (the scholarship fund, the free use of her home) are reported by only one or two sources from the Hutchinson lineage, and the motive is partly her own stated one."
+    },
+    "proactive_agency": {
+      "score": 74,
+      "confidence": 0.6,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_cooper_nps, src_cooper_nchof, src_cooper_sep, src_cooper_nwhm | 1892-1930 | institutional biographies, scholarly entry] She founded or co-founded the Colored Women's League of Washington (1892), the Colored Settlement House, the first Black YWCA branch in the city and the Washington Negro Folklore Society, helped found the National Association of Colored Women's Clubs, and served on the executive committee of the 1900 Pan-African Conference (NWHM). Several separate initiatives named by independent institutional pages, though they cite a common body of scholarship."
+    },
+    "leadership_drive": {
+      "score": 66,
+      "confidence": 0.52,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_cooper_gale, src_cooper_nps, src_cooper_sep, src_cooper_npr | 1895-1942 | reference biography, institutional biographies, scholarly entry, radio report] She took on formal leadership repeatedly: principal of M Street (only the second woman principal in the District's system, per Gale), chair of a committee of the 1895 national federation, and president of Frelinghuysen University. The sources document the posts but little of how she sought them, so the score stays moderate."
+    },
+    "collaboration": {
+      "score": 60,
+      "confidence": 0.5,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_cooper_nps, src_cooper_nchof, src_cooper_gale, src_cooper_sep | 1892-1900 | institutional biographies, reference biography, scholarly entry] She worked inside organised groups with other Black women reformers (Colored Women's League alongside Mary Church Terrell, Ida B. Wells and Charlotte Forten Grimke per NPS; the national federation), organised fundraising with her teaching staff, and moved in a circle of Washington intellectuals including the Grimkes and Alexander Crummell. Documented participation, with little on how she handled disagreement within these groups."
+    },
+    "persuasiveness": {
+      "score": 62,
+      "confidence": 0.46,
+      "evidenceType": "inference",
+      "impact": "advantage",
+      "rationale": "[src_cooper_nps, src_cooper_npr, src_cooper_nchof | 1893-1906 | institutional biographies, radio report] The Women's Era, reporting on the 1895 conference, described her as 'calm thoughtful, analytical' and 'a woman to mould opinion' (NPS), she was invited to speak at national gatherings, and the journalist and Dunbar historian Alison Stewart describes her argument (NPR) to elite colleges that qualified Black candidates existed and that she had trained them; her students were admitted to Harvard, Yale and Dartmouth. SELF-CALIBRATION (agent): lowered from 66 / 0.52 strong_inference to 62 / 0.46 inference because the evidence is mostly outcome (invitations, admissions) and one newspaper description, not documented moments of persuading a specific audience."
+    },
+    "mastery_orientation": {
+      "score": 70,
+      "confidence": 0.54,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_cooper_gale, src_cooper_sep, src_cooper_nps, src_cooper_nchof | 1881-1925 | reference biography, scholarly entry, institutional biographies] She trained in Latin, Greek, mathematics and modern languages, completed Oberlin degrees (a bachelor's in 1884 and a master's in 1887 or 1888), attended the Guilde Internationale for three summers (1911-1913) and Columbia for summers from 1914, translated Le Pelerinage de Charlemagne, and earned a Sorbonne doctorate at about 66 on a dissertation described as a deeply archival study. She kept deepening her formal training for more than forty years. SELF-CALIBRATION (agent): lowered from 74 / 0.60 to 70 / 0.54 because the drive to master a field is inferred from the degrees and courses; no source describes her own account of studying for its own sake."
+    },
+    "resourcefulness": {
+      "score": 64,
+      "confidence": 0.5,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_cooper_nps, src_cooper_sep, src_cooper_gale | 1881-1942 | institutional biography, scholarly entry, reference biography] She asked Oberlin's president for free tuition as a widow and kept teaching to support herself, later transferred her Columbia credits to the Sorbonne when she could not meet Columbia's residency rule, researched the thesis at the Library of Congress evenings and weekends, and let Frelinghuysen University use her home when it needed a site (NPS). SELF-CALIBRATION (agent): lowered from 68 / 0.54 to 64 / 0.50 because the Oberlin request and the offer of her home rest on a single institutional page."
+    },
+    "adaptability": {
+      "score": 66,
+      "confidence": 0.52,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_cooper_nchof, src_cooper_gale, src_cooper_sep, src_cooper_nps | 1906-1925 | institutional biographies, reference biography, scholarly entry] After losing the principalship in 1906 she took a post at Lincoln Institute in Missouri, began pursuing a doctorate at once, and returned to M Street as a teacher by 1910 or 1911; when the school recalled her from Paris in 1924 she changed plan, returned and completed a new thesis from Washington. Two documented changes of course after setbacks, from sources sharing one lineage."
+    }
+  },
+  "localization": {
+    "displayNames": {
+      "ko-KR": "애나 J. 쿠퍼"
+    }
+  },
+  "portrait": {
+    "status": "found",
+    "url": "/portraits/anna-julia-cooper-unknown-1892.jpg",
+    "width": 677,
+    "height": 900,
+    "source": "Halftone frontispiece portrait of Anna Julia Cooper in her own book A Voice from the South (Xenia, Ohio: The Aldine Printing House, 1892), under a facsimile signature reading 'Yours sincerely, A. J. Cooper'. The file is cropped from the Internet Archive page image (2377 x 3894 pixels) of the copy digitised from the Wellesley College Library (Elbert collection, Boston Library Consortium, identifier voicefromsouth00coop), cropped to the picture and downscaled to 677 x 900 with no upscaling. The copyright page of the same copy reads 'Copyright 1892 by Anna Julia Cooper'. The same frontispiece is in the University of North Carolina Documenting the American South edition. The photographer is not identified.",
+    "license": "Public domain in the United States: published in Xenia, Ohio in 1892 (before 1931); the photographer is unidentified; the Internet Archive record states no rights of its own; Wellesley College's library guide says out-of-copyright items are scanned and posted online; the UNC electronic edition carries a 'No Copyright in US' statement for the digitised book",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "attribution": "Unidentified photographer, frontispiece portrait of Anna Julia Cooper in A Voice from the South (Xenia, Ohio: The Aldine Printing House, 1892), signed in facsimile 'A. J. Cooper'. Scan of the Wellesley College Library copy at the Internet Archive; cropped and downscaled.",
+    "attributionUrl": "https://archive.org/details/voicefromsouth00coop",
+    "creator": "Unidentified photographer (halftone printed by The Aldine Printing House, Xenia, Ohio, in the sitter's own book)",
+    "date": "published 1892 (photograph from the sitter's lifetime, undated)",
+    "kind": "likeness",
+    "sourcePageUrl": "https://archive.org/details/voicefromsouth00coop"
+  },
+  "provenance": {
+    "createdAt": "2026-12-02T00:00:00Z",
+    "updatedAt": "2026-12-02T00:00:00Z",
+    "processedBy": "agent",
+    "notes": "portrait_preflight: PLAUSIBLE (Stage B) / LEAD SURVIVED, UPGRADED: the lead was the 1892 frontispiece of A Voice from the South via the 286 x 383 Commons copy and the UNC edition; I replaced the low-resolution copy with the full page image of the first edition in the Wellesley College Library copy at the Internet Archive (2377 x 3894 page, cropped and downscaled to 677 x 900). The frontispiece carries a facsimile signature 'Yours sincerely, A. J. Cooper', which settles sitter identity (the book's author), and the copyright page of that copy reads 'Copyright 1892 by Anna Julia Cooper'. Photographer unidentified. Rights basis: US publication 1892, so public domain by age in the source country and the United States; the Internet Archive record and the Wellesley guide make no restriction, and Commons' 'copyright holder: Anna J. Cooper' is a descriptive field, not a live claim. The Library of Congress C. M. Bell Studio photograph (c.1902) was not used because loc.gov returned 403 and its creator and date were inconsistent. KIND likeness. Not used: BlackPast and Smithsonian images. PREFLIGHT: QID VERIFIED LIVE (2026-12-02, Wikidata API) Q977118, label 'Anna J. Cooper', human, born 1858-08-10, died 1964-02-27, citizenship US; ko label 애나 J. 쿠퍼; no Korean Wikipedia article (sitelinks: en, de). REGION north_america, ERA 20th_century (principalship, doctorate and public career from 1900 to 1942), nationality US. VOCABULARY: occupations educator, writer, scholar, activist; fields education, civil_rights, literature, history; tags advocate, communicator, mentor, overcame_adversity; archetypes social_influencer, institution_builder; impact domains educational, social, literary. ATTRIBUTION: attributable (extensive scholarship, her own books and speeches, school records cited by several biographers). CANONICAL SIGNIFICANCE SOURCE: Stanford Encyclopedia of Philosophy entry. READ (8 sources besides Wikidata): SEP (full), Gale entries on Encyclopedia.com (full), NPS profile (full), NWHM (full), NPR transcript (full), North Carolina Hall of Fame (full), UNC edition of A Voice from the South (title pages, copyright page, frontispiece), BlackPast (read, not cited). Not opened: Hutchinson's 1981 biography (borrow-only at the Internet Archive), Cooper's The Third Step, Keller 1999, Britannica and NMAAHC (403 or empty). PERSPECTIVES: scholarly philosophy entry; reference biography; government and museum institutional biographies; independent journalism and historian commentary (NPR). Non-self behavioural sources: all except the book itself, but most share one lineage (Hutchinson's biography and Cooper's own writings). CONTRADICTIONS AND LIMITS: principalship start 1901 (NPS, Gale CBB, NCHOF) versus 2 January 1902 (SEP, Gale 'Annie Cooper'); end of principalship described as fired (NPS), dropped (Gale), not reappointed after a controversy over charges about teachers and students (SEP), forced to resign (NPR) and 'refused and promptly resigned' (NWHM); age at doctorate 65, 66 or 67; the thesis details differ slightly between sources. The cards avoid the disputed details. Her first-edition photograph is 1892 but undated. Her views are known largely from her own essays; no adversarial biography was found. MAJOR ACHIEVEMENT GATE: cards (1) A Voice from the South, (2) the M Street principalship, (3) the Sorbonne doctorate; her club and settlement work is covered in the rows. SELF-CALIBRATION: 12 rows scored; 7 lowered (persistence, conflict tolerance, independent thinking, impact motivation, mastery orientation, persuasiveness, resourcefulness). No row raised."
+  }
+}

@@ -1,0 +1,190 @@
+{
+  "schemaVersion": "candidate_v1",
+  "processingVersion": "scoring_rubric_v1",
+  "slug": "yoshioka-yayoi",
+  "status": "evidence_approved",
+  "identity": {
+    "canonicalName": "Yoshioka Yayoi",
+    "aliases": [
+      "Yayoi Yoshioka",
+      "Yoshioka Yayoi (Washiyama Yayoi)",
+      "吉岡彌生",
+      "吉岡弥生"
+    ],
+    "wikidataId": "Q3138424",
+    "birthYear": 1871,
+    "deathYear": 1959,
+    "isLiving": false,
+    "era": "20th_century",
+    "nationalityCodes": [
+      "JP"
+    ],
+    "regionCode": "east_asia"
+  },
+  "classification": {
+    "occupationIds": [
+      "physician",
+      "teacher"
+    ],
+    "fieldIds": [
+      "medicine",
+      "education"
+    ],
+    "impactDomains": [
+      "medical",
+      "educational",
+      "social"
+    ],
+    "tagIds": [
+      "founder",
+      "advocate",
+      "organizer"
+    ],
+    "archetypeIds": [
+      "organizational_leader",
+      "social_influencer"
+    ],
+    "newTagProposals": []
+  },
+  "sources": [
+    {
+      "id": "src_yoshioka_wikidata",
+      "kind": "wikidata",
+      "title": "Yoshioka Yayoi (Q3138424), verified live via the Wikidata API (2026-12-02): label in Japanese 吉岡彌生, English description 'Japanese activist and physician (1871-1959)', born 29 April 1871, died 22 May 1959, instance of human, citizen of Japan, Korean label 요시오카 야요이 (no Korean Wikipedia article; sitelinks are English and Japanese only). Orientation only; not used as support for any row.",
+      "url": "https://www.wikidata.org/wiki/Q3138424"
+    },
+    {
+      "id": "src_yoshioka_ndl",
+      "kind": "institution",
+      "title": "National Diet Library, Japan, 'YOSHIOKA Yayoi', Portraits of Modern Japanese Historical Figures (English and Japanese pages read, short biography). CANONICAL SIGNIFICANCE SOURCE: calls her an educator and doctor who entered the Saisei Gakusha medical school in 1889, received a medical licence in 1892, opened the Tokyo Shisei hospital in 1897, founded the Tokyo Women's Medical School (later Tokyo Women's Medical University) in 1900, and made every effort to educate women doctors and give them job training; says she held a post in the Patriotic Women's Association during the Second World War, was purged from public posts after the war and became head of the university after the purge ended (it gives 1951 for that, the university gives 1952). Short national-library biography.",
+      "url": "https://www.ndl.go.jp/portrait/e/datas/6045/"
+    },
+    {
+      "id": "src_yoshioka_twmu",
+      "kind": "institution",
+      "title": "Tokyo Women's Medical University (Japanese pages read): 'Message from the Founder' (excerpt from her own 1958 article), 'Founder's Path' (dated chronology of her life), 'Founding Spirit and University Philosophy' and the Archives and Yoshioka Yayoi Memorial Room page. The 1958 statement gives her own reasons for founding the school and says she refused to give up women-only medical education after the war; the chronology lists, among other dates, the women medical students' discussion group formed in 1889, the founding in 1900, school principal from 1907, chair of the Japan Medical Women's Association from 1920, membership of the Advisory Committee on Education in 1937, a 1939 inspection of maternal-protection work and medical education abroad, and head of the university from 1952. The chronology does not mention the post-war purge. Institutional, admiring page of the university she founded; the statement is her own.",
+      "url": "https://www.twmu.ac.jp/univ/about/history.php"
+    },
+    {
+      "id": "src_yoshioka_watanabe",
+      "kind": "institution",
+      "title": "Yoko Watanabe, 'Women, Work, and Education in Modern Japan: An observation of the career life and the social role of Yayoi Yoshioka', Lifelong Education and Libraries No. 11 (2011), Graduate School of Education, Kyoto University (scholarly paper; PDF read in full). Independent academic analysis, drawing on her articles and the university's histories: covers her schooling at Saisei Gakusha and the women students' demands there, the founding of the school in 1900 with her husband's help, her own funds spent and many visits to the Ministry of Education before designation in 1912 and the exam-free licence of 1920, the argument that women doctors would ruin the nation, her more than 700 articles and 21 books, her chairs and posts including the Advisory Committee on Education, and her leading role in wartime mobilisation of young women, which the author says was strongly supportive of Imperial Japan's expansion; says she was purged after the war, that feminist historians have criticised her, and that the paper does not excuse her wartime responsibility.",
+      "url": "https://repository.kulib.kyoto-u.ac.jp/handle/2433/152094"
+    },
+    {
+      "id": "src_yoshioka_hou",
+      "kind": "institution",
+      "title": "Haiying Hou, 'Yoshioka Yayoi's Womanhood: Women, Health, and the State in Pre-war Japan', PhD thesis, University of Auckland (2021) (catalogue record and abstract read; the full text is access-restricted and was not read). Independent scholarly abstract: calls her a doctor, founder of the first Japanese women's medical school, women's-rights activist and holder of key positions in government groups during the Second World War; says she was purged from public office and the education sector from 1947 to 1951 for her enthusiastic support for the war under SCAP, and that the thesis examines her popular-magazine advice on women's health and how women gained agency under state health policy.",
+      "url": "https://researchspace.auckland.ac.nz/handle/2292/56363"
+    },
+    {
+      "id": "src_yoshioka_archives",
+      "kind": "institution",
+      "title": "National Archives of Japan, online exhibition 'Women who shine across the ages', Part 1, section 'Yoshioka Yayoi: training women doctors' (Japanese page read). Says she studied at Saisei Gakusha from 1889, passed the medical licensing examination in 1892 as the 27th woman doctor in Japan, married Yoshioka Arata in 1895, opened the Tokyo Shisei hospital in 1897, founded Japan's first training institution for women doctors in 1900 after Saisei Gakusha stopped admitting women, and that the school became a specialist school in 1912 and a designated school in 1920 with exam-free licensing; adds that students gave free summer medical examinations as part of their training.",
+      "url": "https://www.archives.go.jp/exhibition/digital/woman/contents/06.html"
+    },
+    {
+      "id": "src_yoshioka_kotobank",
+      "kind": "biography",
+      "title": "Kotobank (Japanese reference aggregator; page read) with three entries on 'Yoshioka Yayoi': Digital Daijisen (Shogakukan), Nihon Daihyakka Zensho / Nipponica (by Nagatoya Yoji) and the Dictionary of Twentieth-Century Japanese People (Nichigai Associates, 2004). Reference-biography family: says she founded the Tokyo Women's Medical School in 1900, founded the magazine Joikai in 1905, held several wartime posts in women's organisations and the national youth federation, was purged from public posts from 1947 to 1951 and became head of the university in 1952; Nipponica lists Kanzaki Kiyoshi's 1941 'Yoshioka Yayoi den' and Takami Kimie's 1960 'Yoshioka Yayoi' as sources, so these entries draw on the same biographical tradition.",
+      "url": "https://kotobank.jp/word/%E5%90%89%E5%B2%A1%E5%BC%A5%E7%94%9F-22126"
+    },
+    {
+      "id": "src_yoshioka_gale",
+      "kind": "biography",
+      "title": "Dictionary of Women Worldwide (Gale), 'Yoshioka, Yayoi (1871-1959)', Encyclopedia.com (short entry read in full). Says she founded Japan's first medical school for women, merged her medical clinic, where she trained women students, with her husband's German-language academy in 1900 to form the Tokyo Women's Medical Institute, ran a hospital, took part in government organisations and received the Fujin Bunka Sho in 1955; its figures of a 53-year presidency and more than 7,000 women doctors are not used here because the university's own chronology dates the principalship from 1907.",
+      "url": "https://www.encyclopedia.com/women/dictionaries-thesauruses-pictures-and-press-releases/yoshioka-yayoi-1871-1959"
+    }
+  ],
+  "rows": {
+    "proactive_agency": {
+      "score": 76,
+      "confidence": 0.66,
+      "evidenceType": "documented",
+      "impact": "advantage",
+      "rationale": "[src_yoshioka_twmu, src_yoshioka_archives, src_yoshioka_watanabe, src_yoshioka_ndl | 1889-1900 | university chronology, national archives exhibition, scholarly paper, national library biography] As a student at Saisei Gakusha she formed a discussion group of women medical students in 1889 (university chronology), and Watanabe says she took the lead when the women students submitted demands for better conditions to the school; when the school stopped admitting women in 1900 she founded a medical school for women the same year in a room of her own hospital (the National Archives of Japan, the university, the National Diet Library and Watanabe all give the founding). The acts are well documented, but the sources share one standard biographical tradition and the reasons come largely from her own later statement, so the score is capped below the top band."
+    },
+    "persistence": {
+      "score": 70,
+      "confidence": 0.56,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_yoshioka_watanabe, src_yoshioka_twmu, src_yoshioka_archives | 1900-1958 | scholarly paper, university pages (her own 1958 statement), national archives exhibition] Watanabe records that graduates could not practise on graduation until the school became a designated specialist school, that she spent her own funds on buildings, equipment and staff and called on the Ministry of Education many times while officials were unwilling to accept the application, until designation in 1912 and the exam-free licence of 1920 (the National Archives confirm the 1920 status); her 1958 statement on the university's site says she kept to women-only medical education after the war despite advice from many quarters. The long campaign rests chiefly on one scholar and her own account, so it is a strong inference rather than documented."
+    },
+    "leadership_drive": {
+      "score": 70,
+      "confidence": 0.56,
+      "evidenceType": "strong_inference",
+      "impact": "dual_edged",
+      "rationale": "[src_yoshioka_twmu, src_yoshioka_watanabe, src_yoshioka_kotobank | 1907-1959 | university chronology, scholarly paper, reference biography] She was principal of the school from 1907, chair of the Japan Medical Women's Association from 1920 and the first woman on the Advisory Committee on Education in 1937 (university chronology), chief director of the national federation of young women's groups from 1935 (Watanabe) and held several leading posts in wartime women's organisations (biographical dictionary). Many posts came by appointment or invitation, offices are not the same as wanting to lead, and Watanabe's detail that she attended a special committee as an observer and asked leave to speak is a single account; dual-edged because the same posts carried her into wartime mobilisation."
+    },
+    "impact_motivation": {
+      "score": 68,
+      "confidence": 0.54,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_yoshioka_twmu, src_yoshioka_watanabe, src_yoshioka_ndl | 1900-1958 | university pages (her own 1958 statement), scholarly paper, national library biography] Her 1958 statement says she founded the school to raise women's then low social standing by giving them the economic means of a profession, and that her thinking began from women rather than from medicine; Watanabe likewise reads her many activities as pursued to win status and social power for women doctors, and the National Diet Library says she made every effort to educate women doctors. The aim is stated mainly by herself and one scholar, so the row stays moderate."
+    },
+    "conflict_tolerance": {
+      "score": 62,
+      "confidence": 0.5,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_yoshioka_watanabe, src_yoshioka_twmu | 1889-1952 | scholarly paper, university pages] Watanabe says that as head of the school she met the argument that women doctors would ruin the nation again and again, including speeches by guests at the first graduation ceremony in 1908 and a 1912 article titled 'Women doctors would ruin the country' written in answer to her speech to the Meiji Medical Society, and that ministry officials long resisted her application; her 1958 statement says she kept a women-only school after the war against advice from many quarters. The opposition and her continuing is documented, but how she handled open confrontation comes from one scholar and her own account."
+    },
+    "persuasiveness": {
+      "score": 60,
+      "confidence": 0.46,
+      "evidenceType": "inference",
+      "impact": "dual_edged",
+      "rationale": "[src_yoshioka_watanabe, src_yoshioka_ndl | 1906-1943 | scholarly paper, national library biography] Watanabe counts more than 700 articles in 36 journals and 21 books, says she argued for women's work on medical and economic grounds in a 1917 book chapter, and says her four speeches to the Advisory Committee on Education were received warmly; the scholar also notes she used these channels to press state policy on women. Volume and reception are not proof of persuading anyone, nearly everything comes from one paper, and the same skill served wartime mobilisation, so it is scored as an inference and as dual-edged."
+    },
+    "social_assertiveness": {
+      "score": 58,
+      "confidence": 0.44,
+      "evidenceType": "inference",
+      "impact": "advantage",
+      "rationale": "[src_yoshioka_watanabe | 1912-1939 | scholarly paper] Watanabe records that she made a speech at a general meeting of the Meiji Medical Society (answered in print in 1912) on the need to train women doctors, spoke four times at the Advisory Committee on Education and asked special permission for an extra speech on youth organisations. This is one scholar's account of public speaking, with no independent description of her manner, so the score stays near the middle."
+    },
+    "resourcefulness": {
+      "score": 62,
+      "confidence": 0.5,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_yoshioka_twmu, src_yoshioka_gale, src_yoshioka_watanabe | 1895-1912 | university chronology, women's biographical dictionary, scholarly paper] The school began in one room of her own hospital in 1900 (university chronology); Gale says she merged her clinic, where she trained women students, with her husband's German-language academy; Watanabe adds that her husband contributed greatly and that she spent her own fortune on buildings and staff. The pooling of means is documented, but by sources from one tradition and with little detail on how she raised other resources."
+    },
+    "collaboration": {
+      "score": 58,
+      "confidence": 0.48,
+      "evidenceType": "inference",
+      "impact": "advantage",
+      "rationale": "[src_yoshioka_twmu, src_yoshioka_watanabe, src_yoshioka_gale | 1889-1959 | university chronology, scholarly paper, women's biographical dictionary] She formed a women students' discussion group in 1889 and chaired the Japan Medical Women's Association from 1920 (university chronology), founded the school with her husband (Watanabe, Gale), and Watanabe says she tried to build networks and mutual help among women doctors; she also worked with Ichikawa Fusae in the suffrage movement and later left with others to form a more moderate group, which is mixed evidence. Mostly one scholar, so an inference."
+    }
+  },
+  "localization": {
+    "displayNames": {
+      "ko-KR": "요시오카 야요이"
+    }
+  },
+  "portrait": {
+    "status": "found",
+    "url": "/portraits/yoshioka-yayoi-unknown-1950.jpg",
+    "width": 668,
+    "height": 1000,
+    "source": "Photograph of Yoshioka Yayoi in old age (photographer not named) printed as a plate on page 160 of the photograph book Bunkajin no Profile (edited by Meiko Club, Tokyo: Fuji Photo Film, 1950), digitised in the National Diet Library Digital Collections (item 3026570, permission rule 'out of copyright') and shown on the library's site 'Portraits of Modern Japanese Historical Figures' (entry for YOSHIOKA Yayoi). The shipped file is the library site's 1401 x 2097 pixel image downscaled to 668 x 1000 pixels (no upscaling).",
+    "license": "Public domain: photograph first published in Japan no later than 1950 (before 1958, so its Japanese copyright had expired and was not restored in the United States); National Diet Library item record marks it out of copyright and the library's reuse page says images in its Portraits of Modern Japanese Historical Figures exhibition are public domain and may be reused freely",
+    "licenseUrl": "https://www.ndl.go.jp/en/use/reproduction/index.html",
+    "attribution": "Photographer unknown; plate in Bunkajin no Profile (Fuji Photo Film, 1950); National Diet Library, Japan, Portraits of Modern Japanese Historical Figures",
+    "attributionUrl": "https://www.ndl.go.jp/portrait/e/datas/6045/",
+    "creator": "Unknown photographer; reproduced in Bunkajin no Profile",
+    "date": "published no later than 1950 (taken in her old age)",
+    "kind": "likeness",
+    "sourcePageUrl": "https://dl.ndl.go.jp/pid/3026570"
+  },
+  "provenance": {
+    "createdAt": "2026-12-02T00:00:00Z",
+    "updatedAt": "2026-12-02T00:00:00Z",
+    "processedBy": "agent",
+    "notes": "portrait_preflight: PLAUSIBLE (Stage B) / lead did NOT survive as shipped, REPLACED within the same holder: the Stage B lead (Commons Yosioka Yayoi 1929, plate in Anzan to Ikuji, 1930, NDL pid 1048765) was not used because the item-level record and caption could not be read; instead the NDL Portraits of Modern Japanese Historical Figures entry for YOSHIOKA Yayoi (entry 6045) was read, which lists six photographs from five NDL items; the shipped photograph is its sixth, the plate on p.160 of Bunkajin no Profile (Meiko Club ed., Fuji Photo Film, Tokyo, 1950; NDL pid 3026570), downscaled from 1401x2097 to 668x1000 (no upscaling). NDL item API: permission rule ooc (out of copyright), rights code empty (not undetermined). NDL reuse page (read 2026-12-02): images in the Portraits exhibition are public domain and may be reused freely with credit. Age-only path: published in Japan no later than 1950 (before 1 Jan 1958), photographer unknown (corporate/unnamed), so PD in Japan under the old-photograph rule; United States: not restored by the URAA because Japanese protection had expired. The three NDL plates from 1960 and 1967 books were NOT used (published after 1957, so a United States URAA-restoration question). Kind likeness (old age). SITTER: identity rests on the holder (NDL lists the image under her name) and visual consistency with her 1952 self-authored book plate (pid 2983998) and with the independent 1931 Polish National Digital Archive portrait on Commons (Yayoi Yoshioka.jpg); the printed plate caption could not be read (NDL viewer not available to scripts, not bypassed). QID VERIFIED LIVE 2026-12-02: Q3138424, human, born 1871-04-29, died 1959-05-22, Japanese label 吉岡彌生, Korean label 요시오카 야요이 (no Korean Wikipedia article). REGION east_asia, ERA 20th_century (her career began 1892-1900). SOURCES READ: NDL biography (EN+JP), TWMU pages (founder statement, chronology, spirit, archive), Watanabe 2011 (full), Hou 2021 abstract only (full text restricted), National Archives of Japan exhibition page, Kotobank three entries, Gale entry; Wikipedia read for orientation only and not cited. Women History Review 2024 article on her 1939 Germany visit is behind a bot wall and was not read. FAMILIES: one standard-biography/institutional family (university, NDL, National Archives, Kotobank, Gale, all deriving from the Kanzaki 1941 / Takami 1960 tradition), Watanabe scholarly analysis, Hou thesis abstract (limited), plus her own statements (self). Sparse 9-row profile by design; scores held below 80 and confidence at or below 0.66 because most behavioural detail comes from one scholar and her own account. Wartime leadership and the 1947-1951 purge are well documented but are NOT scored or carded here; reported to the lead as a historical complexity. Korean name 요시오카 야요이 is the Wikidata ko label (authoritative-label)."
+  }
+}

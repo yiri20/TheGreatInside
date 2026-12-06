@@ -1,0 +1,197 @@
+{
+  "schemaVersion": "candidate_v1",
+  "processingVersion": "scoring_rubric_v1",
+  "slug": "elizabeth-garrett-anderson",
+  "status": "evidence_approved",
+  "identity": {
+    "canonicalName": "Elizabeth Garrett Anderson",
+    "aliases": [
+      "Elizabeth Garrett",
+      "Elizabeth Anderson",
+      "E. Garrett Anderson"
+    ],
+    "wikidataId": "Q235464",
+    "birthYear": 1836,
+    "deathYear": 1917,
+    "isLiving": false,
+    "era": "19th_century",
+    "nationalityCodes": [
+      "GB"
+    ],
+    "regionCode": "western_europe"
+  },
+  "classification": {
+    "occupationIds": [
+      "physician",
+      "teacher",
+      "activist"
+    ],
+    "fieldIds": [
+      "medicine",
+      "education",
+      "social_reform"
+    ],
+    "impactDomains": [
+      "medical",
+      "educational",
+      "social"
+    ],
+    "tagIds": [
+      "founder",
+      "overcame_adversity",
+      "advocate"
+    ],
+    "archetypeIds": [
+      "institution_builder",
+      "social_influencer"
+    ],
+    "newTagProposals": []
+  },
+  "sources": [
+    {
+      "id": "src_ega_wikidata",
+      "kind": "wikidata",
+      "title": "Elizabeth Garrett Anderson (Q235464), verified live via the Wikidata API (2026-12-02): English description 'English physician and feminist (1836-1917)', instance of human, born 9 June 1836, died 17 December 1917, citizen of the United Kingdom, Korean label 엘리자베스 개릿 앤더슨. Orientation only; not used as support for any row.",
+      "url": "https://www.wikidata.org/wiki/Q235464"
+    },
+    {
+      "id": "src_ega_gale",
+      "kind": "biography",
+      "title": "Encyclopedia of World Biography (Gale) entry 'Elizabeth Garrett (Anderson)', reproduced on Encyclopedia.com (read in full, including its further-reading list). CANONICAL SIGNIFICANCE SOURCE: the first woman to qualify in medicine in Britain (Society of Apothecaries licence, 1865), who then opened St Mary's Dispensary for Women (1866), developed it into the New Hospital for Women, took the Paris M.D. in 1870, helped found the London School of Medicine for Women (1874, dean from 1883) and became Britain's first woman mayor (Aldeburgh, 1908). Admiring reference biography that draws on her daughter Louisa Garrett Anderson's 1939 life; it also records the criticism she drew over the Contagious Diseases Acts.",
+      "url": "https://www.encyclopedia.com/people/medicine/medicine-biographies/elizabeth-garrett-anderson"
+    },
+    {
+      "id": "src_ega_eh",
+      "kind": "institution",
+      "title": "English Heritage blue plaque page 'Elizabeth Garrett Anderson (1836-1917), physician' (read in full): qualification as Licentiate of the Society of Apothecaries, her practice at 20 Upper Berkeley Street from 1865, the dispensary and the first hospital in Britain staffed entirely by women, lecturer and dean at the London School of Medicine for Women, the 1873 British Medical Association membership and the 1908 mayoralty.",
+      "url": "https://www.english-heritage.org.uk/visit/blue-plaques/elizabeth-garrett-anderson/"
+    },
+    {
+      "id": "src_ega_smblog",
+      "kind": "institution",
+      "title": "Science Museum Group blog 'The Incredible Life of Elizabeth Garrett Anderson' by curator Emma Stirling-Middleton, 14 December 2017 (read in full): the 1858 Medical Act context, the Apothecaries route, the Paris degree, the hospital and school, and her October 1917 address to students as reported in The Times. Curatorial popular history; some of its legal-chronology statements differ from other sources and are not relied on.",
+      "url": "https://blog.sciencemuseum.org.uk/doctor-who-100-years-of-female-doctors/"
+    },
+    {
+      "id": "src_ega_practitioner",
+      "kind": "press",
+      "title": "The Practitioner, April 2019 '150 years ago' column, reprinting editor Francis E. Anstie's 1870 review of Elizabeth Garrett's Paris thesis 'Sur la migraine' (read in full). A contemporary medical-journal judgement of her scientific work by a physician who shared her view of migraine; the reviewer is favourable and not a neutral party.",
+      "url": "https://www.thepractitioner.co.uk/Other-sections/150-years-ago/11197-/150-years-ago-Sur-La-Migraine-by-Dr-Elizabeth-Garrett"
+    },
+    {
+      "id": "src_ega_pamphlet",
+      "kind": "archive",
+      "title": "Elizabeth Garrett, 'An enquiry into the character of the Contagious Diseases Acts of 1866-1869' (London: Harrison and Sons, 1870; reprinted from the Pall Mall Gazette of 25 January 1870 for the Association for Promoting the Extension of the Contagious Diseases Act to the Civil Population), Wellcome Collection digitised copy from the Royal College of Surgeons of England (read in full from its text layer). Her own published words; used for how she argued, not for how she was judged.",
+      "url": "https://wellcomecollection.org/works/f39vjzez"
+    },
+    {
+      "id": "src_ega_biu",
+      "kind": "institution",
+      "title": "Natalie Pigeard-Micault, 'A History of Women's Entrance Into Medicine' (BIU Sante Medica / Numerabilis, Universite Paris Cite, 31 October 2007; read in full): the first admissions of women to the Paris faculty, Elizabeth Garrett's 1867 letter to Mary Putnam, her registration and her thesis defence of 15 June 1870, and how the French press reacted. French medical-history scholarship, independent of the English biographical tradition.",
+      "url": "https://numerabilis.u-paris.fr/medica/bibliotheque-numerique/presentations/entree-femmes-en-medecine-en.php"
+    },
+    {
+      "id": "src_ega_orlando",
+      "kind": "institution",
+      "title": "Orlando: Women's Writing in the British Isles (Cambridge University Press), person record 'Elizabeth Garrett Anderson' (read in full): a dated timeline citing historians such as Blake and Savage, Levine and Collie for her 1870 School Board candidacy, the New Hospital for Women (1872), the 1873 resignation from the Board, her British Medical Association membership and 1875 paper, her 1874 reply to Henry Maudsley and her deanship.",
+      "url": "https://orlando.cambridge.org/index.php/people/bacaae2b-7886-4d2a-9800-5ba33137a2e8"
+    },
+    {
+      "id": "src_ega_suffrage",
+      "kind": "institution",
+      "title": "Women's Suffrage Resources database entry 'Miss Elizabeth Garrett (Anderson)' (read in full): the Kensington Society and the 1866 petition she and Emily Davies took to John Stuart Mill, her step back from public suffrage work, her move to the Women's Social and Political Union in 1908 at 72, the November 1910 deputation and her later public withdrawal as militancy grew; based on Elizabeth Crawford's suffrage reference guide.",
+      "url": "https://www.suffrageresources.org.uk/database/486/miss-elizabeth-garrett-anderson"
+    }
+  ],
+  "rows": {
+    "persistence": {
+      "score": 74,
+      "confidence": 0.6,
+      "evidenceType": "documented",
+      "impact": "advantage",
+      "rationale": "[src_ega_gale, src_ega_smblog, src_ega_eh, src_ega_biu | 1860-1870 | reference biography, museum blog, heritage page, medical-history scholarship] The sources describe a run of closed doors, not a single setback: she was pushed out of Middlesex Hospital in 1861 after male students petitioned, was refused by Oxford, Cambridge and London, was excluded at St Andrews in 1862, and in 1865 the Society of Apothecaries first declined to examine her. Each time she found another route (private tuition, an apothecary's apprenticeship, the Apothecaries' licence, then the Paris degree in 1870). The English episodes come from one biographical tradition; the French scholarship independently confirms the Paris stage. Lead review lowered this row: the English episodes come from one biographical tradition and only the Paris stage is independently confirmed."
+    },
+    "proactive_agency": {
+      "score": 76,
+      "confidence": 0.64,
+      "evidenceType": "documented",
+      "impact": "advantage",
+      "rationale": "[src_ega_gale, src_ega_eh, src_ega_smblog, src_ega_orlando | 1865-1874 | reference biography, heritage page, museum blog, scholarly timeline] She did not wait for hospitals to admit women: she set up her own practice at 20 Upper Berkeley Street in 1865, opened St Mary's Dispensary for Women and Children in 1866, grew it into the New Hospital for Women (first in-patients about 1871-72) and in 1874 joined Sophia Jex-Blake and others in founding the London School of Medicine for Women. The sources agree on these steps to within a year or two."
+    },
+    "resourcefulness": {
+      "score": 70,
+      "confidence": 0.56,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_ega_gale, src_ega_smblog, src_ega_suffrage, src_ega_biu | 1860-1878 | reference biography, museum blog, suffrage reference database, medical-history scholarship] When the usual routes closed she looked for a rule that did not exclude her: the Society of Apothecaries' charter, which promised to examine 'all persons' (supported by legal opinion her father obtained), and later a French degree after learning the language. Gale also reports she rented and refurbished part of a private house so her first ovariotomy (1878) would not risk the hospital's reputation. The 'loophole' framing is repeated across sources that share one narrative."
+    },
+    "impact_motivation": {
+      "score": 70,
+      "confidence": 0.54,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_ega_gale, src_ega_eh, src_ega_orlando, src_ega_smblog | 1862-1917 | reference biography, heritage page, scholarly timeline, museum blog] Gale reports that she judged her main task to be opening medicine and medical education to women in England even at the cost of her own career timetable (she passed up study in America). She then built a dispensary for poor women and children, a hospital staffed by women and, with others, a medical school, taught at it for 23 years, and in October 1917 told its students that medicine was the best preparation for public life (The Times, quoted by the Science Museum). The stated purpose reaches us through the biographical tradition; the institutions are independently dated."
+    },
+    "leadership_drive": {
+      "score": 62,
+      "confidence": 0.46,
+      "evidenceType": "inference",
+      "impact": "advantage",
+      "rationale": "[src_ega_gale, src_ega_eh, src_ega_orlando | 1883-1908 | reference biography, heritage page, scholarly timeline] Dean of the London School of Medicine for Women from 1883, senior physician at the hospital she founded, president of the East Anglian branch of the British Medical Association in 1896-97 and mayor of Aldeburgh in 1908. The posts are documented, but her own appetite for office is not, and Gale says she did not enjoy operating and was willing to hand surgery to other women on her staff."
+    },
+    "conflict_tolerance": {
+      "score": 56,
+      "confidence": 0.46,
+      "evidenceType": "inference",
+      "impact": "dual_edged",
+      "rationale": "[src_ega_gale, src_ega_pamphlet, src_ega_orlando, src_ega_suffrage | 1862-1913 | reference biography, her own pamphlet, scholarly timeline, suffrage reference database] She refused to hand back her St Andrews matriculation ticket (nearly a lawsuit), read her 1875 paper to the British Medical Association after its president failed to expel her, defended the Contagious Diseases Acts in print in 1870 when many other feminists were campaigning against them, and answered Henry Maudsley in the Fortnightly Review in 1874. Against this, Gale says that in controversial matters she took a quiet, professional position, and the suffrage database says she stepped back from public suffrage work in the 1860s, probably to protect her medical work, and later withdrew publicly from the Women's Social and Political Union as militancy grew."
+    },
+    "analytical_rigor": {
+      "score": 60,
+      "confidence": 0.46,
+      "evidenceType": "inference",
+      "impact": "advantage",
+      "rationale": "[src_ega_practitioner, src_ega_pamphlet, src_ega_gale | 1870 | contemporary medical journal, her own pamphlet, reference biography] In 1870 Francis Anstie, editor of The Practitioner, judged her Paris thesis on migraine a piece of scientific work based on careful clinical study that could hold its own with critics, and Gale calls her an excellent clinical observer. Her pamphlet of the same year defending the Contagious Diseases Acts sets out their provisions and tests each objection in turn against hospital figures and the evidence of leading surgeons. The reviewer shared her conclusions, and the pamphlet leans heavily on medical authority, so the support is favourable rather than adversarial."
+    },
+    "mastery_orientation": {
+      "score": 64,
+      "confidence": 0.5,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_ega_gale, src_ega_biu, src_ega_practitioner | 1860-1870 | reference biography, medical-history scholarship, contemporary medical journal] She assembled her own training from dissection, lecture courses, an apprenticeship and a summer with Sir James Simpson in Edinburgh, then learned French and passed all five parts of the Paris examination in 1870 while commuting between London and Paris, and defended a thesis. The 1870 reviewer praised its clinical study and the quality of her French. Her own recollection quoted by Gale is that she had 'no particular genius for medicine'; the evidence shows sustained preparation more than a stated love of the craft."
+    },
+    "collaboration": {
+      "score": 60,
+      "confidence": 0.5,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_ega_gale, src_ega_suffrage, src_ega_eh | 1859-1874 | reference biography, suffrage reference database, heritage page] She worked through groups and partnerships: the Langham Place circle and the Kensington Society with Emily Davies (the two took the 1866 suffrage petition to John Stuart Mill), the 1874 founding of the medical school with Sophia Jex-Blake and others, reform work on the Shadwell children's hospital with her future husband, and a hospital interior designed by the firm of her sister Agnes. The sources show participation but say little about how she worked with colleagues day to day."
+    }
+  },
+  "localization": {
+    "displayNames": {
+      "ko-KR": "엘리자베스 개릿 앤더슨"
+    }
+  },
+  "provenance": {
+    "createdAt": "2026-12-02T00:00:00Z",
+    "updatedAt": "2026-12-02T00:00:00Z",
+    "processedBy": "agent",
+    "notes": "portrait_preflight: PLAUSIBLE (Stage B) / lead did NOT survive: Stage B led with the Wellcome Collection photograph (item snedcne5, Public Domain Mark but no photographer or date at the holder) and the Olive Edis / Katharine Legat photograph of 1909-10 (NLM and Commons). Replaced by the LSE Library photograph TWL.2000.21: holder record (digital.library.lse.ac.uk, read) gives title 'Portrait: Anderson, Elizabeth Garrett', date 1866, a description citing the reverse inscription naming her, and the rights field 'No Known Copyright'; the LSE terms page (read) defines that wording as free to reuse on the user's own assessment. Caveats: the holder calls the item a reproduction of a photograph with a query, the verso inscription says 'Garrett Anderson' so it was written after her 1871 marriage and the 1866 date is the holder's, not independently confirmed; the LSE archive catalogue page was a script shell and the verso was not seen. Age basis: an unknown-photographer studio portrait of a woman in her late twenties or thirties, so made before about 1876; UK and US terms expired; Commons template not relied on. Rejected routes: NLM B01787 (record read: cataloguer-titled, no creator or date, 'believes public domain'); Women Wanted plate (1918, New York, Doran; credited to Olive Edis only by Commons, whose NPG source returned a bot wall; UK term depends on Edis and Legat deaths); Walery 1889 (published 1889 per NPG x8446 as quoted on a Cambridge Darwin Project page; NPG bot-walled). Kind likeness. EVIDENCE: nine sources (one orientation); 9 rows, sparse by design; six rows lowered in self-calibration (three for source-family concentration); no raises. Source families are few: one biographical tradition (Gale, drawing on her daughter's 1939 life, plus heritage and museum pages that repeat it), a contemporary 1870 medical review, French medical-history scholarship, an Orlando timeline built on Blake and Savage, Levine and Collie, a suffrage database based on Crawford's guide, and her own 1870 pamphlet. HISTORICAL COMPLEXITY (handback only, not carded): her 1870 pamphlet defended the Contagious Diseases Acts. KOREAN NAME: Wikidata ko label only; no Korean Wikipedia article. | lead 2026-12-02: RUBRIC_CORRECTION persistence lowered; the English episodes come from one biographical tradition and only the Paris stage is independently confirmed."
+  },
+  "portrait": {
+    "status": "found",
+    "url": "/portraits/elizabeth-garrett-anderson-unknown-1866.jpg",
+    "width": 665,
+    "height": 1000,
+    "source": "Studio portrait photograph of Elizabeth Garrett Anderson (seated, head resting on her right hand), held by LSE Library as item TWL.2000.21 in The Women's Library photographs and digitised by LSE Library (also shared on Flickr Commons). The LSE record dates it 1866 from a manuscript inscription on the reverse ('LNSWS 50, Tufton St SW1. Ms Garrett Anderson Elizabeth Garrett Anderson 1866') and describes the item as a monochrome reproduction of a photograph; no photographer is named. The file is the LSE image as extracted on Wikimedia Commons (2072 x 3115 pixels), downscaled to 665 x 1000 with no upscaling.",
+    "license": "Public domain by age: a studio photograph of the 1860s by an unknown photographer, made and (so far as known) published well over 100 years ago, so UK term and US term have both expired; LSE Library's own record marks it 'No Known Copyright', which its terms page defines as free to reuse subject to the user's own assessment. Not a claim resting on the Wikimedia Commons template.",
+    "licenseUrl": "https://digital.library.lse.ac.uk/about#terms",
+    "attribution": "Photographer unknown, portrait of Elizabeth Garrett Anderson, dated 1866 by the holder (inscription on the reverse of the print); LSE Library, The Women's Library, TWL.2000.21 (No Known Copyright). Downscaled copy.",
+    "attributionUrl": "https://digital.library.lse.ac.uk/documents/detail/portrait-anderson-elizabeth-garrett/316868",
+    "creator": "Unknown photographer",
+    "date": "1866 (per the holder, from a reverse inscription on a print)",
+    "kind": "likeness",
+    "sourcePageUrl": "https://digital.library.lse.ac.uk/documents/detail/portrait-anderson-elizabeth-garrett/316868"
+  }
+}

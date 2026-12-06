@@ -83,6 +83,7 @@ import { ROSTER_68 } from "../../../data/people/roster68.js";
 import { ROSTER_69 } from "../../../data/people/roster69.js";
 import { ROSTER_70 } from "../../../data/people/roster70.js";
 import { ROSTER_71 } from "../../../data/people/roster71.js";
+import { ROSTER_72 } from "../../../data/people/roster72.js";
 
 const CANDIDATES_DIR = join(process.cwd(), "data-pipeline/candidates");
 
@@ -157,6 +158,7 @@ const NAMED_ROSTERS: ReadonlyArray<readonly [string, readonly Person[]]> = [
   ["roster69", ROSTER_69],
   ["roster70", ROSTER_70],
   ["roster71", ROSTER_71],
+  ["roster72", ROSTER_72],
 ];
 
 export function buildLineageMap(): ReadonlyMap<string, string> {
