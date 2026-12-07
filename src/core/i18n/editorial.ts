@@ -16772,7 +16772,7 @@ export const EDITORIAL_EN: Record<string, string> = {
   "bhikaiji-cama.interpretation.turning_point.1":
     "The move from relief work to political commitment is consistent with a strong motivation to change conditions for others, though the plague service rests partly on her own statement.",
   "bhikaiji-cama.complexities.1":
-    "Her Paris paper Bande Mataram also printed calls for political violence. A 1918 British Indian government inquiry quotes its April 1911 issue as urging that Englishmen be killed wherever the chance arose, without distinction between officials and private people, and says that in July 1911 Cama herself argued that recent assassinations accorded with the Bhagavad Gita. The report is an adversarial source and does not say who wrote the April article; a historian's account of the exiles' arms-smuggling plans does not tie her to them.",
+    "Bande Mataram, the paper she launched with Har Dayal in 1909 and published in Paris, also printed calls for political violence. A 1918 British Indian government inquiry quotes an April 1911 issue as saying that Englishmen ought to be killed wherever an opportunity came, with no distinction between officials and private people. It adds that in a July 1911 article Cama \"tried to show\" that the recent assassinations accorded with the Bhagavad Gita, although the passage it quotes does not mention the Gita. The report is an adversarial source and does not say who wrote the April article; a historian's account of the Indian nationalists' January 1910 attempt to smuggle revolvers into India does not name her among those involved.",
   "carter-g-woodson.achievement.1":
     "In September 1915 Carter G. Woodson and several colleagues founded the Association for the Study of Negro Life and History in Chicago to collect documents and promote scholarship on African American life, a subject that mainstream historical bodies of the time largely left out. In 1916 he began the Journal of Negro History, which he edited until his death in 1950; the association and the journal continue today as ASALH and the Journal of African American History.",
   "carter-g-woodson.achievement.2":
@@ -17076,7 +17076,7 @@ export const EDITORIAL_EN: Record<string, string> = {
   "millicent-fawcett.interpretation.turning_point.1":
     "Answering a defeat by changing the union's electoral method is consistent with some adaptability, though the 'beaver' image is her own recollection and the policy detail comes from her sympathetic biographer, who says the idea was not hers.",
   "millicent-fawcett.complexities.1":
-    "In 1901 Fawcett led the government's commission of six women that toured the South African camps for Boer civilians. Its recommendations were adopted and conditions improved, but critics then and since, including the editors of her collected writings, say it blamed the inmates' hygiene for some of the deaths and did not visit the camps for African prisoners. She had called the camps part of the fortune of war and never changed that view.",
+    "In 1901 Fawcett led the government's commission of six women that toured the South African camps for Boer civilians. The commission upheld much of Emily Hobhouse's account, its recommendations were adopted, and conditions improved. Its report also attributed part of the high death rate to the inmates' own insanitary habits and harmful home remedies, which Hobhouse in 1902 called an unfortunate attempt to put responsibility on Boer mothers. Hobhouse and the editors of Fawcett's collected writings also note that the commission did not visit the separate camps for Black Africans. In July 1901, before she sailed, Fawcett had called the camps' formation \"part of the fortune of war\", and in 1929 she was still defending their administration against Hobhouse's criticism in a letter to the Times Literary Supplement; the editors judge that her view of the camps never changed.",
   "miyazawa-kenji.achievement.1":
     "Miyazawa Kenji was a poet and children's-story writer whose reputation came almost entirely after his death. In 1924 he paid to publish the poetry collection Spring and Ashura and the story collection The Restaurant of Many Orders, and he left unpublished the novel Night on the Galactic Railroad, reworked over about ten years in several manuscript versions, and the poem 'Ame ni mo makezu'. He was virtually unknown when he died in 1933.",
   "miyazawa-kenji.achievement.2":
@@ -33796,7 +33796,7 @@ export const EDITORIAL_KO: Record<string, string> = {
   "bhikaiji-cama.interpretation.turning_point.1":
     "구호 활동에서 정치적 헌신으로 옮겨 간 흐름은 타인의 처지를 바꾸려는 강한 동기와 일치한다. 다만 페스트 구호 활동은 일부가 그녀 자신의 진술에 의존한다.",
   "bhikaiji-cama.complexities.1":
-    "그녀의 파리 신문 『반데 마타람』은 정치적 폭력을 부추기는 글도 실었다. 1918년 영국령 인도 정부 조사 보고서는 1911년 4월호가 기회가 닿는 곳이면 어디서든 영국인을 죽여야 하며 관리와 민간인을 구별해서는 안 된다고 촉구했다고 인용하고, 같은 해 7월에는 카마 본인이 최근의 암살들이 『바가바드 기타』의 가르침에 부합한다고 주장하려 했다고 적는다. 이 보고서는 적대적인 자료이며 4월호의 글을 누가 썼는지는 밝히지 않는다. 한 역사가가 서술한 망명자들의 무기 밀반입 계획은 그녀와 연결되지 않는다.",
+    "그녀가 1909년 하르 다얄과 함께 창간해 파리에서 발행한 신문 『반데 마타람』은 정치적 폭력을 부추기는 글도 실었다. 1918년 영국령 인도 정부의 조사위원회 보고서는 1911년 4월호가 기회가 닿는 곳이면 어디서든 영국인을 죽여야 하며 관리와 민간인을 가리지 말라고 했다고 인용한다. 보고서는 또 1911년 7월의 한 글에서 카마가 최근의 암살들이 『바가바드 기타』의 가르침에 부합한다는 점을 \"보이려 했다\"고 적지만, 보고서가 인용한 대목에는 기타에 대한 언급이 없다. 이 보고서는 적대적인 자료이며 4월호의 글을 누가 썼는지는 밝히지 않는다. 한 역사가가 서술한 1910년 1월 인도 민족주의자들의 권총 인도 밀반입 시도에서도 카마는 관련자로 거명되지 않는다.",
   "carter-g-woodson.achievement.1":
     "1915년 9월 카터 G. 우드슨은 몇몇 동료와 함께 시카고에서 흑인 생활·역사 연구 협회(ASNLH)를 창립해 아프리카계 미국인의 삶에 관한 문헌을 모으고 연구를 장려했다. 당시 주류 역사학 단체들은 이 주제를 대체로 다루지 않았다. 1916년에는 『흑인사 저널(Journal of Negro History)』을 창간해 1950년 사망할 때까지 편집했으며, 협회와 저널은 오늘날 ASALH와 『아프리카계 미국인 역사 저널』로 이어지고 있다.",
   "carter-g-woodson.achievement.2":
@@ -34100,7 +34100,7 @@ export const EDITORIAL_KO: Record<string, string> = {
   "millicent-fawcett.interpretation.turning_point.1":
     "패배에 연합의 선거 방식을 바꾸어 대응한 점은 어느 정도의 적응력과 어긋나지 않는다. 다만 '비버'의 비유는 그 자신의 회고이고 방침에 관한 세부는 호의적인 전기 작가에게서 나왔으며, 전기 작가는 그 구상이 그의 것이 아니었다고 말한다.",
   "millicent-fawcett.complexities.1":
-    "1901년 포셋은 남아프리카의 보어인 민간인 수용소를 조사하는 여성 여섯 명의 정부 위원회를 이끌었다. 위원회의 권고는 받아들여져 수용소 환경이 나아졌지만, 당시와 이후의 비판자들은 그가 일부 사망의 원인을 수용자들의 위생 탓으로 돌렸고 아프리카인 수감자들의 수용소는 찾지 않았다고 지적하며, 그의 글을 엮은 편집자들도 같은 견해를 밝힌다. 그는 수용소를 전쟁에 따르는 불가피한 일이라고 말했고 이 견해를 끝내 바꾸지 않았다.",
+    "1901년 포셋은 남아프리카에서 보어인 민간인을 수용한 수용소를 시찰한 정부 위원회, 곧 여성 여섯 명으로 이루어진 위원회를 이끌었다. 위원회는 에밀리 홉하우스의 설명을 대체로 인정했고, 권고안은 채택되어 수용소 환경이 개선되었다. 그러나 위원회 보고서는 높은 사망률의 일부를 수용자들 자신의 비위생적인 습관과 해로운 민간요법 탓으로 돌렸는데, 홉하우스는 1902년 이를 보어인 어머니들에게 책임을 떠넘기려는 유감스러운 시도라고 평했다. 홉하우스와 포셋 저작 선집의 편집자들은 또한 위원회가 흑인 아프리카인을 따로 수용한 수용소를 방문하지 않았다고 지적한다. 포셋은 출항 전인 1901년 7월에 수용소의 설치를 \"전쟁의 운수에 속하는 일\"이라고 불렀고, 1929년에도 《타임스 문예 부록》에 보낸 편지에서 홉하우스의 비판에 맞서 수용소 운영을 옹호했다. 편집자들은 그녀의 수용소관이 끝내 바뀌지 않았다고 판단한다.",
   "miyazawa-kenji.achievement.1":
     "미야자와 겐지는 사후에야 널리 평가받은 시인이자 동화 작가이다. 1924년 시집 『봄과 수라』와 동화집 『주문이 많은 요리점』을 자비로 출간했고, 약 10년에 걸쳐 여러 원고본으로 고쳐 쓴 『은하철도의 밤』과 시 「비에도 지지 않고」는 발표하지 못한 채 남겼다. 1933년에 세상을 떠날 때 그는 거의 알려지지 않은 작가였다.",
   "miyazawa-kenji.achievement.2":

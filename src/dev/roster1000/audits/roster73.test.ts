@@ -271,8 +271,8 @@ describe("Roster73: published Complexities notes", () => {
     ["isadora-duncan", ["Anne Gittinger", "My Life"], ["앤 기팅거"]],
     ["paul-laurence-dunbar", ["National Park Service", "Lida Keck Wiggins"], ["미국 국립공원관리청"]],
     ["marie-stopes", ["Radiant Motherhood", "Historians disagree"], ["빛나는 모성"]],
-    ["bhikaiji-cama", ["adversarial source", "does not say who wrote"], ["적대적인 자료"]],
-    ["millicent-fawcett", ["South African camps", "did not visit"], ["수용소"]],
+    ["bhikaiji-cama", ["adversarial source", "does not say who wrote", "\"tried to show\""], ["적대적인 자료", "보이려 했다"]],
+    ["millicent-fawcett", ["South African camps", "did not visit", "editors judge"], ["수용소", "편집자들"]],
     ["princess-isabel-of-brazil", ["Golden Law", "historians disagree"], ["황금법"]],
   ];
 
@@ -290,6 +290,23 @@ describe("Roster73: published Complexities notes", () => {
     for (const id of notes[0]!.sourceIds!) expect(person.sources.some((s) => s.id === id), id).toBe(true);
     expect(findRawAttributeIds(text)).toEqual([]);
     expect(findRawAttributeIds(korean)).toEqual([]);
+  });
+
+  it("pre-merge review wording: Cama's July 1911 article is the report's characterisation, Fawcett's view is the editors' judgement", () => {
+    const cama = editorialText("en-US", production["bhikaiji-cama"].editorial!.complexities![0]!.textKey)!;
+    expect(cama).not.toContain("herself argued");
+    expect(cama).toContain("does not mention the Gita");
+    const fawcett = editorialText("en-US", production["millicent-fawcett"].editorial!.complexities![0]!.textKey)!;
+    expect(fawcett).not.toContain("never changed that view");
+    expect(fawcett).not.toContain("critics then and since");
+    expect(production["millicent-fawcett"].editorial!.complexities![0]!.sourceIds).toContain("src_fawcett_ladies_report");
+  });
+
+  it("Woodson's Alston drawing is labelled a government work by inference, never as a certain public-domain fact", () => {
+    const license = production["carter-g-woodson"].portrait!.license ?? "";
+    expect(license).toContain("not a conclusive copyright determination");
+    expect(license.startsWith("Public domain")).toBe(false);
+    expect(production["alice-hamilton"].portrait!.license ?? "").toContain("Presumed public domain");
   });
 
   it("no other Roster73 person carries a Complexities note", () => {

@@ -156,3 +156,31 @@ No scale checkpoint, no legacy remediation or raw-id cleanup, no scoring, eligib
 backlog holds, no Roster72 content change, Roster74 not started. Open owner decisions: BnF commercial-reuse terms behind the Milliat and
 Mills portraits, Roster71's Internet Archive based portraits, the older backlog portrait-recovery question, the unpublished complexity notes
 named above, and David Unaipon (held).
+
+## Pre-merge review (done at the start of the Roster74 cycle, 2026-12-07)
+
+PR #90 was re-read before merging; two notes and two portrait licences were corrected on this branch (one extra commit, tests and lock re-run).
+
+* **Bhikaiji Cama note, corrected.** The 1918 Sedition Committee report (full OCR read, paragraph 152 checked against the page image) calls it "Madame Cama's paper
+  called Bande Mataram" and does not say who wrote the April 1911 article (the note was right on that). For July 1911 it says "Madame Cama tried to show" that the
+  assassinations accorded with the Gita, but the passage it then quotes does not mention the Gita, so "herself argued" was too strong; the note now uses the report's
+  own verb and says the quoted passage lacks the Gita. The 2020 *History Workshop Journal* article was not read (bot wall; abstract only); the note does not claim it.
+  Sources conflict on who edited the paper; the note says she launched it with Har Dayal, as the first achievement card already did.
+* **Millicent Fawcett note, corrected.** The commission's own General Report (UCT scan, paragraphs 1-40 read, per-camp reports by heading) and Hobhouse's 1902 book
+  were read; both added as sources (`src_fawcett_ladies_report`, `src_fawcett_hobhouse_1902`). Findings: it upheld much of Hobhouse's account and its recommendations were
+  adopted; the report itself attributes part of the mortality to the inmates' habits and home remedies (so this is the commission's own conclusion, which Hobhouse called
+  unfortunate in 1902, not only a later gloss); every camp report read is for a burgher camp and Hobhouse and the editors (citing Krebs 1992 and Lally 2015, unread) say
+  the African camps were not visited; "fortune of war" is from her 4 July 1901 article. "Never changed that view" is now attributed to the editors, tied to the 1929
+  letter to the *Times Literary Supplement*, and "critics then and since" was replaced by the named critics. Krebs, Lally, Strachey, the TLS letter and Britannica were not read in this pass.
+* **Other seven notes** (Johnson, Williams, Cameron, Duncan, Dunbar, Stopes, Princess Isabel): checked against each handback's confirmed/disputed evidence; no change.
+* **Carter G. Woodson portrait** (1943 Alston drawing, NARA 535622, series creator the OWI News Bureau): the rights basis is inferential, roughly 70-80% on employment alone.
+  NARA records no restriction and no copyright statement; "Alston for OWI" and NARA's blog ("hired"), the African American National Biography via the LC name authority
+  ("began working for the U.S. OWI as an illustrator", 1942) support employee status, but no personnel or contract record was found and the Archives of American Art oral
+  history was bot-walled. No better rights-clear Woodson portrait exists (alternatives are weaker: a 1923 yearbook photo with a dead holder link, an NPS 1915 photograph
+  and a UMass c.1920 print with unresolved rights). **Kept, with the licence text rewritten** to "treated as a U.S. government work, not a conclusive copyright determination".
+  This remains an owner decision.
+* **Galindo, Princess Isabel, Rossetti, Stopes, Hamilton:** re-checked, all kept. Galindo: US basis sound (1917 magazine page), no CEHM Carso terms found, Mexican status
+  unconfirmed. Isabel: Pacheco died 1912, expired in the US and Brazil, BNDigital terms still unread. Rossetti: nothing contradicts public domain; Elliott died 1903.
+  Stopes and Hamilton: Bain press photographs with LC "no known restrictions", first publication undocumented; Hamilton's licence now reads "presumed public domain".
+* **Held portraits unchanged:** Bertha Benz and Ogata Koan stay held. The BnF/Gallica commercial-reuse question behind the Alice Milliat and Florence Mills portraits is **not** resolved.
+* Re-run after the corrections: `editorialLock.ts lock`/`verify` (88 files, 0 problems), full Vitest **11163/11163**, `tsc` clean, candidate validation 0 errors. Counts unchanged (982/981/114/1177).

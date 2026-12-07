@@ -17446,7 +17446,7 @@ export const PERSON_EDITORIAL: Record<string, PersonEditorial> = {
       { id: "millicent-fawcett-turning-point-1", textKey: "millicent-fawcett.turning_point.1", interpretationKey: "millicent-fawcett.interpretation.turning_point.1", attributeId: "adaptability", sourceIds: ["src_fawcett_strachey", "src_fawcett_memoir", "src_fawcett_dwp"] },
     ],
     complexities: [
-      { id: "millicent-fawcett-complexities-1", textKey: "millicent-fawcett.complexities.1", sourceIds: ["src_fawcett_selected", "src_fawcett_strachey", "src_fawcett_lse", "src_fawcett_britannica", "src_fawcett_newnham"] },
+      { id: "millicent-fawcett-complexities-1", textKey: "millicent-fawcett.complexities.1", sourceIds: ["src_fawcett_ladies_report", "src_fawcett_hobhouse_1902", "src_fawcett_selected", "src_fawcett_strachey", "src_fawcett_lse", "src_fawcett_britannica", "src_fawcett_newnham"] },
     ],
   },
   "miyazawa-kenji": {
