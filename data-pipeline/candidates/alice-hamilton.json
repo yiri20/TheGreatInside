@@ -1,0 +1,214 @@
+{
+  "schemaVersion": "candidate_v1",
+  "processingVersion": "scoring_rubric_v1",
+  "slug": "alice-hamilton",
+  "status": "evidence_approved",
+  "identity": {
+    "canonicalName": "Alice Hamilton",
+    "aliases": [
+      "Alice Hamilton, M.D."
+    ],
+    "wikidataId": "Q275600",
+    "birthYear": 1869,
+    "deathYear": 1970,
+    "isLiving": false,
+    "era": "20th_century",
+    "nationalityCodes": [
+      "US"
+    ],
+    "regionCode": "north_america"
+  },
+  "classification": {
+    "occupationIds": [
+      "physician",
+      "scientist",
+      "activist"
+    ],
+    "fieldIds": [
+      "medicine",
+      "social_reform"
+    ],
+    "impactDomains": [
+      "medical",
+      "scientific",
+      "social"
+    ],
+    "tagIds": [
+      "advocate",
+      "field_researcher"
+    ],
+    "archetypeIds": [
+      "scientific_explorer",
+      "social_influencer"
+    ],
+    "newTagProposals": []
+  },
+  "sources": [
+    {
+      "id": "src_hamilton_wikidata",
+      "kind": "wikidata",
+      "title": "Alice Hamilton (Q275600), verified live via the Wikidata API (2026-12-06): English label 'Alice Hamilton', description 'American physician and toxicologist (1869-1970)', Korean label 앨리스 해밀턴, instance of human, born 1869-02-27, died 1970-09-22, citizen of the United States. Orientation only; not used as support for any row.",
+      "url": "https://www.wikidata.org/wiki/Q275600"
+    },
+    {
+      "id": "src_hamilton_shi",
+      "kind": "institution",
+      "title": "Science History Institute, 'Alice Hamilton' (scientific biography, read in full). CANONICAL SIGNIFICANCE SOURCE: she identified many workplace hazards in the early industrial United States; lived at Hull-House; appointed in 1908 to the Illinois Commission on Occupational Diseases and oversaw its survey; special investigator for the federal Bureau of Labor Statistics 1911-1920 with a landmark study of white lead and lead oxide manufacture; a National Research Council study of explosives workers during the First World War, a war she opposed on pacifist grounds; appointed assistant professor at Harvard Medical School in 1919, the first woman professor in any field in the university, still an assistant professor when she retired in 1935; later work on aniline dyes, carbon monoxide, mercury, tetraethyl lead, radium, benzene and viscose rayon chemicals; supported US entry into the Second World War because of the Nazi threat; defended unpopular speech and was followed by the FBI into her nineties. Institutional profile, admiring, no dissent.",
+      "url": "https://www.sciencehistory.org/education/scientific-biographies/alice-hamilton/"
+    },
+    {
+      "id": "src_hamilton_ebsco_profile",
+      "kind": "biography",
+      "title": "EBSCO Research Starters, 'Alice Hamilton' (2024 encyclopedia biography of a physician, settlement worker and peace activist, read in full). Her turn to industrial disease after reading Sir Thomas Oliver's Dangerous Trades; the Illinois commission and lead survey; a 1915 trip to The Hague and the warring capitals with Jane Addams; her picric acid findings in munitions plants despite owners' attempts to halt the work; relief fundraising after 1919 despite being labelled pro-German; the Harvard post and its exclusions; the 1924 League of Nations Health Committee; critical articles on Nazism after a 1933 visit and her 1940 shift from pacifism to urging support for the opponents of Hitler; her change from opposing the Equal Rights Amendment to supporting it; early support for recognising the People's Republic of China; a Vietnam-era call to end US intervention. Reference biography drawn from the published scholarship, admiring.",
+      "url": "https://ebsco.com/research-starters/history/alice-hamilton"
+    },
+    {
+      "id": "src_hamilton_ebsco_poisons",
+      "kind": "biography",
+      "title": "EBSCO Research Starters, 'Hamilton Publishes Industrial Poisons in the United States' (Great Events essay by Betty Richardson, 2021, read in full, with annotated bibliography citing Sicherman, Sellers and others). Her methods (inspecting tenements, correlating hospital and pharmacy records with occupations, visiting all but three of the 25 US white-lead works, interviewing workers at home or in saloons); the Illinois commission report of 1911; the admission that her 1902 typhoid conclusions were wrong; the 1925 textbook, the first American one on the subject; 'nonconfrontational techniques' learned from Julia Lathrop; the 1932 attempt by fire-extinguisher makers to have the book recalled and her refusal; the criticism of her birth-control advocacy and the FBI records. Independent of the 'Stone' popular narratives but built on the same biographical scholarship.",
+      "url": "https://www.ebsco.com/research-starters/history/hamilton-publishes-industrial-poisons-united-states"
+    },
+    {
+      "id": "src_hamilton_rosner",
+      "kind": "institution",
+      "title": "David Rosner and Gerald Markowitz, 'A \"Gift of God\"? The Public Health Controversy over Leaded Gasoline during the 1920s', American Journal of Public Health 75(4), April 1985 (public-health history article, read in full from the journal PDF). INDEPENDENT SCHOLARLY VOICE on the May 1925 Surgeon General's conference: Hamilton, Yandell Henderson and others opposed leaded gasoline; her remarks that environmental health issues were 'far more important' than occupational ones, that she doubted the public could be protected, and that she did not believe leaded gasoline could ever be made safe; most public-health professionals disagreed with her; the company suspended sales, the conference called for an expert committee, and that committee found seven months later 'no good grounds for prohibiting' ethyl gasoline if regulated, while urging further study that was never funded. Does not discuss her earlier work.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/2579591/"
+    },
+    {
+      "id": "src_hamilton_autobio",
+      "kind": "biography",
+      "title": "Alice Hamilton, 'Exploring the Dangerous Trades: The Autobiography of Alice Hamilton, M.D.' (Boston: Little, Brown, 1943; Internet Archive scan, OCR text read for the introduction, the Illinois and white-lead chapters, the war-time and tetraethyl lead passages). SELF-ACCOUNT, not independent: her rule of taking each hazard 'to the responsible man at the top', the white-lead works manager who asked whether he was to be held responsible, the Hungarian woman at Hull-House whose husband was held 'incommunicado', the plant put right after she wrote to the owner's daughter, her feeling that a 'cold, printed report' could not discharge her responsibility, and her account of the 1925 conference and the committee's conclusion that the danger to users was 'none at all'. The EBSCO essay's bibliography calls it anecdotal with little on her research or private life.",
+      "url": "https://archive.org/details/exploringthedang011737mbp"
+    },
+    {
+      "id": "src_hamilton_smithsonian",
+      "kind": "press",
+      "title": "Daniel Stone, 'How Alice Hamilton Waged a One-Woman Campaign to Get the Lead Out of Everything', Smithsonian Magazine, March 2025 (read in full; adapted from his biography American Poison). The March 1911 visit to a Chicago lead-smelting works, her view that employers chose 'foreign-born labor because it was cheap and submissive', her use of the journalist Walter Lippmann and the New York World against leaded gasoline, and the claim that she told Charles Kettering at the 1925 conference 'You're nothing but a murderer', which he laughed off. Popular narrative by a single author; admiring.",
+      "url": "https://www.smithsonianmag.com/innovation/how-alice-hamilton-waged-one-woman-campaign-get-lead-out-everything-180985960/"
+    },
+    {
+      "id": "src_hamilton_harvard",
+      "kind": "press",
+      "title": "Daniel Stone, 'Alice Hamilton at Harvard: Pioneer for Women in Medicine', Harvard Magazine, May-June 2025 (read in full; same author as the Smithsonian piece, so the same underlying narrative). The 1919 arrival at Harvard, the conditions of her appointment (no commencement platform, no faculty club), the Illinois lead survey, and the account that at the 1925 conference she accused the two engineers behind leaded gasoline of negligence and, 'according to one eyewitness account', called them 'willful murderers'; no ban followed; she never ceased calling for oversight and faced business-sponsored attempts to discredit her; no tenured professorship.",
+      "url": "https://www.harvardmagazine.com/2025/05/history-women-academic-medicine-harvard"
+    },
+    {
+      "id": "src_hamilton_sciam",
+      "kind": "press",
+      "title": "Scientific American guest blog, 'The Woman Who Founded Industrial Medicine' (read in full; quotes Harvard's Joe Brain, co-author of The Education of Alice Hamilton, 2019). Her Hull-House clinic work and early lead cases, the 1910 Illinois survey run with a team of 23 physicians, students and social workers across some 304 business establishments, the sanitary-ware enamel case that corrected her understanding of the process, her acceptance of the federal investigation without a salary or right of entry, Harvard's 1919 conditions, and Brain's remark that she always felt good data were not enough 'unless something happened'. Popular science journalism, partly drawing on her autobiography; its figures (578 cases, 70 processes) differ from the EBSCO essay's (358 cases, 77 processes).",
+      "url": "https://www.scientificamerican.com/blog/voices/the-woman-who-founded-industrial-medicine/"
+    }
+  ],
+  "rows": {
+    "persistence": {
+      "score": 72,
+      "confidence": 0.56,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_hamilton_ebsco_poisons, src_hamilton_ebsco_profile, src_hamilton_rosner, src_hamilton_shi, src_hamilton_harvard | 1910-1940 | reference essay, reference biography, public-health history article, institutional profile, popular narrative] She kept the lead and industrial-poison work going across three decades and several posts (Illinois commission, federal investigator, Harvard, consultant to the Division of Labor Standards); continued warning about leaded gasoline after the 1925 committee allowed it (Rosner, Harvard Magazine); kept raising relief funds after 1919 despite being labelled pro-German; and refused the 1932 attempt by fire-extinguisher makers to have her book recalled (EBSCO essay). SELF-CALIBRATION (agent): lowered from 76 / 0.60 to 72 / 0.56 because the 'never ceased' reading of the later years rests largely on one popular author's narrative."
+    },
+    "impact_motivation": {
+      "score": 74,
+      "confidence": 0.56,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_hamilton_autobio, src_hamilton_ebsco_poisons, src_hamilton_sciam, src_hamilton_ebsco_profile, src_hamilton_shi | 1897-1943 | autobiography, reference essay, popular science journalism, reference biography, institutional profile] She treated a report to a commission as insufficient and took each danger to the person in charge of the plant (autobiography); she studied the hazards that fell on poor immigrant workers rather than staying in laboratory bacteriology, raised funds for European famine relief after 1919, and, in Joe Brain's paraphrase, felt that good data were not enough 'unless something happened' (Scientific American). SELF-CALIBRATION (agent): lowered from 80 / 0.62 to 74 / 0.56 because the strongest statements of motive are her own autobiography and admiring retellings of it; the independent reference essays document the activities, not the motive."
+    },
+    "analytical_rigor": {
+      "score": 68,
+      "confidence": 0.52,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_hamilton_ebsco_poisons, src_hamilton_sciam, src_hamilton_rosner, src_hamilton_ebsco_profile | 1902-1925 | reference essay, popular science journalism, public-health history article, reference biography] The Hull-House colleagues' method is described as 'scrupulous accuracy'; she correlated hospital and pharmacy records with occupations, tracked down cases through home visits, and re-examined the enamelling process after a worker's symptoms contradicted the industry's claim of no exposure (EBSCO essay, Scientific American). The same essay records that her 1902 typhoid conclusions were wrong, so the evidence is of a method rather than a flawless record. SELF-CALIBRATION (agent): lowered from 72 / 0.58 to 68 / 0.52 because the detailed method descriptions come from one essay and one blog, and neither Rosner nor Harvard Magazine examines her method."
+    },
+    "proactive_agency": {
+      "score": 70,
+      "confidence": 0.54,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_hamilton_ebsco_profile, src_hamilton_ebsco_poisons, src_hamilton_autobio, src_hamilton_sciam | 1907-1919 | reference biography, reference essay, autobiography, popular science journalism] After feeling she might never achieve anything in science she read Oliver's Dangerous Trades, found that no comparable American research existed and set out to do it; she took the federal lead investigation without a salary or any right of entry, persuaded owners one by one to admit her, and went to Europe with Addams in 1915 and 1919 on peace and relief missions. SELF-CALIBRATION (agent): lowered from 74 / 0.60 to 70 / 0.54 because the 'set out to change it' framing is partly her own autobiography and the Scientific American retelling of it."
+    },
+    "social_assertiveness": {
+      "score": 62,
+      "confidence": 0.42,
+      "evidenceType": "inference",
+      "impact": "dual_edged",
+      "rationale": "[src_hamilton_harvard, src_hamilton_smithsonian, src_hamilton_ebsco_profile, src_hamilton_rosner | 1915-1925 | popular narrative, popular narrative, reference biography, public-health history article] At the 1925 conference she publicly opposed the leading industry figures; Rosner records her quoted remarks in the proceedings; the two Stone articles add that she called Kettering and Midgley murderers, although they report the words differently ('You're nothing but a murderer' to Kettering; 'willful murderers' per one eyewitness); the EBSCO biography says she swept past unfriendly guards into munitions plants. SELF-CALIBRATION (agent): lowered from 68 / 0.52 strong_inference to 62 / 0.42 inference because the vivid confrontation rests on one author's two retellings with inconsistent wording, and the independent public-health article records only measured, argued remarks; impact changed to dual_edged because the confrontational line did not win the argument."
+    },
+    "conflict_tolerance": {
+      "score": 58,
+      "confidence": 0.4,
+      "evidenceType": "inference",
+      "impact": "dual_edged",
+      "rationale": "[src_hamilton_shi, src_hamilton_ebsco_poisons, src_hamilton_ebsco_profile, src_hamilton_sciam | 1915-1950 | institutional profile, reference essay, reference biography, popular science journalism] She published views that drew accusations of socialism and of being pro-German, defended others' right to unpopular speech and was followed by the FBI (Science History Institute, EBSCO essay); yet the EBSCO essay says she learned 'nonconfrontational techniques' from Julia Lathrop, and Scientific American calls her a pathologist 'who disliked conflict'. The record shows a person who accepted conflict when she judged it necessary and otherwise avoided it. SELF-CALIBRATION (agent): lowered from 62 / 0.46 strong_inference to 58 / 0.40 inference because the two sources point both ways and no single episode is squarely about tolerating conflict."
+    },
+    "persuasiveness": {
+      "score": 58,
+      "confidence": 0.4,
+      "evidenceType": "inference",
+      "impact": "advantage",
+      "rationale": "[src_hamilton_ebsco_poisons, src_hamilton_autobio, src_hamilton_sciam, src_hamilton_rosner | 1910-1925 | reference essay, autobiography, popular science journalism, public-health history article] The EBSCO essay says she persuaded owners and managers to admit her to the white-lead works and was often invited back after reforms; her autobiography gives instances of managers acting on her appeals; but at the 1925 conference the majority of public-health professionals did not accept her position (Rosner). SELF-CALIBRATION (agent): lowered from 64 / 0.50 strong_inference to 58 / 0.40 inference because the individual successes are mostly her own account and the one episode where outside scholarship records her case against opposition is a loss."
+    },
+    "collaboration": {
+      "score": 62,
+      "confidence": 0.5,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_hamilton_sciam, src_hamilton_ebsco_poisons, src_hamilton_ebsco_profile, src_hamilton_autobio, src_hamilton_smithsonian | 1897-1949 | popular science journalism, reference essay, reference biography, autobiography, popular narrative] She worked inside the Hull-House group of reformers and with Addams on the 1915 and 1919 missions, led a survey team of 23 for the Illinois commission, sat on committees that included manufacturers, union officials and physicians, worked with labour organisations, and co-authored the revised Industrial Toxicology with Hardy. SELF-CALIBRATION (agent): lowered from 66 / 0.54 to 62 / 0.50 because the committee detail is her own account and the team size comes from a single blog."
+    },
+    "belief_updating": {
+      "score": 64,
+      "confidence": 0.5,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_hamilton_shi, src_hamilton_ebsco_profile, src_hamilton_ebsco_poisons | 1915-1965 | institutional profile, reference biography, reference essay] Two documented reversals: a pacifist in the First World War who in 1940 urged support for those fighting the Nazis (Science History Institute, EBSCO biography), and an opponent of the Equal Rights Amendment who later became a strong advocate (EBSCO biography); the EBSCO essay also records that she acknowledged her 1902 typhoid conclusions were wrong. SELF-CALIBRATION (agent): lowered from 68 / 0.56 to 64 / 0.50 because the two reversals are stated briefly by sources that draw on the same biographical literature, with no account of how she reasoned."
+    },
+    "independent_thinking": {
+      "score": 66,
+      "confidence": 0.5,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_hamilton_rosner, src_hamilton_ebsco_profile, src_hamilton_ebsco_poisons, src_hamilton_shi | 1915-1960s | public-health history article, reference biography, reference essay, institutional profile] She held minority positions: against most public-health professionals on leaded gasoline (Rosner), for peace work in 1915 while the war raged, for recognising the People's Republic of China and for ending US intervention in Vietnam (EBSCO biography), and for outlawing poison gas and germ warfare (EBSCO essay). SELF-CALIBRATION (agent): lowered from 68 / 0.54 to 66 / 0.50 because the later political positions are one-line items in a single reference biography."
+    },
+    "resourcefulness": {
+      "score": 60,
+      "confidence": 0.42,
+      "evidenceType": "inference",
+      "impact": "advantage",
+      "rationale": "[src_hamilton_autobio, src_hamilton_smithsonian, src_hamilton_sciam | 1910-1925 | autobiography, popular narrative, popular science journalism] She wrote to the head of a white-lead company through his daughter, a friend of a Farmington schoolmate, when the plant manager rebuffed her (her own account); she leaned on the journalist Walter Lippmann and the New York World to publicise the leaded-gasoline danger (Smithsonian Magazine); and Joe Brain reports that she treated being a woman as a way into factories (Scientific American). SELF-CALIBRATION (agent): lowered from 66 / 0.50 strong_inference to 60 / 0.42 inference because the examples come from her own autobiography and one popular author's account of the New York World campaign, with no independent scholarly corroboration."
+    },
+    "cross_domain_range": {
+      "score": 58,
+      "confidence": 0.44,
+      "evidenceType": "inference",
+      "impact": "neutral",
+      "rationale": "[src_hamilton_ebsco_profile, src_hamilton_ebsco_poisons, src_hamilton_shi | 1893-1949 | reference biography, reference essay, institutional profile] Her career ran from bacteriology and pathology in Michigan, Leipzig, Munich and Baltimore through settlement-house clinic work and tuberculosis and typhoid studies to toxicology and industrial hygiene, with parallel work in peace diplomacy, famine relief, the consumers' movement and the League of Nations Health Committee. The sources describe the moves, not breadth as a disposition, so this is a modest inference."
+    }
+  },
+  "localization": {
+    "displayNames": {
+      "ko-KR": "앨리스 해밀턴"
+    }
+  },
+  "portrait": {
+    "status": "found",
+    "url": "/portraits/alice-hamilton-bain-news-service-1915.jpg",
+    "width": 690,
+    "height": 1000,
+    "source": "Photograph of Alice Hamilton on a glass negative captioned 'Dr. Alice Hamilton' (Bain's negative number 5068-14), publisher Bain News Service, photographer not named; Library of Congress Prints and Photographs Division, George Grantham Bain Collection, LC-B2- 5068-14, digital file LC-DIG-ggbain-29701, LCCN 2014709859; the Library dates it 'between ca. 1915 and ca. 1920' (its item date field reads 1915). The file is the Commons copy of the digital file (4179 x 5729) cropped to the print area and downscaled to 690 x 1000 greyscale, with no upscaling. A second Bain negative of the same print (5118-8, LCCN 2014710146) also carries the caption.",
+    "license": "Presumed public domain (US): a Bain News Service press photograph dated 1915-1920 and presumed published before 1931 (not individually documented); Library of Congress item record states 'No known restrictions on publication'. The Library says it does not own rights in its collections and does not grant or deny permission. Publication of this exact negative is not individually documented; the date comes from the Library's item record.",
+    "licenseUrl": "https://www.loc.gov/item/2014709859/",
+    "attribution": "Bain News Service, 'Dr. Alice Hamilton', glass negative, ca. 1915-1920, Library of Congress Prints and Photographs Division, George Grantham Bain Collection (LC-DIG-ggbain-29701); photographer not named; cropped and downscaled. A lifetime photograph.",
+    "attributionUrl": "https://www.loc.gov/item/2014709859/",
+    "creator": "Bain News Service (publisher; photographer not named in the Library of Congress record)",
+    "date": "ca. 1915 (Library of Congress: between ca. 1915 and ca. 1920)",
+    "kind": "likeness",
+    "sourcePageUrl": "https://commons.wikimedia.org/wiki/File:Dr._Alice_Hamilton_LCCN2014709859.jpg"
+  },
+  "provenance": {
+    "createdAt": "2026-12-06T00:00:00Z",
+    "updatedAt": "2026-12-06T00:00:00Z",
+    "processedBy": "agent",
+    "notes": "portrait_preflight: PLAUSIBLE (stage A and B) / REPLACED: the Stage B lead (Bentley Historical Library student portrait HS10419, c.1893, photographer J. J. Gibson) was NOT used because the holder item record and permissions page were bot-walled (403) and the holder rights field could not be read; it was dropped rather than shipped on a Commons tag alone. The fallback (NLM B014009 / Smithsonian Institution Archives SIA2008-3287) turned out to be a tighter crop of the same photograph as a Library of Congress Bain News Service negative, whose item record (LCCN 2014709859, LC-DIG-ggbain-29701) I opened through the Library's JSON interface: title 'Dr. Alice Hamilton', publisher Bain News Service, date 'between ca. 1915 and ca. 1920', rights advisory 'No known restrictions on publication', the Library disclaiming ownership of rights. I compared the Bain print with the NLM Changing the Face of Medicine image (same pose, same clothing), so the sitter is identified independently by the visible negative caption 'DR. ALICE HAMILTON' and by NLM and Smithsonian archives; the Library itself notes the Bain title is 'unverified data'. Rights are the usual Bain precedent used elsewhere in the roster (public domain in the US by age as a pre-1931 press photograph, LOC no known restrictions); publication of this exact negative is not individually documented, photographer unknown. KIND likeness (lifetime photograph, about age 46). LOC's own Bain rights page and the Bain collection pages were bot-walled and could not be read, so the Library's collection-level statement was verified only through the item record's rights advisory. QID VERIFIED LIVE (2026-12-06) Q275600: label Alice Hamilton, description 'American physician and toxicologist (1869-1970)', ko label 앨리스 해밀턴 and Korean Wikipedia title 앨리스 해밀턴, human, born 1869-02-27, died 1970-09-22, US citizen; no candidate file or QID collision. REGION north_america (US). ERA 20th_century (her career 1897-1949; precedent Jane Addams). ATTRIBUTION CONFIRMED: dated state and federal investigations, dated appointments, her 1925 and 1934 books, a scholarly article on the 1925 conference, and a 1943 autobiography that is treated as a self-account. CANONICAL SIGNIFICANCE SOURCE: Science History Institute, 'Alice Hamilton'. READ in full: the Science History Institute profile, two EBSCO Research Starters essays (a short biography and Betty Richardson's Great Events essay with bibliography), Rosner and Markowitz (AJPH 1985), her autobiography (relevant chapters), two Daniel Stone articles (Smithsonian Magazine, Harvard Magazine), a Scientific American guest blog, Britannica (short, not cited), NLM Changing the Face of Medicine biography and NPS page (read, not cited), the 1933 JTA report of her Germany talk (read, not scored). NOT OPENED (bot-walled or restricted): Sicherman's Alice Hamilton: A Life in Letters (Internet Archive lending copy, 401), the NIOSH Illinois survey blog (403), the American National Biography (403), the APHA abstract (403). PERSPECTIVES: institutional profile; two encyclopedia biographies; a public-health historians' article; her own autobiography; popular narratives. Non-self behavioural source: Rosner and Markowitz and the EBSCO essay. COUNTER-VOICES: the Stone retelling versus her own conciliatory account of the 1925 conference; the EBSCO essay's admission that her 1902 typhoid conclusions were wrong; Scientific American's remark that she disliked conflict. ZERO POLITICS: only her scientific and public-health work is scored; her 1915 and 1919 peace and relief missions, 1933 Germany articles and later positions are not scored except as belief change and independent thinking. VOCABULARY: occupations physician, scientist, activist; fields medicine, social_reform; impact domains medical, scientific, social; tags advocate, field_researcher; archetypes scientific_explorer, social_influencer. KO NAME 앨리스 해밀턴 (Wikidata label and Korean Wikipedia title). Sparse-to-moderate 12-row profile; no row where a single anecdote is the only support at an extreme. SELF-CALIBRATION applied to 11 of 12 rows; see handback."
+  }
+}

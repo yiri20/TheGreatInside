@@ -1065,6 +1065,7 @@ export const en = {
   "field.religion": "Religion",
   "field.dance": "Dance",
   "field.performing_arts": "Performing arts",
+  "field.theater": "Theater",
   "field.journalism": "Journalism",
   "field.jazz": "Jazz",
   "field.agriculture": "Agriculture",

@@ -1,0 +1,190 @@
+{
+  "schemaVersion": "candidate_v1",
+  "processingVersion": "scoring_rubric_v1",
+  "slug": "hilma-af-klint",
+  "status": "evidence_approved",
+  "identity": {
+    "canonicalName": "Hilma af Klint",
+    "aliases": [
+      "Hilma Af Klint"
+    ],
+    "wikidataId": "Q436267",
+    "birthYear": 1862,
+    "deathYear": 1944,
+    "isLiving": false,
+    "era": "20th_century",
+    "nationalityCodes": [
+      "SE"
+    ],
+    "regionCode": "western_europe"
+  },
+  "classification": {
+    "occupationIds": [
+      "painter"
+    ],
+    "fieldIds": [
+      "art"
+    ],
+    "impactDomains": [
+      "artistic",
+      "cultural"
+    ],
+    "tagIds": [
+      "innovator",
+      "late_recognition",
+      "independent"
+    ],
+    "archetypeIds": [
+      "creative_creator",
+      "independent_creator"
+    ],
+    "newTagProposals": []
+  },
+  "sources": [
+    {
+      "id": "src_klint_wikidata",
+      "kind": "wikidata",
+      "title": "Hilma af Klint (Q436267), verified live via the Wikidata API (2026-12-06): instance of human, English description 'Swedish artist (1862-1944)', born 26 October 1862, died 21 October 1944, citizen of Sweden, Korean label 힐마 아프 클린트 (Korean Wikipedia title the same). Orientation only; not used as support for any row.",
+      "url": "https://www.wikidata.org/wiki/Q436267"
+    },
+    {
+      "id": "src_klint_skbl",
+      "kind": "institution",
+      "title": "Svenskt kvinnobiografiskt lexikon (Swedish Women's Biographical Lexicon), 'Hilma af Klint' (English article, read in full). CANONICAL SIGNIFICANCE SOURCE: a scholarly national reference work. Says she trained at the Technical School and the Royal Academy, lived by portraits, landscapes and drawings for the Veterinary Institute, founded the séance group The Five in 1896, developed a style that predated Mondrian, Kandinsky and Malevich, met Rudolf Steiner in Stockholm in 1908 (who, in this account, advised her not to show the astral paintings for fifty years), studied Goethe's colour theory at Dornach, and in her will asked that the 1,300 works and 25,000 pages of notes not be accessed until twenty years after her death and be kept together. Gives a one-year pause after the Steiner meeting where other sources give four.",
+      "url": "https://www.skbl.se/en/article/HilmaafKlint"
+    },
+    {
+      "id": "src_klint_foundation",
+      "kind": "institution",
+      "title": "Hilma af Klint Foundation, 'About' page with a year-by-year chronology 1862-1944 (Stockholm; read in full). The holder of her estate, so partisan, and drawing on her own notebooks: records the Veterinary Institute book illustrations of 1900-01, The Five (1896-1908) and the 1907 message naming her leader that the other four refused, her immediate acceptance of the 1906 commission, the Temple cycle of 193 paintings, her contacts with Steiner and Dornach (1908-1924), the 1920 Blue Books, the 1928 London exhibition, the 1931 spiral-temple sketches, the 1932 X marks, the 1937 lecture and the 1943 refusal of an offer to house the works. It also states that an inquiry it commissioned found her to have been a disciple of anthroposophy, which is the Foundation's own conclusion.",
+      "url": "https://hilmaafklint.se/about-hilma-af-klint/"
+    },
+    {
+      "id": "src_klint_lenbach",
+      "kind": "institution",
+      "title": "Johan af Klint and Hedvig Ersman, 'Hilma af Klint: painted for the future - and the future is now', Lenbachhaus, Munich (museum blog essay; read in full). Written by a relative of the artist and a member of the Hilma af Klint Foundation, so the same family of evidence as the Foundation's own page: describes her as a critical searcher who left early spiritualist circles and the Edelweiss Society for lack of serious feedback, says she changed her way of painting several times, and that her wet-in-wet watercolours after 1922 kept black, which anthroposophical art theory proscribed.",
+      "url": "https://www.lenbachhaus.de/blog/hilma-af-klint-painted-for-the-future-and-the-future-is-now"
+    },
+    {
+      "id": "src_klint_lrb",
+      "kind": "press",
+      "title": "Jo Applin, 'Take the pencil: Hilma af Klint's inner eye', London Review of Books 45:6 (March 2023), a review of Julia Voss's biography and the catalogue raisonné (read in full). INDEPENDENT, CRITICAL art-historian's review: tells her Veterinary Institute drawing job, the séance groups, the 1906 commission, the Temple cycle, her 1908 invitation to Steiner (who declined to teach her), the Blue Books taken to Dornach in 1920, the 1932 will keeping the works from view for at least twenty years, and the 1986 Los Angeles show and Hilton Kramer's objection to it. Notes that her spirit-guided method makes authorship hard to assign and that her own views on the racial doctrines of her theosophical milieu are not known.",
+      "url": "https://www.lrb.co.uk/the-paper/v45/n06/jo-applin/take-the-pencil"
+    },
+    {
+      "id": "src_klint_artnews",
+      "kind": "press",
+      "title": "The Art Newspaper, review of Julia Voss's biography and the seven-volume catalogue raisonné, 'New biography and seven-volume catalogue raisonné bring order to the spiritual fascination of Hilma af Klint' (7 November 2022; read in full). INDEPENDENT review of the biography: says she proposed to exhibit the abstract works more than once (miniature copies for Steiner at Dornach, originals at the 1928 London conference) without sustained interest, that her everyday needs were met by family, friends, portrait commissions and lodgers, that she stayed open to contemporary science, and describes the catalogue's order and the series of geometric and later freely handled watercolours.",
+      "url": "https://www.theartnewspaper.com/2022/11/07/bringing-order-to-the-spiritual-fascination-of-hilma-af-klint"
+    },
+    {
+      "id": "src_klint_pollock",
+      "kind": "press",
+      "title": "Griselda Pollock, 'Stairways to Heaven', Literary Review (review of Julia Voss, Hilma af Klint: A Biography; the open opening section read, the rest is behind a subscription). INDEPENDENT art historian: records the 2018-19 Guggenheim exhibition (600,000 visitors), that her works were first shown in public in 1986 in Los Angeles, that in 1932 she stipulated they not be shown until twenty years after her death, and that her place in the history of abstraction was long set aside.",
+      "url": "https://literaryreview.co.uk/stairways-to-heaven"
+    },
+    {
+      "id": "src_klint_pompidou",
+      "kind": "institution",
+      "title": "Centre Pompidou magazine, 'Hilma af Klint: the unsung pioneer of abstraction' (read in full; published with the Centre Pompidou and Grand Palais monographic exhibition). Museum feature with the exhibition's curator Pascal Rousseau: says she began the Paintings for the Temple in 1906, years before Kandinsky's first abstract work, that the cycle comprises 193 works made 1906-1915, that she kept it sealed in her studio, that the works survived through the anthroposophist artist Olof Sundström and the art historian Åke Fant, and that her spiritualist drawing has precedents such as Georgiana Houghton's.",
+      "url": "https://www.centrepompidou.fr/en/magazine/article/hilma-af-klint-the-unsung-pioneer-of-abstraction"
+    },
+    {
+      "id": "src_klint_ra",
+      "kind": "press",
+      "title": "Royal Academy of Arts magazine, 'Hilma af Klint' (article on the Serpentine Galleries exhibition; read in full). INDEPENDENT art-magazine feature: says she began the spirit commission in 1906 with 26 small Primordial Chaos paintings, completed the monumental Ten Largest by December 1907 'in secret', showed almost no one her work, was visited by Steiner in 1908 who remarked it would be fifty years before the world could understand it, painted almost nothing from 1908 to 1912 while caring for her blind mother, and returned with crisper, less spirit-directed geometric forms. Quotes her saying the pictures were painted directly through her without preliminary drawings.",
+      "url": "https://royalacademy.org.uk/article/hilma-af-klint"
+    }
+  ],
+  "rows": {
+    "creative_originality": {
+      "score": 72,
+      "confidence": 0.56,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_klint_pompidou, src_klint_skbl, src_klint_ra, src_klint_lrb | 1906-1915 | museum magazine, women's biographical lexicon, art-magazine article, review] The Paintings for the Temple (193 works, 1906-15) give up representation for spirals, circles, letters and symbols and are dated years before the abstract work of Kandinsky, Malevich and Mondrian as usually dated; the Pompidou feature, the Swedish lexicon and the Royal Academy article all say so and the dated works and notebooks survive. Against this, she credited her spirit guides with dictating the paintings (the Royal Academy article quotes her saying she did not know what they were to show), Applin records Hilton Kramer's objection to the 1986 claims and notes Georgiana Houghton's spiritualist abstract drawings of the 1860s. The practice is documented; how much of the invention was her own is not something scoring can settle. SELF-CALIBRATION (agent): lowered from 78 / 0.64 / documented to 72 / 0.56 / strong inference because the sources repeat one art-historical priority claim and the authorship question is open."
+    },
+    "persistence": {
+      "score": 70,
+      "confidence": 0.56,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_klint_foundation, src_klint_skbl, src_klint_ra, src_klint_lrb | 1908-1915 | foundation chronology, women's biographical lexicon, art-magazine article, review] After 111 paintings by April 1908 she gave up her studio when her mother went blind and stopped the Temple cycle; the sources differ on how long (the Foundation and Applin say about four years, the Swedish lexicon one year, the Royal Academy article until 1912) but agree that she resumed and completed the 193 paintings in 1915. The core fact, the resumption, is documented; the length of the break is disputed. SELF-CALIBRATION (agent): lowered from 74 / 0.62 / documented to 70 / 0.56 / strong inference because the sources conflict on the break and the chronology is partly the Foundation's own."
+    },
+    "proactive_agency": {
+      "score": 60,
+      "confidence": 0.5,
+      "evidenceType": "strong_inference",
+      "impact": "dual_edged",
+      "rationale": "[src_klint_foundation, src_klint_lrb, src_klint_artnews | 1908-1937 | foundation chronology, review, review] Applin says she invited Rudolf Steiner to Stockholm in 1908 to see the paintings; the Foundation chronology has her bringing ten Blue Books of miniature copies to Dornach in 1920, writing to Steiner in 1924 to ask where her paintings could be of use, exhibiting Temple works at the 1928 London conference and lecturing the Anthroposophical Society in Stockholm in 1937 to ask for use of her paintings (the Art Newspaper confirms the Dornach and London attempts and says she proposed to exhibit more than once). Against this, she sealed the works for twenty years after her death and in 1943 declined to place them with people not of anthroposophical leaning. The outreach is documented but was aimed at one community. SELF-CALIBRATION (agent): lowered from 66 / 0.58 to 60 / 0.5 because the later attempts rest on the Foundation's own chronology and the sealing of the works cuts the other way."
+    },
+    "independent_thinking": {
+      "score": 62,
+      "confidence": 0.46,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_klint_lenbach, src_klint_foundation, src_klint_artnews | 1880s-1937 | foundation-authored museum essay, foundation chronology, review] The Foundation-authored essay says she tried spiritism at seventeen but left within about a year as not serious enough, and left the Edelweiss Society with four other women when it gave her no useful feedback, founding The Five; that after 1922 she kept black in her watercolours although anthroposophical art theory proscribed it; and the Art Newspaper, reading Voss, separates her own spiritual understanding from Steiner's. In 1937 she argued that her mediumistic method was compatible with Steiner's teaching, and she followed her spirit guides' instructions closely, so the independence is about groups and technique. SELF-CALIBRATION (agent): lowered from 66 / 0.52 to 62 / 0.46 because most of the support comes from Foundation-authored texts."
+    },
+    "experimentation": {
+      "score": 64,
+      "confidence": 0.5,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_klint_ra, src_klint_artnews, src_klint_foundation | 1906-1941 | art-magazine article, review of the catalogue raisonné, foundation chronology] She moved from academic landscapes and portraits to the abstract Temple paintings in 1906; the Royal Academy article describes crisper geometric forms and less direct spirit guidance after 1912; the Art Newspaper's tour of the catalogue lists symbolic geometric watercolours of 1916-20 and freely handled watercolours of the next two decades; the Foundation chronology says that from 1922 she worked in wet-on-wet watercolour and completed over four hundred works by 1941. Distinct series and techniques are documented; the sources do not show her trying and dropping methods. SELF-CALIBRATION (agent): lowered from 68 / 0.56 to 64 / 0.5 because the technical changes are described briefly and partly in the Foundation's words."
+    },
+    "cross_domain_range": {
+      "score": 64,
+      "confidence": 0.55,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_klint_skbl, src_klint_lrb, src_klint_foundation, src_klint_artnews | 1900-1927 | women's biographical lexicon, review, foundation chronology, review] Besides portraits and landscapes she illustrated a Veterinary Institute book on horse surgery (1900-01) from drawings of dissected animals (Applin), studied Goethe's colour theory at Dornach and kept notebooks on flowers, mosses and lichens (lexicon, Foundation), painted a series called The Atom in 1917 and wrote a 2,000-page manuscript on the life of the soul; the Art Newspaper says she stayed open to contemporary science such as x-rays and atoms. The range is of subject matter, and most of it fed one spiritual and artistic project."
+    },
+    "discipline": {
+      "score": 60,
+      "confidence": 0.48,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_klint_skbl, src_klint_foundation, src_klint_lrb | 1896-1926 | women's biographical lexicon, foundation chronology, review] The lexicon says she kept meticulous notes of the messages she received; Applin says the meetings of The Five were recorded in nine notebooks; the Foundation chronology has a 2,000-page manuscript in 1917 and, from 1926, her editing and revising of her old notebooks, leaving 124 notebooks of about 26,000 pages. Record-keeping and revision over three decades are documented; the page count itself is not counted as evidence."
+    },
+    "planning_orientation": {
+      "score": 64,
+      "confidence": 0.52,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_klint_foundation, src_klint_skbl, src_klint_lrb, src_klint_artnews | 1920-1932 | foundation chronology, women's biographical lexicon, review, review] She compiled ten Blue Books with a watercolour miniature of each Temple painting paired with a photograph (shown to Steiner in 1920), in 1931 sketched a spiral temple to house the paintings, and in 1932 marked her notebooks, including the Blue Books, with an X meaning they were not to be opened until twenty years after her death; her will also asked that the 1,300 abstract works be kept together (lexicon, Applin). The temple was never built and her timetable rested on her belief about when the world would be ready. SELF-CALIBRATION (agent): lowered from 68 / 0.58 to 64 / 0.52 because the Blue Books and the X marks are recorded mainly in the Foundation's chronology."
+    },
+    "collaboration": {
+      "score": 54,
+      "confidence": 0.44,
+      "evidenceType": "strong_inference",
+      "impact": "dual_edged",
+      "rationale": "[src_klint_foundation, src_klint_lrb, src_klint_skbl | 1896-1919 | foundation chronology, review, women's biographical lexicon] For twelve years she worked in the séance group The Five (which Applin says grew to seven and then thirteen members), illustrated a horse-surgery book (1900-01) with Anna Cassel, and began the notebook Flowers, Mosses and Lichen in 1919 with Thomasine Andersson. The Foundation also says the other four members refused her 1907 claim to lead the group and it dissolved, and Applin says she and Cassel fell out over a loan one saw as a gift. SELF-CALIBRATION (agent): lowered from 58 / 0.5 to 54 / 0.44 because the working partnerships are documented but so are the breaks."
+    }
+  },
+  "localization": {
+    "displayNames": {
+      "ko-KR": "힐마 아프 클린트"
+    }
+  },
+  "portrait": {
+    "status": "found",
+    "url": "/portraits/hilma-af-klint-unknown-1901.jpg",
+    "width": 269,
+    "height": 360,
+    "source": "Oval halftone photographic portrait of Hilma af Klint printed beside the entry 'Hilma af Klint. F. i Solna, Sthlms län, 1862 26/10. Elev vid Fria konst. akad. 82-88. Målarinna.' on page 90 of Svenskt Porträttgalleri, volume XX, 'Arkitekter, bildhuggare, målare, tecknare, grafiker, mönsterritare och konstindustrialister' (biographies by John Kruse; Stockholm: Hasse W. Tullbergs boktryckeri, 1901), as the digitised page image at Project Runeberg (runeberg.org/spg/20/0108.html, file 0108.1.jpg, 1599 x 2561). The file is the oval portrait cropped from that page at its native resolution (269 x 360): not resized and not upscaled. The same photograph exists in a larger version on Wikimedia Commons (2655 x 3500, credited to Moderna Museet); it was compared with the printed plate (same pose, brooch and clothing) but was not used because no holder record or terms for it could be read.",
+    "license": "Public domain by age: an anonymous photograph first published in Stockholm in 1901, so out of copyright in the United States (published before 1931) and, in Sweden, the photographer is not named in the volume and the photograph was made before 1901, long outside any term that applied to photographs. Project Runeberg treats the 1895-1913 series as free of copyright because the publication is anonymous and more than 70 years old; that explanatory statement is not the legal basis relied on. No holder record or reuse terms apply to the 1901 plate: the Moderna Museet reproduction terms and the Hilma af Klint Foundation image terms (both read) concern images of artworks and the museum's own reproductions.",
+    "licenseUrl": "https://runeberg.org/spg/20/0108.html",
+    "attribution": "Unnamed photographer; portrait of Hilma af Klint printed in Svenskt Porträttgalleri XX (Stockholm: Hasse W. Tullbergs boktryckeri, 1901), p. 90; page image from Project Runeberg. Public domain.",
+    "attributionUrl": "https://runeberg.org/spg/20/0108.html",
+    "creator": "Unknown photographer",
+    "date": "before 1901 (printed 1901)",
+    "kind": "likeness",
+    "sourcePageUrl": "https://runeberg.org/spg/20/0108.html"
+  },
+  "provenance": {
+    "createdAt": "2026-12-06T00:00:00Z",
+    "updatedAt": "2026-12-06T00:00:00Z",
+    "processedBy": "agent",
+    "notes": "portrait_preflight: Stage A risky, Stage B PLAUSIBLE (downgraded from strong) / lead SURVIVED IN SUBSTANCE BUT WAS REPLACED BY ITS OWN UNDERLYING SOURCE: the lead was the Commons files of the portrait photograph credited to Moderna Museet (2655 x 3500 and 800 x 1055), whose holder record could not be found (modernamuseet.se/stockholm/en/?p=132326 now returns a generic page and the museum's biography page loads without content) and whose Commons data give no terms. The Stage B fallback, the 1901 Svenskt Porträttgalleri plate, was located and read: Project Runeberg page spg/20/0108 (printed page 90) carries the oval portrait of Hilma af Klint beside the printed entry 'Hilma af Klint. F. i Solna ... 1862 26/10 ... Målarinna', matching her birth date and trade, so the sitter is verified by printed caption; the Commons high-resolution photograph shows the same sitter, pose, brooch and clothing. The shipped file is the plate itself at native resolution (269 x 360, small but not upscaled). Volume title page read: Stockholm, Hasse W. Tullbergs boktryckeri, 1901; the volume's photographers are not named. Rights: age only (first published Stockholm 1901, anonymous; US pre-1931; Sweden long expired), no holder item record applies to the plate; Moderna Museet's rights page (images of works of art, not to be cropped, for news and criticism) and the Foundation's image-rights page (images of her works) were read and concern other material. Project Runeberg's statement that the series is free of copyright is explanatory and not relied on. Kind likeness (the photograph was made before 1901, probably in the 1890s). KOREAN NAME: 힐마 아프 클린트 is the Wikidata ko label and the Korean Wikipedia title. REGION western_europe (Sweden). ERA 20th_century (the abstract work 1906-1941). SCORING: 9 rows, sparse by design; no row above 72. Evidence is secondary (a national lexicon, two art-magazine and review pieces on Voss's biography, a museum feature, and Foundation-family texts); her own words reach us only through the Foundation, the reviews and the Royal Academy article. Her paintings are credited by her to spirit guides, so authorship-sensitive traits (originality, independence) were scored as behaviour and kept moderate. Not scored: her mediumship, private life, health, religious beliefs. Dating conflicts (the Steiner meeting 1908 vs 1910; the length of the 1908 pause) are not carded as single facts. COMPLEXITY: none personally attributable (see handback)."
+  }
+}

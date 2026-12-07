@@ -1,0 +1,173 @@
+{
+  "schemaVersion": "candidate_v1",
+  "processingVersion": "scoring_rubric_v1",
+  "slug": "kishida-toshiko",
+  "status": "evidence_approved",
+  "identity": {
+    "canonicalName": "Kishida Toshiko",
+    "aliases": [
+      "Nakajima Toshiko",
+      "Nakajima Shoen",
+      "Toshiko Kishida",
+      "Kishida Shun",
+      "岸田俊子",
+      "中島湘煙"
+    ],
+    "wikidataId": "Q521066",
+    "birthYear": 1864,
+    "deathYear": 1901,
+    "isLiving": false,
+    "era": "19th_century",
+    "nationalityCodes": [
+      "JP"
+    ],
+    "regionCode": "east_asia"
+  },
+  "classification": {
+    "occupationIds": [
+      "activist",
+      "writer",
+      "educator"
+    ],
+    "fieldIds": [
+      "social_reform",
+      "education",
+      "literature"
+    ],
+    "impactDomains": [
+      "social",
+      "educational",
+      "literary"
+    ],
+    "tagIds": [
+      "advocate",
+      "communicator",
+      "nonconformist"
+    ],
+    "archetypeIds": [
+      "social_influencer"
+    ],
+    "newTagProposals": []
+  },
+  "sources": [
+    {
+      "id": "src_kishida_wikidata",
+      "kind": "wikidata",
+      "title": "Kishida Toshiko (Q521066), verified live via the Wikidata API (2026-12-06): English label 'Toshiko Kishida', description 'Japanese feminist & teacher (1864-1901)', Japanese label 中島湘煙, instance of human, citizen of Japan, born 13 January 1864, died 25 May 1901; no Korean label and no Korean Wikipedia article. Birth year varies in sources (1861, 1863, 1864); the Wikidata date matches the Gregorian conversion of her lunar-calendar birthday. Orientation only; not used as support for any row.",
+      "url": "https://www.wikidata.org/wiki/Q521066"
+    },
+    {
+      "id": "src_kishida_sekiguchi",
+      "kind": "institution",
+      "title": "Sekiguchi Sumiko, 'Kishida Shun \"Hakoiri musume\" ko' (On Kishida Toshiko's 'Daughters in Boxes'), Hosei University Review of Law and Political Sciences 109 (2), 2011 (full paper read, in Japanese). CANONICAL SIGNIFICANCE SOURCE for the 1883 Otsu episode: a legal-historical paper built on the surviving police transcript of the speech and the trial record. It says she was well known as a woman orator, was taken into custody the same night for violating the Assembly Ordinance and insulting an official, and in court accepted the general sense of the transcript while contesting several details; it argues that the widely quoted pamphlet of the same title was not written by her and that she wrote a prison account afterwards. The author reverses her own earlier view on the pamphlet.",
+      "url": "https://hosei.ecats-library.jp/da/repository/00007680/law109-2_sekiguchi.pdf"
+    },
+    {
+      "id": "src_kishida_nascimento",
+      "kind": "institution",
+      "title": "Marina Teresinha de Melo do Nascimento, 'Women's liberation in Meiji Japan: ruptures in cultural conceptions of female education, social roles, and political rights', Relacje Miedzykulturowe 2 (8), 2020 (peer-reviewed; read in full). Tells her career from court tutor (the first commoner in that post) to the 1882 Osaka debut before more than 2,000 listeners, the 1883 Otsu arrest and the ten-part 1884 essay 'To My Sisters', which the author, citing Marnie Anderson, counts as the first Japanese essay on women's rights and which takes up women's suffrage when the male reformers of the time avoided it. Caveat: its quotations from 'Daughters in Boxes' come from the pamphlet that Sekiguchi doubts is hers.",
+      "url": "https://doi.org/10.12797/RM.02.2020.08.10"
+    },
+    {
+      "id": "src_kishida_kotobank",
+      "kind": "biography",
+      "title": "Reference entries for Kishida Toshiko collected on Kotobank (read: Nipponica / Shogakukan, Heibonsha World Encyclopedia, Britannica International, Yamakawa Japanese History Dictionary, Obunsha, Digital Daijisen; in Japanese). The entries agree on a court post from 1879, the Liberal Party-linked lecture career from 1881-82, the 1883 Otsu 'Hakoiri musume' speech punished as a breach of the Assembly Ordinance (fine), marriage to Nakajima Nobuyuki in 1884, the ten-part 'To My Sisters' in the Liberal Party paper, teaching at girls' schools including Ferris, and writing for the Jogaku zasshi; they differ on her death date. Derivative reference summaries.",
+      "url": "https://kotobank.jp/word/%E5%B2%B8%E7%94%B0%E4%BF%8A%E5%AD%90"
+    },
+    {
+      "id": "src_kishida_gale",
+      "kind": "biography",
+      "title": "Linda L. Johnson, 'Kishida Toshiko (1863-1901)', Women in World History: A Biographical Encyclopedia (Gale), via Encyclopedia.com (read in full). Short reference biography based on Sharon Sievers, Flowers in Salt (1983): first commoner to serve an empress as lady-in-waiting, left court abruptly in 1882 for a lecture tour that drew standing-room crowds, criticised marriage and concubinage and called for girls' education, and afterwards taught and wrote for the Jogaku zasshi. Gives her birth year as 1863.",
+      "url": "https://www.encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/kishida-toshiko-1863-1901"
+    },
+    {
+      "id": "src_kishida_sase",
+      "kind": "biography",
+      "title": "Sase Tokuzo (Suibai), 'Zoku Tosei katsujinga: Meishi to keishu' (Tokyo: Shunyodo, issued 22 November 1899), the contemporary profile 'Nakajima Shoen joshi' on pages 136-151, and the captioned portrait plate, from the National Diet Library Digital Collections (item 778426; pages read through the library's OCR and page images; in Japanese). A gossip-flavoured but detailed living-person profile written two years before her death: her 1882 Osaka debut at nineteen and the applause, the Kyoto and Otsu 'Hakoiri musume' speeches and the fine, her lecture tours with a band of women speakers, her marriage, her language studies, her daily habits, her illness after the stay in Italy and its effect on her plans. Admiring and sometimes sexist in tone, with hearsay marked as such.",
+      "url": "https://dl.ndl.go.jp/pid/778426"
+    },
+    {
+      "id": "src_kishida_fukuda",
+      "kind": "archive",
+      "title": "Fukuda Hideko, 'Warawa no hanseigai' (My Half-Life, 1904), English rendering in the National Institute of Japanese Literature 'Path to Japanese Literature' series (the chapter on Kishida's visit read; the rest of the memoir not read). Fukuda, a later women's-rights activist, recalls Kishida's lecture tour reaching her town in Okayama with a three-day meeting in a packed hall, after which local women formed a women's association. A third-party eyewitness memoir, written about twenty years later.",
+      "url": "https://path-to-jp-lit.nict.go.jp/books/043276/en.html"
+    }
+  ],
+  "rows": {
+    "persuasiveness": {
+      "score": 70,
+      "confidence": 0.55,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_kishida_sase, src_kishida_fukuda, src_kishida_nascimento, src_kishida_kotobank | 1882-1884 | 1899 contemporary profile, third-party memoir, peer-reviewed article, reference entries] The 1899 profile says her April 1882 Osaka debut, at nineteen, won applause at once and astonished listeners who had never heard a woman speak, with a clear, orderly delivery; the scholarly article reports an audience above 2,000 at that debut and a party newspaper hoping for a Fawcett of the East; Fukuda Hideko remembers a three-day meeting in her town with a packed hall that led local women to form an association; the reference works agree she drew crowds across the country. Several independent accounts of audience reaction, but reaction is an outcome and the profile is admiring, so the score stays moderate. SELF-CALIBRATION (agent): lowered from 72 / 0.58 to 70 / 0.55 because audience reaction is an outcome, two of the accounts are admiring and the memoir was written two decades later."
+    },
+    "social_assertiveness": {
+      "score": 62,
+      "confidence": 0.44,
+      "evidenceType": "inference",
+      "impact": "advantage",
+      "rationale": "[src_kishida_sase, src_kishida_nascimento, src_kishida_gale | 1879-1899 | 1899 contemporary profile, peer-reviewed article, reference biography] She left her court post, toured the country speaking to mixed audiences, argued with the supervising police officer after the Otsu speech and, in the 1899 profile's anecdote, summoned and scolded a reporter who had likened her to Cleopatra; the same profile records that men found her forward and some women disliked her manner. Documented acts of public forwardness, but the anecdotes are gossip-grade and the court departure has several accounts. CONCENTRATION CHECK (agent): lowered from 66 / 0.50 (strong inference) to 62 / 0.44 (inference) because the argument with the officer and the scolding of the reporter come from one gossip-grade source, the 1899 profile."
+    },
+    "conflict_tolerance": {
+      "score": 64,
+      "confidence": 0.52,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_kishida_sekiguchi, src_kishida_sase, src_kishida_kotobank | 1883 | legal-historical paper, 1899 contemporary profile, reference entries] After the Otsu speech she was taken into custody that night and held in a pretrial prison; in court she accepted the general sense of the police transcript but disputed specific wording and denied that she had made a political speech; the 1899 profile adds that she argued with the officer and the reference entries record the fine. Her later withdrawal from the platform under the 1887 restrictions is not counted against this row. One well-documented confrontation, so only a moderate score. SELF-CALIBRATION (agent): lowered from 66 / 0.55 to 64 / 0.52 because it rests on one episode, mostly through one legal paper and one profile."
+    },
+    "risk_tolerance": {
+      "score": 56,
+      "confidence": 0.4,
+      "evidenceType": "inference",
+      "impact": "dual_edged",
+      "rationale": "[src_kishida_gale, src_kishida_kotobank, src_kishida_nascimento, src_kishida_sase | 1879-1883 | reference biography, reference entries, peer-reviewed article, 1899 contemporary profile] She gave up a prestigious court post, the first held by a commoner, to take up public speaking on a movement the authorities were curbing, and the 1899 profile adds that on tour she carried a pistol, as hearsay. The sources record the choices but not her own weighing of risk, and the court exit is attributed to illness in some accounts. SELF-CALIBRATION (agent): lowered from 60 / 0.44 to 56 / 0.40 because the pistol is hearsay and her own weighing of risk is not recorded."
+    },
+    "independent_thinking": {
+      "score": 60,
+      "confidence": 0.44,
+      "evidenceType": "inference",
+      "impact": "advantage",
+      "rationale": "[src_kishida_nascimento, src_kishida_kotobank, src_kishida_gale | 1883-1884 | peer-reviewed article, reference entries, reference biography] In 1884 she wrote in the Liberal Party paper that the male reformers who praised Western progress still avoided equal rights, treated women's suffrage as a legitimate demand when few contemporaries did, and argued that Western countries could not be called fully civilised while women lacked the vote; the reference entries add her argument that male dominance came from barbarous desire. The scholar credits Millicent Fawcett's lecture as her model, so the reasoning is adapted rather than wholly her own, and the earlier speech text is disputed. CONCENTRATION CHECK (agent): lowered from 62 / 0.50 (strong inference) to 60 / 0.44 (inference) because the evidence is one scholar's reading of one 1884 essay plus a speech text that another scholar doubts is hers."
+    },
+    "impact_motivation": {
+      "score": 68,
+      "confidence": 0.52,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_kishida_kotobank, src_kishida_gale, src_kishida_nascimento, src_kishida_sase | 1882-1899 | reference entries, reference biography, peer-reviewed article, 1899 contemporary profile] Across two decades she pursued the same cause in successive forms: lecture tours for women's rights and girls' education (1882-83), the ten-part 1884 essay, teaching at girls' schools including Ferris, and essays for a women's magazine. The 1899 profile records that illness after the Italian stay made her abandon her plans, so the commitment is documented for the 1880s and less so for the 1890s. CONCENTRATION CHECK (agent): lowered from 70 / 0.55 to 68 / 0.52 because most support is derivative reference summaries of the same scholarship."
+    },
+    "adaptability": {
+      "score": 56,
+      "confidence": 0.4,
+      "evidenceType": "inference",
+      "impact": "advantage",
+      "rationale": "[src_kishida_gale, src_kishida_nascimento, src_kishida_kotobank, src_kishida_sekiguchi | 1883-1890 | reference biography, peer-reviewed article, reference entries, legal-historical paper] After the arrest and the later ban on women's political activity she moved from the platform to essays, teaching and fiction, writing with more moderation for a women's journal. The paper by Sekiguchi warns against reading this as a retreat or conversion. The facts are documented but they show a change of medium under pressure rather than a tested pattern of adapting. CONCENTRATION CHECK (agent): lowered from 58 / 0.44 to 56 / 0.40 because the sources are reference summaries of the same facts and the change may be a retreat under pressure rather than a tested pattern."
+    }
+  },
+  "localization": {
+    "displayNames": {
+      "ko-KR": "기시다 도시코"
+    }
+  },
+  "provenance": {
+    "createdAt": "2026-12-06T00:00:00Z",
+    "updatedAt": "2026-12-06T00:00:00Z",
+    "processedBy": "agent",
+    "notes": "portrait_preflight: STRONG (Stage B) / lead SURVIVED with a better original: the lead was the Commons crop of the plate in Sase Tokuzo's Zoku Tosei katsujinga (NDL item 778426); the portrait was re-cut directly from the NDL page image (frame 16) instead of the Commons derivative, and the printed caption 中嶋湘煙女史 beside the photograph and in the book's plate list (frame 3) was viewed. The 1933 Kokushi Daizukan plate (NDL 1920452, Commons 'Nakajima (Kishida) Toshiko') was checked as fallback, shows the same sitter, and was not needed. Rights: published Tokyo 22 Nov 1899 (colophon read); US public domain by age; NDL OAI record rights PDM; NDL reproduction policy (read) says expired-protection items may be used freely; per-image share field not viewable. Photographer unnamed. QID VERIFIED LIVE 2026-12-06 Q521066 (human, Japan, born 13 Jan 1864, died 25 May 1901); other sources give 1861 or 1863 (lunar-calendar year) for birth, so birthYear 1864 follows Wikidata and the Gregorian conversion of 5 December Bunkyu 3. Era 19th_century (career 1879-1890s). Region east_asia. Korean name 기시다 도시코 is a NIKL transliteration (no Korean Wikipedia article or Wikidata ko label): flagged for lead review. ATTRIBUTION: attributable. The famous 'Hakoiri musume' pamphlet (Sosodo, 1883) is probably NOT hers (Sekiguchi 2011, who reverses her own earlier view); behaviour is scored from the police transcript, the trial, the 1884 essay and contemporaneous accounts, not from the pamphlet. READ: Sekiguchi paper (full), Nascimento 2020 (full), Kotobank reference entries, Gale entry (full), 1899 Sase profile (pages 136-151 via NDL OCR and page images), Fukuda memoir (chapter on Kishida's visit only). NOT OPENED or blocked: Suzuki 2019 (not open access), Sievers 1983, Anderson 2010, Nishikawa 1986, the APJ-JF and Senzenwomen pages (403 bot walls), the Kanagawa University paper (text not extractable), Japanese Wikipedia (orientation only). SCORING: 7 rows initially scored, 7 lowered in the concentration and self-calibration passes, none raised or removed; sparse by design (no creative or analytic rows). COUNTER-VOICES: the 1899 profile says illness after Italy made her drop her plans; Sekiguchi cautions against the 'conversion' reading; her 1884 essay uses a derogatory term for burakumin (see handback complexity). Politics note: Liberal Party affiliation is context; only speaking, writing and teaching behaviour is scored."
+  },
+  "portrait": {
+    "status": "found",
+    "url": "/portraits/kishida-toshiko-unknown-1899.jpg",
+    "width": 773,
+    "height": 1186,
+    "source": "Photographic portrait of Kishida Toshiko (photographer not named), printed as a captioned plate in Sase Tokuzo (Suibai), Zoku Tosei katsujinga: Meishi to keishu (Tokyo: Shunyodo; printed 19 and issued 22 November 1899 per the colophon), beside a facsimile of her calligraphy, with the printed caption 中嶋湘煙女史 (Nakajima Shoen joshi, her pen name and married name). Digitised in the National Diet Library Digital Collections (item 778426, page image 16; item record rights mark PDM). The file is cropped from the library's 2999 x 3851 page image to the photograph alone (773 x 1186 pixels after trimming the printed border), not resized and not upscaled; the plate is a halftone reproduction, so the grain is that of the 1899 print.",
+    "license": "Public domain by age: first published in Tokyo in 1899 (before 1931, so public domain in the United States); photographer not named, so no creator-death basis is claimed. In Japan the National Diet Library item record carries the Public Domain Mark and the library's reproduction policy says items it marks as having expired protection may be used freely without applying to the library. The per-image 'share' field on the library site (JavaScript page) was not viewed; the item-level OAI record (rights PDM) was read.",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "attribution": "Photographer unknown; plate captioned Nakajima Shoen joshi in Sase Tokuzo (Suibai), Zoku Tosei katsujinga: Meishi to keishu (Shunyodo, Tokyo, 1899); National Diet Library, Japan, Digital Collections; cropped from the plate. A lifetime photograph (taken earlier than 1899, date unknown).",
+    "attributionUrl": "https://dl.ndl.go.jp/pid/778426",
+    "creator": "Unknown photographer; reproduced in Sase Tokuzo (Suibai), Zoku Tosei katsujinga",
+    "date": "published 22 November 1899 (photograph earlier, undated)",
+    "kind": "likeness",
+    "sourcePageUrl": "https://dl.ndl.go.jp/pid/778426"
+  }
+}

@@ -1,0 +1,149 @@
+{
+  "schemaVersion": "candidate_v1",
+  "processingVersion": "scoring_rubric_v1",
+  "slug": "jane-digby",
+  "status": "evidence_approved",
+  "identity": {
+    "canonicalName": "Jane Digby",
+    "aliases": [
+      "Jane Elizabeth Digby",
+      "Jane Digby el Mezrab",
+      "Lady Ellenborough",
+      "Jane Digby Law"
+    ],
+    "wikidataId": "Q263575",
+    "birthYear": 1807,
+    "deathYear": 1881,
+    "isLiving": false,
+    "era": "19th_century",
+    "nationalityCodes": [
+      "GB"
+    ],
+    "regionCode": "western_europe"
+  },
+  "classification": {
+    "occupationIds": [
+      "painter"
+    ],
+    "fieldIds": [
+      "art"
+    ],
+    "impactDomains": [
+      "cultural"
+    ],
+    "tagIds": [
+      "nonconformist",
+      "independent"
+    ],
+    "archetypeIds": [
+      "independent_creator"
+    ],
+    "newTagProposals": []
+  },
+  "sources": [
+    {
+      "id": "src_digby_wikidata",
+      "kind": "wikidata",
+      "title": "Jane Digby (Q263575), verified live via the Wikidata API (2026-12-05): English label 'Jane Digby', description 'British aristocrat', instance of human, female, citizen of the United Kingdom, born 3 April 1807, died 11 August 1881, no Korean label and no Korean Wikipedia article. Orientation only; not used as support for any row.",
+      "url": "https://www.wikidata.org/wiki/Q263575"
+    },
+    {
+      "id": "src_digby_wikipedia",
+      "kind": "wikipedia",
+      "title": "Wikipedia, 'Jane Digby' (read for orientation and leads only). Carries accuracy and citation maintenance tags and disagrees with itself on her birthplace, on the date of her Bedouin marriage (1853 against 1854 in other sources) and on the order of her second and third marriages, so none of its dates is used here. Not used as support for any row.",
+      "url": "https://en.wikipedia.org/wiki/Jane_Digby"
+    },
+    {
+      "id": "src_digby_wiwh",
+      "kind": "biography",
+      "title": "'Digby el Mesrab, Jane (1807-1881)', Women in World History: A Biographical Encyclopedia (Gale; Encyclopedia.com copy, read in full). CANONICAL SIGNIFICANCE SOURCE: English aristocrat condemned by Victorian society for early scandals and later revered among the Bedouin; her divorce by act of Parliament in 1830, years in Munich, Greece and elsewhere, learning Greek within months on Tinos, a horse-buying journey to Syria in 1853, her marriage under Muslim law to the Mezrab sheikh Medjuel in 1854, her life divided between a Damascus house and desert tents, her riding into the Christian quarter during the 1860 disturbances, and her death at Damascus on 11 August 1881. Reference entry built mainly on Margaret Fox Schmidt's 1976 biography and E. M. Oddie's 1936 book, so one biographical tradition, sympathetic in tone; it says she spoke nine languages and was a talented artist.",
+      "url": "https://www.encyclopedia.com/women/dictionaries-thesauruses-pictures-and-press-releases/digby-el-mesrab-jane-1807-1881"
+    },
+    {
+      "id": "src_digby_burton",
+      "kind": "archive",
+      "title": "Isabel Burton (ed. W. H. Wilkins), The Romance of Isabel Lady Burton (London, 1897), Book 2, Chapters 12 and 13 (Wikisource text, read): first-hand account by the wife of the British consul at Damascus (1869-1871) of Lady Ellenborough, 'known at Damascus as the Honourable Jane Digby El Mezrab', her close friend. Describes her half-year in a house inside the city gates and half-year in Bedouin tents, her desert household duties, her devotion to her husband, her charm and manner and the biography she dictated to Isabel Burton; also shows the Mezrab tribe's practice of escorting Palmyra travellers for a fee, which the Burtons decided to avoid. First-hand but friendly, partly drawn from Digby's own account, and the author's remarks on her husband are openly prejudiced.",
+      "url": "https://en.wikisource.org/wiki/The_Romance_of_Isabel,_Lady_Burton/Book_2/Chapter_12"
+    },
+    {
+      "id": "src_digby_pears",
+      "kind": "archive",
+      "title": "Sir Edwin Pears, Forty Years in Constantinople: The Recollections of Sir Edwin Pears, 1873-1915 (London: Herbert Jenkins, 1916), chapter VI, pp. 71-74 (Internet Archive scan, read): first-hand visit to Damascus in late 1876, where he called on 'the Honourable Mrs. Digby', then in her seventieth year, in her house in the suburbs, found her a close observer and excellent talker, saw her watercolours of the desert (one she said she had painted), and was told by a banker friend and by the painter Karl Haag that her husband's Bedouins were devoted to her; his account includes her story of the tribe filling her house. A single week's visit by an Englishman, partly second-hand, with Pears's own condescending remarks on harem life.",
+      "url": "https://archive.org/details/fortyyearsincon00pear"
+    },
+    {
+      "id": "src_digby_stisted",
+      "kind": "biography",
+      "title": "Georgiana M. Stisted, The True Life of Capt. Sir Richard F. Burton (London: H. S. Nicholls, 1896), chapter on Damascus (Internet Archive scan, read the passage on Jane Digby): HOSTILE COUNTER-VOICE by Burton's niece, who writes that Isabel Burton's closest friend Jane Digby had 'capped her wild career' by marrying 'her Arab camel-driver' and alleges, citing Isabel Burton's confession, that Digby tried to have an escort lead the Burtons into ambush on the way to Palmyra. Second-hand, hostile to Isabel Burton, contradicted on the husband's status by Wilkins's note in the Romance, and not confirmed by Isabel's own pages that were read; used only to record the allegation.",
+      "url": "https://archive.org/details/truelifeofcaptsi00stis"
+    },
+    {
+      "id": "src_digby_dnb_law",
+      "kind": "biography",
+      "title": "Dictionary of National Biography, 1885-1900, 'Law, Edward (1790-1871)' (Wikisource transcription, read): short reference passage on his second marriage on 15 September 1824 to Jane Elizabeth Digby, from whom he was divorced by act of Parliament in 1830 for her adultery with Prince Schwarzenberg in 1828; calls her 'a woman of great beauty and linguistic and artistic talents' and says that after an adventurous but dubious career in Europe she married a Mezrab sheikh at Damascus and lived for years in camp near the city. Victorian reference entry on her husband, partisan on the divorce.",
+      "url": "https://en.wikisource.org/wiki/Dictionary_of_National_Biography,_1885-1900/Law,_Edward_(1790-1871)"
+    },
+    {
+      "id": "src_digby_holkham",
+      "kind": "institution",
+      "title": "Holkham Estate, 'Women of Holkham: Jane Digby' (estate journal post, 2 March 2020, unsigned; read): says the estate archive holds letters she wrote from Syria to her brother Kenelm and her former governess, that she married Medjuel al-Mesreb under Muslim law in 1854, divided her time between a Damascus villa with an English garden grown from English seeds and a goat-hair tent, adopted Arab dress and learned Arabic in addition to eight other languages. Family-estate heritage page citing no sources; admiring.",
+      "url": "https://www.holkham.co.uk/journal/women-of-holkham-jane-digby/"
+    }
+  ],
+  "rows": {
+    "adaptability": {
+      "score": 64,
+      "confidence": 0.5,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_digby_wiwh, src_digby_burton, src_digby_pears, src_digby_holkham | 1841-1881 | reference biography, first-hand memoir, first-hand memoir, estate heritage page] Two distinct settings are documented. On Tinos in 1841 she was reported to have taken to the island's simple conditions and to be speaking Greek fluently within months (biography); in Syria from the 1850s she lived half the year in a Damascus house and half in Bedouin tents, where Isabel Burton saw her living 'absolutely as a Bedawin woman' milking camels and serving her husband while keeping a semi-European life in the city, and Pears found her in 1876 still established there; the estate page adds that she learned Arabic. The Syrian pattern is confirmed by two first-hand witnesses; the Greek episode rests on the biography alone. SELF-CALIBRATION (agent): lowered from 68 / 0.54 to 64 / 0.50 because the Greek and language claims are from one biographical tradition and the first-hand witnesses record the Syrian life only."
+    },
+    "risk_tolerance": {
+      "score": 56,
+      "confidence": 0.38,
+      "evidenceType": "inference",
+      "impact": "dual_edged",
+      "rationale": "[src_digby_wiwh | 1853-1860 | reference biography] The biography says she set out for Palmyra in 1853 with a Bedouin escort after the British consul warned of the danger to a woman travelling alone, that she married Medjuel despite warnings about polygamy and tribal law, and that in 1860 she rode into the Christian quarter of Damascus against her husband's orders to help refugees. These are one tradition's accounts of unusual exposure, none of them independently confirmed, and no source describes how she weighed the risks. SELF-CALIBRATION (agent): lowered from 60 / 0.42 to 56 / 0.38 because the incidents come from a single biographical tradition."
+    },
+    "proactive_agency": {
+      "score": 58,
+      "confidence": 0.4,
+      "evidenceType": "inference",
+      "impact": "advantage",
+      "rationale": "[src_digby_wiwh, src_digby_holkham, src_digby_pears | 1853-1876 | reference biography, estate heritage page, first-hand memoir] She went to Syria in 1853 on a horse-buying expedition of her own planning, then renovated and furnished a house outside Damascus, laid out a garden and had stables built, and by 1876 Pears found her running an established household with her own income and an independent routine of receiving callers by invitation. The setting-up is documented by the biography and the estate page; the first-hand witnesses show the result, not the decisions. SELF-CALIBRATION (agent): lowered from 62 / 0.44 to 58 / 0.40 because the initiatives rest mainly on one biography."
+    },
+    "aesthetic_sensitivity": {
+      "score": 58,
+      "confidence": 0.42,
+      "evidenceType": "inference",
+      "impact": "advantage",
+      "rationale": "[src_digby_pears, src_digby_dnb_law, src_digby_wiwh | 1830-1876 | first-hand memoir, reference biography, reference biography] In 1876 Pears saw her desert watercolours on the wall of her Damascus house, judged one of them to have caught the atmosphere of the desert and was told she had painted it; the painter Karl Haag had earlier taken her on a sketching expedition and described her as having considerable talent in watercolours. The 1892 national biography entry on her first husband credits her with 'linguistic and artistic talents' and the biography describes her garden design. Pears's judgement is first-hand but brief, and the other sources give a general character rather than a specific body of work."
+    }
+  },
+  "localization": {
+    "displayNames": {
+      "ko-KR": "제인 디그비"
+    }
+  },
+  "portrait": {
+    "status": "found",
+    "url": "/portraits/jane-digby-stieler-1831.jpg",
+    "width": 634,
+    "height": 1000,
+    "source": "Half-tone plate captioned 'Jane Digby, Lady Ellenborough. Reproduced from a photograph of the picture in the Royal Gallery, Munich, in the possession of Beatrice, Lady Ellenborough', facing page 72 of Sir Edwin Pears, Forty Years in Constantinople (London: Herbert Jenkins, 1916), Internet Archive scan of the University of Toronto copy (fortyyearsincon00pear). It reproduces the oil portrait painted by Joseph Karl Stieler in 1831 for King Ludwig I's Gallery of Beauties, Nymphenburg Palace (72 x 58 cm). The file is the plate and its printed caption cropped from the book page (1800 x 2840 px) and downscaled to 634 x 1000, with no upscaling.",
+    "license": "Public domain by age: the printed plate was published in London in 1916 (before 1931 in the United Kingdom and the United States), the half-tone reproduces a two-dimensional painting by Joseph Karl Stieler (died 1858, so expired in Germany and everywhere else) and the reproduction photographer is unnamed; the Internet Archive record states no rights of its own",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "attribution": "Joseph Karl Stieler, Jane Digby, Lady Ellenborough, 1831 (Nymphenburg Palace, Gallery of Beauties), as reproduced in Edwin Pears, Forty Years in Constantinople (London: Herbert Jenkins, 1916), facing p. 72; Internet Archive scan, cropped and downscaled.",
+    "attributionUrl": "https://archive.org/details/fortyyearsincon00pear",
+    "creator": "Joseph Karl Stieler (painting, 1831); unnamed photographer and printer of the 1916 half-tone",
+    "date": "1831 (painting); reproduced 1916",
+    "kind": "likeness",
+    "sourcePageUrl": "https://archive.org/details/fortyyearsincon00pear"
+  },
+  "provenance": {
+    "createdAt": "2026-12-05T00:00:00Z",
+    "updatedAt": "2026-12-06T00:00:00Z",
+    "processedBy": "agent",
+    "notes": "portrait_preflight: PLAUSIBLE (Stage B) / lead partly survived as a different copy. The lead was the colour copy of Stieler's 1831 portrait on Commons (Stieler-Jane Digby.jpg, 838 x 1024, credited to De Agostini via Getty and a hotel website) whose holder, the Bayerische Schloesserverwaltung (Nymphenburg), publishes no item record or reuse terms that could be found; the Nymphenburg gallery page does not list this portrait. That copy was not used because an agency or hotel photograph could carry its own claim in Germany. REPLACEMENT: the 1916 half-tone of the same painting printed in Pears's Forty Years in Constantinople with the printed caption 'Jane Digby, Lady Ellenborough ... picture in the Royal Gallery, Munich'; I opened the book page image (Internet Archive scan, page 99 of the scan) and the chapter in which Pears meets her in Damascus in 1876, and compared the plate with the Commons copy: the same painting. IDENTITY: printed caption naming the sitter and the Munich gallery, the 1831 Stieler Gallery of Beauties portrait of 'Lady Jane Ellenborough' (Commons, Wikidata and the Munich gallery tradition), and Pears's text in the same book. AGE-ONLY PATH: painting 1831, Munich, unpublished then; creator Stieler d. 1858 (Germany life+70 expired 1928; US pre-1931); the 1916 half-tone published in London and New York (US edition Appleton), pre-1931 in both; the reproduction photographer is unnamed, and a photograph of a flat painting adds no US claim; no holder (BSV) policy was read because the BSV is not the source of the file used; no BSV item record found. Not used: Ross miniature (Bonhams lot, c.1850, holder unknown), James Holmes miniature 1828 (Sotheby's catalogue only), British Museum print (non-commercial terms). KIND likeness: a portrait painted in life (1831), shown here through a 1916 black-and-white half-tone reproduction; the caption says so. REGION western_europe. ERA 19th_century. KOREAN NAME: no Korean Wikipedia article and no Wikidata ko label; 제인 디그비 is a standard NIKL-style transliteration (Digby 디그비), flagged for lead review. ATTRIBUTION: limited_but_usable. Her life is documented by a Victorian divorce record, two first-hand visitors (Isabel Burton, Edwin Pears), the Burton circle and an estate archive, but much of the popular narrative (her lovers, Balzac and other fictional portraits, her letters, her diaries) depends on two modern biographies (Schmidt 1976, Lovell 1998) that were not accessible, and the Women in World History entry is one tradition. CANONICAL SIGNIFICANCE SOURCE: Women in World History entry (src_digby_wiwh). READ: that entry in full, Isabel Burton's Romance chapters 12 and 13, Pears chapter VI, Stisted's passage, the DNB Law entry, the Holkham page, Wikipedia for orientation. Isabel Burton's Inner Life of Syria and Lady Anne Blunt's Bedouin Tribes of the Euphrates were searched and do not name her. NOT OPENED: Schmidt 1976, Lovell 1998 (A Scandalous Life), Oddie 1936, Blanch 1954, Keenan 2000, ODNB (paywalled), Holkham letters. INDEPENDENT FAMILIES: (1) the Schmidt and Oddie biographical tradition (the Women in World History entry; the Holkham page probably draws on it); (2) Pears's 1876 first-hand visit (with Haag and a banker as sources); (3) Isabel Burton's first-hand friendship (partly Digby's own account); the hostile Stisted passage and the DNB are second-hand. The profile is therefore sparse by design: four rows, all moderate, none above 64. NOT SCORED: her marriages, affairs, children and their fates, and her emotional life are private matters reported in popular sources and are not turned into traits; no diagnosis or psychological label is used for anyone in the record. ZERO POLITICS: none. COMPLEXITY (not in the file; reported to the lead): Stisted's allegation about the Palmyra escort. SELF-CALIBRATION: adaptability, risk_tolerance and proactive_agency lowered; aesthetic_sensitivity reviewed and kept. Initial values in notes/jane-digby/rows_initial.json. TAXONOMY LIMIT: no 'traveller', 'aristocrat' or 'socialite' occupation or field exists in the repo vocabulary, so painter and art, the only truthful existing ids (her watercolours are documented), were used and flagged for lead curation."
+  }
+}

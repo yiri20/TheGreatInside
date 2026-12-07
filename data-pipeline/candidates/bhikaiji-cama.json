@@ -1,0 +1,195 @@
+{
+  "schemaVersion": "candidate_v1",
+  "processingVersion": "scoring_rubric_v1",
+  "slug": "bhikaiji-cama",
+  "status": "evidence_approved",
+  "identity": {
+    "canonicalName": "Bhikaiji Cama",
+    "aliases": [
+      "Madame Cama",
+      "Madam Cama",
+      "Bhikhaiji Rustom Cama",
+      "Bhikaji Cama",
+      "Bhikhaiji Cama"
+    ],
+    "wikidataId": "Q2768981",
+    "birthYear": 1861,
+    "deathYear": 1936,
+    "isLiving": false,
+    "era": "20th_century",
+    "nationalityCodes": [
+      "IN"
+    ],
+    "regionCode": "south_asia"
+  },
+  "classification": {
+    "occupationIds": [
+      "activist",
+      "political_activist"
+    ],
+    "fieldIds": [
+      "politics",
+      "social_reform"
+    ],
+    "impactDomains": [
+      "social",
+      "historical"
+    ],
+    "tagIds": [
+      "advocate",
+      "organizer",
+      "nonconformist"
+    ],
+    "archetypeIds": [
+      "social_influencer"
+    ],
+    "newTagProposals": []
+  },
+  "sources": [
+    {
+      "id": "src_cama_wikidata",
+      "kind": "wikidata",
+      "title": "Bhikaiji Cama (Q2768981), verified live via the Wikidata API (2026-12-06): English label 'Bhikaiji Cama', description 'Indian activist (1861-1936)', instance of human, citizen of India, born 24 September 1861 (a second value 1861 is also stored), died 13 August 1936 (other stored values 16 August and 1936); no Korean label and no Korean Wikipedia article. Orientation only; not used as support for any row.",
+      "url": "https://www.wikidata.org/wiki/Q2768981"
+    },
+    {
+      "id": "src_cama_britannica",
+      "kind": "biography",
+      "title": "Encyclopaedia Britannica, 'Bhikaiji Cama' (reference biography by the Britannica editors; read in full). Says she was born in 1861 in Bombay to a wealthy Parsi business family, married in 1885, left for London because of marital problems and poor health, met Dadabhai Naoroji and began working for the Indian National Congress, addressed meetings in Hyde Park, unfurled a first version of the Indian national flag at the 1907 Stuttgart International Socialist Congress, lectured abroad afterwards and spoke for women's rights, moved to Paris in 1909 where her home became a base for agitators, helped Har Dayal launch Bande Mataram, was interned by the French for three years in the First World War, kept contact with Indian, Irish and Egyptian revolutionaries and French Socialists, and was allowed home in 1935.",
+      "url": "https://www.britannica.com/biography/Bhikaiji-Cama"
+    },
+    {
+      "id": "src_cama_sab",
+      "kind": "institution",
+      "title": "South Asian Britain: Connecting Histories, 'Madame Cama' (academic public-history project of the Open University; page read in full). Records plague relief work in Bombay in 1897 and illness, the 1901-02 move to Britain, work for Naoroji's unsuccessful 1906 Lambeth North campaign, her closer sympathy with Krishnavarma's more radical Indian Home Rule Society and India House, the Stuttgart address and flag in 1907, her 1909 move to Paris, the monthly journal Bande Mataram, her house as a meeting point for exiles, and her return after renouncing seditious activity. Lists Laursen (2020), Sethna, Visram and the India Office intelligence files as sources.",
+      "url": "https://southasianbritain.org/people/madame-cama/"
+    },
+    {
+      "id": "src_cama_laursen_essay",
+      "kind": "press",
+      "title": "Ole Birk Laursen, 'Russian and Indian Revolutionaries Abroad: Exile, Internationalism and Terrorism in Paris, 1907-1912' (historian's essay of 7 February 2017, read in full). Says Cama met the Russian exile Ilya Rubanovich at the Stuttgart congress, made sure her paper Bande Mataram was printed in Geneva to avoid prosecution for sedition (quoting her), published a piece by Rubanovich in February 1911, and befriended Mikhail Pavlovich and, through him, Maxim Gorky; quotes the Indian revolutionary Virendranath Chattopadhyaya recalling that she used to tell the younger exiles about Lenin and the Russian Social Democrats; also notes that a bomb manual supplied by a Russian Maximalist circulated among Indian exiles in Paris, with no suggestion that Cama supplied it.",
+      "url": "https://theanarchistlibrary.org/library/ole-birk-laursen-russian-and-indian-revolutionaries-abroad"
+    },
+    {
+      "id": "src_cama_laursen_hwj",
+      "kind": "institution",
+      "title": "Ole Birk Laursen, \"'I have only One Country, it is the World': Madame Cama, Anticolonialism, and Indian-Russian Revolutionary Networks in Paris, 1907-17\", History Workshop Journal 90 (2020), pp. 96-114 (peer-reviewed; ONLY the abstract on the Lund University publication record was read, because the full text sits behind a bot wall). The abstract says Gorky's September 1912 letter asked Cama to write on Indian women in the freedom struggle and that the correspondence shows her central role among anticolonial nationalists in Paris, the inspiration of the 1905 Russian Revolution, and her thought on feminism and socialism.",
+      "url": "https://lup.lub.lu.se/record/930e252c-f436-4841-b286-d854e5c1206b"
+    },
+    {
+      "id": "src_cama_scroll",
+      "kind": "press",
+      "title": "Ole Birk Laursen, excerpt from his biography of the exile M. P. T. Acharya (Penguin India), published on Scroll.in under the heading 'Anticolonial-anarchist MPT Acharya's exile in Paris' (read in full). Describes Cama in 1909-10 as one of three central figures among Indian nationalists in Paris, with connections to Irish, Egyptian, Polish and Russian exiles and to French socialists, a member of the French Socialist Party, who combined anticolonialism, socialism and feminism in Bande Mataram, which she founded with Har Dayal in September 1909; says she largely funded the nationalists' legal and publicity campaign over Savarkar's return to British custody and financed the second printing of Savarkar's book on 1857; the 25-revolver smuggling episode it describes involved other exiles, not Cama.",
+      "url": "https://scroll.in/article/1057985/scroll_in"
+    },
+    {
+      "id": "src_cama_sedition",
+      "kind": "archive",
+      "title": "Report of the Sedition Committee, 1918 (the Rowlatt report, British Indian government; full text on the Internet Archive, paragraph 152 and the passage naming her read). Adversarial official document. It calls her one of the 'plotters' in Paris, says the April 1911 number of 'Madame Cama's paper called Bande Mataram' carried a call to kill Englishmen, and that in July 1911 Madame Cama tried to show that recent assassinations accorded with the Bhagavad Gita. The July 1911 passage it quotes does not itself mention the Gita, and the report never says who wrote the April article. Used for what her paper printed and for how the authorities saw her, not for her motives.",
+      "url": "https://archive.org/details/reportsed00indi"
+    },
+    {
+      "id": "src_cama_tifr",
+      "kind": "institution",
+      "title": "Tata Institute of Fundamental Research, Mumbai pages, 'Madame R. K. Cama' (biography page read in full; it gives her birth year wrongly as 1875). Quotes the 1913 History Sheet of the Criminal Intelligence Office calling her one of the recognised leaders of the revolutionary movement in Paris, and says her Stuttgart speech against British rule was printed in the German socialist paper Vorwarts, that after 1909 she published Talwar and Bande Mataram from Geneva and had them smuggled into India through Pondicherry, that in 1910 the British asked France for her extradition and, when it refused, her property in India was confiscated, and that she was interned in France in the First World War.",
+      "url": "https://theory.tifr.res.in/bombay/persons/madame-cama.html"
+    },
+    {
+      "id": "src_cama_independent",
+      "kind": "archive",
+      "title": "The Independent (New York), 12 December 1907, vol. 63, no. 3080, Bhikhaiji Rustom Cama, 'India as Seen by a Parsee Lady', pp. 1428-1430, Internet Archive scan of the whole issue (article and portrait page read). Her own article, introduced by an editor's note saying she was visiting the United States to study its free institutions and to create feeling against British rule in India; in it she says she once belonged to the Moderate party, nursed plague patients and had the plague herself, and worked among famine sufferers. A self-account, used for her presence in the United States and as the printed source of the portrait.",
+      "url": "https://archive.org/details/sim_independent_1907-12-12_63_3080"
+    }
+  ],
+  "rows": {
+    "proactive_agency": {
+      "score": 70,
+      "confidence": 0.52,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_cama_scroll, src_cama_laursen_essay, src_cama_britannica, src_cama_sab | 1905-1912 | historian's biography excerpt and essay, reference biography, academic public-history page] In 1909 she founded the paper Bande Mataram with Har Dayal in Paris (Britannica says she helped him launch it), had it printed in Geneva to avoid prosecution, paid for the second printing of Savarkar's book on 1857 and largely funded the nationalists' campaign over his return to British custody; her house became a gathering place for exiles. The founding and funding are documented, but the two historian sources come from one author and the reference sources are brief. CONCENTRATION CHECK (agent): lowered from 74 / 0.56 to 70 / 0.52 because the founding and funding claims come from one historian (essay and biography excerpt), and the reference biography says only that she helped launch the paper."
+    },
+    "persistence": {
+      "score": 70,
+      "confidence": 0.56,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_cama_britannica, src_cama_tifr, src_cama_sab, src_cama_sedition, src_cama_laursen_hwj | 1905-1935 | reference biography, institute page quoting an official file, public-history page, official report, journal abstract] She lived outside India from 1902 until 1935; the British asked France to extradite her in 1910 and her property in India was confiscated; the French interned her for three years in the First World War; the official report shows her paper still running in 1911 and the Gorky correspondence of 1912 shows her still organising; she came home only after renouncing seditious activity. Long continuity under official pressure, from sources that partly share a common colonial-files background. CONCENTRATION CHECK (agent): reviewed and left at 70 / 0.56 because three distinct families (reference biography, official colonial documents, a historian) agree on thirty years outside India."
+    },
+    "risk_tolerance": {
+      "score": 66,
+      "confidence": 0.48,
+      "evidenceType": "strong_inference",
+      "impact": "dual_edged",
+      "rationale": "[src_cama_sedition, src_cama_tifr, src_cama_laursen_essay, src_cama_britannica | 1907-1917 | official report, institute page, historian's essay, reference biography] She published and distributed banned journals that the authorities treated as seditious, had them printed in Switzerland because prosecution was a real risk, kept up the work after the extradition request and the loss of her Indian property, and was interned in wartime. The record shows exposure to serious consequences, but her own weighing of the risk is not documented and much of the exposure fell on the exile network as a whole. SELF-CALIBRATION (agent): lowered from 70 / 0.52 to 66 / 0.48 because the risk is inferred from consequences and a hostile official report, and her own weighing of it is not recorded."
+    },
+    "conflict_tolerance": {
+      "score": 66,
+      "confidence": 0.46,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_cama_britannica, src_cama_sab, src_cama_tifr, src_cama_independent | 1905-1910 | reference biography, public-history page, institute page, 1907 periodical] She addressed meetings in London's Hyde Park, spoke against British rule to the 1907 Stuttgart congress (the speech was printed in a German socialist paper), sided with the more radical Indian Home Rule Society rather than the moderate Naoroji line, and told a New York magazine that she had left the Moderate party and that her husband and relatives still belonged to it. Open, repeated confrontation with the authorities and with moderate relatives is documented; the content of her speeches is known only in part. SELF-CALIBRATION (agent): lowered from 68 / 0.50 to 66 / 0.46 because the content of her speeches is thinly documented and the break with relatives is her own statement."
+    },
+    "leadership_drive": {
+      "score": 56,
+      "confidence": 0.4,
+      "evidenceType": "inference",
+      "impact": "advantage",
+      "rationale": "[src_cama_scroll, src_cama_tifr, src_cama_britannica | 1909-1913 | historian's biography excerpt, institute page quoting an official file, reference biography] A historian lists her with S. R. Rana and Krishnavarma as a central figure among Indian nationalists in Paris, and the 1913 official History Sheet calls her one of the recognised leaders of the revolutionary movement there; Britannica says her home became a base for agitators. This documents a leading position, not how she sought or exercised it, and the official file is hostile. CONCENTRATION CHECK (agent): lowered from 60 / 0.46 (strong inference) to 56 / 0.40 (inference) because a leading position seen by a historian and a hostile official file is reputation, not evidence of seeking to lead."
+    },
+    "collaboration": {
+      "score": 60,
+      "confidence": 0.44,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_cama_scroll, src_cama_laursen_essay, src_cama_britannica, src_cama_laursen_hwj | 1907-1912 | historian's biography excerpt and essay, reference biography, journal abstract] She worked with Har Dayal on the paper, kept links with Irish, Egyptian, Polish and Russian exiles and with French Socialists (she joined their party), met Rubanovich at Stuttgart and published a piece of his, and corresponded with Gorky. These are documented joint projects and alliances, but most of the detail comes from one historian. CONCENTRATION CHECK (agent): lowered from 64 / 0.50 to 60 / 0.44 because nearly all detail comes from one historian across three items."
+    },
+    "resourcefulness": {
+      "score": 60,
+      "confidence": 0.45,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_cama_laursen_essay, src_cama_tifr, src_cama_scroll | 1909-1911 | historian's essay and biography excerpt, institute page] She had the paper printed in Geneva to avoid prosecution, writing that the Russians were getting everything printed in Switzerland, had the journals smuggled into India through Pondicherry, and paid for printing and legal work from her own means, with the property seized in India in 1910 as the penalty. Documented workarounds in one domain (publishing under surveillance); the Swiss printing detail is in her own words as quoted by a historian. CONCENTRATION CHECK (agent): lowered from 64 / 0.50 to 60 / 0.45 because the Swiss printing rests on one historian quoting her and the other detail comes from one institute page."
+    },
+    "impact_motivation": {
+      "score": 70,
+      "confidence": 0.5,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_cama_independent, src_cama_sab, src_cama_britannica, src_cama_laursen_hwj | 1896-1912 | 1907 self-account, public-history page, reference biography, journal abstract] Before turning to politics she nursed plague patients in Bombay and fell ill herself (her own 1907 article and the public-history page agree), then spent the rest of her active life on Indian independence, lecturing abroad and speaking for women's rights, and Gorky asked her in 1912 to write on Indian women in the freedom struggle. The plague service rests partly on her own statement. CONCENTRATION CHECK (agent): lowered from 74 / 0.55 to 70 / 0.50 because the plague service rests partly on her own 1907 statement and the later commitment is told mostly by one historian."
+    },
+    "social_assertiveness": {
+      "score": 64,
+      "confidence": 0.44,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_cama_independent, src_cama_britannica, src_cama_sab, src_cama_scroll | 1906-1910 | 1907 periodical, reference biography, public-history page, historian's biography excerpt] She spoke at Hyde Park, addressed the Stuttgart delegates, toured abroad to win opinion among exiles and, according to the 1907 editor's note, was in the United States to create feeling against British rule; in 1910 she spoke at the Brussels gathering with other exiles. Frequent public speaking before international audiences is documented, though accounts of what she said and how it was received are thin. SELF-CALIBRATION (agent): lowered from 66 / 0.48 to 64 / 0.44 because the record shows that she spoke often but little of what she said or how it was received."
+    }
+  },
+  "localization": {
+    "displayNames": {
+      "ko-KR": "비카이지 카마"
+    }
+  },
+  "provenance": {
+    "createdAt": "2026-12-06T00:00:00Z",
+    "updatedAt": "2026-12-06T00:00:00Z",
+    "processedBy": "agent",
+    "notes": "portrait_preflight: PLAUSIBLE (Stage B) / lead SURVIVED with the documented-publication route and a caveat: the lead was the Commons 'Madam Cama and S. R. Rana' file, sourced to The Independent (New York), 12 Dec 1907, p. 1429. The periodical page itself was opened in the Internet Archive scan of the issue (printed caption 'Madame Cama and Mr. Sirdarshingji Kana', article by Cama, editor's note that she was visiting the United States); the IA microfilm image is unusable for the face, so the pixels come from the Commons extract of a Google Books scan, cropped to her alone (314 x 450, small). The unsourced 'Madam Bhikaiji Cama.jpg' (PD-India templates, no first publication) was rejected again; Commons category of 8 files re-listed, no other usable likeness. Rights: US public domain by age (published before 1931); photographer unnamed, so no creator-death basis; outside the US not claimed; Google Books host terms not read. Weak points for the lead: low resolution, two-person photograph cropped, sitter identified by the printed caption. QID VERIFIED LIVE 2026-12-06 Q2768981 (human, India, born 24 Sep 1861, died 13 Aug 1936; stored alternates for both dates). Era 20th_century (activism 1905-1935). Region south_asia. Korean name 비카이지 카마 is a transliteration (no Korean Wikipedia article or Wikidata ko label): flagged for lead review. ATTRIBUTION: attributable (dated 1907 article in her own name, official report of 1918, a historian's archive-based work). READ: Britannica (full), South Asian Britain page (full), Laursen essay (full), Laursen Scroll excerpt (full), Sedition Committee report (the passage naming her, paragraph 152, plus the surrounding text), TIFR page (full; gives birth year wrongly as 1875), The Independent 12 Dec 1907 (her article and the portrait page), Hansard 18 Jul 1910 (checked, does not name her, not cited), Live History India, Kamat and ThePrint profiles (popular, hagiographic, contradictory on the flag's design; read for orientation, not cited), Wikipedia (orientation only). NOT OPENED: Laursen's History Workshop Journal article (bot wall; abstract only via Lund University), Radha Kumar, Sethna, Visram, India Office files. SCORING: 9 rows initially scored, 8 lowered in the concentration and self-calibration passes, 1 reviewed and left, none raised or removed. COUNTER-VOICES: the official report's hostile framing; popular accounts that conflict (21 or 22 August; who designed the flag). Her views on political violence are reported in the handback as a historical complexity and are not scored."
+  },
+  "portrait": {
+    "status": "found",
+    "url": "/portraits/bhikaiji-cama-unknown-1907.jpg",
+    "width": 314,
+    "height": 450,
+    "source": "Photograph of Madame Cama holding a flag, cropped from a two-person photograph of her and S. R. Rana printed on page 1429 of The Independent (New York), 12 December 1907, vol. 63 no. 3080, with the printed caption 'Madame Cama and Mr. Sirdarshingji Kana' [sic], in her article 'India as Seen by a Parsee Lady'. The periodical page (page number 1429, caption, article text and the editor's introductory note) was opened and confirmed in the Internet Archive scan of the whole issue; that scan is a bitonal microfilm rendering too dark to show the face, so the image file is the Wikimedia Commons extract 'Madam Cama and S. R. Rana.jpg' (644 x 988, a scan of the same printed page uploaded in January 2025 from a Google Books copy), cropped to her figure at the left (the second sitter removed) to 314 x 450 pixels, not resized and not upscaled. The sitter is identified by the printed caption of a two-person photograph (woman at left named first), not by an inscription on the print.",
+    "license": "Public domain in the United States by age: first published in The Independent, New York, on 12 December 1907 (before 1931); the photographer is not named in the periodical. Outside the United States no basis is claimed beyond the photographer's anonymity and the passage of more than a century since publication (photographer's death year unknown). The Commons file-page tag was not relied on, and the host terms of the Google Books copy behind the Commons file were not opened; they concern the hosting service, not the copyright status of the 1907 work.",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "attribution": "Photographer unknown (no credit printed); 'Madame Cama and Mr. Sirdarshingji Kana', The Independent (New York), 12 December 1907, p. 1429; image from Wikimedia Commons ('Madam Cama and S. R. Rana', scan of the printed page), cropped to Madame Cama. A lifetime photograph published in 1907.",
+    "attributionUrl": "https://archive.org/details/sim_independent_1907-12-12_63_3080",
+    "creator": "Unknown photographer (no credit printed in the periodical)",
+    "date": "1907 (published 12 December 1907)",
+    "kind": "likeness",
+    "sourcePageUrl": "https://commons.wikimedia.org/wiki/File:Madam_Cama_and_S._R._Rana.jpg"
+  }
+}

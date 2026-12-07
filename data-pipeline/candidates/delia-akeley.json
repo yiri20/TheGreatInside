@@ -1,0 +1,184 @@
+{
+  "schemaVersion": "candidate_v1",
+  "processingVersion": "scoring_rubric_v1",
+  "slug": "delia-akeley",
+  "status": "evidence_approved",
+  "identity": {
+    "canonicalName": "Delia Akeley",
+    "aliases": [
+      "Delia J. Akeley",
+      "Delia Julia Akeley",
+      "Mickie Akeley",
+      "Delia Denning",
+      "Delia Akeley Howe"
+    ],
+    "wikidataId": "Q3021599",
+    "birthYear": 1869,
+    "deathYear": 1970,
+    "isLiving": false,
+    "era": "20th_century",
+    "nationalityCodes": [
+      "US"
+    ],
+    "regionCode": "north_america"
+  },
+  "classification": {
+    "occupationIds": [
+      "explorer",
+      "naturalist",
+      "writer"
+    ],
+    "fieldIds": [
+      "exploration",
+      "natural_science",
+      "anthropology"
+    ],
+    "impactDomains": [
+      "scientific",
+      "cultural",
+      "historical"
+    ],
+    "tagIds": [
+      "explorer",
+      "field_researcher",
+      "independent"
+    ],
+    "archetypeIds": [
+      "scientific_explorer"
+    ],
+    "newTagProposals": []
+  },
+  "sources": [
+    {
+      "id": "src_akeley_wikidata",
+      "kind": "wikidata",
+      "title": "Delia Akeley (Q3021599), verified live via the Wikidata API (2026-12-05): English label 'Delia Akeley', description 'American explorer', human, citizen of the United States, born 1869-12-05, died 1970-05-22; no Korean label and no Korean Wikipedia article. Her birth year is disputed (1869 on Wikidata and in a census-based Wikipedia note; 1875 in most older reference works). Orientation only; not used as support for any row.",
+      "url": "https://www.wikidata.org/wiki/Q3021599"
+    },
+    {
+      "id": "src_akeley_ww",
+      "kind": "biography",
+      "title": "'Akeley, Delia J. (1875-1970)', Women in World History (Gale, reproduced on Encyclopedia.com; read in full). CANONICAL SIGNIFICANCE SOURCE: American explorer, hunter and author; with Carl Akeley she made the 1905-07 Field Museum and 1909-11 American Museum of Natural History African expeditions, shot elephants for museum groups, nursed him after the elephant attack of 1910 and, according to the entry, ran the expedition for months; after their 1923 divorce she led the 1924-25 Brooklyn Museum expedition (reaching the west coast on 3 September 1925 after studying the Ituri forest Pygmies) and a second Brooklyn Museum trip from November 1929; wrote J.T., Jr. (1929) and Jungle Portraits (1930). Quotes her saying she was always frightened in the jungle and prepared for a violent death. Reference biography built largely on Elizabeth Fagg Olds's Women of the Four Winds; uses her 1875 birth date, which other sources dispute; some details (age at first marriage) depend on that date.",
+      "url": "https://www.encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/akeley-delia-j-1875-1970"
+    },
+    {
+      "id": "src_akeley_sit",
+      "kind": "biography",
+      "title": "'Delia Julia Akeley' and 'Finding the Pygmies: Westerners Learn More about Africa's Ituri Forest People', Science and Its Times (Gale, by Elizabeth D. Schafer; both entries read in full, Encyclopedia.com). Short reference entries: her solo Brooklyn Museum expeditions of 1924-25 and 1929-30, months among the Ituri forest Pygmies recording customs, diet and physical characteristics, her monkey study and her criticism of how outsiders treated Africans; the Pygmy entry frames the 1925 expedition as part of a longer, mixed history of Western museum contact. Contains claims of 'firsts' that are not repeated here; derived from the same literature as the Women in World History entry.",
+      "url": "https://www.encyclopedia.com/science/encyclopedias-almanacs-transcripts-and-maps/delia-julia-akeley"
+    },
+    {
+      "id": "src_akeley_alvey",
+      "kind": "institution",
+      "title": "Mark Alvey, 'Pachyderm Matriarchy: Elephants and Authorship in the Land of the Akeleys, 1912-1940', Humanimalia 14.1 (Fall 2023) (peer-reviewed scholarly article; read through its first 100,000 characters, about nine tenths). Independent scholarly voice: her 1906 and 1911 elephants, Carl's mauling in June 1910 and her night journey and three months of nursing (checked against Carl's journals), the disputed 'Rear Guard' elephant and Haraway's claim of suppression (which Alvey rejects), the 1918 separation and 1923 divorce, and Mary Jobe Akeley's 1928 attempt to stop publication of J.T., Jr. and Delia's letter to the museum's president calling it 'insidious propaganda'. Concedes Jungle Portraits is self-serving in places. Does not discuss her treatment of African staff.",
+      "url": "https://humanimalia.org/article/view/12591"
+    },
+    {
+      "id": "src_akeley_amj",
+      "kind": "archive",
+      "title": "Carl E. Akeley, 'Elephant Hunting on Mount Kenya: A Woman Wins the Record Pair of Elephant Tusks for a Sportsman's License in British East Africa', The American Museum Journal vol. 15 no. 7 (November 1915), pp. 323-338 (full OCR text read from the Internet Archive scan). Contemporary account by her husband of the 1906 Mount Kenya hunt: she shot a 180-pound-ivory bull and later the record elephant (11 feet 2 inches at the shoulder, tusks of 112 and 115 pounds); he describes her losing her nerve for a moment, then regaining control and insisting on going on. Partisan family source, admiring in tone; the journal also prints her portrait with the credit 'Photo by DeWitt C. Ward, Mrs. Carl E. Akeley, New York City, 1915'.",
+      "url": "https://archive.org/details/americanmuseumjo15amer"
+    },
+    {
+      "id": "src_akeley_iba",
+      "kind": "biography",
+      "title": "Carl Akeley, In Brightest Africa (Garden City, Doubleday, Page, 1923; Internet Archive scan, the chapter on the 1910 elephant mauling and the elephant-hunting chapters read). Husband's own account, independent of hers: runners told her of the mauling, she sent for a doctor and set out about midnight, was lost by daybreak until she heard his signal gun, reached him about an hour later and nursed him; also her insistence on finishing the pursuit of a wounded elephant ('we started it; so let's finish it') and her shooting a lion. Written after their separation and before the divorce, partly from memory, so details of the 1910 night are his recollection.",
+      "url": "https://archive.org/details/inbrightestafric00akel"
+    },
+    {
+      "id": "src_akeley_fm",
+      "kind": "institution",
+      "title": "Field Museum, 'Field Museum Women: Past Pioneers' (Delia 'Mickie' Akeley entry) and 'Carl Akeley' (read). Institutional history: she shot the larger of the two elephants in the Fighting African Elephants group in Stanley Field Hall, collected a new antelope and bird, crossed the desert between the Tana River and Ethiopia and lived months with the Ituri Pygmies; the museum dates the Kenya expedition to 1905 or 1906 on different pages and the page gives her age at death as 95. Short institutional pages, admiring; quotes her book All True!.",
+      "url": "https://www.fieldmuseum.org/page/field-museum-women-past-pioneers"
+    },
+    {
+      "id": "src_akeley_gizmodo",
+      "kind": "press",
+      "title": "Lauren Davis, 'The Woman Who Shot Elephants for America's Natural History Museums', Gizmodo (17 November 2013; read in full). Popular article drawing on Jay Kirk's Kingdom Under Glass, Elizabeth Olds and Field Museum material: her 1905 shooting, the 1909-10 rescue, her monkey J.T., Jr. (she kept it against Carl's wishes in New York until a bite led to its being sent to a zoo), the 1918 move to France and 1923 divorce, and the 1924 Congo trip. Also records critical points (condescending vocabulary; claims, without a named source, that she struck porters in disputes and once performed in blackface), which are not independently confirmed in the sources read.",
+      "url": "https://gizmodo.com/the-woman-who-shot-elephants-for-americas-natural-hist-1466170378"
+    },
+    {
+      "id": "src_akeley_jp",
+      "kind": "biography",
+      "title": "Delia J. Akeley, Jungle Portraits (New York, Macmillan, 1930; Internet Archive scan, full text read, chapters on the Tana desert, apes and monkeys, Congo resthouses and 'In Quest of the Pygmies'). SELF-ACCOUNT, used with caution: her stated conviction that a woman travelling alone and without armed escort could live in villages and learn tribal customs, her account of managing the caravan while Carl was ill, travelling with district commissioners' permission and no white companion, and passages of period colonial vocabulary ('natives', 'savage', 'boys'). Alvey calls it self-serving in places.",
+      "url": "https://archive.org/details/jungleportraits010095mbp"
+    }
+  ],
+  "rows": {
+    "persistence": {
+      "score": 68,
+      "confidence": 0.54,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_akeley_iba, src_akeley_alvey, src_akeley_ww, src_akeley_amj | 1906-1925 | husband's memoir, scholarly article, reference biography, husband's 1915 article] Carl's 1923 account has her setting out near midnight after the 1910 mauling, losing the way and continuing until she heard his signal gun, then nursing him for months (Alvey agrees, using his journals); in 1906 she is quoted as refusing to stop pursuing a wounded elephant ('we started it; so let's finish it'); and the reference biography has her completing the 1924-25 crossing to the west coast despite fever. SELF-CALIBRATION (agent): lowered from 70 / 0.56 to 68 / 0.54 because the first two episodes both come from Carl's own recollections (Alvey cites his journals)."
+    },
+    "risk_tolerance": {
+      "score": 68,
+      "confidence": 0.52,
+      "evidenceType": "strong_inference",
+      "impact": "dual_edged",
+      "rationale": "[src_akeley_amj, src_akeley_iba, src_akeley_jp, src_akeley_ww | 1906-1925 | husband's 1915 article, husband's memoir, her memoir, reference biography] She shot elephants at close range in dense forest (Carl's 1915 account places the shot about forty feet away) and in 1924 went to the Congo without a white companion and by her own account without armed escort, to the point that a newspaper reported her missing; the reference biography quotes her saying she was always frightened in the jungle. The risk was taken knowingly and had real costs, so impact is dual-edged. SELF-CALIBRATION (agent): lowered from 70 / 0.55 to 68 / 0.52 because the hunting episodes come from her husband and the escort claim from her own book."
+    },
+    "resourcefulness": {
+      "score": 64,
+      "confidence": 0.46,
+      "evidenceType": "inference",
+      "impact": "advantage",
+      "rationale": "[src_akeley_jp, src_akeley_ww, src_akeley_alvey | 1910-1925 | her memoir, reference biography, scholarly article] She says that Carl's recurrent fevers left her managing the large caravan, acting as camp doctor and planning the equipment for her own Congo expedition; the reference biography and Alvey agree she ran the camp and expedition during his recovery. SELF-CALIBRATION (agent): lowered from 68 / 0.55 strong_inference to 64 / 0.46 inference because the detailed account is her own memoir and the other two sources only confirm that she was in charge."
+    },
+    "proactive_agency": {
+      "score": 70,
+      "confidence": 0.55,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_akeley_ww, src_akeley_sit, src_akeley_alvey, src_akeley_fm | 1923-1930 | reference biography, reference entry, scholarly article, museum history] After the divorce she organised and led two expeditions for the Brooklyn Museum (announced soon after the 1923 divorce, in the field from October 1924 and again from November 1929), chose the Pygmies as her subject because they were the least known, and went on to publish and lecture; Alvey notes she continued on her own terms rather than as a partner. Four sources agree on the expeditions; no source describes how she approached the museum."
+    },
+    "curiosity": {
+      "score": 62,
+      "confidence": 0.5,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_akeley_ww, src_akeley_sit, src_akeley_gizmodo, src_akeley_jp | 1910-1930 | reference biography, reference entry, press article, her memoir] She observed and tried to communicate with monkeys and baboons, kept a vervet monkey and wrote its biography, and later spent months in a Pygmy village recording measurements and customs for the Brooklyn Museum. SELF-CALIBRATION (agent): lowered from 64 to 62 because the reference entries' comparison with later primatologists is an outcome-based gloss, not evidence of her motive; confidence kept."
+    },
+    "autonomy_need": {
+      "score": 64,
+      "confidence": 0.42,
+      "evidenceType": "inference",
+      "impact": "advantage",
+      "rationale": "[src_akeley_jp, src_akeley_alvey, src_akeley_ww | 1923-1930 | her memoir, scholarly article, reference biography] She states that she had long held that a woman travelling alone would learn more and planned her 1924 journey without a white companion or safari agent; Alvey writes that after the divorce she pursued her work on her own terms. SELF-CALIBRATION (agent): lowered from 68 / 0.48 to 64 / 0.42 because the preference is mostly her own statement and Alvey's reading is interpretive."
+    },
+    "conflict_tolerance": {
+      "score": 56,
+      "confidence": 0.36,
+      "evidenceType": "inference",
+      "impact": "dual_edged",
+      "rationale": "[src_akeley_alvey | 1928 | scholarly article] When Mary Jobe Akeley tried to stop publication of J.T., Jr. and Lewis Akeley tried to restrict her access to Field Museum records, Delia wrote to the museum's president accusing Mary of 'insidious propaganda' and objected to Mary's book; the president called these personal affairs. A single documented dispute, described by one scholar. SELF-CALIBRATION (agent): lowered from 58 / 0.40 to 56 / 0.36 because it rests on one source family."
+    }
+  },
+  "localization": {
+    "displayNames": {
+      "ko-KR": "델리아 에이클리"
+    }
+  },
+  "provenance": {
+    "createdAt": "2026-12-05T00:00:00Z",
+    "updatedAt": "2026-12-06T00:00:00Z",
+    "processedBy": "agent",
+    "notes": "portrait_preflight: STRONG (stage B) / lead SURVIVED: the 1915 DeWitt C. Ward portrait printed on page 337 of The American Museum Journal vol. 15 (Internet Archive americanmuseumjo15amer, Biodiversity Heritage Library; rights field NOT_IN_COPYRIGHT). Re-verified here: the Internet Archive page image shows the portrait with the printed credit 'Photo by DeWitt C. Ward' and caption 'MRS. CARL E. AKELEY, NEW YORK CITY, 1915' (she was Mrs. Carl Akeley until 1923); the Commons extract (1898 x 2566) was downscaled to 740 x 1000, no upscaling. Rights basis: first US publication in 1915; BHL FAQ read (it holds no copyright and leaves status to the user); Ward's death year unconfirmed so no outside-US basis is claimed; Commons structured date 1825 is wrong and not relied on. KIND likeness. QID VERIFIED LIVE 2026-12-05 (Wikidata API) Q3021599 label 'Delia Akeley', description 'American explorer', human, born 1869-12-05, died 1970-05-22; no Korean label or Korean Wikipedia article (display name 델리아 에이클리 is a NIKL-style transliteration, flagged for review). BIRTH YEAR contested: 1869 (Wikidata, census-based Wikipedia note, Women in Exploration) versus 1875 (Women in World History, Science and Its Times, Field Museum, AMNH authority); 1869 used, no editorial text states her age. REGION north_america, ERA 20th_century. ATTRIBUTION attributable (museum records, her own books, husband's accounts, scholarly article), but several accounts are partisan or self-told; Alvey notes Jungle Portraits is self-serving in places and that Mary Jobe Akeley's later book omitted Delia from the 1910 rescue. READ: Women in World History entry; Science and Its Times entries; Alvey 2023 (first 100,000 of about 111,000 characters); Carl Akeley 1915 American Museum Journal article (full OCR); Carl Akeley's In Brightest Africa (mauling and elephant chapters); Field Museum women and Carl Akeley pages; Gizmodo (Davis 2013); Jungle Portraits (full text). Also read but not cited: NYARC library blog, Jean Wilson Murray blog, Women in Exploration timeline, Pitt rare-books post, Wikipedia. Not opened: Kirk's Kingdom Under Glass, Bodry-Sanders, Olds, McCalman, Haraway (all secondhand). AMNH authority record and the UND thesis returned 403/404 (not bypassed). CONTRADICTIONS: Field Museum dates the Kenya hunt 1905 on one page and 1906 on another; J.T., Jr. is dated 1928 (Alvey, Gizmodo) and 1929 (Women in World History). FAMILIES: Carl Akeley's accounts, her own book, the Olds-based Gale entries, Alvey, Kirk via Gizmodo, museum pages. Seven sparse rows; none above 70. MAJOR ACHIEVEMENT GATE: PASS (first card is the Brooklyn Museum expeditions; second the Field Museum and American Museum elephants; third the monkey book). SELF-CALIBRATION: six of seven rows lowered, none raised. COMPLEXITY (not added to the file): see handback."
+  },
+  "portrait": {
+    "status": "found",
+    "url": "/portraits/delia-akeley-dewitt-ward-1915.jpg",
+    "width": 740,
+    "height": 1000,
+    "source": "Photographic portrait printed on page 337 of The American Museum Journal, volume 15 (1915), New York, American Museum of Natural History, with the printed credit 'Photo by DeWitt C. Ward' and caption 'MRS. CARL E. AKELEY, NEW YORK CITY, 1915', in the issue (November 1915) carrying Carl Akeley's article about her Mount Kenya elephant hunt. Scan: Internet Archive item americanmuseumjo15amer (Biodiversity Heritage Library; contributing library American Museum of Natural History Library; rights field NOT_IN_COPYRIGHT). The file is the 1898 x 2566 pixel Wikimedia Commons extract of that page illustration downscaled to 740 x 1000 with no upscaling.",
+    "license": "Public domain by age: first published in the United States in 1915 (before 1931) in a periodical of the American Museum of Natural History; the Internet Archive record's rights field reads NOT_IN_COPYRIGHT and the Biodiversity Heritage Library says it holds no copyright and leaves each item's status to the user. The photographer's death year is not confirmed (a Smithsonian listing for a New York photographer De Witt Ward gives 1937, identity not confirmed), so a creator-death basis outside the United States is not claimed.",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "attribution": "Photo by DeWitt C. Ward, 'Mrs. Carl E. Akeley, New York City, 1915', The American Museum Journal 15 (7), p. 337 (American Museum of Natural History; Biodiversity Heritage Library / Internet Archive scan; extracted and downscaled). A lifetime photograph.",
+    "attributionUrl": "https://archive.org/details/americanmuseumjo15amer",
+    "creator": "DeWitt C. Ward (New York photographer, printed credit)",
+    "date": "1915",
+    "kind": "likeness",
+    "sourcePageUrl": "https://commons.wikimedia.org/wiki/File:Delia_Akeley,_1915.jpg"
+  }
+}

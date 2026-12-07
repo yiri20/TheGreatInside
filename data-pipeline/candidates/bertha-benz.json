@@ -1,0 +1,162 @@
+{
+  "schemaVersion": "candidate_v1",
+  "processingVersion": "scoring_rubric_v1",
+  "slug": "bertha-benz",
+  "status": "evidence_approved",
+  "identity": {
+    "canonicalName": "Bertha Benz",
+    "aliases": [
+      "Cäcilie Bertha Ringer",
+      "Bertha Ringer",
+      "Bertha Benz née Ringer",
+      "Berta Benz"
+    ],
+    "wikidataId": "Q77117",
+    "birthYear": 1849,
+    "deathYear": 1944,
+    "isLiving": false,
+    "era": "19th_century",
+    "nationalityCodes": [
+      "DE"
+    ],
+    "regionCode": "western_europe"
+  },
+  "classification": {
+    "occupationIds": [
+      "entrepreneur",
+      "investor"
+    ],
+    "fieldIds": [
+      "technology",
+      "engineering",
+      "business"
+    ],
+    "impactDomains": [
+      "technological",
+      "entrepreneurial",
+      "innovation",
+      "social"
+    ],
+    "tagIds": [
+      "founder",
+      "innovator",
+      "nonconformist",
+      "late_recognition"
+    ],
+    "archetypeIds": [
+      "visionary_pioneer",
+      "entrepreneurial_builder"
+    ],
+    "newTagProposals": []
+  },
+  "sources": [
+    {
+      "id": "src_bertha_wikidata",
+      "kind": "wikidata",
+      "title": "Bertha Benz (Q77117), verified live via the Wikidata API (2026-12-05): English label 'Bertha Benz', description 'German automobile pioneer, with husband Karl Benz (1849-1944)', Korean label 베르타 벤츠, instance of human, born 1849-05-03, died 1944-05-05. Orientation only; not used as support for any row.",
+      "url": "https://www.wikidata.org/wiki/Q77117"
+    },
+    {
+      "id": "src_bertha_wikipedia",
+      "kind": "wikipedia",
+      "title": "Wikipedia, 'Bertha Benz' (read via the API, 2026-12-05). Orientation only: outline of her life, the 1888 journey and the Karlsruhe honorary senatorship. Its unsourced 1933 claims about her and Hitler were not found in any reliable source and are not used.",
+      "url": "https://en.wikipedia.org/wiki/Bertha_Benz"
+    },
+    {
+      "id": "src_bertha_mbgroup",
+      "kind": "institution",
+      "title": "Mercedes-Benz Group, 'Founders and pioneers: Bertha Benz' (company tradition page, read in full). COMPANY SOURCE (self-interested, drawn from the Mercedes-Benz archive): she met Carl Benz in 1869, used her dowry before the 1872 marriage to save his first firm, helped wind ignition coils, spoke against doubters, and made the first long-distance journey in an automobile in August 1888 without his knowledge, about 100 km and over twelve hours; she died in Ladenburg on 5 May 1944. The page itself calls the circumstances of the journey legendary. Canonical significance source for the 1888 journey as the company tells it.",
+      "url": "https://group.mercedes-benz.com/company/tradition/founders-pioneers/bertha-benz.html"
+    },
+    {
+      "id": "src_bertha_suchy",
+      "kind": "institution",
+      "title": "Adolf Suchy, 'Bertha Benz und ihre Fernfahrt von 1888 - eine unglaubliche Geschichte', Badische Heimat 97 (3/2017), pp. 390-404 (regional-history journal article, open access, read in full). A local historian from Wiesloch, site of the pharmacy fuel stop, who relies on Carl Benz's 1925 memoir and a 1943 biography but questions details: he treats the journey and the Wiesloch stop as historically attested, says the exact date, the occasion and who first proposed using the car are unknown, notes that the hatpin and garter repairs show poor preparation, that the sons did much of the driving and pushing, and that Carl Benz said afterwards he would have forbidden it; he records the Bauschlott shoemaker re-covering the brake blocks on the return and that Benz added a third gear at her urging, and reads her motives (business success, family reputation) as his own reasoning. Independent regional perspective that still draws on the Benz family narrative.",
+      "url": "https://doi.org/10.57962/regionalia-16080"
+    },
+    {
+      "id": "src_bertha_lindahall",
+      "kind": "institution",
+      "title": "Linda Hall Library, 'Scientist of the Day: Bertha Benz' by William B. Ashworth Jr. (history-of-science library page, 3 May 2018, read in full). Says she provided most of the funds for the Motorwagen and would have been named on the patent had German law allowed; reports the 1888 trip as 'said' to include leather brake repairs and a pharmacy fuel purchase; and cautions that the trip 'did not noticeably increase sales', with about 25 Motorwagens built before 1893. Sceptical secondary synthesis by a historian of science.",
+      "url": "https://www.lindahall.org/bertha-benz/"
+    },
+    {
+      "id": "src_bertha_nmm",
+      "kind": "institution",
+      "title": "National Motor Museum (UK), 'Bertha Benz' (museum page, 6 March 2026, read in full): third of nine children, invested her dowry in his business, the 106 km journey with her sons Eugen and Richard, the note she left for her husband, the pharmacy fuel and the leather on the brake blocks; credits Carl Benz with saying she was more daring than he. Short museum retelling, largely derived from the Benz family and Mercedes-Benz narrative.",
+      "url": "https://nationalmotormuseum.org.uk/story-of-motoring/motoring-topics/international-womens-day-and-womens-history-month/bertha-benz/"
+    },
+    {
+      "id": "src_bertha_ingenieur",
+      "kind": "press",
+      "title": "ingenieur.de (VDI engineering news), 'Bertha Benz: Die Frau hinter der Automobil-Revolution', 17 January 2020 (read in full): her father's interest in her education, the 1871 payment of her dowry to her fiance, the 1888 journey of about 104 km with the Wiesloch pharmacy stop, the smith and the shoemaker, and the improvements that followed; says traditions report the note and the hatpin and garter repairs, and that none of her telegrams survives. Popular press feature built on the company narrative.",
+      "url": "https://www.ingenieur.de/technik/fachbereiche/verkehr/bertha-benz-die-frau-hinter-der-automobil-revolution/"
+    },
+    {
+      "id": "src_bertha_sonntag",
+      "kind": "press",
+      "title": "Sonntagsblatt (Protestant weekly, epd), 'Bertha Benz: Fernfahrerin der ersten Stunde' by Christine Suess-Demuth, 22 February 2022 (read in full), quoting the director of the Dr. Carl Benz Automobile Museum in Ladenburg, Winfried Seidel, that Carl Benz knew nothing of the plan and would have forbidden it, that the vehicle was not permitted outside a set area of Mannheim, that she gave her husband suggestions on steering and a further gear, and that the Karlsruhe university named her honorary senator on her 95th birthday. Museum director's account carried by a church news agency.",
+      "url": "https://www.sonntagsblatt.de/bertha-benz"
+    }
+  ],
+  "rows": {
+    "risk_tolerance": {
+      "score": 70,
+      "confidence": 0.52,
+      "evidenceType": "strong_inference",
+      "impact": "dual_edged",
+      "rationale": "[src_bertha_suchy, src_bertha_mbgroup, src_bertha_sonntag, src_bertha_ingenieur | 1871-1888 | regional-history article, company page, church weekly, engineering press] Two separate episodes: before the 1872 wedding she had her dowry paid out to save her fiance's workshop (Suchy, company page, ingenieur.de), and in August 1888 she took the newly built car about 100 km on unpaved roads with two minor sons, without permission and without telling him (Suchy: she 'should reasonably never have undertaken' it; Seidel: it was forbidden and dangerous). Both episodes come from the Benz family narrative or writers who rely on it. SELF-CALIBRATION (agent): lowered from 74 / 0.58 to 70 / 0.52 because the two episodes share one source family and the sources frame the risk partly in hindsight. Impact dual_edged: Suchy stresses the danger to her sons and the vehicle."
+    },
+    "proactive_agency": {
+      "score": 64,
+      "confidence": 0.5,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_bertha_suchy, src_bertha_mbgroup, src_bertha_ingenieur, src_bertha_sonntag | 1871-1888 | regional-history article, company page, engineering press, church weekly] She acted without being asked: she paid out her dowry to keep his firm going and, according to the company and press retellings, pressed him to show the car at the Munich exhibition and then made the Pforzheim journey herself. Suchy notes it is not known who first proposed using the car and that the sons were keen, so she is not shown as the sole initiator of the trip. SELF-CALIBRATION (agent): lowered from 70 / 0.56 to 64 / 0.50 because the initiative for the 1888 trip is not independently established."
+    },
+    "resourcefulness": {
+      "score": 60,
+      "confidence": 0.44,
+      "evidenceType": "inference",
+      "impact": "advantage",
+      "rationale": "[src_bertha_suchy, src_bertha_nmm, src_bertha_lindahall, src_bertha_ingenieur | 1888 | regional-history article, museum page, library page, engineering press] On one journey she and her sons found fuel (ligroin from the Wiesloch pharmacy), had a smith shorten the chain and a shoemaker cover the worn brake blocks with leather; Suchy treats the stop as historically attested but says the pharmacist's role is uncertain, and the Linda Hall page says the repairs are only 'said' to have happened. The hatpin and garter repairs are retellings that Suchy reads as a sign of poor preparation. SELF-CALIBRATION (agent): lowered from 68 / 0.50 strong_inference to 60 / 0.44 inference because all items come from one journey and one chain of retellings."
+    },
+    "persistence": {
+      "score": 62,
+      "confidence": 0.44,
+      "evidenceType": "inference",
+      "impact": "advantage",
+      "rationale": "[src_bertha_suchy, src_bertha_mbgroup, src_bertha_ingenieur | 1871-1888 | regional-history article, company page, engineering press] Suchy describes sixteen married years of financial pressure and unreliable or fainthearted backers before the 1888 trip, during which she remained his main support, and speaks of her unwavering goal orientation; the company page says she stood by the car idea through the precarious early years. These are the writers' characterisations of a long period rather than dated acts by her. SELF-CALIBRATION (agent): lowered from 66 / 0.50 strong_inference to 62 / 0.44 inference."
+    },
+    "collaboration": {
+      "score": 58,
+      "confidence": 0.42,
+      "evidenceType": "inference",
+      "impact": "advantage",
+      "rationale": "[src_bertha_mbgroup, src_bertha_suchy, src_bertha_sonntag | 1871-1888 | company page, regional-history article, church weekly] She is described as business partner and financier, winding ignition coils with him (company page only), and giving him suggestions after the 1888 trip, including a further gear (Suchy, museum director in Sonntagsblatt). The technical roles rest on the company account and a museum director's statement. SELF-CALIBRATION (agent): lowered from 62 / 0.46 to 58 / 0.42."
+    },
+    "independent_thinking": {
+      "score": 56,
+      "confidence": 0.38,
+      "evidenceType": "inference",
+      "impact": "advantage",
+      "rationale": "[src_bertha_suchy, src_bertha_mbgroup | 1869-1888 | regional-history article, company page] The company page says she held to the car idea against doubters; Suchy notes that an unaccompanied woman travelling by open motor vehicle did not fit the social order of 1888 and asks whether disregarding convention was a trait of hers. A question rather than a documented finding; the evidence is characterisation. SELF-CALIBRATION (agent): lowered from 60 / 0.42 to 56 / 0.38."
+    }
+  },
+  "doNotCopyKeys": [],
+  "localization": {
+    "displayNames": {
+      "ko-KR": "베르타 벤츠"
+    }
+  },
+  "portrait": {
+    "status": "held",
+    "reason": "Portrait HELD (rights and sitter not defensibly closed after the bounded retry). Lead file: Commons File:Berthabenzportrait.jpg (3655 x 4867), credited to the Automuseum Dr. Carl Benz, Ladenburg, studio 'Buhler, Mannheim', c.1871-1872. Blockers: (1) there is no holder item record or rights statement for the photograph (the museum site's imprint says only that the website's content is copyrighted, (c) 2018 Winfried A. Seidel; the Mercedes-Benz Group page carries an All Rights Reserved footer and its images could not be read); the Commons 'PD-old' tag is a hosting template, not a holder statement; (2) the sitter identification rests on the museum's attribution relayed by Commons ('probably 23 years old, c.1871/72') with no inscription, caption or second independent identification I could open (the DPMA page is gone and the akg-images record sits behind a bot check, not bypassed); (3) the maker is only 'Buhler, Mannheim' (probably the Emil Buhler studio; life dates not found, first publication undocumented), and the file may be a later museum reproduction, whose own protection (German neighbouring right for photographs) is unresolved. The underlying c.1871 studio photograph is almost certainly public domain by age, so this is a provenance hold, not a rights-conflict finding. Fallbacks checked and rejected: Commons 'Bertha Benz at the age of 18' (290 x 399, Daimler.com, no photographer), the 1944 Daimler press photo (claimed CC BY-SA by Daimler, late-life, licence-reliability conflict), the 1894 Daimler.com family photos (400 px, rights unclear). BOUNDED RETRY (Roster73, second pass): still HELD. New finding on the sitter: Commons File:Carl und Bertha.jpg (3494 x 2365; uploaded 2014 by a user with a Daimler und Benz Stiftung permission ticket and a CC BY-SA 3.0 de tag) is a printed book page whose Fraktur caption reads 'Das Brautpaar Berta Ringer und Karl Benz um 1870 / Aus der Sammlung Eugen Benz, Ladenburg'; the left-hand bust is visibly the same portrait as the lead file (same pose, braid, lace collar), so the sitter is now corroborated by a printed caption, but the book and its year are not identified (no publication before 1931 can be documented), so the rights gap is unchanged. Routes tried without result: Carl Benz, Lebensfahrt eines deutschen Erfinders (Leipzig 1925; the only illustration found, Abb. 31 on Commons File:Patentmotorwagen mit Benz.jpg, shows the 81-year-old Benz and Bertha among a crowd, her face about 70 pixels wide, unusable; the TU Berlin digitisation sits behind the Deutsche Digitale Bibliothek bot check, not bypassed; zeno.org plate page not reachable); Europeana (only Karlsruhe Stadtarchiv 1950s-60s Gedaechtnisfahrt images, all 'In Copyright'); Commons category and searches (passport and ID photos are 2019 exhibition photographs of unpublished documents, 1894 Daimler.com photos 400 px or a blog copy, 1944 portrait claimed CC BY-SA by Daimler); no Landesarchiv BW or Stadtarchiv item found with an open statement. Blockers remain: no holder item record or reuse statement for the c.1871 Buhler print and no documented pre-1931 first publication."
+  },
+  "provenance": {
+    "createdAt": "2026-12-05T00:00:00Z",
+    "updatedAt": "2026-12-06T00:00:00Z",
+    "processedBy": "agent",
+    "notes": "portrait_preflight (Stage B): PLAUSIBLE; the lead (Commons File:Berthabenzportrait.jpg, Automuseum Dr. Carl Benz credit, 'Buhler, Mannheim', c.1871-72, likeness) was re-opened and did NOT survive as shippable: no holder item record or rights statement, sitter identification only by museum attribution ('wohl 23-jaehrige', no inscription), maker and first publication unproven; portrait HELD, candidate left portrait_pending. A 1280 x 1704 working copy is kept in the researcher scratch folder in case the lead accepts the age-only basis. Evidence: sparse profile (6 rows, confidence 0.38-0.52). The 1888 journey and the dowry are documented, but nearly everything traces to Carl Benz's 1925 memoir, a 1943 biography and the Mercedes-Benz archive; hat-pin, garter and brake-lining details are retellings, who first proposed the trip is unknown (Suchy), and Linda Hall notes the trip did not noticeably raise sales. Wikipedia's unsourced claim that she greeted Hitler in 1933 was searched and not found in any reliable source; not used. PORTRAIT RETRY (Roster73): still held; see portrait.reason (sitter now corroborated by a captioned print, rights still undocumented). | lead 2026-12-06: status set from portrait_pending to evidence_approved with the portrait held (precedent: Roster71/72); Bertha Benz: no holder item record or rights statement for the c.1871 Buhler photograph and no pre-1931 publication of a usable photograph found after the bounded retry; no substitute used."
+  }
+}

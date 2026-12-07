@@ -1,0 +1,168 @@
+{
+  "schemaVersion": "candidate_v1",
+  "processingVersion": "scoring_rubric_v1",
+  "slug": "lottie-dod",
+  "status": "evidence_approved",
+  "identity": {
+    "canonicalName": "Lottie Dod",
+    "aliases": [
+      "Charlotte Dod",
+      "Charlotte \"Lottie\" Dod"
+    ],
+    "wikidataId": "Q239283",
+    "birthYear": 1871,
+    "deathYear": 1960,
+    "isLiving": false,
+    "era": "19th_century",
+    "nationalityCodes": [
+      "GB"
+    ],
+    "regionCode": "western_europe"
+  },
+  "classification": {
+    "occupationIds": [
+      "athlete"
+    ],
+    "fieldIds": [
+      "sport"
+    ],
+    "impactDomains": [
+      "athletic",
+      "historical"
+    ],
+    "tagIds": [
+      "prodigy",
+      "competitor"
+    ],
+    "archetypeIds": [
+      "competitive_performer"
+    ],
+    "newTagProposals": []
+  },
+  "sources": [
+    {
+      "id": "src_dod_wikidata",
+      "kind": "wikidata",
+      "title": "Lottie Dod (Q239283), verified live via the Wikidata API (2026-12-05): English label 'Lottie Dod', description 'English tennis player (1871-1960)', Korean label 로티 도드, instance of human, born 24 September 1871, died 27 June 1960, citizen of the United Kingdom. No Korean Wikipedia article. Orientation only; not used as support for any row.",
+      "url": "https://www.wikidata.org/wiki/Q239283"
+    },
+    {
+      "id": "src_dod_olympedia",
+      "kind": "institution",
+      "title": "Olympedia, 'Lottie Dod' (athlete biography, read in full). CANONICAL SIGNIFICANCE SOURCE: youngest of four children of a wealthy Cheshire cotton family, joined a tennis club at 11, reached the Northern Championships final at 13, won Wimbledon at 15 in 1887 and again in 1888, 1891, 1892 and 1893 while losing only five matches in a brief career that ended in 1893; then skating at St Moritz (second woman to pass the men's skating test), curling, mountaineering and the Cresta Run; England hockey international in 1899 and 1900; golf from 1894 with semi-finals from 1898 and the British Ladies Amateur title at Troon in 1904; archery from 1905-06, leading the 1908 Olympic event at the halfway stage before taking silver behind Queenie Newall, and runner-up at the 1910 Grand National meeting; a volunteer nurse in the First World War. Olympic-history database; compiled biography, factual in tone.",
+      "url": "https://www.olympedia.org/athletes/536"
+    },
+    {
+      "id": "src_dod_ithf",
+      "kind": "award_body",
+      "title": "International Tennis Hall of Fame, 'Lottie Dod' (Class of 1983 biography, read in full): England's tennis prodigy who won the 1887 Wimbledon singles aged 15 years 285 days in a school-style calf-length dress, beating Blanche Bingley 6-2, 6-0, and won again in 1888, 1891, 1892 and 1893; a hard forehand, volleying, smashing and an underarm serve; her view that women should run hard and her advocacy of dress that did not hinder play (attributed to the tennis historian Elizabeth Wilson); the 1904 golf title and 1908 Olympic archery silver; cites Jeffrey Pearson's 1989 biography Lottie Dod: Champion of Champions. Hall-of-fame page; celebratory and partly drawn from one biography.",
+      "url": "https://www.tennisfame.com/hall-of-famers/inductees/lottie-dod/"
+    },
+    {
+      "id": "src_dod_gale",
+      "kind": "biography",
+      "title": "'Dod, Charlotte (1871-1960)', Women in World History: A Biographical Encyclopedia (Gale, reproduced on Encyclopedia.com; read in full, with its bibliography of Condon, King and the 1960 New York Times and Times obituaries): Wimbledon singles titles in 1887, 1888, 1891, 1892 and 1893 plus doubles and mixed doubles; says she studied the men's game carefully and played more aggressively than other women, wore a school uniform without a corset, lost only five singles matches, then turned to golf (1904 British championship), archery (1908 Olympic silver), hockey (twice for England against Ireland), skating (later a figure-skating judge) and the Cresta run. Reference-work entry; admiring, and its Cresta date of 1894 is not repeated elsewhere.",
+      "url": "https://encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/dod-charlotte-1871-1960"
+    },
+    {
+      "id": "src_dod_cabinet",
+      "kind": "biography",
+      "title": "'Miss Dod', The Cabinet Portrait Gallery, Third Series (London: Cassell & Company, 1892, reproduced from photographs by W. & D. Downey; entry read in the Internet Archive text of the Boston Public Library copy and in the Rijksmuseum photograph of the page). Contemporary printed sketch: she began studying lawn tennis at nine, won the Irish, North of England and United Kingdom ladies' singles in 1887 with consummate ease, volleys as no other lady did and nearer the standard of men's play; in 1888 Mr E. Renshaw gave her two points in every game and won only after a prolonged contest; she did not defend her title in 1889 and 1890 (rumoured to be the attractions of yachting); regained it in 1891; and in 1892 lost at the Irish meeting to Miss Martin. Period magazine-style sketch written for a portrait series; admiring.",
+      "url": "https://archive.org/details/cabinetportraitg03down"
+    },
+    {
+      "id": "src_dod_guinness",
+      "kind": "award_body",
+      "title": "Guinness World Records, 'Youngest winner of Wimbledon Ladies' Singles' (record page, read): Charlotte Dod, born 24 September 1871, was 15 years 285 days old when she beat the defending champion Blanche Bingley 6-2, 6-0 in the final on 6 July 1887, the first of her five Wimbledon titles. Record-keeping page; significance only, not behavioural evidence.",
+      "url": "https://www.guinnessworldrecords.com/world-records/63337-youngest-female-wimbledon-champion"
+    },
+    {
+      "id": "src_dod_usshistory",
+      "kind": "press",
+      "title": "Bob D'Angelo, 'Review of Little Wonder' (Sport in American History, 19 September 2020; read in full), reviewing Sasha Abramsky's 2020 biography Little Wonder: The Fabulous Story of Lottie Dod: after her 1888 title she invited Harry Grove, Ernest Renshaw and William Renshaw to play her with a 30-love start in every game (she lost to Ernest Renshaw, beat Grove and beat William Renshaw); in Switzerland she practised skating two hours a day and passed the women's test in January 1896 and the men's test the next year; she refused to be a 'pot hunter' who stayed with a sport only to collect trophies and held that sticking to one game was 'appalling'; she climbed peaks in the Swiss Alps and central Norway; she did not seek the limelight and tolerated rather than relished newspaper headlines; she did not campaign actively for votes for women. Review that largely paraphrases the biography; the reviewer notes the author is a journalist, not a sports historian.",
+      "url": "https://ussporthistory.com/2020/09/19/review-of-little-wonder/"
+    },
+    {
+      "id": "src_dod_ms",
+      "kind": "press",
+      "title": "'Little Wonder: Lottie Dod, World's First Female Sports Superstar', Ms. magazine book review of Abramsky's biography (8 August 2020; read in full): her aggressive style against the 'garden party' manner of most women players, the 1888 matches with men, press coverage that called her a tomboy and credited her brothers rather than her sister Ann with teaching her tennis, her boredom with tennis for lack of competition after 1893 and move to golf, skating, mountaineering, cycling, tobogganing and archery, her First World War nursing in a Voluntary Aid Detachment and later concert singing; notes that her wealth let her travel and compete without earning a living. Feminist-magazine review of one biography.",
+      "url": "https://msmagazine.com/2020/08/08/little-wonder-lottie-dod-worlds-first-female-sports-superstar/"
+    },
+    {
+      "id": "src_dod_bnp",
+      "kind": "press",
+      "title": "Gabriel Cnudde, 'Lottie Dod, 15, Wimbledon champion', We Are Tennis (BNP Paribas, 7 July 2016; read in full): her records and versatility across tennis, golf, field hockey, archery and winter sports (including the Cresta Run and Alpine summits over 4,000 metres), the Guinness 'most versatile female athlete' title shared with Babe Zaharias, that she skipped Wimbledon in 1889 for the family yacht and in 1890 because she did not want to go, and that she retired from tennis at 21 saying the endless pursuit of titles no longer interested her. Tennis-promotion article that draws on Jeffrey Pearson's biography.",
+      "url": "https://wearetennis.bnpparibas/en/news-tennis/news-results/3151-lottie-dod-15-wimbledon-champion"
+    }
+  ],
+  "rows": {
+    "cross_domain_range": {
+      "score": 70,
+      "confidence": 0.56,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_dod_olympedia, src_dod_gale, src_dod_ithf, src_dod_bnp | 1887-1908 | Olympic-history database, reference biography, hall-of-fame page, tennis-promotion article] After five Wimbledon singles titles she took up golf and won the British Ladies Amateur at Troon in 1904, played hockey for England in 1899 and 1900, passed the St Moritz skating tests, curled, climbed and rode the Cresta Run, and won Olympic silver in archery in 1908; the tennis-promotion article also reports a Guinness most-versatile-female-athlete title shared with Babe Zaharias. Highly documented across independent compilers, but the range is within sport, not across unrelated fields. SELF-CALIBRATION (agent): the range is documented, but it lies within sport and the broader claims about its extent come from later writers; lowered. Lead review lowered this row: the rationale itself says the range lies within sport rather than across unrelated domains, so a documented 76 overstated it."
+    },
+    "competitiveness": {
+      "score": 72,
+      "confidence": 0.58,
+      "evidenceType": "documented",
+      "impact": "advantage",
+      "rationale": "[src_dod_olympedia, src_dod_gale, src_dod_cabinet, src_dod_usshistory, src_dod_ms | 1887-1908 | Olympic-history database, reference biography, 1892 printed sketch, book reviews] Five Wimbledon singles titles with only five career defeats (Olympedia, Gale); the 1892 sketch records that in 1888 Ernest Renshaw, conceding two points a game, beat her only after a prolonged contest, and the reviews add that she invited three leading men to play her; Olympedia says she led the 1908 Olympic archery event at the halfway stage. Against this, she said she did not want to be a 'pot hunter' and left sports she dominated, so the drive was to win contests of real difficulty rather than to collect trophies. SELF-CALIBRATION (agent): the titles and the 1888 match are well documented, but her stated dislike of collecting trophies shows the drive was selective; lowered."
+    },
+    "persistence": {
+      "score": 58,
+      "confidence": 0.46,
+      "evidenceType": "inference",
+      "impact": "advantage",
+      "rationale": "[src_dod_olympedia, src_dod_usshistory | 1894-1910 | Olympic-history database, book review] Olympedia records that she first entered the British Ladies Amateur in 1894, reached the first of three semi-finals in 1898, was absent in 1901-03 and won in 1904; in archery she was fifth in 1906, Olympic silver in 1908 and runner-up in 1910; the review adds that she practised skating two hours a day in Switzerland. Counter-evidence: she skipped Wimbledon in 1889-90 and left tennis and archery while still successful. CONCENTRATION: the golf and archery sequences come from a single database entry and the practice detail from one book review, and she dropped sports she dominated; lowered score and confidence and downgraded evidence type."
+    },
+    "mastery_orientation": {
+      "score": 58,
+      "confidence": 0.42,
+      "evidenceType": "inference",
+      "impact": "advantage",
+      "rationale": "[src_dod_gale, src_dod_ithf, src_dod_cabinet, src_dod_usshistory | 1887-1897 | reference biography, hall-of-fame page, 1892 printed sketch, book review] Gale says she studied the men's game carefully; the hall of fame and the 1892 sketch describe an unusually aggressive style built on volleying and smashing; the review says she practised skating two hours a day and took the men's test a year after passing the women's. The skills are well documented, but there is little direct evidence of deliberate study beyond Gale's line and one review's practice detail. CONCENTRATION: the deliberate-study claim is one line of a reference entry and the practice detail rests on one biography as paraphrased by a reviewer; lowered."
+    },
+    "risk_tolerance": {
+      "score": 52,
+      "confidence": 0.4,
+      "evidenceType": "inference",
+      "impact": "neutral",
+      "rationale": "[src_dod_olympedia, src_dod_gale, src_dod_bnp, src_dod_usshistory | 1894-1900 | Olympic-history database, reference biography, tennis-promotion article, book review] She rode the Cresta Run on a toboggan and climbed difficult Alpine and Norwegian peaks (Olympedia, Gale, BNP, review); only Gale dates her Cresta run (1894), and Olympedia does not claim she was the first woman on it. These were sports of her wealthy circle, and no source describes the risks she weighed, so the signal is modest. CONCENTRATION: the Cresta and mountaineering detail is thinly and inconsistently reported and was a pastime of a wealthy circle; lowered."
+    },
+    "independent_thinking": {
+      "score": 52,
+      "confidence": 0.38,
+      "evidenceType": "inference",
+      "impact": "advantage",
+      "rationale": "[src_dod_gale, src_dod_ithf, src_dod_usshistory | 1887-1893 | reference biography, hall-of-fame page, book review] She played an aggressive net game rather than the garden-party style of most women (Gale, hall of fame), is reported to have spoken up for dress that did not hinder movement (the hall of fame attributes this to a tennis historian), and rejected collecting trophies in a sport she dominated (review). Mostly characterisations by later writers rather than her own recorded reasoning. CONCENTRATION: mostly later writers' characterisations and one attributed remark about dress; lowered."
+    }
+  },
+  "localization": {
+    "displayNames": {
+      "ko-KR": "로티 도드"
+    }
+  },
+  "provenance": {
+    "createdAt": "2026-12-05T00:00:00Z",
+    "updatedAt": "2026-12-06T00:00:00Z",
+    "processedBy": "agent",
+    "notes": "portrait_preflight: PLAUSIBLE (Stage B, downgraded from strong) / lead SURVIVED AND WAS UPGRADED: the Stage B lead was the Downey 'Miss Dod' plate in the Cabinet Portrait Gallery Third Series (Internet Archive scan), which could not be rights-grounded on the scan. Instead the same plate was found in the Rijksmuseum (RP-F-2001-7-232C-35): holder record read (title 'Miss Dod (title on object)', photographer W. & D. Downey named on the object, Woodburytype, London, c. 1882-in or before 1892, plate facing page 92, part of the Third Series, Copyright: Public domain), the Rijksmuseum data policy read (Public Domain/CC0 material free to use including commercially), and the Internet Archive text of the book read (title page 1892, entry 'MISS DOD.'). The shipped file is the portrait cropped from the Rijksmuseum's photograph of the book spread (printed caption 'MISS DOD', 'W. & D. Downey, 57 & 61 Ebury Street, London'); the adjacent printed sketch describes the Bebington, Cheshire champion, so sitter identity is confirmed by the page itself. Kind likeness (a lifetime studio photograph). Commons 'Lottie Dod age20' (1891, uploader-sourced) was not used. Rights: UK publication 1892 by a studio whose partners died by 1915 (Wikipedia, orientation); US: published before 1931; Internet Archive and Commons templates are not the basis. Caveat: the exact year the photograph was taken is not documented (Rijksmuseum range). IDENTITY: QID Q239283 verified live 2026-12-05 (human; English tennis player 1871-1960; ko label 로티 도드; no Korean Wikipedia article). REGION western_europe (British precedent). ERA 19th_century (her titles 1887-93; later golf and archery). ATTRIBUTION: attributable (dated results in independent databases, a contemporary 1892 sketch, a Hall of Fame record). Non-self behavioural sources: Olympedia, the 1892 printed sketch, Gale, two reviews of Abramsky's biography. Wikipedia read for orientation only and not cited; Jeffrey Pearson's 1989 biography and Abramsky's 2020 book were not read directly (reviews only). Private-life material in the reviews (sexuality speculation, sciatica, family relations, a friendship's falling-out) deliberately not used. Disputed or varying: first woman on the Cresta Run and the year; the 1888 challenge matches described in reviews of Abramsky while the 1892 sketch mentions only the Ernest Renshaw match; she won the British Ladies Amateur in 1904 (BNP calls it a first major in two sports, not carded). SELF-CALIBRATION: six rows scored, all lowered (6 scores, 6 confidences, 1 evidence type), none raised. | lead 2026-12-06: RUBRIC_CORRECTION cross domain range lowered; the rationale itself says the range lies within sport rather than across unrelated domains, so a documented 76 overstated it."
+  },
+  "portrait": {
+    "status": "found",
+    "url": "/portraits/lottie-dod-downey-1892.jpg",
+    "width": 666,
+    "height": 1000,
+    "source": "Woodburytype photograph 'Miss Dod' by W. & D. Downey (57 & 61 Ebury Street, London), printed as the captioned plate facing page 92 of The Cabinet Portrait Gallery, Third Series (London: Cassell & Company, 1892). The file used is the portrait cropped from the Rijksmuseum's 7948 x 4966 pixel photograph of the open book (Rijksmuseum object RP-F-2001-7-232C-35, titled 'Miss Dod' on the object, 'photographer: William & Daniel Downey, mentioned on object', dated c. 1882 - in or before 1892), downscaled to 666 x 1000 pixels: no upscaling.",
+    "license": "Public domain. Underlying photograph: published in London in 1892 (Cassell title page; Third Series text names her 1891 title), by the studio W. & D. Downey (William Downey 1829-1915; Daniel Downey 1831-1881, per Wikipedia), so UK copyright has long expired (photograph published before 1912, and both partners died long ago) and a work published in 1892 is public domain in the United States. The Rijksmuseum record states 'Public domain' for the object, and its data policy says material marked Public Domain or CC0 may be used freely, including commercially, without permission; its own photograph of the book carries a CC0 dedication on Wikimedia Commons.",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "attribution": "W. & D. Downey, 'Miss Dod', Woodburytype in The Cabinet Portrait Gallery, Third Series (Cassell & Company, London, 1892); Rijksmuseum, Amsterdam, RP-F-2001-7-232C-35 (public domain); cropped and downscaled.",
+    "attributionUrl": "https://id.rijksmuseum.nl/200650971",
+    "creator": "W. & D. Downey (William and Daniel Downey), London; reproduced in The Cabinet Portrait Gallery (Cassell & Company)",
+    "date": "made in or before 1892 (Rijksmuseum: c. 1882 - in or before 1892); published 1892",
+    "kind": "likeness",
+    "sourcePageUrl": "https://www.rijksmuseum.nl/en/collection/RP-F-2001-7-232C-35"
+  }
+}

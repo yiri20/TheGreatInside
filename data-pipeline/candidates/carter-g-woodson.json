@@ -1,0 +1,204 @@
+{
+  "schemaVersion": "candidate_v1",
+  "processingVersion": "scoring_rubric_v1",
+  "slug": "carter-g-woodson",
+  "status": "evidence_approved",
+  "identity": {
+    "canonicalName": "Carter G. Woodson",
+    "aliases": [
+      "Carter Godwin Woodson",
+      "Carter Woodson"
+    ],
+    "wikidataId": "Q5047158",
+    "birthYear": 1875,
+    "deathYear": 1950,
+    "isLiving": false,
+    "era": "20th_century",
+    "nationalityCodes": [
+      "US"
+    ],
+    "regionCode": "north_america"
+  },
+  "classification": {
+    "occupationIds": [
+      "historian",
+      "educator",
+      "writer"
+    ],
+    "fieldIds": [
+      "history",
+      "education"
+    ],
+    "impactDomains": [
+      "historical",
+      "educational",
+      "social"
+    ],
+    "tagIds": [
+      "founder",
+      "self_taught",
+      "overcame_adversity",
+      "mentor"
+    ],
+    "archetypeIds": [
+      "organizational_leader",
+      "scholarly_specialist"
+    ],
+    "newTagProposals": []
+  },
+  "sources": [
+    {
+      "id": "src_woodson_wikidata",
+      "kind": "wikidata",
+      "title": "Carter Godwin Woodson (Q5047158), verified live via the Wikidata API (2026-12-06): English label 'Carter Godwin Woodson', description 'American historian, writer, and journalist (1875-1950)', Korean label 카터 G. 우드슨, born 1875-12-19, died 1950-04-03, human, United States citizen. Orientation only; not used as support for any row.",
+      "url": "https://www.wikidata.org/wiki/Q5047158"
+    },
+    {
+      "id": "src_woodson_nps_home",
+      "kind": "institution",
+      "title": "National Park Service, Carter G. Woodson Home National Historic Site, 'Carter G. Woodson' biography (read in full). CANONICAL SIGNIFICANCE SOURCE: American historian who opened the neglected field of African and African American history to scholars and popularised it in schools and colleges; Harvard PhD 1912 (second African American after W. E. B. Du Bois); co-founded the Association for the Study of Negro Life and History in 1915 with four others; Journal of Negro History 1916; Associated Publishers 1921; Negro History Week 1926; Negro History Bulletin 1937 at Mary McLeod Bethune's request; retired from teaching in 1922 and bought the Washington house that became headquarters; mentor of younger historians. Government-institution biography, admiring in tone, drawn from the same scholarship as the Historic Resource Study below.",
+      "url": "https://www.nps.gov/cawo/learn/carter-g-woodson-biography.htm"
+    },
+    {
+      "id": "src_woodson_nps_hrs",
+      "kind": "biography",
+      "title": "Pero Gaglo Dagbovie, 'Willing to Sacrifice': Carter G. Woodson, the Father of Black History, and the Carter G. Woodson Home, National Park Service Historic Resource Study (2010; government PDF read in the summary, life chronology, the chapter of colleagues' recollections and the conclusion on his character). Scholarly study by a historian of the early Black history movement. Reproduces co-workers' recollections (Charles H. Wesley, Langston Hughes, Alrutheus Taylor and others), Rayford Logan's 1945 critical profile and Lorenzo Greene's candid notes, and the author's own list of character descriptors (including 'stubborn', 'at times hard to get along with', 'independent', 'driven'). Sympathetic to Woodson but includes the critical voices; most recollections are tributes written after his death.",
+      "url": "https://www.govinfo.gov/content/pkg/GOVPUB-I29-PURL-gpo238267/pdf/GOVPUB-I29-PURL-gpo238267.pdf"
+    },
+    {
+      "id": "src_woodson_encva",
+      "kind": "biography",
+      "title": "Jacqueline Goggin, 'Carter G. Woodson (1875-1950)', Encyclopedia Virginia (Virginia Humanities; read in full with the list of major works and timeline). Entry by the author of the standard biography, Carter G. Woodson: A Life in Black History (1993). Independent of the Dagbovie study: early life and schooling, the 1915 association and the 1916 Journal, the 1921 Associated Publishers, Negro History Week, white philanthropic support in the 1920s and early 1930s, his civil-rights memberships and his document collecting for the Library of Congress.",
+      "url": "https://encyclopediavirginia.org/entries/woodson-carter-g-1875-1950/"
+    },
+    {
+      "id": "src_woodson_blackpast",
+      "kind": "biography",
+      "title": "Pero Gaglo Dagbovie, 'Carter G. Woodson (1875-1950)', BlackPast.org (2007; read in full). Short reference biography by the same author as the Historic Resource Study, so the two are one scholarly family: his routine of 18-hour days, the 1922 decision to commit himself to the association, his house at 1538 Ninth Street, philanthropic funding in the 1920s, and the Bulletin and newspaper columns of the 1930s and 1940s.",
+      "url": "https://www.blackpast.org/african-american-history/woodson-carter-g-1875-1950/"
+    },
+    {
+      "id": "src_woodson_natgeo",
+      "kind": "press",
+      "title": "Erin Blakemore, 'How the U.S. began celebrating Black History Month', National Geographic (2020, updated January 2025; read in full). General-audience article drawing on Goggin and on Jeffrey Aaron Snyder: the 1915 exposition display, the 1920 fraternity week, the 1926 Negro History Week, his quoted view of Black education, and Goggin's description of his speaking. Secondary retelling, not an independent line of evidence.",
+      "url": "https://www.nationalgeographic.com/history/reference/holidays/courageous-historian-fought-make-black-history-month/"
+    },
+    {
+      "id": "src_woodson_nps_neri",
+      "kind": "institution",
+      "title": "National Park Service, New River Gorge National Park & Preserve, 'Carter G. Woodson' (read in full): his years as a coal miner in the Kaymoor and Nuttallburg mines, the six years of saving to enter Douglass High School at 20, his Berea degree, and his founding of the association to study the 'neglected aspects of Negro life and history'. Park-service page, short, partly the same family as the NPS biography above.",
+      "url": "https://www.nps.gov/neri/learn/historyculture/carter-g-woodson.htm"
+    },
+    {
+      "id": "src_woodson_naacp",
+      "kind": "institution",
+      "title": "NAACP, 'Carter G. Woodson' (read): advocacy-organisation summary giving his education, the 1915 association, the 1916 Journal and the 1926 Negro History Week. Used only for consistent dates; its statements about his exclusion from historical-association meetings and about funding are not used as evidence.",
+      "url": "https://www.naacp.org/naacp-history-carter-g-woodson"
+    }
+  ],
+  "rows": {
+    "persistence": {
+      "score": 74,
+      "confidence": 0.58,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_woodson_nps_neri, src_woodson_encva, src_woodson_nps_hrs | 1892-1950 | park-service page, reference biography, historic resource study] He worked as a coal miner for about six years to pay for schooling, entered high school at 20 and finished in two years (NPS New River Gorge page, Encyclopedia Virginia), then ran the association for 35 years through the Depression, with the association borrowing two thousand dollars in 1949 to meet its obligations and owing him salary he never collected (Historic Resource Study, quoting Cobb's tribute). Distinct episodes from two independent biographical families; the last detail comes from a tribute."
+    },
+    "discipline": {
+      "score": 76,
+      "confidence": 0.58,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_woodson_nps_hrs, src_woodson_blackpast, src_woodson_encva | 1919-1950 | historic resource study, reference biography] Charles Wesley saw him prepare a college catalogue at 16-18 hours a day in 1919; Langston Hughes recalled a working day from early morning to late at night and a firm talk to office staff he found playing cards in the shipping room; BlackPast and the study say he routinely worked 18 hours a day; Goggin describes the lecture circuit, fund-raising and document collecting. SELF-CALIBRATION (agent): lowered from 80 / 0.64 to 76 / 0.58 because the 18-hour figure is repeated by one compiler and the eyewitness accounts are tributes written after his death."
+    },
+    "independent_thinking": {
+      "score": 66,
+      "confidence": 0.5,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_woodson_nps_hrs, src_woodson_encva, src_woodson_nps_neri | 1916-1943 | historic resource study, reference biography, park-service page] He launched the Journal in 1916 without the consent of the other co-founders, published The Mis-Education of the Negro (1933) as a critique of how Black Americans were educated, backed groups as different as Garvey's movement and Randolph's, and criticised both major parties (Historic Resource Study, Encyclopedia Virginia). The claim that he was not influenced by contemporaries is the study author's characterisation. SELF-CALIBRATION (agent): lowered from 70 / 0.56 to 66 / 0.5 because the independence claim rests largely on one scholar's list of descriptors and the sources do not show how he formed or revised his views."
+    },
+    "conflict_tolerance": {
+      "score": 72,
+      "confidence": 0.52,
+      "evidenceType": "strong_inference",
+      "impact": "dual_edged",
+      "rationale": "[src_woodson_nps_hrs | 1919-1945 | historic resource study quoting colleagues] Wesley recalled in 1975 that Howard's president Durkee wanted Woodson to monitor chapel attendance, Woodson refused and Durkee became angry; the study lists enduring conflicts with Logan, Du Bois and Brawley, records that Logan's 1945 critical profile made Woodson furious after Woodson had publicly dismissed Logan, and describes his attacks on Black college graduates, ministers and political leaders in the Bulletin. The same strength was costly: co-workers called him inconsiderate and hard to get along with. SELF-CALIBRATION (agent): lowered from 76 / 0.58 to 72 / 0.52 because the evidence comes through one compiler and the Durkee episode is a single recollection written 25 years later."
+    },
+    "leadership_drive": {
+      "score": 70,
+      "confidence": 0.54,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_woodson_nps_hrs, src_woodson_encva, src_woodson_nps_home | 1915-1950 | historic resource study, reference biography, park-service biography] He directed the association and edited the Journal for 35 years, built branches, an extension division and annual meetings, recruited and paid younger scholars with philanthropic funds (Goggin) and trained a circle Wesley calls Woodson's boys; the association's own bulletin called it 'pretty much a one man job' (study). The sources differ on whether he alone or with several co-founders created the body, and much of the evidence is institutional outcome."
+    },
+    "impact_motivation": {
+      "score": 76,
+      "confidence": 0.58,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_woodson_nps_hrs, src_woodson_encva, src_woodson_natgeo, src_woodson_nps_home | 1915-1950 | historic resource study, reference biography, magazine article, park-service biography] Documented choices that cost him personal gain: his 1933 statement that he took a vow of poverty and of celibacy for the work (his own words, quoted in the study), speaking to large audiences for little pay, writing school-level books and free Negro History Week materials rather than only scholarly monographs, and leaving unpaid salary. SELF-CALIBRATION (agent): lowered from 82 / 0.64 to 76 / 0.58 because the central statement is self-report and the other accounts are admiring tributes."
+    },
+    "resourcefulness": {
+      "score": 70,
+      "confidence": 0.52,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_woodson_nps_hrs, src_woodson_encva, src_woodson_blackpast | 1921-1949 | historic resource study, reference biography] He raised thousands of dollars from the Carnegie and Rosenwald funds and three Rockefeller trusts in the 1920s (study, BlackPast), then appealed directly to readers with an itemised $30,000 donation schedule in 1932, kept the headquarters in his own house and did much of its maintenance himself, and economised in the Depression (study, citing Goggin). The results were mixed: the study links the association's later printing debt to the break with philanthropy."
+    },
+    "proactive_agency": {
+      "score": 74,
+      "confidence": 0.58,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_woodson_encva, src_woodson_nps_home, src_woodson_nps_hrs, src_woodson_natgeo | 1915-1937 | reference biography, park-service biography, historic resource study, magazine article] Faced with a field that mainstream bodies did not take up, he created his own structures: the association (1915, with co-founders), the Journal (1916), the Associated Publishers (1921), Negro History Week (1926) and the Negro History Bulletin (1937). SELF-CALIBRATION (agent): lowered from 80 / 0.64 to 74 / 0.58 because the founding was shared with several co-founders, the Bulletin was created at Mary McLeod Bethune's request, and the sources largely repeat one set of institutional facts."
+    },
+    "autonomy_need": {
+      "score": 76,
+      "confidence": 0.54,
+      "evidenceType": "strong_inference",
+      "impact": "dual_edged",
+      "rationale": "[src_woodson_nps_hrs, src_woodson_encva | 1916-1936 | historic resource study, reference biography] He started the Journal without co-founders' consent; wrote to Arthur Spingarn in 1936 that few whites helped because the association was 'too independent'; according to Logan's 1945 profile he refused to join the Phelps-Stokes encyclopedia project and distrusted others working in his field; and Wesley says he urged him to leave Howard to work for the association. Independence kept control of the work, but the study says the break with philanthropy left the association's finances in disarray after his death. SELF-CALIBRATION (agent): lowered from 80 / 0.60 to 76 / 0.54 because several facts overlap the conflict row and the Phelps-Stokes account comes through one critical colleague."
+    },
+    "persuasiveness": {
+      "score": 62,
+      "confidence": 0.44,
+      "evidenceType": "inference",
+      "impact": "advantage",
+      "rationale": "[src_woodson_encva, src_woodson_natgeo, src_woodson_nps_hrs | 1920s-1947 | reference biography, magazine article, historic resource study] Goggin (quoted by National Geographic) says he overwhelmed audiences with information and electrified them with oratory; he addressed more than 3,000 people in Detroit in 1935 and 2,500 Georgia teachers in 1942, and a dean praised his 1947 Founder's Day speech (study). SELF-CALIBRATION (agent): lowered from 66 / 0.50 strong inference to 62 / 0.44 inference because the oratory claim is one biographer's and audience size shows reach, not persuasion."
+    },
+    "analytical_rigor": {
+      "score": 64,
+      "confidence": 0.44,
+      "evidenceType": "inference",
+      "impact": "advantage",
+      "rationale": "[src_woodson_nps_hrs, src_woodson_encva | 1915-1950 | historic resource study, reference biography] His first book was densely footnoted and praised for documentation and objectivity (study, citing Thorpe and Du Bois), he called the association a scientific movement, and the study author describes the Journal as almost error-free; the study also says his 1918 migration book was less objective and more politically charged. SELF-CALIBRATION (agent): lowered from 70 / 0.52 strong inference to 64 / 0.44 inference because the assessments come from one sympathetic scholar and no independent check of his method was read."
+    }
+  },
+  "localization": {
+    "displayNames": {
+      "ko-KR": "카터 G. 우드슨"
+    }
+  },
+  "portrait": {
+    "status": "found",
+    "url": "/portraits/carter-g-woodson-alston-1943.jpg",
+    "width": 877,
+    "height": 1000,
+    "source": "National Archives catalog item 535622 (local identifier 208-COM-78), Records of the Office of War Information (Record Group 208), series 'Artworks and Mockups for Cartoons Promoting the War Effort and Original Sketches by Charles Alston': pencil and charcoal drawing titled 'CARTER G. WOODSON - TEACHER, HISTORIAN, PUBLISHER', dated 1943 and signed 'Alston for OWI'. The file is the head cropped from the NARA TIFF (3000 x 2949) and downscaled to 877 x 1000; no upscaling. The caption lettering on the full drawing names the sitter.",
+    "license": "Treated as a U.S. government work, not a conclusive copyright determination: the drawing was made for the U.S. Office of War Information (signed 'Alston for OWI'; the National Archives says the OWI hired Alston, and the African American National Biography, quoted in the Library of Congress name authority, says he began working for the OWI in 1942 as an illustrator), and the item's NARA use restriction is 'Unrestricted'. NARA's permissions page says federal-agency works are not eligible for copyright in the United States but NARA does not confirm the status of any item; no source read says whether Alston was a civil-service employee or a commissioned artist, so the employee basis is inferred. The US analysis does not settle other countries.",
+    "licenseUrl": "https://www.archives.gov/research/still-pictures/permissions",
+    "attribution": "Charles Alston, 'Carter G. Woodson - Teacher, Historian, Publisher', 1943, drawing made for the U.S. Office of War Information; National Archives (208-COM-78); cropped. An artist's drawing made during the sitter's lifetime, probably after photographs; not a documented sitting and not a photograph.",
+    "attributionUrl": "https://catalog.archives.gov/id/535622",
+    "creator": "Charles Henry Alston (1907-1977), for the Office of War Information",
+    "date": "1943",
+    "kind": "historical_depiction",
+    "sourcePageUrl": "https://catalog.archives.gov/id/535622"
+  },
+  "provenance": {
+    "createdAt": "2026-12-06T00:00:00Z",
+    "updatedAt": "2026-12-06T00:00:00Z",
+    "processedBy": "agent",
+    "notes": "portrait_preflight: PLAUSIBLE (stage B) / REPLACED: the lead's 1923 West Virginia Collegiate Institute yearbook photograph could not be verified (holder PDF and archive pages for library.wvstateu.edu still returned 404 on re-test, no photographer, no terms read, Commons caption misspells the surname, and Woodson had left the institute in 1922) and the NPS 1915 photograph carries a permission-from-owners statement with no creator; both were dropped. The replacement is the 1943 drawing 'CARTER G. WOODSON - TEACHER, HISTORIAN, PUBLISHER' by Charles Alston for the Office of War Information, National Archives item 535622 (208-COM-78, Record Group 208), read through the NARA catalog record (use restriction Unrestricted, artist Alston, date 1943, no copyright statement) and the NARA copyright and permissions page (federal-agency works not eligible for copyright in the United States; NARA does not confirm status). The drawing is signed 'Alston for OWI' and its caption lettering names the sitter, so identity is not in doubt. KIND historical_depiction: an artist's drawing made in Woodson's lifetime, probably after photographs, not a documented sitting. RIGHTS CAVEAT: the item record does not say whether Alston was an OWI employee or a commissioned artist (the Smithsonian and NARA blog say the OWI hired him; Wikipedia, orientation only, calls him a staff artist; none is a rights statement). LEAD DECISION FLAG: US protection rests on federal-work status, and if Alston were a commissioned non-employee a claim could be argued (he died 1977), so foreseeable hold risk is medium; the series is a federal-records series. Cropped from the 3000 x 2949 TIFF to the head, downscaled to 877 x 1000, no upscaling. PREFLIGHT: QID VERIFIED LIVE (2026-12-06, Wikidata API) Q5047158 label 'Carter Godwin Woodson', description 'American historian, writer, and journalist (1875-1950)', Korean label 카터 G. 우드슨, born 1875-12-19, died 1950-04-03, human; no Korean Wikipedia page. REGION north_america. ERA 20th_century. ATTRIBUTION: attributable (large documentary record, many first-hand recollections). CANONICAL SIGNIFICANCE SOURCE: National Park Service biography, Carter G. Woodson Home National Historic Site. READ (7 sources besides Wikidata): NPS biography; Dagbovie's NPS Historic Resource Study (summary, chronology, recollections chapter, conclusion; not every page); Goggin in Encyclopedia Virginia; Dagbovie in BlackPast; National Geographic; NPS New River Gorge; NAACP. Not opened: Goggin's 1993 biography, Greene's diary, Logan's Phylon profile (known only as quoted by Dagbovie), Britannica (only the summary was served). Wikipedia not used. PERSPECTIVES: (1) Dagbovie scholarly family (study, BlackPast, and the NPS pages that draw on it); (2) Goggin; (3) first-hand colleague recollections and Logan's critical profile, reached only through Dagbovie; (4) general press and NAACP, derivative. Genuinely independent behavioural families: about three, one of them filtered through a single compiler, so confidence is capped near 0.58. CONTRADICTIONS AND LIMITS: who founded the association differs by source (Woodson alone, or with three or four co-founders; Dagbovie names Hall, Stamps and Jackson, the NPS biography adds Hartgrove); dates for his Armstrong principalship differ (1914 versus 1918); the NAACP's claim that he was barred from historical-association meetings was not corroborated and is not used. MAJOR ACHIEVEMENT GATE: PASS on all six (association and Journal; Negro History Week; publishing and school materials). SELF-CALIBRATION: eight rows lowered, none raised; see handback."
+  }
+}

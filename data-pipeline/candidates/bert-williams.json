@@ -1,0 +1,165 @@
+{
+  "schemaVersion": "candidate_v1",
+  "processingVersion": "scoring_rubric_v1",
+  "slug": "bert-williams",
+  "status": "evidence_approved",
+  "identity": {
+    "canonicalName": "Bert Williams",
+    "aliases": [
+      "Egbert Austin Williams",
+      "Egbert Williams"
+    ],
+    "wikidataId": "Q2397929",
+    "birthYear": 1874,
+    "deathYear": 1922,
+    "isLiving": false,
+    "era": "20th_century",
+    "nationalityCodes": [
+      "US"
+    ],
+    "regionCode": "north_america"
+  },
+  "classification": {
+    "occupationIds": [
+      "entertainer",
+      "actor",
+      "singer"
+    ],
+    "fieldIds": [
+      "performing_arts",
+      "theater",
+      "music"
+    ],
+    "impactDomains": [
+      "artistic",
+      "cultural"
+    ],
+    "tagIds": [
+      "overcame_adversity"
+    ],
+    "archetypeIds": [
+      "creative_creator"
+    ],
+    "newTagProposals": []
+  },
+  "sources": [
+    {
+      "id": "src_williams_wikidata",
+      "kind": "wikidata",
+      "title": "Bert Williams (Q2397929), verified live via the Wikidata API (2026-12-06): English description 'American comedian and actor (1874-1922)', born 12 November 1874, died 4 March 1922, human, citizen of the United States, Korean label 버트 윌리엄스. Orientation only; not used as support for any row.",
+      "url": "https://www.wikidata.org/wiki/Q2397929"
+    },
+    {
+      "id": "src_williams_ewb",
+      "kind": "biography",
+      "title": "'Williams, Bert', Encyclopedia of World Biography (Gale), as reproduced on Encyclopedia.com (full entry read). CANONICAL SIGNIFICANCE SOURCE: a long reference biography drawing on Ann Charters's Nobody: The Story of Bert Williams, Eric Ledell Smith's biography and period interviews. Covers his partnership with George Walker from the Mastodon Minstrels (1893), the 1895 decision to use burnt cork, the 1902 all-Black Broadway musical In Dahomey (music by Will Marion Cook, lyrics by Paul Laurence Dunbar) and its London run before Edward VII, the songs 'I'm a Jonah Man' and 'Nobody' (words by Alex Rogers, music by Williams), his 1910 move to the Ziegfeld Follies despite resistance from white performers, his Columbia recordings, his wry public remarks on segregation, and his death in 1922. Describes him as in many ways a tragic figure who worked in a genre meant to degrade Black Americans. Reference entry; the early-life details rest largely on his own interviews as quoted by biographers.",
+      "url": "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/williams-bert"
+    },
+    {
+      "id": "src_williams_ebsco",
+      "kind": "institution",
+      "title": "Patricia G. Davis, 'Bert Williams', EBSCO Research Starters (2025; full article read). Scholarly reference summary: the Mastodon Minstrels and meeting George Walker, the act's switch of roles, In Dahomey as the first full-length Broadway musical by African Americans, Walker's retirement (about 1909) and death (January 1911), Williams's April 1910 Ziegfeld offer and June debut (described as the first African American in a regular full-length Broadway show), his speaking out against segregated accommodation on tour, and his insistence on performing while ill in 1922 until the show had to be cut short on 27 February. It gives his birthplace as Antigua, which most scholars and a Nassau birth register contradict, so no birthplace is carded; the date of the first New York appearance also differs between sources.",
+      "url": "https://ebsco.com/research-starters/history/bert-williams"
+    },
+    {
+      "id": "src_williams_ah",
+      "kind": "press",
+      "title": "Richard F. Snow, 'Bert Williams', American Heritage, August/September 1980 (full short profile read). Independent magazine portrait: quotes George Walker (1906) and W. E. B. Du Bois (after his death), Heywood Broun on his economy of gesture, tells how he split half his earnings with Walker during Walker's long final illness, describes the hard-luck stage character and his Follies years, says he read Schopenhauer, Kant, Goethe and Paine and collected rare books, and says that on his last tour in 1922 he was too ill to dress himself yet would not close the show for fear of putting the company out of work. Says he never showed anger in public. Anecdotal magazine profile without notes.",
+      "url": "https://americanheritage.com/bert-williams"
+    },
+    {
+      "id": "src_williams_vv",
+      "kind": "press",
+      "title": "Michael Feingold, 'The Sad Funny Man', The Village Voice, 5 February 2008 (full review read), a review of Camille F. Forbes's biography Introducing Bert Williams. Critical-leaning and frank about blackface: says the blackface that made him a hero is something that makes Black and white readers uncomfortable today, calls him 'not a crusader by temperament' who nevertheless made small breaches in Jim Crow barriers, says that after Walker's illness he moved to solo vaudeville and the Follies, and finds Forbes's reading of his 'realness' persuasive but her prose and her sense of theatre history uneven.",
+      "url": "https://www.villagevoice.com/the-sad-funny-man/"
+    },
+    {
+      "id": "src_williams_pbs",
+      "kind": "institution",
+      "title": "'Bert Williams', Broadway: The American Musical, PBS / WNET (Gale American Decades excerpt; page read). Broadcaster reference profile: says many white vaudevillians refused to share a bill with him, that he wrote his own material, that he did not make humour at the expense of other African Americans, his pantomimed poker game and its 1916 film, his 1918 headlining at the Palace and his move to the Shuberts in 1920. Includes W. C. Fields's 'funniest man I ever saw' remark. Dates here differ from some other sources (for example the date of the duo's first New York show).",
+      "url": "https://www.pbs.org/wnet/broadway/stars/bert-williams/"
+    },
+    {
+      "id": "src_williams_loc",
+      "kind": "institution",
+      "title": "David Sager, 'All Going Out and Nothing Coming In', Library of Congress blog Now See Hear! (February 2020; article read). Library staff post on his 1901 Victor solo recording of a song he composed with Walker and James Weldon Johnson: says he and Walker were well educated, eloquent and 'brilliantly creative and astute' offstage, were vaudeville headliners by 1897 and on Broadway by 1900, that their Victor recordings began in October 1901, and that on record one hears his subtle physical gestures and wry pathos; notes that other African American artists also made recordings in the same years.",
+      "url": "https://blogs.loc.gov/now-see-hear/2020/02/all-going-out-and-nothing-coming-in/"
+    },
+    {
+      "id": "src_williams_uaz",
+      "kind": "institution",
+      "title": "David Soren, 'Bert Williams: Vaudeville's Biggest Black Superstar', The American Vaudeville Museum and University of Arizona Collections (page read). Museum article: says Ziegfeld placed him as one of the stars of the 1910 Follies, that many performers would not share a stage with him, that he formed a lasting friendship with Eddie Cantor, that his skill lay in timing, pantomime and the slow monologue, that he always performed in blackface and that prejudice and stress may have contributed to the heart condition from which he died. The author notes he saw blackface performed into the 1950s; some details (for example Walker's birth year) are loosely given.",
+      "url": "https://sites.arizona.edu/vaudeville/bert-williams-vaudevilles-biggest-black-superstar-by-david-soren"
+    }
+  ],
+  "rows": {
+    "creative_originality": {
+      "score": 66,
+      "confidence": 0.52,
+      "evidenceType": "strong_inference",
+      "impact": "dual_edged",
+      "rationale": "[src_williams_ewb, src_williams_ah, src_williams_pbs, src_williams_loc, src_williams_vv | 1895-1920 | reference biography, magazine profile, broadcaster's reference excerpt, library blog, review] The reference biography has him adopting burnt cork at an 1895 Detroit performance of a song of his own and saying his sense of humour developed only when he could see himself as another person; the magazine profile and the review describe how, alone on stage, he built a hard-luck character that moved audiences, using very little gesture (Broun, quoted); the library blog hears subtle gesture and wry pathos on his 1901 recording; the broadcaster's excerpt says he wrote his own material and made humour from universal situations rather than at the expense of other African Americans; 'Nobody' carried his own music. The persona was built inside the blackface and 'hard-luck coon' conventions, which several sources treat as limiting or uncomfortable, hence a dual-edged impact. CONCENTRATION: the broadcaster's and reference excerpts share a Gale source family; SELF-CALIBRATION: lowered from 72 / 0.58."
+    },
+    "persistence": {
+      "score": 62,
+      "confidence": 0.46,
+      "evidenceType": "inference",
+      "impact": "dual_edged",
+      "rationale": "[src_williams_ah, src_williams_ebsco, src_williams_ewb | 1910-1922 | magazine profile, scholarly reference, reference biography] On his last tour in early 1922 he was reportedly too ill to dress himself but would not close the show for fear of putting the company out of work (magazine profile), and the scholarly reference says he insisted on performing until the show had to be cut short on 27 February; he died of pneumonia on 4 March. The reference biography also records that he joined the Ziegfeld Follies in 1910 despite resistance from some white performers. One end-of-life episode is documented in two retellings, so the reading is modest; continuing to work while seriously ill had a cost. SELF-CALIBRATION: lowered from 68 / 0.52 and from strong_inference to inference."
+    },
+    "collaboration": {
+      "score": 64,
+      "confidence": 0.5,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_williams_ewb, src_williams_ebsco, src_williams_ah, src_williams_loc, src_williams_uaz | 1893-1920 | reference biography, scholarly reference, magazine profile, library blog, museum article] Five sources agree on a stage partnership with George Walker that lasted about 16 years; the reference biography adds the Will Marion Cook and Paul Laurence Dunbar musical In Dahomey and his songs with Alex Rogers, the library blog notes a song he wrote with Walker and James Weldon Johnson, the magazine profile says he split half his earnings with Walker during Walker's two-year decline, and the museum article records his lasting friendship with Eddie Cantor. The partnership itself is well documented; the earnings detail rests on one magazine account. CONCENTRATION: the partnership facts are repeated across Gale-based and Forbes-based sources; SELF-CALIBRATION: lowered from 70 / 0.56."
+    },
+    "adaptability": {
+      "score": 62,
+      "confidence": 0.5,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_williams_ebsco, src_williams_ewb, src_williams_ah, src_williams_vv, src_williams_pbs | 1890s-1920 | scholarly reference, reference biography, magazine profile, review, broadcaster's reference excerpt] He moved from medicine shows and a singing-waiter job to minstrel troupes, vaudeville and all-Black Broadway musicals; after Walker's illness he went out alone, developed a fuller solo character and joined the Ziegfeld Follies, then recorded for Columbia and appeared in film (dates for Walker's illness differ, about 1907 in one source and 1909 in others). Several distinct changes of format are documented by sources of different kinds, but the chronology is retold from a few common biographies. CONCENTRATION: partly shared sources; SELF-CALIBRATION: lowered from 66 / 0.52."
+    },
+    "curiosity": {
+      "score": 54,
+      "confidence": 0.38,
+      "evidenceType": "inference",
+      "impact": "advantage",
+      "rationale": "[src_williams_ah, src_williams_vv | 1910s | magazine profile, review] The magazine profile says he lived quietly, read Schopenhauer, Kant, Goethe and Thomas Paine and collected rare books, and the review says he retreated to a library at home to read philosophy and poetry. These are consistent accounts of private reading, but no source documents what he did with it, so the row is a modest, low-confidence inference. SELF-CALIBRATION: lowered from 60 / 0.42."
+    },
+    "resourcefulness": {
+      "score": 56,
+      "confidence": 0.4,
+      "evidenceType": "inference",
+      "impact": "advantage",
+      "rationale": "[src_williams_ewb | 1893-1898 | reference biography] After a minstrel company folded and left him with nothing in San Francisco (his own recollection, quoted by a biographer) he found work with a Hawaiian troupe, and later he and Walker left a letter with William Vanderbilt's butler challenging him to a cakewalk contest, a publicity move that drew attention to their act. Both episodes come from one reference entry that relies on the biographers Charters and Smith, so the reading is a modest inference. SELF-CALIBRATION: lowered from 62 / 0.46."
+    }
+  },
+  "localization": {
+    "displayNames": {
+      "ko-KR": "버트 윌리엄스"
+    }
+  },
+  "portrait": {
+    "status": "found",
+    "url": "/portraits/bert-williams-white-pre1919.jpg",
+    "width": 900,
+    "height": 1000,
+    "source": "Cabinet-card portrait 'Bert Williams' made by the New York studio White (signature 'White N.Y.' on the print), Harvard Theatre Collection, Houghton Library, Harvard University (TCS 1.1119, shelf locator MS Thr 1848.1119, in the collection of minstrel cabinet cards; Harvard LibraryCloud record: production 'White (New York)', provenance 'bequest of Evert Jansen Wendell (1919)', image flag unrestricted). The 1549 x 2026 image delivered by Harvard was cropped to the sitter (900 x 1000 pixels) to remove the card mount and the library's caption bar; not resized, not upscaled.",
+    "license": "Public domain in the United States: a commercially made studio cabinet photograph that was already in the Harvard Theatre Collection when the Wendell bequest arrived in 1919, so made before 1919; the studio 'White' of New York is not further identified, so no life-plus-term claim is made and the first publication is not documented. Harvard Library's policy on digital reproductions charges no fee and requires no permission for openly available reproductions of public-domain works.",
+    "licenseUrl": "https://library.harvard.edu/policy-access-digital-reproductions-works-public-domain",
+    "attribution": "White (New York), cabinet card of Bert Williams, before 1919; TCS 1.1119, Harvard Theatre Collection, Houghton Library, Harvard University",
+    "attributionUrl": "https://nrs.harvard.edu/urn-3:FHCL.Hough:4508100",
+    "creator": "White (studio), New York",
+    "date": "before 1919 (undated cabinet card)",
+    "kind": "likeness",
+    "sourcePageUrl": "https://commons.wikimedia.org/wiki/File:Harvard_Theatre_Collection_-_Bert_Williams_TCS_1.1119.jpg"
+  },
+  "provenance": {
+    "createdAt": "2026-12-06T00:00:00Z",
+    "updatedAt": "2026-12-06T00:00:00Z",
+    "processedBy": "agent",
+    "notes": "portrait_preflight: STRONG (Stage B) / initial lead did NOT survive, REPLACED. Stage B lead: Library of Congress 'Bert Williams #12' (LCCN 2014645145, Samuel Lumiere, copyrighted 16 May 1921). Re-checked: the LOC item record was read through the loc.gov JSON endpoint (rights advisory 'No known restrictions on publication'; note 'Photo copyrighted by Lumiere, May 16, 1921'; copyright registration J248420), but the print is a full-length stage-costume image with the face under blackface make-up, and the only rights basis is a 1921 registration, not a documented publication date, so it was set aside; the other LOC Lumiere prints are also in-costume and 'Bert Williams #31' is the thumbnail-only item. A second route, the signed 1902 portrait by William McKenzie Morrison in the J. Willis Sayre collection (University of Washington, 'Bert Williams, stage actor', inscribed 'Yours truly, Bert Williams'), was read at the holder (item record, collection and reproduction pages): the item has no rights statement and the Libraries' reproductions page makes use on websites 'subject to permission' and a use fee, so it was not used. SHIPPED: cabinet card 'Bert Williams' by the New York studio White, Harvard Theatre Collection (Houghton Library), TCS 1.1119, from the bequest of Evert Jansen Wendell (1919), Harvard LibraryCloud record read (image flag unrestricted) and Harvard Library's public-domain reproduction policy read (no fee, no permission for openly available reproductions of public-domain works). Cropped to 900 x 1000 from 1549 x 2026 (card mount and caption bar removed; no resize). CAVEATS: sitter identity rests on the holder's catalogue title 'Bert Williams' and on the match of face and hairstyle with the 1902 signed Morrison portrait (viewed), not on a caption on the print itself; the photographer 'White, N.Y.' is not further identified and first publication is not documented, so the rights basis is 'made before 1919 (in the collection by the 1919 bequest), a commercial cabinet photograph, US public domain' plus Harvard's open policy, with no life-plus-term claim. Kind: likeness (lifetime studio portrait out of stage make-up, undated, probably 1900s). IDENTITY: Q2397929 verified live 2026-12-06 (human, 'American comedian and actor (1874-1922)', 12 Nov 1874 - 4 Mar 1922, citizen of the US, ko label and Korean Wikipedia title 버트 윌리엄스). Birthplace is not carded: Nassau, Bahamas is the better-attested view (birth register cited by Wikipedia, Gale, PBS, Village Voice) while one source here (EBSCO) says Antigua. ATTRIBUTION: attributable (many period interviews and a documented career), but early-life details are partly his own varying accounts. SOURCES READ in full: Gale entry, EBSCO article, American Heritage profile, Village Voice review, PBS page, LOC blog, Arizona museum article. NOT OPENED: Forbes, Smith and Charters biographies, Chude-Sokei, Booker T. Washington and Du Bois essays, the New York Times 2024 article (blocked). Most behaviour accounts descend from a few biographies (Charters, Smith, Forbes) and his own interviews, so all rows are moderate; six rows is a sparse profile by design. COMPLEXITY (blackface) is reported in the handback, not in the candidate or editorial. Zero politics. SELF-CALIBRATION: all 6 rows lowered; rows_initial.json kept in scratch."
+  }
+}

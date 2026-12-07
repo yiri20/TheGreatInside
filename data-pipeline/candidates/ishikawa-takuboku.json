@@ -1,0 +1,184 @@
+{
+  "schemaVersion": "candidate_v1",
+  "processingVersion": "scoring_rubric_v1",
+  "slug": "ishikawa-takuboku",
+  "status": "evidence_approved",
+  "identity": {
+    "canonicalName": "Ishikawa Takuboku",
+    "aliases": [
+      "Takuboku Ishikawa",
+      "Ishikawa Hajime",
+      "石川啄木",
+      "石川一"
+    ],
+    "wikidataId": "Q467747",
+    "birthYear": 1886,
+    "deathYear": 1912,
+    "isLiving": false,
+    "era": "20th_century",
+    "nationalityCodes": [
+      "JP"
+    ],
+    "regionCode": "east_asia"
+  },
+  "classification": {
+    "occupationIds": [
+      "poet",
+      "writer"
+    ],
+    "fieldIds": [
+      "literature"
+    ],
+    "impactDomains": [
+      "literary",
+      "cultural"
+    ],
+    "tagIds": [
+      "innovator"
+    ],
+    "archetypeIds": [
+      "creative_creator"
+    ],
+    "newTagProposals": []
+  },
+  "sources": [
+    {
+      "id": "src_takuboku_wikidata",
+      "kind": "wikidata",
+      "title": "Takuboku Ishikawa (Q467747), verified live via the Wikidata API (2026-12-06): English label 'Takuboku Ishikawa', Japanese label 石川啄木, Korean label 이시카와 다쿠보쿠, English description 'Japanese poet (1886-1912)', instance of human, born 1886-02-20, died 1912-04-13, citizen of Japan. (The encyclopedia entry read below gives a different birth date, 28 October 1886; only the year is used.) Orientation only; not used as support for any row.",
+      "url": "https://www.wikidata.org/wiki/Q467747"
+    },
+    {
+      "id": "src_takuboku_ndlbio",
+      "kind": "institution",
+      "title": "National Diet Library, Japan, 'ISHIKAWA Takuboku', Portraits of Modern Japanese Historical Figures (English page, short biography; read in full). CANONICAL SIGNIFICANCE SOURCE: poet who from 1902 published in the magazine Myojo under the patronage of Yosano Tekkan; first verse collection Akogare (Longing) of 1905; returned to Morioka, married and worked as a substitute teacher; moved to Tokyo in 1908 to write novels but lived in poverty without recognition; worked at the Tokyo Asahi Shimbun from 1909; A Handful of Sand (1910) made him a popular poet; shocked by the High Treason Incident of 1910 he leaned towards a socialist stance; Sad Toys appeared in 1912. National-library biographical note, brief.",
+      "url": "https://www.ndl.go.jp/portrait/e/datas/6251"
+    },
+    {
+      "id": "src_takuboku_ndlcol",
+      "kind": "institution",
+      "title": "National Diet Library, Japan, digital exhibition 'Exploring Japanese Landmarks in Nishiki-e and Photographs', column 'Morioka Middle School' (Japanese; read in full): says he entered Morioka Middle School in 1898, was known as a village prodigy, drifted towards literature and away from his studies, started the English-study group 'Union Club', took part in a strike over a teacher vacancy and internal quarrels, and in 1902, close to graduation, left school after a cheating incident; says he met his future wife Setsuko in his middle-school years; also links the poet to the younger Miyazawa Kenji, whose tanka writing may have been influenced by A Handful of Sand. National-library exhibition column, candid about the cheating incident.",
+      "url": "https://ndl.go.jp/scenery/e/column/tohoku/the_youth_of_takuboku_and_kenji.html"
+    },
+    {
+      "id": "src_takuboku_sadtoys",
+      "kind": "biography",
+      "title": "Biography page of the 'Sad Toys' translation site (Romaji Diary and Sad Toys project; read in full): reproduces the Encyclopaedia Britannica entry on Ishikawa Takuboku (c) 2016 and a year-by-year timeline. The entry calls him a master of the tanka whose works were immediately popular for their freshness and startling imagery; says he failed to complete school but through reading acquired surprising familiarity with Japanese and Western literature; first collection Akogare (1905); to Tokyo in 1908, moving from the Myojo romantics towards naturalism and politically oriented writing; A Handful of Sand (1910), 551 poems in vivid, untraditional language; earned his living as proofreader and poetry editor at the Asahi newspaper, with financial hardship partly due to his own improvidence; Romaji Diary (first published in full in 1954) records his emotional and intellectual life with overpowering honesty; died of chronic illness complicated by malnutrition. The timeline lists his hectograph booklets, school clubs and magazines, his jobs in Hokkaido and Tokyo, and Sad Toys appearing after his death. Reference-work text on a fan translation site; the timeline is unsourced.",
+      "url": "https://muranamihdk.github.io/sad-toys/bio.html"
+    },
+    {
+      "id": "src_takuboku_pf",
+      "kind": "press",
+      "title": "Poetry Foundation, profile 'Takuboku Ishikawa' (read in full): dropped out of school at 16 to become a poet, master of the tanka; first collection published in 1905 at 19; to Tokyo in 1908; A Handful of Sand (1910) established his mastery, poems by turns intellectual, ironic and intimate; Whistle and Flute and Sad Toys (1912, two months after his death from tuberculosis); scraped out a living for himself and extended family as a proofreader; Romaji Diary first published in 1954; quotes the translator Roger Pulvers on the diary-like quality of his poems. Reference profile.",
+      "url": "https://poetryfoundation.org/poets/takuboku-ishikawa"
+    },
+    {
+      "id": "src_takuboku_jtimes",
+      "kind": "press",
+      "title": "Kris Kosaka, review of Donald Keene's The First Modern Japanese: The Life of Ishikawa Takuboku, The Japan Times (15 October 2016; read in full). Critical-leaning review of Keene's biography: says it shows an artist unable to flourish in hard circumstances, travelling from Iwate to Tokyo and Hokkaido and back, but that his treatment of others and view of those around him often appear callous; praises the poems' poignancy and his candid self-reflection; notes his early death from tuberculosis and that Sad Toys came out two months later. A second-hand account of Keene's biography; it is Keene's book, not the reviewer, that supplies the facts.",
+      "url": "https://japantimes.co.jp/culture/2016/10/15/books/book-reviews/first-modern-japanese-donald-keene-pays-tribute-poet-takuboku-ishikawa"
+    },
+    {
+      "id": "src_takuboku_jsoc",
+      "kind": "press",
+      "title": "Sir Hugh Cortazzi, review of Donald Keene's The First Modern Japanese: The Life of Ishikawa Takuboku, The Japan Society Review (read in full). Summary of Keene's biography: he read widely in English and in translated Russian and German literature, took everyday modern objects such as trains as poetic subjects, returned to his home village in 1906 as a teacher, called on the principal to resign and resigned himself when the principal refused, went to Hokkaido (Hakodate, Sapporo, Otaru, Kushiro), came to Tokyo, hoped stories would pay and failed, was employed by the Asahi only as a proofreader, was constantly in debt and depressed, and was recognised as a poet; calls the Romaji Diary his most famous prose work and says it is an explicit account of his life, including infidelities. Cortazzi's account has some slips in detail and is not a primary reading of the biography. A second-hand account of Keene's biography.",
+      "url": "https://www.japansociety.org.uk/review?review=509"
+    },
+    {
+      "id": "src_takuboku_serai",
+      "kind": "press",
+      "title": "Yajima Hirohiko, '\"Jidai ni bottoshite ite wa jidai o hihyo suru koto ga dekinai\" (Ishikawa Takuboku)', Serai.jp, series 'Soseki and the words of the Meiji people' no. 347 (13 December 2017; Japanese; read in full): says he joined the Tokyo Asahi Shimbun in March 1909 as a proofreader at a monthly salary of 25 yen (about 30 with night allowance) and in 1910 was given the new Asahi poetry column to select, at 10 yen more; says that although he regarded himself as a genius he was always short of money and wrote a memo of 64 debts totalling 1,372.50 yen; says his first aim was to be a novelist, not a tanka poet, and that he may have wanted to be a thinker or revolutionary, showing sympathy with Kotoku Shusui; quotes his own essays. Popular-history magazine column from a publisher's site.",
+      "url": "https://serai.jp/hobby/296235"
+    },
+    {
+      "id": "src_takuboku_keiwa",
+      "kind": "institution",
+      "title": "Kitajima (Keiwa College), 'Kita no daichi no \"Kanoko yuri\": Takuboku to Chieko no ke-su' ('The \"Kanoko lily\" of the northern land: the case of Takuboku and Chieko'), Keiwa College bulletin (Japanese; read in full; written after and citing Keene's biography, so not independent of it): says all poems of A Handful of Sand are printed in three lines, two poems to a page, a design he devised for readers' pauses; describes his stay in Hakodate from 5 May 1907 for 132 days, where he led the coterie magazine Benimagoyashi with local poets, and where, in under a year, he changed jobs six times between a chamber of commerce post, school substitute teaching and newspaper work, which the author attributes to his strong self-regard and incomplete education; quotes his diary. Scholarly appreciation focused on his Hakodate poems.",
+      "url": "https://keiwa.repo.nii.ac.jp/record/817/files/kiyo26-7.pdf"
+    }
+  ],
+  "rows": {
+    "creative_originality": {
+      "score": 70,
+      "confidence": 0.54,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_takuboku_sadtoys, src_takuboku_jsoc, src_takuboku_keiwa, src_takuboku_pf | 1910-1912 | encyclopedia entry on a translation site, book review, college bulletin article, poetry profile] The encyclopedia entry says A Handful of Sand (1910) kept the tanka form but used vivid, untraditional language and startling imagery; the review of Keene says he dropped conventional seasonal imagery for everyday modern objects such as trains and that his tanka stand out for individuality; the college article says every poem is printed in three lines, two to a page, a layout he devised; the poetry profile calls the poems intellectual, ironic and intimate. These describe the poems, not his working process, and the review and the bulletin article draw on one biographer. SELF-CALIBRATION (agent): lowered from 74 / 0.58 to 70 / 0.54 because the evidence is critics' judgments of the poems, with outcome and fame risk and a shared biographer."
+    },
+    "proactive_agency": {
+      "score": 66,
+      "confidence": 0.52,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_takuboku_ndlcol, src_takuboku_keiwa, src_takuboku_sadtoys, src_takuboku_serai | 1899-1909 | library column, college bulletin article, translation-site timeline, magazine column] At Morioka Middle School he started an English-study group, the Union Club (library column); in Hakodate in 1907 he led a coterie magazine with local poets (college article); the unsourced timeline lists his hectograph booklets from 1899 and his own magazines in 1905 and 1909; the magazine column says he first aimed to make his name as a novelist. The school and Hakodate items are documented, but the earliest items rest on a timeline. SELF-CALIBRATION (agent): lowered from 70 / 0.56 to 66 / 0.52 because the earliest items rest on an unsourced timeline and the Hakodate magazine on one article."
+    },
+    "risk_tolerance": {
+      "score": 62,
+      "confidence": 0.48,
+      "evidenceType": "inference",
+      "impact": "dual_edged",
+      "rationale": "[src_takuboku_ndlcol, src_takuboku_pf, src_takuboku_jsoc, src_takuboku_keiwa | 1902-1908 | library column, poetry profile, book review, college bulletin article] He left Morioka Middle School in 1902 shortly before graduation (the library column links it to a cheating incident, the poetry profile to his aim of writing), in 1907 left his village teaching post for Hokkaido, where the college article counts six job changes in under a year, and in 1908 went to Tokyo to live by writing with no secure post (library biography and review). The reasons given differ, and necessity as much as appetite for risk may explain the moves. SELF-CALIBRATION (agent): lowered from 66 / 0.52 (strong inference) to 62 / 0.48 (inference) because the sources disagree on why he left school and several moves were driven by need."
+    },
+    "discipline": {
+      "score": 36,
+      "confidence": 0.48,
+      "evidenceType": "inference",
+      "impact": "risk",
+      "rationale": "[src_takuboku_serai, src_takuboku_jsoc, src_takuboku_sadtoys, src_takuboku_keiwa | 1907-1910 | magazine column, book review, encyclopedia entry on a translation site, college bulletin article] The magazine column says he was always short of money and made a memo of 64 debts totalling 1,372.50 yen (undated), and that his Asahi proofreader's pay was about 25 to 30 yen a month; the review says he was constantly in debt; the encyclopedia entry says his hardship was partly due to his own improvidence; the college article says he changed jobs six times in under a year because he would not accept poor treatment. Counter-evidence: he kept detailed diaries, wrote and edited through illness, and the debt memo is itself a careful record. SELF-CALIBRATION (agent): confidence lowered from 0.52 (strong inference) to 0.48 (inference), score kept at 36, because the debt figures come from one column and the rest is general characterisation."
+    },
+    "conflict_tolerance": {
+      "score": 58,
+      "confidence": 0.44,
+      "evidenceType": "inference",
+      "impact": "dual_edged",
+      "rationale": "[src_takuboku_ndlcol, src_takuboku_jsoc | 1900-1907 | library column, book review] The library column says that at Morioka Middle School he took part in a strike over a teacher vacancy and internal quarrels; the review of Keene says that in 1907, dissatisfied with how the village school was run, he called on the principal to resign and, when the principal refused, resigned himself. Two episodes, each from one source, and neither shows how he handled the dispute in detail. SELF-CALIBRATION (agent): lowered from 60 / 0.50 (strong inference) to 58 / 0.44 (inference) because each episode rests on a single short account."
+    },
+    "curiosity": {
+      "score": 62,
+      "confidence": 0.5,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_takuboku_sadtoys, src_takuboku_jsoc, src_takuboku_ndlcol | 1900-1910 | encyclopedia entry on a translation site, book review, library column] The encyclopedia entry says that although he did not finish school he gained surprising familiarity with Japanese and Western literature through reading; the review of Keene says he read widely though unsystematically in English and in translations from Russian and German and was fascinated by Wagner as a dramatic poet; the library column says he started an English-study club at school. SELF-CALIBRATION (agent): lowered from 64 / 0.52 to 62 / 0.50 because the first two sources describe one reading habit and the third a school club."
+    },
+    "persistence": {
+      "score": 56,
+      "confidence": 0.46,
+      "evidenceType": "inference",
+      "impact": "dual_edged",
+      "rationale": "[src_takuboku_ndlbio, src_takuboku_jsoc, src_takuboku_pf | 1902-1912 | library biography, book review, poetry profile] He kept pursuing a writing career from 1902, published his first collection in 1905, went to Tokyo in 1908 to write novels that won no recognition, carried on while poor and ill, and left a last collection that appeared two months after his death. The pattern is documented but is the outline of the career itself, and he also left posts and towns often. SELF-CALIBRATION (agent): lowered from 60 / 0.50 (strong inference) to 56 / 0.46 (inference) because the evidence is the career outline and he repeatedly abandoned jobs."
+    },
+    "achievement_drive": {
+      "score": 62,
+      "confidence": 0.46,
+      "evidenceType": "inference",
+      "impact": "dual_edged",
+      "rationale": "[src_takuboku_serai, src_takuboku_jsoc, src_takuboku_keiwa | 1906-1910 | magazine column, book review, college bulletin article] The magazine column says he regarded himself as a genius, first wanted to be a novelist and may have wanted to be a thinker; the review says he went to Tokyo hoping stories would let him make a living; the college article says his strong self-regard made him refuse poor treatment at work. The ambition is documented, but much of it is his own self-description and the fiction did not succeed. SELF-CALIBRATION (agent): lowered from 66 / 0.50 (strong inference) to 62 / 0.46 (inference) because the evidence is largely self-description reported second-hand."
+    }
+  },
+  "localization": {
+    "displayNames": {
+      "ko-KR": "이시카와 다쿠보쿠"
+    }
+  },
+  "provenance": {
+    "createdAt": "2026-12-06T00:00:00Z",
+    "updatedAt": "2026-12-06T00:00:00Z",
+    "processedBy": "agent",
+    "notes": "PORTRAIT: Stage B grade PLAUSIBLE (low hold risk); the lead was NDL Portraits entry 6251 (four portraits) with Commons files as fallback. LEAD SURVIVED, resolved to a specific image: of the four, 6251_1/2/3 come from the 1928-29 Kaizosha Complete Works (NDL items 1883113, 1883092, 1883134; permission rule 'ooc_no_snippet', out of copyright) and 6251_4 from Kindaichi Kyosuke's 1934 biography (item 1208529, rule 'ndl_only', in-library only), which was NOT used. Used 6251_3 (vol. 5, 1929; 600 x 782, unmodified), the standard portrait of him (compared with the Commons 'Takuboku Ishikawa.jpg'); the preflight's open question (source publication and date per image) is answered by the NDL item API: published 1929 in Japan, photographer unknown. The mapping of the site's four image files to the four source items follows the order of the site's own data list and could not be checked on the JS-rendered NDL page; images 3 and 4 show the same pose, so even if the order were off the photograph was in any case published in Japan by 1934, and the legal basis (pre-1957 publication, unknown photographer) is unchanged. NDL Portraits terms read at https://www.ndl.go.jp/portrait/e/about (public domain, free reuse including commercial, cite source) and the NDL site terms at https://ndl.go.jp/sitepolicy/terms (own content under the Public Data License; third-party-rights content excluded). Basis: unknown photographer, published in Japan by 1929, so PD under the Japanese pre-1957 photograph rule, and PD in Japan on 1 January 1996 so not restored in the US. No lettering on the image; sitter by holder label plus book context. IDENTITY: QID Q467747 verified live; no slug collision. REGION east_asia, ERA 20th_century (career 1902-1912; Natsume Soseki precedent). KOREAN NAME 이시카와 다쿠보쿠 is the Wikidata ko label and Korean Wikipedia title. SOURCES READ (9 incl. Wikidata); not opened: Keene's biography itself (only two reviews and a college article that cites it; so the biographer's account is one family), the Asia-Pacific Journal articles and Britannica directly (bot walls, not bypassed; Britannica text read as reproduced on the Sad Toys site), Takuboku's diaries and letters. Conflicts not carded: birth date (20 February per NDL/Wikidata, 28 October per the reproduced Britannica entry), reason for leaving middle school (cheating incident per NDL column, aim of writing per others), and the claim that he wrote his diary in Roman letters to hide it from his wife (his own statement; Cortazzi calls it implausible). Private conduct (infidelities, relations with sex workers described in reviews) is not scored. HISTORICAL ATTRIBUTION: attributable (dated books, diaries, newspaper employment). Sparse 8-row profile by design."
+  },
+  "portrait": {
+    "status": "found",
+    "url": "/portraits/ishikawa-takuboku-unknown-1929.jpg",
+    "width": 600,
+    "height": 782,
+    "source": "Photograph of Ishikawa Takuboku (photographer not named), a plate at page 4 of volume 5 of Ishikawa Takuboku Zenshu (Complete Works of Ishikawa Takuboku), Kaizosha, Tokyo, 1929, digitised in the National Diet Library Digital Collections (item 1883134, DOI 10.11501/1883134, permission rule 'ooc_no_snippet', type out of copyright) and shown on the library's site 'Portraits of Modern Japanese Historical Figures' (entry 6251, file 6251_3.jpg, 600 x 782). Used as is: not resized and not upscaled. There is no lettering on the image; the sitter is established by the library's label ('Portraits of ISHIKAWA Takuboku'), by the volume being his Complete Works, and by the photograph being the widely reproduced standard portrait of him.",
+    "license": "Public domain: photographer unknown; the photograph was published in Japan no later than 1929 (Kaizosha Complete Works), so its Japanese copyright had expired (photographs published before 1957) and was not restored in the United States; the NDL item record marks the book out of copyright, and the NDL Portraits site states that all its images are in the public domain and may be reused, commercial use included, with the source cited",
+    "licenseUrl": "https://www.ndl.go.jp/portrait/e/about",
+    "attribution": "Photographer unknown; photograph of Ishikawa Takuboku printed in Ishikawa Takuboku Zenshu vol. 5 (Kaizosha, 1929); source: National Diet Library, Japan, Portraits of Modern Japanese Historical Figures",
+    "attributionUrl": "https://www.ndl.go.jp/portrait/e/datas/6251",
+    "creator": "Unknown photographer; reproduced in Ishikawa Takuboku Zenshu vol. 5",
+    "date": "undated; published 1929",
+    "kind": "likeness",
+    "sourcePageUrl": "https://dl.ndl.go.jp/pid/1883134"
+  }
+}

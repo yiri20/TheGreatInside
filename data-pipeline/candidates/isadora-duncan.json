@@ -1,0 +1,202 @@
+{
+  "schemaVersion": "candidate_v1",
+  "processingVersion": "scoring_rubric_v1",
+  "slug": "isadora-duncan",
+  "status": "evidence_approved",
+  "identity": {
+    "canonicalName": "Isadora Duncan",
+    "aliases": [
+      "Angela Isadora Duncan"
+    ],
+    "wikidataId": "Q483512",
+    "birthYear": 1877,
+    "deathYear": 1927,
+    "isLiving": false,
+    "era": "20th_century",
+    "nationalityCodes": [
+      "US"
+    ],
+    "regionCode": "north_america"
+  },
+  "classification": {
+    "occupationIds": [
+      "dancer",
+      "teacher"
+    ],
+    "fieldIds": [
+      "dance",
+      "performing_arts",
+      "education"
+    ],
+    "impactDomains": [
+      "artistic",
+      "cultural",
+      "educational"
+    ],
+    "tagIds": [
+      "innovator",
+      "nonconformist",
+      "founder"
+    ],
+    "archetypeIds": [
+      "creative_creator",
+      "independent_creator"
+    ],
+    "newTagProposals": []
+  },
+  "sources": [
+    {
+      "id": "src_duncan_wikidata",
+      "kind": "wikidata",
+      "title": "Isadora Duncan (Q483512), verified live via the Wikidata API (2026-12-06): instance of human, English description 'American dancer and choreographer (1877-1927)', born 26 May 1877, died 14 September 1927, citizenship United States and the Soviet Union, Korean label 이사도라 덩컨 (Korean Wikipedia title the same). The English label on Wikidata reads 'Isadora Duncana', an apparent label error (the Wikipedia title and the Swedish label read 'Isadora Duncan'). Orientation only; not used as support for any row.",
+      "url": "https://www.wikidata.org/wiki/Q483512"
+    },
+    {
+      "id": "src_duncan_ebsco",
+      "kind": "biography",
+      "title": "EBSCO Research Starters, 'Isadora Duncan' (reference entry; read in full). CANONICAL SIGNIFICANCE SOURCE: calls her a major innovator and one of the founders of modern dance who worked against the strictures of classical ballet, says she founded schools in Germany, France and Russia (none survived; only the first, at Grunewald, produced students who stayed with her and carried on her work), that her influence loosened the form of classical ballet and added lyricism to traditional choreographers, and that she was convinced all her life that teaching children to move freely would change society. A short reference entry, so general and admiring; it also records that her methods proved hard to pass on.",
+      "url": "https://ebsco.com/research-starters/history/isadora-duncan"
+    },
+    {
+      "id": "src_duncan_wiwh",
+      "kind": "biography",
+      "title": "Justus Doenecke, 'Duncan, Isadora (1878-1927)', in Women in World History: A Biographical Encyclopedia (Gale; read in full on Encyclopedia.com). A long reference biography built on the biographies by Fredrika Blair, Walter Terry and Victor Seroff and on Duncan's own memoir. Read: her childhood poverty and early dance teaching, the 1895 Chicago year, her 1898 break with Augustin Daly's company, the 1899 crossing to London, her 1904 school at Grunewald, the Stanislavski and Rodin episodes, the 1921 invitation to Soviet Russia, the 1922 Boston controversy and her finances. Admiring but frank about contradictions; says the memoir is unreliable in places (her age, the London years, her first meeting with Gordon Craig). Gives 1878 as her birth year where Wikidata and the scholarly articles give 1877.",
+      "url": "https://www.encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/duncan-isadora-1878-1927"
+    },
+    {
+      "id": "src_duncan_frankenbach",
+      "kind": "institution",
+      "title": "Chantal Frankenbach, 'Selling Orchestral Music in the Vaudeville Age: The Duncan-Damrosch Tours, 1908-1911', Journal of the Society for American Music 15:1 (2021), pp. 60-98 (peer-reviewed; read from the opening through p. 77, the rest searched). SCHOLARLY, built on the daily press, Walter Damrosch's papers and her own earlier work on German critics. Read: how Duncan danced (plotless solos to concert music, loose linen drapery, bare feet, no corset or point shoe, no ballet step combinations), the failed August 1908 Broadway run, Damrosch's contract of October 1908, the sold-out Metropolitan Opera House concerts of 6-7 November 1908 and the fifteen-concert tour that followed, the objections of music critics and clergy, and the judgement that her insistence on dancing to concert masterworks cleared a path for later dance and choreography.",
+      "url": "https://www.csus.edu/faculty/f/frankenbach/frankenbach_sellingorchestralmusic.pdf"
+    },
+    {
+      "id": "src_duncan_gittinger",
+      "kind": "institution",
+      "title": "Anne Meredith Gittinger, 'Class Act: Negotiating Art and Market in the Career of Isadora Duncan', MA thesis in American Studies, College of William and Mary (2010) (read: abstract and the chapters on her schools and her finances, with the passages on race read in full; the rest searched). SCHOLARLY, CRITICAL: argues that her life is best understood as a negotiation between art and market and that her democratic aims were undercut by her racial rhetoric and middle-class aspirations. Quotes her letters to Gordon Craig and others (via Peter Kurth and Kay Bardsley), the 1906-07 budget of the Grunewald school and her own admissions about money.",
+      "url": "https://scholarworks.wm.edu/server/api/core/bitstreams/099a6cce-f682-48ba-b493-fb46f8e00d05/content"
+    },
+    {
+      "id": "src_duncan_stanislavski",
+      "kind": "biography",
+      "title": "Konstantin Stanislavski, My Life in Art (Boston: Little, Brown, 1924), chapter 'Isadora Duncan and Gordon Craig' (archive.org full text, read in full). FIRSTHAND, NON-SELF: the director of the Moscow Art Theatre recounts attending her Moscow concerts around 1908 (puzzled at first by the nearly bare stage presence, then converted, applauding with the painter circle around Mamontov), his talks with her during rehearsals and a visit to his theatre, her own remarks about how she danced, and her urging that Gordon Craig be invited to Moscow. Admiring, written from memory some fifteen years later, and says she could not explain her art logically.",
+      "url": "https://archive.org/details/mylifeinart00stanrich"
+    },
+    {
+      "id": "src_duncan_irma",
+      "kind": "biography",
+      "title": "Irma Duncan and Allan Ross Macdougall, Isadora Duncan's Russian Days and Her Last Years in France (London: Victor Gollancz, 1929), archive.org full text (read in part: the Moscow school and the Russian tours, searched elsewhere). FIRSTHAND, ADMIRING: by her pupil and adopted daughter with a biographer; anecdotal, tells how she acted toward Russian musicians, hosts and managers and what she said about opera. Used only for reported remarks and conduct, not for judgements of her art.",
+      "url": "https://archive.org/details/isadoraduncansru00dunc"
+    },
+    {
+      "id": "src_duncan_mylife",
+      "kind": "archive",
+      "title": "Isadora Duncan, My Life (New York: Boni and Liveright, 1927; archive.org full text of the 1928 printing, read by passage: her childhood ballet lesson, the cattle-boat voyage to London, the Greek 'temple' at Kopanos, the opening of the Grunewald school, her passages on America, jazz and race). SELF source, candid but, as the Women in World History entry notes, unreliable in places; used only for what she says she did and for her own words about race.",
+      "url": "https://archive.org/details/mylife00dunc"
+    }
+  ],
+  "rows": {
+    "creative_originality": {
+      "score": 76,
+      "confidence": 0.62,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_duncan_frankenbach, src_duncan_ebsco, src_duncan_wiwh, src_duncan_stanislavski | 1898-1909 | scholarly article, reference entries, firsthand director's memoir] Frankenbach describes what she actually did on stage: plotless solo dances to concert music in loose linen drapery and bare feet, rejecting the corset, the point shoe and ballet's combinations of steps, and says her insistence on dancing to concert masterworks cleared a path for later dance. The two reference works call her one of the founders of modern dance; Stanislavski, who watched her in Moscow around 1908, says her search and his were for the same naturally born creative principles in different arts. The practice is documented; the weight of the 'founder' language is reputation, and her debt to Delsarte's ideas is also noted. SELF-CALIBRATION (agent): lowered from 80 / 0.68 / documented to 76 / 0.62 / strong inference because the originality verdict rests largely on reference-work reputation and one scholarly account of her stage practice."
+    },
+    "independent_thinking": {
+      "score": 74,
+      "confidence": 0.6,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_duncan_wiwh, src_duncan_frankenbach, src_duncan_mylife | 1880s-1909 | reference biography, scholarly article, memoir] She left school, which she thought useless, left Augustin Daly's company in 1898 after developing what she called an absolute nausea for the theatre, and built her own theory of dance from nature and the Greeks rather than from ballet (Frankenbach: she rejected mechanical ballet steps as empty exercises); her memoir says she left a San Francisco ballet class after the third lesson because standing on the toes was 'ugly and against nature' (self-report). German music critics objected to her use of Beethoven and she kept using it. Several of these episodes are told by her or by her biographers' reading of her; the later stance is documented from the press."
+    },
+    "proactive_agency": {
+      "score": 72,
+      "confidence": 0.58,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_duncan_wiwh, src_duncan_gittinger, src_duncan_frankenbach | 1895-1921 | reference biography, scholarly thesis, scholarly article] In 1895 she and her mother went to Chicago and, after a week on tomatoes, she found work dancing at a roof garden; after leaving Daly's company she rented a studio in Carnegie Hall and gave private performances before society figures; she opened a school at Grunewald in 1904 with her sister's help and, in 1921, answered the Soviet invitation by setting out her own terms. In 1908, however, it was Damrosch who sought her out, so not every opening was hers. SELF-CALIBRATION (agent): lowered from 74 / 0.62 to 72 / 0.58 because most of the early initiatives come from one reference biography leaning on her memoir."
+    },
+    "persistence": {
+      "score": 72,
+      "confidence": 0.6,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_duncan_gittinger, src_duncan_ebsco, src_duncan_frankenbach, src_duncan_wiwh | 1904-1921 | scholarly thesis, reference entry, scholarly article, reference biography] The Grunewald school closed in April 1908 for lack of money and she went on to open another at Bellevue and then the Moscow school in 1921, so she kept returning to the same project after closures (the reference entry says none of the schools survived). After the failed 1908 Broadway run she accepted Damrosch's second chance and the Metropolitan Opera House concerts, although she had also arranged passage back to Europe in case they failed."
+    },
+    "risk_tolerance": {
+      "score": 68,
+      "confidence": 0.52,
+      "evidenceType": "strong_inference",
+      "impact": "dual_edged",
+      "rationale": "[src_duncan_mylife, src_duncan_wiwh, src_duncan_gittinger, src_duncan_irma | 1899-1922 | memoir, reference biography, scholarly thesis, pupil's memoir] She crossed to London in 1899 on a cattle boat with almost no money, spent her earnings on a hill at Kopanos near Athens to build a Greek 'temple' instead of touring, opened the Grunewald school 'without the proper premeditation or capital' (her own words, quoted by Gittinger), and in 1921 went to a Soviet Russia short of food and fuel, where the government withdrew its support within a month. Most of the narration of these ventures is her own, which the reference biography says is unreliable in places. SELF-CALIBRATION (agent): lowered from 72 / 0.58 to 68 / 0.52 because the ventures are narrated mainly by her memoir."
+    },
+    "planning_orientation": {
+      "score": 34,
+      "confidence": 0.48,
+      "evidenceType": "strong_inference",
+      "impact": "risk",
+      "rationale": "[src_duncan_gittinger, src_duncan_wiwh, src_duncan_mylife | 1906-1923 | scholarly thesis, reference biography, memoir] The 1906 Grunewald school was opened, in her words, without premeditation, capital or organisation; her 1906-1907 letters to Gordon Craig complain that accounts and contracts are 'maddening' and that she and Craig are 'not very practical people'; a family friend described the Duncans as improvident, and the reference biography says she could never manage her finances. The lean concerns money and organisation, not her stage work. SELF-CALIBRATION (agent): confidence lowered from 0.52 to 0.48 because the evidence is mostly her own admissions."
+    },
+    "conflict_tolerance": {
+      "score": 68,
+      "confidence": 0.52,
+      "evidenceType": "strong_inference",
+      "impact": "dual_edged",
+      "rationale": "[src_duncan_wiwh, src_duncan_frankenbach | 1904-1922 | reference biography, scholarly article] German music critics met her use of Beethoven's Seventh Symphony with a 'long critical groan' and American critics and clergy attacked the Damrosch tours; she kept dancing. In Boston in 1922, after Marche Slave, she bared more of her body than usual and shouted 'This is red! So am I!', after which the mayor banned further performances and federal departments looked into her Soviet ties. The Boston episode rests on one reference biography relaying press reports. SELF-CALIBRATION (agent): lowered from 72 / 0.58 to 68 / 0.52 because the strongest episode is single-sourced and Frankenbach documents the attacks more than her replies."
+    },
+    "social_assertiveness": {
+      "score": 62,
+      "confidence": 0.44,
+      "evidenceType": "inference",
+      "impact": "dual_edged",
+      "rationale": "[src_duncan_wiwh, src_duncan_irma | 1917-1923 | reference biography, pupil's memoir] When Paris Singer announced he had an option on Madison Square Garden for her school she answered that he evidently wanted her to advertise prizefights with her dancing; her pupil reports that she told Cosima Wagner that music drama is nonsense and told Stanislavski, at his experimental Eugene Onegin, that she did not like it at all. These are a few reported remarks, not a pattern of documented dealings. SELF-CALIBRATION (agent): lowered from 68 / 0.52 / strong inference to 62 / 0.44 / inference because the instances are anecdotes from one biography and one admiring pupil's memoir."
+    },
+    "impact_motivation": {
+      "score": 74,
+      "confidence": 0.58,
+      "evidenceType": "strong_inference",
+      "impact": "dual_edged",
+      "rationale": "[src_duncan_gittinger, src_duncan_ebsco, src_duncan_wiwh | 1904-1921 | scholarly thesis, reference entry, reference biography] Gittinger, from Kurth and Bardsley, gives the Grunewald school's 1906-07 budget: of 26,000 marks about 12,000 came from Duncan's own earnings, and she supported the school while repeatedly seeking a millionaire, a municipality or an institution to take it over. The reference entry says she was convinced all her life that teaching children to dance freely would change society, and in 1921 she wrote that she wanted to dance for working people for nothing. The aim is documented; Gittinger argues that her stated democratic aims were undercut by her racial language (see the editorial complexity note). SELF-CALIBRATION (agent): lowered from 80 / 0.66 to 78 / 0.62 because the mission statements are partly her own words and the budget comes from one scholar. Lead review lowered this row: the aim is documented but the school finances and the scale of her dedication rest on one thesis and a reference entry, and the thesis questions how democratic the aim was."
+    },
+    "autonomy_need": {
+      "score": 62,
+      "confidence": 0.46,
+      "evidenceType": "strong_inference",
+      "impact": "dual_edged",
+      "rationale": "[src_duncan_wiwh, src_duncan_frankenbach | 1898-1912 | reference biography, scholarly article] She left Augustin Daly's company in 1898, broke her contract with the Broadway manager Charles Frohman in 1908, and was unwilling to marry Paris Singer although he wished it. Against this, she depended on Paris Singer for her school and mansion and, late in life, on friends including Singer and Craig, and she repeatedly sought a municipality or millionaire to carry her school. SELF-CALIBRATION (agent): lowered from 68 / 0.52 to 62 / 0.46 because the independence is documented in contracts and refusals but sits alongside long financial dependence on patrons."
+    },
+    "resourcefulness": {
+      "score": 66,
+      "confidence": 0.52,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_duncan_wiwh, src_duncan_mylife | 1895-1899 | reference biography, memoir] In 1895 mother and daughter lived on tomatoes for a week before she found three weeks' paid work at a Chicago roof garden; in 1898 she rented a Carnegie Hall studio and performed there for society figures; and in 1899, the family nearly penniless, she, her mother, her sister and her brother reached London on a cattle boat under an assumed name. The evidence is mostly from her memoir and the biography built on it, and also shows how often the family ran out of money."
+    }
+  },
+  "localization": {
+    "displayNames": {
+      "ko-KR": "이사도라 덩컨"
+    }
+  },
+  "portrait": {
+    "status": "found",
+    "url": "/portraits/isadora-duncan-anonymous-1900-1915.jpg",
+    "width": 759,
+    "height": 1000,
+    "source": "Gelatin silver print of Isadora Duncan seated in a lace shawl, by an anonymous photographer, dated 1900-1915 by the holder, mounted on an album leaf (Rijksmuseum object RP-F-F00667-AP, 'Portret van Isadora Duncan', part of the album 'Portretten van artiesten, voornamelijk componisten en musici'); the printed caption on the photograph reads 'MISS ISADORA DUNCAN' with the number 8416. The file is the museum's 3944 x 4534 pixel image of the album page, cropped to the photograph (caption strip, tape edges and album page removed) and downscaled to 759 x 1000: no upscaling.",
+    "license": "Public domain: the Rijksmuseum item record marks the photograph 'Public domain' (Public Domain Mark 1.0) and its linked-data record carries a CC0 1.0 dedication; the museum's data policy says material marked this way may be used freely, including commercially, without permission. The photographer is anonymous and the print is dated 1900-1915, so it is also very old, but the basis relied on is the holder's explicit item-level declaration.",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "attribution": "Anonymous photographer, Portret van Isadora Duncan (1900-1915), gelatin silver print, Rijksmuseum, Amsterdam, RP-F-F00667-AP. Public domain.",
+    "attributionUrl": "https://id.rijksmuseum.nl/200358075",
+    "creator": "Anonymous photographer",
+    "date": "1900-1915",
+    "kind": "likeness",
+    "sourcePageUrl": "https://www.rijksmuseum.nl/en/collection/RP-F-F00667-AP"
+  },
+  "provenance": {
+    "createdAt": "2026-12-06T00:00:00Z",
+    "updatedAt": "2026-12-06T00:00:00Z",
+    "processedBy": "agent",
+    "notes": "portrait_preflight: Stage A plausible, Stage B STRONG (lead) / lead SURVIVED: the Rijksmuseum album-leaf photograph RP-F-F00667-AP. Holder record read (persistent URL id.rijksmuseum.nl/200358075, page and linked-art JSON): photographer anonymous, dated 1900-1915, gelatin silver print, 134 x 96 mm mount, subject Isadora Duncan, part of the album 'Portretten van artiesten, voornamelijk componisten en musici', copyright 'Public domain', Public Domain Mark 1.0 in the image rights field and CC0 1.0 in the data record; data policy (data.rijksmuseum.nl/policy) read: marked material may be used freely including commercially without permission. No holder contradiction. SITTER: the museum title only was the Stage B evidence, but the photograph itself carries a printed caption 'MISS ISADORA DUNCAN' (number 8416) visible in the 3944 x 4534 image, so the sitter is verified from the image as well; the shipped crop leaves the caption strip out. The sitter is also a plausible match to other published photographs of her. Kind likeness. Age-only path is not the legal basis (publication date unknown, photographer unknown); the holder's explicit PDM/CC0 is. KOREAN NAME: 이사도라 덩컨 is the Wikidata ko label and the Korean Wikipedia title. REGION north_america, ERA 20th_century (career 1898-1927). BIRTH YEAR 1877 (Wikidata, scholarly articles); the Women in World History entry uses 1878 and says she took years off her age. SCORING: 11 rows, sparse and moderate by design; no row above 78; evidence is mostly secondary (one scholarly article, one thesis, two reference entries) plus one firsthand director's memoir and two self/pupil sources. Not scored: aesthetic sensitivity (would only restate her occupation), family and love life, the 1913 death of her children, her death. COMPLEXITY: her own writings use racial and eugenic language (see handback complexity); reported to the lead, not added to the profile. | lead 2026-12-06: RUBRIC_CORRECTION impact motivation lowered; the aim is documented but the school finances and the scale of her dedication rest on one thesis and a reference entry, and the thesis questions how democratic the aim was."
+  }
+}

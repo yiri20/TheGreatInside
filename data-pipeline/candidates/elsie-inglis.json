@@ -1,0 +1,183 @@
+{
+  "schemaVersion": "candidate_v1",
+  "processingVersion": "scoring_rubric_v1",
+  "slug": "elsie-inglis",
+  "status": "evidence_approved",
+  "identity": {
+    "canonicalName": "Elsie Inglis",
+    "aliases": [
+      "Elsie Maud Inglis",
+      "Dr Elsie Inglis"
+    ],
+    "wikidataId": "Q5367589",
+    "birthYear": 1864,
+    "deathYear": 1917,
+    "isLiving": false,
+    "era": "20th_century",
+    "nationalityCodes": [
+      "GB"
+    ],
+    "regionCode": "western_europe"
+  },
+  "classification": {
+    "occupationIds": [
+      "physician",
+      "activist"
+    ],
+    "fieldIds": [
+      "medicine",
+      "civil_rights",
+      "social_reform"
+    ],
+    "impactDomains": [
+      "medical",
+      "social",
+      "historical"
+    ],
+    "tagIds": [
+      "founder",
+      "organizer",
+      "advocate",
+      "leader"
+    ],
+    "archetypeIds": [
+      "institution_builder",
+      "organizational_leader"
+    ],
+    "newTagProposals": []
+  },
+  "sources": [
+    {
+      "id": "src_inglis_wikidata",
+      "kind": "wikidata",
+      "title": "Elsie Inglis (Q5367589), verified live via the Wikidata API (2026-12-06): English label 'Elsie Inglis', description 'Scottish doctor', instance of human, female, citizen of the United Kingdom, born 16 August 1864, died 26 November 1917; no Korean label and no Korean Wikipedia article. Orientation only; not used as support for any row.",
+      "url": "https://www.wikidata.org/wiki/Q5367589"
+    },
+    {
+      "id": "src_inglis_wikipedia",
+      "kind": "wikipedia",
+      "title": "Wikipedia, 'Elsie Inglis' (read for orientation and leads only). Not used as support for any row.",
+      "url": "https://en.wikipedia.org/wiki/Elsie_Inglis"
+    },
+    {
+      "id": "src_inglis_balfour",
+      "kind": "biography",
+      "title": "Lady Frances Balfour, Dr. Elsie Inglis (London: Hodder and Stoughton, 1918; Project Gutenberg e-text, chapters I, II, VII, VIII, IX, X and XI read, including the 1916 frontispiece caption). Memoir by a fellow suffrage leader and friend, built from her letters and from tributes by colleagues, patients, relatives and Serbian officials (Mrs. Fawcett, Miss Mair, Mrs. Haverfield, the Serbian Minister, a Serbian journalist). One admiring biographical family: the tributes are third-party but were selected by the author, and the unit reports are in Inglis's own words.",
+      "url": "https://www.gutenberg.org/ebooks/51410"
+    },
+    {
+      "id": "src_inglis_mclaren",
+      "kind": "biography",
+      "title": "Eva Shaw McLaren (ed.), A History of the Scottish Women's Hospitals (London: Hodder and Stoughton, 1919; Internet Archive scan, introduction and the Krushevatz chapter read). Official history compiled by a member of the Edinburgh committee: reproduces the minutes of the Scottish Federation of Women's Suffrage Societies for August to October 1914, Inglis's own reports, and the report of Dr. Hutchison, another unit leader who saw Inglis's unit at Krushevatz in 1915. Insider but documentary; the OCR of the scan is rough and no line was used without checking its sense.",
+      "url": "https://archive.org/details/cihm_65037"
+    },
+    {
+      "id": "src_inglis_ed_plaque",
+      "kind": "institution",
+      "title": "University of Edinburgh, Commemorative plaques, 'Elsie Maud Inglis' (page read). CANONICAL SIGNIFICANCE SOURCE: plaque text 'Founder, Scottish Women's Suffrage Federation and Scottish Women's Hospitals, graduate of the University'; summarises her training, the Hospice for poor women, the War Office refusal, units in France, Serbia and Russia, capture in 1915, and her death at Newcastle on 26 November 1917. Institutional summary, partly repeating the 1918 memoir.",
+      "url": "https://www.ed.ac.uk/about/people/plaques/inglis"
+    },
+    {
+      "id": "src_inglis_ed_cmvm",
+      "kind": "institution",
+      "title": "University of Edinburgh College of Medicine and Veterinary Medicine, 'Elsie Inglis' (history page, published September 2024, read): her Edinburgh practice from 1899, the Hospice, the 1905 Bruntsfield consultant post, the 1914 refusal, work at the prisoner-of-war hospital in Serbia, the Lancet obituary and her death. Institutional history page without notes; some details (the post of the official she approached, hospital dates) differ from the 1918 memoir.",
+      "url": "https://medicine-vet-medicine.ed.ac.uk/about/history/women/elsie-inglis-superwoman"
+    },
+    {
+      "id": "src_inglis_rcpe",
+      "kind": "institution",
+      "title": "Royal College of Physicians of Edinburgh, heritage biography 'Elsie Inglis (1864-1917)' (page read): her 1892 licentiate, the Medical College for Women, the practice with Jessie MacGregor, the Hospice from 1904, the October 1914 Kingsway Hall speech, the order of the White Eagle on 3 April 1916, her refusal to leave Russia until the Serbs were transferred, and her death on 26 November 1917. Institutional biography, concise, no notes.",
+      "url": "https://www.rcpe.ac.uk/heritage/elsie-inglis"
+    },
+    {
+      "id": "src_inglis_standrews",
+      "kind": "institution",
+      "title": "University of St Andrews Library, University Collections blog, 'Dr Elsie Maud Inglis (1864-1917) and Scottish Women's Hospitals' (Rachel Hart and Sarah Rodriguez, 16 August 2019, updated 2024; page read): archive-based account of her career with letters in the University Hall archive, the Serbia and Royaumont units, and the White Eagle. Archival blog; adds little beyond the other institutional pages and is used only as corroboration.",
+      "url": "https://university-collections.wp.st-andrews.ac.uk/2019/08/16/dr-elsie-maud-inglis-1864-1917-and-scottish-womens-hospitals/"
+    }
+  ],
+  "rows": {
+    "proactive_agency": {
+      "score": 72,
+      "confidence": 0.58,
+      "evidenceType": "documented",
+      "impact": "advantage",
+      "rationale": "[src_inglis_mclaren, src_inglis_balfour, src_inglis_rcpe, src_inglis_ed_plaque | 1901-1914 | official history with committee minutes, memoir, institutional pages] The Federation minutes of 12 August 1914 record her proposing that the suffrage federation fund a hospital staffed entirely by women, and when the War Office declined, the committee offered the unit to allied governments instead. Earlier she opened a nursing home for working women (1901) and the women-staffed maternity Hospice (1904), and she founded the Muir Hall residence for women students. The August 1914 proposal is documented in minutes; the earlier ventures rest on the memoir and institutional pages. SELF-CALIBRATION (agent): lowered from 76 / 0.62 to 72 / 0.58 because the minutes and the memoir come from the same insider circle."
+    },
+    "persistence": {
+      "score": 76,
+      "confidence": 0.56,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_inglis_balfour, src_inglis_rcpe, src_inglis_ed_plaque | 1889-1917 | memoir, institutional pages] Several distinct episodes: over years she contested the exclusion of women from University of Edinburgh medical classes, which opened to women only in 1916 (memoir); she kept pressing the War Office after the 1914 refusal and again, unsuccessfully, over a unit for Mesopotamia in 1916 (memoir quoting Mrs. Fawcett) before turning to the Serbian army and Russia; in Russia in 1917 she kept directing the unit while gravely ill and refused to leave until the Serbian troops were being moved out (memoir, institutional biography). SELF-CALIBRATION (agent): lowered from 80 / 0.62 to 76 / 0.56 because the episodes are told mainly by one admiring memoir and the institutional pages repeat it."
+    },
+    "leadership_drive": {
+      "score": 72,
+      "confidence": 0.52,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_inglis_balfour, src_inglis_mclaren, src_inglis_rcpe | 1914-1917 | memoir, official history, institutional page] She took command of organising the hospitals from the first Federation meeting of the war, addressed the London Kingsway Hall meeting on 20 October 1914, set a funding target colleagues thought too high, and personally led the units to Serbia (1915) and to Russia and Romania (1916-1917) as chief medical officer. Tributes from colleagues describe her as the unit's leader. The leadership is clearly documented as role; its drive-like quality rests on colleagues' admiring tributes. SELF-CALIBRATION (agent): lowered from 76 / 0.58 to 72 / 0.52 because the tributes come mostly from the committee circle around her."
+    },
+    "impact_motivation": {
+      "score": 70,
+      "confidence": 0.5,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_inglis_balfour, src_inglis_ed_plaque, src_inglis_rcpe | 1901-1917 | memoir, institutional pages] She built the Hospice near the people who needed it, waived fees for poor patients and paid for some to recover at the seaside (institutional page), and the memoir's patient testimonies describe her bathing a baby after her day's work and travelling daily to sterilise milk for a child; she then carried the same orientation to wounded soldiers of several nations. The patient accounts are anonymised and selected by the memoir's author. SELF-CALIBRATION (agent): lowered from 74 / 0.56 to 70 / 0.50 for that reason."
+    },
+    "social_assertiveness": {
+      "score": 64,
+      "confidence": 0.44,
+      "evidenceType": "inference",
+      "impact": "advantage",
+      "rationale": "[src_inglis_balfour, src_inglis_ed_cmvm | 1889-1916 | memoir, institutional page] The memoir describes her pressing University principals and the War Office, and a patient's husband says she would 'tell you off at once' if her instructions were not followed; the Edinburgh page says she won the Bruntsfield consultant post that had earlier been blocked. A story of her demanding an interview during a bombardment is told second-hand. These are one family's descriptions and no first-hand account of a specific confrontation was read. SELF-CALIBRATION (agent): lowered from 70 / 0.52 strong inference to 64 / 0.44 inference because no confrontation is independently documented."
+    },
+    "risk_tolerance": {
+      "score": 66,
+      "confidence": 0.46,
+      "evidenceType": "inference",
+      "impact": "dual_edged",
+      "rationale": "[src_inglis_balfour, src_inglis_mclaren, src_inglis_ed_plaque | 1915-1917 | memoir, official history, institutional page] She and her colleagues chose to stay in Serbia as the Austro-German forces advanced in 1915, which led to roughly five months of captivity (memoir; the official history places her unit at Krushevatz), and in 1916-1917 she took a unit to the Romanian-Russian front. These are two documented exposures to danger, but the sources describe duty to the wounded rather than a weighing of risk, and the memoir's remarks that she neglected her own health are an admirer's judgement. SELF-CALIBRATION (agent): lowered from 70 / 0.50 strong inference to 66 / 0.46 inference."
+    },
+    "resourcefulness": {
+      "score": 66,
+      "confidence": 0.5,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_inglis_balfour, src_inglis_mclaren | 1915-1917 | memoir, official history] In captivity at Krushevatz in 1915, Dr. Hutchison (another unit leader) found Inglis's unit working in hospital corridors with its equipment gone, and Inglis's own account describes taking charge of sanitation and laundry in the Serbian military hospital there; in Romania in 1916 the unit evacuated its hospital equipment to Galatz during the retreat, with the memoir's detail about two orderlies recovering wagons. The Krushevatz scene is a colleague's first-hand report; the retreat is told from Inglis's own report. SELF-CALIBRATION (agent): lowered from 68 / 0.52 to 66 / 0.50."
+    },
+    "persuasiveness": {
+      "score": 62,
+      "confidence": 0.4,
+      "evidenceType": "inference",
+      "impact": "advantage",
+      "rationale": "[src_inglis_mclaren, src_inglis_balfour, src_inglis_rcpe | 1914-1916 | official history, memoir, institutional page] Her 20 October 1914 Kingsway Hall speech launched the national appeal, and the hospitals went on to raise about 449,000 pounds by the end of the war according to the official history (against an early 1,000-pound estimate per unit), with the French and Serbian authorities accepting her offer after the War Office refused. Funds and acceptance were the work of many speakers and committees, so the outcome is not read as evidence of her own persuasiveness beyond a launching speech. SELF-CALIBRATION (agent): lowered from 66 / 0.46 to 62 / 0.40 to avoid outcome bias."
+    }
+  },
+  "localization": {
+    "displayNames": {
+      "ko-KR": "엘시 잉글리스"
+    }
+  },
+  "portrait": {
+    "status": "found",
+    "url": "/portraits/elsie-inglis-unknown-1916.jpg",
+    "width": 659,
+    "height": 1000,
+    "source": "Half-tone frontispiece captioned 'DR. ELSIE INGLIS, 1916' in Lady Frances Balfour, Dr. Elsie Inglis (London, New York and Toronto: Hodder and Stoughton, 1918), Internet Archive scan of the University of Toronto copy (drelsieinglis00balfuoft, leaf 7). Cropped from the page image (2054 x 3470 as served by the Internet Archive) and downscaled to 659 x 1000, with no upscaling. The photographer is not named in the book.",
+    "license": "Public domain by age, with caveats: first known publication is the 1918 book (London, New York, Toronto), so the plate is before 1931 in the United States; the photographer is unidentified and the photograph was taken in 1916, so under United Kingdom rules for an anonymous photograph published more than 70 years ago it is treated as expired, but earlier press publication and the unnamed photographer's death year are not established. The Wellcome Collection record for its glass-plate copy of this same published photograph (M0017817) carries conflicting rights data (an open CC BY 4.0 image licence in one interface and an 'In copyright' statement in another); that copy was NOT used. The Internet Archive scan terms and the Project Gutenberg notice are not a rights basis",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "attribution": "Anonymous photograph, 'Dr. Elsie Inglis, 1916', as printed in Lady Frances Balfour, Dr. Elsie Inglis (Hodder and Stoughton, 1918), frontispiece; Internet Archive scan, cropped and downscaled. A lifetime photograph.",
+    "attributionUrl": "https://archive.org/details/drelsieinglis00balfuoft",
+    "creator": "Unknown photographer (not named in the 1918 book)",
+    "date": "1916 (photograph); published 1918",
+    "kind": "likeness",
+    "sourcePageUrl": "https://archive.org/details/drelsieinglis00balfuoft"
+  },
+  "provenance": {
+    "createdAt": "2026-12-06T00:00:00Z",
+    "updatedAt": "2026-12-06T00:00:00Z",
+    "processedBy": "agent",
+    "notes": "portrait_preflight: PLAUSIBLE (Stage B) / lead did NOT survive: the Wellcome-derived Commons file (M0017817, CC BY 4.0 label) was rejected because Wellcome's own records conflict (open CC BY 4.0 on the image interface, 'In copyright' on the presentation record) and Commons credits the book author, not the photographer. REPLACEMENT: the same photograph as printed in the 1918 frontispiece of Balfour's Dr. Elsie Inglis, caption 'DR. ELSIE INGLIS, 1916', cropped from the Internet Archive page scan (leaf 7; title page leaf 8 names Hodder and Stoughton, London, New York, Toronto) and downscaled to 659x1000. I viewed the page and the caption and compared with Project Gutenberg's copy: same photograph. AGE-ONLY PATH: photographer unnamed (death year unknown), first known publication 1918 (UK and US), pre-1931 in the US; UK anonymous-photograph reasoning is an inference, not a holder statement; earlier press publication not ruled out; IA and Gutenberg terms are not a rights basis. Not used: McLaren 1919 plate, Wellcome L0018397/8, LSE and Edinburgh LHSA items (no rights statements read). KIND likeness (lifetime photograph, 1916). REGION western_europe. ERA 20th_century. KOREAN NAME: no Korean Wikipedia article and no Wikidata ko label; 엘시 잉글리스 is a NIKL-style transliteration, flagged for lead review. ATTRIBUTION: attributable. Her life is documented by colleagues' tributes, her own reports, committee minutes and institutional biographies, but the narrative sources come from the suffrage and hospital circle around her. CANONICAL SIGNIFICANCE SOURCE: University of Edinburgh plaque page (src_inglis_ed_plaque). READ: Balfour (chapters I, II, VII-XI), McLaren (introduction and Krushevatz chapter), four institutional pages; Wikipedia only for orientation. NOT OPENED: Leneman's biography and article (the PMC and Cambridge copies are scanned or behind a bot-check), Oxford DNB, Lancet and BMJ obituaries, Fitzroy's memoir beyond its dedication. INDEPENDENT FAMILIES: (1) Balfour memoir with its tributes and her letters; (2) McLaren official history with committee minutes and Dr. Hutchison's report; institutional pages are derivative and are corroboration only. The profile is therefore eight moderate rows, none above 76, nothing above 0.58. NOT SCORED: her religious faith, her family, her health. No illness is used as a trait; no diagnosis for anyone. ZERO POLITICS: suffrage organising is her campaign for women's civic and medical standing, recorded as activism, not party politics. SELF-CALIBRATION: all eight rows lowered; initial values in notes/elsie-inglis/rows_initial.json."
+  }
+}

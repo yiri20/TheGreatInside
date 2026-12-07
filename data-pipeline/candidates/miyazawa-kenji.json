@@ -1,0 +1,204 @@
+{
+  "schemaVersion": "candidate_v1",
+  "processingVersion": "scoring_rubric_v1",
+  "slug": "miyazawa-kenji",
+  "status": "evidence_approved",
+  "identity": {
+    "canonicalName": "Miyazawa Kenji",
+    "aliases": [
+      "Kenji Miyazawa",
+      "Miyazawa Kenji (Kenji)",
+      "宮沢賢治",
+      "宮澤賢治"
+    ],
+    "wikidataId": "Q55993",
+    "birthYear": 1896,
+    "deathYear": 1933,
+    "isLiving": false,
+    "era": "20th_century",
+    "nationalityCodes": [
+      "JP"
+    ],
+    "regionCode": "east_asia"
+  },
+  "classification": {
+    "occupationIds": [
+      "poet",
+      "writer",
+      "teacher",
+      "agronomist"
+    ],
+    "fieldIds": [
+      "literature",
+      "agriculture",
+      "education"
+    ],
+    "impactDomains": [
+      "literary",
+      "cultural"
+    ],
+    "tagIds": [
+      "cross_disciplinary",
+      "late_recognition",
+      "independent"
+    ],
+    "archetypeIds": [
+      "creative_creator",
+      "independent_creator"
+    ],
+    "newTagProposals": []
+  },
+  "sources": [
+    {
+      "id": "src_miyazawa_wikidata",
+      "kind": "wikidata",
+      "title": "Kenji Miyazawa (Q55993), verified live via the Wikidata API (2026-12-06): English label 'Kenji Miyazawa', Japanese label 宮沢賢治, Korean label 미야자와 겐지, English description 'Japanese poet and author of children's literature (1896-1933)', instance of human, born 1896-08-27, citizen of Japan. The record lists two death dates; the preferred one, 21 September 1933, matches every source read (the other, 21 August, is a stray value). Orientation only; not used as support for any row.",
+      "url": "https://www.wikidata.org/wiki/Q55993"
+    },
+    {
+      "id": "src_miyazawa_nippon",
+      "kind": "press",
+      "title": "nippon.com, 'Miyazawa Kenji: A Literary Life in Northern Japan' (27 August 2016, from the series 'New Perspectives on Miyazawa Kenji'; read in full). CANONICAL SIGNIFICANCE SOURCE (with the reference entry below): says he wrote some of Japan's best-loved poems and stories but was largely unappreciated in his lifetime; born to a pawnbroking and used-clothing family in Hanamaki; read the Lotus Sutra in 1914 and joined the Nichiren-school lay group Kokuchukai in 1920; taught at the prefectural agricultural school from 1921; self-published the poetry collection Spring and Ashura and the story collection The Restaurant of Many Orders in 1924; left teaching in 1926 to farm and formed the Rasuchijin Society with young farmers (lectures on agricultural science and art, music appreciation, free instruction on fertilizer use, a hoped-for union of agriculture, art, science and religion); drew police attention, fell ill with tuberculosis, later worked for a rock-crushing company and died of pneumonia in 1933; left unpublished the novel Night on the Galactic Railroad and the poem 'Ame ni mo makezu'; virtually unknown at his death. Admiring overview by a news and culture site.",
+      "url": "https://www.nippon.com/en/articles/-/12626"
+    },
+    {
+      "id": "src_miyazawa_sfe",
+      "kind": "biography",
+      "title": "The Encyclopedia of Science Fiction, entry 'Miyazawa Kenji' (updated 17 November 2025, signed [JonC]; read in full): calls him a poet and author overlooked in his lifetime and cherished afterwards; early supporter of organic fertilizers and a strict vegetarian; Esperanto enthusiast after 1926; converted from Pure Land to Nichiren Buddhism in his twenties, a source of rift with his family; Spring and Ashura (1924) and The Restaurant of Many Orders (1924) self-published; earned only about five yen from writing; worked as a teacher whenever pleurisy and pneumonia allowed; the Complete Works of 1934 made him known; Night on the Galactic Railroad unseen in his lifetime; influence on Japanese fantasy and anime; notes that the translator John Bester found much of the posthumously published volume uneven. Reference entry with an English-language, fantasy-genre viewpoint.",
+      "url": "https://sf-encyclopedia.com/entry/miyazawa_kenji"
+    },
+    {
+      "id": "src_miyazawa_iwatelib",
+      "kind": "institution",
+      "title": "Iwate Prefectural Library, 'Kenji Miyazawa' chronology page, English version (read in full): year-by-year chronology from his 1896 birth in Hanamaki to his death on 21 September 1933 (family pawnbroking business; collecting minerals and writing tanka from 1909; Morioka Agricultural High School 1915-18 and research student in geology to 1920; vegetarian from 1918; joined Tanaka Chigaku's Nichiren group in 1920; Hienuki District Agricultural School from December 1921; Spring and Ashura and The Restaurant of Many Orders at his own expense in 1924; organ and cello from 1925; resigned in March 1926 and set up the Rasuchijin Society in August 1926; acute pneumonia in 1928; engineer at the Tohoku quarry company in 1931; higher mathematics in 1932). Prefectural library chronology, factual and uncritical.",
+      "url": "https://www.library.pref.iwate.jp/english/intro-k.html"
+    },
+    {
+      "id": "src_miyazawa_iwateu",
+      "kind": "institution",
+      "title": "Iwate University Faculty of Agriculture, Historical Museum for Agricultural Education, 'Kenji Miyazawa' (read in full): at the Morioka Imperial College of Agriculture and Forestry from 1915 to 1920 (regular student, then research fellow) he was a class president and scholarship student who studied geology and pedology under Prof. Toyotaro Seki; wrote a survey of the geology around Morioka with classmates, a graduation thesis on the effects of inorganic substances in humus on plants, and with Seki a survey of the geology and soil of Hienuki district; with three friends started the literary coterie magazine Azalea in 1917; the museum says these soil surveys gave him the foundation for the fertilizer work of the Rasu Chijin Association. University museum page of his own alma mater, admiring.",
+      "url": "https://edu.agr.iwate-u.ac.jp/en/kenji_miyazawa.html"
+    },
+    {
+      "id": "src_miyazawa_kawabata",
+      "kind": "institution",
+      "title": "Yasuo Kawabata (Japan Women's University), 'John Ruskin and Kenji Miyazawa: An Idea of Nomin-Geijutsu (Peasant Art) and its European Legacy', in John Ruskin's Europe (Ca' Foscari, Venice, 2020), pp. 351-358 (scholarly paper; read in full): describes his many-sided activities as high-school teacher, agricultural engineer, Nichiren activist, Esperantist, garden designer (the 1927 'Tearful Eye' flower bed) and social reformer; the Rasu Chijin Kyokai of 1926, open to anyone with even a thin tie to farming, with no fees, everything supplied by him, about twenty young members (mostly his former pupils), a small orchestra of six or seven youths for which he sold some of his books to buy instruments, and record concerts and story readings on Saturdays; says its activities lasted only about two years because of his declining health; argues the idea of peasant art was influenced by Ruskin and Morris, citing a pupil's recollection and Mallory Fromm's dissertation. Independent scholarship, sympathetic to his ideas.",
+      "url": "https://edizionicafoscari.it/media/pdf/books/978-88-6969-488-2/978-88-6969-488-2-ch-21_cUZO8Di.pdf"
+    },
+    {
+      "id": "src_miyazawa_wakao",
+      "kind": "institution",
+      "title": "Wakao Norio, 'Doso-sei ga kataru Miyazawa Kenji (5): Hyakusho Kenji to Hyakusho Jinjiro no nomin undo' ('Miyazawa Kenji as told by fellow alumni (5): the farmers' movements of Farmer Kenji and Farmer Jinjiro'), alumni-association bulletin series of the Iwate University agriculture faculty (file no. 145, Japanese; read in full). COUNTER-VOICE: says he left teaching because he wanted to become a 'real farmer', that the Rasuchijin Society ran for only about two years and four months (April 1926 to August 1928) and ended because of illness and the police round-up of suspected leftists around the 1927 army manoeuvres, and that its top-down structure never became a farmers' movement; says he ran an informal fertilizer-design advice service in nearby villages and is said to have drawn more than 2,000 fertilizer plans, but quotes a Hanamaki farm-association staff member saying the association did the same, a former colleague (Abe Shigeru) saying some of his fertilizer designs contained mistakes, a society member and a housemate saying the actual work was modest, and the critic Yoshimoto Takaaki calling his involvement a half-hearted touch; quotes his own 1930 letter apologising for the period; argues the 'saint of agriculture' image is legend. Critical, secondary alumni writing that leans on quoted recollections.",
+      "url": "https://iwate-u.repo.nii.ac.jp/record/2000275/files/%E5%90%8C%E7%AA%93%E7%94%9F%E3%81%8C%E8%AA%9E%E3%82%8B%E5%AE%AE%E6%BE%A4%E8%B3%A2%E6%B2%BB-no145.pdf"
+    },
+    {
+      "id": "src_miyazawa_holt",
+      "kind": "institution",
+      "title": "Jon Holt (Portland State University), 'Ticket to Salvation: Nichiren Buddhism in Miyazawa Kenji's Ginga tetsudo no yoru', Japanese Journal of Religious Studies 41/2 (2014), pp. 305-345 (Nanzan Institute for Religion and Culture; scholarly article, text read for the passages on his faith, correspondence and the manuscript history): says the story was written over about ten years from the early 1920s to 1932, never published in his lifetime and later edited into several versions, with four manuscript layers; in an earlier draft a professor helps the boy Giovanni at the end, while the final version removes him; reads the story as shaped by his Nichiren Buddhism and his tie to the Kokuchukai, which he tried to spread to family and friends; notes a 1933 letter in which he says he is still working on a story every day. Scholarly reading of one work, with his letters as evidence.",
+      "url": "https://nirc.nanzan-u.ac.jp/journal/6/article/1398/pdf/download"
+    }
+  ],
+  "rows": {
+    "proactive_agency": {
+      "score": 70,
+      "confidence": 0.58,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_miyazawa_nippon, src_miyazawa_iwatelib, src_miyazawa_kawabata, src_miyazawa_wakao | 1924-1928 | press overview, library chronology, scholarly paper, alumni-association bulletin] He paid for two books himself in 1924 (the poetry collection Spring and Ashura and the story collection The Restaurant of Many Orders); the alumni bulletin says he told pupils in 1925 that he would leave teaching the next spring, and he resigned in March 1926; in August 1926 he set up the Rasuchijin Society for young farmers, which the scholarly paper says had no fees, was supplied entirely by him, drew about twenty members and had instruments bought by selling some of his books. The four sources share one standard chronology for the dates, with the paper and the bulletin adding independent detail; the society's results were limited, but this row rests on the initiative, not the outcome. SELF-CALIBRATION (agent): lowered from 72 / 0.60 to 70 / 0.58 because the dated episodes largely repeat one standard chronology."
+    },
+    "impact_motivation": {
+      "score": 64,
+      "confidence": 0.52,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_miyazawa_nippon, src_miyazawa_wakao, src_miyazawa_iwateu | 1921-1933 | press overview, alumni-association bulletin, university museum page] The press overview says one of his main goals was helping farmers, for example by free instruction on fertilizer use, and the bulletin says he ran an informal fertilizer-design advice service in nearby villages and is said to have drawn more than 2,000 plans, which the university museum ties to his soil surveys; he also took a post at a rock-crushing company in 1931. The same bulletin is critical, quoting a farm-association staff member who said the association did the same and a critic who called his involvement a half-hearted touch, so the aim is documented while its depth and results are disputed. SELF-CALIBRATION (agent): lowered from 70 / 0.58 to 64 / 0.52 because the free-instruction claim rests on one press overview and the 2,000-plan figure is hedged ('is said') in a critical source."
+    },
+    "persistence": {
+      "score": 66,
+      "confidence": 0.54,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_miyazawa_iwatelib, src_miyazawa_holt, src_miyazawa_nippon, src_miyazawa_sfe | 1928-1933 | library chronology, scholarly article, press overview, reference entry] After acute pneumonia in 1928, which the chronology attributes to overwork and malnutrition, he took an engineering post at a quarry company in 1931 and went to Tokyo on its business before falling ill again; in 1932 he began studying advanced mathematics while still ill and published a story; the reference entry says he taught only when pleurisy and pneumonia allowed. Holt says the Galactic Railroad manuscript was reworked over about ten years in several versions, and quotes a 1933 letter in which he says he is still working on a story every day. SELF-CALIBRATION (agent): lowered from 70 / 0.58 to 66 / 0.54 because most dated episodes come from one chronology and the 1933 working claim is his own statement."
+    },
+    "cross_domain_range": {
+      "score": 76,
+      "confidence": 0.62,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_miyazawa_iwatelib, src_miyazawa_sfe, src_miyazawa_kawabata, src_miyazawa_iwateu, src_miyazawa_nippon | 1909-1932 | library chronology, reference entry, scholarly paper, university museum page, press overview] Sustained work in several unrelated fields: geology and soil science (research student 1918-20, thesis and soil surveys), teaching and fertilizer advice, tanka and then poetry and stories, Nichiren Buddhism, self-taught organ and cello from 1925, Esperanto after 1926, a garden bed designed in 1927, and advanced mathematics in 1932; the press overview says he longed to unite agriculture, art, science and religion. Geology, soil science and agriculture are close neighbours and the Esperanto claim rests on one reference entry. SELF-CALIBRATION (agent): lowered from 78 / 0.64 to 76 / 0.62 because several of the fields overlap."
+    },
+    "creative_originality": {
+      "score": 68,
+      "confidence": 0.5,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_miyazawa_sfe, src_miyazawa_holt, src_miyazawa_nippon | 1924-1933 | reference entry, scholarly article, press overview] The reference entry describes Spring and Ashura (1924), subtitled in English 'mental sketch modified', as fusing complex Buddhist concepts into pastoral writing, and his imagined Iwate-based land of Ihatov; Holt argues the Galactic Railroad folds Christian imagery and science into a Nichiren Buddhist vision; the press overview speaks of an unfettered imagination. These are critics' readings of two works, not records of his working method, and his posthumous fame colours them. SELF-CALIBRATION (agent): lowered from 72 / 0.54 to 68 / 0.50 because the evidence is critics' characterisation of the work and carries outcome and fame risk."
+    },
+    "aesthetic_sensitivity": {
+      "score": 64,
+      "confidence": 0.5,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_miyazawa_kawabata, src_miyazawa_iwatelib, src_miyazawa_nippon | 1925-1927 | scholarly paper, library chronology, press overview] He taught himself organ and cello from 1925 (chronology), led record concerts and a small orchestra of six or seven local youths with instruments bought by selling his books, designed a flower bed in 1927, and wrote that farm labour should be burned clear of greyness with art (all three in the scholarly paper, which quotes his 'Outline of Peasant Art'); the press overview mentions music appreciation sessions. The garden and the peasant-art statements rest on a single paper. SELF-CALIBRATION (agent): lowered from 66 / 0.52 to 64 / 0.50 because the garden and peasant-art evidence is one scholarly paper."
+    },
+    "autonomy_need": {
+      "score": 58,
+      "confidence": 0.48,
+      "evidenceType": "inference",
+      "impact": "dual_edged",
+      "rationale": "[src_miyazawa_sfe, src_miyazawa_holt, src_miyazawa_iwatelib, src_miyazawa_wakao | 1919-1928 | reference entry, scholarly article, library chronology, alumni-association bulletin] He moved from Pure Land to Nichiren Buddhism in his twenties, which the reference entry says caused a rift with his family and Holt links to his efforts to convert his parents; he paid to publish his first books; and from April 1926 he began a self-reliant farming life in a detached house at Shimoneko (library chronology). The independence was partial: the bulletin notes that he never became a tenant farmer himself and quotes a 1919 letter of his describing his father's reproach about his plans. SELF-CALIBRATION (agent): lowered from 62 / 0.50 (strong inference) to 58 / 0.48 (inference) because the independence was partial and the family tension rests on a single quoted letter."
+    },
+    "collaboration": {
+      "score": 55,
+      "confidence": 0.46,
+      "evidenceType": "inference",
+      "impact": "dual_edged",
+      "rationale": "[src_miyazawa_iwateu, src_miyazawa_kawabata, src_miyazawa_wakao | 1917-1928 | university museum page, scholarly paper, alumni-association bulletin] With three classmates he started the literary coterie magazine Azalea in 1917; later he formed a small orchestra with local youths, held concerts and drew about twenty members to the Rasuchijin Society. The bulletin describes the society as a top-down structure with him at its head, limited to a small area, and quotes a member saying the actual work was modest, so group-making is documented while shared, equal working is not."
+    },
+    "analytical_rigor": {
+      "score": 60,
+      "confidence": 0.48,
+      "evidenceType": "inference",
+      "impact": "advantage",
+      "rationale": "[src_miyazawa_iwateu, src_miyazawa_wakao | 1918-1927 | university museum page, alumni-association bulletin] He wrote a graduation thesis on humus and plant growth and, with Prof. Seki, a soil survey of Hienuki district, and the bulletin says his knowledge of soils let him fit fertilizer plans to the new rice variety, while quoting a former colleague that some of his fertilizer designs contained mistakes and failures. Two sources, one of them critical and hedged. SELF-CALIBRATION (agent): lowered from 62 / 0.50 (strong inference) to 60 / 0.48 (inference) because the support is one museum page and one hedged bulletin."
+    }
+  },
+  "localization": {
+    "displayNames": {
+      "ko-KR": "미야자와 겐지"
+    }
+  },
+  "provenance": {
+    "createdAt": "2026-12-06T00:00:00Z",
+    "updatedAt": "2026-12-06T00:00:00Z",
+    "processedBy": "agent",
+    "notes": "PORTRAIT: Stage B grade PLAUSIBLE (medium hold risk); the lead was the Commons 'Miyazawa Kenji in a paddy field' file from the 1943 Mori Soji biography (NDL DOI 10.11501/1169360, not opened) with the Kamakura Museum of Literature photograph as fallback. Lead NOT used as such: the NDL Portraits entry 4318 (8 portraits, terms read at https://www.ndl.go.jp/portrait/e/about: all images public domain, free reuse including commercial, source to be cited) offers the same kind of standing-in-a-field photograph with an explicit printed caption naming him, the place (near Hanamaki Agricultural School) and the date (Taisho 13), in a 1953 Kadokawa volume whose NDL item record (read via the NDL item API) gives permission rule 'ooc' and an empty rights field; The mapping of the site's eight image files to the eight source items follows the order of the site's own data list (JS-rendered holder pages not openable); the sizes and the 1950s halftone look of 4318_8 fit item 1663904, while files 2 and 3 map to a 1996 magazine and were not used. So the lead's sitter question is replaced by a captioned one (lead did not survive as the file used; same scene appears to be the same photograph, not pixel-compared). Basis: photographer unknown, published in Japan by 1953, so public domain under the Japanese pre-1957 photograph rule and not restored in the US (PD in Japan on 1 January 1996). NDL site terms (https://ndl.go.jp/sitepolicy/terms) read: NDL's own content under the Public Data License, third-party-rights content excluded; the Portraits about page states the images are public domain. Kamakura Museum photograph not needed. Face is turned down under a hat; a clearer studio-type portrait exists at NDL (4318_7, 1940 Complete Works) but carries no caption. IDENTITY: QID Q55993 verified live; no slug collision. REGION east_asia, ERA 20th_century. KOREAN NAME 미야자와 겐지 is the Wikidata ko label and Korean Wikipedia title. SOURCES READ (8 incl. Wikidata); Wikipedia read for orientation only and not cited; not opened: the 1943 Mori book, Kenji Museum records, English-language translations, a Japan Focus article (bot wall, not bypassed). HISTORICAL ATTRIBUTION: attributable (dated books, chronology, letters quoted by scholars); posthumous manuscripts (Galactic Railroad) exist in several editorial versions, so only the manuscript history is used. KEY CAVEATS: the Rasuchijin Society results and the 'saint of agriculture' image are disputed (see the critical alumni bulletin); religious affiliation (Nichiren group Kokuchukai) is context, not scored. Sparse 9-row profile by design. PORTRAIT RETRY (Roster73 bounded retry): shipped file replaced by NDL Portraits 4318_7 (1940 Jujiya collected works vol. 2 frontispiece, same studio photograph as the Kamakura Museum of Literature print), because the 1924 field photograph showed the figure at a distance with the face hidden; same holder, same open terms; sitter identified by holder entry plus visual match, caption not readable."
+  },
+  "portrait": {
+    "status": "found",
+    "url": "/portraits/miyazawa-kenji-unknown-1940.jpg",
+    "width": 809,
+    "height": 1000,
+    "source": "Studio-type seated portrait photograph of Miyazawa Kenji (head and torso, face toward the camera, hands clasped), printed as the frontispiece portrait (index entry 肖像) of Miyazawa Kenji Zenshu vol. 2 (poems, 'Kon-kan'), Jujiya Shoten, Tokyo, 1940 (revised edition), digitised in the National Diet Library Digital Collections (item 1236400, DOI 10.11501/1236400, permission rule 'ooc') and shown on the library's site 'Portraits of Modern Japanese Historical Figures' (entry 4318, file 4318_7.jpg, 1146 x 1417). The printed halftone is a crop of the same studio photograph that the Kamakura Museum of Literature archives hold (Wikimedia Commons File:Miyazawa Kenji.jpg, dated there 'late 1920s'; compared visually: same pose, clothing, hands, chair back). The file used is the NDL image scaled down to 809 x 1000; not upscaled, no retouching. The printed caption of this plate was not readable (the NDL viewer is JS-only and the IIIF manifest returns NG, not bypassed), so the sitter is identified by the NDL Portraits site (entry 4318, Miyazawa Kenji), by its position as the frontispiece portrait of his collected works, and by the match with the Kamakura Museum print and with the captioned 1924 field photograph (4318_8).",
+    "license": "Public domain: photographer unknown; the photograph was published in Japan no later than 1940 (Jujiya Shoten collected works vol. 2), so its Japanese copyright had expired (photographs published before 1957) and was not restored in the United States (public domain in Japan on 1 January 1996); the NDL item record marks the book 'out of copyright' (permission rule 'ooc', empty rights field), and the NDL Portraits site states that all its images are in the public domain and may be reused, commercial use included, with the source cited. The sitter died in 1933, so the photograph is a lifetime image.",
+    "licenseUrl": "https://www.ndl.go.jp/portrait/e/about",
+    "attribution": "Photographer unknown; studio portrait of Miyazawa Kenji, late 1920s per the Kamakura Museum of Literature print (undated in the NDL book), printed in Miyazawa Kenji Zenshu vol. 2 (Jujiya Shoten, 1940); source: National Diet Library, Japan, Portraits of Modern Japanese Historical Figures",
+    "attributionUrl": "https://www.ndl.go.jp/portrait/e/datas/4318",
+    "creator": "Unknown photographer; reproduced in Miyazawa Kenji Zenshu vol. 2 (Jujiya Shoten, 1940)",
+    "date": "undated, late 1920s per the Kamakura Museum of Literature print; published by 1940",
+    "kind": "likeness",
+    "sourcePageUrl": "https://dl.ndl.go.jp/pid/1236400",
+    "portraitTermsChecked": {
+      "checked": true,
+      "url": "https://www.ndl.go.jp/portrait/e/about; https://ndl.go.jp/sitepolicy/terms",
+      "conclusion": "Open: public domain, commercial reuse allowed with citation; no permission or fee."
+    },
+    "ageOnlyPath": {
+      "earliestPublication": "no later than 1940, Japan (Jujiya Shoten collected works vol. 2 frontispiece)",
+      "jurisdiction": "Japan (photograph published before 1957, expired) and US (PD in Japan on 1 Jan 1996, not restored by URAA)",
+      "creatorDeath": "unknown (photographer unnamed)",
+      "itemRightsStatement": "NDL item permission 'ooc' (out of copyright)",
+      "holderPolicyChecked": true
+    }
+  }
+}

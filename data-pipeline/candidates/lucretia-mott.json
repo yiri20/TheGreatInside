@@ -1,0 +1,190 @@
+{
+  "schemaVersion": "candidate_v1",
+  "processingVersion": "scoring_rubric_v1",
+  "slug": "lucretia-mott",
+  "status": "evidence_approved",
+  "identity": {
+    "canonicalName": "Lucretia Mott",
+    "aliases": [
+      "Lucretia Coffin Mott",
+      "Lucretia Coffin"
+    ],
+    "wikidataId": "Q267107",
+    "birthYear": 1793,
+    "deathYear": 1880,
+    "isLiving": false,
+    "era": "19th_century",
+    "nationalityCodes": [
+      "US"
+    ],
+    "regionCode": "north_america"
+  },
+  "classification": {
+    "occupationIds": [
+      "activist",
+      "religious_leader"
+    ],
+    "fieldIds": [
+      "civil_rights",
+      "social_reform",
+      "religion"
+    ],
+    "impactDomains": [
+      "social",
+      "historical"
+    ],
+    "tagIds": [
+      "advocate",
+      "grassroots_organizer",
+      "nonconformist",
+      "nonviolence"
+    ],
+    "archetypeIds": [
+      "social_influencer",
+      "organizational_leader"
+    ],
+    "newTagProposals": []
+  },
+  "sources": [
+    {
+      "id": "src_mott_wikidata",
+      "kind": "wikidata",
+      "title": "Lucretia Mott (Q267107), verified live via the Wikidata API (2026-12-06): English label 'Lucretia Mott', description 'American quaker missionary', Korean label 루크리셔 모트, born 1793-01-03, died 1880-11-11, human, United States citizen; Korean Wikipedia page 루크리셔 모트 exists. Orientation only; not used as support for any row.",
+      "url": "https://www.wikidata.org/wiki/Q267107"
+    },
+    {
+      "id": "src_mott_nps_wori",
+      "kind": "institution",
+      "title": "National Park Service, Women's Rights National Historical Park, 'Lucretia Mott' (read in full). CANONICAL SIGNIFICANCE SOURCE: Quaker minister who dedicated her life to human equality; organized the Philadelphia Female Anti-Slavery Society in 1833 with Mary Ann M'Clintock and nearly 30 other women; delegate to the 1840 London convention where women were excluded; with Stanton, M'Clintock, Martha Coffin Wright and Jane Hunt organized the first Woman's Rights Convention at Seneca Falls on 19-20 July 1848; first president of the American Equal Rights Association in 1866. Government-institution biography, admiring in tone.",
+      "url": "https://home.nps.gov/wori/learn/historyculture/lucretia-mott.htm"
+    },
+    {
+      "id": "src_mott_nwhm",
+      "kind": "institution",
+      "title": "National Women's History Museum, 'Lucretia Mott' (edited by Debra Michals, 2017; read in full). Museum biography: Philadelphia Female Anti-Slavery Society, the London exclusion and the friendship with Stanton, Seneca Falls (Stanton presented the Declaration of Sentiments), protest of the Fugitive Slave Act and helping an enslaved person escape, first president of the American Equal Rights Association, and the coeducational Swarthmore College. States that she joined Stanton and Anthony in decrying the 14th and 15th amendments, which another source in this file contradicts. Based on Faulkner and Tolles; admiring.",
+      "url": "https://www.womenshistory.org/education-resources/biographies/lucretia-mott"
+    },
+    {
+      "id": "src_mott_ebsco",
+      "kind": "biography",
+      "title": "Fred R. van Hartesveldt, 'Lucretia Mott', EBSCO Research Starters, History (2024; read in full with the significance section and bibliography). Reference biography: Quaker ministry from the early 1820s, rejection of orthodox theology in 1827 and charges of heresy, immediate abolition without compensation, free produce, hospitality to fugitives including Henry 'Box' Brown, deference in London in 1840, Seneca Falls (she was reluctant about suffrage, then agreed; James Mott presided), the 1853 Philadelphia convention disrupted by hostile crowds, travel to Maysville, Kentucky, the 1850s equal-pay challenge to Horace Mann, and her unavailing effort to heal the 1869 split. Independent of the Gale entry in authorship; both draw on the standard biographies.",
+      "url": "https://ebsco.com/research-starters/history/lucretia-mott"
+    },
+    {
+      "id": "src_mott_gale",
+      "kind": "biography",
+      "title": "June Melby Benowitz, 'Mott, Lucretia (1793-1880)', Women in World History: A Biographical Encyclopedia (Gale, reproduced on Encyclopedia.com; read in full with its source list). Detailed reference biography: wage inequality at Nine Partners, the 1821 ministry, stopping the use of slave-produced goods by 1830 and her husband's switch from cotton to wool, the 1827 Hicksite split and family feuds, Delaware stones at her carriage, organizing the 1837 and 1838 women's conventions, the burning of Pennsylvania Hall and the Motts' house spared, the London exclusion, elders' attempts to silence her ministry, Seneca Falls, Camp William Penn, and her 1866-68 presidency of the American Equal Rights Association. Sources: Bacon, Cromwell, Hare. Says she sided with the feminists on the 14th amendment in 1867.",
+      "url": "https://encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/mott-lucretia-1793-1880"
+    },
+    {
+      "id": "src_mott_faulkner",
+      "kind": "press",
+      "title": "Carol L. Boll, 'Gender and Race: Modern struggles mirror past', Syracuse University College of Arts and Sciences (3 November 2011; read in full). University feature on historian Carol Faulkner's biography Lucretia Mott's Heresy (University of Pennsylvania Press, 2011), the first scholarly biography in about 30 years: Mott as an early advocate of immediate abolition, her refusal to put women's rights above abolition, her endorsement of Black men's suffrage after the Civil War against her fellow leaders' objections, her little interest in the vote itself, her courage before mobs and hostile Southern audiences. A secondary account of one scholar's thesis, not the book.",
+      "url": "https://artsandsciences.syracuse.edu/news-all/news-2011/2011-Faulkner_Abolition_Research_story/"
+    },
+    {
+      "id": "src_mott_densmore",
+      "kind": "institution",
+      "title": "Chris Densmore (curator of the Friends Historical Library, Swarthmore College), '175th Anniversary of the Burning of Pennsylvania Hall', Peace & Conflict Studies Blog (2013; read in full). Short archival-curator account: the 17 May 1838 burning of the hall by a mob while police and firemen looked on, the Motts waiting at home until a friend sent the mob the wrong way, and an anecdote of Mott taking a mob leader's arm to be escorted through a crowd at a later meeting.",
+      "url": "https://pcs.domains.swarthmore.edu/?p=5120"
+    }
+  ],
+  "rows": {
+    "conflict_tolerance": {
+      "score": 74,
+      "confidence": 0.56,
+      "evidenceType": "strong_inference",
+      "impact": "dual_edged",
+      "rationale": "[src_mott_gale, src_mott_ebsco, src_mott_faulkner, src_mott_densmore | 1830s-1850s | reference biographies, university feature, archival curator] Stones were thrown at her carriage on a visit to Delaware and she kept raising slavery at Quaker meetings although the Society tried to bar the subject (Gale); she spoke to hostile audiences, including slave owners and a Kentucky town (EBSCO); men heckled her on women's rights and Quaker elders turned her away from meetings (Gale); Faulkner stresses her courage before mobs. The same stance cost her: her 1827 choice led to feuds in her own family and later restrictions on her ministry. SELF-CALIBRATION (agent): lowered from 82 / 0.64 to 78 / 0.60 because the mob episodes recur across Densmore and Faulkner as one tradition and the Delaware incident is a single line in one reference work. Lead review lowered this row: the mob and meeting episodes come from one family of reference biographies and are mostly summary rather than dated first-hand reports."
+    },
+    "independent_thinking": {
+      "score": 72,
+      "confidence": 0.56,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_mott_ebsco, src_mott_gale, src_mott_faulkner | 1827-1850s | reference biographies, university feature] She took the Hicksite side in 1827 and rejected orthodox theology (EBSCO); she relied on an inner sense rather than dogma and, by holding that every day is equally a day of worship, was charged with heresy inside and outside the Society (Gale); she rejected compensation for slave owners, urged abolition societies to stop debating ethics and act, and argued for free produce although few followed (EBSCO); she stopped using slave-produced goods by 1830 and persuaded her husband to leave the cotton trade (Gale). SELF-CALIBRATION (agent): lowered from 78 / 0.60 to 72 / 0.56 because the heresy framing is Faulkner's own thesis and the two reference works draw on the same standard biographies."
+    },
+    "persistence": {
+      "score": 74,
+      "confidence": 0.58,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_mott_gale, src_mott_ebsco | 1821-1880 | reference biographies] She continued her ministry although elders sometimes turned her away from meetings or ordered her not to speak (Gale); presided at the 1853 Philadelphia convention, adjourned it when crowds disrupted it and accepted an invitation to finish in Cleveland (EBSCO); kept up her activism in declining health and presided over the American Equal Rights Association again in May 1868, the year her husband died, then led the Pennsylvania Peace Society from 1870 until she died (Gale). Distinct episodes over six decades from two reference works."
+    },
+    "persuasiveness": {
+      "score": 62,
+      "confidence": 0.44,
+      "evidenceType": "inference",
+      "impact": "advantage",
+      "rationale": "[src_mott_ebsco, src_mott_nwhm, src_mott_gale | 1821-1848 | reference biographies, museum biography] The sources call her an eloquent advocate and a powerful orator with a clear speaking voice and simple logical language (EBSCO, NWHM, Gale), say her presence gave the 1848 convention credibility, and Gale records that her husband gave up cotton under her pressure. These are characterisations plus one household example. SELF-CALIBRATION (agent): lowered from 68 / 0.50 strong inference to 62 / 0.44 inference because no source documents a specific audience or decision she changed."
+    },
+    "leadership_drive": {
+      "score": 64,
+      "confidence": 0.5,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_mott_gale, src_mott_ebsco, src_mott_nps_wori | 1833-1870 | reference biographies, park-service biography] She organized the Philadelphia Female Anti-Slavery Society, the 1837 and 1838 women's conventions and the Pennsylvania Hall fund-raising, and served as president of the American Equal Rights Association and the Pennsylvania Peace Society; but at the society's first meeting no woman, including Mott, felt able to chair and a man was asked, and at Seneca Falls the women asked her husband to preside, and Gale says she was continuously called on for leadership. The record shows leadership taken up willingly but often on request."
+    },
+    "impact_motivation": {
+      "score": 74,
+      "confidence": 0.54,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_mott_gale, src_mott_ebsco, src_mott_nwhm, src_mott_nps_wori | 1830-1866 | reference biographies, museum biography, park-service biography] Her choices cost her comfort and standing: she stopped using slave-produced goods and moved her husband out of cotton, opened her home to fugitives, protested the Fugitive Slave Act of 1850, baked and organised entertainments for Black soldiers at Camp William Penn. SELF-CALIBRATION (agent): lowered from 82 / 0.64 to 78 / 0.58 because the 'dedicated her life to equality' framing in the park and museum pages is the same admiring summary and the costs are described by one reference work. Lead review lowered this row: the costs she bore are described by one reference work and the museum and park pages repeat the same admiring summary."
+    },
+    "collaboration": {
+      "score": 68,
+      "confidence": 0.52,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_mott_ebsco, src_mott_gale, src_mott_nps_wori | 1833-1880 | reference biographies, park-service biography] She worked with her husband James, with Garrison, with Maria Chapman on the 1837 convention, with Stanton in a friendship and partnership from 1840 to 1880, and with M'Clintock, Wright and Hunt at Seneca Falls; the Philadelphia society she helped found included several Black women (Gale); she tried vainly to heal the 1869 split among the feminists (EBSCO). Many partnerships are documented but the sources describe organising rather than how she handled disagreement."
+    },
+    "proactive_agency": {
+      "score": 72,
+      "confidence": 0.56,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_mott_gale, src_mott_ebsco, src_mott_nps_wori | 1833-1857 | reference biographies, park-service biography] She helped found the Philadelphia Female Anti-Slavery Society (1833), co-organised the 1837 and 1838 women's conventions and the fund-raising for Pennsylvania Hall, and the 1848 convention call with four other women; in 1849 she agreed to answer a lecture by Richard Henry Dana on women, which was printed as her Discourse on Woman, and in the early 1850s she confronted Horace Mann and the National Education Association on equal pay for women teachers (EBSCO). SELF-CALIBRATION (agent): lowered from 76 / 0.60 to 72 / 0.56 because credit is shared with Stanton, M'Clintock and Chapman and the reference works repeat one list of initiatives."
+    },
+    "belief_updating": {
+      "score": 58,
+      "confidence": 0.4,
+      "evidenceType": "inference",
+      "impact": "advantage",
+      "rationale": "[src_mott_gale, src_mott_ebsco, src_mott_faulkner | 1848 | reference biographies, university feature] At Seneca Falls Gale says she was shocked by Stanton's resolution calling for women's right to vote but was soon persuaded, and EBSCO says she was somewhat reluctant to press suffrage until urged by Stanton and Frederick Douglass; Faulkner says she had little interest in the vote as a Quaker who saw politics as corrupted by slavery. One episode, reported consistently."
+    },
+    "risk_tolerance": {
+      "score": 68,
+      "confidence": 0.48,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_mott_ebsco, src_mott_gale, src_mott_nwhm | 1830s-1850s | reference biographies, museum biography] EBSCO says conviction led her to take risks, speaking against slavery in the 1830s when the position was far from popular and travelling into hostile areas including Kentucky; she had stones thrown at her carriage in Delaware (Gale); and after the 1850 Fugitive Slave Act she and her husband helped an enslaved person escape (NWHM). SELF-CALIBRATION (agent): lowered from 72 / 0.54 to 68 / 0.48 because the episodes overlap the tolerance-for-conflict row and the sources describe exposure to danger, not any weighing of it."
+    }
+  },
+  "localization": {
+    "displayNames": {
+      "ko-KR": "루크리셔 모트"
+    }
+  },
+  "portrait": {
+    "status": "found",
+    "url": "/portraits/lucretia-mott-gutekunst-1870s.jpg",
+    "width": 714,
+    "height": 1000,
+    "source": "Library of Congress, Manuscript Division, Records of the National Woman's Party, Group II, container II:275, folder 'Individual Photographs Nos. 236-282 M' (Women of Protest collection), item mnwp.275011 (also mnwp000037), https://www.loc.gov/item/mnwp000037/. Cabinet-card print (6.5 x 4 in.) with the printed imprint 'F. Gutekunst, Philadelphia' and the handwritten name 'Lucretia Mott.' under the oval portrait; the LOC record gives the photographer as F. Gutekunst, Philadelphia, date ca. 1870-1880, and notes it is a flipped version of the image printed in The Suffragist (September and December 1920). File cropped from the LOC 1992 x 2995 service JPEG to the oval portrait and inscription and downscaled to 714 x 1000; no upscaling.",
+    "license": "Public domain by age: photograph by Frederick Gutekunst (1831-1917), made in Philadelphia between about 1870 and 1880 (the sitter died in 1880); the creator died in 1917, so life plus 70 years had expired by 1987 for any jurisdiction, and in the United States a work of that date is in the public domain whether or not it was published. LOC item-level rights statement: 'No known restrictions on use or reproduction'; LOC's general notice leaves independent assessment to the user and states no permission or fee requirement for this item.",
+    "licenseUrl": "https://www.loc.gov/item/mnwp000037/",
+    "attribution": "Frederick Gutekunst, 'Lucretia Mott', cabinet card, Philadelphia, ca. 1870-1880; Library of Congress, Manuscript Division, Records of the National Woman's Party (mnwp.275011); cropped.",
+    "attributionUrl": "https://www.loc.gov/item/mnwp000037/",
+    "creator": "Frederick Gutekunst (1831-1917), Philadelphia",
+    "date": "ca. 1870-1880",
+    "kind": "likeness",
+    "sourcePageUrl": "https://www.loc.gov/item/mnwp000037/"
+  },
+  "provenance": {
+    "createdAt": "2026-12-06T00:00:00Z",
+    "updatedAt": "2026-12-06T00:00:00Z",
+    "processedBy": "agent",
+    "notes": "portrait_preflight: PLAUSIBLE (stage B; holder record bot-walled) / LEAD SURVIVED: the lead's Library of Congress National Woman's Party cabinet card by F. Gutekunst (item mnwp.275011) was verified at the holder through the LOC JSON item record (the HTML page returned 403 to curl, but loc.gov/item/mnwp.275011/?fo=json was served): photographer 'F. Gutekunst, Philadelphia, Pa.', date ca. 1870-1880, 'Title and information transcribed from item', summary 'Formal portrait, head and chest, Lucretia Mott', item-level rights 'No known restrictions on use or reproduction', and the note that it is a flipped version of the image printed in The Suffragist (Sept and Dec 1920). The high-resolution service JPEG (1992 x 2995) was opened: the printed mount reads 'F. Gutekunst, Philadelphia' and the handwritten name 'Lucretia Mott.' stands under the oval portrait (the hand is not verified as Mott's own). The LOC legal notice was read: no permission or fee for items, user must assess rights. RIGHTS: creator Frederick Gutekunst (1831-1917; Wikidata Q1452890 and the LOC name heading), so life plus 70 years had expired by 1987; United States: made 1870-1880, public domain whether published or not, and any publication was before 1931; first publication not documented and not needed for this path. KIND likeness (lifetime photograph of the sitter, who died in 1880). Cropped to the oval portrait and inscription, downscaled from 1992 x 2995 to 714 x 1000 (no upscaling). The fallback NPG.2009.33 (Smithsonian) was not needed. PREFLIGHT: QID VERIFIED LIVE (2026-12-06, Wikidata API) Q267107 label 'Lucretia Mott', description 'American quaker missionary', ko label and Korean Wikipedia title 루크리셔 모트, born 1793-01-03, died 1880-11-11, human. REGION north_america. ERA 19th_century. ZERO POLITICS: primary identity is Quaker minister and reform activist; party politics is not scored. ATTRIBUTION: attributable (large record, several biographies). CANONICAL SIGNIFICANCE SOURCE: National Park Service, Women's Rights National Historical Park. READ (7 sources besides Wikidata): NPS WORI; NWHM; EBSCO Research Starters (van Hartesveldt, full); Gale/Encyclopedia.com (Benowitz, full); Syracuse feature on Faulkner's biography; Densmore (Swarthmore); History.com was also read but is not cited. Not opened: Faulkner's book, Bacon's Valiant Friend, Mott's own letters and sermons, Britannica (403). PERSPECTIVES: reference biographies (Salem, Gale), a scholarly-thesis feature (Faulkner), institutional pages (NPS, NWHM), an archive curator (Densmore). Independent behavioural families: about three, all sharing the standard biographies (Bacon, Cromwell) as background, so confidence is capped at 0.60. CONTRADICTIONS AND LIMITS: sources differ on Mott's stance on the 14th and 15th amendments (Gale: she sided with the feminists in 1867; NWHM: she joined Stanton and Anthony in decrying them; Faulkner feature: she strongly endorsed Black men's suffrage), so none of this is scored or used; they differ on where the 1838 convention's last session met (a schoolhouse, or the Motts' home) and on how close the mob came to her house; the date of the Philadelphia society is given as 1833 (December in Gale). MAJOR ACHIEVEMENT GATE: PASS (abolitionist organizing; Seneca Falls; Equal Rights Association). SELF-CALIBRATION: six rows lowered, none raised; see handback. | lead 2026-12-06: RUBRIC_CORRECTION conflict tolerance lowered; the mob and meeting episodes come from one family of reference biographies and are mostly summary rather than dated first-hand reports. | lead 2026-12-06: RUBRIC_CORRECTION impact motivation lowered; the costs she bore are described by one reference work and the museum and park pages repeat the same admiring summary."
+  }
+}

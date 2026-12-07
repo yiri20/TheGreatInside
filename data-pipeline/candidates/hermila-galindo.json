@@ -1,0 +1,176 @@
+{
+  "schemaVersion": "candidate_v1",
+  "processingVersion": "scoring_rubric_v1",
+  "slug": "hermila-galindo",
+  "status": "evidence_approved",
+  "identity": {
+    "canonicalName": "Hermila Galindo",
+    "aliases": [
+      "Hermila Galindo Acosta",
+      "Maria Hermila Acosta",
+      "Hermila Galindo de Topete"
+    ],
+    "wikidataId": "Q5741532",
+    "birthYear": 1886,
+    "deathYear": 1954,
+    "isLiving": false,
+    "era": "20th_century",
+    "nationalityCodes": [
+      "MX"
+    ],
+    "regionCode": "latin_america"
+  },
+  "classification": {
+    "occupationIds": [
+      "activist",
+      "editor",
+      "writer"
+    ],
+    "fieldIds": [
+      "social_reform",
+      "journalism",
+      "politics"
+    ],
+    "impactDomains": [
+      "social",
+      "cultural",
+      "historical"
+    ],
+    "tagIds": [
+      "advocate",
+      "communicator",
+      "founder"
+    ],
+    "archetypeIds": [
+      "social_influencer"
+    ],
+    "newTagProposals": []
+  },
+  "sources": [
+    {
+      "id": "src_hg_wikidata",
+      "kind": "wikidata",
+      "title": "Hermila Galindo (Q5741532), verified live via the Wikidata API (2026-12-06): label 'Hermila Galindo', human, citizen of Mexico, born 2 June 1886, died 19 August 1954; the English description says '1896-1954', a typo that disagrees with the birth statement and with every biography read (1886). Orientation only; not used as support for any row.",
+      "url": "https://www.wikidata.org/wiki/Q5741532"
+    },
+    {
+      "id": "src_hg_banxico",
+      "kind": "institution",
+      "title": "Banco de Mexico, 'Hermila Galindo Acosta (1886-1954)' biography page (read in full, Spanish). CANONICAL SIGNIFICANCE SOURCE: summarises the biography by Rosa Maria Valles Ruiz and says that, besides defending and spreading the Constitutionalist programme, she became the leading exponent of feminism in Mexico between 1915 and 1919; gives the 1909 shorthand record of a Torreon speech, the welcome speech to Carranza in 1914 and her post as his private secretary, the weekly Mujer Moderna founded on 16 September 1915, the 1916 Yucatan congress paper and the accusation of immorality, the suffrage petition to the Constituent Congress read on 12 December 1916 and rejected, her candidacy for federal deputy in the capital's fifth district, the 1919 book backing General Pablo Gonzalez that soured her relation with Carranza, and her withdrawal from public life after his murder in 1920. Central-bank institutional biography, admiring in tone; it and the Foreign Ministry page below are one biographical family.",
+      "url": "https://www.banxico.org.mx/billetes-y-monedas/hermila-galindo--biografia-.html"
+    },
+    {
+      "id": "src_hg_sre",
+      "kind": "institution",
+      "title": "Secretaria de Relaciones Exteriores (Mexico), 'Quien es Hermila Galindo?' page of the 2021 CELAC presidency site (read in full, Spanish). Near-identical text to the central-bank biography (same Valles Ruiz source), plus the 1940 Revolutionary Merit decoration and the 1953 honorary title given by President Ruiz Cortines; not an independent family.",
+      "url": "https://portales.sre.gob.mx/ppt-celac/es/biblioteca-digital-celac-hermila-galindo/2-uncategorised/35-quien-es-hermila-galindo-3"
+    },
+    {
+      "id": "src_hg_orellana",
+      "kind": "institution",
+      "title": "Laura Orellana Trinidad, '\"La mujer del porvenir\": raices intelectuales y alcances del pensamiento feminista de Hermila Galindo, 1915-1919', Signos historicos no. 5 (UAM-Iztapalapa, 2001), pp. 109-137 (read through p. 136, Spanish scholarly article): follows her from stenographer-teacher in Torreon (reyista, then maderista, then Constitutionalist) to Carranza's private secretary, shows that her Yucatan paper rested heavily on passages taken from August Bebel and John Stuart Mill (which she acknowledged in her defence), records the storm of denunciation her paper met, the Havana lectures, the December 1916 suffrage petition and the laughter of the deputies, and argues that her feminism cannot be separated from her backing for Carranza.",
+      "url": "https://revistas-colaboracion.juridicas.unam.mx/index.php/signos-historicos/article/download/21751/19380"
+    },
+    {
+      "id": "src_hg_cano",
+      "kind": "institution",
+      "title": "Gabriela Cano, 'Las feministas en campana: la primera mitad del siglo XX', Debate Feminista (UNAM) (read the sections on Galindo, Spanish scholarly article): says Galindo stated the case for women's political rights within liberal constitutionalism, that her petition to the 1917 Constituent Congress was one of only two proposals that put women's suffrage before it, and that she stood for deputy in the capital's fifth district, the first woman in Mexico to contest an elected office, apparently winning a majority at the polls but not being seated, with the stated aims of showing public demand for the vote and setting a precedent (Cano dates the contest to 1918; the Foreign Ministry, central bank and her own printed address say 1917; Cano's footnote also misprints her birth year as 1846).",
+      "url": "https://debatefeminista.cieg.unam.mx/index.php/debate_feminista/article/download/1536/1373/2564"
+    },
+    {
+      "id": "src_hg_tunon",
+      "kind": "institution",
+      "title": "Esperanza Tunon Pablos and Juan Ivan Martinez Ortega, 'La propuesta politico-feminista de Hermila Galindo: tensiones, oposiciones y estrategias', Estudios de Genero de El Colegio de Mexico 3(6), 2017 (read the biography and proposal sections, Spanish scholarly article): notes that her first congress paper was read in her absence by Cesar A. Gonzalez and the second by Elena Torres (she attended neither), that the second text was four times longer and mostly a defence against the charge of immorality, that her paper opened with biblical passages and praise of Governor Alvarado for the audience, and that her closeness to Carranza gave access to elite and state-funded platforms; also gives 1923 marriage and later years given to painting.",
+      "url": "https://www.redalyc.org/journal/5695/569560611001/569560611001.pdf"
+    },
+    {
+      "id": "src_hg_mm1917",
+      "kind": "archive",
+      "title": "Mujer Moderna no. 67 (Mexico City, 11 March 1917), p. 7: scan of the page with her printed address 'La Srita. Hermila Galindo se dirige a los CC. del 5o. Distrito Electoral' and a captioned portrait photograph 'Srita. Hermila Galindo' (page image read via Wikimedia Commons from the Centro de Estudios de Historia de Mexico Carso, Fondo LXVIII-2, carpeta 7, documento 265). Primary document published by her own weekly: she says the Constitution does not deprive women of the vote, that she accepted the candidacy in the fifth district, that habits and traditions were her strongest adversaries, and lists her programme. Her own statement, used only for the candidacy facts and the portrait caption.",
+      "url": "https://commons.wikimedia.org/wiki/File:Hermila_Galindo._Mujer_moderna._1917.tif"
+    },
+    {
+      "id": "src_hg_whit",
+      "kind": "press",
+      "title": "Indra Labardini Fragoso, 'The Internationalist Perspective of Hermila Galindo in La Doctrina Carranza y el acercamiento indolatino', Women and the History of International Thought blog, University of Oxford, 19 April 2023 (read in full): short, admiring post citing Valles Ruiz; describes her 1919 book as the first analysis of Mexican foreign policy by a woman, her March 1917 candidacy and her post as a cultural commissioner; adds nothing independent about her conduct beyond the book's arguments.",
+      "url": "https://whit.site.ox.ac.uk/article/internationalist-perspective-hermila-galindo-la-doctrina-carranza-y-el-acercamiento"
+    }
+  ],
+  "rows": {
+    "proactive_agency": {
+      "score": 72,
+      "confidence": 0.6,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_hg_banxico, src_hg_orellana, src_hg_cano, src_hg_mm1917 | 1909-1917 | institutional biography, two scholarly articles, her own printed address] She took down a critical 1909 speech in shorthand so that it could circulate, founded and directed the weekly Mujer Moderna from September 1915, sent a women's suffrage memorandum to the Constituent Congress in December 1916 (Cano: one of only two proposals that put women's suffrage before the Congress) and stood as a candidate for federal deputy although women had no recognised electoral rights. Three scholarly or institutional accounts and her own printed address agree on these acts. Her platform came with state patronage (lecture tours paid by the Constitutionalist government and governors, per Orellana and Tunon), so the credit is not wholly self-generated. SELF-CALIBRATION (agent): lowered from 74 / 0.64 (documented) because of the patronage context and one dominant biographical family for the 1909 episode."
+    },
+    "conflict_tolerance": {
+      "score": 66,
+      "confidence": 0.5,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_hg_orellana, src_hg_tunon, src_hg_banxico, src_hg_mm1917 | 1916-1917 | two scholarly articles, institutional biography, her own printed address] Her 1916 Yucatan paper on sex education and equality drew a storm of denunciation and the charge of immorality; she answered with a text four times as long and kept to her anticlerical positions; the deputies at Queretaro laughed at her petition (Orellana). Both congress texts were read out by other people in her absence, so her conduct under direct confrontation is not documented, and the denunciation is one episode retold across the institutional and scholarly accounts. SELF-CALIBRATION (agent): lowered from 72 / 0.60 because the evidence is one episode, read out by others."
+    },
+    "persuasiveness": {
+      "score": 62,
+      "confidence": 0.46,
+      "evidenceType": "inference",
+      "impact": "advantage",
+      "rationale": "[src_hg_banxico, src_hg_tunon, src_hg_orellana | 1914-1916 | institutional biography, two scholarly articles] The institutional biography says her welcome speech to Carranza in 1914 impressed him and led to her post; she gave six lectures in Havana; Tunon reads her congress paper, opened with biblical passages and praise of the governor, as written with its audience in mind. Her suffrage petition was rejected and her platform depended on one faction, and the evidence of persuasion is mostly access plus the authors' reading. SELF-CALIBRATION (agent): lowered from 66 / 0.52 (strong inference); concentration in one institutional biography and outcome ambiguity."
+    },
+    "independent_thinking": {
+      "score": 60,
+      "confidence": 0.46,
+      "evidenceType": "inference",
+      "impact": "dual_edged",
+      "rationale": "[src_hg_orellana, src_hg_cano, src_hg_tunon | 1915-1916 | three scholarly articles] She argued for sexual education, divorce and the vote against the consensus of the time, and Orellana says even fellow feminists attacked her; but she took long passages from Bebel and Mill (which she acknowledged) and tied her case to Carranza's faction, so independence of conclusion and borrowed argument are mixed. SELF-CALIBRATION (agent): lowered from 66 / 0.52 (strong inference); the borrowing is documented and the scholarly accounts largely follow one reading."
+    },
+    "impact_motivation": {
+      "score": 62,
+      "confidence": 0.48,
+      "evidenceType": "inference",
+      "impact": "advantage",
+      "rationale": "[src_hg_cano, src_hg_orellana, src_hg_mm1917, src_hg_banxico | 1915-1917 | two scholarly articles, her own printed address, institutional biography] Cano reports that her stated aims in standing for election were to show the public that many women wanted the vote and to leave a precedent; her printed programme begins with the interests of mothers and children; she wrote for the women's cause through a weekly she ran for four years. Scholars disagree on whether her backing for Carranza was instrumental (Macias, Soto, as summarised by Orellana) or principled (Orellana), and stated aims are partly her own words. SELF-CALIBRATION (agent): lowered from 68 / 0.54 (strong inference); motive is interpretive."
+    },
+    "risk_tolerance": {
+      "score": 56,
+      "confidence": 0.42,
+      "evidenceType": "inference",
+      "impact": "dual_edged",
+      "rationale": "[src_hg_banxico, src_hg_cano, src_hg_mm1917 | 1916-1919 | institutional biography, scholarly article, her own printed address] She stood for election in defiance of the electoral law, called the task dangerous in her own address, publicly defended sex education, and in 1919 published a book backing General Pablo Gonzalez, after which the central-bank biography says her relation with Carranza deteriorated. The costs are documented, but these are the same episodes counted under agency, and the sources do not say how much protection her Carranza connection gave her. SELF-CALIBRATION (agent): lowered from 62 / 0.48."
+    },
+    "planning_orientation": {
+      "score": 54,
+      "confidence": 0.4,
+      "evidenceType": "inference",
+      "impact": "advantage",
+      "rationale": "[src_hg_cano, src_hg_tunon | 1917-1918 | two scholarly articles] Cano says that from the first moments of her campaign she stated that her main purposes were to show public demand for the vote and to set a precedent, knowing the obstacles; Tunon describes carrying her feminist proposal through the Carranza platform as a strategy. A single stated aim and the authors' reading support a modest score. SELF-CALIBRATION (agent): lowered from 58 / 0.44."
+    }
+  },
+  "localization": {
+    "displayNames": {
+      "ko-KR": "에르밀라 갈린도"
+    }
+  },
+  "provenance": {
+    "createdAt": "2026-12-06T00:00:00Z",
+    "updatedAt": "2026-12-06T00:00:00Z",
+    "processedBy": "agent",
+    "notes": "portrait_preflight: PLAUSIBLE (Stage B, medium hold risk) / lead SURVIVED, improved: the lead was the CEHM Carso scan of Mujer Moderna no. 67 (Commons 'Hermila Galindo.tiff', a 713 x 1076 crop). I opened the full page scan (1189 x 1766, Commons) and read the printed caption 'Srita. Hermila Galindo' under the photograph and her printed address 'La Srita. Hermila Galindo se dirige a los CC. del 5o. Distrito Electoral' beside it, which fixes the sitter; the shipped file is a crop of photograph plus caption from the original TIFF (514 x 768, not resized). Rights: published in Mexico City 11 March 1917, photographer unnamed, so public domain in the United States by age (before 1931) and, on the Commons PD-Mexico basis (anonymous work, 100+ years), in Mexico; CAVEAT for lead: the holder (CEHM Carso) terms were not found and no item-level rights statement exists, so the Mexican limb rests on the Commons tag and the anonymous-work reasoning. The Commons crop file and the family-archive CC BY-SA files (Rosario Galindo Topete archive, uploader-asserted licence) were not used. Kind likeness (lifetime photograph, published in her own weekly). IDENTITY: Wikidata Q5741532 verified live 2026-12-06 (human, citizen of Mexico, born 2 June 1886, died 19 August 1954); its English description says 1896-1954, a typo against the birth statement and every biography read. REGION latin_america (Mexican precedent). ERA 20th_century (public career 1915-1920). KOREAN NAME transliteration only (no Korean Wikipedia article, no Wikidata ko label). ATTRIBUTION limited_but_usable: the main acts (weekly founded September 1915, 1916 paper, December 1916 petition, candidacy) are dated and documented by an institutional biography, three scholarly articles and her own printed address; her private conduct and motives rest on scholarly interpretation and her own statements. DISCREPANCIES not carded: candidacy year (her own address, central bank, Foreign Ministry and Oxford post say 1917; Cano says 1918), the weekly's founding day (15 vs 16 September 1915), whether she attended the Yucatan congresses (Orellana says she took part; Tunon says both texts were read out in her absence; carded as read in her absence), and the Cano footnote's misprinted birth year 1846. SOURCE FAMILIES: Banco de Mexico and Foreign Ministry pages are one family (Valles Ruiz biography); Oxford blog also cites Valles; independent behavioural families: Orellana, Cano, Tunon and Martinez (overlaps with Cano), her own 1917 address. SELF-CALIBRATION: all 7 rows lowered (score and confidence), 4 evidence types lowered, none raised. Macias (The Americas 1980) and the Valles Ruiz book were not opened; the Hemeroteca Nacional copy was not found. Not scored: her service as propagandist for the Carranza government (context in the independence and persuasion rows), her 1923 marriage and later painting."
+  },
+  "portrait": {
+    "status": "found",
+    "url": "/portraits/hermila-galindo-unknown-1917.jpg",
+    "width": 514,
+    "height": 768,
+    "source": "Photograph printed on p. 7 of the weekly Mujer Moderna no. 67 (Mexico City, 11 March 1917), directly above her address to the voters of the fifth electoral district and under the printed caption 'Srita. Hermila Galindo' (caption read on the page scan). The page scan is held by the Centro de Estudios de Historia de Mexico Carso (Fondo LXVIII-2, carpeta 7, documento 265) and was obtained as the 1189 x 1766 TIFF on Wikimedia Commons; the file here is a crop of the photograph and its caption from that scan, with no resizing and no upscaling.",
+    "license": "Public domain by age: first published in Mexico City on 11 March 1917 in a weekly she herself edited, so published before 1931 and public domain in the United States (and not restored by the URAA); the photographer is not named (anonymous work, more than 100 years after publication, which is the basis of the Commons PD-Mexico tag). Mexican status was not confirmed with the holder: the Carso Center's image-reuse terms and any item-level rights statement could not be found. The Commons template is not relied on alone.",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/File:Hermila_Galindo._Mujer_moderna._1917.tif",
+    "attribution": "Photographer unknown; Mujer Moderna no. 67, Mexico City, 11 March 1917, p. 7 (scan: Centro de Estudios de Historia de Mexico Carso, Fondo LXVIII-2, carpeta 7, documento 265, via Wikimedia Commons)",
+    "attributionUrl": "https://commons.wikimedia.org/wiki/File:Hermila_Galindo._Mujer_moderna._1917.tif",
+    "creator": "Unknown photographer (published in Mujer Moderna, directed by Hermila Galindo)",
+    "date": "1917 (published 11 March 1917)",
+    "kind": "likeness",
+    "sourcePageUrl": "https://commons.wikimedia.org/wiki/File:Hermila_Galindo._Mujer_moderna._1917.tif"
+  }
+}

@@ -1,0 +1,178 @@
+{
+  "schemaVersion": "candidate_v1",
+  "processingVersion": "scoring_rubric_v1",
+  "slug": "alice-masaryk",
+  "status": "evidence_approved",
+  "identity": {
+    "canonicalName": "Alice Masaryk",
+    "aliases": [
+      "Alice Garrigue Masaryk",
+      "Alice G. Masaryk",
+      "Alice Masaryková",
+      "Alice Garrigue Masaryková"
+    ],
+    "wikidataId": "Q468416",
+    "birthYear": 1879,
+    "deathYear": 1966,
+    "isLiving": false,
+    "era": "20th_century",
+    "nationalityCodes": [
+      "CZ"
+    ],
+    "regionCode": "central_europe"
+  },
+  "classification": {
+    "occupationIds": [
+      "scholar",
+      "educator",
+      "activist"
+    ],
+    "fieldIds": [
+      "social_reform",
+      "education",
+      "medicine"
+    ],
+    "impactDomains": [
+      "social",
+      "educational",
+      "medical"
+    ],
+    "tagIds": [
+      "organizer",
+      "founder",
+      "endured_imprisonment"
+    ],
+    "archetypeIds": [
+      "organizational_leader",
+      "social_influencer"
+    ],
+    "newTagProposals": []
+  },
+  "sources": [
+    {
+      "id": "src_alice_wikidata",
+      "kind": "wikidata",
+      "title": "Alice Masaryková (Q468416), verified live via the Wikidata API (2026-12-06): English label 'Alice Masaryková', description 'Czech social worker and politician (1879-1966)', instance of human, born 1879-05-03, died 1966-11-29, no Korean label. Orientation only; not used as support for any row.",
+      "url": "https://www.wikidata.org/wiki/Q468416"
+    },
+    {
+      "id": "src_alice_wwh",
+      "kind": "biography",
+      "title": "John Haag, 'Masaryk, Alice Garrigue (1879-1966)', Women in World History: A Biographical Encyclopedia (Gale; reproduced on Encyclopedia.com; read in full with its bibliography). CANONICAL SIGNIFICANCE SOURCE: eminent Czech sociologist and social activist; doctorate in philosophy at Charles University in 1903 (thesis on the English Magna Carta); residence at the University of Chicago Settlement in 1904-05; a leading role in creating the Sociological Section at Prague's Charles University in 1911; interrogated in 1915 and imprisoned in Vienna until 3 July 1916; president of the Czechoslovak Red Cross from February 1919 until the German invasion of March 1939; she asked Mary McDowell to send an American team that carried out a survey of Czechoslovak welfare, health and education systems; presided over the 1928 First International Conference of Social Work in Paris; first lady in place of her ill mother until 1935; exile after 1948 with Radio Free Europe broadcasts. Admiring reference biography that draws on Keith (1991), Mitchell (1980) and Zeman (1990). The entry's account of her mental health in 1939-41 is not used for any row.",
+      "url": "https://www.encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/masaryk-alice-garrigue-1879-1966"
+    },
+    {
+      "id": "src_alice_hegar",
+      "kind": "institution",
+      "title": "Rebecca L. Hegar, 'The Masaryks of Czechoslovakia: Contributions in Sociology, Social Welfare and Politics', Journal of Sociology and Social Welfare, vol. 40, no. 2 (June 2013), article 4 (peer-reviewed article, read in full from the publisher PDF). SCHOLARLY PERSPECTIVE: her Chicago settlement experience and 1904 article on Bohemians in Chicago; the 1915 arrest 'in her father's stead' and release after about eight months amid a letter campaign by American settlement leaders; work with Anna Berkovcova to establish the first school of social work, whom Berkovcova credited as its founder; her appointment by her father to a voluntary post directing the new Red Cross; the Prague social survey; the British Red Cross mission to Slovakia; her short service in the National Assembly after which she left to run the Red Cross; chairing the organising committee for the 1928 Paris conference. Peer-reviewed and critical of the Masaryk legacy in places, but drawn largely from Mitchell (1980), Skilling (2001) and Lovci (2003, 2007).",
+      "url": "https://scholarworks.wmich.edu/jssw/vol40/iss2/4"
+    },
+    {
+      "id": "src_alice_johnson",
+      "kind": "press",
+      "title": "Ian Willoughby, 'Letters bring to life prison experience of Alice Masaryk facing execution for treason during WWI', Radio Prague International, 26 August 2019 (interview with the editor-translator of 'Charlotte and Alice', the roughly 200 prison letters between Alice and her mother, read in full). Reports the October 1915 arrest during a search for her father's papers, her cell in Vienna with common criminals and political prisoners, her teaching English and German to cellmates, the censored letters, the commuted sentence and release attributed to a letter campaign and US State Department pressure, and the editor's judgement that prison changed her view of disadvantaged people. Interview with an editor who read the primary letters; the editor's psychological readings are not used.",
+      "url": "https://english.radio.cz/node/8122404"
+    },
+    {
+      "id": "src_alice_radio_svejnoha",
+      "kind": "press",
+      "title": "Ian Willoughby, 'Alice Masarykova', Radio Prague International, 2002 (feature built on an interview with a leading figure of the Czech Red Cross, read in full). Reports her switch from medicine to the arts faculty, teaching in Ceske Budejovice and Prague, wartime hands-on Red Cross care, election to the National Assembly, 1919 Red Cross founding and chairmanship for twenty years, temperance work from a social-consequences view, Mother's Day (1926) and the Red Cross Easter Silence, exile in 1939 and 1948, blindness after a stroke in 1959 and death in 1966. Spokesperson of the organisation she led, so admiring; gives nine months in prison where other sources give eight.",
+      "url": "https://english.radio.cz/node/8058789"
+    },
+    {
+      "id": "src_alice_radio_2001",
+      "kind": "press",
+      "title": "Alena Skodova, 'Prague commemorates the 35th anniversary of the death of the woman who founded the Czechoslovak Red Cross', Radio Prague International, 30 November 2001 (report with a Czech Red Cross officer, read in full). The officer says Alice put her own financial resources into the early Red Cross, that its first office was her own room, and that she was a long-serving member of the international Red Cross federation's Assembly of Delegates; her ashes were returned to Czechoslovakia in 1994. Organisation spokesperson, admiring and not independent.",
+      "url": "https://english.radio.cz/node/8045436"
+    },
+    {
+      "id": "src_alice_lany",
+      "kind": "institution",
+      "title": "Museum T. G. Masaryk Lany, 'Alice G. Masarykova (1879-1966)', Google Arts and Culture online exhibition (read in full). Gives her medical studies as the only woman among fifty students, her move to the arts faculty, her appointment to the National Assembly in October 1918, her 1 February 1919 formulation of Red Cross plans at the preparatory meeting and election as chairman, her work as first lady, the model social house for mothers and children she built at Lany, the cancelled 1939 US lecture tour and her death in a Czech retirement home in Chicago. Museum of the Masaryk family; admiring and partly overlapping with the other biographical sources.",
+      "url": "https://artsandculture.google.com/story/6QXRwjrI6_YoJw"
+    },
+    {
+      "id": "src_alice_hrad",
+      "kind": "institution",
+      "title": "Office of the President of the Czech Republic, 'Alice Masarykova' (entry quoted from the Libri reference work 'Who was who in our 20th century history', read in full). Short reference entry: sociological branch of the students' union (1911), internment in 1915-16, member of the Revolutionary National Assembly 1918-20 for the Slovak Club, chairman of the Czechoslovak Red Cross 1919-39, chair of the International Confederation of Social Work, emigration in 1948 and her 1950 memoir 'Childhood and Youth'. Reference note; used for dates only.",
+      "url": "https://www.hrad.cz/en/president-of-the-cr/former-presidents/tomas-garrigue-masaryk/interesting-references/alice-masarykova"
+    }
+  ],
+  "rows": {
+    "impact_motivation": {
+      "score": 72,
+      "confidence": 0.54,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_alice_wwh, src_alice_hegar, src_alice_radio_2001, src_alice_lany | 1904-1939 | reference biography, peer-reviewed article, Red Cross spokesperson report, museum exhibition] Her documented work is aimed at social welfare: a year in residence at the Chicago settlement, the 1911 lecture series on urban social problems, the Red Cross she led from 1919 and its Prague social survey. Hegar describes the Red Cross post as voluntary, and a Red Cross officer says the first office was her own room and that she put her own money into it (organisation voice, not independent). CONCENTRATION AND SELF-CALIBRATION (agent): lowered from 76 / 0.60 to 72 / 0.54 because the encyclopedia, Hegar and the museum all draw on the same admiring biographical lineage and the self-funding detail comes from the organisation she led."
+    },
+    "proactive_agency": {
+      "score": 68,
+      "confidence": 0.54,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_alice_wwh, src_alice_hegar, src_alice_lany | 1911-1919 | reference biography, peer-reviewed article, museum exhibition] She helped create the Sociological Section at Charles University in 1911 with its public lecture series; while barred from teaching in 1916-18 she worked with Anna Berkovcova on the first school of social work (Hegar says Berkovcova, who headed it, credited her as founder; sources differ on the date and on who led); in early 1919 she helped shape the new Red Cross and convened the council behind the Prague survey; and she built a model social house at Lany. Much of this was shared work, and Hegar says her father appointed her to the Red Cross post. SELF-CALIBRATION (agent): lowered from 72 / 0.58 to 68 / 0.54 for shared credit and for the family position behind the Red Cross appointment."
+    },
+    "persistence": {
+      "score": 64,
+      "confidence": 0.5,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_alice_wwh, src_alice_hegar, src_alice_johnson, src_alice_radio_svejnoha | 1915-1960 | reference biography, peer-reviewed article, press interview, Red Cross spokesperson report] She held the unpaid Red Cross presidency for about twenty years, kept preparing the social work school while barred from teaching, and after emigrating in 1948 made Radio Free Europe broadcasts (1950-54) and founded the Masaryk Publications Trust in 1960 despite failing health (reference biography). The 1915-16 imprisonment shows endurance under duress, but the letters editor's reading of her state of mind is not used. SELF-CALIBRATION (agent): lowered from 68 / 0.55 to 64 / 0.50 because endurance in prison is not the same as goal persistence and the later-life evidence rests on one reference biography."
+    },
+    "collaboration": {
+      "score": 68,
+      "confidence": 0.52,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_alice_wwh, src_alice_hegar, src_alice_lany | 1916-1932 | reference biography, peer-reviewed article, museum exhibition] She asked Mary McDowell of the Chicago settlement to send an American team to help survey Czechoslovak welfare services, convened public, university and religious leaders and foreign agencies for the Prague survey, invited a British Red Cross mission to Slovakia, worked with Berkovcova on social work training, and chaired the organising committee for the 1928 Paris conference (Hegar). CONCENTRATION (agent): lowered from 70 / 0.55 to 68 / 0.52 because the items come mainly from Hegar and the encyclopedia, which share Mitchell (1980) and Crawford (1921) as underlying sources."
+    },
+    "planning_orientation": {
+      "score": 62,
+      "confidence": 0.46,
+      "evidenceType": "inference",
+      "impact": "advantage",
+      "rationale": "[src_alice_hegar, src_alice_lany | 1919-1928 | peer-reviewed article, museum exhibition] She began the Red Cross with a social survey of Prague, formulated its plans at the 1 February 1919 preparatory meeting (museum) and chaired the 1926-27 organising committee for the 1928 conference (Hegar). No source describes how she planned. CONCENTRATION (agent): lowered from 66 / 0.50 strong inference to 62 / 0.46 inference because only one scholarly article and one admiring museum page carry the claim."
+    },
+    "leadership_drive": {
+      "score": 60,
+      "confidence": 0.42,
+      "evidenceType": "inference",
+      "impact": "advantage",
+      "rationale": "[src_alice_hegar, src_alice_wwh, src_alice_hrad | 1919-1932 | peer-reviewed article, reference biography, reference entry] She led the Red Cross from 1919 to 1939, was elected president of the 1928 Paris conference and presided at the 1932 Frankfurt conference, and left the National Assembly soon to concentrate on the Red Cross (Hegar). Hegar also says her father appointed her to the Red Cross post, so the sources show leadership roles held and used rather than sought. SELF-CALIBRATION (agent): lowered from 66 / 0.48 to 60 / 0.42 for outcome bias and the appointed nature of the main role."
+    },
+    "persuasiveness": {
+      "score": 58,
+      "confidence": 0.38,
+      "evidenceType": "inference",
+      "impact": "advantage",
+      "rationale": "[src_alice_hegar, src_alice_wwh | 1919-1928 | peer-reviewed article, reference biography] Hegar says she often secured international philanthropic support for local institutions (citing a 1921 newspaper report), the encyclopedia has her persuading the Chicago settlement to send a survey team, and she opened and closed the 1928 conference as its elected president. No source reports what she said or how audiences responded. SELF-CALIBRATION (agent): lowered from 60 / 0.42 to 58 / 0.38 because the claim is indirect and rests mainly on one article."
+    }
+  },
+  "provenance": {
+    "createdAt": "2026-12-06T00:00:00Z",
+    "updatedAt": "2026-12-06T00:00:00Z",
+    "processedBy": "agent",
+    "notes": "portrait_preflight: PLAUSIBLE (Stage B grade plausible; lead = ÖNB 'Frauen in Bewegung' record, Wiener Bilder 6 Feb 1921, as listed in Commons File:Alice Masaryková 1921.jpg) / LEAD PARTLY SURVIVED: same holder record, different image. I opened the ÖNB record (fraueninbewegung.onb.ac.at/node/2605): it carries two images with captions 'Alice Masaryk, Wiener Bilder, 6. Februar 1921' and 'Alice Masaryk, Wiener Bilder, 25. Mai 1924' (ÖNB 399908-D.Neu-Per), no photographer and no item-level rights text. The Commons 1921 file (1878 x 2500, uploaded 4 April 2026, tagged PD-old-70 for an unknown author) is a crop of the library's 333 x 558 derivative enlarged about five times, so it is an upscale and was not used; the 1921 picture also appears to be an earlier-life photograph. The shipped file is the library's own 333 x 465 derivative of the 25 May 1924 page image, unaltered. IDENTITY: the library caption names her; the face is consistent with a separate 1910s portrait on Commons (File:Masarykova-Photo.jpg) and with the other image on the same record; the 1929 press photo with her father was too small to compare. KIND likeness. HOLDER TERMS READ (Wayback copy of onb.ac.at/en/use): the ÖNB asserts no copyright user rights of its own and expressly agrees to reuse at web resolution, requests a picture credit and source link, says third-party rights are for the user to clear; the Google-scan restriction does not apply to this record. The ANNO scan of the issue (anno.onb.ac.at) is behind a security check and was not opened, so the printed caption on the page itself was not seen; sitter identity rests on the ÖNB caption. AGE-ONLY PATH: first publication documented as Wiener Bilder, Vienna, 25 May 1924 (documented by the ÖNB caption; earlier publication of the underlying photograph is not excluded); jurisdictions Austria (source) and United States; creator and death year unknown (uncredited); US: published before 1 January 1931; Austria: anonymous work published 1924, a 70-year term would have ended in 1994, before the 1996 US restoration date, so nothing was restored. Caveat: no holder rights statement on the item, and commercial reproduction questions go to the ÖNB service. REGION central_europe (Czech precedent Dvorak, Kafka). ERA 20th_century. Nationality CZ. COMPOSITION: scholar/educator/activist; her National Assembly service (1918-20) and her father's presidency are context only and unscored; the Red Cross, social work school and sociology are the defining contributions. KO NAME: no Korean Wikipedia article or Wikidata ko label exists; 앨리스 마사리크 is a transliteration (flagged). ATTRIBUTION: attributable (extensive institutional record plus 200 published prison letters). CANONICAL SIGNIFICANCE SOURCE: Haag, 'Masaryk, Alice Garrigue', Women in World History (Encyclopedia.com). PERSPECTIVES: reference biography; peer-reviewed article (Hegar 2013); interview with the editor of her prison letters; Red Cross spokespeople (self-interested); museum exhibition; presidential-office reference entry. NON-SELF BEHAVIOURAL SOURCES: Haag, Hegar, Johnson interview; none is her own memoir, though Hegar and Haag rest on Mitchell (1980), a compilation partly of her own words and friends' recollections. CONTRADICTIONS: prison eight months (Haag, Hegar) versus nine (Red Cross officer); sentence commuted from death to 12 years appears only in the Radio Prague interviews and is not repeated; Red Cross office 'appointed by her father' (Hegar) versus 'appointed' (Haag) versus 'elected chair after the 1 February 1919 preparatory meeting' (museum); social work school 1918 (several) versus later date in a peace-women database; Haag's 1930 International Red Cross executive committee versus the officer's Assembly of Delegates (neither used). The 1939-41 hospitalisation described by Haag and the museum is private health information and is not scored or quoted. No adversarial biography was found. SELF-CALIBRATION: all 7 rows lowered after a concentration and calibration pass (see handback). RAISES: none. Wikipedia not used. Not opened: Mitchell 1980, Skilling 2001, Lovci 2003/2007, Berglund 2011, McDowell 1930."
+  },
+  "localization": {
+    "displayNames": {
+      "ko-KR": "앨리스 마사리크"
+    }
+  },
+  "portrait": {
+    "status": "found",
+    "url": "/portraits/alice-masaryk-wiener-bilder-1924.jpg",
+    "width": 333,
+    "height": 465,
+    "source": "Photographic portrait of Alice Masaryk reproduced in the Vienna illustrated weekly Wiener Bilder, issue of 25 May 1924 (Austrian National Library shelfmark 399908-D.Neu-Per), shown on the 'Frauen in Bewegung 1848-1938' person record 'Masaryk, Alice' whose caption names her. The file is the library's own 333 x 465 web derivative, unaltered and not upscaled. The photographer is not credited.",
+    "license": "Public domain by age: an anonymous photograph published in Vienna in 1924 (before 1931 for United States purposes; the Austrian term for an anonymous or simple photograph published in 1924 ended long before 1996). The Austrian National Library states that it asserts no copyright user rights of its own over content it makes available online and agrees to reuse at the resolution shown on the web, with a request for a credit line; third-party rights are for the user to clear and none was found.",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "attribution": "Alice Masaryk, Wiener Bilder, 25 May 1924, photographer not credited; Austrian National Library (ÖNB 399908-D.Neu-Per), Frauen in Bewegung 1848-1938.",
+    "attributionUrl": "https://fraueninbewegung.onb.ac.at/node/2605",
+    "creator": "Unknown photographer (published in Wiener Bilder, Vienna)",
+    "date": "1924 (issue of 25 May 1924)",
+    "kind": "likeness",
+    "sourcePageUrl": "https://fraueninbewegung.onb.ac.at/node/2605"
+  }
+}

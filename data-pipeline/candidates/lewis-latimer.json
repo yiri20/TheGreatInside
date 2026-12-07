@@ -1,0 +1,210 @@
+{
+  "schemaVersion": "candidate_v1",
+  "processingVersion": "scoring_rubric_v1",
+  "slug": "lewis-latimer",
+  "status": "evidence_approved",
+  "identity": {
+    "canonicalName": "Lewis Latimer",
+    "aliases": [
+      "Lewis Howard Latimer",
+      "Lewis H. Latimer"
+    ],
+    "wikidataId": "Q732229",
+    "birthYear": 1848,
+    "deathYear": 1928,
+    "isLiving": false,
+    "era": "19th_century",
+    "nationalityCodes": [
+      "US"
+    ],
+    "regionCode": "north_america"
+  },
+  "classification": {
+    "occupationIds": [
+      "inventor",
+      "engineer"
+    ],
+    "fieldIds": [
+      "engineering",
+      "technology"
+    ],
+    "impactDomains": [
+      "technological",
+      "engineering",
+      "innovation",
+      "social"
+    ],
+    "tagIds": [
+      "innovator",
+      "self_taught",
+      "overcame_adversity",
+      "advocate"
+    ],
+    "archetypeIds": [
+      "technical_innovator"
+    ],
+    "newTagProposals": []
+  },
+  "sources": [
+    {
+      "id": "src_latimer_wikidata",
+      "kind": "wikidata",
+      "title": "Lewis Howard Latimer (Q732229), verified live via the Wikidata API (2026-12-05): English label 'Lewis Howard Latimer', description 'American inventor (1848-1928)', Korean label 루이스 하워드 래티머, instance of human, born 1848-09-04, died 1928-12-11, citizenship United States. Orientation only; not used as support for any row.",
+      "url": "https://www.wikidata.org/wiki/Q732229"
+    },
+    {
+      "id": "src_latimer_rutgers",
+      "kind": "institution",
+      "title": "Bayla Singer, 'Inventing a Better Life: Latimer's Technical Career' (with the project's introduction), in the Latimer resource of the Thomas A. Edison Papers, Rutgers University (scholarly essay drawing on Latimer's own 1911 logbook, letters, drawings and his wife's 1882 diary; read in full). CANONICAL SIGNIFICANCE SOURCE: self-taught draftsman at a Boston patent firm; first patent 1874; moved to Bridgeport in 1879 and joined Hiram Maxim's U.S. Electric Lighting Company, where three of his inventions were patented, including the 1882 process for manufacturing carbon filaments, and many unpatented improvements to lamp-making equipment; sent to London in 1882; settled about 1885 with the Edison companies, working in engineering and then the legal department, testifying in patent cases; wrote the 1890 book Incandescent Electric Lighting; founding member of the Edison Pioneers (1918). Cautions that his claim to have drawn Bell's telephone application is unverified in Bell's papers or the patents and that it is not known how much of his work the company adopted. Scholarly and careful, partly built on his own recollections.",
+      "url": "https://edison.rutgers.edu/resources/latimer/inventing-a-better-life-latimer-s-technical-career"
+    },
+    {
+      "id": "src_latimer_ethw",
+      "kind": "institution",
+      "title": "IEEE Engineering and Technology History Wiki, 'Lewis Latimer' (professional-society biography, read in full): born in Chelsea, Massachusetts, in 1848 to formerly enslaved parents; Union Navy 1864-65; office boy then draftsman at a Boston patent firm; hired by Hiram Maxim; eight U.S. patents; Edison companies and the Board of Patent Control; the 1890 book; the Edison Pioneers' 1928 obituary testimonial calling him a versatile man, a linguist and the only member of colour. Summary source; the dates for his years with Edison differ from the Rutgers essay.",
+      "url": "https://ethw.org/Lewis_Latimer:_An_Edison_Pioneer"
+    },
+    {
+      "id": "src_latimer_uspto",
+      "kind": "institution",
+      "title": "U.S. Patent and Trademark Office, 'Bringing Light to All: Lewis Latimer' by Bill Lincicome (Journeys of Innovation series, read in full), with comments from the chair of the Lewis Latimer House Museum board (a descendant) and its director: his childhood and age-falsified Navy enlistment, self-taught drafting, the Maxim and Edison years, the 1882 filament patent, the London factory where staff resented a Black supervisor, the 1890 book, teaching drawing and English at the Henry Street Settlement, support for the White Rose Mission and a message to the 1895 National Conference of Colored Men. Admiring institutional feature that relies on the museum's account; its claim that Bell filed hours before a rival is not repeated here.",
+      "url": "https://www.uspto.gov/learning-and-resources/journeys-innovation/historical-stories/bringing-light-all"
+    },
+    {
+      "id": "src_latimer_ieee",
+      "kind": "press",
+      "title": "IEEE Spectrum, 'Lewis H. Latimer: A Life of Lightbulb Moments' by Willie D. Jones, 25 October 2023 (read in full), drawing on Rayvon Fouche, Black Inventors in the Age of Segregation (Johns Hopkins University Press, 2003): self-teaching of drafting at night, the London factory run in nine months despite worker resistance, short jobs and wallpaper hanging after 1882, his role as lead witness in Edison patent cases, and Fouche's view that his views on race and respectability were close to Booker T. Washington's. Engineering-magazine profile; some dates (Edison hire in 1888, retirement in 1922) differ from the Rutgers essay.",
+      "url": "https://spectrum.ieee.org/lewis-latimer-history-lightbulb-moments"
+    },
+    {
+      "id": "src_latimer_lemelson",
+      "kind": "institution",
+      "title": "Lemelson-MIT Program, 'Lewis Latimer' (inventor profile, read): the 1882 patent for manufacturing carbon filaments, the book, the 2006 Hall of Fame induction, and the plain statement that Latimer did not invent the light bulb but a process that made carbon filaments more practical and affordable. Short summary; it wrongly calls the 1918 Edison Pioneers an Edison research team.",
+      "url": "https://lemelson.mit.edu/resources/lewis-latimer"
+    },
+    {
+      "id": "src_latimer_nihf",
+      "kind": "award_body",
+      "title": "National Inventors Hall of Fame, 'Lewis Latimer' (inductee page, read; inducted 2006): durable carbon filament for electric light bulbs, U.S. Patent No. 252,386; Navy service; drawings for Bell's first telephone application (stated without qualification); plants set up in the United States, Canada and England; patent investigator and expert witness for the Edison company. Award-body copy used only for the patent number and induction year.",
+      "url": "https://www.invent.org/inductees/lewis-latimer"
+    },
+    {
+      "id": "src_latimer_aps",
+      "kind": "institution",
+      "title": "American Physical Society, APS News Back Page, 'Lewis Latimer: The Shadow Behind the Light Bulb' by Garrett R. Williams (March 2021, read in full): says the records on Latimer are scarce and in poor agreement about his relation to Edison and Maxim, that sources differ on his scientific role, and that the 1890 book was widely read; used as the counter-voice on how firmly his contributions are documented. Student-written society essay, interpretive.",
+      "url": "https://www.aps.org/apsnews/2021/03/the-back-page"
+    },
+    {
+      "id": "src_latimer_crisis",
+      "kind": "press",
+      "title": "The Crisis (NAACP monthly), vol. 28 no. 2, June 1924, 'The Horizon' column, p. 76-77, item on the fiftieth wedding anniversary of Mr. and Mrs. Lewis H. Latimer of Flushing (Internet Archive scan from microfilm; OCR text and the printed page read): a short contemporary biographical note saying he learned mechanical drawing at Crosby and Gould, worked on drawings connected with Bell telephone patent applications made by the firm, was draughtsman and secretary to Hiram Maxim, joined the Edison General Electric Company in 1885 and its legal department until 1911, then practised as an engineer and patent solicitor, served on the gunboat Massasoit, and was the only colored member of the Edison Pioneers; also the printed caption of the photograph used as the portrait. Contemporary community press item written in his lifetime; short and laudatory.",
+      "url": "https://archive.org/details/sim_crisis_1924-06_28_2"
+    }
+  ],
+  "rows": {
+    "mastery_orientation": {
+      "score": 70,
+      "confidence": 0.54,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_latimer_rutgers, src_latimer_ieee, src_latimer_uspto, src_latimer_ethw | 1865-1890 | scholarly essay, engineering magazine, institutional feature, society biography] Four sources agree that he taught himself mechanical drawing while an office boy, by watching the firm's draftsmen, buying drafting tools and practising after work; he later learned the whole of lamp manufacture, taught himself enough French to run a lamp installation in Montreal, and was chosen to revise and update a standard book on incandescent lighting in 1890. The early self-teaching details trace back to his own reminiscences. SELF-CALIBRATION (agent): lowered from 74 / 0.58 to 70 / 0.54 because the origin story is largely self-reported and repeated across sources."
+    },
+    "cross_domain_range": {
+      "score": 66,
+      "confidence": 0.5,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_latimer_rutgers, src_latimer_uspto, src_latimer_ieee, src_latimer_ethw | 1880-1924 | scholarly essay, institutional feature, engineering magazine, society biography] Documented activity beyond engineering: a May 1880 paper to the Bridgeport Scientific Society arguing that art and science are closely related, published poems and short prose, a comedy staged in 1900, music (the flute), a moderate knowledge of French and German (per a reference letter quoted by Rutgers), and the Edison Pioneers' 1928 obituary calling him versatile and a linguist. These are modest amateur pursuits beside a full technical career. SELF-CALIBRATION (agent): lowered from 70 / 0.55 to 66 / 0.50 because several details rest on family-held papers and a museum account."
+    },
+    "adaptability": {
+      "score": 66,
+      "confidence": 0.5,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_latimer_rutgers, src_latimer_ieee, src_latimer_ethw | 1864-1890 | scholarly essay, engineering magazine, society biography] A career that moved from the Navy to a patent office, to a machine shop in Bridgeport, to field installation work in New York, Philadelphia, Montreal and London, and after the 1882 return to a period of short jobs (the Rutgers essay says the firms and dates conflict; IEEE adds wallpaper hanging) before settling with the Edison companies, where he moved from engineering to the legal department. The sequence of moves is documented; how deliberately he chose each is not. SELF-CALIBRATION (agent): lowered from 70 / 0.56 to 66 / 0.50 because the post-1882 years are poorly documented and the sources disagree on dates."
+    },
+    "proactive_agency": {
+      "score": 64,
+      "confidence": 0.5,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_latimer_ieee, src_latimer_uspto, src_latimer_rutgers | 1866-1906 | engineering magazine, institutional feature, scholarly essay] He approached his employers with sketches to ask for the draftsman's post; in 1902, after a Black school-board member was removed in Brooklyn, he wrote and circulated a petition (Rutgers essay, quoting his own note that the mayor only acknowledged it); he taught mechanical drawing at the Henry Street Settlement in 1906 and supported the White Rose Mission. Some items rest on his papers read by one scholar. SELF-CALIBRATION (agent): lowered from 68 / 0.54 to 64 / 0.50 because the promotion story is told in his later accounts."
+    },
+    "impact_motivation": {
+      "score": 62,
+      "confidence": 0.46,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_latimer_rutgers, src_latimer_uspto | 1895-1906 | scholarly essay, institutional feature] The Rutgers essay documents his 1895 letter to the National Conference of Colored Men, the 1902 petition, his philanthropy and his teaching at the Henry Street Settlement, and reads his inventions as aimed at improving daily life; the USPTO feature adds the museum's view that he saw credit for the greater good. The motivation reading is the authors' and the museum's interpretation, not his stated reason for any invention. SELF-CALIBRATION (agent): lowered from 66 / 0.52 to 62 / 0.46 because the stated motivation is an interpretation by the museum and one essay."
+    },
+    "achievement_drive": {
+      "score": 58,
+      "confidence": 0.42,
+      "evidenceType": "inference",
+      "impact": "advantage",
+      "rationale": "[src_latimer_rutgers, src_latimer_uspto | 1880-1898 | scholarly essay, institutional feature] The Rutgers essay describes 'unhesitating professional aspiration' and records that he kept working on an elevator improvement, pitching it to Westinghouse, General Electric and Otis as late as 1898, without result; the USPTO feature says he did not seek fame or money and deflected credit. The two sources point in somewhat different directions. SELF-CALIBRATION (agent): lowered from 66 / 0.50 strong_inference to 58 / 0.42 inference because the aspiration claim is one author's reading and the museum account partly contradicts it."
+    },
+    "creative_originality": {
+      "score": 60,
+      "confidence": 0.46,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_latimer_rutgers, src_latimer_ethw, src_latimer_lemelson | 1874-1910 | scholarly essay, society biography, inventor profile] Several patents on unrelated problems (a railway water closet 1874, carbon filaments 1882, an arc-lamp globe support, an 1886 cooling and disinfecting apparatus, a hat-locking rack 1895, a lamp fixture 1910) and many unpatented improvements to lamp-making equipment; the Rutgers essay says it is not known how much the company adopted and the Lemelson page says he did not invent the light bulb itself. SELF-CALIBRATION (agent): lowered from 64 / 0.50 to 60 / 0.46 because the extent of adoption and of his sole credit are uncertain."
+    },
+    "persistence": {
+      "score": 60,
+      "confidence": 0.42,
+      "evidenceType": "inference",
+      "impact": "advantage",
+      "rationale": "[src_latimer_uspto, src_latimer_ieee, src_latimer_rutgers | 1882-1898 | institutional feature, engineering magazine, scholarly essay] After his employer's company took credit for the filament work, he obtained a patent on his own process in 1882 (the museum chair's account, USPTO); after the London contract ended he went through short jobs before steady work with Edison; and he kept pitching his elevator design for years (Rutgers). The setback reading comes from a descendant of the family. SELF-CALIBRATION (agent): lowered from 64 / 0.48 to 60 / 0.42."
+    },
+    "detail_orientation": {
+      "score": 58,
+      "confidence": 0.4,
+      "evidenceType": "inference",
+      "impact": "advantage",
+      "rationale": "[src_latimer_ieee, src_latimer_rutgers | 1866-1890 | engineering magazine, scholarly essay] The magazine calls his drawings exquisite and the Rutgers essay notes the large body of signed drawings and the lucid technical description in his book; this is praise of work product by admiring writers, and a draftsman's trade makes some precision expected. SELF-CALIBRATION (agent): lowered from 62 / 0.44 to 58 / 0.40."
+    },
+    "collaboration": {
+      "score": 58,
+      "confidence": 0.42,
+      "evidenceType": "inference",
+      "impact": "advantage",
+      "rationale": "[src_latimer_rutgers, src_latimer_ieee, src_latimer_ethw | 1876-1928 | scholarly essay, engineering magazine, society biography] He worked closely with Maxim, with the Edison legal team and with colleagues who wrote warm letters to him (Rutgers), and the Edison Pioneers' 1928 obituary calls him genial; he was the lead witness in company patent cases. The sources describe relationships and roles rather than specific joint decisions. SELF-CALIBRATION (agent): lowered from 62 / 0.46 to 58 / 0.42."
+    },
+    "aesthetic_sensitivity": {
+      "score": 60,
+      "confidence": 0.42,
+      "evidenceType": "inference",
+      "impact": "advantage",
+      "rationale": "[src_latimer_rutgers, src_latimer_ieee, src_latimer_uspto | 1880-1900 | scholarly essay, engineering magazine, institutional feature] He wrote poems and plays, played the flute, argued in 1880 that art and science are related, and described the lamp as beautifying everything it shines on; the magazine says his drawings were of an artistic quality. These support an artistic interest, but no source documents sustained work in the arts. SELF-CALIBRATION (agent): lowered from 64 / 0.46 to 60 / 0.42."
+    }
+  },
+  "doNotCopyKeys": [],
+  "localization": {
+    "displayNames": {
+      "ko-KR": "루이스 하워드 래티머"
+    }
+  },
+  "portrait": {
+    "status": "found",
+    "url": "/portraits/lewis-latimer-the-crisis-1924.jpg",
+    "width": 461,
+    "height": 610,
+    "source": "Photograph of Mr. and Mrs. Lewis H. Latimer, printed on p. 76 of The Crisis (New York, NAACP), vol. 28 no. 2, June 1924, with the printed caption 'MR. AND MRS. LATIMER' beside the item on their fiftieth wedding anniversary (Lewis H. Latimer of Flushing, New York); Internet Archive microfilm scan sim_crisis_1924-06_28_2, page image 2391 x 3730. The file is a 461 x 610 pixel crop of the standing man only, cut from the native-resolution page image; not resized and not upscaled; halftone and microfilm grain are visible.",
+    "license": "Public domain in the United States: first published in New York in June 1924 in a periodical carrying an NAACP copyright notice; the 95-year term for works published in 1924 expired on 1 January 2020; photographer unnamed; the Internet Archive item states no rights of its own",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "attribution": "Photographer unknown; printed in The Crisis, June 1924, p. 76 (Internet Archive scan of the microfilm; cropped to the male sitter, Lewis H. Latimer, then aged 75).",
+    "attributionUrl": "https://archive.org/details/sim_crisis_1924-06_28_2",
+    "creator": "Unknown photographer (published by The Crisis Publishing Company, New York)",
+    "date": "1924 (published June 1924; photograph made shortly before, about the couple's fiftieth anniversary)",
+    "kind": "likeness",
+    "sourcePageUrl": "https://archive.org/details/sim_crisis_1924-06_28_2"
+  },
+  "provenance": {
+    "createdAt": "2026-12-05T00:00:00Z",
+    "updatedAt": "2026-12-05T00:00:00Z",
+    "processedBy": "agent",
+    "notes": "portrait_preflight (Stage B): PLAUSIBLE; the lead (The Crisis, June 1924 couple photograph, via Commons) SURVIVED, re-verified at the periodical itself: I opened the Internet Archive microfilm PDF, found the photograph on printed p. 76 with the caption 'MR. AND MRS. LATIMER' directly below it, and read the OCR of the item naming Mr. and Mrs. Lewis H. Latimer of Flushing; the standing man is Latimer (aged 75) and the file is cropped to him from the native 2391 x 3730 page image (no upscaling). Rights basis is the underlying periodical, not the scan: first published June 1924 in New York (US source country and US), masthead 'copyrighted by the NAACP', photographer unnamed, term for 1924 works expired 1 Jan 2020; the Internet Archive item has no rights field and its terms page and HathiTrust (403) could not be read (not bypassed). Caveats: low-resolution halftone from microfilm; couple photograph cropped; caption identification is the periodical's own. The NPS 1919 inscribed print (unknown photographer, hedged 'we believe' public-domain wording) was not used. Evidence: rows are modest (11 rows, all 0.38-0.54 confidence); several biographical details come from Latimer's own recollections as read by one scholar (Rutgers Edison Papers), and sources disagree on dates (Edison hire 1884/85/88; retirement 1922/24); his claim to have drawn Bell's telephone application is unverified in Bell's papers."
+  }
+}
