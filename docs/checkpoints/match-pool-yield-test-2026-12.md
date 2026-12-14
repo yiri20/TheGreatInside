@@ -296,3 +296,34 @@ second chance for anyone here.
 
 Trial files (ledgers, sources, first-pass and final rows, scripts) are kept outside the repository, in the
 session group's shared notes folder.
+
+## Part 3: repeatability check
+
+### 3.1 Pre-registration
+
+Written and committed before the second scorers ran, after the owner asked for this check. Parts 1 and 2
+are unchanged, and the first run stays the test result: nothing here rescues or demotes anyone.
+
+**Design.** One fresh scorer per person, on the same model (`claude-sonnet-5-5`), given byte-identical
+copies of the first scorer's five inputs (brief, redacted rubric, attribute sheet, source list, ledger) in
+a new folder. No new research, no sight of the first rows, no mention of eligibility or of a second
+scoring. The same validation, access audit and single run of `evaluateMatchEligibility` apply. A scorer
+that fails to save its final rows is resumed to finish, never replaced.
+
+**Measures.** Per person: the eligibility verdict in both runs, and rows, high-confidence rows and
+coverage. Across rows: the share of attributes scored by both runs out of those scored by either, and for
+shared attributes the mean absolute difference in score and in confidence and how often both fall on the
+same side of 0.5 confidence.
+
+**How it will be read.** D is the number of people, out of 8, whose verdict differs between the runs.
+
+| Outcome | Reading |
+|---|---|
+| D = 0 | The verdicts repeat. The first result stands as stated, still limited by its size. |
+| D = 1 | Mostly repeatable. Read the yield as the range of the two runs. |
+| D >= 2 | Scoring variation is large next to the gate margins. The first test cannot support a decision on a programme by itself; scoring consistency is the thing to look at next. |
+
+The second run's eligible count, E2, is also put through the table in 1.5, to show whether that reading
+would have been the same. It does not replace the first. The check measures only scoring variation: the
+ledgers, and any gap or slant in them, are identical in both runs, and two runs give a rough picture of the
+spread, not an estimate of it.
