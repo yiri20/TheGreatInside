@@ -153,8 +153,7 @@ files; `peopleIndex.generated.ts` 1.17 MB; static pages 2046. Vercel retention, 
 
 **Source links**: 223 unique URLs: 211 x 200, 12 x 403 (britannica.com 4, loc.gov 3, europepmc.org 2, dawn.com, chemistryviews.org, nytimes.com: bot walls, not
 bypassed), **0 broken**, no 404/429/5xx/timeouts.
-**Scoring lock** (run after the implementation commit): see the PR description for the committed-vs-disk result; before commit, 1177 prior files checked,
-**0 flagged**, legacy 22 covered, **0 flagged**.
+**Scoring lock**, run after the implementation commit `ee6d7ba`: **1207** committed candidate files checked (committed = on disk), **0 flagged**; legacy 22 covered, **0 flagged**.
 
 ## Process notes
 
