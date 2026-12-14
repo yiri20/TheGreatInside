@@ -364,3 +364,117 @@ Repeat scoring took about 0.73M context tokens (86k-98k each).
 
 No threshold, matching rule, roster file or production score changed. This does not show that the gates are
 wrong, or which of the two scorings is closer to right.
+
+## Part 4: where the two scorings read the instructions differently
+
+Exploratory and written after both runs. No new research or scoring; only the saved rows, rationales and
+correction notes. Causes were assigned by one reader. This can show where the two scorers parted, not which
+of them was right, and not that any change of wording would help. Nothing in the rubric, thresholds,
+matching, roster data or scores is changed.
+
+### 4.1 What differed
+
+* 179 traits were scored by at least one run, 162 by both.
+* **17 were scored in only one run** (5 first only, 12 repeat only). All 17 are below 0.5, so they do not
+  enter the high-confidence count; they do add rows and coverage.
+* **24 of the 162 (15%) fall on opposite sides of 0.5.** All 24 carry different evidence types: 23
+  `strong_inference` against `inference`, 1 `documented` against `inference`.
+* Across all 341 final rows of both runs, 131 of 133 `strong_inference` rows and all 79 `documented` rows
+  are at 0.5 or above, and none of the 129 `inference` rows. So the 0.5 line is in practice the choice of
+  evidence type.
+* The objective test in section 10 (two or more distinct facts) does not decide these: in all 24 the
+  lower-rated row itself cites two or more episodes and sources.
+* Each run was the higher one 12 times. 12 splits were already there after the first pass; 12 were opened
+  by the lowering steps.
+* In 19 of the 24 the higher scorer had also flagged the row in a lowering step, and in 15 of those left it
+  at exactly 0.50.
+
+### 4.2 Causes
+
+| Group | Splits | What was read differently | Wording involved |
+|---|---|---|---|
+| A. One source or mostly self-report | 12 | Both see the weakness. One trims and keeps `strong_inference`; the other relabels `inference`. | Scoring instruction step 2 ("how many genuinely independent behavioral source families support this claim?", "LOWER where justified (no blanket ceiling)") and step 3. Neither says when a trim must change the type. |
+| B. Indirect reading | 5 | The same facts read as a pattern, or as a plausible but not directly evidenced reading. | Rubric section 2, "most plausible explanation is the trait" (`strong_inference`) against "plausible-but-not-directly-evidenced reading" (`inference`); section 3, "not squarely on-point". |
+| C. Counter-evidence | 3 | Contrary facts treated as tempering the trait, or as leaving it unresolved. | Rubric section 5, "lower `confidence` to reflect genuine unresolved conflict" against "When irreducibly unresolved: lower `confidence` into the 0.20-0.49 band". |
+| D. Shared credit | 2 | How much a shared achievement weakens the row. | Step 3, "shared-credit inflation"; the rubric gives no rule. |
+| E. Different episodes counted | 1 | One scorer drew on an episode the other did not. | No specific wording. |
+| F. Files do not show why | 1 | Same episodes and sources, and no note on the lower side. | Unknown. |
+
+For six of the lower ratings no correction note exists (they were set at first pass), so their group rests
+on the rationale's wording alone: three of the five in B (including two of Yukawa's), one each in C, E and
+F. Section 3 already says "When in doubt, score the lower band"; it did not settle these.
+
+| Person | A | B | C | D | E | F | Total |
+|---|---|---|---|---|---|---|---|
+| Gibran | 2 | | 1 | | 1 | | 4 |
+| Kamal-ol-molk | | | | 1 | | | 1 |
+| Hendrix | | 1 | | | | | 1 |
+| Keita | 1 | | | | | | 1 |
+| Yukawa | 1 | 3 | | | | | 4 |
+| Nishi | 2 | | 1 | | | | 3 |
+| Collins | 5 | 1 | | | | | 6 |
+| Graham | 1 | | 1 | 1 | | 1 | 4 |
+
+By trait, no single one stands out. Seven split twice (achievement drive, adaptability, ambiguity
+tolerance, autonomy need, discipline, leadership drive, resourcefulness) and ten split once (analytical
+rigor, conflict tolerance, deep focus, detail orientation, impact motivation, independent thinking,
+proactive agency, risk tolerance, social assertiveness, systems abstraction).
+
+| Person | Trait | Confidence, first / repeat | Episodes cited by both | Group |
+|---|---|---|---|---|
+| Gibran | deep focus | 0.50 / 0.45 | 3 of 3 | A |
+| Gibran | adaptability | 0.50 / 0.45 | 2 of 3 | E |
+| Gibran | achievement drive | 0.50 / 0.40 | 2 of 4 | A |
+| Gibran | autonomy need | 0.50 / 0.40 | 2 of 4 | C |
+| Kamal-ol-molk | proactive agency | 0.45 / 0.55 | 2 of 3 | D |
+| Hendrix | ambiguity tolerance | 0.45 / 0.55 | 3 of 4 | B |
+| Keita | resourcefulness | 0.45 / 0.50 | 3 of 3 | A |
+| Yukawa | systems abstraction | 0.45 / 0.55 | 3 of 5 | B |
+| Yukawa | risk tolerance | 0.35 / 0.50 | 2 of 2 | B |
+| Yukawa | ambiguity tolerance | 0.30 / 0.50 | 2 of 4 | B |
+| Yukawa | autonomy need | 0.45 / 0.66 | 3 of 4 | A |
+| Nishi | social assertiveness | 0.38 / 0.50 | 2 of 6 | A |
+| Nishi | leadership drive | 0.50 / 0.45 | 2 of 5 | A |
+| Nishi | conflict tolerance | 0.40 / 0.50 | 3 of 5 | C |
+| Collins | achievement drive | 0.52 / 0.48 | 3 of 4 | A |
+| Collins | discipline | 0.50 / 0.45 | 2 of 5 | A |
+| Collins | adaptability | 0.55 / 0.45 | 2 of 5 | A |
+| Collins | leadership drive | 0.55 / 0.45 | 2 of 6 | B |
+| Collins | analytical rigor | 0.40 / 0.50 | 2 of 5 | A |
+| Collins | detail orientation | 0.38 / 0.50 | 2 of 4 | A |
+| Graham | independent thinking | 0.55 / 0.45 | 2 of 10 | C |
+| Graham | discipline | 0.45 / 0.50 | 3 of 3 | A |
+| Graham | impact motivation | 0.50 / 0.40 | 3 of 3 | F |
+| Graham | resourcefulness | 0.50 / 0.38 | 2 of 2 | D |
+
+### 4.3 The two changed verdicts
+
+* **Yukawa (not eligible, then eligible).** Coverage passed both times. The high-confidence count went from
+  10 to 14 against a gate of 12, entirely from four splits, all higher in the repeat: systems abstraction,
+  risk tolerance and ambiguity tolerance (B) and autonomy need (A).
+* **Graham (eligible, then not).** Two gates failed in the repeat, and either alone would have done it.
+  High-confidence rows went from 13 to 11: down on independent thinking (C), impact motivation (F) and
+  resourcefulness (D), up on discipline (A). Coverage went from 0.655 to 0.599 against 0.6, which is not a
+  confidence split: the repeat did not score analytical rigor, and removed persuasiveness in its lowering
+  step ("rested on one self-reported recruitment episode"). Either row would have restored coverage.
+
+### 4.4 A wording change to test (proposal only)
+
+Groups A to D are cases where the instructions say a weakness matters but not what it does to the evidence
+type. A candidate sentence for the lowering steps:
+
+> When a row is flagged for one source family, mainly self-report, an indirect reading, counter-evidence or
+> shared credit, decide the evidence type before the number: it stays `strong_inference` only if at least
+> two episodes show the behaviour directly and they come from at least two independent source families, not
+> all the person's own account. Otherwise it is `inference`, below 0.50.
+
+How it could be tested, before any adoption:
+
+1. Register the wording, measures and pass mark in advance.
+2. Use **new** ledgers. These eight were used to write the sentence and cannot test it.
+3. Score each ledger twice under the current wording and twice under the proposed one.
+4. Compare the share of shared traits on opposite sides of 0.5 (here 15%) and agreement on evidence type.
+   Do not choose the wording by how many people it makes eligible.
+5. If agreement improves, run the simulation and sensitivity checks the project requires for a scoring
+   change. The sentence would likely move some confidences down, and the 114 already eligible people were
+   not scored with it.
