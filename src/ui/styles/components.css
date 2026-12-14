@@ -1804,3 +1804,11 @@ details > summary:focus-visible {
 .tgi-explorer__count { margin: 0; }
 .tgi-explorer__directory { color: var(--tgi-accent); }
 .tgi-explorer__directory:hover { color: var(--tgi-accent-hover); }
+/* Full rows: the list grows 6, 18, 30, ... (two columns up to 640px comes from
+   .tgi-results-discovery-grid). */
+@media (min-width: 641px) {
+  .tgi-explorer__grid.tgi-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+@media (min-width: 1200px) {
+  .tgi-explorer__grid.tgi-grid { grid-template-columns: repeat(6, minmax(0, 1fr)); }
+}

@@ -157,3 +157,16 @@ test("works from the keyboard", async ({ page }) => {
   await expect(more).toHaveCount(0);
   await expect(explorer(page).locator(".tgi-personcard__link").nth(shown)).toBeFocused();
 });
+
+for (const [width, columns] of [[768, 3], [1280, 6]] as const) {
+  test(`fills whole rows at ${width}px`, async ({ page }) => {
+    await page.setViewportSize({ width, height: 900 });
+    await page.goto(resultsUrl("en-US"), { waitUntil: "networkidle" });
+    const tops = await cards(page).evaluateAll((els) => els.map((el) => Math.round(el.getBoundingClientRect().top)));
+    for (let i = 0; i < tops.length; i += columns) expect(new Set(tops.slice(i, i + columns)).size).toBe(1);
+    expect(new Set(tops).size).toBe(tops.length / columns);
+    await assertNoHorizontalOverflow(page);
+    expect(await assertNoClippedElements(page)).toEqual([]);
+    await explorer(page).screenshot({ path: `test-artifacts/screenshots/results/en-US/explorer-${width}.png` });
+  });
+}

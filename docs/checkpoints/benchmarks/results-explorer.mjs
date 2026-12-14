@@ -71,7 +71,16 @@ for (const locale of ["en-US", "ko-KR"]) {
           for (const e of list.getEntries()) window.__long = Math.max(window.__long, e.duration);
         }).observe({ type: "longtask", buffered: true });
       });
-      await page.goto(url, { waitUntil: "networkidle" });
+      await page.goto(url, { waitUntil: "load" });
+      // "networkidle" alone can fire mid-parse on a busy machine, and an event
+      // sent before React has attached would measure nothing: wait for the load
+      // event and for hydration, then let late requests and tasks finish.
+      await page.waitForFunction(() => {
+        const nav = performance.getEntriesByType("navigation")[0];
+        const input = document.querySelector("#explore input[type=search]");
+        return nav.loadEventEnd > 0 && (!input || Object.keys(input).some((k) => k.startsWith("__reactProps")));
+      });
+      await page.waitForTimeout(1500);
       loads.push(
         await page.evaluate(() => {
           const nav = performance.getEntriesByType("navigation")[0];
