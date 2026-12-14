@@ -1,5 +1,7 @@
 # Match-pool yield test: deeper research on 8 recently added people (2026-12)
 
+**Result: 4 of 8 eligible, exactly on the pre-registered threshold and dependent on a single scored row. See Part 2.**
+
 ## Part 1: pre-registration
 
 Written and committed before any research or scoring. It tests option C of
@@ -176,3 +178,121 @@ With eight people the yield is very uncertain (4 of 8 is compatible with a true 
 
 Reported per person: rows, high-confidence share and average, coverage, eligibility, sources, episodes,
 tool calls, tokens and wall time.
+
+## Part 2: results
+
+Written after the single eligibility run. Part 1 above is unchanged.
+
+### 2.1 Result
+
+**4 of 8 eligible.** Under the rule in 1.5 that reads as "a deepening programme is worth planning".
+
+**The verdict is fragile: it sits exactly on the threshold.** Kahlil Gibran passes coverage with no
+margin (0.606 against 0.6; removing any one row would fail him). Without any one of his 20 rows the count
+would be 3, and the same rules would read "keep the pool as it is": only Yukawa among the five
+non-eligible would then meet both the row and coverage gates.
+
+| Person | Need / editions | Rows now -> new | High-confidence rows (share) | High-confidence average | Coverage | Eligible | Fails on |
+|---|---|---|---|---|---|---|---|
+| Kahlil Gibran | West Asia / wide | 5 -> 20 | 17 (85%) | 0.640 | 0.606 | **yes** | |
+| Kamal-ol-molk | West Asia / modest | 5 -> 16 | 8 (50%) | 0.614 | 0.477 | no | rows, coverage, high-confidence count |
+| Jimi Hendrix | contemporary / wide | 5 -> 26 | 18 (69%) | 0.652 | 0.775 | **yes** | |
+| Salif Keita | contemporary / modest | 8 -> 16 | 13 (81%) | 0.600 | 0.474 | no | rows, coverage |
+| Hideki Yukawa | East Asia / wide | 7 -> 21 | 10 (48%) | 0.652 | 0.632 | no | high-confidence count |
+| Nishi Amane | East Asia / modest | 8 -> 26 | 14 (54%) | 0.620 | 0.778 | **yes** | |
+| Michael Collins | building / wide | 6 -> 20 | 12 (60%) | 0.559 | 0.585 | no | coverage |
+| Katharine Graham | building / modest | 13 -> 22 | 13 (59%) | 0.606 | 0.655 | **yes** | |
+
+* Median rows went from 6.5 to 20.5 (3.2 times). Every person gained rows.
+* Current live records, for comparison: none eligible, coverage 0.15 to 0.38, high-confidence rows 3 to 10.
+* Documentation level did not separate the outcomes: 2 of 4 eligible among widely documented people and
+  2 of 4 among the less documented. Each representation need had 1 of 2.
+* Margins: Gibran 0 rows to spare; Graham 1 high-confidence row to spare; Collins about 1 row short.
+* The four failures are not one kind: two are still short on breadth (16 rows), one only on coverage, one
+  only on the high-confidence count.
+
+### 2.2 What the two lowering steps did (descriptive, not pre-registered)
+
+No eligibility was computed on first-pass rows. These are counts from the scorers' two saved files.
+
+| Person | Rows first pass -> final | Rows lowered | Rows that fell below 0.5 confidence |
+|---|---|---|---|
+| Kahlil Gibran | 21 -> 20 | 14 | 0 |
+| Kamal-ol-molk | 17 -> 16 | 16 | 3 |
+| Jimi Hendrix | 26 -> 26 | 11 | 0 |
+| Salif Keita | 16 -> 16 | 16 | 2 |
+| Hideki Yukawa | 22 -> 21 | 16 | 4 |
+| Nishi Amane | 27 -> 26 | 23 | 1 |
+| Michael Collins | 21 -> 20 | 17 | 0 |
+| Katharine Graham | 23 -> 22 | 14 | 2 |
+
+Yukawa had 14 rows at 0.5 or above after the first pass and 10 after the two steps, so for this person the
+source-concentration check and calibration pass account for the miss on the high-confidence count (12).
+
+### 2.3 Effort
+
+Tokens are each subagent's context size when it finished, the figure the harness reports. Total tokens
+processed are far higher, because every tool call re-reads the context, and were not measured.
+
+| Person | Sources cited | Episodes | Research tool calls | Research minutes | Research tokens | Scoring tokens | Scoring minutes |
+|---|---|---|---|---|---|---|---|
+| Kahlil Gibran | 29 | 74 | 82 | 8.3 | 174k | 87k | 1.5 |
+| Kamal-ol-molk | 18 | 53 | 79 | 9.4 | 233k | 86k | 1.3 |
+| Jimi Hendrix | 44 | 91 | 100 | 8.0 | 188k | 93k | 1.7 |
+| Salif Keita | 49 | 80 | 151 | 9.7 | 211k | 89k | 1.2 |
+| Hideki Yukawa | 14 | 66 | 88 | 6.6 | 321k | 85k | 1.5 |
+| Nishi Amane | 14 | 89 | 92 | 7.6 | 151k | 87k | 1.4 |
+| Michael Collins | 27 | 88 | 91 | 8.5 | 208k | 95k | 1.5 |
+| Katharine Graham | 34 | 116 | 103 | 8.6 | 186k | 97k | 1.2 |
+
+At this yield, one newly eligible person takes about two researched people. These ledgers are much deeper
+than those of Sessions 18-19 (53-116 episodes against 23-45). The cohorts differ, so the lower yield here
+(4 of 8 against 8 of 10) is not a like-for-like comparison.
+
+### 2.4 Checks
+
+* Rows: all 8 final sets passed validation (known attributes, no duplicates, episode references exist, no
+  row added or value raised after the first pass).
+* Spot check: 16 episodes against their sources. 14 held as written. Two held in substance with one wrong
+  detail: Nishi Amane E66 says "lectured" where the source says an essay was published; Salif Keita E52
+  says fighters "had served" Qaddafi where the interview transcript says they "fought against" him. No
+  episode was removed. Neither changes an outcome (Keita fails on rows and coverage).
+* Rubric: no `strong_inference` row rests on a single episode. The five scores of 85 or more are
+  `documented` and cite 5 to 8 sources. No row infers a diagnosis or private condition.
+* Access: tool calls in all 16 transcripts were listed. No researcher or scorer read the repository or
+  another person's folder. Each scorer read its brief and four files and wrote two.
+
+### 2.5 Deviations from the pre-registration
+
+* Salif Keita's two episodes were spot-checked after scoring, not before: the first check ran before that
+  ledger had arrived.
+* Five scorers (Gibran, Hendrix, Yukawa, Nishi, Collins) hit the account's usage limit after writing both
+  output files; only their closing reply was lost. They were not resumed or re-run.
+* No ledger reached the intended stop, "new sources stop adding episodes". All were cut short by the
+  90-call safety stop (some overran it, Keita to about 150) or the session's shared allowance of 200 web
+  searches. More research might add rows.
+* Some researchers read PDF copies that the fetch tool had saved outside their folders (their own
+  fetches), and one also downloaded two public PDFs into its folder.
+* Subagents load the project's `CLAUDE.md` and memory index automatically. Neither states a gate value,
+  but "told nothing about eligibility" applies to the prompts and files, not to that background.
+
+### 2.6 What this does not establish
+
+* How repeatable the scoring is. Each ledger was scored once, and two of the four passes are within one
+  row of failing.
+* A yield for all 786: the sample was stratified toward representation needs, and 4 of 8 is compatible
+  with roughly 16% to 84%.
+* That any trial profile is ready to publish. Most pages were read as fetch-tool extracts, nothing had a
+  lead review, and the trial rows should not be copied into `data-pipeline/candidates/`.
+* Anything about match quality. No matching, threshold, candidate or roster file changed, and any
+  promotion would need recalibration, simulation and sensitivity runs first.
+
+### 2.7 Suggested next step
+
+Planning, not running, a deepening programme is what the pre-registered rule supports. The cheapest thing
+that would firm up the verdict is a separately registered repeatability check: fresh scorers on these same
+eight frozen ledgers (about the scoring effort in 2.3, no new research), reported as agreement, not as a
+second chance for anyone here.
+
+Trial files (ledgers, sources, first-pass and final rows, scripts) are kept outside the repository, in the
+session group's shared notes folder.
