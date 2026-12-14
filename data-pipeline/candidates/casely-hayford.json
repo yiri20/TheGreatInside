@@ -1,0 +1,174 @@
+{
+  "schemaVersion": "candidate_v1",
+  "processingVersion": "scoring_rubric_v1",
+  "slug": "casely-hayford",
+  "status": "evidence_approved",
+  "identity": {
+    "canonicalName": "J. E. Casely Hayford",
+    "aliases": ["Casely Hayford", "Joseph Ephraim Casely Hayford", "Ekra-Agyeman"],
+    "wikidataId": "Q327522",
+    "birthYear": 1866,
+    "deathYear": 1930,
+    "isLiving": false,
+    "era": "20th_century",
+    "nationalityCodes": ["GH"],
+    "regionCode": "sub_saharan_africa"
+  },
+  "classification": {
+    "occupationIds": ["lawyer", "editor", "writer", "political_activist"],
+    "fieldIds": ["law", "journalism", "literature", "politics"],
+    "impactDomains": ["social", "literary", "historical"],
+    "tagIds": ["founder", "organizer", "advocate", "cross_disciplinary"],
+    "archetypeIds": ["social_influencer", "institution_builder"],
+    "newTagProposals": []
+  },
+  "sources": [
+    {
+      "id": "src_casely_wikidata",
+      "kind": "wikidata",
+      "title": "J. E. Casely Hayford (Q327522), verified live via the Wikidata API: human, born 29 September 1866, died 11 August 1930. Orientation only; not used as support for any row.",
+      "url": "https://www.wikidata.org/wiki/Q327522"
+    },
+    {
+      "id": "src_casely_wikipedia",
+      "kind": "wikipedia",
+      "title": "Wikipedia, 'J. E. Casely Hayford'. Orientation only; not used as support for any row.",
+      "url": "https://en.wikipedia.org/wiki/J._E._Casely_Hayford"
+    },
+    {
+      "id": "src_casely_eluwa",
+      "kind": "institution",
+      "title": "Gabriel I. C. Eluwa, 'The Colonial Office and the Emergence of the National Congress of British West Africa', PhD thesis, Michigan State University, 1967 (scan read in the biographical, founding, London delegation, Legislative Council and later-session passages). CANONICAL SIGNIFICANCE SOURCE: calls Casely Hayford the dominant personality behind the Congress, while crediting Dr Akiwande Savage of Nigeria with the idea; also records shortcomings (self-confidence that ignored needed allies, weak branch organisation) and critics who called his conduct opportunist.",
+      "url": "https://d.lib.msu.edu/etd/39851"
+    },
+    {
+      "id": "src_casely_ewb",
+      "kind": "biography",
+      "title": "Encyclopedia of World Biography, 'J. E. Casely Hayford', as published on Encyclopedia.com: journalism posts, law studies, education schemes, land-bill opposition, books and the Congress, which it says lacked mass support.",
+      "url": "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/j-e-casely-hayford"
+    },
+    {
+      "id": "src_casely_innertemple",
+      "kind": "institution",
+      "title": "The Inner Temple, 'Joseph Ephraim Casely Hayford' (Celebrating Diversity at the Bar): call to the Bar in 1896, journalism, the 1911 land protest and the Legislative Council.",
+      "url": "https://www.innertemple.org.uk/celebrating-diversity-at-the-bar/joseph-ephraim-casely-hayford/"
+    },
+    {
+      "id": "src_casely_quarcoopome",
+      "kind": "institution",
+      "title": "S. S. Quarcoopome, 'The Politics and Nationalism of A. W. Kojo Thompson, 1924-1944', Research Review (University of Ghana), new series vol. 7, 1991: the split from the Aborigines' Rights Protection Society, opposition to the Congress, and Casely Hayford's later regret at having refused a legislative nomination.",
+      "url": "https://d.lib.msu.edu/asrvns/95"
+    },
+    {
+      "id": "src_casely_ferris",
+      "kind": "biography",
+      "title": "William H. Ferris, 'The African Abroad', vol. 2 (New Haven: Tuttle, Morehouse & Taylor, 1913): captioned portrait of Casely Hayford and a short contemporary notice of him as barrister and author.",
+      "url": "https://archive.org/details/africanabroadorh02ferr/page/n330"
+    }
+  ],
+  "rows": {
+    "leadership_drive": {
+      "score": 74,
+      "confidence": 0.66,
+      "evidenceType": "documented",
+      "impact": "advantage",
+      "rationale": "[src_casely_eluwa, src_casely_ewb, src_casely_quarcoopome | 1912-1930 | doctoral thesis, reference biography, journal article] Leadership of the West African congress idea passed to him; he convened and founded the Congress with others, later presided over it and remained its main source of energy until his death, after which it lapsed. He conceded the first presidency to T. Hutton Mills."
+    },
+    "proactive_agency": {
+      "score": 70,
+      "confidence": 0.6,
+      "evidenceType": "documented",
+      "impact": "advantage",
+      "rationale": "[src_casely_eluwa, src_casely_ewb | 1888-1921 | doctoral thesis, reference biography] Concrete initiatives: sounding out leading people in the other colonies about a conference, writing to Dr Savage in November 1918 to urge action, gathering letters from chiefs after the 1921 setback, and helping start newspapers and education schemes."
+    },
+    "persistence": {
+      "score": 70,
+      "confidence": 0.58,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_casely_eluwa, src_casely_ewb | 1897-1930 | doctoral thesis, reference biography] The congress idea was pursued from before the First World War to its 1920 inauguration and then through sessions up to 1929-30, despite the rejection of its London petition; his opposition to colonial land bills began in 1897 and continued in 1911-1913. The continuity is documented; the thesis supplies most of the detail."
+    },
+    "cross_domain_range": {
+      "score": 74,
+      "confidence": 0.64,
+      "evidenceType": "documented",
+      "impact": "advantage",
+      "rationale": "[src_casely_eluwa, src_casely_ewb, src_casely_innertemple | 1885-1930 | doctoral thesis, reference biography, professional body] Sustained work as teacher-principal, newspaper editor, barrister, author of legal-political studies and a novel, and legislator, with output in each."
+    },
+    "conflict_tolerance": {
+      "score": 68,
+      "confidence": 0.58,
+      "evidenceType": "documented",
+      "impact": "dual_edged",
+      "rationale": "[src_casely_eluwa, src_casely_quarcoopome | 1912-1921 | doctoral thesis, journal article] In April 1921 he attacked Nana Ofori Atta I at length and by name in the Legislative Council over the chief's opposition to the Congress; he and his supporters had also broken with the older leadership of the Aborigines' Rights Protection Society. The thesis records the bitterness this carried."
+    },
+    "impact_motivation": {
+      "score": 66,
+      "confidence": 0.5,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_casely_eluwa, src_casely_ewb | 1903-1929 | doctoral thesis, reference biography] Books, speeches and organised campaigns repeatedly aimed at representation, land rights and African education. Much of the statement of purpose is his own writing as summarised by others, so confidence is limited."
+    },
+    "independent_thinking": {
+      "score": 58,
+      "confidence": 0.42,
+      "evidenceType": "inference",
+      "impact": "advantage",
+      "rationale": "[src_casely_eluwa, src_casely_ewb | 1888-1911 | doctoral thesis, reference biography] He argued that Gold Coast institutions already embodied representative government and criticised uncritical adoption of European customs. He drew openly on Blyden and the thesis calls his views fairly representative of his circle."
+    },
+    "persuasiveness": {
+      "score": 56,
+      "confidence": 0.4,
+      "evidenceType": "inference",
+      "impact": "advantage",
+      "rationale": "[src_casely_eluwa | 1920-1921 | doctoral thesis] He drew delegates from four colonies into one conference and obtained letters and declarations from chiefs backing the Congress, but the London petition was rejected and the thesis says some letters may have been prompted by him. Admirers' praise of his oratory is not counted."
+    },
+    "adaptability": {
+      "score": 58,
+      "confidence": 0.46,
+      "evidenceType": "strong_inference",
+      "impact": "dual_edged",
+      "rationale": "[src_casely_quarcoopome, src_casely_eluwa | 1925-1927 | journal article, doctoral thesis] After boycotting under the 1925 constitution he came to regret refusing a nomination, praised a colleague who had fought from within, and re-entered the council as an elected member. Critics read such moves as opportunism."
+    },
+    "collaboration": {
+      "score": 54,
+      "confidence": 0.4,
+      "evidenceType": "inference",
+      "impact": "dual_edged",
+      "rationale": "[src_casely_eluwa, src_casely_quarcoopome | 1912-1925 | doctoral thesis, journal article] He worked with Dr Savage and colleagues in four colonies and ceded the first presidency to an elder colleague, yet split from the older Society leadership and failed to bring many chiefs along."
+    },
+    "planning_orientation": {
+      "score": 40,
+      "confidence": 0.4,
+      "evidenceType": "inference",
+      "impact": "risk",
+      "rationale": "[src_casely_eluwa | 1920-1929 | doctoral thesis] The thesis faults the failure to consult widely before sending the London delegation, says little was done to create the conditions for a united West Africa, and says he paid scarcely any attention to branch organisation. One author's judgement."
+    }
+  },
+  "localization": {
+    "displayNames": {
+      "ko-KR": "케이슬리 헤이퍼드"
+    }
+  },
+  "portrait": {
+    "status": "found",
+    "url": "/portraits/casely-hayford-unknown-1913.jpg",
+    "width": 690,
+    "height": 989,
+    "source": "Photograph of Casely Hayford in barrister's wig and gown (photographer not named), top right of a four-portrait plate captioned 'Casely Hayford, Esq., Barrister-at-Law, Secundi, Africa, Author of Gold Coast Native Institutions' in William H. Ferris, The African Abroad, vol. 2 (New Haven, 1913); Library of Congress copy scanned by the Internet Archive. Cropped from the plate scan, not upscaled.",
+    "license": "Presumed public domain in the United States: published there in 1913 (before 1931). Photographer uncredited, so the position in other countries is inferred from age and is not a conclusive determination.",
+    "licenseUrl": "https://archive.org/details/africanabroadorh02ferr",
+    "attribution": "Photographer unknown; plate in W. H. Ferris, The African Abroad, vol. 2 (1913); Library of Congress copy via the Internet Archive",
+    "attributionUrl": "https://archive.org/details/africanabroadorh02ferr/page/n330",
+    "creator": "Unknown photographer",
+    "date": "before 1913 (published 1913)",
+    "kind": "likeness",
+    "sourcePageUrl": "https://archive.org/details/africanabroadorh02ferr/page/n330"
+  },
+  "provenance": {
+    "createdAt": "2026-12-07T00:00:00Z",
+    "updatedAt": "2026-12-07T00:00:00Z",
+    "processedBy": "agent",
+    "notes": "Portrait preflight STRONG; lead survived. Plate page viewed: printed caption under the top-right portrait names him; the other three sitters on the plate were cropped out. Rights rest on the 1913 US publication, not on the scan; IA item metadata says NOT_IN_COPYRIGHT; the scanning library's terms page was not opened. Canonical name uses the common initials form (frozen entry: 'Casely Hayford'). Congress idea is credited to Dr Akiwande Savage, leadership to Casely Hayford. Date of his election as municipal member for Sekondi conflicts (1926 vs September 1927) and is not carded. BlackPast refused the fetch (403) and is not used. Korean name is a transliteration."
+  }
+}

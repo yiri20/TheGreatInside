@@ -1,0 +1,153 @@
+{
+  "schemaVersion": "candidate_v1",
+  "processingVersion": "scoring_rubric_v1",
+  "slug": "eloisa-diaz-insunza",
+  "status": "evidence_approved",
+  "identity": {
+    "canonicalName": "Eloísa Díaz Insunza",
+    "aliases": ["Eloísa Díaz", "Eloisa Diaz Insunza", "Eloísa Díaz Inzunza"],
+    "wikidataId": "Q5367262",
+    "birthYear": 1866,
+    "deathYear": 1950,
+    "isLiving": false,
+    "era": "20th_century",
+    "nationalityCodes": ["CL"],
+    "regionCode": "latin_america"
+  },
+  "classification": {
+    "occupationIds": ["physician", "teacher"],
+    "fieldIds": ["medicine", "education"],
+    "impactDomains": ["medical", "educational", "social"],
+    "tagIds": ["advocate", "organizer", "field_researcher"],
+    "archetypeIds": ["institution_builder", "social_influencer"],
+    "newTagProposals": []
+  },
+  "sources": [
+    {
+      "id": "src_ediaz_wikidata",
+      "kind": "wikidata",
+      "title": "Wikidata entry for Eloísa Díaz (Q5367262): Chilean physician, born 25 June 1866, died 1 November 1950. Identity check only.",
+      "url": "https://www.wikidata.org/wiki/Q5367262"
+    },
+    {
+      "id": "src_ediaz_mc_bio",
+      "kind": "institution",
+      "title": "Memoria Chilena (National Library of Chile), 'Eloísa Díaz Insunza (1866-1950)', presentation of her life and public work",
+      "url": "https://www.memoriachilena.gob.cl/602/w3-article-636811.html"
+    },
+    {
+      "id": "src_ediaz_mc_labor",
+      "kind": "institution",
+      "title": "Memoria Chilena (National Library of Chile), 'The public work of Eloísa Díaz Insunza', with quotations from her school inspection reports",
+      "url": "https://www.memoriachilena.gob.cl/602/w3-article-92520.html"
+    },
+    {
+      "id": "src_ediaz_salas",
+      "kind": "institution",
+      "title": "G. Salas, H. Scholten, L. Guerra-Labbé, J. Ramos-Vera and E. Pardo-González, 'Eloísa Díaz: between medicine, psychology and education', Revista Médica de Chile 147 (2019), 499-504",
+      "url": "https://revistamedicadechile.cl/index.php/rmedica/article/view/7160"
+    },
+    {
+      "id": "src_ediaz_donoso",
+      "kind": "institution",
+      "title": "Alejandro Donoso Fuentes, 'Dr. Eloísa Díaz Insunza (1866-1950) and the comprehensive health of Chilean schoolchildren', Andes Pediátrica 95 (2024), 319-324",
+      "url": "https://andespediatrica.cl/index.php/rchped/article/download/5207/4888/41306"
+    },
+    {
+      "id": "src_ediaz_zanelli",
+      "kind": "biography",
+      "title": "Luisa Zanelli López, 'University women: Eloísa Díaz Insunza', chapter of a 1917 book on Chilean women, digitised by Memoria Chilena",
+      "url": "https://www.memoriachilena.gob.cl/archivos2/pdfs/MC0076796.pdf"
+    },
+    {
+      "id": "src_ediaz_uchile",
+      "kind": "institution",
+      "title": "University of Chile, 'Eloísa Díaz Insunza', page in its series on distinguished figures",
+      "url": "https://uchile.cl/presentacion/historia/grandes-figuras/otras-figuras-ilustres/eloisa-diaz-insunza"
+    }
+  ],
+  "rows": {
+    "persistence": {
+      "score": 72,
+      "confidence": 0.6,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_ediaz_zanelli, src_ediaz_donoso, src_ediaz_mc_bio | 1881-1925 | 1917 biography, journal article, national library biography] She entered medical school in 1881 as its first woman student, attended classes accompanied by her mother and was placed behind a screen in anatomy lessons (Donoso), finished the course and qualified in January 1887, and then stayed with school health work from 1898 for more than two decades. A 1917 writer says she overcame prejudice and obstacles put in her way to make her give up. Family support for her studies is also recorded."
+    },
+    "proactive_agency": {
+      "score": 72,
+      "confidence": 0.58,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_ediaz_zanelli, src_ediaz_mc_labor, src_ediaz_salas, src_ediaz_donoso | 1899-1912 | 1917 biography, national library account, two journal articles] As inspector she went beyond reporting conditions: she proposed dispensaries, a society to protect schoolchildren and a reorganised school medical service (1899-1901), and a 1917 account records that in 1912 she set up a meal canteen at one school with her own money. The proposals are known mainly from her own reports as read by later authors; the canteen comes from one contemporary writer."
+    },
+    "impact_motivation": {
+      "score": 70,
+      "confidence": 0.56,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_ediaz_mc_labor, src_ediaz_donoso, src_ediaz_salas, src_ediaz_zanelli | 1898-1924 | national library account, two journal articles, 1917 biography] She set aside gynaecological work to inspect public schools, pressed repeatedly for food, light, air and medical care for poor pupils, and also worked in anti-tuberculosis and anti-alcohol associations. The sustained work is well recorded; her stated aims, which include a concern about the vigour of the national population, come from her own reports."
+    },
+    "analytical_rigor": {
+      "score": 66,
+      "confidence": 0.5,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_ediaz_salas, src_ediaz_donoso | 1886-1905 | two journal articles] Her graduation thesis on puberty in Chilean women combined case statistics with differences of region and social class, and her inspection work recorded conditions school by school before recommending changes. The thesis follows the medical ideas of its time, and the sources do not assess its statistical quality."
+    },
+    "systems_abstraction": {
+      "score": 64,
+      "confidence": 0.48,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_ediaz_salas, src_ediaz_donoso | 1886-1901 | two journal articles] Both articles describe her linking school buildings, hunger, illness, attendance, home life and drink into one problem, with the school as the point of intervention. This is the authors' reading of her thesis and reports."
+    },
+    "planning_orientation": {
+      "score": 64,
+      "confidence": 0.5,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_ediaz_zanelli, src_ediaz_mc_labor, src_ediaz_donoso | 1901-1911 | 1917 biography, national library account, journal article] Her 1901 paper set out a reorganisation of the school medical service, and her 1908 conclusions listed concrete measures, including one doctor per thousand pupils, compulsory hygiene teaching, school canteens, holiday colonies and sanatoria."
+    },
+    "persuasiveness": {
+      "score": 58,
+      "confidence": 0.42,
+      "evidenceType": "inference",
+      "impact": "advantage",
+      "rationale": "[src_ediaz_zanelli | 1901-1917 | 1917 biography] A contemporary writer says the 1901 congress approved her proposals and the government then decreed the reorganisation of the school medical service, and that some of her later proposals were put into practice. This rests on one account and on outcomes that others also worked for."
+    },
+    "detail_orientation": {
+      "score": 62,
+      "confidence": 0.44,
+      "evidenceType": "inference",
+      "impact": "advantage",
+      "rationale": "[src_ediaz_mc_labor, src_ediaz_donoso, src_ediaz_salas | 1899-1903 | national library account, two journal articles] Her reports specify windows, ventilators, drainage ditches, latrines, spittoons, showers and classroom proportions. All three sources draw on the same set of her own reports."
+    }
+  },
+  "localization": {
+    "displayNames": {
+      "ko-KR": "엘로이사 디아스"
+    }
+  },
+  "portrait": {
+    "status": "found",
+    "url": "/portraits/eloisa-diaz-insunza-rojas-1897.jpg",
+    "width": 539,
+    "height": 750,
+    "source": "Engraved portrait by Luis Fernando Rojas, lettered 'Srta. Doctora Eloísa Díaz', from Pedro Pablo Figueroa's Diccionario biográfico de Chile (4th ed., Santiago, 1897-1901), digitised by Memoria Chilena, National Library of Chile (MC0017534). Holder file used unaltered, not upscaled.",
+    "license": "Patrimonio cultural común (common cultural heritage) according to the National Library of Chile item record: free use and reproduction, respecting authorship and integrity",
+    "licenseUrl": "https://www.memoriachilena.gob.cl/602/w3-article-123838.html",
+    "attribution": "Luis Fernando Rojas (1857-1942), 'Srta. Doctora Eloísa Díaz'; Colección Biblioteca Nacional de Chile, available at Memoria Chilena",
+    "attributionUrl": "https://www.memoriachilena.gob.cl/602/w3-article-73868.html",
+    "creator": "Luis Fernando Rojas (1857-1942)",
+    "date": "published 1897-1901",
+    "kind": "likeness",
+    "sourcePageUrl": "https://www.memoriachilena.gob.cl/602/w3-article-73868.html"
+  },
+  "provenance": {
+    "createdAt": "2026-12-07T00:00:00Z",
+    "updatedAt": "2026-12-07T00:00:00Z",
+    "processedBy": "agent",
+    "notes": "Portrait preflight grade STRONG; the lead survived. Signature 'L. F. Rojas' and printed name seen on the image; holder item record and reuse FAQ read; the holder's small site mark at the foot is left in place (integrity). An engraving made in her lifetime, possibly after a photograph. Caveats: appointment as school inspector is 1898 in most sources (one library page says 1897); retirement is given as 1925 (two journal articles) and 1940 (library), so no card states an end date. Several sources rest on her own reports. QID verified live (Q5367262)."
+  }
+}

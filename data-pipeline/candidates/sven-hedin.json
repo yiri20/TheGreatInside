@@ -1,0 +1,218 @@
+{
+  "schemaVersion": "candidate_v1",
+  "processingVersion": "scoring_rubric_v1",
+  "slug": "sven-hedin",
+  "status": "evidence_approved",
+  "identity": {
+    "canonicalName": "Sven Hedin",
+    "aliases": [
+      "Sven Anders Hedin",
+      "Sven Anders von Hedin"
+    ],
+    "wikidataId": "Q154759",
+    "birthYear": 1865,
+    "deathYear": 1952,
+    "isLiving": false,
+    "era": "20th_century",
+    "nationalityCodes": [
+      "SE"
+    ],
+    "regionCode": "western_europe"
+  },
+  "classification": {
+    "occupationIds": [
+      "explorer",
+      "writer"
+    ],
+    "fieldIds": [
+      "exploration",
+      "natural_science",
+      "literature"
+    ],
+    "impactDomains": [
+      "scientific",
+      "historical",
+      "literary"
+    ],
+    "tagIds": [
+      "explorer",
+      "field_researcher",
+      "prolific",
+      "independent",
+      "detail_oriented"
+    ],
+    "archetypeIds": [
+      "scientific_explorer"
+    ],
+    "newTagProposals": []
+  },
+  "sources": [
+    {
+      "id": "src_hedin_wikidata",
+      "kind": "wikidata",
+      "title": "Sven Hedin (Q154759), Wikidata: Swedish geographer and explorer, born 1865, died 1952. Identity check only; not used as support for any rating.",
+      "url": "https://www.wikidata.org/wiki/Q154759"
+    },
+    {
+      "id": "src_hedin_iranica",
+      "kind": "institution",
+      "title": "Håkan Wahlquist, 'Hedin, Sven', Encyclopaedia Iranica, vol. XII (published 2003)",
+      "url": "https://www.iranicaonline.org/articles/hedin-sven/"
+    },
+    {
+      "id": "src_hedin_foundation",
+      "kind": "institution",
+      "title": "Sven Hedin Foundation, 'Sven Hedin: biography' (the foundation that holds his estate; frank about his politics)",
+      "url": "https://svenhedinfoundation.org/biography/sven-hedin-biography/"
+    },
+    {
+      "id": "src_hedin_reference",
+      "kind": "biography",
+      "title": "Encyclopedia.com, 'Hedin, Sven Anders': entries from the Complete Dictionary of Scientific Biography, the Encyclopedia of World Biography and Explorers, Travelers, and Conquerors",
+      "url": "https://www.encyclopedia.com/people/history/explorers-travelers-and-conquerors-biographies/sven-hedin"
+    },
+    {
+      "id": "src_hedin_lex",
+      "kind": "biography",
+      "title": "Niels Finn Christiansen and Anne Hedeager Krag, 'Sven Hedin', Lex (Danish national encyclopedia)",
+      "url": "https://lex.dk/Sven_Hedin"
+    },
+    {
+      "id": "src_hedin_lemo",
+      "kind": "institution",
+      "title": "Deutsches Historisches Museum, LeMO, 'Sven Hedin 1865-1952' (chronological biography, in German)",
+      "url": "https://www.dhm.de/lemo/biografie/sven-hedin"
+    },
+    {
+      "id": "src_hedin_snl",
+      "kind": "biography",
+      "title": "Store norske leksikon, 'Sven Anders Hedin' (in Norwegian)",
+      "url": "https://snl.no/Sven_Anders_Hedin"
+    },
+    {
+      "id": "src_hedin_luo",
+      "kind": "institution",
+      "title": "Feng Luo, 'Explorers and Patriots: The Creation of the Sino-Swedish Expedition to Northwest China', Bulletin of the Institute of History and Philology, Academia Sinica 95:2 (2024): abstract page only",
+      "url": "https://www1.ihp.sinica.edu.tw/en/Publications/Bulletin/1169/Article/2102"
+    }
+  ],
+  "rows": {
+    "detail_orientation": {
+      "score": 80,
+      "confidence": 0.7,
+      "evidenceType": "documented",
+      "impact": "advantage",
+      "rationale": "[src_hedin_reference, src_hedin_iranica, src_hedin_lex | 1893-1908 | reference biographies, scholarly encyclopedia] On his own journeys he kept continuous route maps by measured compass traverses with astronomical control and drew panoramas of the surrounding landscape from points along the way; one encyclopedia says his maps still very nearly agree with modern surveys, and another calls the panoramas remarkably exact."
+    },
+    "persistence": {
+      "score": 79,
+      "confidence": 0.68,
+      "evidenceType": "documented",
+      "impact": "advantage",
+      "rationale": "[src_hedin_iranica, src_hedin_reference, src_hedin_foundation | 1893-1952 | scholarly encyclopedia, reference biography, foundation biography] He spent almost twenty years in Asia across four long expeditions, carried on in Tibet despite the opposition of three governments, and spent his last years raising money and seeing some thirty-five volumes of expedition reports into print. SELF-CALIBRATION: trimmed because the main accounts are close to the institution that holds his estate."
+    },
+    "risk_tolerance": {
+      "score": 80,
+      "confidence": 0.68,
+      "evidenceType": "documented",
+      "impact": "dual_edged",
+      "rationale": "[src_hedin_reference, src_hedin_iranica | 1895-1908 | reference biographies, scholarly encyclopedia] A crossing of the Taklamakan Desert in 1895 nearly proved fatal to the whole party and cost at least one guide his life; he later tried to reach Lhasa, closed to Westerners, in disguise, and pushed into Tibet against official opposition. The same readiness for danger exposed the people travelling with him."
+    },
+    "curiosity": {
+      "score": 74,
+      "confidence": 0.6,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_hedin_iranica, src_hedin_reference | 1880-1908 | scholarly encyclopedia, reference biography] From adolescence he read about exploration and practised map drawing, learned several languages while a tutor in Baku, and kept returning to unmapped regions to study rivers, lakes, ranges and buried sites. Ambition for fame ran alongside the interest in knowledge."
+    },
+    "mastery_orientation": {
+      "score": 66,
+      "confidence": 0.52,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_hedin_iranica | 1880-1894 | scholarly encyclopedia] Iranica describes deliberate preparation: map drawing as a boy, intensive language study in Baku, a long Persian journey used to learn expedition travel, and later university study of geography and geology. The same article notes he cut his doctorate short against his teacher's advice in order to leave. SELF-CALIBRATION: lowered because it rests on one article."
+    },
+    "achievement_drive": {
+      "score": 72,
+      "confidence": 0.5,
+      "evidenceType": "strong_inference",
+      "impact": "dual_edged",
+      "rationale": "[src_hedin_iranica | 1880-1893 | scholarly encyclopedia] By his own account, reported by Iranica, at fifteen he resolved to come home from expeditions to the same welcome given to the explorer Nordenskiold; he then chose a dissertation subject he could finish quickly so as to start his first expedition. The resolve is his own later telling. SELF-CALIBRATION: lowered because the resolve rests on his own later telling, relayed by one article."
+    },
+    "autonomy_need": {
+      "score": 70,
+      "confidence": 0.52,
+      "evidenceType": "strong_inference",
+      "impact": "neutral",
+      "rationale": "[src_hedin_iranica, src_hedin_reference | 1890-1952 | scholarly encyclopedia, reference biography] Iranica says he never held an official or academic position although offered professorships, living from books and lectures; a reference biography says he preferred to travel with small parties."
+    },
+    "cross_domain_range": {
+      "score": 70,
+      "confidence": 0.6,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_hedin_iranica, src_hedin_lex | 1886-1952 | scholarly encyclopedia, national encyclopedia] He combined surveying, geology and geography with archaeological and ethnographic collecting, skilled drawing, popular travel writing and political writing."
+    },
+    "persuasiveness": {
+      "score": 68,
+      "confidence": 0.52,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_hedin_foundation, src_hedin_luo, src_hedin_lemo | 1897-1927 | foundation biography, journal abstract, museum biography] He drew large lecture audiences and secured backing from private sponsors and governments; in 1927 he negotiated an agreement with Chinese authorities and scholars, which the abstract of a 2024 study says he shaped, sometimes by hard bargaining. Only the abstract of that study was read. SELF-CALIBRATION: lowered because backing and agreements have several causes and only an abstract was read."
+    },
+    "leadership_drive": {
+      "score": 68,
+      "confidence": 0.52,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_hedin_foundation, src_hedin_luo, src_hedin_iranica | 1927-1935 | foundation biography, journal abstract, scholarly encyclopedia] He organised, financed and coordinated a large team from several countries; the abstract of a 2024 study concludes that he dominated the expedition's aims and course. SELF-CALIBRATION: lowered because the strongest claim comes from an abstract only."
+    },
+    "collaboration": {
+      "score": 60,
+      "confidence": 0.48,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_hedin_foundation, src_hedin_reference | 1927-1935 | foundation biography, reference biography] The last expedition set out joint programmes with Chinese and European scientists and institutions, and he went on raising funds so that younger members could write up their results. The picture is tempered by a 2024 study's view that he held the controlling hand."
+    },
+    "conflict_tolerance": {
+      "score": 76,
+      "confidence": 0.66,
+      "evidenceType": "documented",
+      "impact": "dual_edged",
+      "rationale": "[src_hedin_foundation, src_hedin_lemo, src_hedin_snl | 1905-1945 | foundation biography, museum biography, national encyclopedia] He campaigned in the press against Norway's position when the union with Sweden broke up, fought a public feud with August Strindberg, and kept up his pro-German advocacy although it estranged colleagues abroad and led to his removal from the Royal Geographical Society."
+    },
+    "belief_updating": {
+      "score": 24,
+      "confidence": 0.58,
+      "evidenceType": "documented",
+      "impact": "risk",
+      "rationale": "[src_hedin_foundation, src_hedin_lemo, src_hedin_reference | 1905-1952 | foundation biography, museum biography, reference biography] The foundation biography says he rarely changed his opinions: his faith in German leadership lasted from before the First World War past 1945, when he still defended Hitler. The museum biography records a self-justifying book about his Berlin visits. This concerns political convictions; it is less clear how he treated contrary evidence in his geography."
+    }
+  },
+  "localization": {
+    "displayNames": {
+      "ko-KR": "스벤 헤딘"
+    }
+  },
+  "portrait": {
+    "status": "found",
+    "url": "/portraits/sven-hedin-florman-1889.jpg",
+    "width": 649,
+    "height": 1000,
+    "source": "Studio photograph by Gosta Florman, Stockholm, signed and dated by the sitter 31 May 1889; National Library of Norway (Nasjonalbiblioteket), item 'Portrett av Sven Anders Hedin' (URN:NBN:no-nb_digifoto_20210407_00018_bldsa_1c004). Cropped to the photograph, removing the card mount, and downscaled; not upscaled.",
+    "license": "Public domain, as marked in the National Library of Norway item record (photographer Gosta Florman, 1831-1900).",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "attribution": "Gosta Florman; National Library of Norway",
+    "attributionUrl": "https://urn.nb.no/URN:NBN:no-nb_digifoto_20210407_00018_bldsa_1c004",
+    "creator": "Gosta Florman (1831-1900)",
+    "date": "1880-1890 (signed by the sitter 31 May 1889)",
+    "kind": "likeness",
+    "sourcePageUrl": "https://urn.nb.no/URN:NBN:no-nb_digifoto_20210407_00018_bldsa_1c004"
+  },
+  "provenance": {
+    "createdAt": "2026-12-07T00:00:00Z",
+    "updatedAt": "2026-12-07T00:00:00Z",
+    "processedBy": "agent",
+    "notes": "portrait_preflight: PLAUSIBLE / lead survived and was upgraded. The holder record Stage B could not open (old URN 404) was found through the National Library of Norway catalogue API: item marked publicdomain, accessAllowedFrom EVERYWHERE, download permitted, photographer Florman, sitter Hedin; the signature and date are visible on the print. Identity Q154759 verified live. Caveats: Iranica and the foundation biography may share one author and are treated as one family; only the abstract of the Luo study was read; the death toll of the 1895 desert crossing was not established from the sources read. His support for Germany and the Nazi regime is reported to the lead as a complexity and is not scored beyond conflict and openness to revising views."
+  }
+}

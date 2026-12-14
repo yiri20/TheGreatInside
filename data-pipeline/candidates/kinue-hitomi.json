@@ -1,0 +1,159 @@
+{
+  "schemaVersion": "candidate_v1",
+  "processingVersion": "scoring_rubric_v1",
+  "slug": "kinue-hitomi",
+  "status": "evidence_approved",
+  "identity": {
+    "canonicalName": "Kinue Hitomi",
+    "aliases": [
+      "Hitomi Kinue",
+      "人見絹枝"
+    ],
+    "wikidataId": "Q271463",
+    "birthYear": 1907,
+    "deathYear": 1931,
+    "isLiving": false,
+    "era": "20th_century",
+    "nationalityCodes": [
+      "JP"
+    ],
+    "regionCode": "east_asia"
+  },
+  "classification": {
+    "occupationIds": [
+      "athlete",
+      "journalist",
+      "writer"
+    ],
+    "fieldIds": [
+      "sport",
+      "journalism"
+    ],
+    "impactDomains": [
+      "athletic",
+      "social"
+    ],
+    "tagIds": [
+      "competitor",
+      "advocate",
+      "mentor"
+    ],
+    "archetypeIds": [
+      "competitive_performer"
+    ],
+    "newTagProposals": []
+  },
+  "sources": [
+    {
+      "id": "src_hitomik_wikidata",
+      "kind": "wikidata",
+      "title": "Kinue Hitomi (Q271463): Japanese athlete, 1907-1931. Identity orientation only.",
+      "url": "https://www.wikidata.org/wiki/Q271463"
+    },
+    {
+      "id": "src_hitomik_ndl",
+      "kind": "institution",
+      "title": "National Diet Library, Japan, 'HITOMI Kinue', Portraits of Modern Japanese Historical Figures (short biography).",
+      "url": "https://www.ndl.go.jp/portrait/e/datas/6452"
+    },
+    {
+      "id": "src_hitomik_olympedia",
+      "kind": "biography",
+      "title": "Olympedia, 'Kinue Hitomi' (athlete biography and results).",
+      "url": "https://www.olympedia.org/athletes/72364"
+    },
+    {
+      "id": "src_hitomik_britannica",
+      "kind": "biography",
+      "title": "Britannica, 'Hitomi Kinue: A Strong Woman'.",
+      "url": "https://www.britannica.com/topic/Hitomi-Kinue-A-Strong-Woman-1795626"
+    },
+    {
+      "id": "src_hitomik_okayama",
+      "kind": "institution",
+      "title": "Okayama Prefectural Government (Tokyo Office), 'Commemorative statue of Hitomi Kinue' (in Japanese).",
+      "url": "https://www.pref.okayama.jp/page/detail-29566.html"
+    },
+    {
+      "id": "src_hitomik_bunshun",
+      "kind": "press",
+      "title": "Kondo Masataka, article on 2 August 1928 and Japan's first Olympic medals, Bunshun Online, 2017 (in Japanese).",
+      "url": "https://bunshun.jp/articles/-/3550"
+    },
+    {
+      "id": "src_hitomik_misawa_activity",
+      "kind": "institution",
+      "title": "Misawa Mitsuo, 'Investigating and listing Kinue Hitomi's sporting life', Bulletin of Japan Women's College of Physical Education vol. 33 (in Japanese).",
+      "url": "https://jwcpe.repo.nii.ac.jp/record/779/files/nichijo_kiyo33-08.pdf"
+    },
+    {
+      "id": "src_hitomik_misawa_tanka",
+      "kind": "institution",
+      "title": "Misawa Mitsuo, 'Kinue Hitomi's tanka and her life', Bulletin of Japan Women's College of Physical Education vol. 40 (in Japanese).",
+      "url": "https://jwcpe.repo.nii.ac.jp/record/875/files/nichijo_kiyo40-10.pdf"
+    }
+  ],
+  "rows": {
+    "competitiveness": {
+      "score": 78,
+      "confidence": 0.62,
+      "evidenceType": "documented",
+      "impact": "advantage",
+      "rationale": "[src_hitomik_bunshun, src_hitomik_okayama, src_hitomik_olympedia, src_hitomik_britannica | 1926-1930 | press article, prefectural page, reference biographies] After going out in the 100 m in 1928 she asked to be entered in the 800 m, a distance she had not raced officially, and fought for the lead to the end, taking silver. Her repeated international campaigns across many events point the same way."
+    },
+    "persistence": {
+      "score": 72,
+      "confidence": 0.54,
+      "evidenceType": "strong_inference",
+      "impact": "dual_edged",
+      "rationale": "[src_hitomik_olympedia, src_hitomik_misawa_tanka | 1928-1930 | reference biography, college bulletin] After thinking of leaving competition following Amsterdam she returned in 1929 and kept setting records, and in 1930 she went on competing at European meetings while ill with a high fever. The same drive carried a physical cost, though no source shows it caused her death."
+    },
+    "impact_motivation": {
+      "score": 75,
+      "confidence": 0.56,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_hitomik_misawa_activity, src_hitomik_misawa_tanka, src_hitomik_okayama | 1927-1930 | college bulletins, prefectural page] Alongside competing she toured Japan with lectures and coaching sessions, including sixteen cities in one month in late 1928, wrote books and trained younger athletes, which the bulletin author links to a wish to raise the standing of women's sport."
+    },
+    "leadership_drive": {
+      "score": 62,
+      "confidence": 0.46,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_hitomik_britannica, src_hitomik_misawa_activity, src_hitomik_misawa_tanka | 1930 | reference biography, college bulletins] She captained the team at the 1930 Women's World Games in Prague, brought young schoolgirl athletes with her, coached them and struggled to find the team's travel money."
+    },
+    "cross_domain_range": {
+      "score": 66,
+      "confidence": 0.52,
+      "evidenceType": "documented",
+      "impact": "advantage",
+      "rationale": "[src_hitomik_ndl, src_hitomik_olympedia, src_hitomik_misawa_tanka | 1920-1931 | library biography, reference biography, college bulletin] She moved from tennis to track and field, competed in sprints, jumps and throws, worked as a sports reporter and wrote tanka poetry from her school years to her final illness."
+    }
+  },
+  "localization": {
+    "displayNames": {
+      "ko-KR": "히토미 기누에"
+    }
+  },
+  "portrait": {
+    "status": "found",
+    "url": "/portraits/kinue-hitomi-unknown-1929.jpg",
+    "width": 635,
+    "height": 807,
+    "source": "Oval photograph of Kinue Hitomi from the front matter of her book Supaiku no ato (Tokyo: Heibonsha, 1929), NDL Digital Collections item 1174596, frame 4, shown on the National Diet Library site 'Portraits of Modern Japanese Historical Figures' (file 6452_3.jpg). Used at its served size of 635 x 807; not resized.",
+    "license": "Treated as public domain, not a conclusive determination: published in Japan in 1929 with no photographer named, and the National Diet Library states that all images in this exhibition are in the public domain and reusable, including commercially, with the source cited",
+    "licenseUrl": "https://www.ndl.go.jp/portrait/e/about",
+    "attribution": "Photographer unknown (1929). Source: Portraits of Modern Japanese Historical Figures, National Diet Library, Japan",
+    "attributionUrl": "https://www.ndl.go.jp/portrait/e/datas/6452",
+    "creator": "Unknown photographer",
+    "date": "1929 (publication)",
+    "kind": "likeness",
+    "sourcePageUrl": "https://www.ndl.go.jp/portrait/e/datas/6452"
+  },
+  "provenance": {
+    "createdAt": "2026-12-07T00:00:00Z",
+    "updatedAt": "2026-12-07T00:00:00Z",
+    "processedBy": "agent",
+    "notes": "Portrait preflight STRONG; lead survived (NDL 6452_3, her own 1929 book). Identity rests on the NDL person page and the book's front matter. Evidence caveats: the 800 m entry story is retold by several outlets and likely goes back to her own account; the two college bulletin articles are by one author (Misawa) and partly rest on her books; her books themselves were not read (lab full text refused the request). Sources differ on birth year (1907 in NDL and Olympedia) and on counts of 1926 medals, so no counts are carded for 1926. No health inference beyond published causes of death."
+  }
+}

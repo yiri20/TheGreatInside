@@ -1,0 +1,167 @@
+{
+  "schemaVersion": "candidate_v1",
+  "processingVersion": "scoring_rubric_v1",
+  "slug": "upendranath-brahmachari",
+  "status": "evidence_approved",
+  "identity": {
+    "canonicalName": "Upendranath Brahmachari",
+    "aliases": ["U. N. Brahmachari", "Upendra Nath Brahmachari", "Sir Upendranath Brahmachari"],
+    "wikidataId": "Q7898254",
+    "birthYear": 1873,
+    "deathYear": 1946,
+    "isLiving": false,
+    "era": "20th_century",
+    "nationalityCodes": ["IN"],
+    "regionCode": "south_asia"
+  },
+  "classification": {
+    "occupationIds": ["physician", "medical_researcher", "chemist"],
+    "fieldIds": ["medicine", "chemistry"],
+    "impactDomains": ["medical", "scientific", "innovation"],
+    "tagIds": ["innovator", "field_researcher", "cross_disciplinary"],
+    "archetypeIds": ["scientific_explorer", "technical_innovator"],
+    "newTagProposals": []
+  },
+  "sources": [
+    {
+      "id": "src_brahma_wikidata",
+      "kind": "wikidata",
+      "title": "Wikidata entry for Upendranath Brahmachari (Q7898254): Indian physician, 1873-1946. Used only to confirm identity and dates.",
+      "url": "https://www.wikidata.org/wiki/Q7898254"
+    },
+    {
+      "id": "src_brahma_singhroy",
+      "kind": "institution",
+      "title": "Rajinder Singh and Syamal Roy, 'U N Brahmachari: Scientific Achievements and Nomination for the Nobel Prize and the Fellowship of the Royal Society of London', Indian Journal of History of Science 54.1 (2019). Includes critical assessments by Royal Society referees.",
+      "url": "https://insa.nic.in/writereaddata/UpLoadedFiles/IJHS/Vol54_1_2019__Art04.pdf"
+    },
+    {
+      "id": "src_brahma_napier1926",
+      "kind": "archive",
+      "title": "L. Everard Napier, letter 'Urea-Stibamine', The Indian Medical Gazette, April 1926. A contemporary clinician's trial report; names Brahmachari and Judhistir Das as introducers of the preparation.",
+      "url": "https://europepmc.org/articles/PMC5231934"
+    },
+    {
+      "id": "src_brahma_review1941",
+      "kind": "press",
+      "title": "Review of U. N. Brahmachari, Gleanings from My Researches, volume I, The Indian Medical Gazette, 1941. Admiring contemporary review.",
+      "url": "https://europepmc.org/articles/PMC5185075"
+    },
+    {
+      "id": "src_brahma_tropparasitol",
+      "kind": "institution",
+      "title": "P. Saha, A. Chaudhury and A. K. Maji, 'Sir U.N. Brahmachari and his battle against Kala-Azar', Tropical Parasitology 11 (2021).",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8579769/"
+    },
+    {
+      "id": "src_brahma_cureus",
+      "kind": "institution",
+      "title": "U. Kawalkar and colleagues, 'Dr. Upendranath Brahmachari: The Unsung Hero of Indian Medical Research', Cureus 16 (2024).",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11372334/"
+    },
+    {
+      "id": "src_brahma_whoswho1912",
+      "kind": "biography",
+      "title": "Supplement to Who's Who in India: recipients of honours, 12 December 1911 (Lucknow, Newul Kishore Press, 1912), entry on Upendra Nath Brahmachari.",
+      "url": "https://archive.org/details/supplementtowhos00luckrich"
+    }
+  ],
+  "rows": {
+    "experimentation": {
+      "score": 80,
+      "confidence": 0.7,
+      "evidenceType": "documented",
+      "impact": "advantage",
+      "rationale": "[src_brahma_singhroy, src_brahma_review1941, src_brahma_tropparasitol | 1915-1921 | history of science article, contemporary review, medical history article] He worked through a long series of antimony preparations for kala-azar, from a sodium salt and colloidal metal to organic compounds modelled on Ehrlich's arsenical work, testing them in treatment until urea stibamine. The underlying record is largely his own published papers, as reprinted and summarised by others."
+    },
+    "persistence": {
+      "score": 78,
+      "confidence": 0.66,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_brahma_review1941, src_brahma_singhroy, src_brahma_cureus | 1915-1927 | contemporary review, history of science article, medical review] Research on the same disease continued over many years of partial results, and the accounts describe poor laboratory conditions. The description of the conditions goes back mainly to his own recollection."
+    },
+    "curiosity": {
+      "score": 70,
+      "confidence": 0.55,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_brahma_singhroy, src_brahma_whoswho1912 | 1902-1922 | history of science article, 1912 reference entry] He investigated red-cell destruction and mosquito breeding as well as kala-azar, and followed up skin eruptions in recovered patients by examining scrapings, finding the parasite. The 1912 entry already notes an aptitude for research."
+    },
+    "cross_domain_range": {
+      "score": 68,
+      "confidence": 0.58,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_brahma_tropparasitol, src_brahma_singhroy, src_brahma_whoswho1912 | 1893-1940 | medical history article, history of science article, 1912 reference entry] Degrees in mathematics and chemistry were followed by medicine and a doctorate in physiology, and his drug work joined chemistry with clinical practice. The range stays within science and medicine."
+    },
+    "creative_originality": {
+      "score": 66,
+      "confidence": 0.5,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_brahma_singhroy, src_brahma_review1941 | 1919-1922 | history of science article, contemporary review] He put antimony in place of arsenic in a known compound type and chose a urea salt in the hope of a less painful injection. The approach followed Ehrlich's lead, and later chemical referees thought chance played a large part in the success."
+    },
+    "resourcefulness": {
+      "score": 68,
+      "confidence": 0.5,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_brahma_review1941, src_brahma_singhroy | 1915-1921 | contemporary review, history of science article] The work was done in an outhouse without gas or running water, and he obtained research association funding in 1919 to widen the trials of antimony salts."
+    },
+    "analytical_rigor": {
+      "score": 58,
+      "confidence": 0.45,
+      "evidenceType": "strong_inference",
+      "impact": "dual_edged",
+      "rationale": "[src_brahma_singhroy | 1917-1944 | history of science article] He checked a simple blood test for kala-azar against several other diseases, but a Royal Society referee in 1944 found his statements about the chemical composition of urea stibamine inconsistent and not adequately supported, and the article says early drug trials were limited because of urgency."
+    },
+    "proactive_agency": {
+      "score": 66,
+      "confidence": 0.5,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_brahma_singhroy, src_brahma_napier1926 | 1919-1927 | history of science article, contemporary clinical letter] He sought research funding, supplied samples to other clinicians for trial, publicised the drug for wide use and set up a research institute of his own in 1924-25."
+    },
+    "conflict_tolerance": {
+      "score": 60,
+      "confidence": 0.4,
+      "evidenceType": "inference",
+      "impact": "neutral",
+      "rationale": "[src_brahma_singhroy | 1939-1940 | history of science article] When Leonard Rogers criticised the drug's disclosure, patent status and price, he answered in two letters to Nature. The letters themselves were not read."
+    },
+    "impact_motivation": {
+      "score": 60,
+      "confidence": 0.42,
+      "evidenceType": "inference",
+      "impact": "advantage",
+      "rationale": "[src_brahma_singhroy, src_brahma_tropparasitol | 1920s-1943 | history of science article, medical history article] He gave financial support to scientific bodies and a science journal in Calcutta and endowed a chemistry studentship. He also earned from selling the drug, and giving by a wealthy man is only a weak sign of motive."
+    }
+  },
+  "localization": {
+    "displayNames": {
+      "ko-KR": "우펜드라나트 브라마차리"
+    }
+  },
+  "portrait": {
+    "status": "found",
+    "url": "/portraits/upendranath-brahmachari-unknown-1912.jpg",
+    "width": 666,
+    "height": 1000,
+    "source": "Photograph captioned 'R. B. Upendranath Brahmachari (94)', lower left of a four-portrait plate in the Supplement to Who's Who in India (Lucknow, Newul Kishore Press, 1912). Cropped from the Internet Archive scan supplementtowhos00luckrich (University of California Libraries copy) and downscaled from 1001 x 1502 to 666 x 1000 pixels.",
+    "license": "Public domain by age: published in Lucknow in 1912 (before 1931 for the United States); photographer not credited, and a photograph of this date is treated as out of copyright in India. The Internet Archive record marks the book not in copyright.",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "attribution": "Unknown photographer, portrait from Supplement to Who's Who in India, 1912 (Internet Archive / University of California Libraries; cropped and downscaled).",
+    "attributionUrl": "https://archive.org/details/supplementtowhos00luckrich",
+    "creator": "Unknown photographer",
+    "date": "1912 or earlier (published 1912)",
+    "kind": "likeness",
+    "sourcePageUrl": "https://archive.org/details/supplementtowhos00luckrich"
+  },
+  "provenance": {
+    "createdAt": "2026-12-07T00:00:00Z",
+    "updatedAt": "2026-12-07T00:00:00Z",
+    "processedBy": "agent",
+    "notes": "Portrait preflight grade: strong in the preflight file (frozen list: plausible); the lead survived. The plate (scan leaf 146) was inspected: the lower-left photograph stands directly over its own printed name. Identity verified live via the Wikidata API (Q7898254, human, born 1873, died 1946). Date conflict: the 1912 entry prints a birth date of 7 June 1875, while Wikidata and the modern articles give 19 December 1873, which is used. Sources also differ on the synthesis year (1920 or 1922) and the knighthood year. Not read: Brahmachari's own books and Nature letters, Rogers's 1939 article, Dutta's work. The 'first blood bank' claim is not used. No Korean Wikipedia article or Wikidata Korean label; the Korean name is a transliteration."
+  }
+}

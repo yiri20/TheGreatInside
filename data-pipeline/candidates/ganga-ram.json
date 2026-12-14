@@ -1,0 +1,160 @@
+{
+  "schemaVersion": "candidate_v1",
+  "processingVersion": "scoring_rubric_v1",
+  "slug": "ganga-ram",
+  "status": "evidence_approved",
+  "identity": {
+    "canonicalName": "Ganga Ram",
+    "aliases": ["Sir Ganga Ram", "Gangaram", "Rai Bahadur Ganga Ram"],
+    "wikidataId": "Q150465",
+    "birthYear": 1851,
+    "deathYear": 1927,
+    "isLiving": false,
+    "era": "20th_century",
+    "nationalityCodes": ["IN"],
+    "regionCode": "south_asia"
+  },
+  "classification": {
+    "occupationIds": ["engineer", "entrepreneur", "philanthropist"],
+    "fieldIds": ["engineering", "agriculture", "social_reform"],
+    "impactDomains": ["engineering", "social", "innovation", "educational"],
+    "tagIds": ["founder", "innovator", "cross_disciplinary"],
+    "archetypeIds": ["entrepreneurial_builder", "institution_builder"],
+    "newTagProposals": []
+  },
+  "sources": [
+    {
+      "id": "src_gangaram_wikidata",
+      "kind": "wikidata",
+      "title": "Wikidata entry for Ganga Ram (Q150465), 1851-1927. Used only to confirm identity and dates.",
+      "url": "https://www.wikidata.org/wiki/Q150465"
+    },
+    {
+      "id": "src_gangaram_modreview",
+      "kind": "archive",
+      "title": "The Modern Review (Calcutta), 1927, volume 42: obituary note 'Sir Ganga Ram', quoting The Tribune, The Hindu Herald, Governor Malcolm Hailey and the chemist S. S. Bhatnagar. Contemporary and admiring.",
+      "url": "https://archive.org/details/dli.calcutta.09838"
+    },
+    {
+      "id": "src_gangaram_bedi",
+      "kind": "biography",
+      "title": "Excerpt from B. P. L. Bedi, Harvest from the Desert (Sir Ganga Ram Trust Society, Lahore, 1940), reprinted by The News (Pakistan), 2015. An authorised biography published by his own trust; only the excerpt was read.",
+      "url": "https://thenews.com.pk/print/32189-harvest-from-the-desert"
+    },
+    {
+      "id": "src_gangaram_hanif",
+      "kind": "institution",
+      "title": "Kalsoom Hanif and Maryam Hanif, 'Rai Bahadur Sir Ganga Ram: Architectural Contribution of Father of Modern Lahore', University of the Punjab journal article. Draws partly on Bedi's biography.",
+      "url": "https://pu.edu.pk/images/journal/studies/PDF-FILES/5_v25_1_24.pdf"
+    },
+    {
+      "id": "src_gangaram_dawn",
+      "kind": "press",
+      "title": "Majid Sheikh, 'Harking Back: The abiding contribution of Sir Ganga Ram', Dawn, 2 October 2022. Stresses that the building of colonial Lahore was shared among several people.",
+      "url": "https://www.dawn.com/news/1712964"
+    },
+    {
+      "id": "src_gangaram_lhi",
+      "kind": "press",
+      "title": "LiveHistory India, 'Sir Ganga Ram: Father of Modern Lahore'.",
+      "url": "https://livehistoryindia.com/story/cover-story/ganga-ram"
+    },
+    {
+      "id": "src_gangaram_imeche",
+      "kind": "institution",
+      "title": "Institution of Mechanical Engineers archive, members gallery: 'Lala Ganga Ram'.",
+      "url": "https://archives.imeche.org/archive/institution-history/members-gallery/lala-ganga-ram"
+    }
+  ],
+  "rows": {
+    "impact_motivation": {
+      "score": 80,
+      "confidence": 0.7,
+      "evidenceType": "documented",
+      "impact": "advantage",
+      "rationale": "[src_gangaram_modreview, src_gangaram_hanif, src_gangaram_lhi, src_gangaram_dawn | 1917-1927 | contemporary obituary, journal article, online history, newspaper column] He gave large sums during his own lifetime to a trust, a hospital and dispensary, homes and schools for widows, a commerce college site and a home for the disabled. The Tribune, as quoted in 1927, ranked these lifetime gifts almost without equal in the province. The record is of action; statements about his feelings are not used."
+    },
+    "opportunity_sensing": {
+      "score": 74,
+      "confidence": 0.62,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_gangaram_dawn, src_gangaram_modreview, src_gangaram_lhi, src_gangaram_imeche | 1900s-1920s | newspaper column, contemporary obituary, online history, engineering archive] He leased very large tracts of dry land on the plan that water could be raised to them by machinery and hydro-electric power, and turned them into productive farms. Accounts agree on the scheme but disagree on its dating."
+    },
+    "cross_domain_range": {
+      "score": 76,
+      "confidence": 0.68,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_gangaram_modreview, src_gangaram_bedi, src_gangaram_hanif, src_gangaram_dawn | 1873-1927 | contemporary obituary, authorised biography excerpt, journal article, newspaper column] Sustained work in public buildings and drainage, large-scale irrigated farming, social reform for widows, and applied chemistry research with a university laboratory."
+    },
+    "experimentation": {
+      "score": 70,
+      "confidence": 0.55,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_gangaram_modreview, src_gangaram_bedi, src_gangaram_lhi | 1903-1927 | contemporary obituary, authorised biography excerpt, online history] He ran model and experimental farms, introduced newer implements, and late in life pursued trials for a cane-skin fodder and a whiter unrefined sugar, with samples made. The laboratory work was done with S. S. Bhatnagar."
+    },
+    "proactive_agency": {
+      "score": 72,
+      "confidence": 0.58,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_gangaram_hanif, src_gangaram_modreview | 1917-1923 | journal article, contemporary obituary] After an attempt to pass a widow remarriage resolution at a 1917 religious gathering failed, he founded and funded his own association, and later a home, schools and a trust. The 1917 sequence comes from one article that follows Bedi."
+    },
+    "risk_tolerance": {
+      "score": 68,
+      "confidence": 0.5,
+      "evidenceType": "strong_inference",
+      "impact": "dual_edged",
+      "rationale": "[src_gangaram_modreview, src_gangaram_lhi | 1900s-1920s | contemporary obituary, online history] He put personal savings into leasing and equipping barren land, on terms that The Tribune said were in at least one case far from favourable to him. The sources do not describe how he weighed the danger of loss."
+    },
+    "resourcefulness": {
+      "score": 68,
+      "confidence": 0.5,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_gangaram_bedi, src_gangaram_lhi | 1885-1903 | authorised biography excerpt, online history] A contemporary college principal quoted by Bedi said his public works aimed at the most result for the least expense consistent with efficiency, and at Gangapur he linked the village to the railway with a horse-drawn tramway."
+    },
+    "creative_originality": {
+      "score": 62,
+      "confidence": 0.4,
+      "evidenceType": "inference",
+      "impact": "advantage",
+      "rationale": "[src_gangaram_bedi | 1885-1903 | authorised biography excerpt] Bedi reports that he patented a slide rule for structural calculations, a heat-resisting flat roof and interlocking bricks for wells. The patents themselves were not examined."
+    },
+    "adaptability": {
+      "score": 62,
+      "confidence": 0.4,
+      "evidenceType": "inference",
+      "impact": "advantage",
+      "rationale": "[src_gangaram_hanif | 1917-1921 | journal article] Finding that many widows did not wish to remarry, he added a home that trained women to support themselves. A single account."
+    }
+  },
+  "localization": {
+    "displayNames": {
+      "ko-KR": "강가 람"
+    }
+  },
+  "portrait": {
+    "status": "found",
+    "url": "/portraits/ganga-ram-unknown-1927.jpg",
+    "width": 744,
+    "height": 1000,
+    "source": "Photograph captioned 'SIR GANGARAM' printed as a plate in The Modern Review (Calcutta), 1927, volume 42. Wikimedia Commons extract of the plate (973 x 1308 pixels) downscaled to 744 x 1000; compared by eye with the captioned plate in the Internet Archive scan dli.calcutta.09838.",
+    "license": "Public domain by age: published in Calcutta in 1927 (before 1931 for the United States); photographer not credited, and a photograph of this date is treated as out of copyright in India.",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "attribution": "Unknown photographer, portrait of Sir Ganga Ram, The Modern Review, 1927 (via Wikimedia Commons; downscaled).",
+    "attributionUrl": "https://commons.wikimedia.org/wiki/File:Gangaram.jpg",
+    "creator": "Unknown photographer",
+    "date": "1927 or earlier (published 1927)",
+    "kind": "likeness",
+    "sourcePageUrl": "https://archive.org/details/dli.calcutta.09838"
+  },
+  "provenance": {
+    "createdAt": "2026-12-07T00:00:00Z",
+    "updatedAt": "2026-12-07T00:00:00Z",
+    "processedBy": "agent",
+    "notes": "Portrait preflight grade: strong; the lead survived (captioned plate at scan leaf 270 inspected). Identity verified live via the Wikidata API (Q150465, human, born 1851, died 1927). Caveats: the 1927 obituary is admiring; Bedi's biography was published by Ganga Ram's own trust and only an excerpt was read; the journal article and online history repeat each other and Bedi in places, so they are not counted as independent; the engineering-institution note dates his farming to just after graduation, which conflicts with the other accounts and is not used. No Korean Wikipedia article or Wikidata Korean label; the Korean name is a transliteration."
+  }
+}

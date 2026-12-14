@@ -1,0 +1,153 @@
+{
+  "schemaVersion": "candidate_v1",
+  "processingVersion": "scoring_rubric_v1",
+  "slug": "dorabji-tata",
+  "status": "evidence_approved",
+  "identity": {
+    "canonicalName": "Dorabji Tata",
+    "aliases": ["Sir Dorabji Tata", "Dorab Tata", "Dorabji Jamsetji Tata"],
+    "wikidataId": "Q1243687",
+    "birthYear": 1859,
+    "deathYear": 1932,
+    "isLiving": false,
+    "era": "20th_century",
+    "nationalityCodes": ["IN"],
+    "regionCode": "south_asia"
+  },
+  "classification": {
+    "occupationIds": ["entrepreneur", "industrialist", "philanthropist"],
+    "fieldIds": ["business", "sport"],
+    "impactDomains": ["entrepreneurial", "industrial", "social"],
+    "tagIds": ["founder", "organizer"],
+    "archetypeIds": ["entrepreneurial_builder", "institution_builder"],
+    "newTagProposals": []
+  },
+  "sources": [
+    {
+      "id": "src_dorab_wikidata",
+      "kind": "wikidata",
+      "title": "Wikidata entry for Dorabji Tata (Q1243687): Indian industrialist and philanthropist, 1859-1932. Used only to confirm identity and dates.",
+      "url": "https://www.wikidata.org/wiki/Q1243687"
+    },
+    {
+      "id": "src_dorab_britannica",
+      "kind": "biography",
+      "title": "Encyclopaedia Britannica, 'Tata family': under Dorabji and Ratanji Tata the Tata Iron and Steel Company became the largest privately owned steelmaker in India; the research institute at Bangalore was later founded by Jamsetji Tata's sons.",
+      "url": "https://www.britannica.com/money/Tata-family"
+    },
+    {
+      "id": "src_dorab_harris",
+      "kind": "biography",
+      "title": "F. R. Harris, Jamsetji Nusserwanji Tata: A Chronicle of His Life (Oxford University Press, 1925), including chapters on the iron and steel project drawn from Lovat Fraser. A family-assisted account: Dorabji Tata supplied material to the author.",
+      "url": "https://archive.org/details/in.ernet.dli.2015.12498"
+    },
+    {
+      "id": "src_dorab_rutnagur",
+      "kind": "archive",
+      "title": "S. M. Rutnagur, editor, Electricity in India: a history of the Tata hydro-electric project (Bombay, Indian Textile Journal, 1912). Contemporary and celebratory; prints Dorabji Tata's own foundation-stone speech.",
+      "url": "https://archive.org/details/electricityinind00bomb"
+    },
+    {
+      "id": "src_dorab_raianu",
+      "kind": "biography",
+      "title": "Mircea Raianu, excerpt from Tata: The Global Corporation That Built Indian Capitalism (Harvard University Press), published by Outlook Business as 'Was Tata Swadeshi Enough?'. Independent historical scholarship on the post-war crisis.",
+      "url": "https://www.outlookbusiness.com/hardbound/was-tata-swadeshi-enough-6381"
+    },
+    {
+      "id": "src_dorab_olympedia",
+      "kind": "institution",
+      "title": "Olympedia (OlyMADMen Olympic history database), biography of Sir Dorabji Tata: paid for Indian athletes at the 1920 Antwerp Games; IOC member; president of the Indian Olympic Association.",
+      "url": "https://www.olympedia.org/athletes/899358"
+    },
+    {
+      "id": "src_dorab_tatagroup",
+      "kind": "institution",
+      "title": "Tata group heritage page, 'Sir Dorabji Tata'. Company-written and admiring: the 1924 steel crisis and pledge of personal wealth, the Olympic teams, and the trusts he created.",
+      "url": "https://www.tata.com/about-us/tata-group-our-heritage/tata-titans/sir-dorabji-tata"
+    }
+  ],
+  "rows": {
+    "persistence": {
+      "score": 70,
+      "confidence": 0.56,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_dorab_harris, src_dorab_rutnagur | 1902-1911 | family-assisted biography, contemporary trade history] He took over much of the iron project from about 1902, continued after the first ore district proved inadequate and after months of fund-raising in London failed, and the 1912 history says he had devoted years to finishing the hydro-electric scheme through its critical stage in late 1910. Both accounts are sympathetic to the family, and the work was shared with colleagues."
+    },
+    "resourcefulness": {
+      "score": 70,
+      "confidence": 0.55,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_dorab_harris, src_dorab_tatagroup | 1906-1924 | family-assisted biography, company heritage page] When London capital did not materialise he, Padshah and Bilimoria turned to Indian investors in 1907, and the company says that in the 1924 steel crisis he pledged personal wealth to obtain a loan. The first episode was a joint idea and the second rests on the company account."
+    },
+    "proactive_agency": {
+      "score": 70,
+      "confidence": 0.55,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_dorab_harris, src_dorab_olympedia | 1903-1920 | family-assisted biography, Olympic history database] In 1903, after the Chanda ore had been written off, he raised a lead he had noticed on a museum map with the provincial government and invited the doubting head of the Geological Survey to inspect it; in 1920 he paid for Indian athletes to go to the Antwerp Games."
+    },
+    "risk_tolerance": {
+      "score": 68,
+      "confidence": 0.5,
+      "evidenceType": "strong_inference",
+      "impact": "dual_edged",
+      "rationale": "[src_dorab_harris, src_dorab_tatagroup, src_dorab_raianu | 1907-1924 | family-assisted biography, company heritage page, independent scholarship] The 1907 appeal to Indian investors is described as a risky decision that many expected to fail, and the company says he staked his personal fortune on the steel works in 1924. Raianu confirms the severity of the crisis but not the pledge, and reports rumours that he considered selling the steel agency."
+    },
+    "collaboration": {
+      "score": 64,
+      "confidence": 0.5,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_dorab_harris, src_dorab_rutnagur, src_dorab_olympedia | 1903-1927 | family-assisted biography, contemporary trade history, Olympic history database] The steel and power schemes were carried through with Padshah, Bilimoria, the prospector Weld and outside financiers and princely rulers, and he enlisted the YMCA to help form the Indian Olympic Association. The sources record joint work more than they describe how he worked with people."
+    },
+    "impact_motivation": {
+      "score": 68,
+      "confidence": 0.5,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_dorab_olympedia, src_dorab_tatagroup, src_dorab_britannica | 1920-1932 | Olympic history database, company heritage page, reference work] He financed Indian Olympic participation and placed his wealth in a trust for learning, research and relief of distress, and set up trusts for leukaemia research and women's training. Statements about motive come from the company page and from his own words."
+    },
+    "detail_orientation": {
+      "score": 60,
+      "confidence": 0.36,
+      "evidenceType": "inference",
+      "impact": "advantage",
+      "rationale": "[src_dorab_harris | 1890s | family-assisted biography] Running the Svadeshi cotton mill he is said to have attended closely to reeling, insisted on accurate weights and measures and rejected cotton below standard. A single account from a family-assisted source."
+    },
+    "competitiveness": {
+      "score": 60,
+      "confidence": 0.34,
+      "evidenceType": "inference",
+      "impact": "advantage",
+      "rationale": "[src_dorab_harris | 1890s | family-assisted biography] The same account says he set out to outdo the two Bombay mills then rated best for yarn sold to the Far East. One biographer's characterisation with a single instance."
+    }
+  },
+  "localization": {
+    "displayNames": {
+      "ko-KR": "도라브지 타타"
+    }
+  },
+  "portrait": {
+    "status": "found",
+    "url": "/portraits/dorabji-tata-unknown-1912.jpg",
+    "width": 585,
+    "height": 683,
+    "source": "Halftone photograph captioned 'Sir Dorabji Jamsetji Tata, Kt.' printed in S. M. Rutnagur (ed.), Electricity in India (Bombay, Indian Textile Journal, 1912). The file is the Wikimedia Commons extract of the plate (585 x 683 pixels), used without resizing; it was compared by eye with the captioned page in the Internet Archive scan electricityinind00bomb.",
+    "license": "Public domain by age: published in Bombay in 1912 (before 1931 for the United States); photographer not credited, and a photograph of this date is treated as out of copyright in India. The Internet Archive record marks the book not in copyright.",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "attribution": "Unknown photographer, portrait of Sir Dorabji Tata, from S. M. Rutnagur (ed.), Electricity in India, 1912 (via Wikimedia Commons).",
+    "attributionUrl": "https://commons.wikimedia.org/wiki/File:Dorabji_Tata.jpg",
+    "creator": "Unknown photographer",
+    "date": "1912 or earlier (published 1912)",
+    "kind": "likeness",
+    "sourcePageUrl": "https://archive.org/details/electricityinind00bomb"
+  },
+  "provenance": {
+    "createdAt": "2026-12-07T00:00:00Z",
+    "updatedAt": "2026-12-07T00:00:00Z",
+    "processedBy": "agent",
+    "notes": "Portrait preflight grade: strong; the lead survived. The captioned 1912 plate (scan leaf 21) was inspected and matches the Commons extract. Identity verified live via the Wikidata API (Q1243687, human, born 1859, died 1932); Olympedia gives a different birth day (18 November against 27 August) but the same year. Caveats: the richest behavioural source (Harris 1925) was assisted by Dorabji Tata himself; the 1912 power history is celebratory; the 1924 pledge rests on the company's account; the Britannica biography page refused the request and was not read. No Korean Wikipedia article or Wikidata Korean label; the Korean name is a transliteration."
+  }
+}

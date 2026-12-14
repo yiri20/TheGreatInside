@@ -1,0 +1,173 @@
+{
+  "schemaVersion": "candidate_v1",
+  "processingVersion": "scoring_rubric_v1",
+  "slug": "sadayakko",
+  "status": "evidence_approved",
+  "identity": {
+    "canonicalName": "Sadayakko",
+    "aliases": [
+      "Kawakami Sadayakko",
+      "Sada Yacco",
+      "Sadayakko Kawakami",
+      "川上貞奴"
+    ],
+    "wikidataId": "Q2554845",
+    "birthYear": 1871,
+    "deathYear": 1946,
+    "isLiving": false,
+    "era": "20th_century",
+    "nationalityCodes": [
+      "JP"
+    ],
+    "regionCode": "east_asia"
+  },
+  "classification": {
+    "occupationIds": [
+      "actor",
+      "entrepreneur",
+      "teacher"
+    ],
+    "fieldIds": [
+      "theater",
+      "performing_arts",
+      "business"
+    ],
+    "impactDomains": [
+      "artistic",
+      "cultural",
+      "educational"
+    ],
+    "tagIds": [
+      "founder",
+      "innovator",
+      "career_changer"
+    ],
+    "archetypeIds": [
+      "visionary_pioneer",
+      "institution_builder"
+    ],
+    "newTagProposals": []
+  },
+  "sources": [
+    {
+      "id": "src_sada_wikidata",
+      "kind": "wikidata",
+      "title": "Sada Yacco (Q2554845), checked via the Wikidata API: a human, Japanese actress, born 1871, died 1946; Korean label 가와카미 사다얏코. Orientation only; not used as support for any row.",
+      "url": "https://www.wikidata.org/wiki/Q2554845"
+    },
+    {
+      "id": "src_sada_ndl",
+      "kind": "institution",
+      "title": "National Diet Library, Japan, 'Sadayakko', Portraits of Modern Japanese Historical Figures (short biography). Canonical significance source.",
+      "url": "https://www.ndl.go.jp/portrait/e/datas/600.html"
+    },
+    {
+      "id": "src_sada_tanaka",
+      "kind": "institution",
+      "title": "Tanaka Mieko, 'Kawakami Sadayakko's Life on the Stage: Her Pioneering Efforts in the Theater', doctoral dissertation, International Christian University, 2019 (in Japanese; life, actress-training, children's theatre and conclusion sections read)",
+      "url": "https://icu.repo.nii.ac.jp/record/4915/files/%E7%94%B2216_Mieko%2CTanaka.pdf%20%E6%9C%AC%E6%96%87.pdf"
+    },
+    {
+      "id": "src_sada_futabakan",
+      "kind": "institution",
+      "title": "Cultural Path Futaba Museum, Nagoya City (former Kawakami Sadayakko residence), profiles of people and places connected with the house (in Japanese)",
+      "url": "https://www.futabakan.jp/data/yukari.html"
+    },
+    {
+      "id": "src_sada_fukuda",
+      "kind": "press",
+      "title": "Fukuda Kazuya, 'The first actress of modern Japan', Gendai Business series on actresses (in Japanese)",
+      "url": "https://gendai.media/articles/-/32378"
+    },
+    {
+      "id": "src_sada_waraku",
+      "kind": "press",
+      "title": "Waraku web, article on the first actresses of Japan, Kawakami Sadayakko and Matsui Sumako (in Japanese)",
+      "url": "https://intojapanwaraku.com/culture/83323/"
+    }
+  ],
+  "rows": {
+    "adaptability": {
+      "score": 76,
+      "confidence": 0.62,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_sada_tanaka, src_sada_fukuda, src_sada_futabakan | 1899-1920s | doctoral dissertation, essay, city museum] A former geisha who had not set out to act, she took the stage when the touring company needed her in the United States, later moved into straight drama in Japan, and after leaving the stage ran a silk company."
+    },
+    "proactive_agency": {
+      "score": 76,
+      "confidence": 0.62,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_sada_tanaka, src_sada_ndl | 1903-1933 | doctoral dissertation, library biography] She initiated a run of projects: fairy-tale plays for children with the writer Iwaya Sazanami, an actress training institute, a children's music-drama school she paid for herself, and a temple."
+    },
+    "impact_motivation": {
+      "score": 70,
+      "confidence": 0.54,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_sada_tanaka | 1900-1924 | doctoral dissertation citing speeches and press] After seeing how performers were regarded in America and Europe she told actresses in New York she would work to give Japanese actresses a comparable standing, and then trained actresses and staged work for children."
+    },
+    "persistence": {
+      "score": 68,
+      "confidence": 0.52,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_sada_tanaka, src_sada_waraku | 1908-1932 | doctoral dissertation, magazine article] The training institute opened amid press ridicule, she led her own company for nearly seven years after her husband's death, and she returned to training young performers years later. The dissertation also finds that she withdrew from several projects before they were complete."
+    },
+    "leadership_drive": {
+      "score": 68,
+      "confidence": 0.52,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_sada_tanaka, src_sada_futabakan | 1908-1932 | doctoral dissertation, city museum] She headed an actress institute, a theatre company, a silk firm and a children's school in turn."
+    },
+    "curiosity": {
+      "score": 62,
+      "confidence": 0.44,
+      "evidenceType": "inference",
+      "impact": "advantage",
+      "rationale": "[src_sada_tanaka | 1900-1907 | doctoral dissertation] On tour she visited a New York drama school and women's organisations, and in 1907 went to France to study how performers were trained at the Conservatoire."
+    },
+    "risk_tolerance": {
+      "score": 62,
+      "confidence": 0.44,
+      "evidenceType": "inference",
+      "impact": "advantage",
+      "rationale": "[src_sada_tanaka | 1918-1926 | doctoral dissertation] She started a silk company and a privately run children's school, and at about fifty-five volunteered to descend by construction cable into the Kiso River gorge."
+    },
+    "collaboration": {
+      "score": 58,
+      "confidence": 0.4,
+      "evidenceType": "inference",
+      "impact": "advantage",
+      "rationale": "[src_sada_tanaka | 1903-1930 | doctoral dissertation] The dissertation concludes that her theatre projects were carried out with well-chosen partners such as Iwaya Sazanami, Shibusawa Eiichi's circle and Kurushima Takehiko, though she later parted from Kurushima over a theatre plan."
+    }
+  },
+  "localization": {
+    "displayNames": {
+      "ko-KR": "가와카미 사다얏코"
+    }
+  },
+  "portrait": {
+    "status": "found",
+    "url": "/portraits/sadayakko-unknown-1912.jpg",
+    "width": 560,
+    "height": 929,
+    "source": "Photograph of Kawakami Sadayakko (photographer not named), oval profile portrait published in Joyu Kagami, edited by Iguchi Masaharu (Tokyo: Engei Gahosha, 1912), as shown on the National Diet Library site 'Portraits of Modern Japanese Historical Figures' (source item 923448). Site file used as is: not resized, not upscaled.",
+    "license": "Public domain according to the National Diet Library exhibition statement; published in Japan in 1912 (published before 1931 for the United States)",
+    "licenseUrl": "https://www.ndl.go.jp/portrait/e/about",
+    "attribution": "Photographer unknown; Joyu Kagami (Engei Gahosha, 1912); National Diet Library, Japan, Portraits of Modern Japanese Historical Figures",
+    "attributionUrl": "https://www.ndl.go.jp/portrait/e/datas/600.html",
+    "creator": "Unknown photographer",
+    "date": "by 1912 (publication year)",
+    "kind": "likeness",
+    "sourcePageUrl": "https://www.ndl.go.jp/portrait/e/datas/600.html"
+  },
+  "provenance": {
+    "createdAt": "2026-12-07T00:00:00Z",
+    "updatedAt": "2026-12-07T00:00:00Z",
+    "processedBy": "agent",
+    "notes": "portrait_preflight: STRONG; the primary lead (0600_5, 1912) survived visual inspection (clear profile, no role make-up). Caveats: behavioural detail leans on one doctoral dissertation; the popular label 'first actress of Japan' is disputed by that dissertation and is not used; Downer's biography was not read."
+  }
+}

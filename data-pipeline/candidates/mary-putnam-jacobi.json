@@ -1,0 +1,139 @@
+{
+  "schemaVersion": "candidate_v1",
+  "processingVersion": "scoring_rubric_v1",
+  "slug": "mary-putnam-jacobi",
+  "status": "evidence_approved",
+  "identity": {
+    "canonicalName": "Mary Putnam Jacobi",
+    "aliases": ["Mary Corinna Putnam Jacobi", "Mary Putnam-Jacobi", "Mary Corinna Putnam"],
+    "wikidataId": "Q1992420",
+    "birthYear": 1842,
+    "deathYear": 1906,
+    "isLiving": false,
+    "era": "19th_century",
+    "nationalityCodes": ["US"],
+    "regionCode": "north_america"
+  },
+  "classification": {
+    "occupationIds": ["physician", "educator", "writer"],
+    "fieldIds": ["medicine", "education", "social_reform"],
+    "impactDomains": ["medical", "educational", "social"],
+    "tagIds": ["advocate", "organizer"],
+    "archetypeIds": ["social_influencer", "scholarly_specialist"],
+    "newTagProposals": []
+  },
+  "sources": [
+    {
+      "id": "src_jacobi_wikidata",
+      "kind": "wikidata",
+      "title": "Mary Corinna Putnam Jacobi (Q1992420), verified live via the Wikidata API (2026-12-13): English label 'Mary Corinna Putnam Jacobi', description 'American physician, writer and suffragist (1842-1906)', human, born 31 August 1842, died 10 June 1906, citizen of the United States, Korean label 메리 코린나 퍼트남 자코비. Orientation only; not used as support for any row.",
+      "url": "https://www.wikidata.org/wiki/Q1992420"
+    },
+    {
+      "id": "src_jacobi_nlm",
+      "kind": "institution",
+      "title": "National Library of Medicine, 'Biography: Dr. Mary Corinna Putnam Jacobi', Changing the Face of Medicine (read in full). CANONICAL SIGNIFICANCE SOURCE: presents her as an esteemed practitioner and teacher, a critic of the exclusion of women from the professions and a social reformer; records her 1864 M.D. at the Female Medical College of Pennsylvania, her move to Paris in 1866, the 1872 Association for the Advancement of the Medical Education of Women (she was president 1874-1903), teaching materia medica and therapeutics at the New York Infirmary's women's college (1873-1889), her election to the Academy of Medicine by one vote, the 1876 Boylston Prize essay with tables, statistics and pulse tracings in answer to Edward Clarke, and the children's ward she opened in 1886. Institutional biography written to honour its subject.",
+      "url": "https://nlm.nih.gov/exhibition/changing-the-face-of-medicine/physicians/biography_mary_jacobi.html"
+    },
+    {
+      "id": "src_jacobi_embryo",
+      "kind": "institution",
+      "title": "Pragalbha Ghatigar and Abel Pena, 'Mary Putnam Jacobi (1842-1906)', Embryo Project Encyclopedia, Arizona State University, 2 July 2026 (read in full). Scholarly encyclopedia entry built on historians Carla Bittel, Cynthia Davis and Regina Morantz: her Paris training and thesis, the Boylston essay (survey of 268 women, vital-sign measurements) and Harvard's reluctance to publish it, her critique of Geddes and Thomson, her 1889 defence of vivisection against Elizabeth Blackwell's opposition, and her suffrage work. Secondary compilation; some of its dates differ from the Library of Medicine's (the Boylston submission is given as 1874, the prize as 1876 elsewhere).",
+      "url": "https://embryo.asu.edu/pages/mary-putnam-jacobi-1842-1906"
+    },
+    {
+      "id": "src_jacobi_britannica",
+      "kind": "biography",
+      "title": "Encyclopaedia Britannica, 'Mary Putnam Jacobi' (read in full). Reference biography: she was refused entry to the Paris Ecole de Medecine until the minister of education forced the faculty to admit her in 1868, graduated with a prizewinning thesis in 1871, organised the Association for the Advancement of the Medical Education of Women in 1872, began a children's dispensary at Mount Sinai in 1873, helped found the Working Women's Society (later the New York Consumers' League) and the League for Political Education, and wrote over a hundred titles. Cooler in tone: says she did little original research and that her chief contribution was to the status of women in medicine.",
+      "url": "https://www.britannica.com/biography/Mary-Putnam-Jacobi"
+    },
+    {
+      "id": "src_jacobi_ebsco",
+      "kind": "biography",
+      "title": "Milton Berman, 'Mary Putnam Jacobi', EBSCO Research Starters, History, 2024 (read, summary and full article). Independent reference article: says her father opposed medicine as a career, that she was denied entry to the Ecole de Medecine until the minister of education intervened, that she passed her examinations with high honours in 1871 and won a bronze medal for her thesis, taught for years at the Women's Medical College of the New York Infirmary, helped found the New York Consumers League, and, when students complained about her demands, questioned how well prepared they were; also discusses her marriage and the death of their son (not used).",
+      "url": "https://ebsco.com/research-starters/history/mary-putnam-jacobi"
+    },
+    {
+      "id": "src_jacobi_aw1897",
+      "kind": "biography",
+      "title": "Frances E. Willard and Mary A. Livermore (eds.), 'American Women: Fifteen Hundred Biographies', New York: Mast, Crowell and Kirkpatrick, 1897, vol. 2, p. 416, entry 'Jacobi, Dr. Mary Putnam' (Internet Archive scan, page read in full). Contemporary reference entry with a captioned portrait: gives the 1876 Boylston Prize, first woman graduate of the New York College of Pharmacy, first woman admitted to the Ecole de Medecine (Britannica says admission was forced by the minister), graduated 1871 with a bronze medal thesis, 1872 paper before the Medical Journal Association, her teaching chair, and her list of writings. Written in her lifetime; admiring and not independent of her own accounts; some dates differ from later sources (association founding 1874).",
+      "url": "https://archive.org/details/americanwomenfif02live"
+    },
+    {
+      "id": "src_jacobi_wimlf",
+      "kind": "press",
+      "title": "Women in Medicine Legacy Foundation, 'Dr. Mary Putnam Jacobi: Releasing Women from the Prison of Their Own Bodies' (blog post, 9 August 2022; read in full). Short popular article citing Elinor Cleghorn's 'Unwell Women': she monitored women's energy and vital signs across the menstrual cycle, wrote a rebuttal of Edward Clarke that said his claims lacked experiment, and gained her Paris place after the minister of education intervened. Popular, non-scholarly retelling; used only where it matches a reference source.",
+      "url": "https://www.wimlf.org/blog/dr-mary-putnam-jacobi-releasing-women-from-the-prison-of-their-own-bodies"
+    }
+  ],
+  "rows": {
+    "persistence": {
+      "score": 70,
+      "confidence": 0.58,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_jacobi_britannica, src_jacobi_ebsco, src_jacobi_wimlf, src_jacobi_embryo | 1864-1871 | reference biographies, popular article, institutional biography] Three accounts agree that the Paris Ecole de Medecine had never admitted a woman and that she kept attending lectures and clinics elsewhere until the minister of education forced the faculty to admit her in 1868; the Embryo entry and Berman record that she stayed through the Franco-Prussian War, and Britannica that she graduated in 1871 with a prizewinning thesis. The sequence is documented in outline by independent reference works, but the underlying record is her letters as used by historians, not read here, so it is a strong inference."
+    },
+    "analytical_rigor": {
+      "score": 64,
+      "confidence": 0.5,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_jacobi_nlm, src_jacobi_embryo, src_jacobi_britannica | 1871-1876 | institutional biography, scholarly encyclopedia, reference biography] The Library of Medicine says the prize essay on menstruation used tables, statistics and pulse tracings, and the Embryo entry adds a survey of 268 women with vital-sign measurements and her criticism of Clarke for lacking experimental evidence; her Paris thesis dealt with the liver and fat in cells. The method is described by two sources drawing on the same historians, and Britannica cautions that she did little original research, so the score is moderate. SELF-CALIBRATION (agent): lowered from 68 / 0.56 because the study design details rest on one scholarly entry and a reference source discounts her original research."
+    },
+    "conflict_tolerance": {
+      "score": 62,
+      "confidence": 0.5,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_jacobi_embryo, src_jacobi_nlm, src_jacobi_wimlf | 1873-1889 | scholarly encyclopedia, institutional biography, popular article] She publicly contested Edward Clarke's claim that women needed rest during menstruation (Library of Medicine, popular article, scholarly entry), challenged the Geddes and Thomson theory of sex differences, and in 1889 defended vivisection in a Massachusetts Medical Society address against Elizabeth Blackwell's opposition while staying on friendly terms with her (Embryo, citing Bittel and Morantz). The disputes are documented, but the vivisection and Geddes episodes come from one entry. SOURCE-FAMILY CONCENTRATION: lowered from 66 / 0.54."
+    },
+    "proactive_agency": {
+      "score": 66,
+      "confidence": 0.52,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_jacobi_nlm, src_jacobi_britannica, src_jacobi_embryo | 1872-1893 | institutional biography, reference biography, scholarly encyclopedia] After returning to New York she organised the Association for the Advancement of the Medical Education of Women in 1872 (president 1874-1903), began a children's dispensary at Mount Sinai in 1873, opened a children's ward at the New York Infirmary in 1886, and helped found the Working Women's Society and the League for Political Education (Britannica). Three sources agree on the Association and the pediatric services; the 1872 date and the dispensary details vary slightly between them."
+    },
+    "independent_thinking": {
+      "score": 58,
+      "confidence": 0.4,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_jacobi_embryo, src_jacobi_nlm | 1873-1889 | scholarly encyclopedia, institutional biography] She rebutted accepted medical opinion on women's physiology (Library of Medicine) and rejected Geddes and Thomson's theory that male and female cells differ in kind, arguing from cell biology (Embryo, citing Davis). Only one entry documents the cell-biology argument and the other source covers the Clarke dispute, which overlaps with her conflict row. SELF-CALIBRATION (agent): lowered from 62 / 0.48 because the support is one scholarly entry plus a shared episode."
+    },
+    "leadership_drive": {
+      "score": 58,
+      "confidence": 0.4,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_jacobi_nlm, src_jacobi_britannica, src_jacobi_ebsco | 1872-1903 | institutional biography, reference biography, reference article] She held the presidency of the Association for the Advancement of the Medical Education of Women from 1874 to 1903 (both sources) and a professorship for sixteen years at the women's medical college; she also set the standards in her teaching, to the point of student complaints (Berman, who adds that she answered by questioning their preparation). Long office-holding is documented, but it shows she held leadership roles rather than how she led, so the score is modest. SELF-CALIBRATION (agent): confidence lowered from 0.44 to 0.40."
+    }
+  },
+  "localization": {
+    "displayNames": {
+      "ko-KR": "메리 코린나 퍼트남 자코비"
+    }
+  },
+  "portrait": {
+    "status": "found",
+    "url": "/portraits/mary-putnam-jacobi-wilhelm-1897.jpg",
+    "width": 738,
+    "height": 1034,
+    "source": "Halftone portrait of Mary Putnam-Jacobi, captioned 'MARY PUTNAM-JACOBI' and credited 'From Photo by Wilhelm, New York', printed on page 416 of Frances E. Willard and Mary A. Livermore (eds.), American Women: Fifteen Hundred Biographies, vol. 2 (New York: Mast, Crowell and Kirkpatrick, 1897), beside her own biography entry; scan at the Internet Archive (americanwomenfif02live, leaf n13). The file is a crop of the portrait from the 1920 x 2915 page image (738 x 1034 pixels), not resized and not upscaled.",
+    "license": "Treated as public domain by age (not a conclusive legal determination): first published in the United States in 1897, before 1931; the photographer 'Wilhelm, New York' has no known death date, and the Internet Archive record states no rights of its own, so the basis is the 1897 US publication and not the scan",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "attribution": "Photograph by Wilhelm, New York (first name and dates unknown), as reproduced in American Women: Fifteen Hundred Biographies, vol. 2, p. 416 (Mast, Crowell and Kirkpatrick, 1897); Internet Archive scan.",
+    "attributionUrl": "https://archive.org/details/americanwomenfif02live",
+    "creator": "Wilhelm, New York (photographer; reproduced in a halftone printing)",
+    "date": "published 1897 (photograph earlier, undated)",
+    "kind": "likeness",
+    "sourcePageUrl": "https://archive.org/details/americanwomenfif02live/page/n13"
+  },
+  "provenance": {
+    "createdAt": "2026-12-13T00:00:00Z",
+    "updatedAt": "2026-12-13T00:00:00Z",
+    "processedBy": "agent",
+    "notes": "Stage B grade: strong. Initial lead (1897 American Women plate, Commons crop 365x491) SURVIVED and was improved: I took the portrait from the Internet Archive page image itself (738x1034, no resizing). Printed caption MARY PUTNAM-JACOBI sits directly under the portrait beside her biography entry and the credit reads 'From Photo by Wilhelm, New York'. Rights basis: US publication in 1897 (source country and United States), photographer unknown (not needed for pre-1931 US publication), no holder terms (Internet Archive metadata states none; its scan is not the rights basis); the same photograph is at the Library of Congress (LC-USZ62-61783, 'Photo by Milhelm, N.Y.C.', date not recorded, rights 'not evaluated'), which is not used as a basis. The Schlesinger Library Bogardus photograph (c.1860-1865, Flickr, 'No known copyright restrictions') was not needed; Harvard terms unread. The 1893 edition (A Woman of the Century) was not checked. EVIDENCE: attribution attributable (dated degrees, offices, an essay with a known prize). CAVEATS: Britannica says she did little original research and her chief contribution was to the status of women in medicine, so the analytical row is moderate; sources differ on the association's founding (1872 or 1874), the Boylston Prize date (1874 submission in one entry, 1876 elsewhere), and whether she was the 'first woman' at the Paris school (Britannica and EBSCO say admission was forced by the minister of education and do not say first). Not read: Bittel (2005), Davis (2018), the Schlesinger finding aid, Osler's 1907 memorial, her own writings, the 1906 Buffalo Medical Journal obituary (PDF only). Her own account of her final illness and family bereavements are not used. SELF-CALIBRATION: analytical_rigor, conflict_tolerance, independent_thinking lowered (scores) and leadership_drive confidence lowered; nothing raised. Korean name is the Wikidata ko label and Korean Wikipedia title."
+  }
+}

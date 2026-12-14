@@ -20,7 +20,8 @@ const OUT_PATH = join(process.cwd(), "src/data/people/peopleIndex.generated.ts")
 function main() {
   const entries = buildPeopleIndex(SEED_PEOPLE);
 
-  const body = entries
+  const render = (list: typeof entries) =>
+    list
     .map((e) => {
       const attrs = e.attributes
         .map(([attributeId, score, confidence, impact]) => `["${attributeId}", ${score}, ${confidence}, "${impact}"]`)
@@ -50,6 +51,16 @@ function main() {
     })
     .join(",\n");
 
+  // One array literal of 1,000+ entries makes TypeScript fail with TS2590 ("union type too complex"), so the index is
+  // emitted as typed chunks and spread into the exported array. Public shape and order are unchanged.
+  const CHUNK = 250;
+  const parts: string[] = [];
+  for (let i = 0; i < entries.length; i += CHUNK) parts.push(render(entries.slice(i, i + CHUNK)));
+  const chunkSource = parts
+    .map((chunk, i) => `const PEOPLE_INDEX_PART_${i + 1}: readonly PersonIndexEntry[] = [\n${chunk}\n];`)
+    .join("\n\n");
+  const spread = parts.map((_, i) => `...PEOPLE_INDEX_PART_${i + 1}`).join(", ");
+
   const source = `/* GENERATED FILE — do not edit by hand. Regenerate with:
    corepack pnpm@10 exec tsx src/dev/generatePeopleIndex.ts */
 import type { PersonIndexEntry } from "../../core/people/personIndex.js";
@@ -59,9 +70,9 @@ export const PERSON_INDEX_VERSION = "${PERSON_INDEX_VERSION}";
 /** Compact, client-safe projection of SEED_PEOPLE — see
  *  src/core/people/personIndex.ts for what's included/excluded and why.
  *  ${entries.length} entries. */
-export const PEOPLE_INDEX: readonly PersonIndexEntry[] = [
-${body}
-];
+${chunkSource}
+
+export const PEOPLE_INDEX: readonly PersonIndexEntry[] = [${spread}];
 `;
 
   return writeFile(OUT_PATH, source, "utf8").then(() => {

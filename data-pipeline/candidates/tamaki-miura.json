@@ -1,0 +1,174 @@
+{
+  "schemaVersion": "candidate_v1",
+  "processingVersion": "scoring_rubric_v1",
+  "slug": "tamaki-miura",
+  "status": "evidence_approved",
+  "identity": {
+    "canonicalName": "Tamaki Miura",
+    "aliases": [
+      "Miura Tamaki",
+      "Tamaki Shibata",
+      "三浦環"
+    ],
+    "wikidataId": "Q866095",
+    "birthYear": 1884,
+    "deathYear": 1946,
+    "isLiving": false,
+    "era": "20th_century",
+    "nationalityCodes": [
+      "JP"
+    ],
+    "regionCode": "east_asia"
+  },
+  "classification": {
+    "occupationIds": [
+      "singer",
+      "teacher"
+    ],
+    "fieldIds": [
+      "music",
+      "performing_arts"
+    ],
+    "impactDomains": [
+      "artistic",
+      "cultural"
+    ],
+    "tagIds": [
+      "nonconformist",
+      "sustained_excellence",
+      "communicator"
+    ],
+    "archetypeIds": [
+      "competitive_performer",
+      "visionary_pioneer"
+    ],
+    "newTagProposals": []
+  },
+  "sources": [
+    {
+      "id": "src_miura_wikidata",
+      "kind": "wikidata",
+      "title": "Tamaki Miura (Q866095), checked via the Wikidata API: a human, Japanese singer, born 1884, died 1946; Korean label 미우라 다마키. Orientation only; not used as support for any row.",
+      "url": "https://www.wikidata.org/wiki/Q866095"
+    },
+    {
+      "id": "src_miura_ndl",
+      "kind": "institution",
+      "title": "National Diet Library, Japan, 'MIURA Tamaki', Portraits of Modern Japanese Historical Figures (short biography). Canonical significance source.",
+      "url": "https://www.ndl.go.jp/portrait/e/datas/6007.html"
+    },
+    {
+      "id": "src_miura_uk",
+      "kind": "institution",
+      "title": "Hayasaka Makiko, 'Miura Tamaki in Britain: a survey of her reception in 1914-1915 using digital newspaper archives', research bulletin of Tokyo College of Music (in Japanese)",
+      "url": "https://tokyo-ondai.repo.nii.ac.jp/record/1319/files/157-hayasaka.pdf"
+    },
+    {
+      "id": "src_miura_tempo",
+      "kind": "institution",
+      "title": "Hayasaka Makiko, 'Miura Tamaki's Madama Butterfly: tempo analysis of her 1917 recording of Un bel di', Tokyo College of Music research bulletin 44, 2020 (in Japanese)",
+      "url": "https://tokyo-ondai.repo.nii.ac.jp/record/1395/files/113%20hayasaka.pdf"
+    },
+    {
+      "id": "src_miura_playbill",
+      "kind": "press",
+      "title": "Mary Jane Phillips-Matz, 'Capturing Butterfly', Playbill (article on Tamaki Miura's career)",
+      "url": "https://playbill.com/article/capturing-butterfly"
+    },
+    {
+      "id": "src_miura_oishi",
+      "kind": "biography",
+      "title": "Oishi Michiko, excerpt from her biography of Miura Tamaki (KADOKAWA), Gendai Business, part one: the 1915 move to the United States (in Japanese; draws on Miura's posthumous memoir)",
+      "url": "https://gendai.media/articles/-/101865"
+    },
+    {
+      "id": "src_miura_oishi2",
+      "kind": "biography",
+      "title": "Oishi Michiko, excerpt from the same biography, Gendai Business, part two: the American years (in Japanese; draws on the memoir and family letters)",
+      "url": "https://gendai.media/articles/-/102199"
+    },
+    {
+      "id": "src_miura_koreatimes",
+      "kind": "press",
+      "title": "The Korea Times, 'Miura's Flight as Japanese Butterfly', 20 March 2009 (draws on Mari Yoshihara, Musicians from a Different Shore)",
+      "url": "https://www.koreatimes.co.kr/lifestyle/arts-theater/20090320/miuras-flight-as-japanese-butterfly"
+    }
+  ],
+  "rows": {
+    "proactive_agency": {
+      "score": 72,
+      "confidence": 0.55,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_miura_uk, src_miura_oishi2 | 1914-1918 | scholarly reception study, biography excerpt] As a stranger in wartime London she wrote repeatedly to the conductor Henry Wood until she obtained an audition, and in the United States she wrote to the wife of the Secretary of War to arrange concerts for soldiers. Both episodes come largely through her own later telling."
+    },
+    "autonomy_need": {
+      "score": 70,
+      "confidence": 0.52,
+      "evidenceType": "strong_inference",
+      "impact": "dual_edged",
+      "rationale": "[src_miura_koreatimes, src_miura_uk, src_miura_oishi2 | 1914-1920s | newspaper feature drawing on a scholar, reception study, biography excerpt] She pursued study and a stage career abroad after a divorce and remarriage that drew scandal, and is reported to have mostly ignored Japanese press attacks that she was not behaving as a proper woman should; her husband's trailing her tours also drew talk that she dismissed."
+    },
+    "adaptability": {
+      "score": 70,
+      "confidence": 0.55,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_miura_uk, src_miura_playbill, src_miura_oishi | 1914-1915 | reception study, magazine article, biography excerpt] When war ended her study plans in Germany she moved to London with little money, found concert work, took up a title role she had not planned on, and then moved to an American company and its publicity demands within months."
+    },
+    "persistence": {
+      "score": 66,
+      "confidence": 0.5,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_miura_uk, src_miura_playbill, src_miura_oishi2 | 1914-1930s | reception study, magazine article, biography excerpt] She kept writing for an audition when letters went unanswered and then sustained a long touring career built around one demanding role."
+    },
+    "achievement_drive": {
+      "score": 66,
+      "confidence": 0.42,
+      "evidenceType": "inference",
+      "impact": "advantage",
+      "rationale": "[src_miura_uk | 1911-1915 | reception study quoting her memoir] The study records her wish to study at the source of European music and quotes her saying she felt she had to pass the London audition for Japan's reputation."
+    },
+    "discipline": {
+      "score": 62,
+      "confidence": 0.4,
+      "evidenceType": "inference",
+      "impact": "advantage",
+      "rationale": "[src_miura_oishi2, src_miura_uk | 1915-1920s | biography excerpt, reception study] She followed set habits to protect her voice on tour, and her memoir says she memorised the long Butterfly score at a fixed number of pages a day."
+    },
+    "independent_thinking": {
+      "score": 62,
+      "confidence": 0.44,
+      "evidenceType": "inference",
+      "impact": "advantage",
+      "rationale": "[src_miura_koreatimes | 1915-1920s | newspaper feature drawing on a scholar] She is quoted calling parts of the opera's first act absurd to Japanese eyes, and is reported to have changed costumes that looked Chinese and suggested Japanese details for the staging."
+    }
+  },
+  "localization": {
+    "displayNames": {
+      "ko-KR": "미우라 다마키"
+    }
+  },
+  "portrait": {
+    "status": "found",
+    "url": "/portraits/tamaki-miura-unknown-1926.jpg",
+    "width": 761,
+    "height": 1000,
+    "source": "Signed, hand-coloured photographic portrait of Miura Tamaki (photographer not named) published in Fujin Graph (The Ladies' Graphic) vol. 3, no. 1, January 1926, as shown on the National Diet Library site 'Portraits of Modern Japanese Historical Figures' (source item 2799508). Downscaled from 2784 x 3661; not cropped, not upscaled.",
+    "license": "Public domain according to the National Diet Library exhibition statement; published in Japan in January 1926 (published before 1931 for the United States)",
+    "licenseUrl": "https://www.ndl.go.jp/portrait/e/about",
+    "attribution": "Photographer unknown; Fujin Graph 3(1), 1926; National Diet Library, Japan, Portraits of Modern Japanese Historical Figures",
+    "attributionUrl": "https://www.ndl.go.jp/portrait/e/datas/6007.html",
+    "creator": "Unknown photographer",
+    "date": "by January 1926 (publication date)",
+    "kind": "likeness",
+    "sourcePageUrl": "https://www.ndl.go.jp/portrait/e/datas/6007.html"
+  },
+  "provenance": {
+    "createdAt": "2026-12-07T00:00:00Z",
+    "updatedAt": "2026-12-07T00:00:00Z",
+    "processedBy": "agent",
+    "notes": "portrait_preflight: STRONG. Primary lead (6007_2, 1923, small and coarse) was replaced by the preflight fallback 6007_8 (1926), which on inspection is a tinted photograph signed 'Tamaki Miura' and in Japanese. Caveats: much behavioural detail traces back to her posthumous memoir, whose editor warned it may contain memory errors; the often-quoted 2,000 performances figure is not verified."
+  }
+}

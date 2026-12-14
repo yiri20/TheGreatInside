@@ -1,0 +1,206 @@
+{
+  "schemaVersion": "candidate_v1",
+  "processingVersion": "scoring_rubric_v1",
+  "slug": "tomitaro-makino",
+  "status": "evidence_approved",
+  "identity": {
+    "canonicalName": "Tomitaro Makino",
+    "aliases": [
+      "Makino Tomitaro",
+      "Makino Tomitarō",
+      "牧野富太郎"
+    ],
+    "wikidataId": "Q729955",
+    "birthYear": 1862,
+    "deathYear": 1957,
+    "isLiving": false,
+    "era": "20th_century",
+    "nationalityCodes": [
+      "JP"
+    ],
+    "regionCode": "east_asia"
+  },
+  "classification": {
+    "occupationIds": [
+      "scientist",
+      "naturalist",
+      "writer"
+    ],
+    "fieldIds": [
+      "biology",
+      "natural_science",
+      "education"
+    ],
+    "impactDomains": [
+      "scientific",
+      "educational",
+      "cultural"
+    ],
+    "tagIds": [
+      "self_taught",
+      "field_researcher",
+      "prolific",
+      "nonconformist"
+    ],
+    "archetypeIds": [
+      "scientific_explorer",
+      "independent_creator"
+    ],
+    "newTagProposals": []
+  },
+  "sources": [
+    {
+      "id": "src_makino_wikidata",
+      "kind": "wikidata",
+      "title": "Tomitaro Makino (Q729955), checked via the Wikidata API: a human, Japanese botanist, born 1862, died 1957; Korean label 마키노 도미타로. Orientation only; not used as support for any row.",
+      "url": "https://www.wikidata.org/wiki/Q729955"
+    },
+    {
+      "id": "src_makino_ndl",
+      "kind": "institution",
+      "title": "National Diet Library, Japan, 'MAKINO Tomitaro', Portraits of Modern Japanese Historical Figures (short biography, Japanese and English). Canonical significance source.",
+      "url": "https://www.ndl.go.jp/portrait/e/datas/328.html"
+    },
+    {
+      "id": "src_makino_kochi",
+      "kind": "institution",
+      "title": "Kochi Prefectural Makino Botanical Garden, 'Makino Tomitaro' (profile and dated chronology, in Japanese)",
+      "url": "https://www.makino.or.jp/dr_makino/"
+    },
+    {
+      "id": "src_makino_kochiwork",
+      "kind": "institution",
+      "title": "Kochi Prefectural Makino Botanical Garden, 'Gyoseki' (account of his six main areas of work, in Japanese)",
+      "url": "https://www.makino.or.jp/fixed/?page_key=dr_makino-results"
+    },
+    {
+      "id": "src_makino_nerima",
+      "kind": "institution",
+      "title": "Makino Memorial Garden, Nerima City, 'About Tomitaro Makino' (life narrative, in Japanese)",
+      "url": "https://www.makinoteien.jp/makino/"
+    },
+    {
+      "id": "src_makino_tawara",
+      "kind": "biography",
+      "title": "Tawara Kozo, excerpts from 'The Riddle of Makino's Illustrated Flora' (Chikuma Bunko), republished in PRESIDENT Online, 2023, on his relations with professors Yatabe and Matsumura (in Japanese)",
+      "url": "https://president.jp/articles/-/74000"
+    },
+    {
+      "id": "src_makino_tawaraearly",
+      "kind": "biography",
+      "title": "Tawara Kozo, further excerpt from the same book in PRESIDENT Online, 2023, on the 1890 break with Professor Yatabe and what followed (in Japanese)",
+      "url": "https://president.jp/articles/-/73998"
+    },
+    {
+      "id": "src_makino_kondo",
+      "kind": "press",
+      "title": "Kondo Masataka, 'Was Makino Tomitaro really barred from the University of Tokyo?', Gendai Business, 26 July 2023 (in Japanese; weighs Makino's late account against Professor Yatabe's diary and later scholarship)",
+      "url": "https://gendai.media/articles/-/113830"
+    }
+  ],
+  "rows": {
+    "curiosity": {
+      "score": 80,
+      "confidence": 0.66,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_makino_kochi, src_makino_nerima, src_makino_kochiwork, src_makino_ndl | 1876-1955 | garden chronology, garden narrative, library biography] After leaving primary school at about fourteen he learned plant names from a herbal compendium and collected on his own, sought out a teacher in Kochi and museum staff in Tokyo for newer botany, and went on collecting across the country for decades; the memorial garden reports that in his nineties he still observed plants in his own garden."
+    },
+    "persistence": {
+      "score": 82,
+      "confidence": 0.7,
+      "evidenceType": "documented",
+      "impact": "advantage",
+      "rationale": "[src_makino_kochi, src_makino_tawaraearly, src_makino_tawara, src_makino_nerima | 1890-1940 | garden chronology, biographer excerpt, garden narrative] After losing access to the university botany room in 1890 he continued at the agricultural college through a colleague's goodwill; he stayed at the university for decades despite poor relations and money trouble, and finished his illustrated flora in 1940 after nearly ten years of editing. Some of his earlier serial works were left unfinished."
+    },
+    "autonomy_need": {
+      "score": 76,
+      "confidence": 0.6,
+      "evidenceType": "strong_inference",
+      "impact": "dual_edged",
+      "rationale": "[src_makino_kochi, src_makino_tawara | 1876-1920s | garden chronology, biographer excerpt quoting his autobiography and a former student of Matsumura] He left school by his own choice, and as an assistant said he saw no need to defer to Professor Matsumura, who in turn was remembered complaining in lectures that he did not do what he was asked. The independence kept his research his own and strained his position."
+    },
+    "proactive_agency": {
+      "score": 78,
+      "confidence": 0.66,
+      "evidenceType": "documented",
+      "impact": "advantage",
+      "rationale": "[src_makino_kochi, src_makino_tawara, src_makino_ndl | 1887-1916 | garden chronology, biographer excerpt, library biography] Without a formal post he joined colleagues to start a botanical journal in 1887, began an illustrated flora at his own expense in 1888, and in 1916, in deep financial difficulty, started a second research journal."
+    },
+    "detail_orientation": {
+      "score": 76,
+      "confidence": 0.6,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_makino_kochiwork, src_makino_tawara, src_makino_nerima | 1888-1940 | garden account of his work, biographer excerpt, garden narrative] His plant drawings combine the whole plant with enlarged parts and growth stages so as to show the typical form of a species; Professor Matsumura praised the early plates when they appeared."
+    },
+    "risk_tolerance": {
+      "score": 72,
+      "confidence": 0.56,
+      "evidenceType": "strong_inference",
+      "impact": "dual_edged",
+      "rationale": "[src_makino_nerima, src_makino_kochi | 1888-1916 | garden narrative, garden chronology] He put family money into research and self-publishing until the family business declined, and the household was in severe hardship by 1905 and 1916. The spending is documented; how he weighed the risk is not."
+    },
+    "conflict_tolerance": {
+      "score": 64,
+      "confidence": 0.5,
+      "evidenceType": "strong_inference",
+      "impact": "dual_edged",
+      "rationale": "[src_makino_tawaraearly, src_makino_tawara, src_makino_kondo | 1890-1930s | biographer excerpt, article weighing diary evidence] He kept publishing corrections to plant names listed by his own professor and went on criticising Yatabe's botanical terms after Yatabe's death. Much of the story of these quarrels rests on his own later telling."
+    },
+    "impact_motivation": {
+      "score": 70,
+      "confidence": 0.6,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_makino_kochiwork, src_makino_nerima, src_makino_ndl | 1909-1950s | garden account of his work, garden narrative, library biography] He led plant societies, held field meetings and lectures around the country, answered enquiries from amateurs and wrote popular books, aiming plant knowledge beyond the university."
+    },
+    "resourcefulness": {
+      "score": 64,
+      "confidence": 0.5,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_makino_kochi, src_makino_tawaraearly, src_makino_tawara | 1886-1916 | garden chronology, biographer excerpt] He learned lithographic printing before issuing his own plates, and when barred in 1890 found working space at the agricultural college and planned a move to a botanist in Russia; backing from a private patron came in 1916 after newspapers reported his plight."
+    },
+    "deep_focus": {
+      "score": 70,
+      "confidence": 0.45,
+      "evidenceType": "inference",
+      "impact": "advantage",
+      "rationale": "[src_makino_nerima, src_makino_tawara | 1884-1955 | garden narrative, biographer excerpt] He is described as absorbed in the university's books and specimens on arrival, and as working on plants and writing late into old age at the cost of sleep."
+    },
+    "independent_thinking": {
+      "score": 64,
+      "confidence": 0.44,
+      "evidenceType": "inference",
+      "impact": "advantage",
+      "rationale": "[src_makino_kochi, src_makino_tawara | 1889-1900s | garden chronology, biographer excerpt] With Okubo Saburo he named a new Japanese plant in 1889 rather than leaving the judgement to specialists abroad, and he later disputed names listed by his professor."
+    }
+  },
+  "localization": {
+    "displayNames": {
+      "ko-KR": "마키노 도미타로"
+    }
+  },
+  "portrait": {
+    "status": "found",
+    "url": "/portraits/tomitaro-makino-unknown-1923.jpg",
+    "width": 692,
+    "height": 968,
+    "source": "Photograph of Makino Tomitaro (photographer not named) from the Journal of Japanese Botany (Shokubutsu Kenkyu Zasshi) vol. 3, no. 1, August 1923, as shown on the National Diet Library site 'Portraits of Modern Japanese Historical Figures' (second portrait; source item 3347658). Site file used as is: not resized, not upscaled.",
+    "license": "Public domain according to the National Diet Library exhibition statement; photograph published in Japan in 1923 (Japanese term expired; published before 1931 for the United States)",
+    "licenseUrl": "https://www.ndl.go.jp/portrait/e/about",
+    "attribution": "Photographer unknown; Journal of Japanese Botany 3(1), 1923; National Diet Library, Japan, Portraits of Modern Japanese Historical Figures",
+    "attributionUrl": "https://www.ndl.go.jp/portrait/e/datas/328.html",
+    "creator": "Unknown photographer",
+    "date": "by August 1923 (publication date)",
+    "kind": "likeness",
+    "sourcePageUrl": "https://www.ndl.go.jp/portrait/e/datas/328.html"
+  },
+  "provenance": {
+    "createdAt": "2026-12-07T00:00:00Z",
+    "updatedAt": "2026-12-07T00:00:00Z",
+    "processedBy": "agent",
+    "notes": "portrait_preflight: STRONG. Primary lead (0328_1, 1934 collected works plate, studio stamp A. Morikawa Tokyo) was replaced by the preflight fallback (0328_2, 1923) so that the United States basis is pre-1931 publication. Sitter identified by the library's person page. Caveats: several life episodes rest on his own late autobiography; Kondo reports that Yatabe's diary records a narrower instruction than a ban."
+  }
+}

@@ -1,0 +1,193 @@
+{
+  "schemaVersion": "candidate_v1",
+  "processingVersion": "scoring_rubric_v1",
+  "slug": "louisa-may-alcott",
+  "status": "evidence_approved",
+  "identity": {
+    "canonicalName": "Louisa May Alcott",
+    "aliases": [
+      "Louisa Alcott",
+      "A. M. Barnard",
+      "Flora Fairfield",
+      "Tribulation Periwinkle"
+    ],
+    "wikidataId": "Q185696",
+    "birthYear": 1832,
+    "deathYear": 1888,
+    "isLiving": false,
+    "era": "19th_century",
+    "nationalityCodes": [
+      "US"
+    ],
+    "regionCode": "north_america"
+  },
+  "classification": {
+    "occupationIds": [
+      "writer",
+      "nurse"
+    ],
+    "fieldIds": [
+      "literature"
+    ],
+    "impactDomains": [
+      "literary",
+      "cultural"
+    ],
+    "tagIds": [
+      "overcame_adversity",
+      "advocate"
+    ],
+    "archetypeIds": [
+      "creative_creator"
+    ],
+    "newTagProposals": []
+  },
+  "sources": [
+    {
+      "id": "src_alcott_wikidata",
+      "kind": "wikidata",
+      "title": "Louisa May Alcott (Q185696), verified live via the Wikidata API (2026-12-13): English description 'American novelist (1832-1888)', instance of human, born 29 November 1832, died 6 March 1888, citizen of the United States, Korean label 루이자 메이 올컷. Orientation only; not used as support for any row.",
+      "url": "https://www.wikidata.org/wiki/Q185696"
+    },
+    {
+      "id": "src_alcott_gale",
+      "kind": "biography",
+      "title": "Encyclopedia.com, 'Louisa May Alcott' (compiled reference entries drawing on American Women Writers and other Gale, Oxford and UXL encyclopedias; page read in full). CANONICAL SIGNIFICANCE SOURCE: places the Little Women series at the centre of her reputation (published 1868-1869, translated into more than thirty languages), records that she wrote lurid sensational stories under A. M. Barnard and other names for the market, that her anonymous thrillers were tied to her only through Leona Rostenberg's 1943 article, that Hospital Sketches (1863) came from her Georgetown hospital letters, that her earnings supported parents and sisters, that she campaigned for women's suffrage and in 1879 was the first woman in Concord to register to vote for the school committee, and that her early biographer Ednah Cheney stressed her sense of duty to her family. Reference compilation; entries differ on some dates.",
+      "url": "https://www.encyclopedia.com/people/literature-and-arts/american-literature-biographies/louisa-may-alcott"
+    },
+    {
+      "id": "src_alcott_womenworld",
+      "kind": "biography",
+      "title": "Encyclopedia.com, 'Alcott, Louisa May (1832-1888)' (Women in World History reference entry; page read in full). Modern reference biography built largely on her journals and letters: her work as teacher, governess, nursemaid and seamstress during family poverty, her first poem in 1851 and first book in 1854, thrillers written under A. M. Barnard that she considered disreputable, the December 1862 Georgetown hospital post at 40 cents a day, typhoid pneumonia treated with calomel and lasting effects, Hospital Sketches earning about 200 dollars, the rejection of Moods in 1863, the 1867-1868 request from Thomas Niles for a girls' book written, in her words, without enjoying 'this sort of thing', her paying for her parents, May's studies and Anna's family, the paralysed thumb that made her learn to write left-handed, and her complaints about lost privacy after fame.",
+      "url": "https://www.encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/alcott-louisa-may-1832-1888"
+    },
+    {
+      "id": "src_alcott_cheney",
+      "kind": "biography",
+      "title": "Ednah D. Cheney (ed.), 'Louisa May Alcott: Her Life, Letters, and Journals' (Boston: Roberts Brothers, 1889; Project Gutenberg text, searched and read in targeted passages rather than end to end). Early memoir-biography by a friend, built on Alcott's own journals and letters: the Union Hotel Hospital journal entries and the typhoid pneumonia of January 1863, the sensational stories written 'as fast as they were wanted', the 1867-1868 request for a girls' book and the journal entries on writing Little Women, her repeated entries on paying every debt, the 1879 entry on registering to vote and the Concord suffrage meeting that was disrupted by noise. Admiring, and largely carried by her own words, so it is not independent of her self-report.",
+      "url": "https://www.gutenberg.org/ebooks/38049"
+    },
+    {
+      "id": "src_alcott_nwhm",
+      "kind": "institution",
+      "title": "National Women's History Museum, 'Louisa May Alcott' (biography page, read in full). Short museum biography: transcendentalist parents, schooling interrupted by family poverty, work as teacher and laundress, writing for income, first book in 1854, Hospital Sketches from her Union hospital service, Little Women in 1868 at a publisher's request, A. M. Barnard reissues, suffrage and registering to vote in Concord, and recurring illness she blamed on mercury treatment. Gives 1861 for the nursing (other sources give December 1862) and a different day of death, so it is used only for points other sources confirm.",
+      "url": "https://www.womenshistory.org/education-resources/biographies/louisa-may-alcott"
+    },
+    {
+      "id": "src_alcott_orchard",
+      "kind": "institution",
+      "title": "Louisa May Alcott's Orchard House (Louisa May Alcott Memorial Association), 'Louisa May Alcott' (museum biography page, read in full). Says that at fifteen she vowed to do 'something by and by', that she worked as teacher, seamstress, governess or servant, that Hospital Sketches (1863) drew on her letters home from nursing in Washington, and that Thomas Niles asked for a girls' story in 1868 and Part I was written in about three months at a desk her father built at Orchard House. Promotional museum page; its praise is its own characterisation.",
+      "url": "https://louisamayalcott.org/louisa-may-alcott"
+    },
+    {
+      "id": "src_alcott_turnquist",
+      "kind": "press",
+      "title": "Jan Turnquist, 'By Any Other Name: The Pseudonyms of Louisa May Alcott', Discover Concord (15 June 2024; read in full). Tells how Madeleine Stern and Leona Rostenberg, in 1942, followed a collector's hint that Alcott, like her character Jo, had written secret thrillers, and how Rostenberg found at Harvard's Houghton Library an 1865 letter from a publisher offering to buy stories she did not want to 'father', which identified A. M. Barnard and several titles; notes that a possible further pseudonym, E. H. Gould, is unconfirmed. The article does not explain her motives or attitude.",
+      "url": "https://www.discoverconcordma.com/articles/142-by-any-other-name-the-pseudonyms-of-louisa-may-alcott"
+    },
+    {
+      "id": "src_alcott_chapnick",
+      "kind": "press",
+      "title": "Max Chapnick, 'How I identified a probable pen name of Louisa May Alcott', The Conversation (7 December 2023; read in full). A scholar's account: before Little Women she sold melodramatic thrillers to magazines, her family was impoverished so she wrote for money, pseudonyms let her publish in less prestigious venues without damaging her reputation, her early fiction helped pioneer the American 'sensation' genre, she published A Modern Mephistopheles anonymously in the No Name Series and acknowledged it only shortly before her death, and a further pen name ('Gould') is proposed with the explicit admission that it cannot be proved. Independent scholarly voice, but on the pseudonym question only.",
+      "url": "https://theconversation.com/how-i-identified-a-probable-pen-name-of-louisa-may-alcott-217628"
+    }
+  ],
+  "rows": {
+    "persistence": {
+      "score": 70,
+      "confidence": 0.54,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_alcott_cheney, src_alcott_womenworld, src_alcott_gale | 1850s-1880s | early memoir-biography built on her journals, modern reference biography, reference compilation] Her journal entries, as printed by Cheney, repeat the aim to pay every debt and keep the family comfortable, and Cheney says she paid every debt her father had incurred even when it had lapsed by time; the modern biographies say her earnings became the family's main support for parents and sisters and, after 1870, for her widowed sister's family, and that she kept writing through serious illness and a paralysed thumb. Years of repeated, specific acts rather than one episode, from more than one reference voice, though the voices share her journals. SELF-CALIBRATION (agent): lowered from 74 / 0.62 documented because the debt-paying and work-through-illness accounts all trace to her own journals (as printed by Cheney and repeated by the modern biographies), so there are about two source families, not several independent ones."
+    },
+    "discipline": {
+      "score": 68,
+      "confidence": 0.52,
+      "evidenceType": "strong_inference",
+      "impact": "dual_edged",
+      "rationale": "[src_alcott_cheney, src_alcott_womenworld | 1860s-1870s | early memoir-biography built on her journals, modern reference biography] Her journal sets a fixed task ('a chapter a day') and speaks of earlier fourteen-hour working days, she cut the long manuscript of her novel Moods by ten chapters on request and finished the 402 pages of Little Women between May and July 1868; her own note on the journal says too much work for one young woman, and the biography links overwork to her breakdowns, so the habit cost her health. SELF-CALIBRATION (agent): lowered from 72 / 0.58 because the work habits are known almost entirely from her own journal."
+    },
+    "execution_speed": {
+      "score": 62,
+      "confidence": 0.46,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_alcott_cheney, src_alcott_orchard, src_alcott_gale | 1862-1868 | early memoir-biography built on her journals, museum biography, reference compilation] She turned her hospital letters into three printed sketches on request, wrote stories 'as fast as they were wanted' for the penny papers, and wrote Part I of Little Women (402 pages) in roughly two to three months (the journal dates it from May to 15 July 1868). Speed is documented, but the sources differ on whether it was two or three months and the pace was driven by money. SELF-CALIBRATION (agent): lowered from 66 / 0.50 because the pace of Little Women and the sketches comes from her journal and sources that retell it, and the sources disagree on two or three months."
+    },
+    "proactive_agency": {
+      "score": 66,
+      "confidence": 0.52,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_alcott_cheney, src_alcott_gale, src_alcott_womenworld | 1850s-1879 | early memoir-biography built on her journals, reference compilation, modern reference biography] She took up paid work from her teens, volunteered for hospital service in 1862 (her journal records that she was ready when the order came), turned her hospital letters into a book, and got up a suffrage meeting in Concord and in 1879 registered to vote; the supporting accounts rest on her journal, and Cheney's phrasing is admiring. SELF-CALIBRATION (agent): lowered from 68 / 0.56 because the hospital and suffrage episodes are told mainly through her journal and an admiring friend."
+    },
+    "resourcefulness": {
+      "score": 66,
+      "confidence": 0.5,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_alcott_womenworld, src_alcott_cheney, src_alcott_chapnick | 1850s-1860s | modern reference biography, early memoir-biography built on her journals, scholar's account] With a poor family she combined teaching, sewing, service work and writing for several markets at once; wrote under different names for different outlets, sold sketches, tales and stories at whatever rates they paid, and Cheney reports she and her sisters regarded her hair as a possible resource in need. Several documented work-arounds of scarcity, though most trace to her own journals. SELF-CALIBRATION (agent): lowered from 70 / 0.56 because the list of makeshift incomes rests mainly on her journal as retold by later biographers, with only the pseudonym practice independently documented."
+    },
+    "adaptability": {
+      "score": 66,
+      "confidence": 0.52,
+      "evidenceType": "strong_inference",
+      "impact": "dual_edged",
+      "rationale": "[src_alcott_womenworld, src_alcott_gale, src_alcott_chapnick | 1850s-1870s | modern reference biography, reference compilation, scholar's account] She moved between poems, fairy tales, thrillers under assumed names, wartime sketches, a girls' novel and later children's series as the market and her publishers asked, and the modern biography says she wrote what the public wanted rather than what she preferred. The shifts are documented; the cost to her preferred work is part of the same record."
+    },
+    "conflict_tolerance": {
+      "score": 58,
+      "confidence": 0.42,
+      "evidenceType": "inference",
+      "impact": "advantage",
+      "rationale": "[src_alcott_cheney, src_alcott_womenworld | 1870s | early memoir-biography built on her journals, modern reference biography] Cheney says Concord's suffrage meeting she helped organise was disrupted by noise and an effort to destroy it, that she disliked public speaking yet put herself on the side of the unpopular cause, and the modern reference biography says she was impatient with people who resisted social change. One episode told by her friend-biographer plus a general statement; hence a modest score."
+    },
+    "risk_tolerance": {
+      "score": 58,
+      "confidence": 0.42,
+      "evidenceType": "inference",
+      "impact": "dual_edged",
+      "rationale": "[src_alcott_cheney, src_alcott_womenworld | 1862-1863 | early memoir-biography built on her journals, modern reference biography] She chose to nurse at a Union hospital in Georgetown and within weeks fell ill with typhoid pneumonia, which was treated with calomel and left lasting harm. The decision is documented as a personal choice for danger and service, but it is one episode and the harm came from the illness and its treatment, so the reading is modest."
+    },
+    "mastery_orientation": {
+      "score": 60,
+      "confidence": 0.44,
+      "evidenceType": "inference",
+      "impact": "advantage",
+      "rationale": "[src_alcott_cheney, src_alcott_gale | 1850s-1860s | early memoir-biography built on her journals, reference compilation] Cheney says that through many trials and failures she had learned her literary art, and the reference compilation calls her a deliberate craftswoman writing for particular audiences; she reworked Moods several times. A biographer's characterisation backed by one revision history, not a series of specific practice instances."
+    },
+    "creative_originality": {
+      "score": 58,
+      "confidence": 0.4,
+      "evidenceType": "inference",
+      "impact": "advantage",
+      "rationale": "[src_alcott_gale, src_alcott_chapnick | 1860s | reference compilation, scholar's account] The reference compilation says the March sisters' realistic, imperfect characters broke with the sentimental children's books of the period, and the scholar says her early fiction helped pioneer American 'sensation' stories. Both are later critical judgments rather than documented behaviour, and Alcott herself said they 'really lived most of it', so the score is moderate. SELF-CALIBRATION (agent): lowered from 62 / 0.46 because the support is later critical judgment, not documented creative behaviour."
+    }
+  },
+  "localization": {
+    "displayNames": {
+      "ko-KR": "루이자 메이 올컷"
+    }
+  },
+  "portrait": {
+    "status": "found",
+    "url": "/portraits/louisa-may-alcott-warren-1870.jpg",
+    "width": 610,
+    "height": 1000,
+    "source": "Carte de visite portrait of Louisa May Alcott by George Kendall Warren (Warren's Portraits, 465 Washington St., Boston), ca. 1870, albumen print on card mount, Library of Congress Prints and Photographs Division, Liljenquist Family Collection of Civil War Photographs (LCCN 2017660625, call number LOT 14043-2, no. 525, digital id ppmsca.53264). Cropped from the Library's 1987 x 3148 pixel master scan to the photograph itself and downscaled to 610 x 1000 (not upscaled).",
+    "license": "Treated as public domain by age (photographer G. K. Warren died in 1884; a studio carte de visite of about 1870, so any US or foreign copyright term has expired); Library of Congress rights advisory: 'No known restrictions on publication.' The Library states it owns no rights, charges no fees and cannot grant or deny permission. This is an age-based assessment, not a Library determination.",
+    "licenseUrl": "https://www.loc.gov/item/2017660625/",
+    "attribution": "Warren's Portraits (George Kendall Warren), Boston, ca. 1870; Library of Congress, Prints and Photographs Division, Liljenquist Family Collection of Civil War Photographs, LC-DIG-ppmsca-53264",
+    "attributionUrl": "https://www.loc.gov/item/2017660625/",
+    "creator": "George Kendall Warren (Warren's Portraits, Boston)",
+    "date": "ca. 1870",
+    "kind": "likeness",
+    "sourcePageUrl": "https://www.loc.gov/item/2017660625/"
+  },
+  "provenance": {
+    "createdAt": "2026-12-13T00:00:00Z",
+    "updatedAt": "2026-12-13T00:00:00Z",
+    "processedBy": "agent",
+    "notes": "portrait_preflight: STRONG (Roster73 reserve Stage B) / lead SURVIVED, upgraded by reading the live item record. The Library of Congress item record 2017660625 was read through the Library JSON endpoint (the HTML page returns 403 to automated fetches; the JSON endpoint answered 200): title devised by Library staff naming Alcott, creator Warren, G. K. (George Kendall) 1834-1884 photographer, Warren's Portraits 465 Washington St. Boston ca. 1870, albumen print carte de visite, verso notation \"Louisa Alcott.\", rights advisory \"No known restrictions on publication.\", the Library says it does not own rights, charges no fees and cannot grant or deny permission; access advisory only says the original is seen by appointment. Both front (53264) and back (53265) scans were opened. LOC /legal/ page read (users determine copyright status; no fee). The Liljenquist collection rights page (loc.gov/rr/print/res/636_lilj.html) returned 503 twice and was not read; the Duke University second print (Baskin photos) returned a bot-check screen and was not opened (not bypassed). Rights basis: age only (photographer died 1884; c.1870 studio card), not the Commons template. Image: LOC master TIFF 1987 x 3148 cropped to the photograph and downscaled to 610 x 1000, no upscaling. Kind likeness (lifetime studio photograph); the sitter rests on the verso notation, the Library cataloguing and the match to other known photographs, which is a catalogue identification, not a signed caption. QID VERIFIED LIVE 2026-12-13: Q185696, label Louisa May Alcott, description American novelist (1832-1888), human, born 29 Nov 1832, died 6 Mar 1888, US citizen; Korean label and Korean Wikipedia title 루이자 메이 올컷. REGION north_america, ERA 19th_century. ATTRIBUTION: attributable (dated journals and letters, dated publications). SOURCES READ: Cheney 1889 (Project Gutenberg, searched and read in targeted passages), two Encyclopedia.com reference entries, National Women's History Museum page, Orchard House page, Turnquist (Discover Concord 2024), Chapnick (The Conversation 2023). Orientation only, not cited as evidence: Wikipedia, Library of Congress resource guide. NOT OPENED: Stern, Saxton, Cheever, Reisen, Myerson (Journals) biographies, Alcott's own Hospital Sketches text (downloaded, not read in full), Britannica (403). CAVEATS: most behavioural detail traces to her own journals as edited by Cheney, so about two to three independent source families; dates differ between sources (nursing year, Little Women writing time, day of death) and were reconciled to the journal. Sparse 10-row profile by design; no analytic, social or leadership rows scored. SELF-CALIBRATION: six rows lowered (persistence, discipline, execution speed, resourcefulness, proactive agency, creative originality), see handback. No complexity note carried in the candidate or editorial. PORTRAIT NOTES: verso has a pencil notation \"Louisa Alcott\" (hand and date unknown) and the printed Warren's Portraits, 465 Washington St., Boston mark; a modern auction note also appears; publication of the card is not separately documented and not needed (life+70 for an 1884 death expired by 1954 even if unpublished, US and UK/EU)."
+  }
+}

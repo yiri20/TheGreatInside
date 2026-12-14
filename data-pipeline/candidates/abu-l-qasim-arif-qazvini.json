@@ -1,0 +1,140 @@
+{
+  "schemaVersion": "candidate_v1",
+  "processingVersion": "scoring_rubric_v1",
+  "slug": "abu-l-qasim-arif-qazvini",
+  "status": "evidence_approved",
+  "identity": {
+    "canonicalName": "Aref Qazvini",
+    "aliases": ["Abu'l-Qasim 'Arif Qazvini", "'Arif Qazvini", "Arif of Qazvin", "Abolqasem Aref Qazvini", "عارف قزوینی"],
+    "wikidataId": "Q2654962",
+    "birthYear": 1882,
+    "deathYear": 1934,
+    "isLiving": false,
+    "era": "20th_century",
+    "nationalityCodes": ["IR"],
+    "regionCode": "west_asia"
+  },
+  "classification": {
+    "occupationIds": ["poet", "songwriter", "singer", "composer"],
+    "fieldIds": ["music", "literature"],
+    "impactDomains": ["artistic", "cultural", "literary"],
+    "tagIds": ["innovator", "advocate"],
+    "archetypeIds": ["creative_creator"],
+    "newTagProposals": []
+  },
+  "sources": [
+    {
+      "id": "src_aref_wikidata",
+      "kind": "wikidata",
+      "title": "Wikidata entry for Aref Qazvini (Q2654962): human, Iranian poet, lyricist and musician, born 1882, died 21 January 1934. Identity and orientation only; supports no score.",
+      "url": "https://www.wikidata.org/wiki/Q2654962"
+    },
+    {
+      "id": "src_aref_golha",
+      "kind": "institution",
+      "title": "Sayyid Ali Riza Mir-Alinaqi, 'Arif Qazvini', biography on the Golha music archive site: his training, move from court circles to the constitutional cause, concerts and later seclusion.",
+      "url": "https://www.golha.co.uk/en/people/257"
+    },
+    {
+      "id": "src_aref_browne",
+      "kind": "biography",
+      "title": "Edward G. Browne, The Press and Poetry of Modern Persia (Cambridge University Press, 1914): a contemporary notice of Arif as poet and singer, his 1913 imprisonment, and one of his poems in translation.",
+      "url": "https://archive.org/details/presspoetryofmod00browuoft"
+    },
+    {
+      "id": "src_aref_bagriacik",
+      "kind": "institution",
+      "title": "Yesim Isik Bagriacik, 'An Enthusiastic Poet in the Persian Constitutional Period: Arif Qazvini', e-Sarkiyat Journal of Oriental Scientific Research 12:3 (2020), in Turkish. Draws on his collected poems and Persian scholarship, and is critical on some points.",
+      "url": "https://dergipark.org.tr/en/download/article-file/1109423"
+    },
+    {
+      "id": "src_aref_rezania",
+      "kind": "institution",
+      "title": "Mehdi Rezania (University of Alberta), 'Archiving of Persian Classical Music in the Past Century', MELA Notes: on the circulation and effect of his political songs.",
+      "url": "https://journalpub.escholarship.org/melanotes/article/62283/galley/48629/download"
+    },
+    {
+      "id": "src_aref_iran1400",
+      "kind": "institution",
+      "title": "Mehdi Rezania, 'One Hundred Years of Persian Classical Music', Iran 1400 Project (2023): places him among late Qajar innovators and later among traditionalists.",
+      "url": "https://iran1400.org/content/one-hundred-years-of-persian-classical-music/"
+    }
+  ],
+  "rows": {
+    "creative_originality": {
+      "score": 76,
+      "confidence": 0.65,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_aref_bagriacik, src_aref_golha, src_aref_iran1400 | 1906-1924 | scholarly article, archive biography, music history essay] He took the tasnif, an older song form used mainly for entertainment, and wrote, composed and sang it on political and social themes; later writers describe him as the leading song-writer of the period and as an innovator in late Qajar music. The form itself and the wider push for change were not his alone, and he later resisted more radical musical reform, so the score is not higher. Self-calibration lowered score and confidence."
+    },
+    "conflict_tolerance": {
+      "score": 76,
+      "confidence": 0.66,
+      "evidenceType": "documented",
+      "impact": "dual_edged",
+      "rationale": "[src_aref_browne, src_aref_bagriacik, src_aref_golha | 1911-1928 | contemporary account, scholarly article, archive biography] A verse offensive to the Regent led to his imprisonment in early 1913, after which he escaped to Isfahan; after returning from Istanbul he went on criticising the government from the concert stage, and he also wrote sharp invective against opponents. The pattern of open confrontation is documented across independent accounts and carried real costs. Self-calibration lowered score and confidence slightly."
+    },
+    "impact_motivation": {
+      "score": 74,
+      "confidence": 0.58,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_aref_bagriacik, src_aref_golha, src_aref_browne | 1906-1924 | scholarly article, archive biography, contemporary account] Over many years he put songs and poems to the service of constitutional government and national independence, performing them at public and patriotic meetings and treating stage performance as serious work. The reading of his aims rests partly on his own poems as interpreted by one scholar. Self-calibration lowered score and confidence."
+    },
+    "persuasiveness": {
+      "score": 68,
+      "confidence": 0.52,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_aref_browne, src_aref_golha, src_aref_rezania | 1906-1924 | contemporary account, archive biography, journal article] The notice printed by Browne says he sang at public meetings in a charming and affecting manner to warm applause, and later writers say his concerts and songs moved wide audiences and helped rally support. These are admiring accounts of audience response, with little detail on opinions actually changed. Self-calibration lowered score and confidence."
+    },
+    "risk_tolerance": {
+      "score": 68,
+      "confidence": 0.5,
+      "evidenceType": "strong_inference",
+      "impact": "dual_edged",
+      "rationale": "[src_aref_golha, src_aref_bagriacik, src_aref_browne | 1906-1913 | archive biography, scholarly article, contemporary account] He had found favour in court circles and was being groomed as a court singer, but turned to the constitutional cause and later published verse that brought imprisonment. How far he weighed these risks is not recorded, so this is an inference from the choices. Self-calibration lowered score and confidence."
+    },
+    "proactive_agency": {
+      "score": 68,
+      "confidence": 0.5,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_aref_bagriacik, src_aref_golha | 1906-1924 | scholarly article, archive biography] He staged repeated concerts, including at the Grand Hotel in Tehran, to carry his social and political songs directly to listeners. The same scholar notes that a wish to open a music school did not lead to concrete steps, so the score stays moderate. Self-calibration lowered score and confidence."
+    },
+    "autonomy_need": {
+      "score": 60,
+      "confidence": 0.38,
+      "evidenceType": "inference",
+      "impact": "dual_edged",
+      "rationale": "[src_aref_browne, src_aref_bagriacik | 1911-1928 | contemporary account, scholarly article] A contemporary notice calls him a man of dervish-like disposition, and the article reports that in 1928 he walked on without joining the cheering for Reza Shah in Hamadan. Two slight signs of keeping his own course; his later letter praising the government under pressure points the other way. Self-calibration lowered score and confidence."
+    }
+  },
+  "localization": {
+    "displayNames": {
+      "ko-KR": "아레프 가즈비니"
+    }
+  },
+  "portrait": {
+    "status": "found",
+    "url": "/portraits/abu-l-qasim-arif-qazvini-unknown-1914.jpg",
+    "width": 736,
+    "height": 1000,
+    "source": "Photograph (photographer not credited) printed as a plate captioned 'The Poet 'Arif of Qazwin' in Edward G. Browne, The Press and Poetry of Modern Persia (Cambridge University Press, 1914); Internet Archive scan of a University of Toronto copy, leaf n356. Cropped and downscaled from the 1958 x 3146 page image; not upscaled.",
+    "license": "Treated as public domain on age: published in 1914 (before 1931 in the United States) with no photographer credited; an inference from the publication date, not a conclusive determination for every jurisdiction",
+    "licenseUrl": "https://archive.org/details/presspoetryofmod00browuoft",
+    "attribution": "Photographer unknown; plate in Edward G. Browne, The Press and Poetry of Modern Persia (Cambridge University Press, 1914); scan via Internet Archive, University of Toronto",
+    "attributionUrl": "https://archive.org/details/presspoetryofmod00browuoft/page/n356",
+    "creator": "Unknown photographer",
+    "date": "before 1914 (published 1914)",
+    "kind": "likeness",
+    "sourcePageUrl": "https://archive.org/details/presspoetryofmod00browuoft/page/n356"
+  },
+  "provenance": {
+    "createdAt": "2026-12-07T00:00:00Z",
+    "updatedAt": "2026-12-07T00:00:00Z",
+    "processedBy": "agent",
+    "notes": "Portrait preflight grade STRONG; the lead survived (captioned solo plate viewed). Rights rest on the 1914 publication, not on the scan; the scanning library's terms page was not opened. QID Q2654962 found and verified live (label 'Aref Qazvini'). Dates conflict: Golha gives 1879-1933; Wikidata and Bagriacik give 1882 and early 1934, used here. Encyclopaedia Iranica entries could not be read (refused automated fetch). His collected poems, memoirs and Persian-language biographies were not read directly."
+  }
+}

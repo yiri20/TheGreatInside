@@ -1,0 +1,164 @@
+{
+  "schemaVersion": "candidate_v1",
+  "processingVersion": "scoring_rubric_v1",
+  "slug": "yamei-kin",
+  "status": "evidence_approved",
+  "identity": {
+    "canonicalName": "Yamei Kin",
+    "aliases": [
+      "Kin Yamei",
+      "Jin Yunmei",
+      "Y. May King",
+      "金韻梅"
+    ],
+    "wikidataId": "Q10564067",
+    "birthYear": 1864,
+    "deathYear": 1934,
+    "isLiving": false,
+    "era": "20th_century",
+    "nationalityCodes": [
+      "CN"
+    ],
+    "regionCode": "east_asia"
+  },
+  "classification": {
+    "occupationIds": [
+      "physician",
+      "educator",
+      "writer"
+    ],
+    "fieldIds": [
+      "medicine",
+      "education"
+    ],
+    "impactDomains": [
+      "medical",
+      "educational",
+      "cultural"
+    ],
+    "tagIds": [
+      "cross_disciplinary",
+      "communicator",
+      "mentor"
+    ],
+    "archetypeIds": [
+      "cross_disciplinary_generalist"
+    ],
+    "newTagProposals": []
+  },
+  "sources": [
+    {
+      "id": "src_yameik_wikidata",
+      "kind": "wikidata",
+      "title": "Kin Yamei (Q10564067): doctor, hospital administrator and educator, 1864-1934. Identity orientation only.",
+      "url": "https://www.wikidata.org/wiki/Q10564067"
+    },
+    {
+      "id": "src_yameik_roth",
+      "kind": "press",
+      "title": "Matthew Roth, 'The Chinese-Born Doctor Who Brought Tofu to America', Smithsonian Magazine (via Zocalo Public Square).",
+      "url": "https://www.smithsonianmag.com/history/chinese-born-doctor-who-brought-tofu-america-180969977/"
+    },
+    {
+      "id": "src_yameik_nyt",
+      "kind": "press",
+      "title": "Mike Ives, 'Overlooked No More: Yamei Kin, the Chinese Doctor Who Introduced Tofu to the West', The New York Times, 2018.",
+      "url": "https://www.nytimes.com/2018/10/17/obituaries/yamei-kin-overlooked.html"
+    },
+    {
+      "id": "src_yameik_macgregor",
+      "kind": "press",
+      "title": "James Kay MacGregor, 'Yamei Kin and Her Mission to the Chinese People', The Craftsman, November 1905 (contemporary profile).",
+      "url": "https://archive.org/details/craftsman9190unse"
+    },
+    {
+      "id": "src_yameik_soyinfo",
+      "kind": "biography",
+      "title": "William Shurtleff and Akiko Aoyagi, 'Biography of Yamei Kin M.D. (1864-1934)', Soyinfo Center, 2016 (compiled chronology quoting contemporary letters, reports and recollections).",
+      "url": "http://www.soyinfocenter.com/pdf/192/Kin.pdf"
+    },
+    {
+      "id": "src_yameik_exclusion",
+      "kind": "press",
+      "title": "Chinese Exclusion Act Case Files (research blog), note on the National Archives file recording Yamei Kin's 1917 return from China.",
+      "url": "https://chineseexclusionfiles.com/tag/mr-hansen/"
+    }
+  ],
+  "rows": {
+    "proactive_agency": {
+      "score": 74,
+      "confidence": 0.6,
+      "evidenceType": "documented",
+      "impact": "advantage",
+      "rationale": "[src_yameik_soyinfo, src_yameik_roth, src_yameik_macgregor | 1889-1917 | compiled chronology, magazine history, contemporary profile] After leaving a mission post she ran her own clinic in Kobe, later built a lecturing career across the United States, and in China surveyed sites and organised nurse training. Some later work came by official appointment."
+    },
+    "cross_domain_range": {
+      "score": 74,
+      "confidence": 0.6,
+      "evidenceType": "documented",
+      "impact": "advantage",
+      "rationale": "[src_yameik_roth, src_yameik_nyt, src_yameik_soyinfo | 1887-1918 | magazine history, newspaper profile, compiled chronology] Her documented work spans medical photomicrography, clinical practice, hospital and school administration, a published short story, public lecturing on Asian culture and food research for the US government."
+    },
+    "adaptability": {
+      "score": 72,
+      "confidence": 0.54,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_yameik_roth, src_yameik_macgregor | 1880-1918 | magazine history, contemporary profile] She moved repeatedly among China, Japan, Hawaii and the United States, changed the content of her talks toward what audiences wanted to examine, and argued soy foods had to be made to suit American taste."
+    },
+    "persuasiveness": {
+      "score": 66,
+      "confidence": 0.46,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_yameik_macgregor, src_yameik_roth | 1903-1918 | contemporary profile, magazine history] Audiences in many cities sought her talks, a contemporary writer credits her with tact and with giving Americans a better appreciation of Chinese civilisation, and a 1918 reporter found the people around her laboratory won over to soybeans."
+    },
+    "independent_thinking": {
+      "score": 66,
+      "confidence": 0.48,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_yameik_macgregor, src_yameik_roth | 1903-1911 | contemporary profile, magazine history] She argued that China should choose carefully what to take from the West and keep its own philosophy, and told American audiences that Asian ways offered models to them, at a time of strong anti-Chinese prejudice."
+    },
+    "leadership_drive": {
+      "score": 66,
+      "confidence": 0.5,
+      "evidenceType": "documented",
+      "impact": "advantage",
+      "rationale": "[src_yameik_soyinfo, src_yameik_roth, src_yameik_nyt | 1907-1915 | compiled chronology, magazine history, newspaper profile] She directed a government women's hospital and medical school in Tianjin with a nurse training programme, taught there, and brought students to the United States for further training."
+    },
+    "persistence": {
+      "score": 62,
+      "confidence": 0.44,
+      "evidenceType": "inference",
+      "impact": "advantage",
+      "rationale": "[src_yameik_soyinfo, src_yameik_nyt | 1888-1917 | compiled chronology, newspaper profile] She resumed medical work in Japan after her first China posting collapsed, and promoted soy foods over many years, from earlier talks and seed gifts to the 1917 government mission."
+    }
+  },
+  "localization": {
+    "displayNames": {
+      "ko-KR": "야메이 킨"
+    }
+  },
+  "portrait": {
+    "status": "found",
+    "url": "/portraits/yamei-kin-bain-news-service-undated.jpg",
+    "width": 525,
+    "height": 700,
+    "source": "Studio portrait 'Dr. Yamei Kin', Bain News Service glass negative, George Grantham Bain Collection, Library of Congress (LC-DIG-ggbain-01696; call number LC-B22-353-12). Name lettered on the negative. Cropped from the 789 x 1024 reference JPEG; not resized or upscaled.",
+    "license": "No known restrictions on publication (Library of Congress item record, George Grantham Bain Collection); this is the holder's statement, not a conclusive copyright determination",
+    "licenseUrl": "https://www.loc.gov/pictures/item/2014681691/",
+    "attribution": "Bain News Service, George Grantham Bain Collection, Library of Congress (cropped)",
+    "attributionUrl": "https://www.loc.gov/pictures/item/2014681691/",
+    "creator": "Bain News Service",
+    "date": "undated (no date on the caption card)",
+    "kind": "likeness",
+    "sourcePageUrl": "https://www.loc.gov/pictures/item/2014681691/"
+  },
+  "provenance": {
+    "createdAt": "2026-12-07T00:00:00Z",
+    "updatedAt": "2026-12-07T00:00:00Z",
+    "processedBy": "agent",
+    "notes": "Portrait preflight STRONG; initial lead (1905 Craftsman plate, 329 x 454, profile view) was replaced by a Library of Congress Bain portrait with the sitter's name on the negative and a holder 'no known restrictions' statement. The LoC collection rights page was behind a bot check and was not bypassed; the item record statement was read. Evidence caveats: much biography rests on newspaper reports and her own accounts; Roth (also quoted by the New York Times) says her motives remain somewhat obscure. The New York Times piece was read through a reposted PDF copy. A 2020 doctoral dissertation on her (Southern Illinois University) was not read beyond its abstract and is not cited. Dates for the Tianjin nursing school vary (1907 or 1908). Family and marriage matters are not used."
+  }
+}

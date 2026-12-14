@@ -1,0 +1,147 @@
+{
+  "schemaVersion": "candidate_v1",
+  "processingVersion": "scoring_rubric_v1",
+  "slug": "mustafa-kamil",
+  "status": "evidence_approved",
+  "identity": {
+    "canonicalName": "Mustafa Kamil",
+    "aliases": ["Mustafa Kamil Pasha", "Mustapha Kamel", "Mustafa Kamel", "مصطفى كامل"],
+    "wikidataId": "Q2669418",
+    "birthYear": 1874,
+    "deathYear": 1908,
+    "isLiving": false,
+    "era": "19th_century",
+    "nationalityCodes": ["EG"],
+    "regionCode": "north_africa"
+  },
+  "classification": {
+    "occupationIds": ["journalist", "lawyer", "political_leader"],
+    "fieldIds": ["journalism", "politics"],
+    "impactDomains": ["historical", "social"],
+    "tagIds": ["founder", "advocate", "communicator", "young_leader"],
+    "archetypeIds": ["social_influencer"],
+    "newTagProposals": []
+  },
+  "sources": [
+    {
+      "id": "src_kamil_wikidata",
+      "kind": "wikidata",
+      "title": "Wikidata entry for Mustafa Kamil (Q2669418): human, Egyptian politician, born 14 August 1874, died 10 February 1908. Identity and orientation only; supports no score.",
+      "url": "https://www.wikidata.org/wiki/Q2669418"
+    },
+    {
+      "id": "src_kamil_britannica",
+      "kind": "biography",
+      "title": "Encyclopaedia Britannica, 'Mustafa Kamil' (reference biography): lawyer, journalist and founder of the National Party; founded the daily Al-Liwa in 1900; sought French and then Ottoman support; the party was formally founded in October 1907.",
+      "url": "https://www.britannica.com/biography/Mustafa-Kamil"
+    },
+    {
+      "id": "src_kamil_duse",
+      "kind": "biography",
+      "title": "Duse Mohamed, In the Land of the Pharaohs (London: Stanley Paul, 1911), chapters on Mustafa Kamil and the Nationalist movement. A contemporary account openly on the Nationalist side.",
+      "url": "https://archive.org/details/inlandofpharaohs00duserich"
+    },
+    {
+      "id": "src_kamil_blunt",
+      "kind": "archive",
+      "title": "Wilfrid Scawen Blunt, My Diaries, 1888-1914, volume 2: diary entries from 1906 to 1908. Blunt was a political ally who met him several times; the diary also records a less flattering assessment from an Egyptian informant.",
+      "url": "https://archive.org/details/mydiariesbeingpe192102blun"
+    },
+    {
+      "id": "src_kamil_alexander",
+      "kind": "biography",
+      "title": "J. Alexander, The Truth About Egypt (1911), chapters on Mustafa Kamil and the Nationalist party. A contemporary account hostile to him and written from a pro-occupation, colonial point of view.",
+      "url": "https://archive.org/details/truthaboutegypt017024mbp"
+    },
+    {
+      "id": "src_kamil_nauriya",
+      "kind": "institution",
+      "title": "Anil Nauriya, 'Soundings in Kindred Struggles: The Egyptian Voice in Gandhi' (journal article published by CODESRIA), including Gandhi's 1908 tributes to Mustafa Kamil and the 1907 Alexandria speech.",
+      "url": "https://journals.codesria.org/index.php/icp/article/download/5139/5434/7861"
+    }
+  ],
+  "rows": {
+    "proactive_agency": {
+      "score": 78,
+      "confidence": 0.7,
+      "evidenceType": "documented",
+      "impact": "advantage",
+      "rationale": "[src_kamil_britannica, src_kamil_duse, src_kamil_alexander | 1895-1907 | reference biography, sympathetic contemporary account, hostile contemporary account] He started the daily Al-Liwa (the hostile account says on his own initiative), set up a school supported by subscriptions, launched French and English editions through a company formed for the purpose, took the Egyptian case to European capitals and joined in founding the National Party. The ventures are documented across admiring and hostile accounts; they also drew on patrons, subscribers and for a time the Khedive, so the score stops short of the top band."
+    },
+    "persuasiveness": {
+      "score": 76,
+      "confidence": 0.7,
+      "evidenceType": "documented",
+      "impact": "advantage",
+      "rationale": "[src_kamil_blunt, src_kamil_alexander, src_kamil_duse, src_kamil_nauriya | 1895-1908 | diary, hostile contemporary account, sympathetic contemporary account, journal article] Blunt wrote in 1906 that he had an extraordinary gift of speech with clear ideas behind it; the hostile account concedes a gift for oratory and a leader's magnetism while saying his speeches appealed little to the intellect; large audiences are reported for his 1907 speeches. The same hostile account argues that his party rarely convinced people outside its own following, which keeps the score and confidence below the top band."
+    },
+    "conflict_tolerance": {
+      "score": 78,
+      "confidence": 0.68,
+      "evidenceType": "documented",
+      "impact": "dual_edged",
+      "rationale": "[src_kamil_blunt, src_kamil_alexander, src_kamil_duse | 1895-1908 | diary, hostile and sympathetic contemporary accounts] He campaigned openly against the British administration and Lord Cromer for more than a decade, answered a pro-occupation speech before a large Alexandria audience and carried on a long public feud with the editor of a rival newspaper. Blunt noted that he did not scruple to disagree in conversation; the hostile account says his attacks could be venomous. The confrontations are well documented, with the cost shown in splits among Egyptian nationalists."
+    },
+    "persistence": {
+      "score": 72,
+      "confidence": 0.56,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_kamil_duse, src_kamil_blunt, src_kamil_nauriya | 1895-1908 | sympathetic contemporary account, diary, journal article] He kept up the campaign for Egyptian independence from his student years until his death, continuing to travel, write and speak despite failing health, and delivered a last party speech in December 1907 shortly before he died. Mostly admirers describe the steadiness, and the hostile account argues that his policy shifted often, so this concerns persistence in the aim more than in any one method. Self-calibration lowered score and confidence."
+    },
+    "leadership_drive": {
+      "score": 76,
+      "confidence": 0.65,
+      "evidenceType": "documented",
+      "impact": "advantage",
+      "rationale": "[src_kamil_britannica, src_kamil_alexander, src_kamil_blunt, src_kamil_duse | 1897-1908 | reference biography, hostile contemporary account, diary, sympathetic contemporary account] He organised demonstrations as a young man, led the Nationalist party in fact before it was formally constituted in 1907, and named a successor from his sickbed. Friends and opponents alike treat him as its chief; the diary records an acquaintance saying he wished to be seen as the one national leader."
+    },
+    "impact_motivation": {
+      "score": 74,
+      "confidence": 0.55,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_kamil_duse, src_kamil_blunt, src_kamil_nauriya | 1906-1908 | sympathetic contemporary account, diary, journal article] His work was organised around ending the occupation and widening education; Blunt, after a day of talk, judged his patriotism sincere, and a letter quoted by Duse speaks of spending every minute on that task. Part of this is his own statement and part is admirers' judgment, and the hostile account questions how much was patriotism rather than hostility to foreigners. Self-calibration lowered score and confidence."
+    },
+    "resourcefulness": {
+      "score": 68,
+      "confidence": 0.52,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_kamil_duse, src_kamil_alexander, src_kamil_britannica | 1895-1907 | sympathetic and hostile contemporary accounts, reference biography] With limited means of his own he built support from French writers and journalists, public subscriptions, wealthy backers and for some years the Khedive, and turned to Ottoman support after France and Britain reached agreement in 1904. The alliances are documented; several depended on patrons whose backing rose and fell. Self-calibration lowered score and confidence."
+    },
+    "competitiveness": {
+      "score": 60,
+      "confidence": 0.4,
+      "evidenceType": "inference",
+      "impact": "dual_edged",
+      "rationale": "[src_kamil_blunt, src_kamil_alexander | 1906-1908 | diary, hostile contemporary account] An Egyptian informant recorded by Blunt called him honest and patriotic but vain, impatient of competition and jealous of his standing as national leader; the hostile account describes sensitivity to criticism and quarrels with rivals. Both are assessments from people with reasons to be critical, so this is a weak, modest reading. Self-calibration lowered score and confidence."
+    }
+  },
+  "localization": {
+    "displayNames": {
+      "ko-KR": "무스타파 카밀"
+    }
+  },
+  "portrait": {
+    "status": "found",
+    "url": "/portraits/mustafa-kamil-unknown-1911.jpg",
+    "width": 725,
+    "height": 1000,
+    "source": "Photograph (photographer not credited) printed as a plate captioned 'Mustapha Pasha Kamil, Founder of the Egyptian Nationalist Party' in Duse Mohamed, In the Land of the Pharaohs (London: Stanley Paul, 1911); Internet Archive scan of a University of California Libraries copy, leaf n309. Cropped and downscaled from the 2080 x 3776 page image; not upscaled.",
+    "license": "Treated as public domain on age: published in 1911 (before 1931 in the United States) with no photographer credited; an inference from the publication date, not a conclusive determination for every jurisdiction",
+    "licenseUrl": "https://archive.org/details/inlandofpharaohs00duserich",
+    "attribution": "Photographer unknown; plate in Duse Mohamed, In the Land of the Pharaohs (Stanley Paul, 1911); scan via Internet Archive, University of California Libraries",
+    "attributionUrl": "https://archive.org/details/inlandofpharaohs00duserich/page/n309",
+    "creator": "Unknown photographer",
+    "date": "before 1908 (published 1911)",
+    "kind": "likeness",
+    "sourcePageUrl": "https://archive.org/details/inlandofpharaohs00duserich/page/n309"
+  },
+  "provenance": {
+    "createdAt": "2026-12-07T00:00:00Z",
+    "updatedAt": "2026-12-07T00:00:00Z",
+    "processedBy": "agent",
+    "notes": "Portrait preflight grade STRONG; the lead survived (captioned plate opened and viewed, item metadata NOT_IN_COPYRIGHT). Rights rest on the 1911 publication, not on the scan; the scanning library's terms page was not opened. Identity verified live on Wikidata Q2669418. Caveats: the three substantive contemporary accounts are partisan (two sympathetic, one hostile); Al-Liwa itself, Arabic biographies and modern scholarship on him (including Ziad Fahmy's 2008 article and the McGill thesis) were not read. Date of Al-Liwa follows Britannica (1900); Alexander gives 1899."
+  }
+}
