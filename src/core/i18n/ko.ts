@@ -322,7 +322,7 @@ export const ko: Partial<Record<MessageKey, string>> & Partial<Record<PersonName
   "results.explorer.heading": "나와 닮은 인물 탐색",
   "results.explorer.intro": "비교할 만큼 근거 자료가 충분한 인물 {count}명입니다. 인물 목록의 다른 인물들은 아직 자료가 부족해 일치 점수가 없습니다.",
   "results.explorer.directory_link": "전체 인물 목록 보기",
-  "results.explorer.category_label": "분야별로 보기",
+  "results.explorer.category_label": "탐색 목록 분야 필터",
   "results.explorer.all_matches": "전체",
   "results.explorer.search_label": "이름으로 검색",
   "results.explorer.count": "{count}명",

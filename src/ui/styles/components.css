@@ -1802,3 +1802,5 @@ details > summary:focus-visible {
   box-shadow: inset 0 0 0 2px var(--tgi-focus);
 }
 .tgi-explorer__count { margin: 0; }
+.tgi-explorer__directory { color: var(--tgi-accent); }
+.tgi-explorer__directory:hover { color: var(--tgi-accent-hover); }

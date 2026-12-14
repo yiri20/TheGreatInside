@@ -87,7 +87,7 @@ export function MatchExplorer({
       </Heading>
       <Text tone="muted">
         {t(locale, "results.explorer.intro", { count: entries.length })}{" "}
-        <a href={`/${locale}/people`}>{t(locale, "results.explorer.directory_link")}</a>
+        <a className="tgi-explorer__directory" href={`/${locale}/people`}>{t(locale, "results.explorer.directory_link")}</a>
       </Text>
 
       <Stack gap={3}>
