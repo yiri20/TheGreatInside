@@ -1,6 +1,6 @@
 # Match-pool yield test: deeper research on 8 recently added people (2026-12)
 
-**Result: 4 of 8 eligible, exactly on the pre-registered threshold and dependent on a single scored row. See Part 2.**
+**Result: 4 of 8 eligible (Part 2). A repeat scoring of the same evidence also gave 4, but two people changed verdict, so by the rule set for that check the test cannot support a decision by itself (Part 3).**
 
 ## Part 1: pre-registration
 
@@ -327,3 +327,40 @@ The second run's eligible count, E2, is also put through the table in 1.5, to sh
 would have been the same. It does not replace the first. The check measures only scoring variation: the
 ledgers, and any gap or slant in them, are identical in both runs, and two runs give a rough picture of the
 spread, not an estimate of it.
+
+### 3.2 Result
+
+**The count held at 4 of 8, but not the people. Two verdicts changed (D = 2).** Under 3.1 that reads:
+scoring variation is large next to the gate margins, the first test cannot support a decision on a
+programme by itself, and scoring consistency is the thing to look at next. E2 = 4 would pass the 1.5
+table the same way as before; that does not override the D = 2 reading.
+
+| Person | Rows, first / repeat | Coverage, first / repeat | High-confidence rows, first / repeat | Eligible, first / repeat | Traits scored in both | Mean score difference |
+|---|---|---|---|---|---|---|
+| Kahlil Gibran | 20 / 21 | 0.606 / 0.635 | 17 / 13 | yes / yes | 19 of 22 | 2.2 |
+| Kamal-ol-molk | 16 / 16 | 0.477 / 0.477 | 8 / 9 | no / no | 16 of 16 | 2.8 |
+| Jimi Hendrix | 26 / 26 | 0.775 / 0.771 | 18 / 19 | yes / yes | 25 of 27 | 3.1 |
+| Salif Keita | 16 / 16 | 0.474 / 0.474 | 13 / 14 | no / no | 16 of 16 | 1.6 |
+| Hideki Yukawa | 21 / 23 | 0.632 / 0.693 | 10 / 14 | **no / yes** | 21 of 23 | 3.4 |
+| Nishi Amane | 26 / 28 | 0.778 / 0.829 | 14 / 15 | yes / yes | 25 of 29 | 2.4 |
+| Michael Collins | 20 / 24 | 0.585 / 0.709 | 12 / 10 | no / no | 20 of 24 | 3.1 |
+| Katharine Graham | 22 / 20 | 0.655 / 0.599 | 13 / 11 | **yes / no** | 20 of 22 | 2.2 |
+
+* Eligible in both runs: 3 (Gibran, Hendrix, Nishi). Eligible in neither: 3 (Kamal-ol-molk, Keita,
+  Collins).
+* Collins failed both times for different reasons: coverage first, the high-confidence count second.
+* The trait scores themselves moved little: 162 of the 179 traits scored by either run were scored by both,
+  with a mean absolute difference of 2.6 points (on 0-100) and no drift either way (-0.2).
+* Confidence differed by 0.05 on average (no drift, +0.004), but 15% of shared traits fell on opposite
+  sides of 0.5. A person's high-confidence count moved by up to 4, against a gate of 12. Verdicts turn on
+  confidence and coverage close to the gates, not on where the trait scores land.
+
+**Completion.** First run: all eight scorers saved first-pass and final rows, with the lowering review
+recorded. Five (Gibran, Hendrix, Yukawa, Nishi, Collins) hit the usage limit only after saving, so the
+review step was complete for all. Repeat: all eight finished normally and saved both files. Inputs were
+byte-identical, no scorer read outside its folder, and the eligibility check ran once per run. One repeat
+scorer (Yukawa) changed one trait score by one point after saving, which does not bear on eligibility.
+Repeat scoring took about 0.73M context tokens (86k-98k each).
+
+No threshold, matching rule, roster file or production score changed. This does not show that the gates are
+wrong, or which of the two scorings is closer to right.
