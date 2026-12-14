@@ -207,6 +207,11 @@ No horizontal overflow at any profile; layout shift 0.02 or less for the current
 build; JS heap about 31 to 33 MB. **Throttled numbers vary up to 2x between runs
 on this machine**, so read them as orders of magnitude.
 
+Network and load work, current (control): desktop EN 63 requests (62), 45 of
+them images; mobile 38 (39), 20 images; script bytes 447 KB (404). Long tasks
+during load at 4x: EN 411 ms total, longest 252 ms; KO 1,115 ms total, longest
+958 ms (run 1); control 141 and 159 ms total.
+
 ### Interactions, current 1011, commit ms (control 762 in brackets)
 
 | Action | Desktop EN | Mobile EN | Mobile CPU 4x EN | Mobile CPU 4x KO | CPU 4x paint / long task EN |
@@ -431,7 +436,7 @@ grows much further**, because it is linear in cards.
 Recommended next lanes, in order:
 
 1. **Bounded performance and accessibility maintenance** (Directory rendering,
-   Compare payload, count announcement).
+   Compare payload, dark-mode link contrast, count announcement).
 2. **Read-only evidence-depth and matching-pool diagnostic.** This is the open
    product question; more 8-row profiles do not change any match.
 3. **Portrait-rights remediation** before any monetization.
