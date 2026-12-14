@@ -17354,7 +17354,7 @@ export const EDITORIAL_EN: Record<string, string> = {
   "haji-agus-salim.interpretation.turning_point.1":
     "It illustrates a readiness to reopen a settled line, even at the cost of his place in a party he had served for more than twenty years.",
   "haji-agus-salim.complexities.1":
-    "A 1996 McGill thesis, drawing on Indonesian biographies and Deliar Noer, records that Salim first approached Sarekat Islam in 1915 as an investigator for the colonial police, who feared an armed revolt. He considered the rumour unfounded; after meeting the party he joined it and notified the police commissioner that he was ending the relationship.",
+    "Salim's entry into Sarekat Islam in 1915 was tied to work for the colonial police: the historian Chiara Formichi writes that he joined as an informant for the secret police but soon committed to the party's cause. A 1996 McGill thesis, drawing on Indonesian biographies and Deliar Noer, adds that he thought the rumoured armed revolt he was sent to check was unfounded and told the police commissioner he was ending the relationship.",
   "hattori-kintaro.achievement.1":
     "Hattori Kintaro founded the Seikosha factory in 1892, with Yoshikawa Tsuruhiko as chief engineer, and built it into a leading maker of Japanese clocks and watches whose products were exported to Europe and America. The company museum puts its share of Japan-made clocks at about 60 percent by 1911.",
   "hattori-kintaro.achievement.2":
@@ -17636,7 +17636,7 @@ export const EDITORIAL_EN: Record<string, string> = {
   "vicente-huidobro.interpretation.turning_point.1":
     "Moving to the centre of the movement he wanted to join is consistent with proactive agency.",
   "vicente-huidobro.complexities.1":
-    "In 1926 Huidobro, then in his thirties, married and a father of four, became involved with Ximena Amunátegui, whom the scholar Federico Schopf describes as a fifteen-year-old schoolgirl. The ensuing scandal forced him to leave Chile; she later became his partner, and the National Library records a Muslim-rite marriage in 1929.",
+    "In 1926 Huidobro, 33, married and a father of four, became involved with Ximena Amunátegui, who was still a teenager. Accounts differ on her exact age; the scholar Federico Schopf writes of a fifteen-year-old schoolgirl. The scandal forced him to leave Chile. She later became his partner, and the National Library records a Muslim-rite marriage in 1929.",
   "yamei-kin.achievement.1":
     "Kin graduated from the Woman's Medical College in New York in 1885, the first Chinese woman to earn a US medical degree. From 1907 she directed a government women's hospital and medical school in Tianjin that trained nurses.",
   "yamei-kin.achievement.2":
@@ -34880,7 +34880,7 @@ export const EDITORIAL_KO: Record<string, string> = {
   "haji-agus-salim.interpretation.turning_point.1":
     "이는 20년 넘게 몸담은 당에서의 자리를 걸고서라도 굳어진 노선을 다시 따져 보려 한 태도를 보여 준다.",
   "haji-agus-salim.complexities.1":
-    "1996년 맥길 대학교의 한 학위 논문은 인도네시아어 전기들과 델리아르 누르의 연구를 바탕으로, 살림이 1915년 무장 봉기를 우려한 식민지 경찰의 조사원 자격으로 사레캇 이슬람에 처음 접근했다고 기록한다. 그는 그 소문이 근거 없다고 보았고, 당을 접한 뒤 입당하면서 경찰 국장에게 관계를 끝내겠다고 알렸다.",
+    "살림이 1915년 사레캇 이슬람에 들어간 것은 식민지 경찰의 일과 얽혀 있었다. 역사학자 키아라 포르미키는 그가 비밀경찰의 정보원으로 입당했으나 곧 당의 대의에 뜻을 함께했다고 쓴다. 1996년 맥길 대학교의 한 학위 논문은 인도네시아어 전기들과 델리아르 누르의 연구를 바탕으로, 그가 확인하라는 지시를 받은 무장 봉기설을 근거 없다고 보았고 경찰 국장에게 관계를 끝내겠다고 알렸다고 덧붙인다.",
   "hattori-kintaro.achievement.1":
     "핫토리 긴타로는 1892년 요시카와 쓰루히코를 기술 책임자로 두고 세이코샤 공장을 세워, 이를 일본의 대표적인 시계 제조업체로 키웠고 제품은 유럽과 미국에도 수출되었다. 회사 박물관에 따르면 1911년 무렵 일본산 괘종·탁상시계 시장에서 세이코샤의 점유율은 약 60퍼센트였다.",
   "hattori-kintaro.achievement.2":
@@ -35162,7 +35162,7 @@ export const EDITORIAL_KO: Record<string, string> = {
   "vicente-huidobro.interpretation.turning_point.1":
     "자신이 합류하려던 운동의 중심지로 직접 옮겨 간 것은 능동적인 실행력과 부합한다.",
   "vicente-huidobro.complexities.1":
-    "1926년, 30대의 기혼자이며 네 아이의 아버지였던 우이도브로는 히메나 아무나테기와 관계를 맺었다. 학자 페데리코 쇼프는 당시 그가 열다섯 살의 여학생이었다고 설명한다. 이 일로 벌어진 추문 때문에 우이도브로는 칠레를 떠나야 했다. 아무나테기는 이후 그의 동반자가 되었고, 칠레 국립도서관은 1929년 이슬람식 결혼을 기록하고 있다.",
+    "1926년, 33세의 기혼자로 네 아이의 아버지였던 우이도브로는 아직 십대였던 히메나 아무나테기와 관계를 맺었다. 그녀의 정확한 나이는 자료마다 다르며, 학자 페데리코 쇼프는 열다섯 살의 여학생이었다고 쓴다. 이 추문으로 우이도브로는 칠레를 떠나야 했다. 아무나테기는 이후 그의 동반자가 되었고, 칠레 국립도서관은 1929년 이슬람식 결혼을 기록하고 있다.",
   "yamei-kin.achievement.1":
     "킨은 1885년 뉴욕의 여자의과대학을 졸업해, 미국에서 의학 학위를 받은 최초의 중국 여성이 되었다. 1907년부터는 톈진에서 관립 여성 병원과 의학교를 이끌며 간호 인력을 길러 냈다.",
   "yamei-kin.achievement.2":

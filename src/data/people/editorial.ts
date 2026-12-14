@@ -17675,7 +17675,7 @@ export const PERSON_EDITORIAL: Record<string, PersonEditorial> = {
       { id: "haji-agus-salim-turning-point-1", textKey: "haji-agus-salim.turning_point.1", interpretationKey: "haji-agus-salim.interpretation.turning_point.1", attributeId: "independent_thinking", sourceIds: ["src_salim_kahfi"] },
     ],
     complexities: [
-      { id: "haji-agus-salim-complexities-1", textKey: "haji-agus-salim.complexities.1", sourceIds: ["src_salim_kahfi"] },
+      { id: "haji-agus-salim-complexities-1", textKey: "haji-agus-salim.complexities.1", sourceIds: ["src_salim_formichi", "src_salim_kahfi"] },
     ],
   },
   "hattori-kintaro": {
