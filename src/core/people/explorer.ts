@@ -67,6 +67,24 @@ export interface ExplorablePerson {
 
 /* ------------------------------------------------------------------ search */
 
+/** The fields search itself reads, plus the slug a result is linked and named
+ *  by. A client component that only searches is sent nothing more than this. */
+export type SearchablePerson = Pick<
+  ExplorablePerson,
+  "slug" | "canonicalName" | "aliases" | "tagIds" | "occupationIds" | "fieldIds"
+>;
+
+export function toSearchablePerson(person: SearchablePerson): SearchablePerson {
+  return {
+    slug: person.slug,
+    canonicalName: person.canonicalName,
+    aliases: person.aliases,
+    tagIds: person.tagIds,
+    occupationIds: person.occupationIds,
+    fieldIds: person.fieldIds,
+  };
+}
+
 /** Lower-cased, trimmed and in Unicode NFC, so canonically equivalent text
  *  (e.g. precomposed and decomposed Hangul) compares equal. Composed after
  *  lower-casing because some letters only have a precomposed lower-case form. */
@@ -84,7 +102,7 @@ const NAME_SEPARATORS = /[\s.\-\u2010-\u2013]+/;
 const MIN_JOINED_QUERY_LENGTH = 2;
 
 /** The person's own names, each one separate. */
-function personNames(person: ExplorablePerson, displayName: string | undefined): string[] {
+function personNames(person: SearchablePerson, displayName: string | undefined): string[] {
   return [
     person.canonicalName,
     ...(displayName !== undefined && displayName !== person.canonicalName ? [displayName] : []),
@@ -98,7 +116,7 @@ function personNames(person: ExplorablePerson, displayName: string | undefined):
 
 /** `names` must already be normalised; the ids are ASCII, so lower-casing is
  *  all they need. */
-function personSearchHaystack(person: ExplorablePerson, names: readonly string[]): string {
+function personSearchHaystack(person: SearchablePerson, names: readonly string[]): string {
   const ids = [...person.tagIds, ...person.occupationIds, ...person.fieldIds];
   const idText = ids.join(" · ").replace(/_/g, " ").toLowerCase();
   return [...names, ...(idText === "" ? [] : [idText])].join(" · ");
@@ -127,7 +145,7 @@ function joinedNamePattern(joinedQuery: string): RegExp {
  * what is on screen finds it. It only adds a way to match: canonical-name and
  * alias search work with or without it.
  */
-export function searchPeople<T extends ExplorablePerson>(
+export function searchPeople<T extends SearchablePerson>(
   people: readonly T[],
   query: string,
   displayNameFor?: (person: T) => string,

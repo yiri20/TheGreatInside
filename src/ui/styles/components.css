@@ -17,6 +17,13 @@ body {
   margin: 0;
 }
 
+/* Any link without its own class (profile sources, licence and Wikipedia
+   links, Compare's target results): the browser's default blue is about 2:1
+   against the dark surface. `:where` keeps this at zero specificity, so every
+   classed link keeps its own colour. The underline is the browser's. */
+:where(a) { color: var(--tgi-accent); }
+:where(a:hover) { color: var(--tgi-accent-hover); }
+
 .tgi-root {
   background: var(--tgi-paper);
   color: var(--tgi-ink);

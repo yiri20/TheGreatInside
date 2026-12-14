@@ -30,6 +30,21 @@ async function collapseSection(page: Page, headingName: string | RegExp): Promis
   }
 }
 
+/** A changed list is drawn in batches: wait until there are as many cards as
+ *  the count line says before reading the whole list. */
+async function waitForFullList(page: Page): Promise<void> {
+  await expect
+    .poll(() =>
+      page.evaluate(() => {
+        const numbers = document.querySelector(".tgi-directory-count")!.textContent!.match(/\d+/g)!;
+        // ko-KR writes the total first: "전체 {total}명 중 {count}명".
+        const shown = Number(document.documentElement.lang.startsWith("ko") ? numbers.at(-1) : numbers[0]);
+        return shown - document.querySelectorAll(".tgi-directory-grid > *").length;
+      }),
+    )
+    .toBe(0);
+}
+
 /**
  * People Directory — Public Beta Finish Line heading-hierarchy coverage
  * (see CLAUDE.md "Public Beta Finish Line"). Before this fix, the page had
@@ -221,6 +236,7 @@ for (const locale of LOCALES) {
     await page.goto(`/${locale}/people`, { waitUntil: "networkidle" });
     await openSection(page, labels.profession);
     await page.getByRole("checkbox", { name: labels.music, exact: true }).check();
+    await waitForFullList(page);
     const shown = await page.locator(".tgi-personcard").count();
     expect(shown).toBeGreaterThan(0);
     await expect(page.locator(".tgi-directory-count")).toHaveText(filteredCount(locale, shown));
@@ -322,7 +338,7 @@ test("people directory: Era/Region/Sort selects use the custom chevron wrapper a
   expect(chevronClickable, "chevron must not intercept clicks meant for the select").toBe("none");
 
   // Behavioral: filtering still works exactly as before the wrapper change.
-  const countText = () => page.getByText(/^\d+ (of \d+ )?people$/).textContent();
+  const countText = () => page.locator(".tgi-directory-count").textContent();
   const before = Number((await countText())!.match(/^\d+/)![0]);
   await page.getByRole("combobox", { name: "Era" }).selectOption({ label: "19th Century" });
   const after = Number((await countText())!.match(/^\d+/)![0]);
@@ -484,7 +500,7 @@ test("people directory: chip checkbox shows a visible focus ring on the label wh
 test("people directory: selecting two chips in the same taxonomy group ORs (either qualifies)", async ({ page }) => {
   await page.goto("/en-US/people", { waitUntil: "networkidle" });
   await openSection(page, "Profession & Activity");
-  const countText = () => page.getByText(/^\d+ (of \d+ )?people$/).textContent();
+  const countText = () => page.locator(".tgi-directory-count").textContent();
 
   await page.getByRole("checkbox", { name: "Mathematics" }).check();
   const mathOnly = Number((await countText())!.match(/^\d+/)![0]);
@@ -502,7 +518,7 @@ test("people directory: two personality chips in the SAME facet OR (Curiosity + 
 }) => {
   await page.goto("/en-US/people", { waitUntil: "networkidle" });
   await openSection(page, "Personality & Traits");
-  const countText = () => page.getByText(/^\d+ (of \d+ )?people$/).textContent();
+  const countText = () => page.locator(".tgi-directory-count").textContent();
 
   await page.getByRole("checkbox", { name: "Curiosity" }).check();
   const curiosityOnly = Number((await countText())!.match(/^\d+/)![0]);
@@ -520,7 +536,7 @@ test("people directory: two personality chips in DIFFERENT facets AND (Curiosity
 }) => {
   await page.goto("/en-US/people", { waitUntil: "networkidle" });
   await openSection(page, "Personality & Traits");
-  const countText = () => page.getByText(/^\d+ (of \d+ )?people$/).textContent();
+  const countText = () => page.locator(".tgi-directory-count").textContent();
 
   await page.getByRole("checkbox", { name: "Curiosity" }).check();
   const curiosityOnly = Number((await countText())!.match(/^\d+/)![0]);
@@ -555,6 +571,7 @@ test("people directory: profession OR-group + 2 personality facets ANDs all thre
   await page.getByRole("checkbox", { name: "Adaptability" }).check();
 
   const cards = page.locator(".tgi-personcard");
+  await waitForFullList(page);
   const count = await cards.count();
   expect(count).toBeGreaterThanOrEqual(0); // may legitimately be 0 — the assertion below is what matters
 
@@ -562,7 +579,7 @@ test("people directory: profession OR-group + 2 personality facets ANDs all thre
   // cross-checking against the person detail page's own rendered data would
   // be excessive here; instead assert the algebraic invariant: this 4-
   // condition result can never exceed any single condition's own count.
-  const countText = () => page.getByText(/^\d+ (of \d+ )?people$/).textContent();
+  const countText = () => page.locator(".tgi-directory-count").textContent();
   const combined = Number((await countText())!.match(/^\d+/)![0]);
 
   await page.getByRole("checkbox", { name: "Experimentation" }).uncheck();
@@ -841,7 +858,7 @@ test("people directory ko-KR: cross-facet personality AND gives the same result 
 test("people directory: era + region compose correctly with cross-facet personality AND", async ({ page }) => {
   await page.goto("/en-US/people", { waitUntil: "networkidle" });
   await openSection(page, "Personality & Traits");
-  const countText = () => page.getByText(/^\d+ (of \d+ )?people$/).textContent();
+  const countText = () => page.locator(".tgi-directory-count").textContent();
 
   await page.getByRole("checkbox", { name: "Curiosity" }).check();
   await page.getByRole("checkbox", { name: "Collaboration" }).check();
@@ -854,6 +871,7 @@ test("people directory: era + region compose correctly with cross-facet personal
   expect(traitAndEra).toBeLessThanOrEqual(traitOnly);
 
   // Every visible card must actually be 19th Century.
+  await waitForFullList(page);
   const subtitles = await page.locator(".tgi-personcard").allTextContents();
   for (const text of subtitles) {
     if (text.trim().length === 0) continue;
@@ -865,7 +883,7 @@ test("people directory: a profession chip AND a personality chip ANDs across the
   await page.goto("/en-US/people", { waitUntil: "networkidle" });
   await openSection(page, "Profession & Activity");
   await openSection(page, "Personality & Traits");
-  const countText = () => page.getByText(/^\d+ (of \d+ )?people$/).textContent();
+  const countText = () => page.locator(".tgi-directory-count").textContent();
 
   await page.getByRole("checkbox", { name: "Philosophy" }).check();
   const professionOnly = Number((await countText())!.match(/^\d+/)![0]);
@@ -899,7 +917,7 @@ test("people directory: collapsing a section with an active filter shows the cou
   await openSection(page, "Personality & Traits");
   await page.getByRole("checkbox", { name: "Curiosity" }).check();
   await page.getByRole("checkbox", { name: "Collaboration" }).check();
-  const countText = () => page.getByText(/^\d+ (of \d+ )?people$/).textContent();
+  const countText = () => page.locator(".tgi-directory-count").textContent();
   const beforeCollapse = (await countText())!;
 
   await collapseSection(page, "Personality & Traits");
@@ -1051,6 +1069,7 @@ test("people directory en-US: name_asc / name_desc still sort A→Z / Z→A on t
   }
 
   await page.getByRole("combobox", { name: "Sort" }).selectOption({ label: "Name (Z–A)" });
+  await waitForFullList(page);
   const desc = await page.locator(".tgi-personcard__name").allTextContents();
   expect(desc).toEqual([...asc].reverse());
 });
@@ -1085,7 +1104,45 @@ test("people directory ko-KR: name_desc is the exact reverse of the 가나다 or
   const asc = await page.locator(".tgi-personcard__name").allTextContents();
 
   await page.getByRole("combobox", { name: "정렬" }).selectOption({ label: "이름 (역순)" });
+  await waitForFullList(page);
   const desc = await page.locator(".tgi-personcard__name").allTextContents();
 
   expect(desc).toEqual([...asc].reverse());
 });
+
+/**
+ * A changed list is drawn in batches. Every card must still end up in the DOM,
+ * in order, including after an empty result, and the count must be announced
+ * once it settles, never on first load.
+ */
+for (const locale of LOCALES) {
+  test(`people directory ${locale}: a redrawn list is complete and its count is announced after it settles`, async ({
+    page,
+  }) => {
+    await page.goto(`/${locale}/people`, { waitUntil: "networkidle" });
+    const input = page.locator(".tgi-filter-bar input");
+    const cards = page.locator(".tgi-directory-grid > *");
+    const count = page.locator(".tgi-directory-count");
+    const status = page.locator("main [role=status]");
+    const total = await cards.count();
+    const allText = await count.textContent();
+    const hrefs = () => cards.locator("a").evaluateAll((links) => links.map((a) => a.getAttribute("href")));
+    const initialOrder = await hrefs();
+
+    await page.waitForTimeout(1200);
+    await expect(status).toHaveText("");
+
+    await input.fill("zzzzqxv");
+    await expect(cards).toHaveCount(0);
+    await expect(status).toHaveText(filteredCount(locale, 0));
+
+    await input.fill("");
+    await expect(cards).toHaveCount(total);
+    expect(await hrefs()).toEqual(initialOrder);
+    await expect(status).toHaveText(allText!);
+
+    await page.locator(".tgi-filter-bar select").nth(2).selectOption("name_desc");
+    await expect(cards).toHaveCount(total);
+    await expect.poll(async () => (await hrefs())[0]).not.toBe(initialOrder[0]);
+  });
+}

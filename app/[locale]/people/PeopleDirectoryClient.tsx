@@ -1,6 +1,6 @@
 "use client";
 
-import { useMemo, useState } from "react";
+import { memo, useEffect, useMemo, useRef, useState } from "react";
 import { ATTRIBUTES, type AttributeId } from "@core/attributes/attributes";
 import type { Era, Locale } from "@core/types";
 import { personDisplayName, t, type MessageKey } from "@core/i18n/index";
@@ -45,6 +45,88 @@ const SORT_KEYS: readonly PeopleSortKey[] = [
 ];
 
 const ALL_VALUE = "";
+
+/** How long the result count must stay unchanged before it is announced, so
+ *  typing a query produces one announcement rather than one per keystroke. */
+const COUNT_ANNOUNCE_DELAY_MS = 800;
+
+type DirectoryPerson = ReturnType<typeof expandPeopleIndex>[number];
+
+// Memoized per card: a sort only moves cards and clearing a filter only adds
+// the missing ones, so neither has to re-render the cards already on screen.
+const DirectoryCard = memo(function DirectoryCard({ person, locale }: { person: DirectoryPerson; locale: Locale }) {
+  return (
+    <PersonCard
+      name={personDisplayName(locale, person)}
+      subtitle={[
+        person.occupationIds[0] ? t(locale, `occupation.${person.occupationIds[0]}` as MessageKey) : undefined,
+        t(locale, `era.${person.era}` as MessageKey),
+      ]
+        .filter(Boolean)
+        .join(" · ")}
+      lifespan={formatLifespan(person.birthYear, person.deathYear, person.isLiving)}
+      href={`/${locale}/people/${person.slug}`}
+      locale={locale}
+      {...(person.portraitUrl ? { portraitUrl: person.portraitUrl } : {})}
+    />
+  );
+});
+
+/** Cards drawn at once when the list changes (more than any first screen),
+ *  and how many are appended after each following frame. */
+const FIRST_BATCH = 48;
+const NEXT_BATCH = 96;
+
+// Rebuilding about a thousand cards in one go blocks a slow phone for up to a
+// second or more, so a changed list is drawn in frame-sized batches. Every card
+// still ends up in the DOM, so scrolling, tab order and find-in-page are those
+// of one long list. The first mount (server HTML, hydration, back navigation)
+// draws everything. `content-visibility: auto` on the cards was tried and
+// dropped: it made scrolling on a throttled phone profile about 1.5 to 3 times
+// slower.
+const DirectoryGrid = memo(function DirectoryGrid({
+  people,
+  locale,
+}: {
+  people: readonly DirectoryPerson[];
+  locale: Locale;
+}) {
+  const [drawn, setDrawn] = useState({ people, count: people.length });
+  // Adjusted during render, not in an effect: a new list must never be drawn
+  // in full once before being cut back to the first batch. A search that
+  // returns the same people in the same order (a trailing space, say) has
+  // nothing to redraw.
+  if (drawn.people !== people) {
+    const unchanged =
+      drawn.people.length === people.length && people.every((person, i) => person === drawn.people[i]);
+    setDrawn({ people, count: unchanged ? drawn.count : FIRST_BATCH });
+  }
+
+  useEffect(() => {
+    if (drawn.count >= drawn.people.length) return;
+    // A timeout inside the frame callback, so the previous batch paints first.
+    let timer: ReturnType<typeof setTimeout>;
+    const frame = requestAnimationFrame(() => {
+      timer = setTimeout(() => setDrawn({ people: drawn.people, count: drawn.count + NEXT_BATCH }));
+    });
+    return () => {
+      cancelAnimationFrame(frame);
+      clearTimeout(timer);
+    };
+  }, [drawn]);
+
+  // The empty message is rendered here, not by the caller, so this component
+  // stays mounted through it and the list that follows is batched too.
+  if (people.length === 0) return <Text tone="muted">{t(locale, "people.directory.empty")}</Text>;
+
+  return (
+    <Grid min="14rem" className="tgi-results-discovery-grid tgi-directory-grid">
+      {people.slice(0, drawn.count).map((person) => (
+        <DirectoryCard key={person.id} person={person} locale={locale} />
+      ))}
+    </Grid>
+  );
+});
 
 /** One entry per selected taxonomy chip, for the selected-filter summary
  *  row (Part G) — carries enough to render a label and to remove itself. */
@@ -162,6 +244,21 @@ export function PeopleDirectoryClient({ locale }: { locale: Locale }) {
   const isFiltered =
     query.trim() !== "" || era !== ALL_VALUE || region !== ALL_VALUE || fieldIds.length > 0 || traitIds.length > 0;
 
+  const countText = isFiltered
+    ? t(locale, "people.directory.count_filtered", { count: results.length, total: listableTotal })
+    : t(locale, "people.directory.count", { count: results.length });
+
+  // Screen readers hear the count from a separate live region, only once it
+  // has settled, and not on first load.
+  const initialCountText = useRef(countText);
+  const [announcement, setAnnouncement] = useState("");
+  useEffect(() => {
+    const timer = setTimeout(() => {
+      setAnnouncement((current) => (current === "" && countText === initialCountText.current ? "" : countText));
+    }, COUNT_ANNOUNCE_DELAY_MS);
+    return () => clearTimeout(timer);
+  }, [countText]);
+
   function toggleField(id: string) {
     setFieldIds((current) => (current.includes(id) ? current.filter((f) => f !== id) : [...current, id]));
   }
@@ -199,7 +296,10 @@ export function PeopleDirectoryClient({ locale }: { locale: Locale }) {
   ];
 
   const visibleFieldIds = new Set(options.fieldIds);
-  const visibleAttributeIds = new Set(people.flatMap((p) => p.attributes.map((a) => a.attributeId)));
+  const visibleAttributeIds = useMemo(
+    () => new Set(people.flatMap((p) => p.attributes.map((a) => a.attributeId))),
+    [people],
+  );
 
   return (
     <main className="tgi-container tgi-directory-main">
@@ -368,38 +468,18 @@ export function PeopleDirectoryClient({ locale }: { locale: Locale }) {
           )}
 
           <Text tone="secondary" className="tgi-directory-count">
-            {isFiltered
-              ? t(locale, "people.directory.count_filtered", { count: results.length, total: listableTotal })
-              : t(locale, "people.directory.count", { count: results.length })}
+            {countText}
           </Text>
+          <div role="status" aria-atomic="true" className="tgi-visually-hidden">
+            {announcement}
+          </div>
         </Stack>
 
         <VisuallyHidden>
           <Heading level={2}>{t(locale, "people.directory.results_heading")}</Heading>
         </VisuallyHidden>
 
-        {results.length === 0 ? (
-          <Text tone="muted">{t(locale, "people.directory.empty")}</Text>
-        ) : (
-          <Grid min="14rem" className="tgi-results-discovery-grid tgi-directory-grid">
-            {results.map((person) => (
-              <PersonCard
-                key={person.id}
-                name={personDisplayName(locale, person)}
-                subtitle={[
-                  person.occupationIds[0] ? t(locale, `occupation.${person.occupationIds[0]}` as MessageKey) : undefined,
-                  t(locale, `era.${person.era}` as MessageKey),
-                ]
-                  .filter(Boolean)
-                  .join(" · ")}
-                lifespan={formatLifespan(person.birthYear, person.deathYear, person.isLiving)}
-                href={`/${locale}/people/${person.slug}`}
-                locale={locale}
-                {...(person.portraitUrl ? { portraitUrl: person.portraitUrl } : {})}
-              />
-            ))}
-          </Grid>
-        )}
+        <DirectoryGrid people={results} locale={locale} />
       </Stack>
     </main>
   );
