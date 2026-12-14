@@ -1772,3 +1772,33 @@ details > summary:focus-visible {
     max-width: none;
   }
 }
+
+/* ---------------------------------------------- Explore Your Matches (Results)
+   The card's name link is stretched over the whole card, so the footer's
+   Compare link has to sit above it to be clickable. */
+.tgi-explorer__footer {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--tgi-space-2);
+}
+.tgi-explorer__compare {
+  position: relative;
+  z-index: 1;
+  display: inline-flex;
+  align-items: center;
+  min-height: 2.75rem;
+  padding-inline: var(--tgi-space-2);
+  color: var(--tgi-accent);
+  font-size: var(--tgi-text-sm);
+  border-radius: var(--tgi-radius-md);
+}
+.tgi-explorer__compare:hover { color: var(--tgi-accent-hover); }
+.tgi-explorer__compare:focus-visible { outline: none; box-shadow: var(--tgi-focus-ring); }
+/* The card link draws no outline of its own, so show focus on the card. */
+.tgi-explorer__grid .tgi-personcard__link:focus-visible::after {
+  border-radius: var(--tgi-radius-md);
+  box-shadow: inset 0 0 0 2px var(--tgi-focus);
+}
+.tgi-explorer__count { margin: 0; }
