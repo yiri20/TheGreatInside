@@ -1,0 +1,180 @@
+{
+  "schemaVersion": "candidate_v1",
+  "processingVersion": "scoring_rubric_v1",
+  "slug": "niko-pirosmani",
+  "status": "evidence_approved",
+  "identity": {
+    "canonicalName": "Niko Pirosmani",
+    "aliases": [
+      "Niko Pirosmanashvili",
+      "Nikolai Pirosmanashvili",
+      "ნიკო ფიროსმანი"
+    ],
+    "wikidataId": "Q310896",
+    "birthYear": 1862,
+    "deathYear": 1918,
+    "isLiving": false,
+    "era": "19th_century",
+    "nationalityCodes": [
+      "GE"
+    ],
+    "regionCode": "central_asia"
+  },
+  "classification": {
+    "occupationIds": [
+      "painter"
+    ],
+    "fieldIds": [
+      "art"
+    ],
+    "impactDomains": [
+      "artistic",
+      "cultural"
+    ],
+    "tagIds": [
+      "self_taught",
+      "independent",
+      "nonconformist",
+      "late_recognition"
+    ],
+    "archetypeIds": [
+      "independent_creator",
+      "creative_creator"
+    ],
+    "newTagProposals": []
+  },
+  "sources": [
+    {
+      "id": "src_niko_wikidata",
+      "kind": "wikidata",
+      "title": "Niko Pirosmani (Q310896), Wikidata: Georgian artist, born 1862, died 1918. Identity check only; not used as support for any rating.",
+      "url": "https://www.wikidata.org/wiki/Q310896"
+    },
+    {
+      "id": "src_niko_tretyakov",
+      "kind": "press",
+      "title": "The Tretyakov Gallery Magazine, no. 1 (22), 2009, 'Niko Pirosmani: Glory to this right hand' (an admiring essay that also gives his dates as uncertain)",
+      "url": "https://www.tretyakovgallerymagazine.com/node/5309"
+    },
+    {
+      "id": "src_niko_artgov",
+      "kind": "institution",
+      "title": "art.gov.ge, 'Pirosmani Niko', Georgian artist profile summarising contemporaries' recollections",
+      "url": "https://art.gov.ge/en/portfolio/niko-pirosmanashvili/"
+    },
+    {
+      "id": "src_niko_artstory",
+      "kind": "press",
+      "title": "The Art Story, 'Niko Pirosmani: Life and Legacy'",
+      "url": "https://www.theartstory.org/artist/pirosmani-niko/life-and-legacy/"
+    },
+    {
+      "id": "src_niko_artnewspaper",
+      "kind": "press",
+      "title": "Sophia Kishkovsky, 'Niko Pirosmani: the vagabond who inspired the Russian avant-garde', The Art Newspaper, 25 October 2018",
+      "url": "https://www.theartnewspaper.com/preview/niko-pirosmani-the-vagabond-who-inspired-the-russian-avant-garde"
+    },
+    {
+      "id": "src_niko_encyclopedia",
+      "kind": "biography",
+      "title": "Georgian Encyclopedia, 'Zdanevich Kirill and Ilia' (the brothers who found, collected and exhibited Pirosmani)",
+      "url": "https://georgianencyclopedia.ge/en/form_eng/31"
+    },
+    {
+      "id": "src_niko_arles",
+      "kind": "institution",
+      "title": "Fondation Vincent van Gogh Arles, biography of Niko Pirosmani",
+      "url": "https://www.fondation-vincentvangogh-arles.org/en/biographie/niko-pirosmani/"
+    },
+    {
+      "id": "src_niko_photomuseum",
+      "kind": "archive",
+      "title": "Georgian Museum of Photography, 'Masters of Photography: E. Klar', portrait of the painter Nico Pirosmanashvili, Tiflis, 1916",
+      "url": "http://www.photomuseum.org.ge/klar/09_en.htm"
+    }
+  ],
+  "rows": {
+    "creative_originality": {
+      "score": 79,
+      "confidence": 0.68,
+      "evidenceType": "documented",
+      "impact": "advantage",
+      "rationale": "[src_niko_tretyakov, src_niko_artgov, src_niko_artstory | 1890s-1918 | gallery magazine essay, artist profile, art education essay] Three accounts describe a recognisably personal manner developed without any art training: flat, bold figures, often painted on black oilcloth with the dark ground left to work as colour. The works themselves are the primary record. Writers also note debts to Georgian church painting and folk forms, so the originality lies in the synthesis. SELF-CALIBRATION: trimmed because the praise comes from admiring art writing."
+    },
+    "persistence": {
+      "score": 72,
+      "confidence": 0.57,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_niko_artgov, src_niko_artstory, src_niko_tretyakov | 1890s-1918 | artist profile, art education essay, gallery magazine essay] For roughly the last twenty to twenty-five years of his life painting was his main occupation, continued through poverty, lack of a home of his own and the closing of the taverns that paid him. The accounts agree on the continuity; how much was choice and how much the absence of another livelihood is not settled. SELF-CALIBRATION: lowered because continuing may partly reflect having no other livelihood."
+    },
+    "autonomy_need": {
+      "score": 70,
+      "confidence": 0.5,
+      "evidenceType": "strong_inference",
+      "impact": "dual_edged",
+      "rationale": "[src_niko_tretyakov, src_niko_artstory, src_niko_arles | 1900-1916 | gallery magazine essay, art education essay, foundation biography] A remembered reply refusing a merchant's offer of a permanent job because he did not want to be shackled, a break with the Society of Georgian Artists after a mocking cartoon, and a foundation biography describing a chosen wandering life. The reply is a single anecdote and the break has another cause as well. SELF-CALIBRATION: lowered because the refusal is one remembered remark."
+    },
+    "resourcefulness": {
+      "score": 72,
+      "confidence": 0.58,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_niko_tretyakov, src_niko_artstory | 1890s-1918 | gallery magazine essay, art education essay] With little money he painted on black oilcloth made for industrial use, on cardboard and on tin plates, made shop signs, and painted for tavern keepers in exchange for food, drink or lodging."
+    },
+    "execution_speed": {
+      "score": 64,
+      "confidence": 0.46,
+      "evidenceType": "strong_inference",
+      "impact": "neutral",
+      "rationale": "[src_niko_artnewspaper, src_niko_artstory | 1890s-1918 | newspaper preview, art education essay] An exhibition curator describes a fast and concise painting style shaped by direct work for tavern owners, and the essay says sign commissions taught him to work quickly. Both are readings of the paintings and trade rather than timed accounts."
+    },
+    "experimentation": {
+      "score": 64,
+      "confidence": 0.46,
+      "evidenceType": "inference",
+      "impact": "advantage",
+      "rationale": "[src_niko_tretyakov | 1890s-1918 | gallery magazine essay] The essay describes his adoption of an unusual black support and a single thin layer of paint that lets the ground show through. It also says his principles changed very little over his life, so this is one technical innovation rather than continuing trial of new methods."
+    },
+    "aesthetic_sensitivity": {
+      "score": 72,
+      "confidence": 0.52,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_niko_tretyakov, src_niko_artstory | 1890s-1918 | gallery magazine essay, art education essay] The essay analyses a deliberate, limited colour range built on contrasts of black and light and reports remarks of his explaining what white and flowers were meant to express; the second source describes the same spare palette. The remarks reach us second-hand."
+    },
+    "independent_thinking": {
+      "score": 66,
+      "confidence": 0.48,
+      "evidenceType": "inference",
+      "impact": "advantage",
+      "rationale": "[src_niko_tretyakov, src_niko_artstory | 1900-1918 | gallery magazine essay, art education essay] He kept to his own way of painting while professional artists around him followed academic training, and did not adjust it after members of the artists' society mocked it. This is read from the consistency of the work, not from recorded argument."
+    }
+  },
+  "localization": {
+    "displayNames": {
+      "ko-KR": "니코 피로스마니"
+    }
+  },
+  "portrait": {
+    "status": "found",
+    "url": "/portraits/niko-pirosmani-klar-1916.jpg",
+    "width": 265,
+    "height": 410,
+    "source": "Photograph of Niko Pirosmani by Eduard Klar, Tiflis, 1916, as shown by the Georgian Museum of Photography (a printed reproduction with a small original size). Used at the holder's file size: not upscaled.",
+    "license": "Presumed public domain: the photographer Eduard Klar died in 1922 and the photograph dates from 1916. The holder's page carries a general site copyright notice and no statement about this item, so this is not a conclusive determination.",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "attribution": "Eduard Klar, 1916; via the Georgian Museum of Photography",
+    "attributionUrl": "http://www.photomuseum.org.ge/klar/09_en.htm",
+    "creator": "Eduard Klar (1861-1922)",
+    "date": "1916",
+    "kind": "likeness",
+    "sourcePageUrl": "http://www.photomuseum.org.ge/klar/09_en.htm"
+  },
+  "provenance": {
+    "createdAt": "2026-12-07T00:00:00Z",
+    "updatedAt": "2026-12-07T00:00:00Z",
+    "processedBy": "agent",
+    "notes": "portrait_preflight: PLAUSIBLE / lead survived on the holder's own 265 x 410 file. The larger Commons file (975 x 1200, uploaded 2019 under the same name) was REJECTED: it is a heavily retouched, drawing-like rendering of the photograph with unknown author and date. Holder page caption names the sitter; the holder's Klar biography says he took the portrait in 1916 at the initiative of the Georgian Artists' Society. Rights presumed by creator death (1922); holder has only a site-wide copyright footer. Identity Q310896 verified live. Birth year 1862 follows Wikidata and most references; the Tretyakov essay reports research suggesting about 1866. Attribution limited but usable: documents are scarce and several well-known stories are legend, which are not used. Drinking and the circumstances of death are not scored."
+  }
+}

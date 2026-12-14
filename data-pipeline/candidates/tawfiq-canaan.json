@@ -1,0 +1,153 @@
+{
+  "schemaVersion": "candidate_v1",
+  "processingVersion": "scoring_rubric_v1",
+  "slug": "tawfiq-canaan",
+  "status": "evidence_approved",
+  "identity": {
+    "canonicalName": "Tawfiq Canaan",
+    "aliases": ["Taufik Canaan", "Taufiq Canaan", "Tewfik Canaan", "Tawfiq Kan'an", "توفيق كنعان"],
+    "wikidataId": "Q2917383",
+    "birthYear": 1882,
+    "deathYear": 1964,
+    "isLiving": false,
+    "era": "20th_century",
+    "nationalityCodes": ["PS"],
+    "regionCode": "west_asia"
+  },
+  "classification": {
+    "occupationIds": ["physician", "medical_researcher", "anthropologist"],
+    "fieldIds": ["medicine", "anthropology"],
+    "impactDomains": ["medical", "cultural", "scientific"],
+    "tagIds": ["field_researcher", "organizer", "cross_disciplinary"],
+    "archetypeIds": ["cross_disciplinary_generalist"],
+    "newTagProposals": []
+  },
+  "sources": [
+    {
+      "id": "src_canaan_wikidata",
+      "kind": "wikidata",
+      "title": "Wikidata entry for Tawfiq Canaan (Q2917383): human, Palestinian physician and author, born 24 September 1882, died 15 January 1964. Identity and orientation only; supports no score.",
+      "url": "https://www.wikidata.org/wiki/Q2917383"
+    },
+    {
+      "id": "src_canaan_jstory",
+      "kind": "institution",
+      "title": "Jerusalem Story, 'Tawfiq Canaan' (biography): medical career, leprosy hospital, medical associations, amulet collection and folklore studies. Quotes his memoirs at length.",
+      "url": "https://www.jerusalemstory.com/en/bio/tawfiq-canaan"
+    },
+    {
+      "id": "src_canaan_irving",
+      "kind": "institution",
+      "title": "Sarah R. Irving, 'Intellectual Networks, Language and Knowledge under Colonialism: the Work of Stephan Stephan, Elias Haddad and Tawfiq Canaan in Palestine, 1909-1948' (PhD thesis, University of Edinburgh, 2017). Independent and critical scholarly treatment.",
+      "url": "https://era.ed.ac.uk/handle/1842/31179"
+    },
+    {
+      "id": "src_canaan_memoir1",
+      "kind": "archive",
+      "title": "'The Taufiq Canaan Memoirs, Part 1: The Formative Years, 1882-1918', Jerusalem Quarterly 74 (2018). His own account, written after 1957.",
+      "url": "https://ps.boell.org/sites/default/files/2020-09/Jerusalem%20Quarterly%20%28Issue%2074%29.pdf"
+    },
+    {
+      "id": "src_canaan_memoir2",
+      "kind": "archive",
+      "title": "'The Taufiq Canaan Memoirs, Part 2', Jerusalem Quarterly 75 (2018). His own account of the interwar years and the medical associations.",
+      "url": "https://ps.boell.org/sites/default/files/uploads/2018/11/jq_75_-_full_issue_with_covers.pdf"
+    },
+    {
+      "id": "src_canaan_sandalwilson",
+      "kind": "institution",
+      "title": "Chris Sandal-Wilson, 'The Colonial Clinic in Conflict: Towards a Medical History of the Palestinian Great Revolt, 1936-1939', Culture, Medicine, and Psychiatry (open access): notes his unusually vocal political role among doctors.",
+      "url": "https://link.springer.com/content/pdf/10.1007/s11013-022-09779-0.pdf"
+    },
+    {
+      "id": "src_canaan_loc",
+      "kind": "archive",
+      "title": "Library of Congress, Prints and Photographs: studio portrait of Tawfiq Canaan in uniform by G. Krikorian, Jerusalem, between 1905 and 1920 (John D. Whiting papers).",
+      "url": "https://www.loc.gov/pictures/item/2007675292/"
+    }
+  ],
+  "rows": {
+    "curiosity": {
+      "score": 80,
+      "confidence": 0.68,
+      "evidenceType": "documented",
+      "impact": "advantage",
+      "rationale": "[src_canaan_jstory, src_canaan_irving, src_canaan_memoir1 | 1905-1962 | biography, doctoral thesis, memoir] While working as a hospital doctor he began asking patients how their amulets were thought to work and recorded the answers; over about four decades he gathered more than 1,400 amulets and related objects and published studies of folk belief from 1912 into the 1960s. The collection and publications are documented facts; the account of how the interest began is his own. Self-calibration lowered score and confidence slightly."
+    },
+    "cross_domain_range": {
+      "score": 80,
+      "confidence": 0.7,
+      "evidenceType": "documented",
+      "impact": "advantage",
+      "rationale": "[src_canaan_jstory, src_canaan_irving, src_canaan_sandalwilson | 1905-1962 | biography, doctoral thesis, journal article] He sustained work in clinical medicine, bacteriology and tropical disease alongside ethnography of Palestinian village life, and in 1936 added political pamphlets. Several accounts record published work in these separate fields; the thesis cautions that he was part of a wider circle and should not be treated as unique. Self-calibration lowered score and confidence slightly."
+    },
+    "proactive_agency": {
+      "score": 74,
+      "confidence": 0.62,
+      "evidenceType": "documented",
+      "impact": "advantage",
+      "rationale": "[src_canaan_irving, src_canaan_jstory, src_canaan_memoir2 | 1913-1944 | doctoral thesis, biography, memoir] He opened his own clinic in 1913, which the thesis calls the first by a local physician in Jerusalem, organised the Jerusalem Arab Medical Association and in 1944 established the Palestine Arab Medical Association. The ventures are documented; how much of the organising was his alone rests partly on his memoir. Self-calibration lowered score and confidence."
+    },
+    "persistence": {
+      "score": 70,
+      "confidence": 0.52,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_canaan_jstory, src_canaan_irving | 1919-1955 | biography quoting his memoirs, doctoral thesis] He headed the leprosy hospital from 1919 to the end of the Mandate and kept practising and directing hospitals through the 1948 war and after, although his house, library and unpublished manuscripts were lost. Long service is documented; the detail of how he carried on after the losses comes largely from his own memoir. Self-calibration lowered score and confidence."
+    },
+    "detail_orientation": {
+      "score": 66,
+      "confidence": 0.48,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_canaan_irving, src_canaan_jstory | 1905-1947 | doctoral thesis, biography] His ethnography is described as detailed study of material and oral culture, his early book on folk medicine as systematic description, and he recorded information about the objects he gathered. This rests on scholars' characterisation of the work more than on observed habits. Self-calibration lowered score and confidence."
+    },
+    "collaboration": {
+      "score": 68,
+      "confidence": 0.58,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_canaan_irving, src_canaan_jstory | 1920-1939 | doctoral thesis, biography] He served the Palestine Oriental Society as secretary and journal editor, worked within a circle of Palestinian and foreign scholars and with Jewish and European medical colleagues, and was known for a wide network of contacts. These show sustained joint institutional work; there is little detail on how he shared particular tasks. Self-calibration lowered score and confidence."
+    },
+    "conflict_tolerance": {
+      "score": 64,
+      "confidence": 0.48,
+      "evidenceType": "documented",
+      "impact": "dual_edged",
+      "rationale": "[src_canaan_irving, src_canaan_sandalwilson, src_canaan_jstory | 1936-1939 | doctoral thesis, journal article, biography] During the 1936 to 1939 revolt he published pamphlets against British policy and Zionism and signed a petition, was arrested in 1939 and held for weeks without charge. The thesis reads his stance as restrained in tone and notes he kept British and Jewish friendships, and that direct political writing was a short phase, so the score is moderate. Self-calibration lowered score and confidence."
+    },
+    "impact_motivation": {
+      "score": 68,
+      "confidence": 0.5,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_canaan_irving, src_canaan_jstory | 1923-1948 | doctoral thesis, biography] He argued publicly that health was a foundation of national life, drew attention to infant mortality, infectious disease and rural poverty, and put effort into Arab medical organisations. The thesis also describes a paternalistic, modernising outlook; motives are read from speeches and publications. Self-calibration lowered score and confidence."
+    }
+  },
+  "localization": {
+    "displayNames": {
+      "ko-KR": "타우피크 카난"
+    }
+  },
+  "portrait": {
+    "status": "found",
+    "url": "/portraits/tawfiq-canaan-krikorian-1915.jpg",
+    "width": 774,
+    "height": 1000,
+    "source": "Studio portrait in uniform by G. Krikorian, Jerusalem (imprint on the mount), dated by the Library of Congress between 1905 and 1920; Library of Congress LC-DIG-ppmsca-18896, John D. Whiting papers, LOT 13872 no. 3. The sitter is named in a title devised by Library staff. Cropped from the mount and downscaled from the 1787 x 2680 scan; not upscaled.",
+    "license": "Library of Congress rights advisory: no known restrictions on publication",
+    "licenseUrl": "https://www.loc.gov/rr/print/res/258_mats.html",
+    "attribution": "G. Krikorian studio, Jerusalem; Library of Congress, Prints and Photographs Division, LC-DIG-ppmsca-18896",
+    "attributionUrl": "https://www.loc.gov/pictures/item/2007675292/",
+    "creator": "G. Krikorian studio, Jerusalem",
+    "date": "between 1905 and 1920",
+    "kind": "likeness",
+    "sourcePageUrl": "https://www.loc.gov/pictures/item/2007675292/"
+  },
+  "provenance": {
+    "createdAt": "2026-12-07T00:00:00Z",
+    "updatedAt": "2026-12-07T00:00:00Z",
+    "processedBy": "agent",
+    "notes": "Portrait preflight grade STRONG (frozen list said plausible); the lead survived: LoC item record re-read (no known restrictions on publication). Sitter name rests on the Library's devised title. The year in the file name is approximate. Caveats: the biography leans heavily on his memoirs; Nashef's 2002 essay (host refused automated access), Tamari's essay and Bourmaud's chapter were not read and are known here only as cited by Irving."
+  }
+}

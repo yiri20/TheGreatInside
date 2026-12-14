@@ -1,0 +1,166 @@
+{
+  "schemaVersion": "candidate_v1",
+  "processingVersion": "scoring_rubric_v1",
+  "slug": "vicente-huidobro",
+  "status": "evidence_approved",
+  "identity": {
+    "canonicalName": "Vicente Huidobro",
+    "aliases": ["Vicente García-Huidobro Fernández", "Vicente García Huidobro"],
+    "wikidataId": "Q117018",
+    "birthYear": 1893,
+    "deathYear": 1948,
+    "isLiving": false,
+    "era": "20th_century",
+    "nationalityCodes": ["CL"],
+    "regionCode": "latin_america"
+  },
+  "classification": {
+    "occupationIds": ["poet", "writer"],
+    "fieldIds": ["literature", "journalism"],
+    "impactDomains": ["literary", "cultural", "artistic"],
+    "tagIds": ["innovator", "founder", "nonconformist", "prolific"],
+    "archetypeIds": ["creative_creator", "independent_creator"],
+    "newTagProposals": []
+  },
+  "sources": [
+    {
+      "id": "src_huid_wikidata",
+      "kind": "wikidata",
+      "title": "Wikidata entry for Vicente Huidobro (Q117018): Chilean poet, born 10 January 1893, died 2 January 1948. Identity check only.",
+      "url": "https://www.wikidata.org/wiki/Q117018"
+    },
+    {
+      "id": "src_huid_goic",
+      "kind": "biography",
+      "title": "Cedomil Goic, 'Huidobro Fernández, Vicente (1893-1948)', Encyclopedia of Latin American History and Culture (read at Encyclopedia.com)",
+      "url": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/huidobro-fernandez-vicente-1893-1948"
+    },
+    {
+      "id": "src_huid_schopf",
+      "kind": "institution",
+      "title": "Federico Schopf, 'Introduction to Vicente Huidobro', essay on the University of Chile culture site",
+      "url": "https://uchile.cl/cultura/huidobro/ensayo_federico_schopf.htm"
+    },
+    {
+      "id": "src_huid_mc_bio",
+      "kind": "institution",
+      "title": "Memoria Chilena (National Library of Chile), 'Vicente Huidobro (1893-1948)', presentation and chronology",
+      "url": "https://www.memoriachilena.gob.cl/602/w3-article-7676.html"
+    },
+    {
+      "id": "src_huid_mc_creacionismo",
+      "kind": "institution",
+      "title": "Memoria Chilena (National Library of Chile), 'Creationism', including the dispute with Pierre Reverdy",
+      "url": "https://www.memoriachilena.gob.cl/602/w3-article-100872.html"
+    },
+    {
+      "id": "src_huid_mc_spain",
+      "kind": "institution",
+      "title": "Memoria Chilena (National Library of Chile), 'Vicente Huidobro in Spain', with recollections of Juan Larrea and Rafael Cansinos Assens",
+      "url": "https://www.memoriachilena.gob.cl/602/w3-article-543915.html"
+    },
+    {
+      "id": "src_huid_mc_periodicals",
+      "kind": "institution",
+      "title": "Memoria Chilena (National Library of Chile), 'Periodicals directed by Vicente Huidobro'",
+      "url": "https://www.memoriachilena.gob.cl/602/w3-article-100874.html"
+    },
+    {
+      "id": "src_huid_astorga",
+      "kind": "press",
+      "title": "Luz María Astorga, 'Human traits of a great poet', recollections of relatives and friends first published in El Mercurio (1983) and reprinted in part in the journal Atenea",
+      "url": "https://revistas.udec.cl/index.php/atenea/article/download/17632/15836/45075"
+    }
+  ],
+  "rows": {
+    "creative_originality": {
+      "score": 82,
+      "confidence": 0.7,
+      "evidenceType": "documented",
+      "impact": "advantage",
+      "rationale": "[src_huid_goic, src_huid_schopf, src_huid_mc_creacionismo | 1914-1931 | reference biography, scholarly essay, national library] He formulated creationism, a poetics in which the poem builds its own reality instead of copying nature, and wrote books using blank space, no punctuation and broken verse columns that the two scholars treat as new in Spanish-language poetry. Pierre Reverdy claimed priority and accused him of backdating a book; a 1916 edition later answered the dating charge according to the library."
+    },
+    "experimentation": {
+      "score": 80,
+      "confidence": 0.68,
+      "evidenceType": "documented",
+      "impact": "advantage",
+      "rationale": "[src_huid_schopf, src_huid_goic | 1913-1931 | scholarly essay, reference biography] Both record repeated trials of new forms: visual poems from 1913, spatial poetry in Paris, garment poems with Sonia Delaunay, a film script, a film-novel and the progressive breakdown of language in Altazor."
+    },
+    "cross_domain_range": {
+      "score": 76,
+      "confidence": 0.66,
+      "evidenceType": "documented",
+      "impact": "advantage",
+      "rationale": "[src_huid_goic, src_huid_schopf | 1911-1945 | reference biography, scholarly essay] Alongside poetry he wrote manifestos, novels, plays, essays and a film script, edited periodicals, took part in electoral politics and worked as a war correspondent in 1944-45. Not every venture was equally developed."
+    },
+    "proactive_agency": {
+      "score": 76,
+      "confidence": 0.64,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_huid_mc_periodicals, src_huid_schopf, src_huid_mc_bio | 1912-1944 | national library, scholarly essay] He repeatedly started his own outlets, from Musa Joven and Azul to Creación, Total and Actual, helped finance Nord-Sud, and moved to Paris to work among the avant-garde. Family wealth and his mother's support helped, especially at the start."
+    },
+    "independent_thinking": {
+      "score": 72,
+      "confidence": 0.58,
+      "evidenceType": "strong_inference",
+      "impact": "dual_edged",
+      "rationale": "[src_huid_schopf, src_huid_mc_creacionismo | 1914-1947 | scholarly essay, national library] He attacked the Jesuits who had taught him, broke with inherited literary models, rejected the surrealists' automatic writing and later explained in print why he was not a communist. Part of this record is his own manifesto writing."
+    },
+    "conflict_tolerance": {
+      "score": 76,
+      "confidence": 0.66,
+      "evidenceType": "documented",
+      "impact": "dual_edged",
+      "rationale": "[src_huid_mc_creacionismo, src_huid_mc_periodicals, src_huid_schopf, src_huid_astorga | 1914-1940s | national library, scholarly essay, recollections] He sustained long public quarrels, with Reverdy over the origin of creationism and with Pablo Neruda and Pablo de Rokha in print, which the library says reached into private lives; a friend recalls that he argued with everyone daily and often made it up soon after."
+    },
+    "competitiveness": {
+      "score": 66,
+      "confidence": 0.48,
+      "evidenceType": "strong_inference",
+      "impact": "dual_edged",
+      "rationale": "[src_huid_schopf, src_huid_astorga | 1920-1940s | scholarly essay, recollections] The essay describes a struggle among Huidobro, de Rokha and Neruda for first place in Chilean avant-garde poetry, and the recollections mention rivalry and a wish for fame. The quarrels were mutual and had political causes too."
+    },
+    "persuasiveness": {
+      "score": 62,
+      "confidence": 0.48,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_huid_mc_spain, src_huid_goic | 1918-1935 | national library, reference biography] A Spanish writer recalled him passing new ideas to young poets in walks and gatherings, and poets such as Gerardo Diego and Juan Larrea took up his approach. Others in the Ultra movement soon distanced themselves."
+    },
+    "risk_tolerance": {
+      "score": 64,
+      "confidence": 0.46,
+      "evidenceType": "inference",
+      "impact": "dual_edged",
+      "rationale": "[src_huid_schopf | 1925-1944 | scholarly essay] He ran a denunciatory newspaper and a long-shot presidential candidacy, during which he was physically attacked, and later went to the war front as a correspondent. This rests on one essay and was cushioned by family means."
+    }
+  },
+  "localization": {
+    "displayNames": {
+      "ko-KR": "비센테 우이도브로"
+    }
+  },
+  "portrait": {
+    "status": "found",
+    "url": "/portraits/vicente-huidobro-unknown-1911.jpg",
+    "width": 506,
+    "height": 550,
+    "source": "Photograph of Vicente Huidobro, about 1911 (photographer not named), reproduced on page 294 of the anthology Selva lírica (first published 1917) and digitised by Memoria Chilena, National Library of Chile (MC0010312). Holder file used unaltered, not upscaled.",
+    "license": "Patrimonio cultural común (common cultural heritage) according to the National Library of Chile item record: free use and reproduction, respecting authorship and integrity",
+    "licenseUrl": "https://www.memoriachilena.gob.cl/602/w3-article-123838.html",
+    "attribution": "Photographer unknown, 'Vicente Huidobro, hacia 1911', from Selva lírica; Colección Biblioteca Nacional de Chile, available at Memoria Chilena",
+    "attributionUrl": "https://www.memoriachilena.gob.cl/602/w3-article-69262.html",
+    "creator": "Unknown photographer",
+    "date": "about 1911",
+    "kind": "likeness",
+    "sourcePageUrl": "https://www.memoriachilena.gob.cl/602/w3-article-69262.html"
+  },
+  "provenance": {
+    "createdAt": "2026-12-07T00:00:00Z",
+    "updatedAt": "2026-12-07T00:00:00Z",
+    "processedBy": "agent",
+    "notes": "Portrait preflight grade STRONG (lead list said plausible); the lead survived. Holder item record read: common cultural heritage. The image is a round halftone with no lettering, so sitter identity rests on the library's title and the anthology page reference; the 1917 volume itself was not opened. Photographer unnamed. QID verified live (Q117018). Accounts differ on the dates of his relationship with Ximena Amunátegui; see handback complexity. The dating dispute over El espejo de agua is reported as the library describes it."
+  }
+}

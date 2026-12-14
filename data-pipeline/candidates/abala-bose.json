@@ -1,0 +1,184 @@
+{
+  "schemaVersion": "candidate_v1",
+  "processingVersion": "scoring_rubric_v1",
+  "slug": "abala-bose",
+  "status": "evidence_approved",
+  "identity": {
+    "canonicalName": "Abala Bose",
+    "aliases": [
+      "Lady Abala Bose",
+      "Abala Das",
+      "Abala Basu",
+      "অবলা বসু"
+    ],
+    "wikidataId": "Q3350084",
+    "birthYear": 1864,
+    "deathYear": 1951,
+    "isLiving": false,
+    "era": "20th_century",
+    "nationalityCodes": [
+      "IN"
+    ],
+    "regionCode": "south_asia"
+  },
+  "classification": {
+    "occupationIds": [
+      "educator",
+      "activist"
+    ],
+    "fieldIds": [
+      "education",
+      "social_reform"
+    ],
+    "impactDomains": [
+      "educational",
+      "social",
+      "historical"
+    ],
+    "tagIds": [
+      "founder",
+      "organizer",
+      "advocate"
+    ],
+    "archetypeIds": [
+      "organizational_leader",
+      "social_influencer"
+    ],
+    "newTagProposals": []
+  },
+  "sources": [
+    {
+      "id": "src_abala_wikidata",
+      "kind": "wikidata",
+      "title": "Abala Bose (Q3350084), checked live through the Wikidata API: human, English description 'Indian educationist, social reformer, suffragist and travel writer', born 1864, died 1951. Orientation only; supports no row.",
+      "url": "https://www.wikidata.org/wiki/Q3350084"
+    },
+    {
+      "id": "src_abala_encyclopedia",
+      "kind": "biography",
+      "title": "Barbara Morgan, 'Bose, Abala (1865-1951)', Women in World History: A Biographical Encyclopedia (Gale, read on Encyclopedia.com). CANONICAL SIGNIFICANCE SOURCE: Indian educator and reformer; as secretary of the Brahmo Balika Shikshalaya broadened its curriculum, launched the Nari Shiksha Samiti in 1919, set up a home for widows and a women's industrial co-operative home. Short entry.",
+      "url": "https://encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/bose-abala-1865-1951"
+    },
+    {
+      "id": "src_abala_geddes",
+      "kind": "biography",
+      "title": "Patrick Geddes, The Life and Work of Sir Jagadis C. Bose (London: Longmans, Green, 1920; scan of the Cornell University Library copy, relevant chapters read). A contemporary friend's biography of her husband: her medical studies, the couple's travels, their shared economies, and her leadership in running a girls' high school in Calcutta. Admiring, and centred on her husband.",
+      "url": "https://archive.org/details/cu31924012222778"
+    },
+    {
+      "id": "src_abala_report",
+      "kind": "archive",
+      "title": "Nari Siksha Samiti, Twenty-Second Annual Report, 1940-41 (issued under Abala Bose as Honorary Secretary; scan text read in part): aims, schools founded since 1919, the widows' home, teacher training, industrial school and adult classes. The organisation's own account, so self-reported.",
+      "url": "https://archive.org/details/narisikshasamiti0000abal_q9s7"
+    },
+    {
+      "id": "src_abala_liberals",
+      "kind": "press",
+      "title": "'The Resolute Abala Bose: Educationist, Suffragist, Philanthropist', Indian Liberals (essay, read in full). Modern popular account of her school secretaryship, the Samiti, work with widows and her argument for women's education in the Modern Review. Admiring.",
+      "url": "https://indianliberals.in/content/the-resolute-abala-bose/"
+    },
+    {
+      "id": "src_abala_betterindia",
+      "kind": "press",
+      "title": "Divya Sethu, 'This Little Known Bose Was a Feminist Icon Who Fought For The Education of Widows', The Better India (7 January 2021; read in full). Popular account that largely parallels the Indian Liberals essay; not counted as a separate evidence family.",
+      "url": "https://www.thebetterindia.com/246706/lady-abala-bose-indian-feminist-jagadish-chandra-bose-radio-science-women-education-widow-upliftment-british-raj-womens-suffrage-inspiration-div200"
+    },
+    {
+      "id": "src_abala_ptti",
+      "kind": "institution",
+      "title": "Vidyasagar Bani Bhawan Primary Teachers' Training Institute, 'About Us' (read): says Lady Abala Bose founded it, dating it to 1925, to give vocational training to distressed women and widows. Founder tribute by the successor institution.",
+      "url": "https://vidyasagarbanibhawan.wbptti.in/about-us/"
+    }
+  ],
+  "rows": {
+    "proactive_agency": {
+      "score": 72,
+      "confidence": 0.62,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_abala_encyclopedia, src_abala_liberals, src_abala_report, src_abala_ptti | 1919-1935 | encyclopedia entry, essay, organisation report, institute page] She is credited with launching the Nari Shiksha Samiti in 1919, with a home where widows could study and train as teachers, and later with an industrial co-operative home for women; the Samiti's report records new schools opened from its first year. The institutions are well attested, but how much of each initiative was hers alone rather than her committee's is not documented. SELF-CALIBRATION (agent): Lowered because founding credit comes mostly from admiring later accounts, a successor institute and her own organisation, and the widows' home is dated differently (1922 in the report, 1925 elsewhere)."
+    },
+    "leadership_drive": {
+      "score": 72,
+      "confidence": 0.62,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_abala_geddes, src_abala_encyclopedia, src_abala_liberals, src_abala_report | 1910-1941 | contemporary biography, encyclopedia entry, essay, organisation report] She was secretary of the Brahmo Balika Shikshalaya from 1910 for some twenty-six years, Geddes writing in 1920 credits her leadership in running a highly efficient girls' high school, and the 1940-41 report is issued under her as Honorary Secretary of the Samiti. Sustained office-holding with one contemporary witness; little detail on how she led."
+    },
+    "persistence": {
+      "score": 72,
+      "confidence": 0.6,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_abala_report, src_abala_liberals, src_abala_encyclopedia | 1910-1941 | organisation report, essay, encyclopedia entry] The school secretaryship ran for about twenty-six years and she was still the Samiti's Honorary Secretary in its twenty-second year; the report shows the widows' home growing from two residents in a rented house to its own building, while also admitting closed schools and refused applicants. Duration is documented; the report is her organisation's own. SELF-CALIBRATION (agent): Lowered slightly because the growth figures are the organisation's own."
+    },
+    "impact_motivation": {
+      "score": 72,
+      "confidence": 0.58,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_abala_report, src_abala_liberals, src_abala_encyclopedia | 1910-1941 | organisation report, essay, encyclopedia entry] Across three decades her organised work was directed at girls' schooling, teacher training for women and a means of livelihood for widows. The stated aims come from the Samiti's own report and later admiring accounts; the pattern is consistent but private motives are not documented. SELF-CALIBRATION (agent): Lowered because the aims are self-stated or retold admiringly."
+    },
+    "planning_orientation": {
+      "score": 66,
+      "confidence": 0.54,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_abala_report, src_abala_liberals | 1919-1938 | organisation report, essay] The Samiti's programme was built in connected stages: girls' schools, then a widows' home to meet the shortage of women teachers, then a junior training school in 1935 and adult classes from 1938. The sequence is documented in the organisation's own report; how far she personally designed it is inferred from her office."
+    },
+    "collaboration": {
+      "score": 58,
+      "confidence": 0.4,
+      "evidenceType": "inference",
+      "impact": "advantage",
+      "rationale": "[src_abala_liberals, src_abala_betterindia | 1910-1919 | essay, online feature] The accounts say she brought prominent Calcutta figures together to set up the Samiti and asked Sister Nivedita to help train kindergarten teachers at the school. Both accounts are modern popular retellings that overlap. SELF-CALIBRATION (agent): Lowered to inference because both accounts are one popular retelling."
+    },
+    "curiosity": {
+      "score": 60,
+      "confidence": 0.44,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_abala_geddes, src_abala_encyclopedia, src_abala_liberals | 1887-1933 | contemporary biography, encyclopedia entry, essay] She had studied medicine, travelled widely in India and abroad with her husband, and is said to have visited schools in Europe and brought methods home; Geddes mentions her active cultural interests."
+    },
+    "experimentation": {
+      "score": 62,
+      "confidence": 0.44,
+      "evidenceType": "inference",
+      "impact": "advantage",
+      "rationale": "[src_abala_encyclopedia, src_abala_liberals | 1910-1936 | encyclopedia entry, essay] As school secretary she is said to have broadened the curriculum with self-defence training and introduced the Montessori method. Two brief later accounts, with no detail on trials or revisions."
+    },
+    "independent_thinking": {
+      "score": 58,
+      "confidence": 0.36,
+      "evidenceType": "inference",
+      "impact": "advantage",
+      "rationale": "[src_abala_liberals, src_abala_betterindia, src_abala_report | undated essay; 1941 | essay, online feature, organisation report] Later writers quote her Modern Review argument that girls should be educated because a woman, like a man, is first of all a mind, rather than to improve marriage prospects. The original article was not read, the two retellings are not independent, and her own organisation's 1941 report states a more conventional aim of training good wives and mothers who could also earn if needed. SELF-CALIBRATION (agent): Lowered: one quoted statement, original not read, with a more conventional aim in the organisation's own report."
+    }
+  },
+  "localization": {
+    "displayNames": {
+      "ko-KR": "아발라 보스"
+    }
+  },
+  "portrait": {
+    "status": "found",
+    "url": "/portraits/abala-bose-chevalier-1920.jpg",
+    "width": 556,
+    "height": 745,
+    "source": "Autochrome portrait by Georges Chevalier, 15 July 1920, Archives de la Planete, Musee departemental Albert-Kahn, inventory A 22 270; holder open-data file (593 x 800), cropped at the plate edges, not upscaled.",
+    "license": "CC BY 4.0, as stated in the holder's open-data record for this item",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "Georges Chevalier, Archives de la Planete, Musee departemental Albert-Kahn / Departement des Hauts-de-Seine (A 22 270), CC BY 4.0; cropped",
+    "attributionUrl": "https://opendata.hauts-de-seine.fr/explore/dataset/archives-de-la-planete/",
+    "creator": "Georges Chevalier",
+    "date": "1920-07-15",
+    "kind": "likeness",
+    "sourcePageUrl": "https://opendata.hauts-de-seine.fr/explore/dataset/archives-de-la-planete/"
+  },
+  "provenance": {
+    "createdAt": "2026-12-07T00:00:00Z",
+    "updatedAt": "2026-12-07T00:00:00Z",
+    "processedBy": "agent",
+    "notes": "portrait_preflight: STRONG; the preflight FALLBACK (Musee Albert-Kahn autochrome A 22 270, Georges Chevalier, 15 July 1920) was preferred over the lead 1920 Geddes plate and used. Holder open-data record read: caption 'Lady Abala Bose', personnes 'Abala Bose', reuse field 'Librement reutilisable (CC-BY-4.0)'; the plate mount also reads 'A22270 - Lady Abala Bose'. Commons labels a colour-corrected copy CC BY-SA 4.0; the holder file and holder licence were used instead. The collections-site terms page returned 403 at preflight and was not bypassed. Crop of frame edges only, Albert-Kahn mark kept, no upscaling. Caveats: birth year 1864 follows Wikidata; several accounts give 1865. The widows' home is dated 1922 in the Samiti's own report and 1925 by the successor institute and later accounts. Popular claims of 88 primary schools conflict with the report's 58 up to 1941 and are not used. The 1917 franchise delegation and the Modern Review original were not verified and are not carded. Her marriage is context only; no private matters are scored. Not read: Bengali-language biographies, the Modern Review essay, Dhaka Tribune (403), Feminism in India (page returned no text)."
+  }
+}

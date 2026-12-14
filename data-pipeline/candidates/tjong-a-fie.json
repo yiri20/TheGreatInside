@@ -1,0 +1,148 @@
+{
+  "schemaVersion": "candidate_v1",
+  "processingVersion": "scoring_rubric_v1",
+  "slug": "tjong-a-fie",
+  "status": "evidence_approved",
+  "identity": {
+    "canonicalName": "Tjong A Fie",
+    "aliases": ["Chang Hung Nan", "Zhang Hongnan", "张鸿南", "Tjong Fung Nam"],
+    "wikidataId": "Q717107",
+    "birthYear": 1860,
+    "deathYear": 1921,
+    "isLiving": false,
+    "era": "20th_century",
+    "nationalityCodes": ["CN", "ID"],
+    "regionCode": "south_asia"
+  },
+  "classification": {
+    "occupationIds": ["entrepreneur", "philanthropist"],
+    "fieldIds": ["business", "agriculture"],
+    "impactDomains": ["entrepreneurial", "wealth_creation", "social"],
+    "tagIds": ["founder", "leader", "organizer"],
+    "archetypeIds": ["entrepreneurial_builder", "institution_builder"],
+    "newTagProposals": []
+  },
+  "sources": [
+    {
+      "id": "src_tjong_wikidata",
+      "kind": "wikidata",
+      "title": "Wikidata entry for Tjong A Fie (Q717107): businessman in the Dutch East Indies, 1860-1921. Identity check only.",
+      "url": "https://www.wikidata.org/wiki/Q717107"
+    },
+    {
+      "id": "src_tjong_buiskool",
+      "kind": "institution",
+      "title": "Dirk A. Buiskool, 'Prominent Chinese During the Rise of a Colonial City: Medan 1890-1942', doctoral dissertation, Utrecht University (2019)",
+      "url": "https://dspace.library.uu.nl/bitstream/handle/1874/386003/8-prominentchinese.pdf"
+    },
+    {
+      "id": "src_tjong_sukardi",
+      "kind": "institution",
+      "title": "Devin Sukardi, 'Deli Bank: The Tjong Brothers and Chinese Overseas Banking in the East Coast of Sumatra', TALENTA Conference Series, Universitas Sumatera Utara (2020)",
+      "url": "https://talentaconfseries.usu.ac.id/index.php/lwsa/article/download/1387/1149/1260"
+    },
+    {
+      "id": "src_tjong_budiman",
+      "kind": "press",
+      "title": "Budiman BM, 'Chinese officers of the Dutch East Indies', online history article",
+      "url": "https://budimanbm.medium.com/chinese-officers-of-the-dutch-east-indies-ca2632d94641"
+    },
+    {
+      "id": "src_tjong_wereldmuseum",
+      "kind": "archive",
+      "title": "Wereldmuseum Amsterdam, collection record 'Studio portrait of Tjong A Fie, Major of the Chinese in Medan', photograph by C. J. Kleingrothe, 1902, with a short biography",
+      "url": "https://hdl.handle.net/20.500.11840/495264"
+    }
+  ],
+  "rows": {
+    "opportunity_sensing": {
+      "score": 78,
+      "confidence": 0.62,
+      "evidenceType": "strong_inference",
+      "impact": "dual_edged",
+      "rationale": "[src_tjong_buiskool, src_tjong_sukardi | 1880s-1917 | doctoral dissertation, conference paper] He moved step by step from small trade and supplying workers into state revenue concessions, city markets and property, a bank, and from 1906 plantations, before the concessions were abolished. Buiskool notes that his official post gave him advance knowledge of city planning, so part of this advantage came from position."
+    },
+    "collaboration": {
+      "score": 70,
+      "confidence": 0.56,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_tjong_buiskool, src_tjong_sukardi | 1880s-1917 | doctoral dissertation, conference paper] His ventures were repeatedly built with others: his brother, his relative Tio Tiauw Siat, Penang partners, and later a Dutch manager who ran many of his businesses for years. Family firms and partnerships were also the ordinary form of business in that setting."
+    },
+    "proactive_agency": {
+      "score": 68,
+      "confidence": 0.52,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_tjong_buiskool, src_tjong_sukardi | 1905-1918 | doctoral dissertation, conference paper] He helped set up a way for plantation workers to send wages and letters home (a bureau recommended by a Dutch official), lobbied against the penal labour clause, initiated a bank in Batavia in 1917 and put his employees to cleaning the Chinese quarter during a plague outbreak. Several of these were shared efforts."
+    },
+    "persuasiveness": {
+      "score": 66,
+      "confidence": 0.5,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_tjong_buiskool, src_tjong_budiman | 1890s-1916 | doctoral dissertation, online article] He kept working relations with sultans, Dutch officials and several communities, and his appearance often calmed unrest on plantations; a newspaper of 1912 and a Dutch governor praised his diplomatic gifts. His official power and wealth also account for this influence, and the online article largely follows the dissertation."
+    },
+    "cross_domain_range": {
+      "score": 70,
+      "confidence": 0.58,
+      "evidenceType": "documented",
+      "impact": "advantage",
+      "rationale": "[src_tjong_buiskool, src_tjong_sukardi | 1880s-1920 | doctoral dissertation, conference paper] He was active in trade, concessions, property, plantations, hotels, banking, a railway partnership in China and public office. These are mostly neighbouring fields of commerce and administration, and managers ran many of them."
+    },
+    "adaptability": {
+      "score": 64,
+      "confidence": 0.46,
+      "evidenceType": "inference",
+      "impact": "advantage",
+      "rationale": "[src_tjong_buiskool | 1875-1912 | doctoral dissertation] He arrived as a teenager, built a position in a society of several languages and rulers, shifted his business as the concession system ended and cut his queue after the Chinese revolution, aligning himself with the new order. This rests on one study."
+    },
+    "impact_motivation": {
+      "score": 64,
+      "confidence": 0.5,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_tjong_buiskool, src_tjong_wereldmuseum | 1893-1921 | doctoral dissertation, museum record] He gave repeatedly to hospitals, schools, houses of worship of several religions and the poor, and his 1920 will provided for education and relief regardless of race or religion. Buiskool also explains such giving as a way to earn standing and to make concession money respectable; the museum record draws on the same author."
+    },
+    "resourcefulness": {
+      "score": 60,
+      "confidence": 0.4,
+      "evidenceType": "inference",
+      "impact": "advantage",
+      "rationale": "[src_tjong_buiskool | 1875-1882 | doctoral dissertation] Family accounts reported by Buiskool describe him arriving with a few coins, taking varied jobs and saving enough to open his own shop. His elder brother was already established there, and the early story is told differently by different witnesses."
+    },
+    "independent_thinking": {
+      "score": 60,
+      "confidence": 0.42,
+      "evidenceType": "inference",
+      "impact": "advantage",
+      "rationale": "[src_tjong_buiskool | 1906-1919 | doctoral dissertation] He lobbied to end the penal sanction that bound plantation workers and did not use it on his own estates, against the general interest of planters. This rests on one study and does not show conditions on those estates in detail."
+    }
+  },
+  "localization": {
+    "displayNames": {
+      "ko-KR": "총아피"
+    }
+  },
+  "portrait": {
+    "status": "found",
+    "url": "/portraits/tjong-a-fie-kleingrothe-1902.jpg",
+    "width": 660,
+    "height": 880,
+    "source": "Studio portrait of Tjong A Fie by Carl Josef Kleingrothe, dated 4 August 1902, Wereldmuseum (Nationaal Museum van Wereldculturen), inventory TM-FV-0451-32; file from Wikimedia Commons (TM-60039304, 1035 x 1500), cropped to the upper figure, not upscaled.",
+    "license": "CC0 1.0 Universal Public Domain Dedication, as stated on the Wereldmuseum item record",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "attribution": "Carl Josef Kleingrothe; Collection Wereldmuseum (Nationaal Museum van Wereldculturen), TM-FV-0451-32",
+    "attributionUrl": "https://hdl.handle.net/20.500.11840/495264",
+    "creator": "Carl Josef Kleingrothe",
+    "date": "1902",
+    "kind": "likeness",
+    "sourcePageUrl": "https://hdl.handle.net/20.500.11840/495264"
+  },
+  "provenance": {
+    "createdAt": "2026-12-07T00:00:00Z",
+    "updatedAt": "2026-12-07T00:00:00Z",
+    "processedBy": "agent",
+    "notes": "Portrait preflight grade STRONG; the lead survived. Holder item record opened: title names the sitter, photographer Kleingrothe, 4 August 1902, CC0. QID verified live (Q717107). Evidence is concentrated: Buiskool's dissertation is the main study, and the museum biography and online article depend on it; the conference paper is the main second view. Arrival year in Sumatra varies (1875 to about 1880). Nationality coded CN and ID (born in China, spent his career in the Dutch East Indies); region follows the repository precedent for Southeast Asia."
+  }
+}

@@ -1,0 +1,167 @@
+{
+  "schemaVersion": "candidate_v1",
+  "processingVersion": "scoring_rubric_v1",
+  "slug": "john-tengo-jabavu",
+  "status": "evidence_approved",
+  "identity": {
+    "canonicalName": "John Tengo Jabavu",
+    "aliases": ["J. T. Jabavu", "Tengo Jabavu"],
+    "wikidataId": "Q982869",
+    "birthYear": 1859,
+    "deathYear": 1921,
+    "isLiving": false,
+    "era": "19th_century",
+    "nationalityCodes": ["ZA"],
+    "regionCode": "sub_saharan_africa"
+  },
+  "classification": {
+    "occupationIds": ["editor", "journalist", "teacher", "political_activist"],
+    "fieldIds": ["journalism", "education", "politics", "civil_rights"],
+    "impactDomains": ["social", "educational", "historical"],
+    "tagIds": ["founder", "communicator", "advocate", "independent"],
+    "archetypeIds": ["social_influencer", "institution_builder"],
+    "newTagProposals": []
+  },
+  "sources": [
+    {
+      "id": "src_jabavu_wikidata",
+      "kind": "wikidata",
+      "title": "John Tengo Jabavu (Q982869), verified live via the Wikidata API: human, born 11 January 1859, died 10 September 1921. Orientation only; not used as support for any row.",
+      "url": "https://www.wikidata.org/wiki/Q982869"
+    },
+    {
+      "id": "src_jabavu_saunders",
+      "kind": "institution",
+      "title": "Christopher Saunders, 'Ngcongco, Jabavu, and the South African War', PULA Journal of African Studies, vol. 11, no. 1, 1997 (read in full). CANONICAL SIGNIFICANCE SOURCE: founding editor of Imvo Zabantsundu, leading spokesman for Cape African voters and key person in establishing the South African Native College; reports Leonard Ngcongco's findings, including a series of political blunders.",
+      "url": "https://d.lib.msu.edu/pula/242"
+    },
+    {
+      "id": "src_jabavu_son",
+      "kind": "biography",
+      "title": "D. D. T. Jabavu, 'The Life of John Tengo Jabavu, Editor of Imvo Zabantsundu, 1884-1921' (Lovedale, 1922): a son's biography with a long recollection by R. W. Rose-Innes, one of the paper's financial backers; admiring, but calls support for the 1913 Natives Land Act a great error (relevant passages read).",
+      "url": "https://archive.org/details/lifeofjohntengoj00jaba"
+    },
+    {
+      "id": "src_jabavu_plaatje",
+      "kind": "archive",
+      "title": "Sol T. Plaatje, 'Native Life in South Africa' (1916), chapter on Tengo-Jabavu: a hostile contemporary account by a political opponent and rival editor.",
+      "url": "https://www.gutenberg.org/ebooks/1452"
+    },
+    {
+      "id": "src_jabavu_feinberg",
+      "kind": "institution",
+      "title": "Harvey M. Feinberg, 'Protest in South Africa: Prominent Black Leaders' Commentary on the Natives Land Act, 1913-1936', Historia, vol. 52, no. 2, 2006.",
+      "url": "https://upjournals.up.ac.za/index.php/historia/article/download/1393/1287/5379"
+    },
+    {
+      "id": "src_jabavu_dacb",
+      "kind": "biography",
+      "title": "Gerhardus C. Oosthuizen, 'Jabavu, John Tengo', Dictionary of African Christian Biography (reproduced from the Biographical Dictionary of Christian Missions, 1998).",
+      "url": "https://dacb.org/stories/southafrica/jabavu-johntengo/"
+    },
+    {
+      "id": "src_jabavu_saho",
+      "kind": "institution",
+      "title": "South African History Online, 'John Tengo Jabavu'.",
+      "url": "https://www.sahistory.org.za/people/john-tengo-jabavu"
+    }
+  ],
+  "rows": {
+    "persistence": {
+      "score": 74,
+      "confidence": 0.64,
+      "evidenceType": "documented",
+      "impact": "advantage",
+      "rationale": "[src_jabavu_son, src_jabavu_saunders, src_jabavu_dacb | 1884-1921 | family biography, journal article, reference biography] He ran Imvo from 1884, brought it back in 1902 after a military closure that left lasting losses, and worked for the Native College from its planning until his death, attending its meetings despite failing health (the last detail from the son)."
+    },
+    "proactive_agency": {
+      "score": 72,
+      "confidence": 0.6,
+      "evidenceType": "documented",
+      "impact": "advantage",
+      "rationale": "[src_jabavu_son, src_jabavu_saunders, src_jabavu_dacb | 1884-1913 | family biography, journal article, reference biography] He set up an independent African-edited newspaper, toured the Native Territories to find readers, and later organised voters and travelled to London to oppose the colour bar in the draft Union constitution."
+    },
+    "independent_thinking": {
+      "score": 68,
+      "confidence": 0.58,
+      "evidenceType": "documented",
+      "impact": "dual_edged",
+      "rationale": "[src_jabavu_saunders, src_jabavu_son | 1899-1902 | journal article, family biography] He opposed the South African War although most Africans backed the British side, and kept an anti-war line at real cost. Saunders reports Ngcongco's view that political allies influenced him but that he was no one's tool; opponents said otherwise."
+    },
+    "conflict_tolerance": {
+      "score": 66,
+      "confidence": 0.56,
+      "evidenceType": "documented",
+      "impact": "dual_edged",
+      "rationale": "[src_jabavu_son, src_jabavu_saunders, src_jabavu_plaatje | 1898-1914 | family biography, journal article, opponent's account] He held unpopular positions against rival editors and former supporters. His son says he could not reconcile with opponents in frank discussion and instead ignored or ridiculed them in his paper; Plaatje describes him declining to meet and debate."
+    },
+    "impact_motivation": {
+      "score": 68,
+      "confidence": 0.54,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_jabavu_son, src_jabavu_dacb, src_jabavu_saunders | 1883-1921 | family biography, reference biography, journal article] Unpaid election work in 1883 as a backer recalled it, long campaigns for African voting rights and justice, and sustained work for African higher education."
+    },
+    "discipline": {
+      "score": 66,
+      "confidence": 0.5,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_jabavu_son, src_jabavu_saho | 1876-1883 | family biography, history website] While a young teacher he worked before school in a newspaper office and studied Latin and Greek afterwards, then passed matriculation in 1883 while editing. The history website appears to follow the son's account, so these are one family of evidence."
+    },
+    "leadership_drive": {
+      "score": 64,
+      "confidence": 0.52,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_jabavu_saunders, src_jabavu_son, src_jabavu_plaatje | 1883-1914 | journal article, family biography, opponent's account] He became the leading spokesman for Cape African voters and contested a Tembuland seat in 1914. In 1883 he had declined an invitation to stand himself."
+    },
+    "persuasiveness": {
+      "score": 58,
+      "confidence": 0.42,
+      "evidenceType": "inference",
+      "impact": "dual_edged",
+      "rationale": "[src_jabavu_son, src_jabavu_dacb, src_jabavu_plaatje | 1884-1914 | family biography, reference biography, opponent's account] His editorials drew parliamentary attention and mobilised voters, though the son's claim of direct legislative effect is his own; in 1914 he was heavily defeated at the polls."
+    },
+    "planning_orientation": {
+      "score": 58,
+      "confidence": 0.42,
+      "evidenceType": "inference",
+      "impact": "advantage",
+      "rationale": "[src_jabavu_son | 1884 | backer's recollection in family biography] R. W. Rose-Innes recalled that before asking for money Jabavu had the paper's name, party stance, languages and other details already worked out. One recollection."
+    },
+    "risk_tolerance": {
+      "score": 56,
+      "confidence": 0.4,
+      "evidenceType": "inference",
+      "impact": "advantage",
+      "rationale": "[src_jabavu_son | 1884 | family biography] He left a salaried editorship to launch an independent paper with uncertain readers and money, backed by two guarantors. Single source."
+    }
+  },
+  "localization": {
+    "displayNames": {
+      "ko-KR": "존 텡고 자바부"
+    }
+  },
+  "portrait": {
+    "status": "found",
+    "url": "/portraits/john-tengo-jabavu-unknown-1896.jpg",
+    "width": 759,
+    "height": 1000,
+    "source": "Photograph of John Tengo Jabavu (photographer not named), frontispiece captioned 'J. T. Jabavu, 1896' in D. D. T. Jabavu, The Life of John Tengo Jabavu (Alice, Cape: Lovedale Institution Press, 1922); Princeton Theological Seminary Library copy scanned by the Internet Archive. Cropped to the plate frame and downscaled.",
+    "license": "Presumed public domain: published in 1922 (before 1931 for the United States) and, as an uncredited photograph, treated as expired in South Africa by age; not a conclusive determination because the photographer is unknown.",
+    "licenseUrl": "https://archive.org/details/lifeofjohntengoj00jaba",
+    "attribution": "Photographer unknown; frontispiece of D. D. T. Jabavu, The Life of John Tengo Jabavu (1922); Princeton Theological Seminary Library copy via the Internet Archive",
+    "attributionUrl": "https://archive.org/details/lifeofjohntengoj00jaba/page/n5",
+    "creator": "Unknown photographer",
+    "date": "1896 (published 1922)",
+    "kind": "likeness",
+    "sourcePageUrl": "https://archive.org/details/lifeofjohntengoj00jaba/page/n5"
+  },
+  "provenance": {
+    "createdAt": "2026-12-07T00:00:00Z",
+    "updatedAt": "2026-12-07T00:00:00Z",
+    "processedBy": "agent",
+    "notes": "Portrait preflight STRONG; lead survived. Frontispiece viewed, printed caption names the sitter and year. IA item metadata states no rights restriction; scanning library terms page not opened. Key caveat: the son's biography is the main detail source and is marked as such; Plaatje is a political opponent. Support for the 1913 Natives Land Act is a major documented controversy, reported to the lead as a complexity note. Era set to 19th_century (career centred on 1884-1900 though he died in 1921). Korean name is a transliteration."
+  }
+}

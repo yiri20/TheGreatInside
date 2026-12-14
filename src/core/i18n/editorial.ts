@@ -17171,6 +17171,508 @@ export const EDITORIAL_EN: Record<string, string> = {
     "The decision to carry on rather than return is consistent with a willingness to redefine the mission after its original aim was lost. The sources do not record how he weighed the choice.",
   "verney-lovett-cameron.complexities.1":
     "Cameron's own account shows that he crossed Africa partly in the company of slave-trading caravans, whose raids on villages he condemned in his book. At Tippu Tip's camp he described the chained slaves as having a tolerably easy life, wording a modern scholar calls paradoxical for an abolitionist. He also relied on Tippu Tip for men and protection at Nyangwe, and later argued for European commercial and administrative control of the Congo and Zambezi river systems. Most of this evidence is his own narrative.",
+  "abala-bose.achievement.1":
+    "Abala Bose launched the Nari Siksha Samiti in Calcutta in 1919 to spread education among girls and women in Bengal. The society's own report states that by 1941 it had founded 58 primary schools for girls, some later handed to independent committees and some closed.",
+  "abala-bose.achievement.2":
+    "Her organisation opened Vidyasagar Bani Bhawan, a home where widows could study and prepare to earn a living, including as schoolteachers. The society's report dates the home to 1922, while the successor teacher-training institute dates its foundation to 1925.",
+  "abala-bose.achievement.3":
+    "From 1910 she served for about twenty-six years as secretary of the Brahmo Balika Shikshalaya, a girls' school in Calcutta, where she is credited with broadening the curriculum and introducing Montessori methods.",
+  "abala-bose.moment.1":
+    "The widows' home began with two widows in a rented house. The society's report for 1940-41 says it then had a building of its own and that 70 widows were receiving education there during the year.",
+  "abala-bose.interpretation.moment.1":
+    "The long build-up from a very small start is consistent with persistence, though the figures are the organisation's own.",
+  "abala-bose.moment.2":
+    "Later writers quote an essay she wrote for the English magazine Modern Review, arguing that women should be better educated not to secure better marriages but because a woman, like a man, is first of all a mind.",
+  "abala-bose.interpretation.moment.2":
+    "The argument is consistent with a willingness to reason past the usual case for schooling girls; the original essay was not consulted here.",
+  "abala-bose.turning_point.1":
+    "In 1919, while already secretary of a girls' school, she started the Nari Siksha Samiti. Its first schools opened in Calcutta that year, and from 1921 the work moved into villages.",
+  "abala-bose.interpretation.turning_point.1":
+    "Moving from running one school to building a network is consistent with proactive agency.",
+  "abu-l-qasim-arif-qazvini.achievement.1":
+    "Aref Qazvini was the leading writer and singer of the patriotic ballads, or tasnif, of Iran's Constitutional era. He gave a song form used mainly for entertainment a voice on political and social questions.",
+  "abu-l-qasim-arif-qazvini.achievement.2":
+    "His concerts carried that poetry to live audiences and became a popular phenomenon, although his own voice was never recorded. His political songs also circulated in print and helped rally people to the constitutional cause.",
+  "abu-l-qasim-arif-qazvini.moment.1":
+    "In late 1911 a Democratic Party literary circle in Tehran staged a festival marking the constitutionalists' victory over Muhammad Ali Shah. Aref took the part of minstrel and sang a poem he had composed for the occasion.",
+  "abu-l-qasim-arif-qazvini.interpretation.moment.1":
+    "Writing for a public occasion and performing it himself is consistent with using song to win over an audience.",
+  "abu-l-qasim-arif-qazvini.moment.2":
+    "Early in 1913, because of a verse offensive to the Regent, he was imprisoned along with other Democrats. He escaped to Isfahan shortly afterwards.",
+  "abu-l-qasim-arif-qazvini.interpretation.moment.2":
+    "Putting criticism of a ruler into verse is consistent with a high tolerance for open conflict.",
+  "abu-l-qasim-arif-qazvini.turning_point.1":
+    "As a young singer he found his way into aristocratic circles of the Qajar court and was initially groomed to be its lead vocalist. His sympathy for the Constitutional Revolution changed his course, and he became its popular singer-poet.",
+  "abu-l-qasim-arif-qazvini.interpretation.turning_point.1":
+    "Leaving a favoured position for a contested cause is consistent with a willingness to accept risk.",
+  "asako-hirooka.achievement.1":
+    "After the Meiji Restoration, Asako Hirooka helped rebuild the business of Kajimaya, the Osaka merchant house she had married into. In 1884 she took up the management of a coal mine business; Kajima Bank followed in 1888, and she took part in establishing Daido Life Insurance in 1902.",
+  "asako-hirooka.achievement.2":
+    "She was one of the principal early backers of Naruse Jinzo's plan for a women's college, giving money, recruiting supporters and helping to secure the Mitsui family's support for its site at Mejiro. The school, later Japan Women's University, opened in 1901.",
+  "asako-hirooka.moment.1":
+    "At her first meeting with Naruse in 1896 she listened without endorsing his plan. According to the college's history, she later read his book on women's education on a journey to Kyushu to supervise the coal mine, and became one of the plan's most committed supporters.",
+  "asako-hirooka.interpretation.moment.1":
+    "Holding back at first and committing after reading the argument for herself is consistent with a willingness to revise a judgement once given reasons.",
+  "asako-hirooka.moment.2":
+    "In the campaign's early days, when money was needed just to keep it going, Asako and the forestry owner Dokura Shozaburo each provided 5,000 yen and guaranteed that if the project failed they would bear the burden so that the other promoters would not be troubled.",
+  "asako-hirooka.interpretation.moment.2":
+    "Taking on the downside of an untested project is consistent with a high tolerance for risk.",
+  "asako-hirooka.turning_point.1":
+    "The Meiji Restoration threw Kajimaya, which had handled money for the feudal lords' Osaka storehouses, into crisis. Asako, who had married into the household at 17, began working in the business herself.",
+  "asako-hirooka.interpretation.turning_point.1":
+    "Stepping into work that the household had left to managers is consistent with strong proactive agency.",
+  "carl-christian-reindorf.achievement.1":
+    "Reindorf wrote History of the Gold Coast and Asante, covering roughly 1500 to 1860 from oral traditions and written accounts. Completed in 1889 and published in Basel in 1895, it is described by the historian Paul Jenkins as making him the first African to publish a full-length Western-style history of a region of Africa.",
+  "carl-christian-reindorf.achievement.2":
+    "A Basel Mission catechist, teacher and later pastor, he taught reading in the Ga language and composed Ga hymns. Late in life he joined the revision of the Ga Bible, a shared project published in 1912.",
+  "carl-christian-reindorf.moment.1":
+    "In the preface to his History, Reindorf wrote that he had compared the traditions gathered from more than two hundred people, that he could not treat important areas such as Fante from their origins for want of reliable information, and that readers should help him revise and complete the work.",
+  "carl-christian-reindorf.interpretation.moment.1":
+    "This self-account is consistent with care about evidence and an openness to others filling the gaps.",
+  "carl-christian-reindorf.turning_point.1":
+    "Reindorf had learned traditions from his grandmother, but she died before he could complete what she had to tell him. When a missionary later asked him to collect traditions, the old people held back and he obtained very little; he wrote that this treatment stirred a greater desire to gather them by every means available to him.",
+  "carl-christian-reindorf.interpretation.turning_point.1":
+    "By his own account, an early refusal turned a family interest into a long programme of inquiry.",
+  "casely-hayford.achievement.1":
+    "Casely Hayford was the leading figure in creating the National Congress of British West Africa, inaugurated at Accra in March 1920 with delegates from the Gold Coast, Nigeria, Sierra Leone and the Gambia to press for representation and other reforms. The idea of such a congress was first proposed by Dr Akiwande Savage of Nigeria; Casely Hayford and colleagues turned it into an organisation, and he later served as its president.",
+  "casely-hayford.achievement.2":
+    "In books including Gold Coast Native Institutions (1903) and The Truth about the West African Land Question (1913), he set out a legal and historical case for African land rights and self-government. He argued that Gold Coast and Asante institutions already contained a system of representative government.",
+  "casely-hayford.achievement.3":
+    "A barrister and long-time newspaper editor, he also published the novel Ethiopia Unbound (1911), which among other things advocated a national university in Africa.",
+  "casely-hayford.moment.1":
+    "In April 1921, after the chief Nana Ofori Atta I had denounced the Congress in the Legislative Council, Casely Hayford answered with a long attack in the same chamber. He disputed the chief's authority to speak for the people or for other chiefs and ended by calling him and his supporters traitors to the cause of British West Africa; Ofori Atta replied that education did not make anyone a natural leader.",
+  "casely-hayford.interpretation.moment.1":
+    "The exchange is consistent with a readiness to fight openly for his organisation, at the price of deepening a rift with traditional rulers.",
+  "casely-hayford.turning_point.1":
+    "The Congress's deputation to London in 1920-21 presented a petition that was rejected, after adverse representations from the colonial governments and protests from some African groups. Official concessions followed later, beginning with elected seats on the Nigerian Legislative Council, while the movement itself struggled and did not outlast its founder for long.",
+  "casely-hayford.interpretation.turning_point.1":
+    "His continued work for the Congress after this rejection is consistent with persistence; the historian who records it also faults the delegation for not first securing wider support at home.",
+  "chika-kuroda.achievement.1":
+    "Chika Kuroda made the structure of natural plant pigments her field. Working under Majima Riko, she proposed a structure for shikonin, the purple pigment of gromwell root, and in 1929 earned a doctorate for her structure of carthamin, the red of safflower. Later chemists revised both structures with newer methods.",
+  "chika-kuroda.achievement.2":
+    "In 1913 she was among the first women admitted to a Japanese imperial university, Tohoku, and on graduating in 1916 she became one of the country's first women bachelors of science. She went on to teach for decades at the institution that became Ochanomizu University.",
+  "chika-kuroda.moment.1":
+    "Imports of microbalances from Germany had stopped during the First World War. Kuroda had a Japanese maker build a trial semi-micro balance, found help to pay for it and practised on about forty known compounds until she could analyse samples of around 10 milligrams.",
+  "chika-kuroda.interpretation.moment.1":
+    "Building up a technique before it was readily available to her is consistent with a strong drive to master her craft.",
+  "chika-kuroda.moment.2":
+    "Students who came to ask about dyeing with onion skins during the war started a line of study. Years later Kuroda saw that quercetin from the discarded skins might serve against high blood pressure, and the work led to a marketed medicine, Keltin C.",
+  "chika-kuroda.interpretation.moment.2":
+    "Following a dyeing question into a medical use is consistent with wide-ranging curiosity.",
+  "chika-kuroda.turning_point.1":
+    "In 1913 Tohoku Imperial University opened its entrance examination to women. Encouraged by the pharmacologist Nagai Nagayoshi, whose lectures she assisted, Kuroda left her post as an assistant professor and entered, although the Ministry of Education questioned the admission of women.",
+  "chika-kuroda.interpretation.turning_point.1":
+    "Choosing to become a student again on an untried path is consistent with a lasting wish to learn her subject deeply.",
+  "dorabji-tata.achievement.1":
+    "As chairman, Dorabji Tata carried his father's unfinished iron and steel project through to a working company and plant at Sakchi, later Jamshedpur, together with colleagues including B. J. Padshah. Under him and his brother Ratanji, the Tata Iron and Steel Company became the largest privately owned steelmaker in India.",
+  "dorabji-tata.achievement.2":
+    "He chaired the Tata Hydro-Electric Power Supply Company, which began works to store water in the hills at Lonavla and send electricity to Bombay's industries. The scheme grew from an idea by the civil engineer David Gostling that Jamsetji Tata had taken up.",
+  "dorabji-tata.achievement.3":
+    "With his brother he helped bring about the research institute at Bangalore that their father had planned, now the Indian Institute of Science. Near the end of his life he placed his wealth in a trust for learning, research and the relief of distress, known as the Sir Dorabji Tata Trust.",
+  "dorabji-tata.moment.1":
+    "In 1903, after the first ore district had been judged inadequate, he noticed a promising iron area on a geological map while waiting in a Nagpur museum. He raised it with the provincial administration and later invited the sceptical head of the Geological Survey to see the ore for himself.",
+  "dorabji-tata.interpretation.moment.1":
+    "Following a chance sighting through to an expert's inspection is consistent with proactive agency.",
+  "dorabji-tata.moment.2":
+    "He paid for Indian athletes to compete at the 1920 Antwerp Olympics, and afterwards enlisted the YMCA's support in forming the Indian Olympic Association in 1927.",
+  "dorabji-tata.interpretation.moment.2":
+    "Spending his own money on something with no business return is consistent with a wish to have a wider public effect.",
+  "dorabji-tata.turning_point.1":
+    "Months of seeking capital for the steel works in London ended without success. In 1907 Dorabji Tata, Padshah and Bilimoria instead appealed to investors in India, a step many expected to fail, and the response was immediate.",
+  "dorabji-tata.interpretation.turning_point.1":
+    "Changing where the money would come from when the planned route closed is consistent with resourcefulness shared among the three.",
+  "eloisa-diaz-insunza.achievement.1":
+    "Eloísa Díaz received her title of physician-surgeon from the University of Chile in January 1887, the first Chilean woman to qualify as a doctor; writers in a Chilean medical journal describe her as the first woman medical graduate in Latin America. Her fellow student Ernestina Pérez qualified six days later.",
+  "eloisa-diaz-insunza.achievement.2":
+    "As medical inspector of Santiago's public schools from 1898, and later of schools nationally, she reported on unhealthy school buildings and pressed for light and fresh air, vaccination, dental care and food for pupils.",
+  "eloisa-diaz-insunza.achievement.3":
+    "Her 1901 paper at the Latin American Medical Congress in Santiago proposed reorganising the school medical service, and a 1917 account says it became the basis of the service then in place. In 1911 she was put in charge of the new school medical service.",
+  "eloisa-diaz-insunza.moment.1":
+    "In 1912 Díaz organised a meal canteen at Santiago's School No. 197 with her own money, according to a book published five years later. The same account says others also developed school canteens in the following years.",
+  "eloisa-diaz-insunza.interpretation.moment.1":
+    "Paying for a working example herself is consistent with a readiness to act before an official programme existed.",
+  "eloisa-diaz-insunza.moment.2":
+    "As the first woman at the medical school, which she entered in 1881, Díaz attended classes accompanied by her mother and was seated behind a screen in anatomy lessons. She completed the course and qualified.",
+  "eloisa-diaz-insunza.interpretation.moment.2":
+    "Finishing under these conditions is consistent with strong persistence.",
+  "eloisa-diaz-insunza.turning_point.1":
+    "After early work in gynaecology and as a physician and hygiene teacher at a teachers' training school, Díaz became medical inspector of Santiago's public schools in 1898 and turned her effort to the health of schoolchildren.",
+  "eloisa-diaz-insunza.interpretation.turning_point.1":
+    "The change of focus is consistent with a motivation to affect the lives of many children rather than individual patients alone.",
+  "esther-kim-pak.achievement.1":
+    "Esther Kim Pak, born Kim Jeom-dong, graduated from the Woman's Medical College of Baltimore in 1900 and returned to Korea as the country's first woman doctor of Western medicine.",
+  "esther-kim-pak.achievement.2":
+    "She practised at the women's hospitals in Pyongyang and at the Bogu Yeogwan in Seoul, where recorded treatments exceeded 3,000 a year. In Pyongyang she worked with Dr. Rosetta Sherwood Hall.",
+  "esther-kim-pak.achievement.3":
+    "Beyond the clinic she made house calls and taught hygiene to women, including at the Bible institutes held in Pyongyang, alongside religious teaching.",
+  "esther-kim-pak.moment.1":
+    "While preparing for medical college in the United States, she was asked by Hall whether she would give up and return to Korea. She answered that if she gave up then she would have no other chance, and that she would stop only if, after doing her best, she could not learn.",
+  "esther-kim-pak.interpretation.moment.1":
+    "The reply, preserved in her mentor's account, is consistent with persistence in a goal she had set herself.",
+  "esther-kim-pak.moment.2":
+    "Her husband, Pak Yu-san, who had worked to support her studies, died of tuberculosis in Baltimore shortly before her final examinations. She passed them and graduated in 1900.",
+  "esther-kim-pak.interpretation.moment.2":
+    "Completing the degree under that loss is consistent with unusual steadiness of purpose.",
+  "esther-kim-pak.turning_point.1":
+    "As a teenager she interpreted for Dr. Rosetta Sherwood at the women's hospital in Seoul and at first shrank from surgery. After assisting at an operation for harelip, she said she wanted to be able to perform it herself.",
+  "esther-kim-pak.interpretation.turning_point.1":
+    "Turning from interpreter to would-be surgeon is consistent with proactive agency; her teacher recorded that she held to the aim afterwards.",
+  "ganga-ram.achievement.1":
+    "As a public works engineer, Ganga Ram designed and built or supervised many of colonial Lahore's major buildings, among them the Lahore Museum, the General Post Office and the Mayo School of Arts, and improved the city's drains and streets. The remaking of Lahore was shared with other builders and architects.",
+  "ganga-ram.achievement.2":
+    "He leased large areas of dry land in the Punjab and brought them under cultivation with irrigation channels and machinery, including water raised using hydro-electric power at Renala Khurd.",
+  "ganga-ram.achievement.3":
+    "He put much of his fortune into public institutions during his lifetime, including a trust, a hospital in Lahore, a home and schools for widows, and the site and building of the Hailey College of Commerce.",
+  "ganga-ram.moment.1":
+    "In 1917 he tried to pass a resolution in favour of widow remarriage at a Hindu religious assembly in Ambala. When it failed, he started a Widows' Marriage Association and gave it 2,000 rupees.",
+  "ganga-ram.interpretation.moment.1":
+    "Setting up his own organisation after a collective vote failed is consistent with proactive agency.",
+  "ganga-ram.moment.2":
+    "In his last years he pursued two research schemes: turning sugar cane peelings into cattle fodder, and making a white form of unrefined sugar, a process worked out in the chemist S. S. Bhatnagar's laboratory. He took sugar samples with him to England.",
+  "ganga-ram.interpretation.moment.2":
+    "Pursuing new processes late in life is consistent with a habit of experiment.",
+  "ganga-ram.turning_point.1":
+    "He retired early from government service in 1903, after years as Lahore's executive engineer. His later work turned to farming on leased land, work for the princely state of Patiala and, increasingly, philanthropy.",
+  "ganga-ram.interpretation.turning_point.1":
+    "Moving from a settled official post into quite different undertakings is consistent with a wide range across fields.",
+  "haji-agus-salim.achievement.1":
+    "In 1947, as vice-minister of foreign affairs of the new Indonesian Republic, Salim led its diplomatic mission to the Arab states. In Cairo on 10 June he signed a treaty of friendship with Egypt's prime minister Nokrashy Pasha, and a treaty with Syria followed on 2 July, giving the Republic formal foreign recognition while it was still in conflict with the Netherlands.",
+  "haji-agus-salim.achievement.2":
+    "Over two decades Salim was one of the leading figures of Sarekat Islam, the mass nationalist organisation headed by H.O.S. Tjokroaminoto. He edited the newspaper Neratja and, as a member of the colonial People's Council, argued for the use of the Indonesian language and for self-government.",
+  "haji-agus-salim.achievement.3":
+    "Salim helped prompt the founding of the Young Muslims League in 1925, with others including Sjamsuridjal and Kasman Singodimedjo, and taught its members. Several younger people who learned from him, among them Mohamad Roem and Mohammad Natsir, later held high office in the Republic.",
+  "haji-agus-salim.moment.1":
+    "At the Sarekat Islam congress of October 1921, with Tjokroaminoto in prison, Salim spoke for those who wanted members to leave all other parties, while Semaun and Tan Malaka opposed the rule. He argued that Islam already contained socialism, and the delegates backed party discipline by 23 votes to 7, which removed the Communists.",
+  "haji-agus-salim.interpretation.moment.1":
+    "The episode is consistent with a speaker willing to meet opponents head-on and to argue on their own ground. The same decision also deepened a lasting split in the movement.",
+  "haji-agus-salim.moment.2":
+    "In 1912 Salim left a post in the colonial public works department, returned to his home village of Kota Gadang and set up an elementary school, which he ran for three years. According to a later study, advanced pupils who could not pay received support and most teachers worked without pay.",
+  "haji-agus-salim.interpretation.moment.2":
+    "Building a school where one was missing offers one example of acting without waiting for the government to do it.",
+  "haji-agus-salim.turning_point.1":
+    "In 1935 Salim, then chairman of the party council, asked the leadership to reconsider its policy of refusing cooperation with the colonial government. The proposal was rejected, he organised a dissenting wing in 1936, and the party expelled him and his followers in February 1937.",
+  "haji-agus-salim.interpretation.turning_point.1":
+    "It illustrates a readiness to reopen a settled line, even at the cost of his place in a party he had served for more than twenty years.",
+  "haji-agus-salim.complexities.1":
+    "A 1996 McGill thesis, drawing on Indonesian biographies and Deliar Noer, records that Salim first approached Sarekat Islam in 1915 as an investigator for the colonial police, who feared an armed revolt. He considered the rumour unfounded; after meeting the party he joined it and notified the police commissioner that he was ending the relationship.",
+  "hattori-kintaro.achievement.1":
+    "Hattori Kintaro founded the Seikosha factory in 1892, with Yoshikawa Tsuruhiko as chief engineer, and built it into a leading maker of Japanese clocks and watches whose products were exported to Europe and America. The company museum puts its share of Japan-made clocks at about 60 percent by 1911.",
+  "hattori-kintaro.achievement.2":
+    "He founded the Hattori watch and clock shop in 1881 and developed it into a major dealer in imported timepieces with its own building and clock tower in Ginza. The firm adopted Seiko as a trademark in 1924, the name its watches are still known by.",
+  "hattori-kintaro.moment.1":
+    "When many other Japanese dealers still settled with foreign trading houses only twice a year, Hattori paid on the agreed dates. The trading houses came to offer him new models first.",
+  "hattori-kintaro.interpretation.moment.1":
+    "Keeping terms that local custom let others ignore is consistent with strong self-discipline.",
+  "hattori-kintaro.moment.2":
+    "The 1923 fires destroyed about 1,500 clocks and watches that customers had left for repair. Hattori advertised in the newspaper and gave new equivalents to those who came forward.",
+  "hattori-kintaro.interpretation.moment.2":
+    "Honouring an obligation at his own cost in the middle of a disaster is consistent with a disciplined sense of keeping commitments.",
+  "hattori-kintaro.turning_point.1":
+    "The Great Kanto Earthquake of September 1923 burned the Seikosha factory almost entirely. Four days later Hattori, then 62, declared that it would be rebuilt; selling resumed that autumn and Seiko-branded wristwatches followed.",
+  "hattori-kintaro.interpretation.turning_point.1":
+    "Restarting so soon after losing the factory is consistent with marked persistence.",
+  "hattori-kintaro.complexities.1":
+    "From its founding in 1904, Hattori served as an auditor of the Chosen Kogyo company, a Japanese firm set up to buy and lease farmland in Korea and let it to tenants; he was still being reappointed in 1922. The company history read here records his office, not any personal role in how land was acquired or tenants were treated.",
+  "john-tengo-jabavu.achievement.1":
+    "In 1884 Jabavu launched Imvo Zabantsundu, a newspaper in Xhosa and English that he edited for most of the rest of his life and that historians describe as the first African newspaper of significance in the Cape Colony. Through it he became a leading voice for the colony's African voters on political rights and justice.",
+  "john-tengo-jabavu.achievement.2":
+    "He was a key figure in establishing the South African Native College, later the University of Fort Hare, a project carried forward with churches and many other supporters. He pressed for one college serving the whole country and reaching university standing.",
+  "john-tengo-jabavu.moment.1":
+    "R. W. Rose-Innes, one of the two men who guaranteed the bank loan for the new paper, later recalled that when Jabavu came to them in 1884 he had already settled its name, its stance towards the political parties and its use of two languages, and lacked only the money. The recollection appears in the biography written by Jabavu's son.",
+  "john-tengo-jabavu.interpretation.moment.1":
+    "As one backer's memory, it offers an example of preparing a venture in detail before seeking support.",
+  "john-tengo-jabavu.turning_point.1":
+    "When the South African War broke out in 1899, Jabavu opposed it, although most Africans supported the British side. Military authorities closed Imvo from August 1901 to October 1902, and according to his son the paper never recovered financially.",
+  "john-tengo-jabavu.interpretation.turning_point.1":
+    "His stand is consistent with a willingness to keep his own judgement against prevailing opinion, though historians also note the influence of his political allies.",
+  "john-tengo-jabavu.complexities.1":
+    "Jabavu supported the Natives Land Act of 1913, which sharply restricted where Africans could own and occupy land, and he lost influence among Africans as a result. His son's biography calls this his great error and says he trusted J. W. Sauer, who piloted the measure, to soften its effects. His contemporary opponent Sol Plaatje also accused him of serving government politicians who had become shareholders in his newspaper.",
+  "kinue-hitomi.achievement.1":
+    "At the 1928 Amsterdam Olympics, the first Games with women's track and field, Hitomi won silver in the 800 metres in 2:17.6. She was the first Japanese woman to win an Olympic medal.",
+  "kinue-hitomi.achievement.2":
+    "She set world-level marks across sprints and jumps. At the 1926 Women's World Games in Gothenburg, as Japan's only entrant, she won the long jump with a world record of 5.50 metres.",
+  "kinue-hitomi.achievement.3":
+    "While working as a sports reporter for the Osaka Mainichi newspaper, she wrote books, held lectures and coaching sessions around Japan and helped open international competition to Japanese women athletes.",
+  "kinue-hitomi.moment.1":
+    "After failing to reach the 100 metres final in Amsterdam, Hitomi asked to be entered in the 800 metres, a distance she had not raced in official competition. On 2 August 1928 she chased Lina Radke of Germany to the finish and took second place.",
+  "kinue-hitomi.interpretation.moment.1":
+    "Seeking another contest straight after a defeat is consistent with strong competitiveness.",
+  "kinue-hitomi.moment.2":
+    "For the 1930 Women's World Games in Prague, Hitomi led a team that included young schoolgirl athletes. Money raised at girls' schools made the trip possible, and she coached the juniors and worked to cover travel costs while preparing to compete herself.",
+  "kinue-hitomi.interpretation.moment.2":
+    "Taking on the team's needs as well as her own events is consistent with a drive to lead.",
+  "kinue-hitomi.turning_point.1":
+    "After the Amsterdam Games Hitomi considered leaving competition. A letter from Alice Milliat, president of the international women's sports federation, helped change her mind, and she continued with the main aim of developing successors.",
+  "kinue-hitomi.interpretation.turning_point.1":
+    "Returning with a goal beyond her own results is consistent with a wish to make a wider difference.",
+  "louisa-may-alcott.achievement.1":
+    "Wrote Little Women, published in two parts in 1868 and 1869 after her publisher Thomas Niles asked for a girls' book. She drew on her own childhood with her three sisters, and the March family became a series of children's novels that has been translated into more than thirty languages.",
+  "louisa-may-alcott.achievement.2":
+    "Turned the letters she wrote while nursing at the Union Hotel Hospital in Georgetown, in December 1862 and January 1863, into Hospital Sketches (1863). Printed in the Commonwealth and reprinted widely, it was her first widely noticed success and the start of her public reputation.",
+  "louisa-may-alcott.achievement.3":
+    "Wrote sensational thrillers for magazines under assumed names, chiefly A. M. Barnard, to earn money for her family. The authorship was not established until the 1940s, when Leona Rostenberg and Madeleine Stern traced it with the help of an 1865 publisher's letter in Harvard's Houghton Library.",
+  "louisa-may-alcott.moment.1":
+    "On 11 December 1862 she received a note telling her to start for the Union Hotel Hospital in Georgetown the next day, and she went. Within weeks she fell ill with typhoid pneumonia, was treated with calomel, and was taken home in January 1863.",
+  "louisa-may-alcott.interpretation.moment.1":
+    "Taking a hard hospital post at a time of war, and the lasting illness that followed, is consistent with a willingness to accept personal danger for service; the evidence is a single episode told largely through her own journal.",
+  "louisa-may-alcott.moment.2":
+    "In 1879 she registered to vote in Concord for the school committee election; her journal records that she was the first woman to register there, and a reference entry gives the same account.",
+  "louisa-may-alcott.interpretation.moment.2":
+    "Registering ahead of other women in her town, and helping to organise suffrage meetings, is consistent with acting on a cause herself rather than waiting for others; both accounts trace to her own journal.",
+  "louisa-may-alcott.turning_point.1":
+    "In 1868 she agreed to write a girls' book although, as her journal says, she did not enjoy 'this sort of thing', and when the publisher offered to buy the copyright outright but advised her to keep it, she kept it. The book's success brought lasting income, and by early 1869 she recorded that she had paid up all the family's debts.",
+  "louisa-may-alcott.interpretation.turning_point.1":
+    "Accepting a commission she doubted, and doing it to secure the family's finances, is consistent with putting practical need ahead of her own preferred writing; the sources record her motives mostly in her own words.",
+  "mary-putnam-jacobi.achievement.1":
+    "Mary Putnam Jacobi became one of the leading women physicians of nineteenth-century America. After her 1864 medical degree in Philadelphia she trained in Paris and graduated from the Ecole de Medecine in 1871 with a prizewinning thesis, then practised and taught in New York, where she held a professorship of materia medica and therapeutics at the women's medical college of the New York Infirmary from 1873 to 1889 and in 1886 she opened a children's ward at the New York Infirmary.",
+  "mary-putnam-jacobi.achievement.2":
+    "In 1872 she organised the Association for the Advancement of the Medical Education of Women, to improve the training open to women who wanted to become doctors, and she served as its president from 1874 to 1903.",
+  "mary-putnam-jacobi.achievement.3":
+    "Her essay on rest for women during menstruation won Harvard's Boylston Prize in 1876. Answering Edward Clarke's claim that women needed rest, she supported her case with tables, statistics and pulse tracings.",
+  "mary-putnam-jacobi.moment.1":
+    "In Paris, where the Ecole de Medecine had never admitted a woman, she first attended lectures and clinics elsewhere and kept pressing for admission until, in 1868, the minister of education forced the faculty to admit her.",
+  "mary-putnam-jacobi.interpretation.moment.1":
+    "Pressing for admission until the minister intervened is consistent with persistence in the face of an institutional refusal.",
+  "mary-putnam-jacobi.moment.2":
+    "To answer Edward Clarke's claim that menstruation required rest, her prize essay set out tables, statistics and pulse tracings, and the Embryo Project entry says it drew on a survey of 268 women.",
+  "mary-putnam-jacobi.interpretation.moment.2":
+    "Replacing an assertion with measurements is consistent with an analytical approach, although Britannica notes she did little original research overall.",
+  "mary-putnam-jacobi.turning_point.1":
+    "After returning from Paris in 1871, she organised the Association for the Advancement of the Medical Education of Women in 1872, moving from her own training to building opportunities for other women.",
+  "mary-putnam-jacobi.interpretation.turning_point.1":
+    "Turning her own hard-won training into an organisation for others is consistent with taking the initiative on a problem she had faced.",
+  "motoko-hani.achievement.1":
+    "In 1921 Hani and her husband Yoshikazu founded Jiyu Gakuen in Tokyo, a girls' school run outside the Education Ministry's school ordinance. Its education was built around the idea that daily living is itself education.",
+  "motoko-hani.achievement.2":
+    "The couple launched the household magazine Katei no Tomo in 1903 and Fujin no Tomo in 1908. Readers' groups that grew around the magazine and Hani's collected works formed a national association in 1930, which pursued practical reform of household life.",
+  "motoko-hani.achievement.3":
+    "After joining the Hochi newspaper company as a proofreader in 1897, she became a reporter. The National Diet Library describes her as the first woman journalist in Japan.",
+  "motoko-hani.moment.1":
+    "In late December 1934, as famine struck northeastern Japan, Hani proposed that her readers' association help villagers overcome poverty by their own efforts, starting with practical clothing for children entering school. She appealed in her magazine for cloth and money, and rural settlements opened in six prefectures from March 1935.",
+  "motoko-hani.interpretation.moment.1":
+    "The quick move from a concern to a concrete, staged programme is consistent with proactive agency.",
+  "motoko-hani.moment.2":
+    "Late in the war, officials repeatedly pressed the school to change the word \"freedom\" in its name. A graduate who negotiated alongside her later testified that Hani said she would close the school if forced to rename it. The name was kept.",
+  "motoko-hani.interpretation.moment.2":
+    "The reported stand is consistent with a willingness to face official opposition, though the school accommodated the authorities on other matters.",
+  "motoko-hani.turning_point.1":
+    "In 1921 Hani moved beyond publishing about home life to educating girls directly, opening Jiyu Gakuen with her husband. The school became the base for later graduate projects and social work.",
+  "motoko-hani.interpretation.turning_point.1":
+    "Building her own school outside the standard system is consistent with independent thinking.",
+  "motoko-hani.complexities.1":
+    "During the war with China and the Pacific War, Hani took part in state programmes: in June 1938 she was appointed to the Finance Ministry's committee for promoting national savings, and her school joined mobilisation activities. In 1938 she also opened a school for Chinese young women in Japanese-occupied Beijing after negotiating with army offices. Historians differ in how they judge this: some research points to cooperation with the war on the basis of her magazine writing, while school accounts stress that she kept the word 'freedom' in the school's name under official pressure.",
+  "mustafa-kamil.achievement.1":
+    "Mustafa Kamil became a leading voice against the British occupation of Egypt, campaigning at home and in Europe as an orator and journalist. In 1900 he founded the daily Al-Liwa (The Standard) to put forward the nationalist case.",
+  "mustafa-kamil.achievement.2":
+    "In October 1907 he joined in formally founding the National Party, the political vehicle for a movement he had been building for years. He died a few months later, in February 1908.",
+  "mustafa-kamil.achievement.3":
+    "He also tied the national cause to education. According to his sympathetic contemporary Duse Mohamed, he founded a school supported by voluntary subscriptions and in 1905 announced a wish for a national university, a project that others joined with money.",
+  "mustafa-kamil.moment.1":
+    "After the 1906 Denshawai trial and executions, Kamil went to London to put the Egyptian case before the British public. Wilfrid Blunt, who spent two Sundays with him that July, later recalled that on the second he was very unwell and in pain.",
+  "mustafa-kamil.interpretation.moment.1":
+    "Carrying on a campaign abroad while ill is consistent with strong persistence in his central aim.",
+  "mustafa-kamil.moment.2":
+    "In October 1907, facing claims that he meant to make himself Khedive, he answered them before a large audience in Alexandria. He said his programme was Egyptian autonomy under the existing dynasty.",
+  "mustafa-kamil.interpretation.moment.2":
+    "Meeting a damaging rumour head-on in a public speech is consistent with reliance on persuasion before a crowd.",
+  "mustafa-kamil.turning_point.1":
+    "Kamil had looked to France to counter British power, but France and Britain signed the Entente Cordiale in 1904. He turned to the Ottoman sultan for support, and that October he also ended his ties with the Khedive's palace.",
+  "mustafa-kamil.interpretation.turning_point.1":
+    "Looking for a new source of backing when the first hope failed, while keeping the same goal, is consistent with resourcefulness.",
+  "niko-pirosmani.achievement.1":
+    "Working without art training, Pirosmani painted animals, feasts, peasants and townspeople of Georgia, often for Tiflis taverns and frequently on black oilcloth that he let show through the paint. This body of work has made him one of the most important figures in modern Georgian art.",
+  "niko-pirosmani.achievement.2":
+    "His paintings were shown in Moscow at the Target exhibition of 1913, organised by Mikhail Larionov's circle, after Mikhail Le Dantyu and the brothers Kirill and Ilia Zdanevich found and collected them. They became a point of reference for artists of the Russian avant-garde interested in folk and untrained art.",
+  "niko-pirosmani.moment.1":
+    "According to an essay in the Tretyakov Gallery Magazine, when a merchant named Meskhishvili offered Pirosmani a permanent job, he answered that he did not want to be shackled.",
+  "niko-pirosmani.interpretation.moment.1":
+    "The remembered reply is consistent with a strong preference for working on his own terms, though it is a single anecdote.",
+  "niko-pirosmani.turning_point.1":
+    "In 1912 Le Dantyu and the Zdanevich brothers came across paintings by an unknown artist on the wall of a Tiflis tavern, then found and met him. Their collecting and publicity led to showings in Moscow and, in 1916, to an exhibition at the Zdanevich house in Tiflis.",
+  "niko-pirosmani.interpretation.turning_point.1":
+    "The meeting moved a body of work made for local customers into the view of artists and critics. It offers one example of originality that had developed well before it was noticed.",
+  "sadayakko.achievement.1":
+    "Touring with Otojiro Kawakami's company, Sadayakko became an acclaimed performer in the United States and Europe, including at the 1900 Paris Exposition, and was decorated by the French government. Back in Japan she was a leading actress in the company's new spoken-drama productions.",
+  "sadayakko.achievement.2":
+    "In 1908 she opened the Imperial Actress Training Institute, aiming to raise actresses who would be respected as artists at a time when women's roles were still usually played by men. She later left the institute to the Imperial Theatre, where its trainees went on to perform.",
+  "sadayakko.achievement.3":
+    "She worked to build theatre for children, staging fairy-tale plays with the writer Iwaya Sazanami from 1903 and opening a children's music-drama school in 1924.",
+  "sadayakko.moment.1":
+    "Visiting New York in 1900, she toured a drama school and an actresses' club, where she told members that on returning to Japan she would try to secure for Japanese actresses a standing like that of American ones.",
+  "sadayakko.interpretation.moment.1":
+    "Read alongside the institute she opened eight years later, the pledge is consistent with a purpose beyond her own stage success.",
+  "sadayakko.moment.2":
+    "During dam construction on the Kiso River, where her partner Fukuzawa Momosuke faced strikes, she accompanied him to the site and, at about fifty-five, volunteered to go down into the gorge with him on a construction cable.",
+  "sadayakko.interpretation.moment.2":
+    "The episode offers one example of her willingness to take a physical risk in public.",
+  "sadayakko.turning_point.1":
+    "Sadayakko went to the United States in 1899 as the wife of the troupe's leader, not expecting to act. When the American engagement called for her to appear, she took the stage, and the performer known as Madame Sadayakko was born.",
+  "sadayakko.interpretation.turning_point.1":
+    "Moving from companion to star performer is consistent with the profile's reading of adaptability.",
+  "sven-hedin.achievement.1":
+    "In expeditions between 1893 and 1908 Hedin mapped large areas of Central Asia, Persia and Tibet that were poorly known to European geography, including the course of the Tarim River and the central part of the mountain system he called the Transhimalaya. In 1900 his expedition found the ancient site of Loulan.",
+  "sven-hedin.achievement.2":
+    "From 1927 to 1935 he led the Sino-Swedish Expedition, in which scientists from China, Sweden, Germany and other countries carried out work in the earth sciences, archaeology and ethnography in Inner Mongolia, Xinjiang and northern Tibet. It rested on an agreement with Chinese scholars and authorities, and its reports filled dozens of volumes.",
+  "sven-hedin.moment.1":
+    "On his journeys Hedin mapped his route continuously with measured compass bearings checked against astronomical observations, and drew wide panoramas of the landscape from points along the way.",
+  "sven-hedin.interpretation.moment.1":
+    "Keeping up such a record day after day is consistent with close and sustained attention to detail.",
+  "sven-hedin.moment.2":
+    "During his expedition of 1899 to 1902 Hedin tried to reach Lhasa, then closed to Westerners, in disguise. Tibetan officials discovered him and he had to turn back.",
+  "sven-hedin.interpretation.moment.2":
+    "The attempt illustrates a willingness to accept personal danger and likely refusal in order to get further.",
+  "sven-hedin.turning_point.1":
+    "In April 1880, aged 15, Hedin watched Stockholm welcome the explorer Adolf Erik Nordenskiöld home from the first passage along the north coast of Asia. Hedin later wrote that he then resolved to return from expeditions of his own to the same kind of reception.",
+  "sven-hedin.interpretation.turning_point.1":
+    "As his own later account, it helps explain a long and ambitious pursuit of exploration in which recognition mattered.",
+  "sven-hedin.complexities.1":
+    "Hedin was a prominent public supporter of Germany in both World Wars and of the Nazi regime. He met Hitler repeatedly, spoke at the 1936 Berlin Olympics and put his name to a wartime text written by the German Foreign Office. The Sven Hedin Foundation's biography records that he objected to the treatment of Jews and refused to cut such passages from a book, yet kept his confidence in the German leaders, that his diary later accepted a conspiracy theory blaming American and Bolshevik Jews, and that after 1945 he still defended Hitler. A reference biography reports that he also used his influence to save condemned Norwegian resistance members and a Jewish friend.",
+  "tamaki-miura.achievement.1":
+    "Miura became the first internationally successful Japanese prima donna. After singing the title role of Madama Butterfly in London in 1915, she took it to the United States that autumn and built a long international career around it.",
+  "tamaki-miura.achievement.2":
+    "Her repertoire abroad extended beyond Puccini: with the Chicago Opera she sang the title role in the American premiere of Messager's Madame Chrysanthème and, in 1926, the world premiere of Franchetti's Namiko-San.",
+  "tamaki-miura.achievement.3":
+    "As a student in Tokyo she sang in Orfeo ed Euridice, the first opera performance given in Japan by Japanese performers alone.",
+  "tamaki-miura.moment.1":
+    "In London in 1914, according to her memoir as summarised by a later study, she wrote twice to the conductor Henry Wood without a reply, then wrote again setting out her background and won an audition. The audition led to an appearance at the Royal Albert Hall that October.",
+  "tamaki-miura.interpretation.moment.1":
+    "The episode is consistent with a readiness to open doors herself rather than wait for an introduction.",
+  "tamaki-miura.moment.2":
+    "Singing Butterfly in the West, she is reported to have altered costumes that often looked Chinese and to have suggested Japanese details such as sake in the wedding scene and traditional dance movements.",
+  "tamaki-miura.interpretation.moment.2":
+    "It offers one example of her bringing her own judgement to how Japan was staged.",
+  "tamaki-miura.turning_point.1":
+    "Miura went to Germany in 1914 hoping to study with Lilli Lehmann, but the outbreak of the First World War forced her to leave for London. There she moved from concert appearances to Madama Butterfly in 1915, a role that came to define her career.",
+  "tamaki-miura.interpretation.turning_point.1":
+    "Turning a disrupted study plan into a stage career is consistent with the profile's reading of adaptability.",
+  "tawfiq-canaan.achievement.1":
+    "Tawfiq Canaan combined a career as a physician with pioneering study of Palestinian village life. His writings on folk medicine, shrines, spirits and custom, with a collection of more than 1,400 amulets and related objects now at Birzeit University, remain a record of popular belief.",
+  "tawfiq-canaan.achievement.2":
+    "From 1919 he headed the leprosy hospital in Jerusalem and held the post until the end of the British Mandate. His medical research also covered bacteriology, malaria, tuberculosis and other diseases.",
+  "tawfiq-canaan.achievement.3":
+    "He helped build an Arab medical profession in Palestine, organising the Jerusalem Arab Medical Association and, in 1944, establishing the Palestine Arab Medical Association, of which he became the first president.",
+  "tawfiq-canaan.moment.1":
+    "As a young doctor at the German Deaconess Hospital in Jerusalem, he noticed the amulets that most patients carried. By his own later account, he began asking how they were believed to work and who made them, and wrote the answers down.",
+  "tawfiq-canaan.interpretation.moment.1":
+    "Turning a routine clinical encounter into questions about belief is consistent with strong curiosity.",
+  "tawfiq-canaan.moment.2":
+    "In 1948 his house burned, and with it his library and unpublished work, including a book on Arab women's lives. He later wrote that he nevertheless began gathering the material again and noting the customs he heard about.",
+  "tawfiq-canaan.interpretation.moment.2":
+    "Restarting lost research, as he describes it, is consistent with persistence.",
+  "tawfiq-canaan.turning_point.1":
+    "After publishing pamphlets for the Palestinian Arab cause during the 1936 revolt, he was arrested by the British authorities in September 1939 and held for nine weeks without charge. He then put his energy mainly into medical organisations.",
+  "tawfiq-canaan.interpretation.turning_point.1":
+    "Continuing his work through medical organisations after the arrest is consistent with persistence in pursuing his concerns by other means.",
+  "tjong-a-fie.achievement.1":
+    "A Hakka migrant from China, Tjong A Fie became one of the most powerful businessmen of colonial Medan, with state concessions, extensive city property and, from 1906, plantations; by 1919 he owned or held major shares in more than twenty estates.",
+  "tjong-a-fie.achievement.2":
+    "He helped finance Medan's civic life, giving to hospitals, schools, an orphanage, mosques and other places of worship, and relief for the poor across religious and ethnic lines. Some projects, especially before 1911, were undertaken with his brother Tjong Yong Hian.",
+  "tjong-a-fie.achievement.3":
+    "With his brother and other Chinese businessmen he founded the Deli Bank in 1907, which served the Chinese community's lending and remittance needs. The bank ran into severe trouble around the time of his death in 1921 and was liquidated.",
+  "tjong-a-fie.moment.1":
+    "When unrest broke out on plantations, Tjong, as an officer of the Chinese community, went to the scene with a small police force. According to Buiskool, his arrival alone often calmed the workers.",
+  "tjong-a-fie.interpretation.moment.1":
+    "This is consistent with personal persuasive weight, though it was backed by official and police authority.",
+  "tjong-a-fie.moment.2":
+    "In a will signed in October 1920, Tjong placed his Sumatra property in a family foundation. Its purposes included ancestral rites and support for his male descendants, as well as education for talented young people and aid to disabled people and disaster victims regardless of race or religion.",
+  "tjong-a-fie.interpretation.moment.2":
+    "Writing public aid into the inheritance is consistent with a lasting wish to benefit people beyond his family.",
+  "tjong-a-fie.turning_point.1":
+    "In 1906 Tjong bought the Si Boelan rubber estate, becoming, in Buiskool's account, the first Chinese plantation owner in Sumatra, and hired the Dutchman Dolf Kamerlingh Onnes to manage it. Plantations then grew into a major part of his business while the old revenue concessions were being phased out.",
+  "tjong-a-fie.interpretation.turning_point.1":
+    "Moving into a new line before the old one closed is consistent with a sharp eye for opportunity.",
+  "tjong-a-fie.complexities.1":
+    "Part of Tjong A Fie's fortune came from colonial monopolies, legal at the time, on selling opium and running gambling. A Dutch socialist who visited in 1913 wrote that he saw labourers gambling away their wages in gambling houses Tjong farmed. In 1920 his opium money was criticised in the Dutch parliament, and a former official defended him in a newspaper.",
+  "tomitaro-makino.achievement.1":
+    "Makino described and gave scientific names to more than 1,500 kinds of plants, including new species and varieties, helping to lay the foundation of plant taxonomy in Japan. In 1889 he and Okubo Saburo named Yamatogusa, which his memorial gardens count as the first new species named in Japan by Japanese.",
+  "tomitaro-makino.achievement.2":
+    "Makino's Illustrated Flora of Japan, published in 1940 after nearly ten years of editing, became a widely used reference that has continued to be revised. It built on his detailed method of drawing a plant's typical form.",
+  "tomitaro-makino.achievement.3":
+    "He collected specimens across Japan, a body of work usually put at about 400,000 sheets, and spread plant knowledge through field meetings, societies, lectures and popular books.",
+  "tomitaro-makino.moment.1":
+    "In 1886, with no university post, Makino was learning lithographic printing. In 1888 he began issuing an illustrated flora of Japan at his own expense.",
+  "tomitaro-makino.interpretation.moment.1":
+    "Learning the printing process himself is consistent with a habit of finding his own means to get work out.",
+  "tomitaro-makino.moment.2":
+    "By 1916 the household was in extreme financial difficulty and newspapers reported his plight; a Kobe patron, Ikenaga Hajime, came to his aid. In the same year Makino started a new research journal.",
+  "tomitaro-makino.interpretation.moment.2":
+    "The episode sits alongside a long pattern of putting research ahead of financial security.",
+  "tomitaro-makino.turning_point.1":
+    "In 1890 Professor Yatabe Ryokichi stopped Makino from using the university botany department's materials for his own publication; Makino later wrote that he had been shut out, while Yatabe's diary records a narrower instruction made after discussion in the department. Makino worked for a time at the agricultural college and planned to move to Russia, a plan he dropped when the botanist Maximowicz died.",
+  "tomitaro-makino.interpretation.turning_point.1":
+    "Carrying on elsewhere after the setback offers one example of his persistence.",
+  "upendranath-brahmachari.achievement.1":
+    "Brahmachari developed urea stibamine, an antimony drug for the deadly parasitic disease kala-azar, which he introduced with his co-worker Judhistir Das in the early 1920s. It became the main treatment in Assam's epidemic, where the public health director estimated in 1933 that about 325,000 lives had been saved.",
+  "upendranath-brahmachari.achievement.2":
+    "In 1922 he reported that skin eruptions in some patients treated for kala-azar were themselves caused by the kala-azar parasite. Other physicians confirmed the finding, now known as post-kala-azar dermal leishmaniasis.",
+  "upendranath-brahmachari.moment.1":
+    "Between 1915 and 1921, at Calcutta's Campbell Hospital, he made and tried one antimony preparation after another, first inorganic forms and then organic compounds, in a makeshift room without gas or running water.",
+  "upendranath-brahmachari.interpretation.moment.1":
+    "Moving from one preparation to the next when each had drawbacks is consistent with a habit of systematic trial.",
+  "upendranath-brahmachari.moment.2":
+    "In 1939 Leonard Rogers wrote in Nature that the drug's content had not been made public, that it was patented and that it was too expensive. Brahmachari rejected these claims in two letters to the journal.",
+  "upendranath-brahmachari.interpretation.moment.2":
+    "Answering a well-known authority in public is consistent with a readiness to contest criticism.",
+  "upendranath-brahmachari.turning_point.1":
+    "After degrees in mathematics and chemistry, including a master's in chemistry, he changed course and studied medicine in Calcutta.",
+  "upendranath-brahmachari.interpretation.turning_point.1":
+    "Joining chemistry to medicine is consistent with range across fields, and it later underpinned his drug research.",
+  "vicente-huidobro.achievement.1":
+    "Huidobro developed creationism, a poetics holding that a poem should make its own reality rather than imitate nature, and set it out in lectures, poems and the essays of Manifestes (1925). The French poet Pierre Reverdy disputed his claim to have originated it.",
+  "vicente-huidobro.achievement.2":
+    "His long poem Altazor (1931), a seven-canto fall through space in which language gradually comes apart, is widely treated by scholars as his masterpiece and a major work of the avant-garde in Spanish.",
+  "vicente-huidobro.achievement.3":
+    "After joining the Paris avant-garde in 1916 and contributing to the review Nord-Sud, he published four books in Madrid in 1918, including Ecuatorial and Poemas árticos, which helped carry the new poetry to young writers in Spain and Latin America.",
+  "vicente-huidobro.moment.1":
+    "In 1914 Huidobro published Pasando y pasando, a book of criticism with sharp attacks on the Jesuits who had schooled him. His family collected and burned the copies, and only a few survived.",
+  "vicente-huidobro.interpretation.moment.1":
+    "Publishing this against his own milieu is consistent with strongly independent judgement.",
+  "vicente-huidobro.moment.2":
+    "In Madrid in 1918 he spread word of creationism in gatherings and conversations. The writer Rafael Cansinos Assens later recalled that Huidobro brought entirely new names and works to a small circle of the youngest writers.",
+  "vicente-huidobro.interpretation.moment.2":
+    "The episode is consistent with an ability to win others to new ideas, although some of those writers soon distanced themselves.",
+  "vicente-huidobro.turning_point.1":
+    "In 1916 Huidobro left Santiago for Europe with his family and settled in Paris, where he entered the circle of cubist poets and painters and began publishing poetry in French as well as Spanish.",
+  "vicente-huidobro.interpretation.turning_point.1":
+    "Moving to the centre of the movement he wanted to join is consistent with proactive agency.",
+  "vicente-huidobro.complexities.1":
+    "In 1926 Huidobro, then in his thirties, married and a father of four, became involved with Ximena Amunátegui, whom the scholar Federico Schopf describes as a fifteen-year-old schoolgirl. The ensuing scandal forced him to leave Chile; she later became his partner, and the National Library records a Muslim-rite marriage in 1929.",
+  "yamei-kin.achievement.1":
+    "Kin graduated from the Woman's Medical College in New York in 1885, the first Chinese woman to earn a US medical degree. From 1907 she directed a government women's hospital and medical school in Tianjin that trained nurses.",
+  "yamei-kin.achievement.2":
+    "She promoted tofu and other soy foods to Americans, and during the First World War the US Department of Agriculture sent her to China to study how soybeans were used. She then worked on soy foods in a government laboratory in New York.",
+  "yamei-kin.achievement.3":
+    "As a lecturer in the United States from the early 1900s, she explained Chinese culture, society and women's lives to American audiences during the era of Chinese exclusion.",
+  "yamei-kin.moment.1":
+    "While investigating soy foods for the US government in 1917 and 1918, Kin set up tofu production in New York in the hope of supplying nearby army camps. Her supervisor later recalled that she served army officers a meal made entirely of soybean dishes, although transport limits prevented large-scale testing.",
+  "yamei-kin.interpretation.moment.1":
+    "Turning a Chinese staple into dishes that a new audience could try is consistent with adaptability.",
+  "yamei-kin.moment.2":
+    "Her first medical mission post, in Amoy, ended in 1888. Accounts mention malaria and a lack of support from the mission for a woman doctor's hospital. She went on to Japan and ran a clinic in Kobe for several years.",
+  "yamei-kin.interpretation.moment.2":
+    "Resuming practice in a new country after the setback is consistent with persistence.",
+  "yamei-kin.turning_point.1":
+    "In 1907, after years of lecturing in the United States, Kin took charge of a women's hospital and medical school in Tianjin. The post moved her from explaining China abroad to training women for medical work inside China.",
+  "yamei-kin.interpretation.turning_point.1":
+    "Taking responsibility for a new institution is consistent with a drive to lead.",
+  "zhang-boling.achievement.1":
+    "Zhang Boling built the Nankai schools in Tianjin, working with the scholar-reformer Yan Xiu: a high school from 1904, Nankai University in 1919, a girls' high school in 1923, a primary school and later a school in Chongqing. By 1937 the system had more than 3,000 students.",
+  "zhang-boling.achievement.2":
+    "He made Nankai a leading private university at a time when public institutions often struggled for money, drawing on private donors and foundations and adding research in economics and applied chemistry.",
+  "zhang-boling.achievement.3":
+    "He was a prominent champion of physical education in China, and in 1912 worked with the Peking YMCA and Tsinghua to found the North China Athletic Association.",
+  "zhang-boling.moment.1":
+    "According to a later essay, when students objected to taking money from officials and warlords, he answered that fine flowers may well be watered with night soil, and that he was willing to be the one who carried it.",
+  "zhang-boling.interpretation.moment.1":
+    "The reply is consistent with practical resourcefulness about means in the service of a school; others could reasonably question the compromise.",
+  "zhang-boling.moment.2":
+    "In 1936 he opened a Nankai school in Chongqing, partly as a precaution against Japanese attack. The next year Japanese forces bombed and burned the Tianjin campus, and he continued the work in Chongqing.",
+  "zhang-boling.interpretation.moment.2":
+    "Preparing a second base in advance is consistent with forward planning.",
+  "zhang-boling.turning_point.1":
+    "Trained as a naval officer, he took part in the 1898 handover of Weihaiwei from Japan to Britain. Seeing China unable to defend its own port, he left the navy for education.",
+  "zhang-boling.interpretation.turning_point.1":
+    "Changing careers to act on that conclusion is consistent with proactive agency.",
 };
 
 export const EDITORIAL_KO: Record<string, string> = {
@@ -34195,6 +34697,508 @@ export const EDITORIAL_KO: Record<string, string> = {
     "원래의 목적이 사라진 뒤 돌아가지 않고 계속 가기로 한 결정은 임무를 다시 정의하려는 태도와 부합한다. 그가 이 선택을 어떻게 저울질했는지는 자료에 기록되어 있지 않다.",
   "verney-lovett-cameron.complexities.1":
     "캐머런 자신의 기록에 따르면 그는 노예 상인들의 대상(隊商)과 함께 길을 가며 아프리카를 가로지른 구간이 있었고, 책에서는 그 상인들의 마을 습격을 비판했다. 그러나 티푸 팁의 야영지에서는 사슬에 묶인 노예들이 비교적 편한 생활을 한다고 적었는데, 한 현대 연구자는 노예제 폐지론자로서는 모순적인 서술이라고 평했다. 그는 냥궤에서 티푸 팁에게 인력과 보호를 의지했고, 훗날에는 콩고와 잠베지 수계를 유럽이 상업적, 행정적으로 통제해야 한다고 주장했다. 이 증거는 대부분 그 자신의 기록에 의존한다.",
+  "abala-bose.achievement.1":
+    "아발라 보스는 1919년 캘커타에서 벵골 소녀와 여성의 교육을 넓히기 위한 여성교육협회(나리 식샤 사미티)를 시작했다. 협회 자체 보고서에 따르면 1941년까지 소녀를 위한 초등학교 58곳을 세웠고, 그중 일부는 나중에 독립 위원회에 넘어갔으며 일부는 문을 닫았다.",
+  "abala-bose.achievement.2":
+    "그의 단체는 과부들이 공부하며 교사 등으로 생계를 꾸릴 준비를 할 수 있는 거처인 비디야사가르 바니 바완을 열었다. 협회 보고서는 설립 연도를 1922년으로, 이를 이은 교사 양성 기관은 1925년으로 적고 있다.",
+  "abala-bose.achievement.3":
+    "그는 1910년부터 약 26년 동안 캘커타의 여학교인 브라흐모 발리카 식샬라야의 간사를 맡았으며, 교육과정을 넓히고 몬테소리 방식을 도입한 것으로 평가된다.",
+  "abala-bose.moment.1":
+    "과부들의 거처는 셋집에서 과부 두 명으로 시작했다. 1940-41년 협회 보고서에 따르면 이때에는 자체 건물을 갖추었고 그해 70명의 과부가 그곳에서 교육을 받았다.",
+  "abala-bose.interpretation.moment.1":
+    "아주 작은 출발에서 오랜 기간 규모를 키운 것은 끈기와 부합한다. 다만 수치는 단체 스스로 밝힌 것이다.",
+  "abala-bose.moment.2":
+    "후대의 글들은 그가 영어 잡지 모던 리뷰에 쓴 글을 인용한다. 여성을 더 잘 교육해야 하는 이유는 더 좋은 혼처를 얻기 위해서가 아니라 여성도 남성처럼 무엇보다 먼저 하나의 정신이기 때문이라는 주장이었다.",
+  "abala-bose.interpretation.moment.2":
+    "이 주장은 소녀 교육에 대한 통상적인 명분을 넘어 생각하려는 태도와 부합한다. 다만 원문은 직접 확인하지 못했다.",
+  "abala-bose.turning_point.1":
+    "이미 여학교의 간사로 일하던 1919년에 그는 여성교육협회를 시작했다. 그해 캘커타에 첫 학교들이 문을 열었고, 1921년부터는 활동이 농촌 마을로 옮겨 갔다.",
+  "abala-bose.interpretation.turning_point.1":
+    "학교 하나를 운영하던 데서 학교망을 만드는 데로 나아간 것은 주도적인 실행력과 부합한다.",
+  "abu-l-qasim-arif-qazvini.achievement.1":
+    "아레프 가즈비니는 이란 입헌혁명 시대의 애국 가요인 타스니프를 대표하는 작사·작곡가이자 가수였다. 그는 주로 유흥에 쓰이던 노래 형식에 정치와 사회 문제를 담았다.",
+  "abu-l-qasim-arif-qazvini.achievement.2":
+    "그의 공연은 이런 시를 청중에게 직접 전하며 큰 인기를 끌었으나, 정작 그의 목소리는 녹음으로 남지 않았다. 그의 정치 가요는 인쇄물로도 퍼져 사람들을 입헌 운동에 결집시키는 데 힘을 보탰다.",
+  "abu-l-qasim-arif-qazvini.moment.1":
+    "1911년 말 테헤란에서 민주당 문학회가 입헌파의 모하마드 알리 샤에 대한 승리를 기념하는 축제를 열었다. 아레프는 음유시인 역을 맡아 이 자리를 위해 지은 시를 노래했다.",
+  "abu-l-qasim-arif-qazvini.interpretation.moment.1":
+    "공적인 행사를 위해 시를 짓고 직접 부른 것은 노래로 청중의 마음을 움직이려 한 모습과 부합한다.",
+  "abu-l-qasim-arif-qazvini.moment.2":
+    "1913년 초 그는 섭정을 불쾌하게 한 시 구절 때문에 다른 민주당원들과 함께 투옥되었다. 얼마 뒤 그는 이스파한으로 탈출했다.",
+  "abu-l-qasim-arif-qazvini.interpretation.moment.2":
+    "통치자에 대한 비판을 시로 드러낸 것은 공개적인 갈등을 감수하는 높은 태도와 부합한다.",
+  "abu-l-qasim-arif-qazvini.turning_point.1":
+    "젊은 가수였던 그는 카자르 궁정의 귀족 사회에 진출했고 처음에는 궁정의 수석 가수로 길러졌다. 그러나 입헌혁명에 공감하면서 진로를 바꾸었고, 혁명을 노래하는 인기 시인 가수가 되었다.",
+  "abu-l-qasim-arif-qazvini.interpretation.turning_point.1":
+    "총애받던 자리를 두고 논쟁적인 대의를 택한 것은 위험을 감수하려는 태도와 부합한다.",
+  "asako-hirooka.achievement.1":
+    "메이지 유신 이후 히로오카 아사코는 자신이 시집간 오사카 상가 가지마야의 사업을 다시 일으키는 데 힘썼다. 그는 1884년 탄광 사업 경영에 나섰고, 1888년에는 가지마은행이 세워졌으며, 1902년에는 다이도생명보험 설립에 참여했다.",
+  "asako-hirooka.achievement.2":
+    "아사코는 나루세 진조의 여자대학 설립 계획을 초기부터 뒷받침한 핵심 후원자 중 한 사람으로, 자금을 내고 후원자를 모았으며 메지로의 학교 부지를 위한 미쓰이 가문의 지원을 얻는 데 힘을 보탰다. 이 학교는 1901년 문을 열었고 훗날 일본여자대학이 되었다.",
+  "asako-hirooka.moment.1":
+    "1896년 나루세를 처음 만났을 때 아사코는 이야기를 듣기만 하고 찬성을 밝히지 않았다. 대학 연혁에 따르면 그는 이후 탄광을 감독하러 규슈로 가는 길에 나루세의 여성 교육론을 읽었고, 그 계획의 가장 적극적인 지지자 중 한 사람이 되었다.",
+  "asako-hirooka.interpretation.moment.1":
+    "처음에는 판단을 유보했다가 직접 논거를 읽은 뒤 나선 모습은, 근거를 접하면 판단을 바꾸는 태도와 부합한다.",
+  "asako-hirooka.moment.2":
+    "설립 운동 초기에 활동 자금부터 필요했을 때, 아사코와 임업가 도쿠라 쇼자부로는 각각 5천 엔을 내놓고, 사업이 실패하면 다른 발기인에게 폐를 끼치지 않고 자신들이 책임지겠다고 보증했다.",
+  "asako-hirooka.interpretation.moment.2":
+    "검증되지 않은 사업의 손실 가능성을 떠안은 것은 위험을 감수하는 성향이 높았음을 시사한다.",
+  "asako-hirooka.turning_point.1":
+    "다이묘들의 오사카 창고 저택의 자금을 맡아 오던 가지마야는 메이지 유신으로 위기에 빠졌다. 17세에 이 집안으로 시집온 아사코는 직접 사업에 뛰어들었다.",
+  "asako-hirooka.interpretation.turning_point.1":
+    "집안이 지배인들에게 맡겨 두던 일에 직접 나선 것은 강한 주도성과 부합한다.",
+  "carl-christian-reindorf.achievement.1":
+    "라인도르프는 구전 전승과 문헌을 바탕으로 대략 1500년부터 1860년까지를 다룬 『황금해안과 아샨티의 역사』를 썼다. 이 책은 1889년에 완성되어 1895년 바젤에서 출간되었으며, 역사학자 폴 젱킨스는 그를 아프리카의 한 지역에 대해 서구식 본격 역사서를 처음 펴낸 아프리카인으로 평가한다.",
+  "carl-christian-reindorf.achievement.2":
+    "바젤 선교회의 전도사이자 교사, 훗날 목사였던 그는 가어 읽기를 가르치고 가어 찬송가를 지었다. 말년에는 가어 성경 개정 작업에 참여했으며, 여러 사람이 함께한 이 작업의 결과는 1912년에 출간되었다.",
+  "carl-christian-reindorf.moment.1":
+    "라인도르프는 저서의 서문에서, 200명이 넘는 사람에게서 모은 전승을 서로 비교했고, 믿을 만한 정보가 부족해 판테 같은 중요한 지역은 기원부터 다루지 못했으며, 독자들이 이 책을 고치고 완성하는 일을 도와 달라고 썼다.",
+  "carl-christian-reindorf.interpretation.moment.1":
+    "스스로 밝힌 내용이지만, 근거를 신중히 다루고 빈틈을 다른 이들이 메우도록 열어 두는 태도와 부합한다.",
+  "carl-christian-reindorf.turning_point.1":
+    "라인도르프는 할머니에게서 전승을 배웠지만, 이야기를 다 듣기 전에 할머니가 세상을 떠났다. 훗날 한 선교사의 부탁으로 전승을 모으려 했을 때 노인들은 말을 아꼈고 그는 거의 얻지 못했는데, 그는 이런 대우가 오히려 가능한 모든 수단으로 전승을 모으려는 마음을 더 크게 일으켰다고 적었다.",
+  "carl-christian-reindorf.interpretation.turning_point.1":
+    "그 자신의 설명에 따르면, 초기의 거절이 집안에서 비롯한 관심을 오랜 탐구 작업으로 바꾸었다.",
+  "casely-hayford.achievement.1":
+    "케이슬리 헤이퍼드는 영령 서아프리카 국민회의 창설을 이끈 중심인물이었다. 이 회의는 1920년 3월 아크라에서 황금해안, 나이지리아, 시에라리온, 감비아 대표들이 모여 출범했고 대의권을 비롯한 개혁을 요구했다. 회의 구상은 나이지리아의 아키완데 새비지 박사가 처음 내놓았으며, 케이슬리 헤이퍼드가 동료들과 함께 이를 조직으로 만들었고 뒤에 의장을 맡았다.",
+  "casely-hayford.achievement.2":
+    "그는 『황금해안의 토착 제도』(1903)와 『서아프리카 토지 문제의 진실』(1913) 등에서 아프리카인의 토지 권리와 자치를 법과 역사에 근거해 주장했다. 황금해안과 아샨티의 제도에는 이미 대의 정치의 체계가 담겨 있다고 논했다.",
+  "casely-hayford.achievement.3":
+    "법정 변호사이자 오랜 신문 편집인이었던 그는 소설 『해방된 에티오피아』(1911)도 펴냈으며, 이 작품에는 아프리카의 국립대학 설립 주장도 담겨 있다.",
+  "casely-hayford.moment.1":
+    "족장 나나 오포리 아타 1세가 입법의회에서 국민회의를 비난하자, 케이슬리 헤이퍼드는 1921년 4월 같은 의사당에서 긴 반격에 나섰다. 그는 족장이 주민이나 다른 족장들을 대변할 권한이 있는지 따졌고, 끝에는 그와 지지자들을 영령 서아프리카의 대의를 저버린 배신자라고 불렀다. 오포리 아타는 교육을 받았다고 해서 타고난 지도자가 되는 것은 아니라고 맞섰다.",
+  "casely-hayford.interpretation.moment.1":
+    "이 공방은 자신의 조직을 위해 공개적으로 맞서는 태도와 부합하며, 그 대가로 전통 통치자들과의 골은 더 깊어졌다.",
+  "casely-hayford.turning_point.1":
+    "1920~1921년 런던에 파견된 국민회의 대표단의 청원은 식민 정부들의 반대 의견과 일부 아프리카인 집단의 항의 속에 기각되었다. 이후 나이지리아 입법의회의 선출 의석을 시작으로 당국의 양보가 이어졌지만, 운동 자체는 어려움을 겪다가 창설자가 죽은 뒤 오래가지 못했다.",
+  "casely-hayford.interpretation.turning_point.1":
+    "청원 기각 뒤에도 국민회의 활동을 이어간 것은 끈기와 부합한다. 다만 이를 기록한 역사학자는 대표단이 먼저 국내의 폭넓은 지지를 확보하지 않은 점을 비판했다.",
+  "chika-kuroda.achievement.1":
+    "구로다 지카는 천연 식물 색소의 구조를 자신의 연구 분야로 삼았다. 마지마 리코의 지도 아래 지치 뿌리의 자주색 색소 시코닌의 구조를 제시했고, 1929년에는 잇꽃의 붉은 색소 카르타민의 구조 연구로 박사 학위를 받았다. 두 구조는 훗날 더 발전한 방법을 쓴 화학자들에 의해 수정되었다.",
+  "chika-kuroda.achievement.2":
+    "1913년 그는 일본 제국대학에 입학한 최초의 여성들 가운데 한 사람으로 도호쿠 제국대학에 들어갔고, 1916년 졸업하며 일본 최초의 여성 이학사 중 한 사람이 되었다. 이후 오차노미즈 여자대학의 전신 학교와 이 대학에서 수십 년 동안 가르쳤다.",
+  "chika-kuroda.moment.1":
+    "제1차 세계대전으로 독일에서 미량 저울을 들여올 수 없었다. 구로다는 일본 업체에 반미량 저울을 시험 제작하게 하고 비용을 도움받아 마련한 뒤, 이미 알려진 화합물 약 40종으로 연습해 10밀리그램 정도의 시료를 분석할 수 있게 되었다.",
+  "chika-kuroda.interpretation.moment.1":
+    "쉽게 쓸 수 없던 기법을 스스로 익혀 낸 것은 기량을 갈고닦으려는 강한 지향과 부합한다.",
+  "chika-kuroda.moment.2":
+    "전쟁 중 양파 껍질 염색을 물으러 온 학생들이 한 연구의 실마리가 되었다. 여러 해 뒤 구로다는 버려지는 껍질에서 얻는 케르세틴이 고혈압에 쓰일 수 있다고 보았고, 이 연구는 '켈틴 C'라는 시판 의약품으로 이어졌다.",
+  "chika-kuroda.interpretation.moment.2":
+    "염색에 관한 질문을 의학적 쓰임까지 따라간 것은 폭넓은 호기심과 부합한다.",
+  "chika-kuroda.turning_point.1":
+    "1913년 도호쿠 제국대학이 여성에게 입학시험의 문을 열었다. 자신이 강의를 돕던 약학자 나가이 나가요시의 권유를 받은 구로다는 조교수 자리를 두고 진학했다. 문부성은 여성의 입학을 문제 삼았다.",
+  "chika-kuroda.interpretation.turning_point.1":
+    "전례 없는 길에서 다시 학생이 되기를 택한 것은 학문을 깊이 익히려는 꾸준한 바람과 부합한다.",
+  "dorabji-tata.achievement.1":
+    "도라브지 타타는 회장으로서 B. J. 파드샤 등 동료들과 함께 아버지가 끝내지 못한 제철 사업을 삭치(훗날 잠셰드푸르)의 회사와 제철소로 실현했다. 그와 동생 라탄지의 지휘 아래 타타 철강회사는 인도 최대의 민간 제강업체가 되었다.",
+  "dorabji-tata.achievement.2":
+    "그는 로나블라 고지대에 물을 저장해 봄베이 산업에 전기를 보내는 공사를 시작한 타타 수력발전회사의 회장을 맡았다. 이 계획은 토목기사 데이비드 고슬링의 구상을 잠셋지 타타가 받아들인 데서 출발했다.",
+  "dorabji-tata.achievement.3":
+    "그는 동생과 함께 아버지가 계획한 방갈로르의 연구소(현재의 인도과학원)가 세워지도록 했다. 말년에는 학문, 연구, 고통 구제를 위해 재산을 신탁에 맡겼으며, 이것이 도라브지 타타 경 신탁이다.",
+  "dorabji-tata.moment.1":
+    "1903년 처음 조사한 광석 지역이 부족하다고 판정된 뒤, 그는 나그푸르의 박물관에서 기다리다가 지질도에서 유망한 철광 지대를 발견했다. 그는 이를 주 행정당국에 문의했고, 이후 회의적이던 지질조사국장에게 직접 와서 광석을 보라고 청했다.",
+  "dorabji-tata.interpretation.moment.1":
+    "우연히 본 단서를 전문가의 현장 확인까지 이어 간 것은 주도적인 행동 성향과 부합한다.",
+  "dorabji-tata.moment.2":
+    "그는 1920년 안트베르펜 올림픽에 출전하는 인도 선수들의 비용을 댔고, 이후 YMCA의 지원을 얻어 1927년 인도올림픽위원회가 구성되도록 도왔다.",
+  "dorabji-tata.interpretation.moment.2":
+    "사업상 이익이 없는 일에 사재를 쓴 것은 사회에 더 넓은 영향을 남기려는 동기와 부합한다.",
+  "dorabji-tata.turning_point.1":
+    "제철소 자본을 구하려던 런던에서의 수개월에 걸친 노력은 성과 없이 끝났다. 1907년 도라브지 타타와 파드샤, 빌리모리아는 대신 인도 투자자들에게 호소했고, 많은 이가 실패를 예상한 이 시도에 즉각적인 호응이 이어졌다.",
+  "dorabji-tata.interpretation.turning_point.1":
+    "예정한 길이 막히자 자금원을 바꾼 것은 세 사람이 함께 보인 임기응변의 능력과 부합한다.",
+  "eloisa-diaz-insunza.achievement.1":
+    "엘로이사 디아스는 1887년 1월 칠레 대학교에서 외과의 겸 의사 자격을 받아 칠레 최초의 여성 의사가 되었다. 칠레 의학 학술지의 필자들은 그를 라틴아메리카 최초의 여성 의대 졸업생으로 설명한다. 동료 학생 에르네스티나 페레스는 엿새 뒤에 자격을 얻었다.",
+  "eloisa-diaz-insunza.achievement.2":
+    "1898년부터 산티아고 공립학교 의무 감독관으로, 이후에는 전국 학교의 감독관으로 일하며 비위생적인 학교 건물을 보고하고 학생들을 위한 채광과 환기, 예방접종, 치과 진료, 급식을 요구했다.",
+  "eloisa-diaz-insunza.achievement.3":
+    "1901년 산티아고 라틴아메리카 의학회의에서 학교 의무 제도의 개편을 제안하는 논문을 발표했으며, 1917년의 한 기록은 이 논문이 당시 시행되던 제도의 바탕이 되었다고 전한다. 1911년에는 새로 만들어진 학교 의무 기구의 책임자가 되었다.",
+  "eloisa-diaz-insunza.moment.1":
+    "5년 뒤에 출간된 책에 따르면, 디아스는 1912년 사비를 들여 산티아고 197번 학교에 급식소를 마련했다. 같은 기록은 이후 몇 해 동안 다른 사람들도 학교 급식소를 발전시켰다고 전한다.",
+  "eloisa-diaz-insunza.interpretation.moment.1":
+    "직접 비용을 대어 실제 사례를 만든 일은 공식 제도가 생기기 전에 먼저 움직이려는 태도와 부합한다.",
+  "eloisa-diaz-insunza.moment.2":
+    "1881년 의과대학에 입학한 첫 여성인 디아스는 어머니와 함께 수업에 참석했고 해부학 시간에는 가림막 뒤에 앉아야 했다. 그는 과정을 마치고 의사 자격을 얻었다.",
+  "eloisa-diaz-insunza.interpretation.moment.2":
+    "이런 조건에서 과정을 끝낸 것은 강한 끈기와 부합한다.",
+  "eloisa-diaz-insunza.turning_point.1":
+    "초기에 산부인과에서 일하고 사범학교에서 의사 겸 위생 교사로 근무한 디아스는 1898년 산티아고 공립학교 의무 감독관이 되어 학생들의 건강에 힘을 쏟았다.",
+  "eloisa-diaz-insunza.interpretation.turning_point.1":
+    "이러한 방향 전환은 개별 환자를 넘어 많은 아이들의 삶에 영향을 주려는 동기와 부합한다.",
+  "esther-kim-pak.achievement.1":
+    "김점동으로 태어난 박에스더는 1900년 볼티모어 여자의과대학을 졸업하고 한국 최초의 서양의학 여의사로 귀국했다.",
+  "esther-kim-pak.achievement.2":
+    "그는 평양의 여성병원과 서울의 보구여관에서 진료했으며, 보구여관에서 기록된 진료는 해마다 3,000건을 넘었다. 평양에서는 로제타 셔우드 홀 의사와 함께 일했다.",
+  "esther-kim-pak.achievement.3":
+    "그는 진료실 밖에서도 왕진을 다녔고, 평양에서 열린 여성 성경학교 등에서 종교 교육과 함께 위생을 가르쳤다.",
+  "esther-kim-pak.moment.1":
+    "미국에서 의과대학 입학을 준비하던 때, 홀은 그에게 공부를 그만두고 한국으로 돌아가겠느냐고 물었다. 그는 지금 포기하면 다른 기회는 없을 것이며, 최선을 다하고도 배울 수 없을 때에만 그만두겠다고 답했다.",
+  "esther-kim-pak.interpretation.moment.1":
+    "스승의 기록에 남은 이 답은 스스로 정한 목표를 끈기 있게 붙드는 태도와 부합한다.",
+  "esther-kim-pak.moment.2":
+    "아내의 학업을 뒷바라지하며 일하던 남편 박유산은 마지막 졸업시험을 얼마 앞두고 볼티모어에서 결핵으로 세상을 떠났다. 그는 시험에 합격해 1900년에 졸업했다.",
+  "esther-kim-pak.interpretation.moment.2":
+    "그런 상실 속에서 학업을 마친 것은 흔들리지 않는 목적의식과 부합한다.",
+  "esther-kim-pak.turning_point.1":
+    "십대 시절 그는 서울의 여성병원에서 로제타 셔우드 의사의 통역을 맡았고, 처음에는 수술을 꺼렸다. 언청이 수술을 도운 뒤에는 자신도 그런 수술을 할 수 있게 되고 싶다고 말했다.",
+  "esther-kim-pak.interpretation.turning_point.1":
+    "통역에서 외과 의사를 지망하게 된 변화는 주도적인 실행력과 부합한다. 스승은 그가 이후에도 이 목표를 놓지 않았다고 기록했다.",
+  "ganga-ram.achievement.1":
+    "강가 람은 공공사업부 기술자로서 라호르 박물관, 중앙우체국, 메이오 미술학교를 비롯한 식민지 시기 라호르의 주요 건물 다수를 설계·건설하거나 감독했고, 도시의 배수로와 도로를 개선했다. 라호르의 재건은 다른 건축가와 건설자들과 함께 이룬 일이었다.",
+  "ganga-ram.achievement.2":
+    "그는 펀자브의 넓은 건조지를 임차해 관개 수로와 기계 설비로 경작지로 바꾸었으며, 레날라 쿠르드에서는 수력 전기를 이용해 물을 끌어올렸다.",
+  "ganga-ram.achievement.3":
+    "그는 생전에 재산의 상당 부분을 공익 기관에 내놓았으며, 신탁, 라호르의 병원, 과부를 위한 보호소와 학교, 헤일리 상과대학의 부지와 건물 등이 여기에 포함된다.",
+  "ganga-ram.moment.1":
+    "1917년 그는 암발라의 힌두 종교 집회에서 과부 재혼을 지지하는 결의안을 통과시키려 했다. 결의안이 무산되자 과부결혼협회를 만들고 2,000루피를 기부했다.",
+  "ganga-ram.interpretation.moment.1":
+    "집회의 결의가 무산된 뒤 스스로 조직을 만든 것은 주도적인 행동 성향과 부합한다.",
+  "ganga-ram.moment.2":
+    "말년에 그는 두 가지 연구 과제에 매달렸다. 사탕수수 껍질을 가축 사료로 만드는 일과 흰색의 비정제 설탕을 만드는 일이었는데, 뒤의 공정은 화학자 S. S. 바트나가르의 연구실에서 완성되었다. 그는 설탕 견본을 영국까지 가지고 갔다.",
+  "ganga-ram.interpretation.moment.2":
+    "말년에도 새로운 공정을 시도한 것은 실험하는 습관과 부합한다.",
+  "ganga-ram.turning_point.1":
+    "그는 라호르의 책임기술자로 여러 해 일한 뒤 1903년 정부 업무에서 조기 은퇴했다. 이후 그의 활동은 임차지 농업, 파티알라 번왕국의 사업, 그리고 점차 자선 사업으로 옮겨 갔다.",
+  "ganga-ram.interpretation.turning_point.1":
+    "안정된 관직에서 전혀 다른 일로 옮겨 간 것은 여러 분야를 넘나드는 폭넓음과 부합한다.",
+  "haji-agus-salim.achievement.1":
+    "1947년 살림은 신생 인도네시아 공화국의 외무차관으로서 아랍 국가들에 파견된 외교 사절단을 이끌었다. 6월 10일 카이로에서 이집트 총리 노크라시 파샤와 우호 조약에 서명했고 7월 2일에는 시리아와도 조약을 맺어, 네덜란드와 대립하던 공화국이 공식적인 외국의 승인을 얻게 했다.",
+  "haji-agus-salim.achievement.2":
+    "살림은 20여 년 동안 H.O.S. 초크로아미노토가 이끈 대중 민족주의 단체 사레캇 이슬람의 핵심 인물이었다. 그는 신문 《네라차》를 편집했고, 식민지 의회(폴크스라트) 의원으로서 인도네시아어 사용과 자치를 주장했다.",
+  "haji-agus-salim.achievement.3":
+    "살림은 샴수리잘, 카스만 싱고디메조 등과 함께 1925년 청년 이슬람 연맹의 창립을 이끌어 냈고 회원들을 가르쳤다. 모하맛 룸과 모하맛 낫시르를 비롯해 그에게 배운 젊은이 여럿이 훗날 공화국의 요직을 맡았다.",
+  "haji-agus-salim.moment.1":
+    "초크로아미노토가 수감 중이던 1921년 10월 사레캇 이슬람 대회에서 살림은 당원의 다른 당 가입을 금지하자는 쪽을 대표했고, 스마운과 탄 말라카는 이에 반대했다. 살림은 이슬람에 이미 사회주의가 담겨 있다고 주장했고, 대의원들은 23대 7로 당 규율을 가결해 공산주의자들이 당을 떠나게 되었다.",
+  "haji-agus-salim.interpretation.moment.1":
+    "이 일화는 반대편에 정면으로 맞서고 상대의 논리 위에서 논쟁하려는 태도와 부합한다. 같은 결정은 운동 내부의 오랜 분열을 깊게 하기도 했다.",
+  "haji-agus-salim.moment.2":
+    "1912년 살림은 식민지 공공사업부의 자리를 떠나 고향 코타가당으로 돌아가 초등학교를 세우고 3년 동안 운영했다. 후대의 한 연구에 따르면 학비를 낼 수 없는 우수 학생은 지원을 받았고 교사 대부분은 보수 없이 일했다.",
+  "haji-agus-salim.interpretation.moment.2":
+    "학교가 없는 곳에 학교를 세운 일은 정부를 기다리지 않고 먼저 행동한 한 사례로 볼 수 있다.",
+  "haji-agus-salim.turning_point.1":
+    "1935년 당 평의회 의장이던 살림은 식민 정부에 대한 비협력 노선을 재검토하자고 지도부에 요청했다. 제안은 거부되었고, 그는 1936년 당내에 별도의 분파를 조직했으며, 당은 1937년 2월 그와 추종자들을 제명했다.",
+  "haji-agus-salim.interpretation.turning_point.1":
+    "이는 20년 넘게 몸담은 당에서의 자리를 걸고서라도 굳어진 노선을 다시 따져 보려 한 태도를 보여 준다.",
+  "haji-agus-salim.complexities.1":
+    "1996년 맥길 대학교의 한 학위 논문은 인도네시아어 전기들과 델리아르 누르의 연구를 바탕으로, 살림이 1915년 무장 봉기를 우려한 식민지 경찰의 조사원 자격으로 사레캇 이슬람에 처음 접근했다고 기록한다. 그는 그 소문이 근거 없다고 보았고, 당을 접한 뒤 입당하면서 경찰 국장에게 관계를 끝내겠다고 알렸다.",
+  "hattori-kintaro.achievement.1":
+    "핫토리 긴타로는 1892년 요시카와 쓰루히코를 기술 책임자로 두고 세이코샤 공장을 세워, 이를 일본의 대표적인 시계 제조업체로 키웠고 제품은 유럽과 미국에도 수출되었다. 회사 박물관에 따르면 1911년 무렵 일본산 괘종·탁상시계 시장에서 세이코샤의 점유율은 약 60퍼센트였다.",
+  "hattori-kintaro.achievement.2":
+    "그는 1881년 핫토리 시계점을 열어 긴자에 시계탑을 갖춘 사옥을 둔 대형 수입 시계상으로 키웠다. 회사는 1924년 'SEIKO'를 상표로 쓰기 시작했고, 이 이름은 지금도 이 회사 시계의 이름이다.",
+  "hattori-kintaro.moment.1":
+    "다른 많은 일본 상점들이 여전히 외국 상사에 1년에 두 번만 대금을 치르던 때, 핫토리는 약속한 날짜에 지불했다. 그러자 상사들은 새 모델을 그의 가게에 먼저 내놓게 되었다.",
+  "hattori-kintaro.interpretation.moment.1":
+    "관행상 다른 이들이 지키지 않던 조건을 지킨 것은 강한 자기 규율과 부합한다.",
+  "hattori-kintaro.moment.2":
+    "1923년의 화재로 손님들이 수리를 맡긴 시계 약 1,500개가 불탔다. 핫토리는 신문에 광고를 내고, 신고한 손님들에게 같은 수준의 새 시계를 내주었다.",
+  "hattori-kintaro.interpretation.moment.2":
+    "재난 속에서도 자기 비용으로 책임을 다한 것은 약속을 지키려는 규율 있는 태도와 부합한다.",
+  "hattori-kintaro.turning_point.1":
+    "1923년 9월 간토대지진의 화재로 세이코샤 공장은 거의 전부 불탔다. 나흘 뒤 62세의 핫토리는 재건을 선언했고, 그해 가을 영업이 재개된 데 이어 SEIKO 상표의 손목시계가 나왔다.",
+  "hattori-kintaro.interpretation.turning_point.1":
+    "공장을 잃고 곧바로 다시 시작한 것은 뚜렷한 끈기와 부합한다.",
+  "hattori-kintaro.complexities.1":
+    "핫토리는 1904년 창립 때부터 조선흥업주식회사의 감사를 맡았다. 이 회사는 한국의 농지를 사들이거나 빌려 소작을 주기 위해 세워진 일본 기업이었고, 그는 1922년에도 감사로 다시 선임되었다. 여기서 확인한 회사 연혁은 그의 직책을 기록할 뿐, 토지 취득이나 소작인 처우에 그가 직접 관여했는지는 보여 주지 않는다.",
+  "john-tengo-jabavu.achievement.1":
+    "자바부는 1884년 코사어와 영어로 된 신문 『임보 자반춘두』를 창간해 이후 생애 대부분 동안 편집했다. 역사학자들은 이 신문을 케이프 식민지에서 처음으로 비중 있는 역할을 한 아프리카인 신문으로 평가한다. 그는 이 신문을 통해 정치적 권리와 사법 정의 문제에서 식민지 아프리카인 유권자를 대변하는 대표적인 목소리가 되었다.",
+  "john-tengo-jabavu.achievement.2":
+    "그는 훗날 포트헤어 대학교가 되는 남아프리카 원주민 대학의 설립에서 핵심 역할을 했으며, 이 사업은 여러 교회와 많은 후원자들이 함께 추진했다. 그는 이 대학이 전국을 아우르는 하나의 대학이 되고 대학 수준에 이르러야 한다고 주장했다.",
+  "john-tengo-jabavu.moment.1":
+    "새 신문의 은행 대출을 보증한 두 사람 중 한 명인 R. W. 로즈이니스는, 1884년 자바부가 그들을 찾아왔을 때 이미 신문의 이름과 정당들에 대한 태도, 두 언어를 쓰는 방식까지 정해 두었고 부족한 것은 자금뿐이었다고 훗날 회고했다. 이 회고는 자바부의 아들이 쓴 전기에 실려 있다.",
+  "john-tengo-jabavu.interpretation.moment.1":
+    "한 후원자의 기억이지만, 지원을 구하기 전에 사업을 세부까지 준비한 사례로 볼 수 있다.",
+  "john-tengo-jabavu.turning_point.1":
+    "1899년 남아프리카 전쟁이 일어나자, 대부분의 아프리카인이 영국 편을 지지했는데도 자바부는 전쟁에 반대했다. 군 당국은 1901년 8월부터 1902년 10월까지 『임보』를 정간시켰고, 아들의 기록에 따르면 신문은 이후 재정적으로 회복하지 못했다.",
+  "john-tengo-jabavu.interpretation.turning_point.1":
+    "이 입장은 지배적인 여론에 맞서 자기 판단을 지키려는 태도와 부합한다. 다만 역사학자들은 정치적 동맹 세력의 영향도 함께 지적한다.",
+  "john-tengo-jabavu.complexities.1":
+    "자바부는 아프리카인이 토지를 소유하고 거주할 수 있는 곳을 크게 제한한 1913년 원주민 토지법을 지지했고, 그 결과 아프리카인 사이에서 영향력을 잃었다. 아들이 쓴 전기는 이를 그의 큰 과오로 적으며, 법안을 추진한 J. W. 사우어가 그 영향을 누그러뜨릴 것이라고 믿었기 때문이라고 설명한다. 당대의 정적 솔 플라체는 그가 자기 신문의 주주가 된 정부 측 정치인들에게 봉사했다고도 비난했다.",
+  "kinue-hitomi.achievement.1":
+    "여자 육상이 처음 열린 1928년 암스테르담 올림픽에서 히토미는 800m를 2분 17초 6에 달려 은메달을 땄다. 일본 여성 최초의 올림픽 메달이었다.",
+  "kinue-hitomi.achievement.2":
+    "그는 단거리와 도약 종목에서 세계 수준의 기록을 세웠다. 1926년 예테보리 세계여자경기대회에는 일본에서 혼자 출전해 5m 50의 세계 기록으로 멀리뛰기에서 우승했다.",
+  "kinue-hitomi.achievement.3":
+    "오사카 마이니치 신문의 운동부 기자로 일하면서 책을 쓰고 일본 각지에서 강연과 강습을 열었으며, 일본 여자 선수들이 국제 무대에 나설 길을 넓혔다.",
+  "kinue-hitomi.moment.1":
+    "암스테르담에서 100m 결승에 오르지 못한 히토미는 공식 대회에서 한 번도 뛰어 본 적 없는 800m에 출전하게 해 달라고 요청했다. 1928년 8월 2일 그는 독일의 리나 라트케를 끝까지 뒤쫓아 2위로 들어왔다.",
+  "kinue-hitomi.interpretation.moment.1":
+    "패배 직후 다시 승부할 기회를 찾은 행동은 강한 경쟁심과 부합한다.",
+  "kinue-hitomi.moment.2":
+    "1930년 프라하 세계여자경기대회에 히토미는 어린 여학생 선수들이 포함된 팀을 이끌고 나갔다. 여학교에서 모은 성금으로 원정이 가능했고, 그는 자신의 경기를 준비하면서 후배를 지도하고 여비 마련에도 애썼다.",
+  "kinue-hitomi.interpretation.moment.2":
+    "자신의 종목뿐 아니라 팀의 일까지 떠맡은 것은 이끌려는 성향과 부합한다.",
+  "kinue-hitomi.turning_point.1":
+    "암스테르담 올림픽 뒤 히토미는 선수 생활을 그만두는 것을 고민했다. 국제여자스포츠연맹 회장 알리스 밀리아의 편지를 계기로 마음을 바꾸었고, 후배 양성을 주된 목표로 삼아 선수 생활을 이어 갔다.",
+  "kinue-hitomi.interpretation.turning_point.1":
+    "자신의 성적을 넘어선 목표를 안고 돌아온 것은 더 넓은 변화를 이루려는 동기와 부합한다.",
+  "louisa-may-alcott.achievement.1":
+    "출판인 토머스 나일스가 소녀들을 위한 책을 부탁하자 이를 받아들여 1868년과 1869년에 두 권으로 『작은 아씨들』을 펴냈다. 자매들과 보낸 어린 시절을 바탕으로 한 마치 가족 이야기는 연작 소설이 되었고, 30개가 넘는 언어로 번역되었다.",
+  "louisa-may-alcott.achievement.2":
+    "1862년 12월부터 1863년 1월까지 조지타운의 유니언 호텔 병원에서 간호하며 쓴 편지를 『병원 스케치』(1863)로 엮었다. 《커먼웰스》에 실려 널리 다시 실린 이 글은 그가 처음으로 크게 주목받은 성공이자 대중적 명성의 출발이었다.",
+  "louisa-may-alcott.achievement.3":
+    "가족을 위한 돈을 벌려고 주로 A. M. 바너드라는 필명으로 잡지에 선정적인 스릴러를 썼다. 저자가 그라는 사실은 1940년대에 레오나 로스텐버그와 매들린 스턴이 하버드 호턴 도서관에 있는 1865년 출판업자의 편지를 단서로 추적하면서 비로소 밝혀졌다.",
+  "louisa-may-alcott.moment.1":
+    "1862년 12월 11일 이튿날 조지타운의 유니언 호텔 병원으로 출발하라는 통지를 받고 그대로 떠났다. 몇 주 뒤 장티푸스성 폐렴에 걸려 칼로멜 치료를 받았고, 1863년 1월 집으로 옮겨졌다.",
+  "louisa-may-alcott.interpretation.moment.1":
+    "전쟁 중에 힘든 병원 근무를 맡았고 그 뒤 오래 남은 병을 얻었다는 사실은 봉사를 위해 개인적 위험을 감수하려는 태도와 일치한다. 다만 이는 대부분 본인의 일기에 의존한 단일 사건이다.",
+  "louisa-may-alcott.moment.2":
+    "1879년 콩코드에서 학교위원회 선거 유권자로 등록했다. 그의 일기에는 그곳에서 여성으로는 처음 등록했다고 적혀 있고, 사전 항목도 같은 내용을 전한다.",
+  "louisa-may-alcott.interpretation.moment.2":
+    "마을의 다른 여성들보다 먼저 등록하고 참정권 모임을 여는 일을 거든 것은 남이 나서기를 기다리지 않고 스스로 대의를 실천하려는 태도와 일치한다. 두 설명 모두 본인의 일기에 바탕을 둔다.",
+  "louisa-may-alcott.turning_point.1":
+    "1868년 일기에 적었듯 '이런 종류의 일'을 즐기지 않았는데도 소녀들을 위한 책을 쓰기로 했고, 출판사가 판권을 사겠다고 하면서도 갖고 있으라고 권하자 판권을 지켰다. 이 책의 성공으로 안정된 수입이 생겼고, 1869년 초에는 가족의 빚을 모두 갚았다고 기록했다.",
+  "louisa-may-alcott.interpretation.turning_point.1":
+    "스스로 의심하던 청탁을 받아들여 가족의 재정을 지키려 했다는 점은 자신이 선호하던 글보다 현실적 필요를 앞세웠다는 해석과 일치한다. 그 동기는 대부분 본인의 말로 남아 있다.",
+  "mary-putnam-jacobi.achievement.1":
+    "메리 퍼트남 자코비는 19세기 미국을 대표하는 여성 의사 가운데 한 사람이었다. 1864년 필라델피아에서 의학 학위를 받은 뒤 파리에서 수련하여 1871년 에콜 드 메드신을 상을 받은 논문으로 졸업했고, 뉴욕에서 진료와 교육을 이어 갔다. 1873년부터 1889년까지 뉴욕 인퍼머리 부설 여자의과대학에서 약물학과 치료학 교수를 지냈고, 1886년에는 뉴욕 인퍼머리에 어린이 병동을 열었다.",
+  "mary-putnam-jacobi.achievement.2":
+    "1872년 그녀는 의사를 꿈꾸는 여성이 받을 수 있는 교육을 개선하기 위해 여성 의학교육 진흥 협회를 조직했고, 1874년부터 1903년까지 회장을 맡았다.",
+  "mary-putnam-jacobi.achievement.3":
+    "월경 중 여성의 휴식 문제를 다룬 그녀의 논문은 1876년 하버드의 보일스턴 상을 받았다. 여성에게 휴식이 필요하다는 에드워드 클라크의 주장에 맞서, 그녀는 표와 통계, 맥박 기록을 근거로 제시했다.",
+  "mary-putnam-jacobi.moment.1":
+    "파리의 에콜 드 메드신은 여성을 받은 적이 없었지만, 그녀는 먼저 다른 곳에서 강의와 임상 실습에 참석하며 입학을 계속 요구했고, 1868년 교육부 장관이 교수단에 입학 허가를 강제하면서 입학할 수 있었다.",
+  "mary-putnam-jacobi.interpretation.moment.1":
+    "교육부 장관이 개입할 때까지 입학을 요구한 것은 제도적 거부 앞에서의 끈기와 부합한다.",
+  "mary-putnam-jacobi.moment.2":
+    "월경에는 휴식이 필요하다는 에드워드 클라크의 주장에 답하기 위해, 그녀의 수상 논문은 표와 통계, 맥박 기록을 제시했으며, 엠브리오 프로젝트 항목은 여성 268명에 대한 조사를 바탕으로 했다고 전한다.",
+  "mary-putnam-jacobi.interpretation.moment.2":
+    "주장을 측정 자료로 대체한 것은 분석적인 접근과 부합하지만, 브리태니커는 그녀가 전반적으로 독창적인 연구는 많이 하지 않았다고 지적한다.",
+  "mary-putnam-jacobi.turning_point.1":
+    "1871년 파리에서 돌아온 뒤 1872년 여성 의학교육 진흥 협회를 조직하면서, 그녀는 자신의 수련에서 다른 여성들을 위한 기회를 만드는 일로 나아갔다.",
+  "mary-putnam-jacobi.interpretation.turning_point.1":
+    "힘겹게 얻은 자신의 수련을 다른 이들을 위한 조직으로 이어 간 것은 스스로 겪은 문제에 주도적으로 나선 모습과 부합한다.",
+  "motoko-hani.achievement.1":
+    "1921년 하니는 남편 요시카즈와 함께 도쿄에 자유학원을 세웠다. 문부성의 학교 법령 바깥에서 운영한 여학교였고, 생활 그 자체가 교육이라는 생각을 바탕에 두었다.",
+  "motoko-hani.achievement.2":
+    "부부는 1903년 가정 잡지 『가정지우』를, 1908년 『부인지우』를 창간했다. 잡지와 하니의 저작집을 중심으로 생겨난 독자 모임은 1930년 전국 조직을 이루어 가정생활의 실제적인 개선에 나섰다.",
+  "motoko-hani.achievement.3":
+    "1897년 호치 신문사에 교정 담당으로 들어간 뒤 기자가 되었다. 일본 국립국회도서관은 그를 일본 최초의 여성 기자로 소개한다.",
+  "motoko-hani.moment.1":
+    "일본 도호쿠 지방이 흉작에 시달리던 1934년 12월 말, 하니는 농촌 사람들이 스스로 가난을 이겨 내도록 돕자고 독자 모임에 제안했다. 첫걸음은 입학하는 아이들에게 실용적인 옷을 입히는 일이었다. 잡지를 통해 옷감과 성금을 호소했고, 1935년 3월부터 여섯 현에 농촌 거점이 문을 열었다.",
+  "motoko-hani.interpretation.moment.1":
+    "문제의식을 곧바로 단계가 있는 구체적 사업으로 옮긴 점은 주도적인 행동 성향과 부합한다.",
+  "motoko-hani.moment.2":
+    "전쟁 말기에 당국은 학교 이름의 '자유'를 바꾸라고 거듭 압박했다. 하니와 함께 교섭에 나섰던 졸업생은, 꼭 바꾸라고 한다면 학교를 닫겠다고 하니가 말했다고 훗날 증언했다. 교명은 유지되었다.",
+  "motoko-hani.interpretation.moment.2":
+    "전해지는 이 태도는 당국의 반대를 감수하려는 성향과 부합한다. 다만 학교는 다른 문제에서는 당국의 요구에 맞추기도 했다.",
+  "motoko-hani.turning_point.1":
+    "1921년 하니는 가정생활을 글로 다루는 데서 나아가 남편과 함께 자유학원을 열고 직접 여학생을 가르치기 시작했다. 학교는 이후 졸업생 사업과 사회 활동의 거점이 되었다.",
+  "motoko-hani.interpretation.turning_point.1":
+    "정규 제도 바깥에 자신의 학교를 세운 것은 독자적인 사고와 부합한다.",
+  "motoko-hani.complexities.1":
+    "중일전쟁과 태평양전쟁 시기에 하니는 국가 시책에 참여했다. 1938년 6월 대장성의 국민저축 장려위원에 임명되었고, 학교도 동원 활동에 참여했다. 같은 해에는 군 당국과 교섭한 끝에 일본 점령하의 베이징에 중국인 젊은 여성을 위한 학교를 열었다. 평가는 갈린다. 일부 연구는 잡지에 쓴 글을 근거로 전쟁 협력의 측면을 지적하고, 학교 쪽 기록은 당국의 압박에도 교명의 '자유'를 지킨 점을 강조한다.",
+  "mustafa-kamil.achievement.1":
+    "무스타파 카밀은 연설가이자 언론인으로서 국내와 유럽에서 활동하며 영국의 이집트 점령에 반대한 대표적인 목소리가 되었다. 1900년에는 민족주의의 주장을 알리기 위해 일간지 알리와(깃발)를 창간했다.",
+  "mustafa-kamil.achievement.2":
+    "1907년 10월 그는 여러 해 동안 키워 온 운동의 정치 조직인 국민당을 공식 창당하는 데 함께했다. 그리고 몇 달 뒤인 1908년 2월에 세상을 떠났다.",
+  "mustafa-kamil.achievement.3":
+    "그는 민족 운동을 교육과도 연결했다. 그에게 우호적이었던 동시대인 두세 모하메드에 따르면, 그는 자발적 기부금으로 운영되는 학교를 세웠고 1905년에는 국립대학 설립 구상을 밝혔으며, 여러 사람이 기금을 보태며 이 계획에 참여했다.",
+  "mustafa-kamil.moment.1":
+    "1906년 덴샤와이 재판과 처형 이후 카밀은 이집트의 입장을 영국 여론에 알리기 위해 런던으로 갔다. 그해 7월 두 번의 일요일을 그와 함께 보낸 윌프리드 블런트는 두 번째 만남에서 그가 몹시 아프고 고통스러워했다고 훗날 회고했다.",
+  "mustafa-kamil.interpretation.moment.1":
+    "아픈 상태에서도 해외 활동을 이어간 것은 핵심 목표를 향한 강한 끈기와 부합한다.",
+  "mustafa-kamil.moment.2":
+    "1907년 10월, 그가 스스로 케디브(이집트 통치자)가 되려 한다는 주장이 돌자 그는 알렉산드리아의 많은 청중 앞에서 이를 반박했다. 자신의 강령은 기존 왕조 아래에서의 이집트 자치라고 밝혔다.",
+  "mustafa-kamil.interpretation.moment.2":
+    "불리한 소문에 대중 연설로 정면 대응한 것은 청중을 직접 설득하는 방식에 의지했음과 부합한다.",
+  "mustafa-kamil.turning_point.1":
+    "카밀은 영국에 맞설 힘으로 프랑스에 기대를 걸었지만, 1904년 프랑스와 영국은 영불 협상을 맺었다. 그는 오스만 술탄의 지원을 구하는 쪽으로 방향을 돌렸고, 같은 해 10월에는 케디브 궁정과의 관계도 끊었다.",
+  "mustafa-kamil.interpretation.turning_point.1":
+    "첫 기대가 무너지자 목표는 그대로 둔 채 새로운 후원자를 찾아 나선 것은 임기응변에 능한 모습과 부합한다.",
+  "niko-pirosmani.achievement.1":
+    "미술 교육을 받지 않은 피로스마니는 조지아의 동물, 연회, 농민과 도시 사람들을 그렸다. 주로 트빌리시의 선술집을 위한 그림이었고, 검은 유포 위에 그려 바탕색이 비치게 한 작품이 많았다. 이 작품들로 그는 조지아 근대 미술의 가장 중요한 인물 가운데 하나가 되었다.",
+  "niko-pirosmani.achievement.2":
+    "미하일 르 당튀와 키릴, 일리야 즈다네비치 형제가 그의 그림을 발견해 수집한 뒤, 작품들은 1913년 모스크바에서 미하일 라리오노프 그룹이 연 《타깃》 전시에 출품되었다. 그의 그림은 민속 미술과 비전문 미술에 관심을 둔 러시아 아방가르드 작가들에게 참조점이 되었다.",
+  "niko-pirosmani.moment.1":
+    "《트레티야코프 갤러리 매거진》의 한 글에 따르면, 메스히슈빌리라는 상인이 고정된 일자리를 제안하자 피로스마니는 속박되고 싶지 않다고 답했다.",
+  "niko-pirosmani.interpretation.moment.1":
+    "전해지는 이 대답은 자기 방식대로 일하려는 강한 성향과 부합하지만, 하나의 일화에 그친다.",
+  "niko-pirosmani.turning_point.1":
+    "1912년 르 당튀와 즈다네비치 형제는 트빌리시의 한 선술집 벽에서 이름 모를 화가의 그림을 발견했고, 그를 찾아내 만났다. 이들의 수집과 홍보는 모스크바 전시로 이어졌고, 1916년에는 트빌리시의 즈다네비치 집에서 전시가 열렸다.",
+  "niko-pirosmani.interpretation.turning_point.1":
+    "이 만남으로 동네 손님을 위해 만든 작품들이 예술가와 비평가의 눈에 들어갔다. 주목받기 훨씬 전부터 독창성이 자라나 있었음을 보여 주는 한 사례다.",
+  "sadayakko.achievement.1":
+    "사다얏코는 가와카미 오토지로 일좌의 순회공연에서 1900년 파리 만국박람회를 비롯해 미국과 유럽의 무대에서 호평받았고 프랑스 정부의 훈장을 받았다. 귀국 뒤에는 새로운 대화극 공연의 간판 여배우로 활동했다.",
+  "sadayakko.achievement.2":
+    "1908년 그는 제국여배우양성소를 열었다. 여성 역할을 여전히 대개 남성이 맡던 시절에, 예술가로 존중받는 여배우를 길러 내려는 곳이었다. 이후 그는 양성소를 제국극장에 맡기고 떠났고, 연수생들은 그 무대에 섰다.",
+  "sadayakko.achievement.3":
+    "그는 어린이를 위한 연극에도 힘썼다. 1903년부터 작가 이와야 사자나미와 함께 동화극을 올렸고, 1924년에는 어린이 악극원을 열었다.",
+  "sadayakko.moment.1":
+    "1900년 뉴욕에서 그는 연극학교와 여배우 클럽을 방문했고, 그 자리에서 일본에 돌아가면 일본 여배우도 미국 여배우와 같은 지위를 누릴 수 있도록 힘쓰겠다고 말했다.",
+  "sadayakko.interpretation.moment.1":
+    "8년 뒤 문을 연 양성소와 함께 보면, 이 약속은 자신의 무대 성공을 넘어선 목표와 부합한다.",
+  "sadayakko.moment.2":
+    "기소강 댐 공사 중 동반자인 후쿠자와 모모스케가 파업에 직면했을 때 그는 함께 현장으로 갔고, 쉰다섯 살 무렵의 나이에 자청해 공사용 케이블을 타고 그와 함께 계곡 아래로 내려갔다.",
+  "sadayakko.interpretation.moment.2":
+    "대중 앞에서 신체적 위험을 감수하는 태도를 보여 주는 한 사례다.",
+  "sadayakko.turning_point.1":
+    "사다얏코는 1899년 연기할 생각 없이 일좌 대표의 아내로 미국에 건너갔다. 그러나 현지 공연에서 그의 출연이 요구되자 무대에 올랐고, '마담 사다얏코'라는 배우가 탄생했다.",
+  "sadayakko.interpretation.turning_point.1":
+    "동행자에서 주연 배우로 옮겨 간 과정은 이 프로필이 읽어 낸 적응력과 부합한다.",
+  "sven-hedin.achievement.1":
+    "헤딘은 1893년부터 1908년까지의 탐험에서 유럽 지리학에 잘 알려지지 않았던 중앙아시아, 페르시아, 티베트의 넓은 지역을 지도에 담았다. 타림강의 물길과 그가 트랜스히말라야라고 부른 산계의 중앙부가 여기에 포함된다. 1900년에는 그의 탐험대가 고대 유적 누란을 발견했다.",
+  "sven-hedin.achievement.2":
+    "1927년부터 1935년까지 그는 중국·스웨덴 탐사대를 이끌었다. 중국, 스웨덴, 독일 등 여러 나라의 학자들이 내몽골, 신장, 티베트 북부에서 지구과학, 고고학, 민족지 연구를 수행했다. 탐사는 중국 학계 및 당국과의 협정에 바탕을 두었고, 보고서는 수십 권에 이르렀다.",
+  "sven-hedin.moment.1":
+    "헤딘은 여행 중에 나침반 측정과 천문 관측 보정을 바탕으로 이동 경로를 계속 지도로 그렸고, 길 위의 여러 지점에서 넓은 파노라마 풍경을 스케치했다.",
+  "sven-hedin.interpretation.moment.1":
+    "이런 기록을 날마다 이어 간 것은 세부에 대한 꼼꼼하고 지속적인 주의력과 부합한다.",
+  "sven-hedin.moment.2":
+    "1899년부터 1902년까지의 탐험 중에 헤딘은 당시 서양인의 출입이 금지된 라싸에 변장하고 들어가려 했다. 티베트 관리들에게 발각되어 그는 발길을 돌려야 했다.",
+  "sven-hedin.interpretation.moment.2":
+    "이 시도는 더 멀리 가기 위해 개인적 위험과 거절 가능성을 감수하려는 태도를 보여 준다.",
+  "sven-hedin.turning_point.1":
+    "1880년 4월, 15세의 헤딘은 아시아 북쪽 해안을 따라 처음으로 항해하고 돌아온 탐험가 아돌프 에리크 노르덴셸드를 스톡홀름이 환영하는 장면을 지켜보았다. 헤딘은 훗날 그때 자신도 탐험에서 돌아와 같은 환영을 받겠다고 결심했다고 적었다.",
+  "sven-hedin.interpretation.turning_point.1":
+    "본인의 훗날 회고라는 점을 감안하면, 이는 인정받는 것이 중요했던 길고 야심 찬 탐험의 길을 이해하는 데 도움이 된다.",
+  "sven-hedin.complexities.1":
+    "헤딘은 두 차례의 세계 대전에서 독일을, 그리고 나치 정권을 공개적으로 지지한 대표적 인물이었다. 그는 히틀러를 여러 번 만났고, 1936년 베를린 올림픽에서 연설했으며, 독일 외무부가 쓴 전시 저작에 자기 이름을 걸었다. 스벤 헤딘 재단의 전기에 따르면 그는 유대인에 대한 처우에 반대했고 그런 대목을 책에서 삭제하기를 거부했지만 독일 지도부에 대한 신뢰는 유지했다. 훗날 그의 일기는 미국과 볼셰비키 유대인에게 책임을 돌리는 음모론을 받아들였고, 1945년 이후에도 그는 히틀러를 옹호했다. 한 참고 전기는 그가 영향력을 이용해 사형 위기의 노르웨이 저항 운동가들과 한 유대인 친구를 구했다고도 전한다.",
+  "tamaki-miura.achievement.1":
+    "미우라는 국제적으로 성공한 최초의 일본인 프리마 돈나가 됐다. 1915년 런던에서 《나비 부인》의 주역을 부른 뒤 그해 가을 미국 무대에 올랐고, 이 배역을 중심으로 오랜 국제 활동을 펼쳤다.",
+  "tamaki-miura.achievement.2":
+    "해외에서 그의 레퍼토리는 푸치니에 그치지 않았다. 시카고 오페라에서 메사제의 《마담 크리장템》 미국 초연 주역을 맡았고, 1926년에는 프랑케티의 《나미코상》 세계 초연에서 노래했다.",
+  "tamaki-miura.achievement.3":
+    "도쿄에서 학생이던 시절 《오르페오와 에우리디체》에 출연했는데, 이는 일본인 출연자만으로 이뤄진 일본 최초의 오페라 공연이었다.",
+  "tamaki-miura.moment.1":
+    "후대 연구가 정리한 그의 회고에 따르면, 1914년 런던에서 미우라는 지휘자 헨리 우드에게 두 번 편지를 보내고도 답을 받지 못하자 자신의 경력을 자세히 적어 다시 보내 오디션 약속을 얻었다. 이 오디션은 그해 10월 로열 앨버트 홀 출연으로 이어졌다.",
+  "tamaki-miura.interpretation.moment.1":
+    "이 일화는 소개를 기다리기보다 스스로 길을 여는 태도와 부합한다.",
+  "tamaki-miura.moment.2":
+    "서구에서 나비 부인을 노래하면서 그는 중국풍으로 보이곤 하던 의상을 손보고, 결혼식 장면의 술(사케)이나 일본 전통 춤 동작 같은 요소를 제안했다고 전해진다.",
+  "tamaki-miura.interpretation.moment.2":
+    "일본이 무대에서 그려지는 방식에 자신의 판단을 반영한 사례로 볼 수 있다.",
+  "tamaki-miura.turning_point.1":
+    "미우라는 1914년 릴리 레만에게 배우려고 독일에 갔지만 제1차 세계대전이 터지면서 런던으로 떠나야 했다. 그곳에서 연주회 출연을 거쳐 1915년 《나비 부인》을 맡았고, 이 배역은 그의 경력을 대표하게 됐다.",
+  "tamaki-miura.interpretation.turning_point.1":
+    "어긋난 유학 계획을 무대 경력으로 바꾼 과정은 이 프로필이 읽어 낸 적응력과 부합한다.",
+  "tawfiq-canaan.achievement.1":
+    "타우피크 카난은 의사로 일하면서 팔레스타인 농촌 생활에 대한 선구적인 연구를 병행했다. 민간 의료, 성소, 정령, 풍습에 관한 그의 글과 현재 비르자이트 대학교에 있는 1,400점이 넘는 부적 및 관련 물품 수집품은 민간 신앙의 기록으로 남아 있다.",
+  "tawfiq-canaan.achievement.2":
+    "그는 1919년부터 예루살렘의 나병(한센병) 병원을 맡아 영국 위임통치가 끝날 때까지 이끌었다. 그의 의학 연구는 세균학, 말라리아, 결핵 등 여러 질병에도 걸쳐 있었다.",
+  "tawfiq-canaan.achievement.3":
+    "그는 팔레스타인의 아랍 의료인 사회를 세우는 데 기여했다. 예루살렘 아랍 의사회를 조직했고, 1944년에는 팔레스타인 아랍 의사회를 창립해 초대 회장이 되었다.",
+  "tawfiq-canaan.moment.1":
+    "예루살렘의 독일 여집사 병원에서 일하던 젊은 의사 시절, 그는 대부분의 환자가 지니고 다니는 부적에 주목했다. 훗날 본인의 회고에 따르면, 그는 부적이 어떻게 효험을 낸다고 여겨지는지, 누가 만드는지를 묻고 그 대답을 기록하기 시작했다.",
+  "tawfiq-canaan.interpretation.moment.1":
+    "일상적인 진료 경험을 신앙에 대한 질문으로 이어 간 것은 강한 호기심과 부합한다.",
+  "tawfiq-canaan.moment.2":
+    "1948년 그의 집이 불타면서 장서와 아랍 여성의 생애를 다룬 책을 비롯한 미발표 원고도 함께 사라졌다. 그는 그럼에도 자료를 다시 모으기 시작했고 전해 듣는 풍습을 기록했다고 훗날 썼다.",
+  "tawfiq-canaan.interpretation.moment.2":
+    "본인이 말한 대로 잃어버린 연구를 다시 시작한 것은 끈기와 부합한다.",
+  "tawfiq-canaan.turning_point.1":
+    "1936년 봉기 중에 팔레스타인 아랍인의 입장을 담은 소책자를 낸 그는 1939년 9월 영국 당국에 체포되어 기소 없이 9주 동안 구금되었다. 이후 그는 주로 의료 단체 활동에 힘을 쏟았다.",
+  "tawfiq-canaan.interpretation.turning_point.1":
+    "체포 이후에도 의료 단체를 통해 활동을 이어 간 것은 다른 방식으로 문제의식을 좇은 끈기와 부합한다.",
+  "tjong-a-fie.achievement.1":
+    "중국에서 건너온 객가(하카) 이주민 총아피는 식민지 시기 메단에서 가장 영향력 있는 사업가 가운데 한 사람이 되었다. 정부의 전매 청부권과 방대한 도시 부동산을 보유했고 1906년부터는 농장에 진출해, 1919년에는 스무 곳이 넘는 농장을 소유하거나 대주주로 있었다.",
+  "tjong-a-fie.achievement.2":
+    "그는 병원, 학교, 고아원, 모스크를 비롯한 예배 시설에 기부하고 종교와 민족을 가리지 않고 빈민을 도우며 메단의 시민 생활을 지원했다. 특히 1911년 이전의 일부 사업은 형 총용히안과 함께한 것이었다.",
+  "tjong-a-fie.achievement.3":
+    "1907년 그는 형과 다른 화인 사업가들과 함께 델리 은행을 세워 화인 사회의 대출과 송금 수요를 담당했다. 이 은행은 그가 사망한 1921년 무렵 심각한 위기에 빠져 청산되었다.",
+  "tjong-a-fie.moment.1":
+    "농장에서 소요가 일어나면 총아피는 화인 사회의 관직자로서 소수의 경찰과 함께 현장에 갔다. 바위스콜에 따르면 그가 나타나는 것만으로 노동자들이 진정되는 일이 잦았다.",
+  "tjong-a-fie.interpretation.moment.1":
+    "이는 개인적인 설득력과 부합하지만, 관직과 경찰의 권위가 뒷받침된 것이기도 했다.",
+  "tjong-a-fie.moment.2":
+    "1920년 10월에 서명한 유언장에서 총아피는 수마트라의 재산을 가족 재단에 넣었다. 재단의 목적에는 조상 제사와 남성 후손에 대한 지원과 함께, 인종과 종교를 가리지 않는 우수한 청년의 교육 지원 및 장애인과 재해 피해자 구호가 포함되었다.",
+  "tjong-a-fie.interpretation.moment.2":
+    "상속 계획에 공익 지원을 명시한 것은 가족 밖의 사람들에게도 지속적으로 도움이 되려는 뜻과 부합한다.",
+  "tjong-a-fie.turning_point.1":
+    "1906년 총아피는 시 불란 고무 농장을 사들여, 바위스콜의 설명에 따르면 수마트라 최초의 화인 농장주가 되었고 네덜란드인 돌프 카메를링 오너스에게 경영을 맡겼다. 이후 기존의 전매 청부 제도가 단계적으로 폐지되는 동안 농장은 그의 사업의 큰 축으로 성장했다.",
+  "tjong-a-fie.interpretation.turning_point.1":
+    "기존 사업이 닫히기 전에 새로운 분야로 옮겨 간 것은 기회를 알아보는 날카로운 안목과 부합한다.",
+  "tjong-a-fie.complexities.1":
+    "총아피의 재산 일부는 당시 합법이던 식민지의 아편 판매 및 도박 전매 청부에서 나왔다. 1913년 메단을 방문한 한 네덜란드 사회주의자는 총아피가 청부한 도박장에서 노동자들이 임금을 날리는 것을 보았다고 썼다. 1920년에는 그의 아편 수익이 네덜란드 의회에서 비판받았고, 한 전직 관리가 신문 지면에서 그를 옹호했다.",
+  "tomitaro-makino.achievement.1":
+    "마키노는 신종과 신품종을 포함해 1,500종류가 넘는 식물에 학명을 붙이며 일본 식물분류학의 기초를 놓는 데 기여했다. 1889년에는 오쿠보 사부로와 함께 야마토구사에 학명을 붙였는데, 그의 기념 시설은 이를 일본인이 일본에서 신종에 이름을 붙인 첫 사례로 꼽는다.",
+  "tomitaro-makino.achievement.2":
+    "10년 가까운 편집 끝에 1940년 펴낸 『마키노 일본식물도감』은 널리 쓰이는 도감이 되어 개정을 거듭해 왔다. 식물의 전형적인 모습을 세밀하게 그려 내는 그의 도해 방식이 바탕이 됐다.",
+  "tomitaro-makino.achievement.3":
+    "일본 전역에서 표본을 모았고 그 수는 흔히 약 40만 점으로 일컬어진다. 또한 채집 모임과 동호회, 강연, 대중서를 통해 식물 지식을 널리 알렸다.",
+  "tomitaro-makino.moment.1":
+    "대학에 정식 자리가 없던 1886년 무렵 마키노는 석판 인쇄 기술을 익혔다. 1888년에는 자비로 일본 식물지 도판집을 내기 시작했다.",
+  "tomitaro-makino.interpretation.moment.1":
+    "인쇄 공정까지 직접 배운 것은 작업을 세상에 내놓을 수단을 스스로 마련하는 태도와 부합한다.",
+  "tomitaro-makino.moment.2":
+    "1916년 무렵 살림이 극도로 어려워지자 신문이 그의 곤경을 보도했고, 고베의 자산가 이케나가 하지메가 도움을 주었다. 같은 해 마키노는 새 연구 잡지를 창간했다.",
+  "tomitaro-makino.interpretation.moment.2":
+    "이 일화는 경제적 안정보다 연구를 앞세운 오랜 행보와 맞닿아 있다.",
+  "tomitaro-makino.turning_point.1":
+    "1890년 야타베 료키치 교수는 마키노가 자신의 출판물을 위해 대학 식물학교실의 자료를 쓰는 것을 막았다. 마키노는 훗날 출입을 금지당했다고 썼지만, 야타베의 일기에는 교실 안의 논의를 거친 더 좁은 범위의 통보로 기록돼 있다. 마키노는 한동안 농과대학에서 연구했고 러시아행을 계획했으나, 식물학자 막시모비치가 사망하면서 접었다.",
+  "tomitaro-makino.interpretation.turning_point.1":
+    "좌절 뒤에도 다른 곳에서 연구를 이어 간 것은 그의 끈기를 보여 주는 한 사례다.",
+  "upendranath-brahmachari.achievement.1":
+    "브라마차리는 치명적인 기생충 질환인 칼라아자르의 안티몬 치료제 요소 스티바민을 개발해 1920년대 초 동료 주디스티르 다스와 함께 내놓았다. 이 약은 아삼 유행 때 주된 치료제가 되었고, 1933년 아삼 공중보건국장은 약 32만 5천 명의 생명을 구한 것으로 추산했다.",
+  "upendranath-brahmachari.achievement.2":
+    "1922년 그는 칼라아자르 치료를 받은 일부 환자의 피부 발진이 바로 칼라아자르 원충 때문에 생긴다고 보고했다. 다른 의사들이 이를 확인했으며, 오늘날 '칼라아자르 후 피부 리슈만편모충증'으로 불린다.",
+  "upendranath-brahmachari.moment.1":
+    "1915년부터 1921년까지 그는 캘커타 캠벨 병원에서 가스도 수도도 없는 임시 작업실에서 안티몬 제제를 처음에는 무기 화합물로, 이어 유기 화합물로 하나씩 만들어 시험했다.",
+  "upendranath-brahmachari.interpretation.moment.1":
+    "각 제제의 단점이 드러날 때마다 다음 제제로 넘어간 것은 체계적으로 시험하는 습관과 부합한다.",
+  "upendranath-brahmachari.moment.2":
+    "1939년 레너드 로저스는 『네이처』에 이 약의 성분이 공개되지 않았고 특허가 걸려 있으며 너무 비싸다고 썼다. 브라마차리는 이 학술지에 두 차례 편지를 보내 이 주장들을 반박했다.",
+  "upendranath-brahmachari.interpretation.moment.2":
+    "저명한 권위자에게 공개적으로 답한 것은 비판에 맞서려는 태도와 부합한다.",
+  "upendranath-brahmachari.turning_point.1":
+    "수학과 화학을 전공하고 화학 석사까지 마친 뒤, 그는 진로를 바꿔 캘커타에서 의학을 공부했다.",
+  "upendranath-brahmachari.interpretation.turning_point.1":
+    "화학과 의학을 결합한 것은 분야를 넘나드는 폭과 부합하며, 훗날 약물 연구의 바탕이 되었다.",
+  "vicente-huidobro.achievement.1":
+    "우이도브로는 시가 자연을 모방하는 대신 스스로의 현실을 만들어야 한다는 시론인 창조주의를 발전시켰고, 강연과 시, 평론집 『선언』(1925)을 통해 이를 펼쳤다. 프랑스 시인 피에르 르베르디는 그가 창조주의의 원조라는 주장에 이의를 제기했다.",
+  "vicente-huidobro.achievement.2":
+    "장시 『알타소르』(1931)는 일곱 개의 노래로 이루어진 우주 속 추락을 그리며 언어가 점차 해체되는 작품이다. 연구자들은 대체로 이 시를 그의 걸작이자 스페인어 전위문학의 주요 작품으로 평가한다.",
+  "vicente-huidobro.achievement.3":
+    "1916년 파리의 전위예술계에 합류해 잡지 『노르-쉬드』에 참여한 뒤, 1918년 마드리드에서 『적도』와 『북극의 시』를 비롯한 네 권의 책을 펴냈다. 이 책들은 스페인과 라틴아메리카의 젊은 작가들에게 새로운 시를 전하는 데 기여했다.",
+  "vicente-huidobro.moment.1":
+    "1914년 우이도브로는 자신을 가르친 예수회를 거세게 공격하는 내용이 담긴 비평집 『지나가며』를 출간했다. 가족은 책을 거두어 불태웠고 몇 부만 남았다.",
+  "vicente-huidobro.interpretation.moment.1":
+    "자신이 속한 환경에 맞서 이런 글을 낸 것은 매우 독립적인 판단과 부합한다.",
+  "vicente-huidobro.moment.2":
+    "1918년 마드리드에서 그는 모임과 대화를 통해 창조주의를 알렸다. 작가 라파엘 칸시노스 아센스는 훗날 우이도브로가 가장 젊은 작가들의 작은 모임에 완전히 새로운 이름과 작품을 가져왔다고 회고했다.",
+  "vicente-huidobro.interpretation.moment.2":
+    "이 일화는 새로운 생각으로 다른 사람을 끌어들이는 능력과 부합한다. 다만 그 작가들 가운데 일부는 곧 거리를 두었다.",
+  "vicente-huidobro.turning_point.1":
+    "1916년 우이도브로는 가족과 함께 산티아고를 떠나 유럽으로 가서 파리에 정착했고, 입체파 시인과 화가들의 모임에 들어가 스페인어뿐 아니라 프랑스어로도 시를 발표하기 시작했다.",
+  "vicente-huidobro.interpretation.turning_point.1":
+    "자신이 합류하려던 운동의 중심지로 직접 옮겨 간 것은 능동적인 실행력과 부합한다.",
+  "vicente-huidobro.complexities.1":
+    "1926년, 30대의 기혼자이며 네 아이의 아버지였던 우이도브로는 히메나 아무나테기와 관계를 맺었다. 학자 페데리코 쇼프는 당시 그가 열다섯 살의 여학생이었다고 설명한다. 이 일로 벌어진 추문 때문에 우이도브로는 칠레를 떠나야 했다. 아무나테기는 이후 그의 동반자가 되었고, 칠레 국립도서관은 1929년 이슬람식 결혼을 기록하고 있다.",
+  "yamei-kin.achievement.1":
+    "킨은 1885년 뉴욕의 여자의과대학을 졸업해, 미국에서 의학 학위를 받은 최초의 중국 여성이 되었다. 1907년부터는 톈진에서 관립 여성 병원과 의학교를 이끌며 간호 인력을 길러 냈다.",
+  "yamei-kin.achievement.2":
+    "그는 미국인에게 두부를 비롯한 콩 식품을 알렸다. 제1차 세계대전 때 미국 농무부는 콩의 이용법을 조사하도록 그를 중국에 파견했고, 돌아온 뒤 그는 뉴욕의 정부 실험실에서 콩 식품을 연구했다.",
+  "yamei-kin.achievement.3":
+    "1900년대 초부터는 미국에서 강연자로 활동하며, 중국인 배제의 시대에 중국의 문화와 사회, 여성의 삶을 미국 청중에게 설명했다.",
+  "yamei-kin.moment.1":
+    "1917~1918년 미국 정부를 위해 콩 식품을 연구하던 킨은 인근 군 훈련소에 공급할 수 있기를 바라며 뉴욕에 두부 생산 설비를 갖추었다. 상관은 훗날 그가 장교들에게 콩 요리로만 차린 식사를 대접했다고 회고했다. 다만 수송 제한 때문에 대규모 시험은 이루어지지 못했다.",
+  "yamei-kin.interpretation.moment.1":
+    "중국의 일상 식품을 새로운 사람들이 시도해 볼 수 있는 요리로 바꾸어 낸 것은 적응력과 부합한다.",
+  "yamei-kin.moment.2":
+    "아모이에서의 첫 의료 선교 활동은 1888년에 끝났다. 기록은 말라리아와, 여성 의사의 병원에 대한 선교회의 지원 부족을 함께 전한다. 그는 일본으로 건너가 고베에서 여러 해 동안 진료소를 운영했다.",
+  "yamei-kin.interpretation.moment.2":
+    "좌절 뒤에 다른 나라에서 진료를 다시 이어 간 것은 끈기와 부합한다.",
+  "yamei-kin.turning_point.1":
+    "1907년, 미국에서 여러 해 강연 활동을 한 킨은 톈진의 여성 병원과 의학교를 맡았다. 이를 계기로 그의 일은 해외에서 중국을 설명하는 것에서 중국 안에서 여성 의료 인력을 기르는 것으로 옮겨 갔다.",
+  "yamei-kin.interpretation.turning_point.1":
+    "새 기관의 책임을 맡은 것은 이끌려는 성향과 부합한다.",
+  "zhang-boling.achievement.1":
+    "장보링은 개혁 성향의 학자 옌슈와 함께 톈진에 난카이 학교들을 세웠다. 1904년 중학교, 1919년 난카이대학, 1923년 여자중학교에 이어 초등학교를 열었고 뒤에는 충칭에도 학교를 세웠다. 1937년에는 전체 학생이 3,000명을 넘었다.",
+  "zhang-boling.achievement.2":
+    "공립학교들조차 재정난을 겪던 시기에 그는 개인 기부자와 재단의 지원을 모아 난카이를 대표적인 사립대학으로 키우고 경제학과 응용화학 연구를 더했다.",
+  "zhang-boling.achievement.3":
+    "그는 중국 체육 교육의 대표적인 옹호자였으며, 1912년 베이징 YMCA, 칭화 쪽과 협력해 화북체육협회를 세웠다.",
+  "zhang-boling.moment.1":
+    "후대의 한 글에 따르면, 학생들이 관료와 군벌의 돈을 받는 데 반대하자 그는 아름다운 꽃도 거름물을 주어 키울 수 있으며 자신은 그 거름을 지는 사람이 되겠다고 답했다.",
+  "zhang-boling.interpretation.moment.1":
+    "이 답은 학교를 위해 수단을 실용적으로 구하는 임기응변의 태도와 부합한다. 다만 그런 타협에는 이견이 있을 수 있다.",
+  "zhang-boling.moment.2":
+    "그는 일본의 공격에 대비하려는 뜻도 담아 1936년 충칭에 난카이 학교를 열었다. 이듬해 일본군이 톈진 캠퍼스를 폭격하고 불태우자 그는 충칭에서 일을 이어 갔다.",
+  "zhang-boling.interpretation.moment.2":
+    "두 번째 거점을 미리 마련한 것은 앞을 내다보는 계획성과 부합한다.",
+  "zhang-boling.turning_point.1":
+    "해군 장교 교육을 받은 그는 1898년 웨이하이웨이가 일본에서 영국으로 넘어가는 인계 과정에 참여했다. 중국이 자기 항구조차 지키지 못하는 현실을 본 뒤 그는 해군을 떠나 교육의 길로 들어섰다.",
+  "zhang-boling.interpretation.turning_point.1":
+    "그 결론을 행동에 옮기려 진로를 바꾼 것은 주도적인 실행력과 부합한다.",
 };
 
 const BUNDLES: Partial<Record<Locale, Record<string, string>>> = {

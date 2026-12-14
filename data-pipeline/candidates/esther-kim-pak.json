@@ -1,0 +1,171 @@
+{
+  "schemaVersion": "candidate_v1",
+  "processingVersion": "scoring_rubric_v1",
+  "slug": "esther-kim-pak",
+  "status": "evidence_approved",
+  "identity": {
+    "canonicalName": "Esther Kim Pak",
+    "aliases": [
+      "Esther Park",
+      "Kim Jeom-dong",
+      "Kim Chyom Tong",
+      "김점동",
+      "에스더 박",
+      "金點童"
+    ],
+    "wikidataId": "Q12606707",
+    "birthYear": 1877,
+    "deathYear": 1910,
+    "isLiving": false,
+    "era": "20th_century",
+    "nationalityCodes": [
+      "KR"
+    ],
+    "regionCode": "east_asia"
+  },
+  "classification": {
+    "occupationIds": [
+      "physician"
+    ],
+    "fieldIds": [
+      "medicine"
+    ],
+    "impactDomains": [
+      "medical",
+      "social",
+      "historical"
+    ],
+    "tagIds": [
+      "overcame_adversity",
+      "communicator"
+    ],
+    "archetypeIds": [
+      "social_influencer",
+      "scientific_explorer"
+    ],
+    "newTagProposals": []
+  },
+  "sources": [
+    {
+      "id": "src_pak_wikidata",
+      "kind": "wikidata",
+      "title": "Esther Park (Q12606707), checked live through the Wikidata API: human, 'first Korean female medical doctor', Korean label 에스더 박, several birth years, died 1910. Orientation only; supports no row.",
+      "url": "https://www.wikidata.org/wiki/Q12606707"
+    },
+    {
+      "id": "src_pak_lee",
+      "kind": "institution",
+      "title": "이방원, '박 에스더(1877-1910)의 생애와 의료선교활동' (The life and medical missionary work of Esther Pak), Korean Journal of Medical History 16(2), 2007 (Korean; read through the medical career and death). CANONICAL SIGNIFICANCE SOURCE: scholarly study of the first Korean woman to practise Western medicine, built on mission annual reports, periodicals and memoirs.",
+      "url": "https://www.medhist.or.kr/upload/pdf/kjmh-16-2-193.pdf"
+    },
+    {
+      "id": "src_pak_hall",
+      "kind": "biography",
+      "title": "Rosetta Sherwood Hall, Mrs. Esther Kim Pak, M.D., Korea's First Woman Doctor (Boston: Woman's Foreign Missionary Society, Methodist Episcopal Church, undated, printed after April 1910; read in full). By her teacher and colleague, with extracts from Pak's letters; a missionary appeal, admiring and devotional.",
+      "url": "https://archive.org/details/mrsestherkimpakk00hall"
+    },
+    {
+      "id": "src_pak_kim",
+      "kind": "press",
+      "title": "김경일 (Academy of Korean Studies), '피고름 짜내며 헌신‧봉사로 살다 간 한국 최초 女醫師', 한국교육신문 (Korean historian's newspaper column; her medical career section read). Uses the established Korean name 박에스더 (born 김점동).",
+      "url": "https://www.hangyo.com/news/article.html?no=88849"
+    },
+    {
+      "id": "src_pak_pressian",
+      "kind": "press",
+      "title": "Pressian (프레시안), '한국 최초 의사는 왜 개업을 하지 않았나' (Korean medical-history column; the passage on her read). Brief outline of 김점동 (박에스더) among the first Korean doctors.",
+      "url": "https://www.pressian.com/pages/articles/96197"
+    }
+  ],
+  "rows": {
+    "persistence": {
+      "score": 80,
+      "confidence": 0.68,
+      "evidenceType": "documented",
+      "impact": "advantage",
+      "rationale": "[src_pak_hall, src_pak_lee, src_pak_kim | 1895-1900 | colleague's biography, scholarly study, historian's column] Asked in the United States whether she would give up and return to Korea, she wrote that she would not stop before doing her best; she prepared while working in a New York hospital, entered medical college in 1896 and finished in 1900 although her husband died of tuberculosis shortly before her final examinations. Strongly documented; the letter survives through her mentor's account. SELF-CALIBRATION (agent): The accounts of the study years trace back largely to Rosetta Hall's circle."
+    },
+    "proactive_agency": {
+      "score": 76,
+      "confidence": 0.64,
+      "evidenceType": "documented",
+      "impact": "advantage",
+      "rationale": "[src_pak_hall, src_pak_lee | 1890-1895 | colleague's biography, scholarly study] After assisting at a harelip operation she declared she wanted to perform such surgery herself, and when her teacher decided to return to America she asked to be taken along to study medicine."
+    },
+    "impact_motivation": {
+      "score": 76,
+      "confidence": 0.62,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_pak_lee, src_pak_hall, src_pak_kim | 1894-1910 | scholarly study, colleague's biography, historian's column] Her stated aim was to care for and teach her own people; the study says she declined a chance to practise in the United States, and she then spent the rest of her life on medical work and health teaching for Korean women. Stated motives come from mission sources that framed them religiously. SELF-CALIBRATION (agent): Lowered because the stated motives come through missionary writing."
+    },
+    "mastery_orientation": {
+      "score": 72,
+      "confidence": 0.58,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_pak_hall, src_pak_lee | 1890-1896 | colleague's biography, scholarly study] She learned physiology and materia medica, the Latin drug names, prescription compounding and ether administration as an assistant, then studied Latin, physics and mathematics to qualify for a full medical degree."
+    },
+    "adaptability": {
+      "score": 66,
+      "confidence": 0.48,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_pak_hall, src_pak_lee | 1894-1903 | colleague's biography, scholarly study] She moved from a Seoul mission school to Pyongyang, then to a New York public school, hospital work and a Baltimore medical college, and after returning took on posts in both Pyongyang and Seoul. SELF-CALIBRATION (agent): A list of moves shows the changes more than how she handled them."
+    },
+    "collaboration": {
+      "score": 68,
+      "confidence": 0.55,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_pak_lee, src_pak_hall | 1900-1908 | scholarly study, colleague's biography] She shared the Pyongyang women's hospital work with Rosetta Hall, who wrote that she could leave the hospital in her hands, and the study records that a missionary nurse thanked her among those who helped organise the first nurses' training course in Seoul."
+    },
+    "discipline": {
+      "score": 66,
+      "confidence": 0.5,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_pak_lee, src_pak_kim | 1901-1905 | scholarly study, historian's column] In Seoul she carried a dispensary recording over three thousand treatments a year, added house calls and saw urgent cases outside regular hours, including Sundays and holidays. The figures and descriptions rest largely on mission reports, some written by her. SELF-CALIBRATION (agent): Case counts are output; only the out-of-hours conduct speaks to habit, and it rests partly on her own reports."
+    },
+    "resourcefulness": {
+      "score": 62,
+      "confidence": 0.44,
+      "evidenceType": "inference",
+      "impact": "advantage",
+      "rationale": "[src_pak_lee, src_pak_hall | 1895-1908 | scholarly study, colleague's biography] She earned her way in a New York hospital while preparing for college, and in Pyongyang, without trained surgical nurses, prepared operations herself and operated with Hall. SELF-CALIBRATION (agent): Two limited episodes, one of them shared with Hall."
+    },
+    "risk_tolerance": {
+      "score": 60,
+      "confidence": 0.4,
+      "evidenceType": "inference",
+      "impact": "advantage",
+      "rationale": "[src_pak_lee, src_pak_hall | 1894-1902 | scholarly study, colleague's biography] She went to Pyongyang during a period of persecution of Christians, later left for years of study abroad, and visited patients' homes during the 1902 cholera epidemic. Documented episodes, but her own weighing of the risks is not. SELF-CALIBRATION (agent): Risk-taking is read from circumstances."
+    }
+  },
+  "localization": {
+    "displayNames": {
+      "ko-KR": "박에스더"
+    }
+  },
+  "portrait": {
+    "status": "found",
+    "url": "/portraits/esther-kim-pak-unknown-1909.jpg",
+    "width": 660,
+    "height": 750,
+    "source": "Cover photograph captioned 'Dr. Pak' on Rosetta Sherwood Hall's booklet Mrs. Esther Kim Pak, M.D. (Boston, Woman's Foreign Missionary Society, after April 1910); scan of the Columbia University Libraries copy on the Internet Archive; cropped and downscaled.",
+    "license": "Presumed public domain in the United States (booklet issued in Boston without a visible copyright notice; undated, so not a conclusive determination)",
+    "licenseUrl": "https://archive.org/details/mrsestherkimpakk00hall",
+    "attribution": "Photographer unknown, 1909; cover of R. S. Hall's booklet, Columbia University Libraries scan via Internet Archive",
+    "attributionUrl": "https://archive.org/details/mrsestherkimpakk00hall",
+    "creator": "Unknown photographer",
+    "date": "1909",
+    "kind": "likeness",
+    "sourcePageUrl": "https://archive.org/details/mrsestherkimpakk00hall"
+  },
+  "provenance": {
+    "createdAt": "2026-12-07T00:00:00Z",
+    "updatedAt": "2026-12-07T00:00:00Z",
+    "processedBy": "agent",
+    "notes": "portrait_preflight: PLAUSIBLE; the lead survived (same booklet), but the file was taken from the Columbia scan's cover page (higher resolution) rather than the 321 x 370 Commons derivative. Cover photograph is captioned 'DR. PAK'; page 15 states it was taken at the 1909 reception honouring her, showing the medal. Booklet undated, printed in Boston after April 1910; no copyright notice seen on the cover, inside cover, first text page or last page, so it is presumed public domain in the United States; photographer not credited. Crop and downscale only. Caveats: birth year 1877 follows Lee Bang-won (Hall and several references give 1876). The 1909 reception is dated 28 April by Lee and 28 May by Hall. Claims of a role in founding a school for the blind or a nursing school are not carded beyond Lee's statement that she helped organise the nurses' course. Her tuberculosis is stated only as the documented cause of death. Her marriage is not scored. Not read: Rosetta Hall's 1897 book and diaries, Sherwood Hall's memoir, Pak's mission reports (known through Lee). KOREAN NAME 박에스더 (born 김점동) as used by Lee Bang-won and Korean historians."
+  }
+}

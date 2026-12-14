@@ -1,0 +1,189 @@
+{
+  "schemaVersion": "candidate_v1",
+  "processingVersion": "scoring_rubric_v1",
+  "slug": "zhang-boling",
+  "status": "evidence_approved",
+  "identity": {
+    "canonicalName": "Zhang Boling",
+    "aliases": [
+      "Chang Po-ling",
+      "張伯苓",
+      "张伯苓"
+    ],
+    "wikidataId": "Q5975131",
+    "birthYear": 1876,
+    "deathYear": 1951,
+    "isLiving": false,
+    "era": "20th_century",
+    "nationalityCodes": [
+      "CN"
+    ],
+    "regionCode": "east_asia"
+  },
+  "classification": {
+    "occupationIds": [
+      "educator"
+    ],
+    "fieldIds": [
+      "education"
+    ],
+    "impactDomains": [
+      "educational",
+      "social",
+      "historical"
+    ],
+    "tagIds": [
+      "founder",
+      "leader",
+      "organizer"
+    ],
+    "archetypeIds": [
+      "organizational_leader",
+      "institution_builder"
+    ],
+    "newTagProposals": []
+  },
+  "sources": [
+    {
+      "id": "src_zhang_wikidata",
+      "kind": "wikidata",
+      "title": "Zhang Boling (Q5975131), checked live through the Wikidata API: human, 'Chinese educator and politician', born 1876 (1874 also listed), died 1951, Korean label 장보링. Orientation only; supports no row.",
+      "url": "https://www.wikidata.org/wiki/Q5975131"
+    },
+    {
+      "id": "src_zhang_bdcc",
+      "kind": "biography",
+      "title": "John Barwick, 'Zhang Boling (1876-1951)', Biographical Dictionary of Chinese Christianity (read in full). CANONICAL SIGNIFICANCE SOURCE: one of the most influential private educators in China, builder of the Nankai schools and university; also covers the YMCA, athletics, war and his last years. Written from a Christian biographical project.",
+      "url": "https://bdcconline.net/en/stories/zhang-boling"
+    },
+    {
+      "id": "src_zhang_whoswho",
+      "kind": "biography",
+      "title": "'Dr. Chang Po-ling', Who's Who in China, 3rd edition (Shanghai: The China Weekly Review, 1925; entry read in a University of Toronto scan). Contemporary outline of his naval training, private teaching, study tours and the founding of the school and college.",
+      "url": "https://archive.org/details/whoswhoinchinaco00poweuoft"
+    },
+    {
+      "id": "src_zhang_houli",
+      "kind": "institution",
+      "title": "侯杰, 李净昉, '张伯苓与中国人心灵重建再探析' (Hou Jie and Li Jingfang, historians; read on Aisixiang, in Chinese, relevant sections). Study of his moral-education talks, discipline system, student self-government and the 1927 school disturbance. Largely sympathetic.",
+      "url": "https://www.aisixiang.com/data/122032.html"
+    },
+    {
+      "id": "src_zhang_bi",
+      "kind": "press",
+      "title": "毕唐书, '南开大学的张伯苓时代' (essay on Nankai under Zhang Boling, read on Aisixiang, in Chinese, relevant sections): fundraising methods, personal frugality, expansion and teacher recruitment, quoting contemporaries. Admiring.",
+      "url": "https://www.aisixiang.com/data/95152.html"
+    },
+    {
+      "id": "src_zhang_memorial",
+      "kind": "press",
+      "title": "'怀念：南开之父张伯苓：我不是魔术师，我是不倒翁' (commemorative article on The Paper's media platform, in Chinese; read): school system, the Chongqing school, a 1924 student critique and the later turn to China-centred study, refusals of office. Commemorative and admiring.",
+      "url": "https://www.thepaper.cn/newsDetail_forward_6851083"
+    }
+  ],
+  "rows": {
+    "leadership_drive": {
+      "score": 82,
+      "confidence": 0.7,
+      "evidenceType": "documented",
+      "impact": "advantage",
+      "rationale": "[src_zhang_bdcc, src_zhang_whoswho, src_zhang_bi | 1904-1948 | dictionary biography, contemporary who's who, essay] He headed the Nankai schools and then the university for more than four decades, building a middle school into a system with a university, girls' and primary schools and a Chongqing branch; Barwick calls him a highly adept administrator and the essay quotes Hu Shih crediting the growth mainly to his leadership. Shared with Yan Xiu in the early years. SELF-CALIBRATION (agent): Slightly lowered: the praise of his leadership is partly from admirers and the school's own circle."
+    },
+    "impact_motivation": {
+      "score": 78,
+      "confidence": 0.66,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_zhang_bdcc, src_zhang_houli, src_zhang_memorial, src_zhang_bi | 1898-1948 | dictionary biography, historians' study, commemorative article, essay] He left a naval career to train new citizens as a way to strengthen China, kept to schooling for the rest of his life and is reported to have declined government posts in the 1920s. SELF-CALIBRATION (agent): Lowered because stated aims are repeated by commemorative writers."
+    },
+    "persistence": {
+      "score": 78,
+      "confidence": 0.66,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_zhang_bdcc, src_zhang_bi, src_zhang_memorial | 1919-1946 | dictionary biography, essay, commemorative article] He kept raising money through years of shortfall, continued despite being turned away by prospective donors, and after the 1937 destruction of the Tianjin campus carried on in Chongqing and sought funds to rebuild. SELF-CALIBRATION (agent): Fundraising detail relies on admiring accounts."
+    },
+    "proactive_agency": {
+      "score": 78,
+      "confidence": 0.66,
+      "evidenceType": "documented",
+      "impact": "advantage",
+      "rationale": "[src_zhang_bdcc, src_zhang_whoswho, src_zhang_memorial | 1898-1936 | dictionary biography, contemporary who's who, commemorative article] He turned to teaching after the navy, travelled to study foreign school systems before each major expansion, and set up the Chongqing school before war reached Tianjin. SELF-CALIBRATION (agent): Founding steps were shared with Yan Xiu and local backers."
+    },
+    "resourcefulness": {
+      "score": 74,
+      "confidence": 0.54,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_zhang_bi, src_zhang_whoswho | 1904-1930 | essay, contemporary who's who] A private school with no state budget drew on local gentry, officials of several regimes, industrialists and foreign and Chinese foundations, named buildings for donors and ran a small chemical works. The detail comes mainly from one admiring essay. SELF-CALIBRATION (agent): Mostly one essay family."
+    },
+    "planning_orientation": {
+      "score": 74,
+      "confidence": 0.62,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_zhang_bdcc, src_zhang_memorial, src_zhang_whoswho | 1903-1937 | dictionary biography, commemorative article, contemporary who's who] Study tours preceded the high school and the university, the system was extended level by level, and the Chongqing branch was planned partly as a precaution against Japanese attack."
+    },
+    "collaboration": {
+      "score": 74,
+      "confidence": 0.62,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_zhang_bdcc, src_zhang_whoswho | 1898-1929 | dictionary biography, contemporary who's who] He worked with Yan Xiu for three decades, with YMCA colleagues on school and city work, and with the Peking YMCA and Tsinghua on a regional athletic association."
+    },
+    "persuasiveness": {
+      "score": 70,
+      "confidence": 0.5,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_zhang_bi, src_zhang_houli | 1919-1937 | essay, historians' study] He won repeated donations from people of very different standing and his patriotic talks are described as deeply moving to students. Both accounts are admiring. SELF-CALIBRATION (agent): Donations are outcomes; direct description of how he persuaded is thin."
+    },
+    "belief_updating": {
+      "score": 60,
+      "confidence": 0.42,
+      "evidenceType": "inference",
+      "impact": "advantage",
+      "rationale": "[src_zhang_memorial, src_zhang_houli | 1924-1928 | commemorative article, historians' study] After a student attacked Nankai's imported style of education in 1924 he is said to have sped up reform, declaring in 1928 for study grounded in Chinese history and society; after the 1927 disturbance he acknowledged that he had been too busy to talk with students. The link between the critique and the new policy is the writer's reading. SELF-CALIBRATION (agent): Causal link between the critique and the 1928 policy rests on a commemorative writer."
+    },
+    "conflict_tolerance": {
+      "score": 60,
+      "confidence": 0.42,
+      "evidenceType": "strong_inference",
+      "impact": "dual_edged",
+      "rationale": "[src_zhang_houli, src_zhang_bdcc | 1908-1927 | historians' study, dictionary biography] He offered to resign rather than keep taking part in required Confucian ceremonies after his conversion, and in the 1927 disturbance openly condemned the student union and had participants disciplined. SELF-CALIBRATION (agent): Two separate episodes with little detail on each."
+    },
+    "opportunity_sensing": {
+      "score": 62,
+      "confidence": 0.38,
+      "evidenceType": "inference",
+      "impact": "advantage",
+      "rationale": "[src_zhang_bi | 1920s-1930s | essay] Unable to match national universities on pay, he is described as building economics and applied research around Tianjin's industry. One essay. SELF-CALIBRATION (agent): Single essay."
+    }
+  },
+  "localization": {
+    "displayNames": {
+      "ko-KR": "장보링"
+    }
+  },
+  "portrait": {
+    "status": "found",
+    "url": "/portraits/zhang-boling-chevalier-1929.jpg",
+    "width": 550,
+    "height": 733,
+    "source": "Autochrome portrait by Georges Chevalier, 13 July 1929, Archives de la Planete, Musee departemental Albert-Kahn, inventory A 60 358 S; holder open-data file (593 x 800), cropped at the plate edges, not upscaled.",
+    "license": "CC BY 4.0, as stated in the holder's open-data record for this item",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "Georges Chevalier, Archives de la Planete, Musee departemental Albert-Kahn / Departement des Hauts-de-Seine (A 60 358 S), CC BY 4.0; cropped",
+    "attributionUrl": "https://opendata.hauts-de-seine.fr/explore/dataset/archives-de-la-planete/",
+    "creator": "Georges Chevalier",
+    "date": "1929-07-13",
+    "kind": "likeness",
+    "sourcePageUrl": "https://opendata.hauts-de-seine.fr/explore/dataset/archives-de-la-planete/"
+  },
+  "provenance": {
+    "createdAt": "2026-12-07T00:00:00Z",
+    "updatedAt": "2026-12-07T00:00:00Z",
+    "processedBy": "agent",
+    "notes": "portrait_preflight: STRONG; lead survived: Musee Albert-Kahn autochrome A 60 358 S (Georges Chevalier, 13 July 1929). Holder open-data record read: original title 'Paris, Boulogne, Dr Chang-Po-Ling', personnes 'Po-Ling Chang', reuse field 'Librement reutilisable (CC-BY-4.0)'; the plate mount also reads 'A60358 . Dr Chang Po-ling'. Commons labels it CC BY-SA 4.0; the holder file and holder licence were used. The collections-site terms page returned 403 at preflight and was not bypassed. Crop of plate edges only, Albert-Kahn mark kept, no upscaling. Caveats: Who's Who 1925 gives 1874 as the birth year; 1876 follows Wikidata and Barwick. Death day differs between sources (14 or 23 February 1951), so only the year is used. Claims about China's first Olympic entry are not carded. Offices held after 1938 are context, not scored. Not read: Zhang's collected writings, the Chinese full-length biographies, Barwick's book chapter, Hu Shih's tribute and the 1924 student article. KOREAN NAME 장보링 (Wikidata ko label, used in Korean Wikipedia text); Sino-Korean 장백령 is a variant."
+  }
+}

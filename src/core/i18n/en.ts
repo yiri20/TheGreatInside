@@ -881,6 +881,7 @@ export const en = {
   "occupation.philanthropist": "philanthropist",
   "occupation.industrialist": "industrialist",
   "occupation.investor": "investor",
+  "occupation.journalist": "journalist",
   "occupation.jurist": "jurist",
   "occupation.lawyer": "lawyer",
   "occupation.martial_artist": "martial artist",

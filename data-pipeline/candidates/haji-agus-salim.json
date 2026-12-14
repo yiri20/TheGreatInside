@@ -1,0 +1,218 @@
+{
+  "schemaVersion": "candidate_v1",
+  "processingVersion": "scoring_rubric_v1",
+  "slug": "haji-agus-salim",
+  "status": "evidence_approved",
+  "identity": {
+    "canonicalName": "Haji Agus Salim",
+    "aliases": [
+      "Agus Salim",
+      "H. Agus Salim",
+      "Hadji Agoes Salim"
+    ],
+    "wikidataId": "Q118629",
+    "birthYear": 1884,
+    "deathYear": 1954,
+    "isLiving": false,
+    "era": "20th_century",
+    "nationalityCodes": [
+      "ID"
+    ],
+    "regionCode": "south_asia"
+  },
+  "classification": {
+    "occupationIds": [
+      "diplomat",
+      "journalist",
+      "political_leader",
+      "teacher"
+    ],
+    "fieldIds": [
+      "diplomacy",
+      "politics",
+      "journalism",
+      "education"
+    ],
+    "impactDomains": [
+      "historical",
+      "social",
+      "educational"
+    ],
+    "tagIds": [
+      "communicator",
+      "mentor",
+      "cross_disciplinary",
+      "founder",
+      "independent"
+    ],
+    "archetypeIds": [
+      "social_influencer",
+      "organizational_leader"
+    ],
+    "newTagProposals": []
+  },
+  "sources": [
+    {
+      "id": "src_salim_wikidata",
+      "kind": "wikidata",
+      "title": "Agus Salim (Q118629), Wikidata: Indonesian politician, born 8 October 1884, died 4 November 1954. Identity check only; not used as support for any rating.",
+      "url": "https://www.wikidata.org/wiki/Q118629"
+    },
+    {
+      "id": "src_salim_kahfi",
+      "kind": "institution",
+      "title": "Erni Haryanti Kahfi, 'Haji Agus Salim: His Role in Nationalist Movements in Indonesia during the Early Twentieth Century', master's thesis, Institute of Islamic Studies, McGill University, 1996 (full text consulted in the relevant chapters; it ends before the 1945 revolution and draws partly on admiring Indonesian memoir literature)",
+      "url": "https://mcgill.scholaris.ca/items/6f944535-e217-4b76-bd92-9f46b8b6bfb1"
+    },
+    {
+      "id": "src_salim_nieuwestem",
+      "kind": "press",
+      "title": "Soendoro Tirtosiwojo, 'In memoriam Hadji Agus Salim', De Nieuwe Stem, volume 9 (1954), digitised by DBNL (a contemporary, admiring obituary, in Dutch)",
+      "url": "https://dbnl.org/tekst/_nie017195401_01/_nie017195401_01_0111.php"
+    },
+    {
+      "id": "src_salim_schermerhorn",
+      "kind": "archive",
+      "title": "Het dagboek van Schermerhorn: the 1946-1947 diary of the chairman of the Dutch Commission-General, the opposing negotiating side, digitised by DBNL (passages naming Salim consulted)",
+      "url": "https://www.dbnl.org/tekst/sche115dagb01_01/sche115dagb01_01_0009.php"
+    },
+    {
+      "id": "src_salim_wacana",
+      "kind": "institution",
+      "title": "Suranta Abd. Rahman, 'Diplomasi RI di Mesir dan Negara-Negara Arab pada Tahun 1947', Wacana 9:2 (2007), Faculty of Humanities, Universitas Indonesia (in Indonesian)",
+      "url": "https://scholarhub.ui.ac.id/wacana/vol9/iss2/2"
+    },
+    {
+      "id": "src_salim_nationaalarchief",
+      "kind": "archive",
+      "title": "Nationaal Archief (Netherlands), photograph record of Haji A. Salim, vice-minister of foreign affairs of the Republic of Indonesia, at the Inter-Asian Conference in New Delhi, April 1947 (Bestanddeelnr 022-1341)",
+      "url": "https://www.nationaalarchief.nl/onderzoeken/fotocollectie/add3c93e-d0b4-102d-bcf8-003048976d84"
+    }
+  ],
+  "rows": {
+    "persuasiveness": {
+      "score": 76,
+      "confidence": 0.64,
+      "evidenceType": "documented",
+      "impact": "advantage",
+      "rationale": "[src_salim_kahfi, src_salim_nieuwestem | 1921-1954 | university thesis, contemporary obituary] At the 1921 Sarekat Islam congress he spoke for the side demanding party discipline, answered the Communist delegates by arguing that Islam already contained socialism, and the motion passed 23 to 7; the thesis calls him the most important figure at that congress. A 1954 obituary independently calls him eloquent, a difficult opponent in debate, and a speaker who used sharp humour to set audiences laughing and so disarm critics. A vote has several causes, which keeps the rating below the top band. SELF-CALIBRATION: lowered slightly because one congress vote has several causes and the speaking praise comes from an admiring obituary."
+    },
+    "conflict_tolerance": {
+      "score": 75,
+      "confidence": 0.64,
+      "evidenceType": "documented",
+      "impact": "dual_edged",
+      "rationale": "[src_salim_kahfi, src_salim_nieuwestem | 1906-1937 | university thesis, contemporary obituary] The thesis records open friction with his Dutch superiors at the Jeddah consulate, where he tended to side with Indonesian pilgrims; his leading the 1921 fight that removed Communist members from Sarekat Islam; and a challenge to his own party's non-cooperation line that ended in his expulsion in 1937. The obituary says he was known for polemics. The same readiness helped split organisations he belonged to."
+    },
+    "independent_thinking": {
+      "score": 68,
+      "confidence": 0.52,
+      "evidenceType": "strong_inference",
+      "impact": "dual_edged",
+      "rationale": "[src_salim_kahfi | 1919-1937 | university thesis] Two episodes: he argued for staying in the colonial People's Council when the party secretary asked for the party's representatives to withdraw, and in 1935, as chairman of the party council, he asked the executive to re-examine non-cooperation, was refused, and formed a dissenting wing that was expelled. Both come from one study, and the thesis reads the second partly as tactics under colonial repression. SELF-CALIBRATION: lowered because both episodes come from the same thesis."
+    },
+    "belief_updating": {
+      "score": 62,
+      "confidence": 0.45,
+      "evidenceType": "strong_inference",
+      "impact": "neutral",
+      "rationale": "[src_salim_kahfi | 1921-1935 | university thesis] After years of defending participation in the People's Council he concluded that it could not deliver the movement's aims and backed non-cooperation; about a decade later he argued that non-cooperation was not working. The thesis describes both as practical reassessments and suggests tactics, so the reading is moderate and rests on one source."
+    },
+    "proactive_agency": {
+      "score": 70,
+      "confidence": 0.6,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_salim_kahfi, src_salim_nieuwestem | 1912-1936 | university thesis, contemporary obituary] He left a government post in 1912 and set up and ran an elementary school in his home village of Kota Gadang; the obituary names him as one of those who stimulated the founding of the Young Muslims League in 1925, and the thesis records him forming his own wing inside the party in 1936. The school rests on the thesis alone; others shared in the youth league."
+    },
+    "impact_motivation": {
+      "score": 68,
+      "confidence": 0.5,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_salim_kahfi, src_salim_nieuwestem | 1912-1954 | university thesis, contemporary obituary] The thesis describes the village school, with voluntary teachers and support for poor pupils, as his answer to the lack of educated people in the national struggle; the obituary says he gave up much as a young idealist and accepted living poor, as many popular leaders did. Motive is inferred from admiring accounts, so the rating is kept moderate."
+    },
+    "social_assertiveness": {
+      "score": 70,
+      "confidence": 0.54,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_salim_kahfi, src_salim_nieuwestem | 1906-1954 | university thesis, contemporary obituary] On arriving at the Jeddah consulate he asked for a desk of his own as a mark of equal standing; later, in the People's Council, he spoke in Indonesian to demand redress for his imprisoned party leader, which the thesis calls a first for that body. The obituary describes a ready talker and engaging conversationalist."
+    },
+    "curiosity": {
+      "score": 70,
+      "confidence": 0.52,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_salim_nieuwestem, src_salim_kahfi | 1906-1954 | contemporary obituary, university thesis] The obituary says he read Kant, Hegel, Marx, Schopenhauer, Fichte and Nietzsche alongside Averroes and Avicenna; the thesis says he liked reading very much and studied accounts of earlier Indonesian resistance movements to understand why they failed. Both accounts are general and admiring."
+    },
+    "cross_domain_range": {
+      "score": 72,
+      "confidence": 0.6,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_salim_kahfi, src_salim_nieuwestem, src_salim_wacana | 1906-1954 | university thesis, contemporary obituary, journal article] Documented working roles as consular translator, school founder and teacher, translator for the government publishing office, newspaper editor, party politician, writer on Islam, and diplomat; the obituary adds university teaching at Cornell and Princeton in 1952-1953. The breadth is well attested; how far it was chosen rather than forced by colonial circumstance is less clear. SELF-CALIBRATION: lowered because a list of posts held is partly circumstance rather than chosen breadth."
+    },
+    "leadership_drive": {
+      "score": 66,
+      "confidence": 0.54,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_salim_kahfi, src_salim_nieuwestem | 1915-1937 | university thesis, contemporary obituary] He rose to lead Sarekat Islam beside Tjokroaminoto, took the front role against the left at the 1921 congress and organised his own wing in 1936. The obituary calls Tjokroaminoto the popular leader and strategist and Salim its intellect, which points to a real but not purely commanding style of leadership."
+    },
+    "collaboration": {
+      "score": 60,
+      "confidence": 0.46,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_salim_kahfi, src_salim_nieuwestem | 1915-1934 | university thesis, contemporary obituary] The thesis records an early agreement with Tjokroaminoto that neither would take a party decision without the other, and says he guided younger Muslim students without dictating to them; the obituary says the two men's names were spoken together. Against this stand the party splits he was part of."
+    },
+    "analytical_rigor": {
+      "score": 62,
+      "confidence": 0.44,
+      "evidenceType": "inference",
+      "impact": "advantage",
+      "rationale": "[src_salim_kahfi | 1925-1930 | university thesis] The thesis says his courses for the Young Muslims League examined questions critically instead of reciting accepted doctrine, and that students took up the habit. This is one source's general characterisation."
+    },
+    "persistence": {
+      "score": 62,
+      "confidence": 0.44,
+      "evidenceType": "inference",
+      "impact": "advantage",
+      "rationale": "[src_salim_kahfi, src_salim_wacana | 1915-1947 | university thesis, journal article] He stayed active in the nationalist movement from 1915 to the revolution despite colonial surveillance, and in 1947 the mission he led waited about three months in Cairo before its work was completed. The delay was political and the continuity is a broad pattern rather than a recorded response to a particular setback."
+    },
+    "autonomy_need": {
+      "score": 58,
+      "confidence": 0.4,
+      "evidenceType": "inference",
+      "impact": "neutral",
+      "rationale": "[src_salim_kahfi | 1905-1915 | university thesis] The thesis says he showed little interest in government service, to his father's irritation, first refused the Jeddah post and accepted it after his mother's death, and moved on from several jobs. Limited offers and discrimination also explain these moves, so the lean is small."
+    }
+  },
+  "localization": {
+    "displayNames": {
+      "ko-KR": "하지 아구스 살림"
+    }
+  },
+  "portrait": {
+    "status": "found",
+    "url": "/portraits/haji-agus-salim-sport-and-general-1947.jpg",
+    "width": 718,
+    "height": 1000,
+    "source": "Press photograph by the Sport & General agency (London), New Delhi, April 1947; Nationaal Archief (Netherlands), Fotocollectie, Bestanddeelnr 022-1341. Cropped from the holder's original scan to remove the border and file number, then downscaled; not upscaled.",
+    "license": "Marked rights-free ('Rechtenvrij') by the holder, the Nationaal Archief, with direct download offered. This is the holder's statement rather than an explicit CC0 mark, and the status of this British agency photograph was not independently determined.",
+    "licenseUrl": "https://www.nationaalarchief.nl/en/research/terms-of-use-for-scans-of-documents-maps-and-photos",
+    "attribution": "Photo: Sport & General, National Archives of the Netherlands",
+    "attributionUrl": "https://www.nationaalarchief.nl/onderzoeken/fotocollectie/add3c93e-d0b4-102d-bcf8-003048976d84",
+    "creator": "Sport & General (press agency)",
+    "date": "1947-04",
+    "kind": "likeness",
+    "sourcePageUrl": "https://www.nationaalarchief.nl/onderzoeken/fotocollectie/add3c93e-d0b4-102d-bcf8-003048976d84"
+  },
+  "provenance": {
+    "createdAt": "2026-12-07T00:00:00Z",
+    "updatedAt": "2026-12-07T00:00:00Z",
+    "processedBy": "agent",
+    "notes": "portrait_preflight: STRONG / lead survived. Holder record read live 2026-12-07 (rights holder 'Rechtenvrij', photographer 'Sport & General / Rechtenvrij', download direct); the scan of the print's reverse carries the agency caption naming Haji A. Salim, Delhi, with a pencil date April 1947. Caveat: the holder's terms page ties its public-domain dedication to images marked Public Domain or CC0, and this item is marked 'Rechtenvrij'. Identity Q118629 verified live. Region south_asia follows the Southeast Asian precedent. Caveats on evidence: the main behavioural source is one university thesis; the obituary is admiring; the Dutch diary is an adversary's view and is not used for any rating. The thesis records that he first approached Sarekat Islam in 1915 as an investigator for the colonial police (reported to the lead as a complexity, not scored)."
+  }
+}

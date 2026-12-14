@@ -1,0 +1,128 @@
+{
+  "schemaVersion": "candidate_v1",
+  "processingVersion": "scoring_rubric_v1",
+  "slug": "margaret-e-knight",
+  "status": "portrait_pending",
+  "identity": {
+    "canonicalName": "Margaret E. Knight",
+    "aliases": ["Margaret Knight", "Mattie Knight", "Margaret Eloise Knight"],
+    "wikidataId": "Q431518",
+    "birthYear": 1838,
+    "deathYear": 1914,
+    "isLiving": false,
+    "era": "19th_century",
+    "nationalityCodes": ["US"],
+    "regionCode": "north_america"
+  },
+  "classification": {
+    "occupationIds": ["inventor", "entrepreneur"],
+    "fieldIds": ["engineering", "technology", "business"],
+    "impactDomains": ["technological", "industrial", "engineering", "innovation"],
+    "tagIds": ["innovator", "self_taught", "prolific"],
+    "archetypeIds": ["technical_innovator"],
+    "newTagProposals": []
+  },
+  "sources": [
+    {
+      "id": "src_knight_wikidata",
+      "kind": "wikidata",
+      "title": "Margaret E. Knight (Q431518), verified live via the Wikidata API (2026-12-13): English label 'Margaret E. Knight', description 'American inventor (1838-1914)', human, born 14 February 1838, died 12 October 1914, citizen of the United States, occupations inventor and one other; no Korean label or Korean Wikipedia article. Orientation only; not used as support for any row.",
+      "url": "https://www.wikidata.org/wiki/Q431518"
+    },
+    {
+      "id": "src_knight_nmah",
+      "kind": "institution",
+      "title": "National Museum of American History, Smithsonian Institution, 'Patent Model for Paper Bag Machine' (object record read in full). CANONICAL SIGNIFICANCE SOURCE: says she applied for a patent using this model of her machine that folded and pasted flat-bottomed paper bags, was granted patent 220925 in 1879 as an improvement on her earlier patent 116,842 of 1871, that her first patented invention was a paper-feeding machine (patent 109224, 1870), and that she held patents in paper-bag, shoe-manufacturing and rotary-engine work; says her concept is still used for today's paper grocery bag. A museum catalogue record: brief, and silent on her working methods.",
+      "url": "https://www.si.edu/object/nmah_214303"
+    },
+    {
+      "id": "src_knight_patent1870",
+      "kind": "archive",
+      "title": "US Patent 109,224, 'Improvement in paper-feeding machines' (Margaret E. Knight of Boston, Massachusetts, 15 November 1870), specification read via Google Patents: she describes the invention in her own words as a pneumatic paper-feeder (suction-tube mechanism for feeding paper sheets to a printing press). Primary document; confirms the first patent, its date and her residence, and says nothing about her motives or methods.",
+      "url": "https://patents.google.com/patent/US109224"
+    },
+    {
+      "id": "src_knight_asme",
+      "kind": "press",
+      "title": "Michael Abrams, 'Margaret Knight', ASME Topics and Resources, 23 May 2012 (read in full). The fullest account of her bag-machine work: a sketch within a month and a working wooden model within about half a year that cut, folded and glued bags and made over 1,000; an iron prototype built with a local machinist; refinement with two machinists in Boston; her patent application rejected because Charles Anan already held a patent; her suit against him won with witnesses from all three machine shops and years of drawings; later inventions (shoe-sole cutting machine, sleeve-valve engine and others); the New York Times of 19 October 1913 reporting her at 70 on her 89th invention. Says the story that Anan argued a woman could not have invented the machine is a myth. Independent engineering-society writer; also repeats the unverified claim that Queen Victoria decorated her (not used).",
+      "url": "https://asme.org/topics-resources/content/Margaret-Knight"
+    },
+    {
+      "id": "src_knight_nihf",
+      "kind": "award_body",
+      "title": "National Inventors Hall of Fame, 'Margaret E. Knight' inductee profile (read in full). Hall-of-fame copy: born in York, Maine; mill work from age 12 and a shuttle-restraint safety device that spread among mills without patent or pay; Columbia Paper Bag Company from 1867 and a working machine in 1868; Annan's interference with her design and her win with the original blueprints, patent granted 1871; co-founded the Eastern Paper Bag Company in Hartford; at least 26 inventions by her death. Repeats the claim that Annan said a woman could not understand the machine, which the ASME article calls a myth. Award-body praise, so used for dates and facts only.",
+      "url": "https://invent.org/inductees/margaret-e-knight"
+    },
+    {
+      "id": "src_knight_smithmag",
+      "kind": "press",
+      "title": "Ryan P. Smith, 'Margaret Knight bagged a valuable patent, at a time when few women held intellectual property', Smithsonian Magazine, 15 March 2018, updated 28 March 2019 (read in full). Draws on engineering historian Henry Petroski's article 'The Evolution of the Grocery Bag' (not read directly) and an NMAH curator: a childhood of kites and sleds, mill work at 12, a shuttle restraint before age 13, the Annan dispute settled by her blueprints and a costly legal fight, more than 20 patents, death with about 300 dollars, and the 1913 New York Times feature naming her. Notes that a photo first used was withdrawn because the woman shown was unlikely to be her. Popular magazine retelling; shares its sources with the ASME and hall-of-fame accounts.",
+      "url": "https://www.smithsonianmag.com/smithsonian-institution/meet-female-inventor-behind-mass-market-paper-bags-180968469/"
+    },
+    {
+      "id": "src_knight_lemelson",
+      "kind": "institution",
+      "title": "The Lemelson Foundation, 'Margaret Knight' (Women's History Month profile, February 2026; read in full). Short foundation profile: mill work at 12, the unpatented shuttle safety device, the folding machine developed while employed at a paper-bag factory, co-founding the Eastern Paper Bag Company, over 25 patents. Gives 1879 as the date of the bag patent, which conflicts with the patent record (1871 first patent, 1879 improvement); the date is not used.",
+      "url": "https://www.lemelson.org/?p=17121"
+    },
+    {
+      "id": "src_knight_ency",
+      "kind": "biography",
+      "title": "'Knight, Margaret (1838-1914)', Dictionary of Women Worldwide: 25,000 Women Through the Ages (Gale; read via Encyclopedia.com). Reference entry: born York, Maine, 14 February 1838, died Framingham, Massachusetts, 12 October 1914; raised in Manchester, New Hampshire; mostly self-taught; never married; at least 23 patents (window frames, engine improvements, shoe-sole cutting machines, paper-bag machinery). A one-paragraph reference entry; useful for the count and life dates only.",
+      "url": "https://encyclopedia.com/women/dictionaries-thesauruses-pictures-and-press-releases/knight-margaret-1838-1914"
+    }
+  ],
+  "rows": {
+    "persistence": {
+      "score": 64,
+      "confidence": 0.48,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_knight_asme, src_knight_nihf, src_knight_nmah, src_knight_smithmag | 1867-1913 | engineering-society article, hall-of-fame profile, museum record, magazine article] The bag machine went from sketch to wooden model to iron prototype to a refined version, she then fought the interference suit through to a patent in 1871, patented an improved machine in 1879 (museum record) and, per the 1913 New York Times report quoted by two outlets, was still working on new inventions in her seventies. The patents are documented by the museum and the patent office; the long working pattern comes from retellings of one family of accounts and a single press quotation. SELF-CALIBRATION (agent): lowered from 68 / 0.55 because the working-in-old-age claim rests on one 1913 newspaper line relayed twice."
+    },
+    "experimentation": {
+      "score": 62,
+      "confidence": 0.45,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_knight_asme, src_knight_nihf, src_knight_nmah | 1867-1879 | engineering-society article, hall-of-fame profile, museum record] ASME says she built a rough wooden crank-driven model that made over 1,000 bags, then an iron version with a machinist, then refined it with two more machinists; the museum record shows a second, improved machine patented in 1879. The build-and-improve sequence is plausible and consistent across the accounts, but the detailed steps come from one article's account of her court record, so the confidence is moderate. SOURCE-FAMILY CONCENTRATION: the prototype detail has one family behind it (ASME and the accounts that share its sources); lowered from 66 / 0.52."
+    },
+    "conflict_tolerance": {
+      "score": 58,
+      "confidence": 0.42,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_knight_asme, src_knight_nihf, src_knight_smithmag | 1870-1871 | engineering-society article, hall-of-fame profile, magazine article] Three accounts say that when her application was rejected because Charles Anan held a patent for the machine, she sued him and won with drawings and witnesses from the machine shops, and a magazine says she spent a large part of her money on counsel. The suit is documented in outline, but it is one episode retold by the same family of accounts, it was a defence of her own invention, and the sources disagree on what Anan argued. SOURCE-FAMILY CONCENTRATION: lowered from 62 / 0.50."
+    },
+    "cross_domain_range": {
+      "score": 60,
+      "confidence": 0.48,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_knight_nmah, src_knight_patent1870, src_knight_ency, src_knight_nihf | 1870-1914 | museum record, patent document, reference biography, hall-of-fame profile] Her patents covered paper feeding for printing presses (her own 1870 specification), paper-bag machinery, shoe-sole cutting, window frames and engine improvements according to the museum, reference entry and hall-of-fame profile. The spread across several industries is documented by patent records and agreed by three sources, but patent titles do not show how she moved between fields, and the total (23 to 26 or more) varies by source, so the score is moderate."
+    },
+    "proactive_agency": {
+      "score": 62,
+      "confidence": 0.48,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_knight_nihf, src_knight_asme, src_knight_patent1870, src_knight_nmah | 1867-1879 | hall-of-fame profile, engineering-society article, patent document, museum record] Rather than only working at the paper-bag company, she set out to build a machine for a problem she saw in its process, applied for patents in her own name from 1870 (her own specification, museum record), and after the 1871 patent co-founded the Eastern Paper Bag Company in Hartford (hall-of-fame profile; ASME names the company). The patents are documented; the motive and the company's details come from the same retellings."
+    }
+  },
+  "localization": {
+    "displayNames": {
+      "ko-KR": "마거릿 나이트"
+    }
+  },
+  "portrait": {
+    "status": "held",
+    "reason": "Only one captioned image exists: the Boston Sunday Post, 31 March 1912, p.45 halftone ('Miss Margaret E. Knight at work in her experimenting room'), whose only available copy is the NewspaperArchive.com scan on Wikimedia Commons. The 1912 US publication itself is public domain by age, but NewspaperArchive's terms of service (opened 2026-12-13 at newspaperarchive.com/terms/) state that its content 'belongs solely to us, even when it is in the public domain' and may be used only for personal non-commercial purposes; no holder, library or open archive offers an independent copy of the image, and the other photograph once circulated as Knight (Smithsonian Magazine's withdrawn image) is not reliable. Held under the reproduction-restriction rule; research kept."
+  },
+  "holdReason": "",
+  "provenance": {
+    "createdAt": "2026-12-13T00:00:00Z",
+    "updatedAt": "2026-12-13T00:00:00Z",
+    "processedBy": "agent",
+    "notes": "Stage B grade: plausible (Roster73 reserve, carried from R72); initial lead (Boston Sunday Post 1912 halftone via NewspaperArchive.com on Commons) did NOT survive: re-verified, caption names her and the image is clear, but the aggregator's terms (finally opened at /terms/) claim ownership of its content even when public domain and limit use to personal non-commercial; Commons, Internet Archive, Chronicling America and Smithsonian/Lemelson pages offer no independent copy (Smithsonian and Lemelson credit the same NewspaperArchive scan), so the portrait is HELD and the evidence work is complete. EVIDENCE: attribution limited_but_usable; the life is real and dated by patent records and a museum record, but the narrative detail (childhood shuttle device whose details are lost, the Annan suit, the wooden model, the 1913 quotation) comes from one family of secondary retellings (Petroski, Mac Donald and the 1913 New York Times report), not read directly (Smithsonian women's history blog and the Times returned 403; Petroski not opened). The ASME article calls the claim that Anan argued 'a woman could not invent it' a myth while the hall of fame and Smithsonian Magazine repeat it, so it is not carded. Queen Victoria decoration claim not carded. Sparse 5-row profile by design (no row for creative originality or planning: patents are documented, working methods are not). Korean name 마거릿 나이트 is a transliteration (no Korean Wikipedia article or Wikidata ko label); flagged for lead review. SELF-CALIBRATION: persistence, experimentation and conflict_tolerance lowered; nothing raised."
+  }
+}

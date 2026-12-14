@@ -1,0 +1,160 @@
+{
+  "schemaVersion": "candidate_v1",
+  "processingVersion": "scoring_rubric_v1",
+  "slug": "carl-christian-reindorf",
+  "status": "evidence_approved",
+  "identity": {
+    "canonicalName": "Carl Christian Reindorf",
+    "aliases": ["C. C. Reindorf", "Carl Reindorf"],
+    "wikidataId": "Q1037319",
+    "birthYear": 1834,
+    "deathYear": 1917,
+    "isLiving": false,
+    "era": "19th_century",
+    "nationalityCodes": ["GH"],
+    "regionCode": "sub_saharan_africa"
+  },
+  "classification": {
+    "occupationIds": ["historian", "religious_leader", "teacher"],
+    "fieldIds": ["history", "religion", "education"],
+    "impactDomains": ["historical", "literary", "educational"],
+    "tagIds": ["field_researcher", "cross_disciplinary", "independent"],
+    "archetypeIds": ["scholarly_specialist", "independent_creator"],
+    "newTagProposals": []
+  },
+  "sources": [
+    {
+      "id": "src_reindorf_wikidata",
+      "kind": "wikidata",
+      "title": "Carl Christian Reindorf (Q1037319), verified live via the Wikidata API: human, born 1834, died 1917. Orientation only; not used as support for any row.",
+      "url": "https://www.wikidata.org/wiki/Q1037319"
+    },
+    {
+      "id": "src_reindorf_jenkins",
+      "kind": "biography",
+      "title": "Paul Jenkins, 'Reindorf, Carl Christian', Dictionary of African Christian Biography (reproduced from the Biographical Dictionary of Christian Missions, 1998). CANONICAL SIGNIFICANCE SOURCE: first African to publish a full-length Western-style history of a region of Africa; notes family records of respected healing and a Basel Mission archive picture of a pastor able to take an independent line.",
+      "url": "https://dacb.org/stories/ghana/reindorf2-carl/"
+    },
+    {
+      "id": "src_reindorf_ofosu",
+      "kind": "biography",
+      "title": "L. H. Ofosu-Appiah, 'Reindorf, Carl Christian', Encyclopaedia Africana Dictionary of African Biography, reprinted in the Dictionary of African Christian Biography: detailed life as trader, catechist, teacher, farmer, wartime surgeon, pastor and historian.",
+      "url": "https://dacb.org/stories/ghana/reindorf3-carl/"
+    },
+    {
+      "id": "src_reindorf_dacb",
+      "kind": "biography",
+      "title": "'Reindorf, Carl Christian', short biography in the Dictionary of African Christian Biography.",
+      "url": "https://dacb.org/stories/ghana/reindorf-carl/"
+    },
+    {
+      "id": "src_reindorf_preface",
+      "kind": "archive",
+      "title": "C. C. Reindorf, preface (dated Christiansborg, 1889) to 'History of the Gold Coast and Asante' (Basel, 1895): the author's own account of his purpose and method.",
+      "url": "https://archive.org/details/historyofgoldcoa00rein"
+    },
+    {
+      "id": "src_reindorf_christaller",
+      "kind": "archive",
+      "title": "J. G. Christaller, 'Prefatory Remarks of the author's friend who carried the work through the press', in Reindorf's 'History of the Gold Coast and Asante' (Basel, 1895): the difficulty of getting the book printed and the revision of the manuscript.",
+      "url": "https://archive.org/details/historyofgoldcoa00rein"
+    },
+    {
+      "id": "src_reindorf_historyinafrica",
+      "kind": "institution",
+      "title": "'Examining text sediments', History in Africa (Cambridge University Press), on the annotated edition of Reindorf's History (opening extract only read; full text not accessed): Ga manuscripts in Basel and written and oral sources.",
+      "url": "https://www.cambridge.org/core/journals/history-in-africa/article/examining-text-sedimentscommending-a-pioneer-historian-as-an-african-herodotus-on-the-making-of-the-new-annotated-edition-of-cc-reindorfs-history-of-the-gold-coast-and-asante1/ADCDBFAD195A4EEFABD4E81255C58D15"
+    }
+  ],
+  "rows": {
+    "persistence": {
+      "score": 72,
+      "confidence": 0.58,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_reindorf_preface, src_reindorf_christaller, src_reindorf_jenkins | 1860-1895 | author's preface, friend's remarks, reference biography] He collected and compared traditions over many years, finished the book in 1889 despite elders at first withholding information, and kept seeking a printer after printing at home was impossible and attempts in England failed."
+    },
+    "curiosity": {
+      "score": 72,
+      "confidence": 0.55,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_reindorf_preface, src_reindorf_jenkins | 1860-1889 | author's preface, reference biography] He describes learning traditions from his grandmother, a strong wish to complete them, and gathering material from more than two hundred people of both sexes. The detail is essentially his own account, which the biography repeats."
+    },
+    "cross_domain_range": {
+      "score": 76,
+      "confidence": 0.64,
+      "evidenceType": "documented",
+      "impact": "advantage",
+      "rationale": "[src_reindorf_ofosu, src_reindorf_dacb, src_reindorf_jenkins | 1850-1912 | reference biographies] Sustained work as catechist, teacher and pastor, farmer with a coffee plantation, healer who also served as an assistant surgeon in local wars, Ga hymn writer and Bible reviser, and historian."
+    },
+    "proactive_agency": {
+      "score": 64,
+      "confidence": 0.5,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_reindorf_ofosu, src_reindorf_dacb | 1862-1893 | reference biographies] He started a school at Mayera and paid boys' costs to draw them to it, set up a coffee plantation and began mission work in Accra town. Several of these were also tasks of a church post, so the personal initiative is only partly separable."
+    },
+    "independent_thinking": {
+      "score": 64,
+      "confidence": 0.48,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_reindorf_jenkins, src_reindorf_preface, src_reindorf_ofosu | 1846-1895 | reference biographies, author's preface] The mission archive suggests he could state an independent line against missionaries; he argued that his country's history needed writing by someone with access to its traditions; as a youth he left a school over the way a language was taught."
+    },
+    "impact_motivation": {
+      "score": 64,
+      "confidence": 0.48,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_reindorf_preface, src_reindorf_ofosu | 1889-1912 | author's preface, reference biography] He states that the book was meant to get his countrymen studying and collecting their history, and he later returned to work on the Ga Bible. The purpose is largely his own statement."
+    },
+    "analytical_rigor": {
+      "score": 60,
+      "confidence": 0.44,
+      "evidenceType": "inference",
+      "impact": "advantage",
+      "rationale": "[src_reindorf_preface, src_reindorf_historyinafrica | 1889 | author's preface, journal article extract] He says he compared the traditions to reach the truth, used European published accounts and manuscripts, and states which regions and records he could not cover. No independent assessment of the method was read in full."
+    },
+    "resourcefulness": {
+      "score": 58,
+      "confidence": 0.42,
+      "evidenceType": "inference",
+      "impact": "advantage",
+      "rationale": "[src_reindorf_preface, src_reindorf_christaller | 1864-1895 | author's preface, friend's remarks] Without access to government records, he combined oral accounts, borrowed manuscripts and translated German works, and obtained printing through friends in Basel."
+    },
+    "collaboration": {
+      "score": 54,
+      "confidence": 0.4,
+      "evidenceType": "inference",
+      "impact": "advantage",
+      "rationale": "[src_reindorf_preface, src_reindorf_christaller | 1889-1895 | author's preface, friend's remarks] He invited readers to correct and extend his work, said no one person could complete it, and relied on colleagues for translation and revision."
+    }
+  },
+  "localization": {
+    "displayNames": {
+      "ko-KR": "카를 크리스티안 라인도르프"
+    }
+  },
+  "portrait": {
+    "status": "found",
+    "url": "/portraits/carl-christian-reindorf-unknown-1895.jpg",
+    "width": 680,
+    "height": 1027,
+    "source": "Oval photographic portrait (photographer not named) on the title page of C. C. Reindorf, History of the Gold Coast and Asante (Basel: printed for the author, 1895), directly under the printed author name; Brandeis University Libraries copy scanned by the Internet Archive. Cropped from the title page, not upscaled.",
+    "license": "Presumed public domain: published in 1895 (before 1931 for the United States); photographer uncredited, so the position elsewhere is inferred from age and is not a conclusive determination.",
+    "licenseUrl": "https://archive.org/details/historyofgoldcoa00rein",
+    "attribution": "Photographer unknown; title page of C. C. Reindorf, History of the Gold Coast and Asante (1895); Brandeis University Libraries copy via the Internet Archive",
+    "attributionUrl": "https://archive.org/details/historyofgoldcoa00rein/page/n4",
+    "creator": "Unknown photographer",
+    "date": "by 1895 (published 1895)",
+    "kind": "likeness",
+    "sourcePageUrl": "https://archive.org/details/historyofgoldcoa00rein/page/n4"
+  },
+  "provenance": {
+    "createdAt": "2026-12-07T00:00:00Z",
+    "updatedAt": "2026-12-07T00:00:00Z",
+    "processedBy": "agent",
+    "notes": "Portrait preflight STRONG; lead survived. Title page viewed. IA item metadata says NOT_IN_COPYRIGHT; scanning library terms page not opened. Sparse profile: behavioural detail rests heavily on the author's preface and three short dictionary biographies. Scholarly literature (Hauser-Renner, Jenkins articles, Doortmont and Jenkins volume) was not read in full. Birthplace and exact dates vary between pages and are not carded. Korean name is a transliteration."
+  }
+}

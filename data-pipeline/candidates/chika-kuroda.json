@@ -1,0 +1,197 @@
+{
+  "schemaVersion": "candidate_v1",
+  "processingVersion": "scoring_rubric_v1",
+  "slug": "chika-kuroda",
+  "status": "evidence_approved",
+  "identity": {
+    "canonicalName": "Chika Kuroda",
+    "aliases": [
+      "Kuroda Chika",
+      "黒田チカ"
+    ],
+    "wikidataId": "Q11678556",
+    "birthYear": 1884,
+    "deathYear": 1968,
+    "isLiving": false,
+    "era": "20th_century",
+    "nationalityCodes": [
+      "JP"
+    ],
+    "regionCode": "east_asia"
+  },
+  "classification": {
+    "occupationIds": [
+      "chemist",
+      "professor"
+    ],
+    "fieldIds": [
+      "chemistry",
+      "education"
+    ],
+    "impactDomains": [
+      "scientific",
+      "educational"
+    ],
+    "tagIds": [
+      "sustained_excellence",
+      "specialist",
+      "mentor",
+      "detail_oriented"
+    ],
+    "archetypeIds": [
+      "scientific_explorer",
+      "scholarly_specialist"
+    ],
+    "newTagProposals": []
+  },
+  "sources": [
+    {
+      "id": "src_kurodac_wikidata",
+      "kind": "wikidata",
+      "title": "Chika Kuroda (Q11678556), checked through the Wikidata API: human, born 24 March 1884, died 8 November 1968. Orientation only.",
+      "url": "https://www.wikidata.org/wiki/Q11678556"
+    },
+    {
+      "id": "src_kurodac_ndl",
+      "kind": "institution",
+      "title": "National Diet Library, Portraits of Modern Japanese Historical Figures: Kuroda Chika",
+      "url": "https://www.ndl.go.jp/portrait/e/datas/6472.html"
+    },
+    {
+      "id": "src_kurodac_maeda",
+      "kind": "biography",
+      "title": "Maeda Koko, The life and research of Professor Kuroda Chika (Ochanomizu University, 1986), by a former student and junior colleague",
+      "url": "https://www.sci.ocha.ac.jp/chemHP/ouca/archives/kurodachika.pdf"
+    },
+    {
+      "id": "src_kurodac_siderer",
+      "kind": "institution",
+      "title": "Yona Siderer, Kuroda Chika (1884-1968): Pioneer Woman Chemist in Twentieth Century Japan, Substantia 7(1), 2023",
+      "url": "https://riviste.fupress.net/index.php/subs/article/download/1792/1296/14528"
+    },
+    {
+      "id": "src_kurodac_ocha",
+      "kind": "institution",
+      "title": "Ochanomizu University Library History Museum: Chika Kuroda",
+      "url": "https://www.lib.ocha.ac.jp/en/06/kuroda_chika.html"
+    },
+    {
+      "id": "src_kurodac_cv",
+      "kind": "press",
+      "title": "ChemistryViews: Chika Kuroda, the pioneering female chemist in Japan",
+      "url": "https://www.chemistryviews.org/?p=74434"
+    }
+  ],
+  "rows": {
+    "persistence": {
+      "score": 80,
+      "confidence": 0.7,
+      "evidenceType": "documented",
+      "impact": "advantage",
+      "rationale": "[src_kurodac_maeda, src_kurodac_siderer, src_kurodac_ocha | 1916-1967 | biography by a former student, history journal, university museum] She spent years on pigments that resisted crystallisation, about five on the safflower red alone, and kept working at the institute laboratory long after retiring from her professorship."
+    },
+    "curiosity": {
+      "score": 74,
+      "confidence": 0.62,
+      "evidenceType": "documented",
+      "impact": "advantage",
+      "rationale": "[src_kurodac_maeda, src_kurodac_siderer | 1902-1960s | biography by a former student, history journal] Her subjects ran from gromwell root and safflower to dayflower, food plants, sea urchin spines and onion skins, and she wrote of being drawn on by the joy of finding what she had not yet seen."
+    },
+    "mastery_orientation": {
+      "score": 74,
+      "confidence": 0.6,
+      "evidenceType": "documented",
+      "impact": "advantage",
+      "rationale": "[src_kurodac_maeda, src_kurodac_siderer | 1916-1923 | biography by a former student, history journal] She taught herself semi-micro elemental analysis by practising on about forty known compounds and went on to further research at Oxford."
+    },
+    "experimentation": {
+      "score": 72,
+      "confidence": 0.58,
+      "evidenceType": "documented",
+      "impact": "advantage",
+      "rationale": "[src_kurodac_maeda, src_kurodac_ocha | 1916-1953 | biography by a former student, university museum] She developed new extraction and crystallisation procedures after repeated failures and moved a laboratory finding on onion skins into trial production."
+    },
+    "deep_focus": {
+      "score": 72,
+      "confidence": 0.52,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_kurodac_maeda, src_kurodac_siderer | 1918-1967 | biography by a former student, history journal] Natural pigments remained her line of work for about half a century; Maeda, who knew her, writes that research came first in her life."
+    },
+    "resourcefulness": {
+      "score": 68,
+      "confidence": 0.52,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_kurodac_maeda | 1916-1953 | biography by a former student] With wartime imports of microbalances cut off, she had a Japanese maker attempt a semi-micro balance and found help to pay for it; she also ran a methane digester at home for cooking gas. One account."
+    },
+    "detail_orientation": {
+      "score": 66,
+      "confidence": 0.5,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_kurodac_maeda | 1950s | biography by a former student] Maeda, who prepared her lecture demonstrations, recalls that she kept small labelled portions from each stage and insisted on labels written in ink that would not fade. A single witness."
+    },
+    "discipline": {
+      "score": 68,
+      "confidence": 0.5,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_kurodac_maeda, src_kurodac_siderer | 1924-1967 | biography by a former student, history journal] She combined a teaching post with research at the institute for decades, which Maeda describes as daily attendance at a small laboratory."
+    },
+    "collaboration": {
+      "score": 62,
+      "confidence": 0.5,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_kurodac_siderer, src_kurodac_maeda | 1918-1967 | history journal, biography by a former student] She published with Majima and Perkin and later with a series of women co-authors whom she trained."
+    },
+    "impact_motivation": {
+      "score": 64,
+      "confidence": 0.48,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_kurodac_siderer, src_kurodac_maeda | 1952-1957 | history journal, biography by a former student] She and the biologist Yasui Kono gave their retirement gifts to found a scholarship for women researchers, and she wrote of her happiness that the onion-skin medicine would be useful to many people."
+    },
+    "proactive_agency": {
+      "score": 62,
+      "confidence": 0.46,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_kurodac_maeda, src_kurodac_siderer | 1913-1953 | biography by a former student, history journal] She named natural pigments as the subject she wanted to study and drove the onion project into manufacture, though her teachers prompted her university application."
+    },
+    "adaptability": {
+      "score": 60,
+      "confidence": 0.42,
+      "evidenceType": "inference",
+      "impact": "advantage",
+      "rationale": "[src_kurodac_maeda, src_kurodac_siderer | 1923-1945 | biography by a former student, history journal] After the 1923 earthquake wrecked her school she moved her research to the institute, and under wartime shortage turned to a waste material."
+    }
+  },
+  "localization": {
+    "displayNames": {
+      "ko-KR": "구로다 지카"
+    }
+  },
+  "portrait": {
+    "status": "found",
+    "url": "/portraits/chika-kuroda-unknown-1937.jpg",
+    "width": 400,
+    "height": 533,
+    "source": "Photograph of Kuroda Chika in a laboratory (photographer not named) reproduced in Nagashima Yuzuru, Onna hakase retsuden (Lives of Women Doctors), 1937 (National Diet Library item 1230336), shown on the library's site 'Portraits of Modern Japanese Historical Figures'. Cropped from the site's 647 x 637 pixel file; not resized or upscaled.",
+    "license": "Presumed public domain: the National Diet Library states that all images in this digital exhibition are in the public domain and reusable, with the source cited; printed in Japan in 1937 (pre-1957 Japanese photograph, expired in Japan before 1996, so treated as not restored in the United States). Photographer not named.",
+    "licenseUrl": "https://www.ndl.go.jp/portrait/e/about",
+    "attribution": "Photograph of Kuroda Chika, from Onna hakase retsuden (1937), cropped. Source: National Diet Library, Japan, Portraits of Modern Japanese Historical Figures.",
+    "attributionUrl": "https://www.ndl.go.jp/portrait/e/datas/6472.html",
+    "creator": "Unknown photographer",
+    "date": "1937 (publication)",
+    "kind": "likeness",
+    "sourcePageUrl": "https://www.ndl.go.jp/portrait/e/datas/6472.html"
+  },
+  "provenance": {
+    "createdAt": "2026-12-07T00:00:00Z",
+    "updatedAt": "2026-12-07T00:00:00Z",
+    "processedBy": "agent",
+    "notes": "portrait_preflight: STRONG; lead 6472_2 survived (the discovery route's 6472_1 comes from a 1978 book and was not used). Sitter identity rests on the NDL person page. Caveats: both substantive biographies lean on Kuroda's own memoir essays; her shikonin and carthamin structures were later revised."
+  }
+}

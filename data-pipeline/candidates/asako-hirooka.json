@@ -1,0 +1,191 @@
+{
+  "schemaVersion": "candidate_v1",
+  "processingVersion": "scoring_rubric_v1",
+  "slug": "asako-hirooka",
+  "status": "evidence_approved",
+  "identity": {
+    "canonicalName": "Asako Hirooka",
+    "aliases": ["Hirooka Asako", "広岡浅子"],
+    "wikidataId": "Q18011700",
+    "birthYear": 1849,
+    "deathYear": 1919,
+    "isLiving": false,
+    "era": "19th_century",
+    "nationalityCodes": ["JP"],
+    "regionCode": "east_asia"
+  },
+  "classification": {
+    "occupationIds": ["entrepreneur", "philanthropist"],
+    "fieldIds": ["business", "education", "social_reform"],
+    "impactDomains": ["entrepreneurial", "industrial", "educational", "social"],
+    "tagIds": ["founder", "self_taught", "leader", "advocate"],
+    "archetypeIds": ["entrepreneurial_builder", "institution_builder"],
+    "newTagProposals": []
+  },
+  "sources": [
+    {
+      "id": "src_asako_wikidata",
+      "kind": "wikidata",
+      "title": "Hirooka Asako (Q18011700), checked through the Wikidata API: human, born 18 October 1849, died 14 January 1919. Orientation only.",
+      "url": "https://www.wikidata.org/wiki/Q18011700"
+    },
+    {
+      "id": "src_asako_ndl",
+      "kind": "institution",
+      "title": "National Diet Library, Portraits of Modern Japanese Historical Figures: Hirooka Asako",
+      "url": "https://www.ndl.go.jp/portrait/e/datas/6003.html"
+    },
+    {
+      "id": "src_asako_jwu40",
+      "kind": "biography",
+      "title": "Forty-Year History of Japan Women's College (Nihon Joshi Daigakko yonjunenshi, 1942): founding account and memorial biography of Hirooka Asako (National Diet Library digitised text)",
+      "url": "https://dl.ndl.go.jp/pid/1142385"
+    },
+    {
+      "id": "src_asako_zaikai",
+      "kind": "biography",
+      "title": "Zaikai bukko ketsubutsu den (Lives of Departed Business Leaders), Jitsugyo no Sekaisha, 1936: entry on Hirooka Asako",
+      "url": "https://dl.ndl.go.jp/pid/1228946"
+    },
+    {
+      "id": "src_asako_yamamuro",
+      "kind": "archive",
+      "title": "Yamamuro Gunpei, Christianity and the Japanese (Kirisutokyo to Nihonjin, 1920): the author's first-hand account of his exchange with Hirooka Asako",
+      "url": "https://dl.ndl.go.jp/pid/963226"
+    },
+    {
+      "id": "src_asako_katagiri",
+      "kind": "institution",
+      "title": "Katagiri Yoshio, Naruse Jinzo at the most difficult period: from returning home to the foundation of Japan Women's University (Japan Women's University repository)",
+      "url": "https://jwu.repo.nii.ac.jp/record/3114/files/11%20%E4%BA%BA%E9%96%93%E7%A0%94%E7%A9%B655%20%E8%AB%96%E6%96%87%20%E7%89%87%E6%A1%90%E5%85%88%E7%94%9F.pdf"
+    },
+    {
+      "id": "src_asako_jjs",
+      "kind": "institution",
+      "title": "Garrett L. Washington and Alexandre Roy, A Businesswoman in Meiji Japan, Journal of Japanese Studies 52(2), 2026 (abstract only was read)",
+      "url": "https://www.citedrive.com/en/discovery/a-businesswoman-in-meiji-japan/"
+    },
+    {
+      "id": "src_asako_ct",
+      "kind": "press",
+      "title": "Christian Today Japan, report on the Naruse Memorial Hall exhibition about Hirooka Asako (14 March 2016)",
+      "url": "https://www.christiantoday.co.jp/articles/19821/20160314/nhk-asagakita-hirooka-asako.htm"
+    },
+    {
+      "id": "src_asako_jikihitsu",
+      "kind": "institution",
+      "title": "National Diet Library handwriting exhibition: Hirooka Asako's 1908 letter about a go match",
+      "url": "https://www.ndl.go.jp/jikihitsu/part2/s6_1"
+    }
+  ],
+  "rows": {
+    "proactive_agency": {
+      "score": 78,
+      "confidence": 0.7,
+      "evidenceType": "documented",
+      "impact": "advantage",
+      "rationale": "[src_asako_jwu40, src_asako_zaikai, src_asako_jjs, src_asako_ndl | 1868-1904 | college history, business biography, journal abstract, national library] After the Meiji upheaval she herself took up the family's banking and mine supervision, in a household where the business had been left to managers; the journal abstract reports that she played a leading role in developing and managing the Uruno coal mine."
+    },
+    "impact_motivation": {
+      "score": 76,
+      "confidence": 0.68,
+      "evidenceType": "documented",
+      "impact": "advantage",
+      "rationale": "[src_asako_jwu40, src_asako_katagiri, src_asako_ct | 1896-1919 | college history, scholarly article, press] She put up 5,000 yen early in the campaign for a women's college, sought other backers, arranged the Mitsui family's help with the Mejiro site and kept visiting and encouraging students after it opened. The accounts all descend from the college's own records."
+    },
+    "risk_tolerance": {
+      "score": 74,
+      "confidence": 0.6,
+      "evidenceType": "documented",
+      "impact": "dual_edged",
+      "rationale": "[src_asako_jwu40, src_asako_zaikai, src_asako_jjs | 1880s-1901 | college history, business biography, journal abstract] With one other backer she undertook to carry the cost of the college campaign if it failed, and she took on a struggling coal mine. A 1936 business biography adds that she at times lived among the miners and carried a pistol while directing them; that story has a single traced origin here."
+    },
+    "resourcefulness": {
+      "score": 72,
+      "confidence": 0.6,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_asako_jjs, src_asako_katagiri, src_asako_jwu40 | 1884-1901 | journal abstract, scholarly article, college history] The journal abstract says she drew on family and professional networks and direct management to turn the mine around; for the college she used her birth family's ties to help obtain land and recruit supporters."
+    },
+    "cross_domain_range": {
+      "score": 70,
+      "confidence": 0.64,
+      "evidenceType": "documented",
+      "impact": "advantage",
+      "rationale": "[src_asako_ndl, src_asako_zaikai, src_asako_yamamuro | 1884-1919 | national library, business biography, first-hand account] Her activity ran across coal mining, banking, life insurance, women's higher education, relief work and, late in life, religious speaking."
+    },
+    "leadership_drive": {
+      "score": 70,
+      "confidence": 0.58,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_asako_jwu40, src_asako_zaikai | 1884-1910s | college history, business biography] She directed mine operations, served on the college's founding committee, supervised students strictly at its summer dormitory and initiated a support body for the alumnae association."
+    },
+    "persistence": {
+      "score": 68,
+      "confidence": 0.5,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_asako_jjs, src_asako_jwu40 | 1884-1901 | journal abstract, college history] The abstract credits her determination in turning a failing mine project into a profitable one, and the college history shows support sustained through a slow campaign. The full article was not read."
+    },
+    "belief_updating": {
+      "score": 65,
+      "confidence": 0.52,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_asako_jwu40, src_asako_ct, src_asako_yamamuro | 1896-1910s | college history, press, first-hand account] She did not endorse Naruse at their first meeting, then committed after reading his book; late in life, Yamamuro records, she asked his judgement on a spiritual difficulty and accepted his rebuke that her go playing was getting in the way."
+    },
+    "independent_thinking": {
+      "score": 68,
+      "confidence": 0.5,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_asako_ct, src_asako_jwu40, src_asako_zaikai | 1860s-1900s | press, college history, business biography] She is reported to have read boys' texts despite a household ban and later stepped into business roles not expected of a merchant's wife. The childhood account goes back to her own recollections."
+    },
+    "curiosity": {
+      "score": 60,
+      "confidence": 0.4,
+      "evidenceType": "inference",
+      "impact": "advantage",
+      "rationale": "[src_asako_jwu40, src_asako_yamamuro, src_asako_jikihitsu | 1867-1910s | college history, first-hand account, letter] She taught herself arithmetic and bookkeeping, took up the study of religious philosophy late in life and followed go closely. The self-teaching account is likely drawn from her own telling."
+    },
+    "planning_orientation": {
+      "score": 58,
+      "confidence": 0.38,
+      "evidenceType": "inference",
+      "impact": "advantage",
+      "rationale": "[src_asako_jwu40 | 1867-1868 | college history] The college history says she studied bookkeeping at night against the chance that the family fortune might decline. A single account, probably resting on her own recollection."
+    },
+    "persuasiveness": {
+      "score": 62,
+      "confidence": 0.42,
+      "evidenceType": "inference",
+      "impact": "advantage",
+      "rationale": "[src_asako_jwu40, src_asako_katagiri | 1896-1901 | college history, scholarly article] She personally solicited support and widened the circle of backers; the sources do not show how much any given person was moved by her own argument."
+    }
+  },
+  "localization": {
+    "displayNames": {"ko-KR": "히로오카 아사코"}
+  },
+  "portrait": {
+    "status": "found",
+    "url": "/portraits/asako-hirooka-unknown-1916.jpg",
+    "width": 549,
+    "height": 697,
+    "source": "Oval portrait photograph of Hirooka Asako printed in Fujin Shuho vol. 2 no. 9 (February 1916; National Diet Library item 1580442), shown on the library's site 'Portraits of Modern Japanese Historical Figures'. The site's 549 x 697 pixel file is used as is.",
+    "license": "Presumed public domain: the National Diet Library states that all images in this digital exhibition are in the public domain and reusable, with the source cited; printed in Japan in 1916 (pre-1957 Japanese photograph; published before 1931 for the United States). Photographer not named.",
+    "licenseUrl": "https://www.ndl.go.jp/portrait/e/about",
+    "attribution": "Portrait of Hirooka Asako, from Fujin Shuho (1916). Source: National Diet Library, Japan, Portraits of Modern Japanese Historical Figures.",
+    "attributionUrl": "https://www.ndl.go.jp/portrait/e/datas/6003.html",
+    "creator": "Unknown photographer",
+    "date": "1916",
+    "kind": "likeness",
+    "sourcePageUrl": "https://www.ndl.go.jp/portrait/e/datas/6003.html"
+  },
+  "provenance": {
+    "createdAt": "2026-12-07T00:00:00Z",
+    "updatedAt": "2026-12-07T00:00:00Z",
+    "processedBy": "agent",
+    "notes": "portrait_preflight: STRONG; the primary lead (6003_4, a dark profile view from her 1918 book) was verified but replaced by the preflight fallback 6003_1 (1916 magazine, frontal face). Sitter identity rests on the NDL person page. Caveats: the 1916 periodical item carries no item-level rights code (the exhibition-wide statement is the basis); several business anecdotes (night study, the pistol at the mine) rest on single or self-derived accounts; the Journal of Japanese Studies article was read as an abstract only."
+  }
+}

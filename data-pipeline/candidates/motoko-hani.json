@@ -1,0 +1,175 @@
+{
+  "schemaVersion": "candidate_v1",
+  "processingVersion": "scoring_rubric_v1",
+  "slug": "motoko-hani",
+  "status": "evidence_approved",
+  "identity": {
+    "canonicalName": "Motoko Hani",
+    "aliases": [
+      "Hani Motoko",
+      "Matsuoka Motoko",
+      "羽仁もと子"
+    ],
+    "wikidataId": "Q19560685",
+    "birthYear": 1873,
+    "deathYear": 1957,
+    "isLiving": false,
+    "era": "20th_century",
+    "nationalityCodes": [
+      "JP"
+    ],
+    "regionCode": "east_asia"
+  },
+  "classification": {
+    "occupationIds": [
+      "educator",
+      "journalist",
+      "editor"
+    ],
+    "fieldIds": [
+      "education",
+      "journalism"
+    ],
+    "impactDomains": [
+      "educational",
+      "social",
+      "cultural"
+    ],
+    "tagIds": [
+      "founder",
+      "organizer",
+      "communicator"
+    ],
+    "archetypeIds": [
+      "institution_builder"
+    ],
+    "newTagProposals": []
+  },
+  "sources": [
+    {
+      "id": "src_hanim_wikidata",
+      "kind": "wikidata",
+      "title": "Motoko Hani (Q19560685): Japanese educator and journalist, 1873-1957. Identity orientation only.",
+      "url": "https://www.wikidata.org/wiki/Q19560685"
+    },
+    {
+      "id": "src_hanim_ndl",
+      "kind": "institution",
+      "title": "National Diet Library, Japan, 'HANI Motoko', Portraits of Modern Japanese Historical Figures (English and Japanese short biographies).",
+      "url": "https://www.ndl.go.jp/portrait/e/datas/6008"
+    },
+    {
+      "id": "src_hanim_murakami_youth",
+      "kind": "institution",
+      "title": "Murakami Tami, 'Christianity and Freedom of Jiyu Gakuen in 1921-1930s (1)', Bulletin of Jiyu Gakuen College of Liberal Arts, vol. 5, 2020 (in Japanese; includes a former newspaper colleague's recollection).",
+      "url": "https://www.jstage.jst.go.jp/article/jiyu/5/1/5_22/_pdf/-char/ja"
+    },
+    {
+      "id": "src_hanim_murakami_war1",
+      "kind": "institution",
+      "title": "Murakami Tami, 'Education of Wartime Jiyu Gakuen (1): Survival Efforts as Miscellaneous Educational Institution', Bulletin of Jiyu Gakuen College of Liberal Arts, vol. 6, 2021 (in Japanese).",
+      "url": "https://www.jiyu.ac.jp/documents/pdf/s2021/6_76.pdf"
+    },
+    {
+      "id": "src_hanim_murakami_war2",
+      "kind": "institution",
+      "title": "Murakami Tami, 'Education of Wartime Jiyu Gakuen (2): Living Education in Wartime', Bulletin of Jiyu Gakuen College of Liberal Arts, vol. 6, 2021 (in Japanese).",
+      "url": "https://www.jiyu.ac.jp/documents/pdf/s2021/6_91.pdf"
+    },
+    {
+      "id": "src_hanim_endo",
+      "kind": "institution",
+      "title": "Endo Kuniko, 'Development of the Settlements for Rural Communities with Jiyu Gakuen, Zenkoku Tomo-no-kai and Fujin no Tomo', Bulletin of Jiyu Gakuen College of Liberal Arts, vol. 6, 2021 (in Japanese).",
+      "url": "https://www.jiyu.ac.jp/documents/pdf/s2021/6_129.pdf"
+    },
+    {
+      "id": "src_hanim_fukuhara",
+      "kind": "institution",
+      "title": "Fukuhara Mitsuru, 'Christian social work and the Hani couple's ideal society: Fujin no Tomo in the early 1930s', Studies in Christian Education no. 31, Rikkyo University repository (in Japanese).",
+      "url": "https://rikkyo.repo.nii.ac.jp/record/21157/files/AN10252073_31_04.pdf"
+    },
+    {
+      "id": "src_hanim_yamamoto",
+      "kind": "institution",
+      "title": "Yamamoto Issei, 'The Role of a Child Care Giver on Civil Life Education: A case study on Jiyu Gakuen Peking Life School', Bulletin of Ueda Women's Junior College no. 40, 2017 (in Japanese).",
+      "url": "https://uedawjc.repo.nii.ac.jp/record/1694/files/ueda_kiyo_40_05.pdf"
+    }
+  ],
+  "rows": {
+    "proactive_agency": {
+      "score": 78,
+      "confidence": 0.66,
+      "evidenceType": "documented",
+      "impact": "advantage",
+      "rationale": "[src_hanim_endo, src_hanim_fukuhara, src_hanim_murakami_youth, src_hanim_yamamoto, src_hanim_ndl | 1897-1938 | institutional research, university research, library biography] Across four decades she repeatedly started things: she moved from proofreading into reporting, co-founded magazines and a school, called for readers' groups in 1927, proposed in December 1934 that members help famine-struck Tohoku villages, and set up a school in Beijing in 1938. The school and magazines were shared with Hani Yoshikazu."
+    },
+    "impact_motivation": {
+      "score": 74,
+      "confidence": 0.6,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_hanim_fukuhara, src_hanim_endo | 1931-1938 | university research, institutional research] Both studies show her tying school, magazine and readers' groups to a stated aim of remaking society from the household up, including travelling household-rationalisation exhibitions and rural relief in Tohoku. Her aims are partly known from her own words quoted by the authors."
+    },
+    "leadership_drive": {
+      "score": 72,
+      "confidence": 0.6,
+      "evidenceType": "documented",
+      "impact": "advantage",
+      "rationale": "[src_hanim_endo, src_hanim_fukuhara, src_hanim_murakami_war2 | 1921-1945 | institutional research, university research] She headed the school, put proposals to graduates and readers' groups that they then carried out, addressed them at assemblies and international education conferences, and led morning gatherings through the war years."
+    },
+    "independent_thinking": {
+      "score": 68,
+      "confidence": 0.52,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_hanim_ndl, src_hanim_fukuhara, src_hanim_murakami_war1 | 1921-1937 | library biography, university research, institutional research] She ran a girls' school outside the Education Ministry's school ordinance on her own idea that daily living is education, and presented it as a distinct approach at conferences. It belonged to a wider free-education movement, which limits the score."
+    },
+    "planning_orientation": {
+      "score": 66,
+      "confidence": 0.5,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_hanim_endo, src_hanim_fukuhara | 1931-1935 | institutional research, university research] The programmes under her direction treated time, labour, possessions and household money as things to be planned, and the 1935 Tohoku appeal set out a staged path from children's clothing to the ordering of the home."
+    },
+    "collaboration": {
+      "score": 64,
+      "confidence": 0.48,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_hanim_endo, src_hanim_fukuhara | 1927-1935 | institutional research, university research] Her work was organised through partnership with her husband and through graduates and readers' groups; when a young member proposed surveying poor villages, she backed it and the national association supported it."
+    },
+    "conflict_tolerance": {
+      "score": 62,
+      "confidence": 0.42,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_hanim_murakami_war1 | 1943-1944 | institutional research] Officials repeatedly asked the school to change the word 'freedom' in its name; later accounts by participants say she went to the ministries to explain her position and said she would close the school rather than rename it. The same study shows accommodation on other points."
+    }
+  },
+  "localization": {
+    "displayNames": {
+      "ko-KR": "하니 모토코"
+    }
+  },
+  "portrait": {
+    "status": "found",
+    "url": "/portraits/motoko-hani-tamura-1953.jpg",
+    "width": 750,
+    "height": 1000,
+    "source": "Photograph of Motoko Hani by Tamura Shigeru reproduced in Gendai Nihon no Hyakunin (Tokyo: Bungei Shunju Shinsha, 1953), NDL Digital Collections item 2996545, frame 81, shown on the National Diet Library site 'Portraits of Modern Japanese Historical Figures' (file 6008_5.jpg, 2325 x 4035). Cropped to head and upper body and downscaled to 750 x 1000; no upscaling.",
+    "license": "Treated as public domain, not a conclusive determination: photograph published in Japan in 1953 (Japanese protection for photographs of that period is understood to have expired before 1996, so not restored in the United States), and the National Diet Library states that all images in this exhibition are in the public domain and reusable, including commercially, with the source cited",
+    "licenseUrl": "https://www.ndl.go.jp/portrait/e/about",
+    "attribution": "Photo by Tamura Shigeru (1953). Source: Portraits of Modern Japanese Historical Figures, National Diet Library, Japan (cropped)",
+    "attributionUrl": "https://www.ndl.go.jp/portrait/e/datas/6008",
+    "creator": "Tamura Shigeru",
+    "date": "1953 (publication)",
+    "kind": "likeness",
+    "sourcePageUrl": "https://www.ndl.go.jp/portrait/e/datas/6008"
+  },
+  "provenance": {
+    "createdAt": "2026-12-07T00:00:00Z",
+    "updatedAt": "2026-12-07T00:00:00Z",
+    "processedBy": "agent",
+    "notes": "Portrait preflight STRONG; lead survived (NDL 6008_5, 1953 book plate). Caveats: sitter's eyes are closed in this late-life photograph; identity rests on the NDL person page (no lettering); public-domain status rests on age of a Japanese photograph plus the NDL exhibition statement. The NDL item access rule 'ooc' was not relied on as a copyright finding. Evidence caveats: four of eight sources come from the Jiyu Gakuen Library and Archives (her own institution); the Saito Michiko biography (1988) was not read, only as cited by others. The school and magazines were joint work with Hani Yoshikazu. Wartime cooperation is reported to the lead as a complexity note."
+  }
+}

@@ -1,0 +1,212 @@
+{
+  "schemaVersion": "candidate_v1",
+  "processingVersion": "scoring_rubric_v1",
+  "slug": "hattori-kintaro",
+  "status": "evidence_approved",
+  "identity": {
+    "canonicalName": "Hattori Kintaro",
+    "aliases": [
+      "Kintaro Hattori",
+      "服部金太郎"
+    ],
+    "wikidataId": "Q3197218",
+    "birthYear": 1860,
+    "deathYear": 1934,
+    "isLiving": false,
+    "era": "19th_century",
+    "nationalityCodes": [
+      "JP"
+    ],
+    "regionCode": "east_asia"
+  },
+  "classification": {
+    "occupationIds": [
+      "entrepreneur",
+      "industrialist",
+      "philanthropist"
+    ],
+    "fieldIds": [
+      "business",
+      "engineering",
+      "technology"
+    ],
+    "impactDomains": [
+      "entrepreneurial",
+      "industrial",
+      "technological"
+    ],
+    "tagIds": [
+      "founder",
+      "leader",
+      "craft_focused",
+      "sustained_excellence"
+    ],
+    "archetypeIds": [
+      "entrepreneurial_builder",
+      "institution_builder"
+    ],
+    "newTagProposals": []
+  },
+  "sources": [
+    {
+      "id": "src_hattori_wikidata",
+      "kind": "wikidata",
+      "title": "Kintaro Hattori (Q3197218), checked through the Wikidata API: human, born 21 November 1860, died 1 March 1934. Orientation only.",
+      "url": "https://www.wikidata.org/wiki/Q3197218"
+    },
+    {
+      "id": "src_hattori_ndl",
+      "kind": "institution",
+      "title": "National Diet Library, Portraits of Modern Japanese Historical Figures: Hattori Kintaro",
+      "url": "https://www.ndl.go.jp/portrait/e/datas/6033.html"
+    },
+    {
+      "id": "src_hattori_museum",
+      "kind": "institution",
+      "title": "The Seiko Museum Ginza (company museum), The Kintaro Hattori Story, episodes on the shop, the Seikosha factory and its growth (pages 004 to 006)",
+      "url": "https://museum.seiko.co.jp/en/seiko_history/founder/founder/004/"
+    },
+    {
+      "id": "src_hattori_quake",
+      "kind": "institution",
+      "title": "The Seiko Museum Ginza (company museum), The Kintaro Hattori Story: the Great Kanto Earthquake and recovery",
+      "url": "https://museum.seiko.co.jp/en/seiko_history/founder/founder/007/"
+    },
+    {
+      "id": "src_hattori_1911",
+      "kind": "press",
+      "title": "Inoue Taigaku (ed.), Gendai meishi no katsudoburi (How Notable People of Today Work), 1911: profile of Hattori Kintaro with quoted remarks",
+      "url": "https://dl.ndl.go.jp/pid/777764"
+    },
+    {
+      "id": "src_hattori_muramatsu",
+      "kind": "biography",
+      "title": "Muramatsu Shofu, Ningen kutoshi (Histories of Human Struggle), 1934: narrative life of Hattori Kintaro with dramatised dialogue",
+      "url": "https://dl.ndl.go.jp/pid/1906748"
+    },
+    {
+      "id": "src_hattori_yamashita",
+      "kind": "archive",
+      "title": "Yamashita Kamesaburo, Shizumitsu ukitsu (Sinking and Floating), 1943: a business acquaintance's recollection of Hattori Kintaro",
+      "url": "https://dl.ndl.go.jp/pid/1140151"
+    },
+    {
+      "id": "src_hattori_chosen",
+      "kind": "archive",
+      "title": "Chosen Kogyo Company, Twenty-Five Year History (1929): founding purposes and list of officers",
+      "url": "https://dl.ndl.go.jp/pid/1465961"
+    }
+  ],
+  "rows": {
+    "persistence": {
+      "score": 80,
+      "confidence": 0.7,
+      "evidenceType": "documented",
+      "impact": "advantage",
+      "rationale": "[src_hattori_museum, src_hattori_quake, src_hattori_1911, src_hattori_muramatsu | 1877-1924 | company museum, 1911 profile, narrative biography] He rebuilt after a fire destroyed his early shop and again after the 1923 earthquake burned the factory, announcing reconstruction within days; a 1911 profile quotes him on working night and day in the small-shop years."
+    },
+    "discipline": {
+      "score": 78,
+      "confidence": 0.68,
+      "evidenceType": "documented",
+      "impact": "advantage",
+      "rationale": "[src_hattori_1911, src_hattori_museum, src_hattori_muramatsu, src_hattori_yamashita | 1881-1930s | 1911 profile, company museum, biography, recollection] He paid foreign suppliers on the agreed dates when other shops delayed, and the 1911 profile describes a fixed daily regime of reading, walking, exercise and early nights."
+    },
+    "proactive_agency": {
+      "score": 76,
+      "confidence": 0.66,
+      "evidenceType": "documented",
+      "impact": "advantage",
+      "rationale": "[src_hattori_museum, src_hattori_muramatsu, src_hattori_ndl | 1874-1892 | company museum, biography, national library] He chose the clock trade as a boy, opened his own repair business in 1877, set up his shop in 1881 and began manufacturing in 1892."
+    },
+    "decisiveness": {
+      "score": 72,
+      "confidence": 0.6,
+      "evidenceType": "documented",
+      "impact": "advantage",
+      "rationale": "[src_hattori_1911, src_hattori_yamashita | 1911-1917 | 1911 profile, recollection] The profile reports that he settled most business matters on the spot and kept the weightiest for evening reflection, in his own words; Yamashita recalls him agreeing in a single word to join the promoters of a new insurer."
+    },
+    "opportunity_sensing": {
+      "score": 74,
+      "confidence": 0.6,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_hattori_museum, src_hattori_muramatsu | 1883-1924 | company museum, biography] He turned to buying from foreign trading houses in Yokohama, then to making clocks and watches at home after visiting a clock factory, ahead of many dealers."
+    },
+    "planning_orientation": {
+      "score": 66,
+      "confidence": 0.5,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_hattori_museum, src_hattori_1911 | 1892-1911 | company museum, 1911 profile] He expanded factory power in stages, brought parts making in house and organised the business into departments with their own heads."
+    },
+    "mastery_orientation": {
+      "score": 66,
+      "confidence": 0.5,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_hattori_museum, src_hattori_muramatsu | 1874-1913 | company museum, biography] He moved into a clock shop to learn repair, kept studying the technology while working for another craftsman and made precision the stated aim of his factory."
+    },
+    "impact_motivation": {
+      "score": 66,
+      "confidence": 0.54,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_hattori_museum, src_hattori_ndl | 1900-1930 | company museum, national library] He set up evening classes for young employees, later a night commercial school, gave to social causes and endowed a foundation for research and public works."
+    },
+    "adaptability": {
+      "score": 66,
+      "confidence": 0.5,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_hattori_quake, src_hattori_muramatsu | 1883, 1923 | company museum, biography] After the fires he restocked through new channels; in 1923 the firm resumed selling imported timepieces while its own factory was still being rebuilt."
+    },
+    "deep_focus": {
+      "score": 64,
+      "confidence": 0.42,
+      "evidenceType": "strong_inference",
+      "impact": "advantage",
+      "rationale": "[src_hattori_1911, src_hattori_chosen | 1904-1911 | 1911 profile, company history] The 1911 profile says he put his whole strength into timepieces and declined advisory titles; this is tempered by the fact that he also held an auditor's post at an unrelated company in those years."
+    },
+    "collaboration": {
+      "score": 60,
+      "confidence": 0.46,
+      "evidenceType": "inference",
+      "impact": "advantage",
+      "rationale": "[src_hattori_yamashita, src_hattori_museum | 1892-1930s | recollection, company museum] He built the factory with the engineer Yoshikawa Tsuruhiko, and Yamashita recalls him deliberately seating people who did not get along at his dinners so that they might."
+    },
+    "curiosity": {
+      "score": 58,
+      "confidence": 0.4,
+      "evidenceType": "inference",
+      "impact": "advantage",
+      "rationale": "[src_hattori_1911 | 1911 | 1911 profile] The profile says he read for an hour or two before work, mainly history and religion. A single account."
+    }
+  },
+  "localization": {
+    "displayNames": {
+      "ko-KR": "핫토리 긴타로"
+    }
+  },
+  "portrait": {
+    "status": "found",
+    "url": "/portraits/hattori-kintaro-unknown-1932.jpg",
+    "width": 556,
+    "height": 737,
+    "source": "Studio photograph of Hattori Kintaro (photographer not named) reproduced in Zaikai hyaku meishi (One Hundred Notables of the Business World), 1932 (National Diet Library item 1026967), shown on the library's site 'Portraits of Modern Japanese Historical Figures'. The site's 556 x 737 pixel file is used as is.",
+    "license": "Presumed public domain: the National Diet Library states that all images in this digital exhibition are in the public domain and reusable, with the source cited; printed in Japan in 1932 (pre-1957 Japanese photograph, expired in Japan before 1996, so treated as not restored in the United States). Photographer not named.",
+    "licenseUrl": "https://www.ndl.go.jp/portrait/e/about",
+    "attribution": "Portrait of Hattori Kintaro, from Zaikai hyaku meishi (1932). Source: National Diet Library, Japan, Portraits of Modern Japanese Historical Figures.",
+    "attributionUrl": "https://www.ndl.go.jp/portrait/e/datas/6033.html",
+    "creator": "Unknown photographer",
+    "date": "1932 (publication)",
+    "kind": "likeness",
+    "sourcePageUrl": "https://www.ndl.go.jp/portrait/e/datas/6033.html"
+  },
+  "provenance": {
+    "createdAt": "2026-12-07T00:00:00Z",
+    "updatedAt": "2026-12-07T00:00:00Z",
+    "processedBy": "agent",
+    "notes": "portrait_preflight: STRONG; the primary lead (6033_3, 1921) was verified but replaced by the preflight fallback 6033_2 (1932), which is far more legible. Sitter identity rests on the NDL person page. Caveats: much of the life story is retold by the company museum; the 1934 narrative biography dramatises dialogue; see handback for the Chosen Kogyo auditor post."
+  }
+}
