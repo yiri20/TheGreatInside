@@ -8,6 +8,7 @@ import { decodeResultToken } from "@core/quiz/serialize";
 import { scoreQuiz } from "@core/quiz/scoring";
 import { SEED_PEOPLE } from "@data/people/seed";
 import { matchUserToPerson } from "@core/matching/similarity";
+import { toSearchablePerson } from "@core/people/explorer";
 import { advantageTraits, attributeName } from "@core/interpretation/rules";
 import {
   helpsWhenKey,
@@ -201,7 +202,7 @@ export default async function ComparePage({
   // framed as something to celebrate. Keeps this section's semantics
   // identical to the results page's use of the same heading.
   const yourEdge = advantageTraits(result.largestDifferences, 3);
-  const eligiblePeople = SEED_PEOPLE.filter((p) => p.isMatchEligible);
+  const switchTargets = SEED_PEOPLE.filter((p) => p.isMatchEligible && p.slug !== target.slug).map(toSearchablePerson);
 
   return (
     <main className="tgi-container" style={{ paddingTop: "3rem", paddingBottom: "6rem" }}>
@@ -601,7 +602,7 @@ export default async function ComparePage({
 
         <Divider />
 
-        <TargetSwitcher locale={locale} token={r!} currentSlug={target.slug} people={eligiblePeople} />
+        <TargetSwitcher locale={locale} token={r!} people={switchTargets} />
 
         <Cluster gap={3}>
           <Button variant="secondary" href={`/${locale}/people/${target.slug}`}>

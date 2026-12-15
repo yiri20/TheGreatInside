@@ -525,3 +525,14 @@ test("compare: Facet Similarity behavior is identical at 1024 and 390 (no breakp
   expect(widthsByViewport[390]!.length).toBe(7);
   expect(widthsByViewport[1024]!.length).toBe(7);
 });
+
+/** Everything handed to the client switcher is written into the page, so full
+ *  `Person` records there made a tokened Compare page about 1.1 MB. */
+for (const locale of LOCALES) {
+  test(`compare ${locale}: a tokened page carries no full person records`, async ({ request }) => {
+    const html = await (await request.get(url(locale, FIXTURES.closeFranklin))).text();
+    expect(html).toContain("wolfgang-amadeus-mozart");
+    expect(html).not.toContain("sourceIds");
+    expect(html.length).toBeLessThan(400_000);
+  });
+}

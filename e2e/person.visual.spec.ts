@@ -448,3 +448,31 @@ test("editorial-nonlikeness label does NOT render for an unclassified portrait (
   await expect(page.locator(".tgi-portrait-credit__nonlikeness")).toHaveCount(0);
   await expect(page.locator(".tgi-identity-hero__img")).toBeVisible();
 });
+
+/** Links without a class of their own once kept the browser's blue, about 2:1
+ *  against the dark surface. */
+for (const colorScheme of ["light", "dark"] as const) {
+  test(`person profile: unstyled links are readable in ${colorScheme} mode`, async ({ page }) => {
+    await page.emulateMedia({ colorScheme });
+    await page.goto("/en-US/people/leonardo-da-vinci");
+    const ratios = await page.locator("main a:not([class])").evaluateAll((links) => {
+      const rgba = (value: string) => value.match(/[\d.]+/g)!.map(Number);
+      const luminance = (value: string) =>
+        rgba(value)
+          .slice(0, 3)
+          .map((c) => (c / 255 <= 0.04045 ? c / 255 / 12.92 : ((c / 255 + 0.055) / 1.055) ** 2.4))
+          .reduce((sum, c, i) => sum + c * [0.2126, 0.7152, 0.0722][i]!, 0);
+      const background = (element: Element | null): string => {
+        if (!element) return "rgb(255, 255, 255)";
+        const colour = getComputedStyle(element).backgroundColor;
+        return (rgba(colour)[3] ?? 1) > 0 ? colour : background(element.parentElement);
+      };
+      return links.map((link) => {
+        const [low, high] = [luminance(getComputedStyle(link).color), luminance(background(link))].sort((a, b) => a - b);
+        return (high! + 0.05) / (low! + 0.05);
+      });
+    });
+    expect(ratios.length).toBeGreaterThan(0);
+    for (const ratio of ratios) expect(ratio).toBeGreaterThanOrEqual(4.5);
+  });
+}

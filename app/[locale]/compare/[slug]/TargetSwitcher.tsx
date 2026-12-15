@@ -8,31 +8,30 @@
  * other comparison link.
  */
 import { useMemo, useState } from "react";
-import { searchPeople } from "@core/people/explorer";
-import type { Locale, Person } from "@core/types";
+import { searchPeople, type SearchablePerson } from "@core/people/explorer";
+import type { Locale } from "@core/types";
 import { personDisplayName, t } from "@core/i18n/index";
 import { Card, Stack, Text, TextField } from "@ui/index";
 
 export function TargetSwitcher({
   locale,
   token,
-  currentSlug,
   people,
 }: {
   locale: Locale;
   token: string;
-  currentSlug: string;
-  people: readonly Person[];
+  /** Who can be switched to: match-eligible people other than the current
+   *  target, already narrowed by the server. Only the searched fields, never
+   *  full `Person` records — every prop here is written into the page. */
+  people: readonly SearchablePerson[];
 }) {
   const [query, setQuery] = useState("");
   const results = useMemo(() => {
     if (query.trim() === "") return [];
     // Same search as the Directory: the name each result is shown under below
     // is one of the names it can be found by.
-    return searchPeople(people, query, (p) => personDisplayName(locale, p))
-      .filter((p) => p.isMatchEligible && p.slug !== currentSlug)
-      .slice(0, 6);
-  }, [query, people, currentSlug, locale]);
+    return searchPeople(people, query, (p) => personDisplayName(locale, p)).slice(0, 6);
+  }, [query, people, locale]);
 
   return (
     <Card variant="sunken">
@@ -52,7 +51,7 @@ export function TargetSwitcher({
           ) : (
             <Stack gap={2} as="ul">
               {results.map((p) => (
-                <li key={p.id}>
+                <li key={p.slug}>
                   <a href={`/${locale}/compare/${p.slug}?r=${encodeURIComponent(token)}`}>
                     {personDisplayName(locale, p)}
                   </a>
