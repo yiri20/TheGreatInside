@@ -82,12 +82,27 @@ Interactions on the branch, event to next frame:
 An earlier run of the same day on a quiet machine (with 12 first cards) had 4x interactions of
 16–63 ms and 4x load within 75 ms of main in both languages.
 
-Not explained:
+### Integration review: the slowdown, remeasured
 
-- Korean load at 4x was 0.8–0.9 s slower than main in both busy rounds. The quiet run did not
-  show it.
-- In a 20-load sample without throttle, the branch's longest load task had a worse tail than
-  main's (90th percentile 261 ms against 112 ms; medians 100 and 86).
+30 alternating rounds, production builds of main `139cbed`, PR #94 alone and both PRs
+together, 375px, EN and KO, no throttle and 4x CPU. Differences are medians of same-round
+pairs, both PRs against PR #94 alone:
+
+| | hydrated | load |
+|---|---|---|
+| EN, no throttle | +28 ms | +15 ms |
+| EN, 4x | +90 ms | +35 ms |
+| KO, no throttle | +26 ms | +10 ms (interval includes 0) |
+| KO, 4x | +152 ms | +84 ms |
+
+- The cost is real and small. The 0.8–0.9 s seen earlier did not reproduce and is treated
+  as machine load.
+- It comes from the added content (about 90 elements, 8 KB of compressed HTML, 4 KB of
+  script): mostly layout, plus hydration.
+- `content-visibility: auto` on the section was tried and not adopted. It saved about
+  0.12 s of KO 4x load and then cost about 0.15 s on the first scroll to the section
+  (23 ms to 169 ms), so it moves the work rather than removing it.
+- PR #94 alone against main showed no measurable difference on Results.
 
 ## Validation
 
@@ -99,9 +114,9 @@ Not explained:
 - Full Playwright: 1,088 of 1,088 with 4 workers. With the default 11 workers, three quiz-completion
   tests in `interestAreaMatching.spec.ts` time out; the same three time out on unchanged main,
   and all 18 in that file pass alone. No assertion or timeout was changed.
-- With PR #94 (`0fb64ff`) merged locally: no conflicts, typecheck clean, Vitest 11,568,
-  build, Playwright 1,092 of 1,092 (4 workers). That run predates the link colour, one Korean
-  label and the column counts.
+- Integration review: PR #94 (`0fb64ff`) merged locally with this code, including the focus
+  fix for "Clear filters": no conflicts, typecheck clean, Vitest 11,568 of 11,568, build,
+  Playwright 1,094 of 1,094 (4 workers).
 
 ## Limitations
 
