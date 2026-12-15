@@ -18,8 +18,8 @@ questions, not routine deployment work.
   2026-08-27, `main` at `b7a30ec` (Person Profile Hero redesign, Profile
   V2 pilot on 6 people, Key Achievements Correction Batch 1 on 10
   people plus an Atatürk provenance fix, mobile Trait Constellation
-  progressive disclosure — see `docs/context/CURRENT_STATE.md`'s branch
-  table for the full commit list), full automated (tsc/vitest/build/
+  progressive disclosure — see the branch table in
+  `docs/archive/current-state-history-through-2026-12.md` for the full commit list), full automated (tsc/vitest/build/
   Playwright 281/281) + live production verification passed (Landing
   EN/KO, full quiz run to Results, Directory, 5 named person profiles +
   mobile, all editorial section types, zero console errors/overflow),
