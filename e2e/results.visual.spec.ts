@@ -424,7 +424,7 @@ test("unexpected-absent: Opposite Profile remains a standalone spotlight, not pa
 });
 
 // --------------------------------------- follow-up: mobile discovery grids
-// Category Matches (7 cards) and More People Worth Meeting (5 cards) switch
+// Category Matches (7 cards) and Explore Your Matches (first 6 cards) switch
 // to a compact 2-column layout at <=640px, replacing the long single-column
 // stack that measured 4271px/3207px tall respectively for the neutral
 // fixture (13242px total page height) before this change.
@@ -459,8 +459,8 @@ for (const locale of LOCALES) {
       }
     }
 
-    // More People Worth Meeting: exactly 5 cards.
-    await expect(grids.nth(1).locator(".tgi-personcard")).toHaveCount(5);
+    // Explore Your Matches: the first page of 6 cards.
+    await expect(grids.nth(1).locator(".tgi-personcard")).toHaveCount(6);
 
     // Names and match percentages remain visible and readable (not removed
     // to make the compact layout fit).

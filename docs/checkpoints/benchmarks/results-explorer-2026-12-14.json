@@ -1,0 +1,223 @@
+{
+ "note": "Two back-to-back rounds, main 139cbed against this branch, on a machine also running other programs. Medians of 5.",
+ "main": [
+  {
+   "en-US": {
+    "htmlBytes": 167999,
+    "htmlGzipBytes": 16132,
+    "serverMsMedian": 48,
+    "throttle1": {
+     "domContentLoadedMs": 292,
+     "loadMs": 422,
+     "longestTaskMs": 85,
+     "jsBytes": 1012217,
+     "jsGzipBytes": 296769,
+     "domNodes": 934
+    },
+    "throttle4": {
+     "domContentLoadedMs": 3990,
+     "loadMs": 3992,
+     "longestTaskMs": 1185,
+     "jsBytes": 1012217,
+     "jsGzipBytes": 296769,
+     "domNodes": 937
+    }
+   },
+   "ko-KR": {
+    "htmlBytes": 171229,
+    "htmlGzipBytes": 17897,
+    "serverMsMedian": 46,
+    "throttle1": {
+     "domContentLoadedMs": 468,
+     "loadMs": 635,
+     "longestTaskMs": 89,
+     "jsBytes": 1012217,
+     "jsGzipBytes": 296769,
+     "domNodes": 932
+    },
+    "throttle4": {
+     "domContentLoadedMs": 5170,
+     "loadMs": 5171,
+     "longestTaskMs": 1168,
+     "jsBytes": 1012217,
+     "jsGzipBytes": 296769,
+     "domNodes": 937
+    }
+   }
+  },
+  {
+   "en-US": {
+    "htmlBytes": 167999,
+    "htmlGzipBytes": 16132,
+    "serverMsMedian": 47,
+    "throttle1": {
+     "domContentLoadedMs": 274,
+     "loadMs": 388,
+     "longestTaskMs": 77,
+     "jsBytes": 1012217,
+     "jsGzipBytes": 296769,
+     "domNodes": 933
+    },
+    "throttle4": {
+     "domContentLoadedMs": 3497,
+     "loadMs": 3498,
+     "longestTaskMs": 821,
+     "jsBytes": 1012217,
+     "jsGzipBytes": 296769,
+     "domNodes": 937
+    }
+   },
+   "ko-KR": {
+    "htmlBytes": 171229,
+    "htmlGzipBytes": 17897,
+    "serverMsMedian": 35,
+    "throttle1": {
+     "domContentLoadedMs": 443,
+     "loadMs": 599,
+     "longestTaskMs": 80,
+     "jsBytes": 1012217,
+     "jsGzipBytes": 296769,
+     "domNodes": 931
+    },
+    "throttle4": {
+     "domContentLoadedMs": 5296,
+     "loadMs": 5298,
+     "longestTaskMs": 904,
+     "jsBytes": 1012217,
+     "jsGzipBytes": 296769,
+     "domNodes": 937
+    }
+   }
+  }
+ ],
+ "branch": [
+  {
+   "en-US": {
+    "htmlBytes": 209341,
+    "htmlGzipBytes": 23699,
+    "serverMsMedian": 43,
+    "throttle1": {
+     "domContentLoadedMs": 315,
+     "loadMs": 438,
+     "longestTaskMs": 99,
+     "jsBytes": 1024011,
+     "jsGzipBytes": 300773,
+     "domNodes": 1027,
+     "searchTypeMs": 7,
+     "searchClearMs": 3,
+     "categoryMs": 7,
+     "categoryAllMs": 5,
+     "showMoreMs": 6
+    },
+    "throttle4": {
+     "domContentLoadedMs": 3573,
+     "loadMs": 3575,
+     "longestTaskMs": 925,
+     "jsBytes": 1024011,
+     "jsGzipBytes": 300773,
+     "domNodes": 1028,
+     "searchTypeMs": 114,
+     "searchClearMs": 70,
+     "categoryMs": 152,
+     "categoryAllMs": 97,
+     "showMoreMs": 142
+    }
+   },
+   "ko-KR": {
+    "htmlBytes": 212644,
+    "htmlGzipBytes": 25760,
+    "serverMsMedian": 46,
+    "throttle1": {
+     "domContentLoadedMs": 652,
+     "loadMs": 822,
+     "longestTaskMs": 96,
+     "jsBytes": 1024011,
+     "jsGzipBytes": 300773,
+     "domNodes": 1027,
+     "searchTypeMs": 10,
+     "searchClearMs": 4,
+     "categoryMs": 12,
+     "categoryAllMs": 6,
+     "showMoreMs": 17
+    },
+    "throttle4": {
+     "domContentLoadedMs": 6073,
+     "loadMs": 6075,
+     "longestTaskMs": 1121,
+     "jsBytes": 1024011,
+     "jsGzipBytes": 300773,
+     "domNodes": 1028,
+     "searchTypeMs": 170,
+     "searchClearMs": 71,
+     "categoryMs": 167,
+     "categoryAllMs": 114,
+     "showMoreMs": 219
+    }
+   }
+  },
+  {
+   "en-US": {
+    "htmlBytes": 209341,
+    "htmlGzipBytes": 23699,
+    "serverMsMedian": 53,
+    "throttle1": {
+     "domContentLoadedMs": 278,
+     "loadMs": 406,
+     "longestTaskMs": 80,
+     "jsBytes": 1024011,
+     "jsGzipBytes": 300773,
+     "domNodes": 1025,
+     "searchTypeMs": 6,
+     "searchClearMs": 3,
+     "categoryMs": 6,
+     "categoryAllMs": 4,
+     "showMoreMs": 5
+    },
+    "throttle4": {
+     "domContentLoadedMs": 3691,
+     "loadMs": 3692,
+     "longestTaskMs": 1004,
+     "jsBytes": 1024011,
+     "jsGzipBytes": 300773,
+     "domNodes": 1028,
+     "searchTypeMs": 104,
+     "searchClearMs": 68,
+     "categoryMs": 120,
+     "categoryAllMs": 93,
+     "showMoreMs": 98
+    }
+   },
+   "ko-KR": {
+    "htmlBytes": 212644,
+    "htmlGzipBytes": 25760,
+    "serverMsMedian": 37,
+    "throttle1": {
+     "domContentLoadedMs": 75,
+     "loadMs": 620,
+     "longestTaskMs": 372,
+     "jsBytes": 1024011,
+     "jsGzipBytes": 300773,
+     "domNodes": 1027,
+     "searchTypeMs": 6,
+     "searchClearMs": 3,
+     "categoryMs": 9,
+     "categoryAllMs": 4,
+     "showMoreMs": 11
+    },
+    "throttle4": {
+     "domContentLoadedMs": 6112,
+     "loadMs": 6113,
+     "longestTaskMs": 857,
+     "jsBytes": 1024011,
+     "jsGzipBytes": 300773,
+     "domNodes": 1028,
+     "searchTypeMs": 155,
+     "searchClearMs": 45,
+     "categoryMs": 161,
+     "categoryAllMs": 90,
+     "showMoreMs": 284
+    }
+   }
+  }
+ ]
+}

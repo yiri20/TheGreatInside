@@ -13,6 +13,7 @@ import type { TraitComparison } from "@core/types";
 import { PROFESSION_CATEGORIES } from "@core/people/directoryTaxonomy";
 import { parseInterestScope, selectInterestMatch, type InterestScope } from "@core/matching/interestScope";
 import type { RankedMatch } from "@core/matching/similarity";
+import { toMatchExplorerEntries } from "@core/matching/matchExplorer";
 import { NOINDEX_FOLLOW } from "@lib/seo";
 import { siteUrl } from "@lib/env";
 import {
@@ -40,6 +41,7 @@ import {
   TraitCard,
   TraitChip,
 } from "@ui/index";
+import { MatchExplorer } from "./MatchExplorer";
 import { SaveLastResult } from "./SaveLastResult";
 import { SignInCta } from "./SignInCta";
 
@@ -797,27 +799,17 @@ export default async function ResultsPage({
 
         <Divider />
 
-        {/* ===================================================== 10. top matches */}
-        {results.top10.length > 1 ? (
-          <Stack gap={4} as="section">
-            <Heading level={2}>{t(locale, "results.section.top_matches")}</Heading>
-            <Grid min="14rem" className="tgi-results-discovery-grid">
-              {results.top10.slice(1, 6).map((m) => (
-                <PersonCard
-                  key={m.personId}
-                  name={personDisplayName(locale, m.person)}
-                  {...(m.person.occupationIds[0]
-                    ? { subtitle: t(locale, `occupation.${m.person.occupationIds[0]}` as MessageKey) }
-                    : {})}
-                  lifespan={formatLifespan(m.person.birthYear, m.person.deathYear, m.person.isLiving)}
-                  href={`/${locale}/people/${m.person.slug}`}
-                  match={m.overallMatch}
-                  locale={locale}
-                  {...(m.person.portrait ? { portraitUrl: m.person.portrait.url } : {})}
-                />
-              ))}
-            </Grid>
-          </Stack>
+        {/* ============================================ 10. explore your matches */}
+        {/* The whole eligible ranking, filterable. Only the compact projection
+            crosses to the browser — see core/matching/matchExplorer.ts. */}
+        {closest ? (
+          <MatchExplorer
+            key={interestScope}
+            locale={locale}
+            token={r!}
+            entries={toMatchExplorerEntries(results.ranked)}
+            initialScope={interestScope}
+          />
         ) : null}
 
         <Divider />
