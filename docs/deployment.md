@@ -126,7 +126,12 @@ deployment, a previous commit missing from the shallow clone, no Git history, a
 redeploy of the same commit (needed after an environment variable change), or an
 empty commit pushed to force a build.
 
-- Do not compare with `HEAD^` instead. Vercel cancels superseded production
+- To force a build while the newest commit is a skipped one, push an empty
+  commit, redeploy the last successful deployment, or clear "Use project's
+  Ignore Build Step" in the Redeploy dialog. Redeploying the skipped commit with
+  that box still checked skips again, because the command cannot tell a manual
+  redeploy from a push.
+- Do not compare only with `HEAD^` instead. Vercel cancels superseded production
   builds, so a docs commit after a canceled app commit would leave the app
   change undeployed.
 - Do not switch deployments off by branch name (`git.deploymentEnabled`). An app
