@@ -79,7 +79,8 @@ resolution is now correct.
 
 ## 2. Vercel setup
 
-The app needs no `vercel.json` — it's a standard Next.js App Router
+The app needs no `vercel.json` to build (the one in the repo only skips
+documentation-only builds, see below) — it's a standard Next.js App Router
 project (dynamic routes, Route Handlers, Server Actions, `proxy.ts`
 middleware), and Vercel auto-detects all of this. `pnpm-lock.yaml` is
 present, so Vercel will use pnpm automatically; the build command it runs
@@ -112,6 +113,29 @@ Steps once that decision is made:
 3. Deploy. A first deploy can go to the automatically-assigned
    `*.vercel.app` URL for technical smoke testing — see §4 — before any
    custom domain or OAuth production config is touched.
+
+### Documentation-only builds are skipped
+
+Each deployment stores about 0.62 GB (at 1,011 people) and the Hobby plan
+allows 10 GB, so `ignoreCommand` in `vercel.json` skips a build when the only
+differences from the branch's **last successful deployment** are in `docs/` or
+in `*.md` files.
+
+It builds whenever the comparison is uncertain or empty: a branch's first
+deployment, a previous commit missing from the shallow clone, no Git history, a
+redeploy of the same commit (needed after an environment variable change), or an
+empty commit pushed to force a build.
+
+- Do not compare with `HEAD^` instead. Vercel cancels superseded production
+  builds, so a docs commit after a canceled app commit would leave the app
+  change undeployed.
+- Do not switch deployments off by branch name (`git.deploymentEnabled`). An app
+  change on such a branch would get no deployment check.
+- The first push of a docs branch still builds, so batch documentation into few
+  branches.
+- A skipped build still counts toward the daily deployment limit.
+- If the app ever reads a file under `docs/` or a Markdown file at build time,
+  update the command first.
 
 ## 3. Google/Supabase OAuth — what actually needs to change for production
 

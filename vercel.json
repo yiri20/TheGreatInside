@@ -1,0 +1,4 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "ignoreCommand": "p=$(git rev-parse -q --verify \"$VERCEL_GIT_PREVIOUS_SHA^{commit}\") && ! git diff --quiet \"$p\" HEAD && git diff --quiet \"$p\" HEAD -- . ':!docs' ':!*.md' && exit 0; exit 1"
+}
