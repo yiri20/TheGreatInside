@@ -70,6 +70,13 @@ export function MatchExplorer({
     setLimit(FIRST_PAGE);
   }
 
+  /** Clearing removes the button that was just pressed, so hand focus to the
+   *  "All matches" choice it selects. */
+  function clearFilters() {
+    change(NO_MATCH_FILTER);
+    document.getElementById("explore-scope-all")?.focus();
+  }
+
   function showMore() {
     if (remaining <= PAGE_SIZE) focusFrom.current = shown.length;
     setLimit(limit + PAGE_SIZE);
@@ -153,7 +160,7 @@ export function MatchExplorer({
               : t(locale, "results.explorer.count", { count: entries.length })}
           </p>
           {isFiltered ? (
-            <Button variant="quiet" className="tgi-explorer__reset" onClick={() => change(NO_MATCH_FILTER)}>
+            <Button variant="quiet" className="tgi-explorer__reset" onClick={clearFilters}>
               {t(locale, "results.explorer.reset")}
             </Button>
           ) : null}

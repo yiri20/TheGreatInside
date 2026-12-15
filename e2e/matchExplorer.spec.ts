@@ -141,6 +141,13 @@ test("works from the keyboard", async ({ page }) => {
   await page.keyboard.press("ArrowLeft");
   await expect(all).toBeChecked();
 
+  // "Clear filters" removes itself, so focus moves to the choice it restores.
+  await page.keyboard.press("ArrowRight");
+  await explorer(page).locator(".tgi-explorer__reset").focus();
+  await page.keyboard.press("Enter");
+  await expect(all).toBeChecked();
+  await expect(all).toBeFocused();
+
   // Focus stays on "Show more" while it remains, then moves to the first new card.
   const more = explorer(page).locator(".tgi-explorer__more");
   const [total] = await count(page);
