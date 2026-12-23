@@ -5,14 +5,14 @@ figures here. Re-run the tool if a task depends on an exact number. Overwrite
 values in this file; do not append session notes (history goes to
 `docs/archive/` or `docs/checkpoints/`).
 
-Last verified: **2026-12-14**, on `main` at `7aabef9`.
+Last verified: **2026-12-23**, on `main` at `6a93a82`.
 
 ## Production
 
 - `main` is production. Vercel deploys it automatically to
   `https://thegreatinside.com`.
-- Latest app release: PRs #92-#96 (merge `7aabef9`), deployed and checked on the
-  live site in EN and KO. Latest roster: Roster74 (PR #91, `139cbed`).
+- Latest app release: UX Phase 1 (PR #101, merge `6a93a82`), deployed and checked
+  on the live site in EN and KO (`docs/checkpoints/ux-phase-1.md`). Latest roster: Roster74 (PR #91, `139cbed`).
 - **Standing merge blocker: none.** (The former one, mobile quiz Likert
   wrapping, is fixed and guarded by `e2e/quizLikert.spec.ts`.)
 
@@ -58,7 +58,8 @@ Owner's decisions:
 - Held candidates and unpublished complexity notes are listed in each
   `docs/checkpoints/rosterNN.md`.
 - Open PRs #27 and #48 (Vercel Web Analytics) are unmerged.
-- Vercel usage has not been verified (sign-in required).
+- Vercel Deployment Storage read 3.36 of 10 GB on 2026-12-23, before two more
+  builds of about 0.62 GB each.
 
 Known debt and limits:
 
@@ -116,11 +117,11 @@ its scores are in production.
 
 ## Test baseline
 
-2026-12-14, on the app code of `7aabef9`:
+2026-12-23, on the app code of `6a93a82`:
 
-- `tsc --noEmit` clean; Vitest **11,568 / 11,568** (110 files).
+- `tsc --noEmit` clean; Vitest **11,574 / 11,574** (111 files).
 - `next build --webpack` clean, 2,046 static pages.
-- Playwright **1,094 / 1,094** with `--workers=4`. With the default 11 workers,
+- Playwright **1,107 / 1,107** with `--workers=4`. With the default 11 workers,
   three quiz-completion tests in `interestAreaMatching.spec.ts` time out on this
   machine, on unchanged `main` too.
 
@@ -132,7 +133,8 @@ The 1,000-person scale checkpoint is done
 (`docs/checkpoints/1000-person-performance.md`, **EXPANSION_GREEN**). Its first
 two follow-ups, performance/accessibility and the matching-pool diagnostic, are
 done. Portrait-rights remediation remains, before any monetization. No further
-expansion or checkpoint is scheduled.
+expansion is scheduled. UX Phase 1 left a short list of owner's decisions and
+untested areas in `docs/checkpoints/ux-phase-1.md`.
 
 ## History
 

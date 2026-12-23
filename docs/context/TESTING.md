@@ -43,6 +43,10 @@ minimal action/evidence is needed back.
   "Unexpected Match absent") depends on the live roster's shape. Not a
   product bug — re-derive the token. See
   [`docs/troubleshooting.md`](../troubleshooting.md).
+- Playwright's Chromium disables the back/forward cache, so filters and scroll
+  position look lost after Back when real browsers keep them. Recheck with
+  `channel: "chromium"` and `ignoreDefaultArgs:
+  ["--disable-back-forward-cache"]` before calling it a bug.
 - The Playwright harness runs against a **production build**
   (`next build --webpack && next start`), not `next dev` — `next dev`'s
   on-demand compilation caused real flakes under this suite's parallelism.

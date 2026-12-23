@@ -1,7 +1,7 @@
 # UX Phase 1: core journey and launch readiness (2026-12-23)
 
-Branch `feat/ux-phase-1`, from `main` at `9934aa4` (the live app is the build of `37488d4`; the
-commits between change documentation only). No score, confidence, eligibility, question, formula,
+Released 2026-12-23: PR #101, merge `6a93a82`, from `main` at `9934aa4` (the live app before it
+was the build of `37488d4`). No score, confidence, eligibility, question, formula,
 calibration or saved-result format changed. Counts stay 1011 / 1010 / 114.
 
 ## Fixed
@@ -56,5 +56,7 @@ deletion were not exercised with an account. Whether the copy works is a questio
   10 failed on the old build; the other is the "no result, no link" control.
 - `UNEXPECTED_ABSENT_TOKEN` in `results.visual.spec.ts` was one character short (38 of 64
   answers). Replaced by a complete token with the same shape; assertions unchanged.
+- On the live site after the release: `coreJourney.spec.ts` 13 of 13, 44 page views without errors
+  or overflow, and one answer set ranks all 114 people exactly as before.
 - 1,000 seeded answer sets give byte-identical scores, rankings, ids and selections before and
   after, and `SEED_PEOPLE` hashes the same. No file under scoring, matching or people changed.
