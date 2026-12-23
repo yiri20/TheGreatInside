@@ -104,7 +104,73 @@ export function SavedResultView({ snapshot, locale }: { snapshot: ResultSnapshot
   return (
     <main className="tgi-container" style={{ paddingTop: "3rem", paddingBottom: "6rem" }}>
       <Stack gap={7}>
-        {/* ============================================================ 1. hero */}
+        {/* ================================================ 1. closest match */}
+        {/* Same order as Live Results: the match before the score. */}
+        <Stack gap={5}>
+          <Stack gap={3}>
+            <Eyebrow>{t(locale, "site.name")}</Eyebrow>
+            <Display>{t(locale, "results.hero.title")}</Display>
+          </Stack>
+
+          {snapshot.closest && closestPerson ? (
+            <Stack gap={4} as="section">
+              <Heading level={2}>{t(locale, "label.closest_match")}</Heading>
+              <Card variant="feature">
+                <Stack gap={3}>
+                  <Heading level={3} className="tgi-person-name">
+                    {closestPerson.name(locale)}
+                  </Heading>
+                  {closestPerson.live ? (
+                    <Text tone="muted">{occupationLabel(locale, closestPerson.live.occupationIds[0])}</Text>
+                  ) : null}
+                  <div>
+                    <span className="tgi-personcard__match-value tgi-numeric">{formatMatch(snapshot.closest.overallMatch)}</span>{" "}
+                    <span className="tgi-text--muted">{t(locale, "label.profile_match")}</span>
+                  </div>
+                  {/* `closest.explanationTrait` is frozen in the snapshot and IS
+                      part of Live Results' Closest Match presentation, but Live
+                      renders it via `renderComparison`/`selectComparisonTemplate`
+                      — a CURRENT-`DIFFERENCE_THRESHOLDS`-dependent selection
+                      function from `src/core/interpretation`, forbidden here.
+                      Rendered instead as a `ComparisonBar` — the same safe,
+                      pure-formatting component the Comparison section below
+                      already uses for every other trait pairing on this page. */}
+                  {snapshot.closest.explanationTrait ? (
+                    // Width-constrained (Phase 10D-3 follow-up), NOT via the
+                    // shared `.tgi-measure-stack` (which centers itself —
+                    // this bar must stay LEFT-ALIGNED inside the full-width
+                    // Card, matching the identity/text/button content above
+                    // it). `.tgi-savedresult-explanation` is a small,
+                    // page-scoped cap (~40rem, same scale as
+                    // `.tgi-measure-stack`) with no `margin-inline`, so a
+                    // block-level div simply stays flush-left by default.
+                    // Naturally responsive below desktop since it's only a
+                    // max-width, never a fixed width.
+                    <div className="tgi-savedresult-explanation">
+                      <ComparisonBar
+                        label={attrLabel(locale, snapshot.closest.explanationTrait.attributeId)}
+                        userScore={snapshot.closest.explanationTrait.userScore}
+                        personScore={snapshot.closest.explanationTrait.personScore}
+                        personName={closestPerson.name(locale)}
+                        locale={locale}
+                      />
+                    </div>
+                  ) : null}
+                  {closestPerson.href(locale) ? (
+                    <div>
+                      <Button href={closestPerson.href(locale)!}>{t(locale, "results.cta.view_profile")}</Button>
+                    </div>
+                  ) : null}
+                </Stack>
+              </Card>
+            </Stack>
+          ) : null}
+
+        </Stack>
+
+        <Divider />
+
+        {/* ============================================================ 2. greatness potential */}
         {/* Mirrors Live Results' Phase 10D-3 hero composition (score/band
             primary, archetype note + explainer secondary via `Rail`) using
             only frozen snapshot fields. `greatness.components` and
@@ -116,18 +182,14 @@ export function SavedResultView({ snapshot, locale }: { snapshot: ResultSnapshot
           <Rail
             className="tgi-rail--tight"
             primary={
-              <Stack gap={5} className="tgi-measure-stack">
-                <Eyebrow>{t(locale, "site.name")}</Eyebrow>
-                <Display>{t(locale, "results.hero.title")}</Display>
-                <Stack gap={2}>
-                  <Text tone="secondary">{t(locale, "label.greatness_potential")}</Text>
-                  <div className="tgi-hero-score">
-                    <Numeric>
-                      <span className="tgi-hero-score__value">{formatPotential(snapshot.greatness.score)}</span>
-                    </Numeric>
-                  </div>
-                  <Text tone="muted">{t(locale, `greatness.band.${snapshot.greatness.bandId}` as MessageKey)}</Text>
-                </Stack>
+              <Stack gap={2}>
+                <Heading level={2}>{t(locale, "label.greatness_potential")}</Heading>
+                <div className="tgi-hero-score">
+                  <Numeric>
+                    <span className="tgi-hero-score__value">{formatPotential(snapshot.greatness.score)}</span>
+                  </Numeric>
+                </div>
+                <Text tone="muted">{t(locale, `greatness.band.${snapshot.greatness.bandId}` as MessageKey)}</Text>
               </Stack>
             }
             secondary={
@@ -149,61 +211,6 @@ export function SavedResultView({ snapshot, locale }: { snapshot: ResultSnapshot
         </section>
 
         <Divider />
-
-        {/* ================================================ 2. closest match */}
-        {snapshot.closest && closestPerson ? (
-          <Stack gap={4} as="section">
-            <Heading level={2}>{t(locale, "label.closest_match")}</Heading>
-            <Card variant="feature">
-              <Stack gap={3}>
-                <Heading level={3} className="tgi-person-name">
-                  {closestPerson.name(locale)}
-                </Heading>
-                {closestPerson.live ? (
-                  <Text tone="muted">{occupationLabel(locale, closestPerson.live.occupationIds[0])}</Text>
-                ) : null}
-                <div>
-                  <span className="tgi-personcard__match-value tgi-numeric">{formatMatch(snapshot.closest.overallMatch)}</span>{" "}
-                  <span className="tgi-text--muted">{t(locale, "label.profile_match")}</span>
-                </div>
-                {/* `closest.explanationTrait` is frozen in the snapshot and IS
-                    part of Live Results' Closest Match presentation, but Live
-                    renders it via `renderComparison`/`selectComparisonTemplate`
-                    — a CURRENT-`DIFFERENCE_THRESHOLDS`-dependent selection
-                    function from `src/core/interpretation`, forbidden here.
-                    Rendered instead as a `ComparisonBar` — the same safe,
-                    pure-formatting component the Comparison section below
-                    already uses for every other trait pairing on this page. */}
-                {snapshot.closest.explanationTrait ? (
-                  // Width-constrained (Phase 10D-3 follow-up), NOT via the
-                  // shared `.tgi-measure-stack` (which centers itself —
-                  // this bar must stay LEFT-ALIGNED inside the full-width
-                  // Card, matching the identity/text/button content above
-                  // it). `.tgi-savedresult-explanation` is a small,
-                  // page-scoped cap (~40rem, same scale as
-                  // `.tgi-measure-stack`) with no `margin-inline`, so a
-                  // block-level div simply stays flush-left by default.
-                  // Naturally responsive below desktop since it's only a
-                  // max-width, never a fixed width.
-                  <div className="tgi-savedresult-explanation">
-                    <ComparisonBar
-                      label={attrLabel(locale, snapshot.closest.explanationTrait.attributeId)}
-                      userScore={snapshot.closest.explanationTrait.userScore}
-                      personScore={snapshot.closest.explanationTrait.personScore}
-                      personName={closestPerson.name(locale)}
-                      locale={locale}
-                    />
-                  </div>
-                ) : null}
-                {closestPerson.href(locale) ? (
-                  <div>
-                    <Button href={closestPerson.href(locale)!}>{t(locale, "results.cta.view_profile")}</Button>
-                  </div>
-                ) : null}
-              </Stack>
-            </Card>
-          </Stack>
-        ) : null}
 
         {/* ============================================== 3. signature + dual */}
         {/* Mirrors Live Results' Phase 10D-3 Signature/Dual-Edged peer pairing
