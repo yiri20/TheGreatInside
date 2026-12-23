@@ -289,7 +289,82 @@ export default async function ResultsPage({
       <SaveLastResult token={r!} />
       <SharedResultNotice locale={locale} token={r!} />
       <Stack gap={7}>
-        {/* ============================================================ 1. hero */}
+        {/* ================================================ 1. closest match */}
+        {/* The match is what the site promises, so it comes before the score. On a
+            phone it used to start about one and a half screens down. */}
+        {/* Interest-area viewing preference (optional): when a category is
+            selected, the category match is surfaced first, with the true
+            global closest match always shown too (never hidden) unless it's
+            literally the same person — see ClosestMatchCard's own doc
+            comment and core/matching/interestScope.ts for the "viewing
+            preference only, never an input into scoring" rule. */}
+        <Stack gap={5} as="section">
+          <Stack gap={3}>
+            <Eyebrow>{t(locale, "site.name")}</Eyebrow>
+            <Display>{t(locale, "results.hero.title")}</Display>
+          </Stack>
+          {closest ? (
+            <>
+              {interestScope !== "all" && interestCategory ? (
+                interestMatch ? (
+                  <>
+                    <ClosestMatchCard
+                      locale={locale}
+                      r={r!}
+                      scope={interestScope}
+                      match={interestMatch}
+                      heading={t(locale, "results.interest_heading", { category: t(locale, interestCategory.labelKey) })}
+                      showFullComparison={interestIsGlobalClosest}
+                      showShare={true}
+                      {...(interestIsGlobalClosest ? { note: t(locale, "results.interest_duplicate_note") } : {})}
+                    />
+                    {!interestIsGlobalClosest ? (
+                      <ClosestMatchCard
+                        locale={locale}
+                        r={r!}
+                        scope={interestScope}
+                        match={closest}
+                        heading={t(locale, "results.interest_heading_global")}
+                        showFullComparison={true}
+                        showShare={false}
+                      />
+                    ) : null}
+                  </>
+                ) : (
+                  // No ranked person belongs to this category for this user's
+                  // own result (should be rare given healthy category pools) —
+                  // fall back to the honest global closest rather than
+                  // fabricate a category result.
+                  <ClosestMatchCard
+                    locale={locale}
+                    r={r!}
+                    scope={interestScope}
+                    match={closest}
+                    heading={t(locale, "label.closest_match")}
+                    showFullComparison={true}
+                    showShare={true}
+                  />
+                )
+              ) : (
+                <ClosestMatchCard
+                  locale={locale}
+                  r={r!}
+                  scope={interestScope}
+                  match={closest}
+                  heading={t(locale, "label.closest_match")}
+                  showFullComparison={true}
+                  showShare={true}
+                />
+              )}
+              {/* Under the match it changes, so the match itself comes first. */}
+              <InterestScopeSwitcher locale={locale} r={r!} current={interestScope} />
+            </>
+          ) : null}
+        </Stack>
+
+        <Divider />
+
+        {/* ============================================================ 2. greatness potential */}
         {/* Phase 10D-3: at >=1280px the score/band identity pairs with the
             archetype interpretation + explainer as a restrained secondary
             column (same `.tgi-rail--tight` pattern Landing/Person already
@@ -305,18 +380,14 @@ export default async function ResultsPage({
           <Rail
             className="tgi-rail--tight"
             primary={
-              <Stack gap={5} className="tgi-measure-stack">
-                <Eyebrow>{t(locale, "site.name")}</Eyebrow>
-                <Display>{t(locale, "results.hero.title")}</Display>
-                <Stack gap={2}>
-                  <Text tone="secondary">{t(locale, "label.greatness_potential")}</Text>
-                  <div className="tgi-hero-score">
-                    <Numeric>
-                      <span className="tgi-hero-score__value">{formatPotential(greatness.score)}</span>
-                    </Numeric>
-                  </div>
-                  <Text tone="muted">{t(locale, `greatness.band.${greatness.bandId}` as MessageKey)}</Text>
-                </Stack>
+              <Stack gap={2}>
+                <Heading level={2}>{t(locale, "label.greatness_potential")}</Heading>
+                <div className="tgi-hero-score">
+                  <Numeric>
+                    <span className="tgi-hero-score__value">{formatPotential(greatness.score)}</span>
+                  </Numeric>
+                </div>
+                <Text tone="muted">{t(locale, `greatness.band.${greatness.bandId}` as MessageKey)}</Text>
               </Stack>
             }
             secondary={
@@ -342,76 +413,8 @@ export default async function ResultsPage({
           />
         </section>
 
-        <Divider />
-
-        {/* ================================================ 2. closest match */}
-        {/* Interest-area viewing preference (optional): when a category is
-            selected, the category match is surfaced first, with the true
-            global closest match always shown too (never hidden) unless it's
-            literally the same person — see ClosestMatchCard's own doc
-            comment and core/matching/interestScope.ts for the "viewing
-            preference only, never an input into scoring" rule. At scope
-            "all" this renders exactly as before this feature existed,
-            aside from the new switcher itself. */}
-        {closest ? (
-          <Stack gap={5} as="section">
-            <InterestScopeSwitcher locale={locale} r={r!} current={interestScope} />
-            {interestScope !== "all" && interestCategory ? (
-              interestMatch ? (
-                <>
-                  <ClosestMatchCard
-                    locale={locale}
-                    r={r!}
-                    scope={interestScope}
-                    match={interestMatch}
-                    heading={t(locale, "results.interest_heading", { category: t(locale, interestCategory.labelKey) })}
-                    showFullComparison={interestIsGlobalClosest}
-                    showShare={true}
-                    {...(interestIsGlobalClosest ? { note: t(locale, "results.interest_duplicate_note") } : {})}
-                  />
-                  {!interestIsGlobalClosest ? (
-                    <ClosestMatchCard
-                      locale={locale}
-                      r={r!}
-                      scope={interestScope}
-                      match={closest}
-                      heading={t(locale, "results.interest_heading_global")}
-                      showFullComparison={true}
-                      showShare={false}
-                    />
-                  ) : null}
-                </>
-              ) : (
-                // No ranked person belongs to this category for this user's
-                // own result (should be rare given healthy category pools) —
-                // fall back to the honest global closest rather than
-                // fabricate a category result.
-                <ClosestMatchCard
-                  locale={locale}
-                  r={r!}
-                  scope={interestScope}
-                  match={closest}
-                  heading={t(locale, "label.closest_match")}
-                  showFullComparison={true}
-                  showShare={true}
-                />
-              )
-            ) : (
-              <ClosestMatchCard
-                locale={locale}
-                r={r!}
-                scope={interestScope}
-                match={closest}
-                heading={t(locale, "label.closest_match")}
-                showFullComparison={true}
-                showShare={true}
-              />
-            )}
-          </Stack>
-        ) : null}
-
-        {/* Phase 10C: signed-out save-to-account CTA. After the top hero +
-            closest-match summary, before the deeper match sections below —
+        {/* Phase 10C: signed-out save-to-account CTA. After the closest match
+            and Greatness Potential, before the deeper match sections below —
             per the approved design. Never gates any result; renders
             alongside the full page regardless of sign-in state. */}
         <div className="tgi-measure-stack">

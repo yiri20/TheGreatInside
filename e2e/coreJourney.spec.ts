@@ -156,3 +156,26 @@ for (const locale of LOCALES) {
     await assertNoHorizontalOverflow(page);
   });
 }
+
+for (const locale of LOCALES) {
+  test(`the closest match comes first and shows on a phone's first screen (${locale})`, async ({ page }) => {
+    await page.setViewportSize({ width: 375, height: 812 });
+    await finishQuiz(page, locale);
+    const bottom = async (selector: string) => {
+      const box = (await page.locator(selector).first().boundingBox())!;
+      return box.y + box.height + (await page.evaluate(() => window.scrollY));
+    };
+    const match = await bottom("main .tgi-personcard__match-value");
+    expect(await bottom("main h3.tgi-person-name")).toBeLessThan(match);
+    expect(match).toBeLessThan(812);
+    expect(await bottom(".tgi-hero-score__value")).toBeGreaterThan(match);
+  });
+}
+
+test("Greatness Potential lines up with the match above it on a tablet", async ({ page }) => {
+  await page.setViewportSize({ width: 1024, height: 1200 });
+  await page.goto(`/en-US/results?r=${MINE}`);
+  const title = (await page.getByRole("heading", { level: 1 }).boundingBox())!;
+  const score = (await page.getByRole("heading", { level: 2, name: "Greatness Potential" }).boundingBox())!;
+  expect(Math.abs(score.x - title.x)).toBeLessThan(2);
+});

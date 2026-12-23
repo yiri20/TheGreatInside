@@ -237,7 +237,7 @@ export const en = {
   "archetype_result.balanced_profile": "Balanced Profile",
   "archetype_result.unusual_combination": "Unusual Combination",
 
-  "archetype_result.strong_match.body": "Your profile aligns closely with your closest match below.",
+  "archetype_result.strong_match.body": "Your profile aligns closely with your closest match.",
   "archetype_result.distinctive_profile.body":
     "Your particular combination of traits is relatively unusual in this dataset — that is worth noticing on its own, even before any single match.",
   "archetype_result.cross_field_match.body":
