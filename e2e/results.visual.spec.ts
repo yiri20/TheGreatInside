@@ -76,9 +76,14 @@ const FIXTURES = {
  *  live buildResultSet pipeline against the current 95-person roster),
  *  re-verified to produce `unexpected === undefined` and
  *  `opposite !== undefined`. See docs/roster-1000-checkpoint.md, Session
- *  19 section. */
+ *  19 section.
+ *
+ *  UX Phase 1 (2026-12): that token was one character short, so only 38 of
+ *  its 64 answers were valid; Results now refuses such a link. Replaced with
+ *  a complete result from a seeded search, same shape: `unexpected ===
+ *  undefined` and `opposite !== undefined`. */
 const UNEXPECTED_ABSENT_TOKEN =
-  "quiz_v2.666166b616b6a666666b66666b66ad66b6666b6666b6a6666a6666666666666";
+  "quiz_v2.b411b26b357a1c715513b73232a56bb11b7416b5653a7c6731c3421357667351";
 
 const VIEWPORTS = [
   { name: "mobile-390", width: 390, height: 1200 },

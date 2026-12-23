@@ -22,7 +22,7 @@
  * `people/PeopleDirectoryClient.tsx`. `locale` is now a prop instead of
  * `useParams()`. No UI, behavior, or route-shape change.
  */
-import { useEffect, useMemo, useState } from "react";
+import { useEffect, useMemo, useRef, useState } from "react";
 import { useRouter } from "next/navigation";
 import type { Locale } from "@core/types";
 import { t, type MessageKey } from "@core/i18n/index";
@@ -37,6 +37,7 @@ import { processPendingResults } from "@lib/results/processPendingResults";
 // Compact, client-safe projection — see src/core/people/personIndex.ts.
 import { PEOPLE_INDEX } from "@data/people/peopleIndex.generated";
 import { expandPeopleIndex } from "@core/people/personIndex";
+import { LastResultLink } from "../LastResultLink";
 import { saveCompletedResultAction } from "../../actions/results.js";
 import {
   Button,
@@ -48,6 +49,7 @@ import {
   Heading,
   LikertScale,
   QuizProgress,
+  quizProgressLabel,
   Stack,
   Text,
 } from "@ui/index";
@@ -170,6 +172,25 @@ export function QuizClient({ locale }: { locale: Locale }) {
     }
   }, []);
 
+  // Changing screens replaces the questions and disables the button that was
+  // just pressed, which dropped focus to the top of the document: a keyboard
+  // user had to pass the whole header again on every screen, and a screen
+  // reader announced nothing.
+  const questionsRef = useRef<HTMLDivElement>(null);
+  const screenChanged = useRef(false);
+  useEffect(() => {
+    if (stage !== "question" || !screenChanged.current) return;
+    screenChanged.current = false;
+    questionsRef.current?.focus({ preventScroll: true });
+  }, [stage, screenIndex]);
+
+  function showScreen(index: number) {
+    screenChanged.current = true;
+    setScreenIndex(index);
+    setStage("question");
+    window.scrollTo({ top: 0 });
+  }
+
   const total = ORDERED_QUESTIONS.length;
   const screen = SCREENS[screenIndex];
   const screenQuestions: QuizQuestion[] = screen
@@ -228,14 +249,12 @@ export function QuizClient({ locale }: { locale: Locale }) {
       router.push(`/${locale}/results?r=${encodeURIComponent(token)}${scopeSuffix}`);
       return;
     }
-    setScreenIndex(screenIndex + 1);
-    window.scrollTo({ top: 0 });
+    showScreen(screenIndex + 1);
   }
 
   function goBack() {
     if (screenIndex === 0) return;
-    setScreenIndex(screenIndex - 1);
-    window.scrollTo({ top: 0 });
+    showScreen(screenIndex - 1);
   }
 
   if (stage === "loading") return null;
@@ -255,8 +274,7 @@ export function QuizClient({ locale }: { locale: Locale }) {
               onClick={() => {
                 setResponses(pendingDraft.responses);
                 setInterestScope(pendingDraft.interestScope);
-                setScreenIndex(screenIndexForResume(pendingDraft.responses));
-                setStage("question");
+                showScreen(screenIndexForResume(pendingDraft.responses));
               }}
             >
               {t(locale, "quiz.resume.continue")}
@@ -310,11 +328,12 @@ export function QuizClient({ locale }: { locale: Locale }) {
           </Card>
           <Stack gap={2}>
             <div>
-              <Button size="lg" onClick={() => setStage("question")}>
+              <Button size="lg" onClick={() => showScreen(0)}>
                 {t(locale, "quiz.intro.start")}
               </Button>
             </div>
             <Text tone="muted">{t(locale, "quiz.intro.meta", { count: total })}</Text>
+            <LastResultLink locale={locale} className="tgi-quiz-result-link" />
           </Stack>
         </Stack>
       </main>
@@ -342,7 +361,13 @@ export function QuizClient({ locale }: { locale: Locale }) {
       <Stack gap={6} className="tgi-measure-stack">
         <QuizProgress from={from} to={to} total={total} sectionLabel={sectionLabel} locale={locale} />
 
-        <Stack gap={6}>
+        <div
+          ref={questionsRef}
+          tabIndex={-1}
+          role="group"
+          aria-label={quizProgressLabel(locale, from, to, total)}
+          className="tgi-stack tgi-stack--6 tgi-quiz-questions"
+        >
           {screenQuestions.map((question, i) => {
             const prompt = t(locale, question.promptKey as never);
             const currentValue = responseMap.get(question.id);
@@ -375,7 +400,7 @@ export function QuizClient({ locale }: { locale: Locale }) {
               </Stack>
             );
           })}
-        </Stack>
+        </div>
 
         <Stack gap={2}>
           <Cluster gap={3} between>

@@ -9,12 +9,11 @@
  * Phase 6 already established, just read from a different page.
  */
 import { useEffect, useState } from "react";
-import { QUIZ } from "@core/quiz/bank";
-import { decodeResultToken } from "@core/quiz/serialize";
 import type { Locale } from "@core/types";
 import { t } from "@core/i18n/index";
 import { Button } from "@ui/index";
-import { LAST_RESULT_KEY } from "../../results/SaveLastResult.js";
+import { LAST_RESULT_KEY } from "@lib/results/lastResult";
+import { readResultToken } from "@lib/results/readResultToken";
 
 export function CompareCta({ locale, slug }: { locale: Locale; slug: string }) {
   const [token, setToken] = useState<string | null | undefined>(undefined);
@@ -22,7 +21,7 @@ export function CompareCta({ locale, slug }: { locale: Locale; slug: string }) {
   useEffect(() => {
     try {
       const stored = window.localStorage.getItem(LAST_RESULT_KEY);
-      setToken(stored && decodeResultToken(stored, QUIZ) ? stored : null);
+      setToken(stored && readResultToken(stored) ? stored : null);
     } catch {
       setToken(null);
     }

@@ -274,6 +274,7 @@ export function SavedResultView({ snapshot, locale }: { snapshot: ResultSnapshot
         {snapshot.categoryMatches.length > 0 ? (
           <Stack gap={4} as="section">
             <Heading level={2}>{t(locale, "results.section.category_matches")}</Heading>
+            <Text tone="muted">{t(locale, "results.section.category_matches.intro")}</Text>
             <Grid min="14rem" className="tgi-results-discovery-grid">
               {snapshot.categoryMatches.map((cm) => {
                 const p = resolvePerson(cm.personId, snapshot);

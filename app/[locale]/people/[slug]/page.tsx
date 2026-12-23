@@ -27,6 +27,7 @@ import {
   Stack,
   Text,
 } from "@ui/index";
+import { LastResultLink } from "../../LastResultLink";
 import { CompareCta } from "./CompareCta";
 import { MatchContextBanner } from "./MatchContextBanner";
 import { TraitConstellationGrid } from "./TraitConstellationGrid";
@@ -207,9 +208,12 @@ export default async function PersonPage({ params }: { params: Promise<PageParam
 
   return (
     <main className="tgi-container tgi-person-main" style={{ paddingBottom: "5rem" }}>
-      <Button variant="quiet" href={`/${locale}/people`} className="tgi-person-back-link">
-        ← {t(locale, "person.back_to_people")}
-      </Button>
+      <Cluster gap={2} className="tgi-person-back-links">
+        <Button variant="quiet" href={`/${locale}/people`} className="tgi-person-back-link">
+          ← {t(locale, "person.back_to_people")}
+        </Button>
+        <LastResultLink locale={locale} className="tgi-person-back-link" />
+      </Cluster>
 
       <Stack gap={7}>
         {/* Phase 10D-1: extracted into IdentityHero (src/ui/components/layout.tsx)

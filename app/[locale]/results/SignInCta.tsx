@@ -34,7 +34,10 @@ import { processPendingResults } from "@lib/results/processPendingResults";
 import { saveStateForResult, type SaveCtaState } from "@lib/results/saveStateForResult";
 import { saveCompletedResultAction } from "../../actions/results.js";
 
-type SaveState = "unresolved" | "checking" | SaveCtaState;
+/** "not_own": signed out, and this browser did not complete the result. Signing
+ *  in would not save it (only queued completions are saved), so nothing is
+ *  offered; `SharedResultNotice` explains the page instead. */
+type SaveState = "unresolved" | "checking" | "not_own" | SaveCtaState;
 
 export function SignInCta({ locale, resultToken }: { locale: Locale; resultToken: string }) {
   const [state, setState] = useState<SaveState>("unresolved");
@@ -47,6 +50,11 @@ export function SignInCta({ locale, resultToken }: { locale: Locale; resultToken
       // eligible to ever show "Saved" — see the module doc comment above,
       // and saveStateForResult.ts's own doc comment for the full reasoning.
       const wasPending = readPendingOwnResults().some((e) => e.resultToken === resultToken);
+
+      if (!signedIn && !wasPending) {
+        if (!cancelled) setState("not_own");
+        return;
+      }
 
       if (!signedIn || !wasPending) {
         if (!cancelled) setState(saveStateForResult(signedIn, wasPending, undefined));
@@ -86,7 +94,7 @@ export function SignInCta({ locale, resultToken }: { locale: Locale; resultToken
     });
   }
 
-  if (state === "unresolved" || state === "checking" || state === "neutral") return null;
+  if (state === "unresolved" || state === "checking" || state === "neutral" || state === "not_own") return null;
 
   if (state === "saved") {
     return (
