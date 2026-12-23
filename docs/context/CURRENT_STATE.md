@@ -5,13 +5,14 @@ figures here. Re-run the tool if a task depends on an exact number. Overwrite
 values in this file; do not append session notes (history goes to
 `docs/archive/` or `docs/checkpoints/`).
 
-Last verified: **2026-12-23**, on `main` at `6a93a82`.
+Last verified: **2026-12-23**, on `main` at `2c389f9`.
 
 ## Production
 
 - `main` is production. Vercel deploys it automatically to
   `https://thegreatinside.com`.
-- Latest app release: UX Phase 1 (PR #101, merge `6a93a82`), deployed and checked
+- Latest checked app release: UX Phase 1 (PR #101, merge `6a93a82`) and the
+  match-first Results order (PR #103, merge `2c389f9`), deployed and checked
   on the live site in EN and KO (`docs/checkpoints/ux-phase-1.md`). Latest roster: Roster74 (PR #91, `139cbed`).
 - **Standing merge blocker: none.** (The former one, mobile quiz Likert
   wrapping, is fixed and guarded by `e2e/quizLikert.spec.ts`.)
@@ -57,7 +58,10 @@ Owner's decisions:
   Kulthum, Fela Kuti.
 - Held candidates and unpublished complexity notes are listed in each
   `docs/checkpoints/rosterNN.md`.
-- Open PRs #27 and #48 (Vercel Web Analytics) are unmerged.
+- **Measurement**: the site keeps anonymous daily totals
+  (`docs/reference/anonymous-counts.md`). First reading after four weeks or 100
+  quiz starts, whichever is later. Vercel Web Analytics (PRs #27, #48) was
+  closed unmerged by owner decision.
 - Vercel Deployment Storage read 3.36 of 10 GB on 2026-12-23, before two more
   builds of about 0.62 GB each.
 
@@ -110,7 +114,7 @@ its scores are in production.
 
 - `feat/monetization-v1`: frozen and unmerged; no live payment infrastructure.
   Do not read or touch it outside monetization work.
-- Also unmerged: the two Vercel Analytics branches (PRs #27, #48) and two
+- Also unmerged: the two Vercel Analytics branches (closed PRs #27, #48) and two
   superseded `fix/yayoi-kusama-portrait*` branches.
 - Merged branches are kept; delete them only on the owner's say-so.
 - Branch new work from `main`.

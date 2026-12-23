@@ -722,3 +722,65 @@ create policy saved_people_own on saved_people
   for all
   using (user_id = auth.uid())
   with check (user_id = auth.uid());
+
+-- ================================================== anonymous daily counts ==
+-- Same as db/migrations/0005_daily_counts.sql, which explains it. Keep last:
+-- the closing block turns on row level security for every table above.
+
+create table public.daily_counts (
+  day     date   not null,
+  event   text   not null check (event in (
+    'visit_home', 'visit_shared_result', 'visit_profile', 'visit_other', 'visit_returning',
+    'quiz_opened', 'quiz_started', 'quiz_section_2', 'quiz_section_3', 'quiz_section_4',
+    'quiz_section_5', 'quiz_section_6', 'quiz_finished', 'quiz_resumed',
+    'result_area_used', 'result_explorer_used', 'result_profile_opened', 'result_compare_opened',
+    'share_result', 'share_comparison', 'share_profile', 'shared_quiz_opened'
+  )),
+  locale  text   not null check (locale in ('en-US', 'ko-KR')),
+  screen  text   not null check (screen in ('phone', 'larger')),
+  total   bigint not null default 1 check (total > 0),
+  primary key (day, event, locale, screen)
+);
+
+alter table public.daily_counts enable row level security;
+revoke all on table public.daily_counts from public, anon, authenticated;
+
+-- security definer: runs as the owner, so callers need no table privilege. The
+-- empty search_path means every name inside must be written in full.
+create function public.add_daily_count(p_event text, p_locale text, p_screen text)
+returns void
+language sql
+security definer
+set search_path = ''
+as $$
+  insert into public.daily_counts (day, event, locale, screen)
+  values ((pg_catalog.now() at time zone 'utc')::date, p_event, p_locale, p_screen)
+  on conflict (day, event, locale, screen)
+  do update set total = public.daily_counts.total + 1;
+$$;
+
+revoke all on function public.add_daily_count(text, text, text) from public, anon, authenticated;
+grant execute on function public.add_daily_count(text, text, text) to anon;
+
+-- schema.sql creates the unused tables (analytics_events, people, quiz_* and
+-- others) without row level security. The live project already had it on for
+-- all of them (checked 2026-12-23), so there this changes nothing; it makes
+-- sure of it in any other project. With security on and no policy, no row is
+-- visible or writable with the public key. Foreign-key checks do not use row
+-- level security, so saving a result still finds its quiz_versions row.
+do $$
+declare
+  t text;
+begin
+  for t in
+    select c.relname
+    from pg_catalog.pg_class c
+    where c.relnamespace = 'public'::regnamespace
+      and c.relkind in ('r', 'p')
+      and not c.relrowsecurity
+  loop
+    execute format('alter table public.%I enable row level security', t);
+    raise notice 'row level security enabled on %', t;
+  end loop;
+end
+$$;

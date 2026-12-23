@@ -33,6 +33,8 @@ import { PROFESSION_CATEGORIES } from "@core/people/directoryTaxonomy";
 import { parseInterestScope, type InterestScope } from "@core/matching/interestScope";
 import { buildQuizScreens } from "@ui/lib/quizScreens";
 import { enqueuePendingOwnResult } from "@lib/results/pendingOwnResults";
+import { count } from "@lib/counts/count";
+import type { CountEvent } from "@lib/counts/events";
 import { processPendingResults } from "@lib/results/processPendingResults";
 // Compact, client-safe projection — see src/core/people/personIndex.ts.
 import { PEOPLE_INDEX } from "@data/people/peopleIndex.generated";
@@ -191,6 +193,24 @@ export function QuizClient({ locale }: { locale: Locale }) {
     window.scrollTo({ top: 0 });
   }
 
+  useEffect(() => {
+    if (stage === "intro") count("quiz_opened");
+  }, [stage]);
+
+  /** Counts a section the first time it is reached. An answer on this screen or
+   *  a later one means it was reached before, so nothing extra is stored. (By
+   *  screen, not by section: some screens hold questions from two sections.) */
+  const furthestSection = useRef(0);
+  function countSection(nextScreen: number) {
+    const sectionOf = (questionId: string | undefined) =>
+      QUIZ.sections.findIndex((s) => s.id === QUESTIONS_BY_ID.get(questionId ?? "")?.sectionId);
+    const next = sectionOf(SCREENS[nextScreen]?.questionIds[0]);
+    if (next <= sectionOf(screen?.questionIds[0]) || next <= furthestSection.current) return;
+    furthestSection.current = next;
+    if (SCREENS.slice(nextScreen).some((s) => s.questionIds.some((id) => responseMap.has(id)))) return;
+    count(`quiz_section_${next + 1}` as CountEvent);
+  }
+
   const total = ORDERED_QUESTIONS.length;
   const screen = SCREENS[screenIndex];
   const screenQuestions: QuizQuestion[] = screen
@@ -221,6 +241,7 @@ export function QuizClient({ locale }: { locale: Locale }) {
 
   function goNext() {
     if (screenIndex + 1 >= SCREENS.length) {
+      count("quiz_finished");
       const token = encodeResultToken(responses, QUIZ);
       // The ONE place in the app where "this browser actually completed
       // the quiz" is true — see pendingOwnResults.ts's module doc for why
@@ -249,6 +270,7 @@ export function QuizClient({ locale }: { locale: Locale }) {
       router.push(`/${locale}/results?r=${encodeURIComponent(token)}${scopeSuffix}`);
       return;
     }
+    countSection(screenIndex + 1);
     showScreen(screenIndex + 1);
   }
 
@@ -272,6 +294,7 @@ export function QuizClient({ locale }: { locale: Locale }) {
             <Button
               size="lg"
               onClick={() => {
+                count("quiz_resumed");
                 setResponses(pendingDraft.responses);
                 setInterestScope(pendingDraft.interestScope);
                 showScreen(screenIndexForResume(pendingDraft.responses));
@@ -328,7 +351,10 @@ export function QuizClient({ locale }: { locale: Locale }) {
           </Card>
           <Stack gap={2}>
             <div>
-              <Button size="lg" onClick={() => showScreen(0)}>
+              <Button size="lg" onClick={() => {
+                count("quiz_started");
+                showScreen(0);
+              }}>
                 {t(locale, "quiz.intro.start")}
               </Button>
             </div>

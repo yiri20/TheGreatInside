@@ -7,6 +7,7 @@ import { siteUrl } from "@lib/env";
 import { GOOGLE_SITE_VERIFICATION } from "@lib/seo";
 import { Header } from "./Header";
 import { Footer } from "./Footer";
+import { AnonymousCounts } from "./AnonymousCounts";
 import { PendingResultsSync } from "./PendingResultsSync";
 import "../../src/ui/styles/tokens.css";
 import "../../src/ui/styles/components.css";
@@ -52,6 +53,7 @@ export default async function LocaleLayout({
     <html lang={locale} className={notoSerifKR.variable}>
       <body className="tgi-root">
         <Header locale={locale as Locale} />
+        <AnonymousCounts />
         <PendingResultsSync />
         {children}
         <Footer locale={locale as Locale} />
