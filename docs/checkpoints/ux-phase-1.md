@@ -29,10 +29,16 @@ calibration or saved-result format changed. Counts stay 1011 / 1010 / 114.
 - 336 page views (14 pages, EN and KO, light and dark, 320 to 1920px): no horizontal overflow,
   console error, failed request or broken image, before or after.
 
+## Follow-up: the match first on Results
+
+The owner chose to lead with the closest match. Results and Saved Result now run: title, closest
+match, area links, Greatness Potential. On a 375 by 812 phone the match percentage moved from
+1,359px to 757px (EN) and from 1,174px to 628px (KO), so it shows on the first screen. For someone
+opening a friend's link, the notice on top still pushes it just below in English. Layout only.
+Playwright 1,110 of 1,110, three of them new. Whether visitors prefer it has not been measured.
+
 ## Left for a decision
 
-- On a phone the closest match starts about one and a half screens down, below Greatness
-  Potential, although the site promises a match first.
 - Leaving a quiz screen with the browser's Back button goes to the previous page, not the
   previous question. Progress is kept.
 - About 48 portrait credits show developer wording ("see licenseUrl for the ... original").

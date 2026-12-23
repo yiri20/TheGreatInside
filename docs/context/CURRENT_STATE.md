@@ -121,7 +121,7 @@ its scores are in production.
 
 - `tsc --noEmit` clean; Vitest **11,574 / 11,574** (111 files).
 - `next build --webpack` clean, 2,046 static pages.
-- Playwright **1,107 / 1,107** with `--workers=4`. With the default 11 workers,
+- Playwright **1,110 / 1,110** (with the match-first Results order) with `--workers=4`. With the default 11 workers,
   three quiz-completion tests in `interestAreaMatching.spec.ts` time out on this
   machine, on unchanged `main` too.
 
