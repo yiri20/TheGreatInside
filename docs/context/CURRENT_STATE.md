@@ -74,13 +74,27 @@ Known debt and limits:
 
 ## Matching pool
 
-897 of the 1011 people cannot be matched or compared. The read-only diagnostic
-(`docs/checkpoints/match-pool-eligibility-diagnostic-1011.md`) puts this mostly
-on the research procedure and recommends no threshold change. A yield test
-(`docs/checkpoints/match-pool-yield-test-2026-12.md`) made 4 of 8 sampled people
-eligible with deeper research; a repeat scoring also gave 4, but two verdicts
-changed, so by its own rule it cannot support a decision. None of its scores are
-in production.
+**Closed at 114 by owner decision, 2026-12-23.** Do not score people for match
+eligibility, add anyone to the pool or rescore the 114 unless the owner reopens
+it. People can still be published as profiles that are not matchable.
+
+Why: under the current scoring instructions the same evidence scores lower than
+in the live profiles, so new people would not be comparable with the 114. Four
+scoring setups were then tested on 8 people against marks fixed in advance; none
+gave stable enough scores (the closest reached 0.80 on match scores, 0.85
+needed). Nothing found so far shows that the 114 give bad matches. No score,
+threshold or matching rule changed.
+
+If it is reopened: keep the review steps, combine at least three scoring runs,
+fix a minimum amount of evidence in advance, and check for scorer drift first.
+
+Background: 897 of the 1011 people cannot be matched or compared. The read-only
+diagnostic (`docs/checkpoints/match-pool-eligibility-diagnostic-1011.md`) puts
+this mostly on the research procedure and recommends no threshold change. A
+yield test (`docs/checkpoints/match-pool-yield-test-2026-12.md`) made 4 of 8
+sampled people eligible with deeper research; a repeat scoring also gave 4, but
+two verdicts changed, so by its own rule it cannot support a decision. None of
+its scores are in production.
 
 ## Portrait rules in force
 
