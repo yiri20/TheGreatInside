@@ -50,6 +50,7 @@ export const config = {
   matcher: [
     /*
      * Match every request except static assets, Next internals, and
+     * /api/count (anonymous by design: it must never see a session) and
      * /auth/callback — a session-refresh check on every page load, not a
      * route gate (see src/lib/supabase/middleware.ts for why this never
      * redirects). /auth/callback excluded after a live human OAuth test
@@ -62,6 +63,6 @@ export const config = {
      * principle Supabase's own docs use to justify excluding routes from
      * this matcher in the first place.
      */
-    "/((?!_next/static|_next/image|favicon.ico|auth/callback|.*\\.(?:svg|png|jpg|jpeg|gif|webp)$).*)",
+    "/((?!_next/static|_next/image|favicon.ico|auth/callback|api/count|.*\\.(?:svg|png|jpg|jpeg|gif|webp)$).*)",
   ],
 };

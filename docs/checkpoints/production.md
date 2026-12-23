@@ -29,10 +29,11 @@ questions, not routine deployment work.
   email/name/picture, only `user.id`. This scope set qualifies for
   Google's identity-only exception: no test-user cap, no unverified-app
   warning, no 7-day expiry, regardless of Cloud Console publishing status.
-- **Database**: Supabase Postgres. The only table any application code
-  reads/writes is `user_profiles` (RLS-protected, owner-scoped). Several
-  other tables exist in `db/schema.sql` with RLS already defined but are
-  dormant — never referenced by any code path.
+- **Database**: Supabase Postgres. Application code reads and writes
+  `user_profiles` (RLS-protected, owner-scoped) and adds to `daily_counts`
+  through one function (`docs/reference/anonymous-counts.md`). The other
+  tables in `db/schema.sql` are unused; migration `0005` closes them to the
+  public key.
 - **What's stored per saved result**: `user_id`, `result_token`,
   `completed_at`, ten version-string columns, and an immutable
   `result_snapshot` (frozen numbers/person-ids only — never biography or
@@ -62,7 +63,7 @@ questions, not routine deployment work.
   required for current scope to function, only for a polished look.
 - Google Search Console property for the new domain — manual step, not
   yet confirmed done from this repository.
-- Analytics, ads/monetization activation, portraits pipeline completion,
+- Ads/monetization activation, portraits pipeline completion,
   dataset scaling beyond current roster, dynamic Results/Compare OG,
   web app manifest, custom 404 — all explicitly out of scope until their
   own fresh decision.
