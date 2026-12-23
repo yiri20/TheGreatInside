@@ -4,7 +4,6 @@ import { ATTRIBUTES, ATTRIBUTES_BY_FACET, FACETS } from "@core/attributes/attrib
 import { LAUNCH_LOCALES, type Locale } from "@core/types";
 import { personDisplayName, t, type MessageKey } from "@core/i18n/index";
 import { QUIZ } from "@core/quiz/bank";
-import { decodeResultToken } from "@core/quiz/serialize";
 import { scoreQuiz } from "@core/quiz/scoring";
 import { SEED_PEOPLE } from "@data/people/seed";
 import { computeResultView } from "@core/results/resultView";
@@ -16,6 +15,7 @@ import type { RankedMatch } from "@core/matching/similarity";
 import { toMatchExplorerEntries } from "@core/matching/matchExplorer";
 import { NOINDEX_FOLLOW } from "@lib/seo";
 import { siteUrl } from "@lib/env";
+import { readResultToken } from "@lib/results/readResultToken";
 import {
   Button,
   Card,
@@ -43,6 +43,7 @@ import {
 } from "@ui/index";
 import { MatchExplorer } from "./MatchExplorer";
 import { SaveLastResult } from "./SaveLastResult";
+import { SharedResultNotice } from "./SharedResultNotice";
 import { SignInCta } from "./SignInCta";
 
 interface PageParams {
@@ -235,7 +236,7 @@ export default async function ResultsPage({
   const locale = localeParam as Locale;
 
   const { r, scope: rawScope } = await searchParams;
-  const decoded = r ? decodeResultToken(decodeURIComponent(r), QUIZ) : undefined;
+  const decoded = readResultToken(r);
   const interestScope = parseInterestScope(rawScope);
 
   if (!decoded) {
@@ -286,6 +287,7 @@ export default async function ResultsPage({
           provisional checkpoint; this is that wiring. Invisible, no layout
           effect. */}
       <SaveLastResult token={r!} />
+      <SharedResultNotice locale={locale} token={r!} />
       <Stack gap={7}>
         {/* ============================================================ 1. hero */}
         {/* Phase 10D-3: at >=1280px the score/band identity pairs with the
@@ -604,6 +606,7 @@ export default async function ResultsPage({
             Person/Compare/the directory's use of `Grid` is unaffected. */}
         <Stack gap={4} as="section">
           <Heading level={2}>{t(locale, "results.section.category_matches")}</Heading>
+          <Text tone="muted">{t(locale, "results.section.category_matches.intro")}</Text>
           <Grid min="14rem" className="tgi-results-discovery-grid">
             {FACETS.map((facet) => {
               const cm = results.categoryMatches.find((c) => c.facet === facet);

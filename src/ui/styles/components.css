@@ -153,7 +153,7 @@ body {
 /* Person page shell: header-to-back-link spacing. Human visual review
    (2026-08) found the flat 3rem/3rem rhythm this replaced left excessive
    empty space above the hero on mobile — this pairs with
-   .tgi-person-back-link below for the header/link/hero rhythm as a whole. */
+   .tgi-person-back-links below for the header/link/hero rhythm as a whole. */
 .tgi-person-main {
   padding-top: var(--tgi-space-7);
 }
@@ -174,11 +174,12 @@ body {
    centered above the hero." Outside the Stack it's a normal inline-level
    box again, so it left-aligns to the container edge on its own, matching
    the hero/portrait's left edge with no extra alignment rule needed. */
-.tgi-person-back-link {
+.tgi-person-back-links {
+  row-gap: 0;
   margin-bottom: var(--tgi-space-6);
 }
 @media (max-width: 640px) {
-  .tgi-person-back-link {
+  .tgi-person-back-links {
     margin-bottom: var(--tgi-space-5);
   }
 }
@@ -235,7 +236,13 @@ body {
   color: var(--tgi-ink);
 }
 
+/* Touch area only, 44px tall like Sign in beside it. The negative margin gives
+   the side padding back, so the header still fits on one row at 320px. */
 .tgi-locale-switcher__link {
+  display: inline-block;
+  line-height: 1.25rem;
+  padding: var(--tgi-space-3) var(--tgi-space-1);
+  margin-inline: calc(-1 * var(--tgi-space-1));
   color: inherit;
   text-decoration: none;
   opacity: 0.6;
@@ -967,8 +974,36 @@ details > summary:focus-visible {
   box-shadow: var(--tgi-focus-ring);
   border-radius: var(--tgi-radius-sm);
 }
-.tgi-inline-heading {
+.tgi-inline-heading,
+details > summary > .tgi-text {
   display: inline;
+}
+
+/* Focus lands here on every new quiz screen so the questions are read next; it
+   is not a control, so it draws no ring. */
+.tgi-quiz-questions:focus {
+  outline: none;
+}
+
+.tgi-shared-notice {
+  margin-bottom: var(--tgi-space-6);
+}
+
+/* Their Stack would stretch the button and centre its label. */
+.tgi-directory-result-link,
+.tgi-quiz-result-link {
+  align-self: flex-start;
+}
+
+/* These pairs are columns from 1280px (rules below). Stacked, they still need
+   the section gap their wrapper takes them out of. */
+@media (max-width: 1279.98px) {
+  .tgi-results-spotlight-pair > * + *,
+  .tgi-results-trait-pair > * + *,
+  .tgi-compare-share-differ > * + *,
+  .tgi-compare-edge-dontcopy > * + * {
+    margin-top: var(--tgi-space-7);
+  }
 }
 /* ------------------------------------------------ people directory: tags
    ROSTER-1000: tags are a discoverable, structured filter (checkbox list

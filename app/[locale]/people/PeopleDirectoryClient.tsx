@@ -35,6 +35,7 @@ import {
   TextField,
   VisuallyHidden,
 } from "@ui/index";
+import { LastResultLink } from "../LastResultLink";
 
 const SORT_KEYS: readonly PeopleSortKey[] = [
   "name_asc",
@@ -308,6 +309,8 @@ export function PeopleDirectoryClient({ locale }: { locale: Locale }) {
           <Eyebrow>The Great Inside</Eyebrow>
           <Heading level={1}>{t(locale, "people.directory.title")}</Heading>
           <Text tone="secondary">{t(locale, "people.directory.intro")}</Text>
+          <Text tone="muted">{t(locale, "people.directory.matching_note")}</Text>
+          <LastResultLink locale={locale} className="tgi-directory-result-link" />
         </Stack>
 
         <Stack gap={5} className="tgi-directory-filters">

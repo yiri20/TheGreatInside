@@ -44,7 +44,7 @@ export type { TraitCardExplain } from "./components/data.js";
 
 export type { PersonCardProps } from "./components/data.js";
 
-export { ChoiceGroup, LikertScale, QuizProgress } from "./components/quiz.js";
+export { ChoiceGroup, LikertScale, QuizProgress, quizProgressLabel } from "./components/quiz.js";
 export type { ChoiceOptionView } from "./components/quiz.js";
 
 export { ShareButton } from "./components/share.js";

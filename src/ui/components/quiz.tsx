@@ -139,7 +139,12 @@ export function LikertScale({
                 checked={checked}
                 onChange={() => onChange(n)}
                 className="tgi-likert__input"
-                aria-label={String(n)}
+                /* The end descriptions below are hidden from assistive tech, so
+                   they are part of the end options' names: on its own, "1 of 7"
+                   says nothing about which way the scale runs. */
+                aria-label={
+                  n === 1 ? `1, ${resolvedLeftAnchor}` : n === 7 ? `7, ${resolvedRightAnchor}` : String(n)
+                }
               />
               <label htmlFor={inputId} className="tgi-likert__label">
                 {n}
@@ -158,6 +163,12 @@ export function LikertScale({
       </div>
     </fieldset>
   );
+}
+
+export function quizProgressLabel(locale: Locale, from: number, to: number, total: number): string {
+  return from === to
+    ? t(locale, "quiz.progress", { current: from, total })
+    : t(locale, "quiz.progress.range", { from, to, total });
 }
 
 /**
@@ -182,15 +193,13 @@ export function QuizProgress({
   locale: Locale;
 }) {
   const pct = Math.round((to / total) * 100);
-  const label =
-    from === to
-      ? t(locale, "quiz.progress", { current: from, total })
-      : t(locale, "quiz.progress.range", { from, to, total });
+  const label = quizProgressLabel(locale, from, to, total);
   return (
     <div className="tgi-quiz-progress">
       <div
         className="tgi-quiz-progress__track"
         role="progressbar"
+        aria-label={t(locale, "quiz.progress.label")}
         aria-valuemin={0}
         aria-valuemax={total}
         aria-valuenow={to}

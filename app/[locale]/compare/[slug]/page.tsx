@@ -4,7 +4,6 @@ import { ATTRIBUTES, ATTRIBUTES_BY_FACET, FACETS } from "@core/attributes/attrib
 import { LAUNCH_LOCALES, type Locale } from "@core/types";
 import { personDisplayName, t, type MessageKey } from "@core/i18n/index";
 import { QUIZ } from "@core/quiz/bank";
-import { decodeResultToken } from "@core/quiz/serialize";
 import { scoreQuiz } from "@core/quiz/scoring";
 import { SEED_PEOPLE } from "@data/people/seed";
 import { matchUserToPerson } from "@core/matching/similarity";
@@ -35,6 +34,8 @@ import {
   Stack,
   Text,
 } from "@ui/index";
+import { readResultToken } from "@lib/results/readResultToken";
+import { SharedResultNotice } from "../../results/SharedResultNotice";
 import { TargetSwitcher } from "./TargetSwitcher";
 
 interface PageParams {
@@ -134,7 +135,7 @@ export default async function ComparePage({
   const targetName = personDisplayName(locale, target);
 
   const { r } = await searchParams;
-  const decoded = r ? decodeResultToken(decodeURIComponent(r), QUIZ) : undefined;
+  const decoded = readResultToken(r);
 
   if (!decoded) {
     return (
@@ -206,6 +207,7 @@ export default async function ComparePage({
 
   return (
     <main className="tgi-container" style={{ paddingTop: "3rem", paddingBottom: "6rem" }}>
+      <SharedResultNotice locale={locale} token={r!} />
       <Stack gap={7}>
         {/* ==================================================================== hero */}
         <Stack gap={5} as="section">

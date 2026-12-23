@@ -3,6 +3,8 @@ import type { Metadata } from "next";
 import { LAUNCH_LOCALES, type Locale } from "@core/types";
 import { t } from "@core/i18n/index";
 import { localizedAlternates } from "@lib/seo";
+import { QUIZ } from "@core/quiz/bank";
+import { LastResultLink } from "./LastResultLink";
 import { Button, Card, Display, Eyebrow, Rail, Stack, Text } from "@ui/index";
 
 interface PageParams {
@@ -78,6 +80,7 @@ export default async function LandingPage({ params }: { params: Promise<{ locale
               <Button href={`/${locale}/quiz`} size="lg" className="tgi-landing-cta-primary">
                 {t(locale, "landing.cta_primary")}
               </Button>
+              <Text tone="muted">{t(locale, "quiz.intro.meta", { count: QUIZ.questions.length })}</Text>
               <Button href={`/${locale}/people`} variant="quiet" className="tgi-landing-cta-secondary">
                 <span className="tgi-landing-cta-secondary__label">
                   {t(locale, "landing.cta_secondary")}
@@ -86,6 +89,7 @@ export default async function LandingPage({ params }: { params: Promise<{ locale
                   </span>
                 </span>
               </Button>
+              <LastResultLink locale={locale} className="tgi-landing-cta-secondary" />
             </Stack>
           </Stack>
         }

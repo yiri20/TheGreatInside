@@ -318,6 +318,8 @@ export const ko: Partial<Record<MessageKey, string>> & Partial<Record<PersonName
   "results.trait_profile.all": "전체 특성",
 
   "results.section.category_matches": "영역별 가장 가까운 인물",
+  "results.section.category_matches.intro":
+    "각 카드는 한 영역의 특성만 비교한 값이라, 전체 일치도보다 높게 나올 수 있습니다.",
   "results.section.top_matches": "함께 살펴볼 만한 인물들",
   "results.explorer.heading": "나와 닮은 인물 탐색",
   "results.explorer.intro": "비교할 만큼 근거 자료가 충분한 인물 {count}명입니다. 인물 목록의 다른 인물들은 아직 자료가 부족해 일치 점수가 없습니다.",
@@ -365,6 +367,10 @@ export const ko: Partial<Record<MessageKey, string>> & Partial<Record<PersonName
   "results.save_cta.body": "로그인하면 이 결과를 계정에 저장하고 나중에 다시 확인할 수 있습니다.",
   "results.save_cta.action": "Google로 로그인하고 결과 저장하기",
   "results.save_cta.saved": "계정에 저장되었습니다.",
+  "results.return_link": "마지막으로 본 결과로 돌아가기",
+  "results.shared_notice.body":
+    "링크로 열어 본 결과입니다. 본인의 결과가 아니라면, 이 페이지의 '나'와 '당신'은 설문에 답한 사람을 뜻합니다.",
+  "results.shared_notice.cta": "나도 설문 해보기",
 
   "account.title": "저장된 결과",
   "account.signed_out.title": "로그인하면 저장된 결과를 볼 수 있어요",
@@ -440,6 +446,7 @@ export const ko: Partial<Record<MessageKey, string>> & Partial<Record<PersonName
   // 사용자의 해당 영역 능력 점수가 아닙니다.
   "compare.section.facets": "영역별 유사도",
   "compare.section.detailed": "특성별 상세 비교",
+  "compare.gap": "차이 {gap}",
 
   "compare.facets.intro": "{person}와(과) 각 영역에서 얼마나 비슷한 성향을 보이는지를 나타냅니다 — 그 영역에서의 능력이나 우수함을 뜻하지 않습니다.",
 
@@ -479,7 +486,7 @@ export const ko: Partial<Record<MessageKey, string>> & Partial<Record<PersonName
   "compare.switch.empty": "검색 결과와 일치하는 인물이 없습니다.",
 
   "compare.invalid.title": "{person}와(과) 나를 비교하려면 설문을 진행하세요",
-  "compare.invalid.body": "먼저 결과가 필요합니다 — 몇 분이면 충분합니다.",
+  "compare.invalid.body": "먼저 결과가 필요합니다 — 설문은 약 10–15분 걸립니다.",
   "compare.invalid.cta": "설문 시작하기",
 
   "compare.person_not_found.title": "해당 인물을 찾을 수 없습니다",
@@ -495,14 +502,14 @@ export const ko: Partial<Record<MessageKey, string>> & Partial<Record<PersonName
   "landing.cta_primary": "나와 닮은 인물 찾기",
   "landing.cta_secondary": "먼저 인물들 둘러보기",
   "landing.ai_disclaimer":
-    "모든 결과는 당신의 답변으로부터 결정적으로 계산됩니다 — 점수 산출이나 매칭 과정에 생성형 AI는 사용되지 않습니다.",
+    "같은 답변에서는 언제나 같은 결과가 나옵니다 — 점수 산출이나 매칭 과정에 생성형 AI는 사용되지 않습니다.",
   "landing.method.eyebrow": "작동 방식",
 
   "quiz.intro.eyebrow": "시작하기 전에",
   "quiz.intro.title": "솔직한 답변이면 충분합니다",
   "quiz.intro.body":
     "생각하는 방식, 만드는 방식, 일하는 방식, 좌절에 대처하는 방식, 사람을 대하는 방식, 주변 세상의 변화를 감지하고 행동하는 방식, 그리고 무엇이 당신을 움직이는지에 대한 질문입니다. 처음 떠오르는 대로 답해주세요 — 정답은 없으며, 어떤 선택도 좋고 나쁨으로 평가되지 않습니다.",
-  "quiz.intro.privacy": "답변은 이 브라우저와 결과 링크 안에만 남습니다. 서버로 전송되거나 계정에 저장되지 않습니다.",
+  "quiz.intro.privacy": "설문을 하는 동안 답변은 이 브라우저에만 저장됩니다. 결과 링크에는 답변이 담겨 있어, 링크를 가진 사람은 누구나 결과를 볼 수 있습니다. 로그인한 상태라면 결과가 계정에도 저장됩니다.",
   "quiz.intro.start": "시작하기",
   "quiz.intro.meta": "{count}문항 · 약 10–15분 · 로그인 필요 없음",
   // Interest-area viewing preference (optional, defaults to "all") — never
@@ -512,6 +519,7 @@ export const ko: Partial<Record<MessageKey, string>> & Partial<Record<PersonName
     "관심 분야를 선택하면 그 분야에서 가장 닮은 인물을 먼저 보여드려요. 전체 결과도 함께 볼 수 있어요.",
   "quiz.intro.interest_all": "전체에서 찾기",
 
+  "quiz.progress.label": "설문 진행률",
   "quiz.progress": "{total}문항 중 {current}번째",
   "quiz.progress.range": "{total}문항 중 {from}–{to}번째",
   "quiz.progress.section": "{sectionTotal}개 섹션 중 {index}번째 · {name}",
@@ -707,6 +715,8 @@ export const ko: Partial<Record<MessageKey, string>> & Partial<Record<PersonName
 
   "people.directory.title": "역사 속 인물 찾아보기",
   "people.directory.intro": "시대와 지역, 직업 분야, 성격 특성별로 살펴볼 수 있어요.",
+  "people.directory.matching_note":
+    "설문 매칭은 이 가운데 기록된 근거가 충분한 인물만을 대상으로 해요. 다른 인물의 프로필도 모두 살펴볼 수 있어요.",
   "people.directory.search_placeholder": "이름 또는 직업으로 검색",
   "people.directory.era_label": "시대",
   "people.directory.region_label": "지역",

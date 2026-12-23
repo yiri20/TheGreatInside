@@ -158,7 +158,9 @@ export function ComparisonBar({
     <div className="tgi-compare">
       <div className="tgi-compare__head">
         <span className="tgi-scorebar__label">{label}</span>
-        <span className="tgi-text--muted tgi-numeric">{Math.abs(Math.round(them - you))}</span>
+        <span className="tgi-text--muted tgi-numeric">
+          {t(locale, "compare.gap", { gap: Math.abs(Math.round(them - you)) })}
+        </span>
       </div>
       {/* img role + a full label: a screen reader gets the comparison as one
           sentence instead of two unrelated progress bars. */}

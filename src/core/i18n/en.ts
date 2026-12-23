@@ -293,6 +293,8 @@ export const en = {
   "results.trait_profile.all": "All Traits",
 
   "results.section.category_matches": "Your Closest Match, By Category",
+  "results.section.category_matches.intro":
+    "Each card compares one group of traits only, so its percentage can be higher than your overall match.",
   "results.section.top_matches": "More People Worth Meeting",
   "results.explorer.heading": "Explore Your Matches",
   "results.explorer.intro": "These are the {count} people with enough documented evidence to be matched against. Other people in the Directory do not have enough yet, so they have no match score.",
@@ -339,6 +341,10 @@ export const en = {
   "results.save_cta.body": "Sign in to save this result to your account and return to it later.",
   "results.save_cta.action": "Sign in with Google & save",
   "results.save_cta.saved": "Saved to your account.",
+  "results.return_link": "Return to the last result you opened",
+  "results.shared_notice.body":
+    "This result was opened from a link. If it isn't yours, \"you\" on this page means whoever took the quiz.",
+  "results.shared_notice.cta": "Take the Quiz Yourself",
 
   "account.title": "Your Saved Results",
   "account.signed_out.title": "Sign in to see your saved results",
@@ -406,6 +412,7 @@ export const en = {
   // so explicitly.
   "compare.section.facets": "Facet Similarity",
   "compare.section.detailed": "Detailed Trait Comparison",
+  "compare.gap": "Gap {gap}",
 
   "compare.facets.intro":
     "How closely your profile aligns with {person} within each category — not a measure of your ability or quality in that area.",
@@ -448,7 +455,7 @@ export const en = {
   "compare.switch.empty": "No one matches that search.",
 
   "compare.invalid.title": "Take the Quiz to Compare Yourself With {person}",
-  "compare.invalid.body": "You'll need a result first — it only takes a few minutes.",
+  "compare.invalid.body": "You'll need a result first — the quiz takes about 10–15 minutes.",
   "compare.invalid.cta": "Take the Quiz",
 
   "compare.person_not_found.title": "We couldn't find that person",
@@ -477,7 +484,7 @@ export const en = {
   "quiz.intro.body":
     "Questions about how you think, create, work, handle setbacks, relate to people, sense and act on the world around you, and what drives you. Answer with your first instinct — there's no right answer, and nothing you choose is judged as good or bad.",
   "quiz.intro.privacy":
-    "Your answers stay in this browser and in the link to your results. Nothing is sent to a server or saved to an account.",
+    "Your answers stay in this browser while you take the quiz. The link to your results contains them, so anyone who has it can see your result. If you're signed in, your result is also saved to your account.",
   "quiz.intro.start": "Start",
   "quiz.intro.meta": "{count} questions · about 10–15 min · no sign-in required",
   // Interest-area viewing preference (optional, defaults to "all") — never
@@ -487,6 +494,7 @@ export const en = {
     "Pick an area and we'll show your closest match there first — your overall result is always shown too.",
   "quiz.intro.interest_all": "All fields",
 
+  "quiz.progress.label": "Quiz progress",
   "quiz.progress": "Question {current} of {total}",
   "quiz.progress.range": "Questions {from}–{to} of {total}",
   "quiz.progress.section": "Section {index} of {sectionTotal} · {name}",
@@ -1013,6 +1021,8 @@ export const en = {
   /* -------------------------------------------------------------- explorer */
   "people.directory.title": "Explore Great Minds",
   "people.directory.intro": "Browse the people in The Great Inside by era, region, profession, and personality.",
+  "people.directory.matching_note":
+    "Quiz matches come only from the people here with enough documented evidence. Everyone else's profile is still open to explore.",
   // ROSTER-1000: text search now focuses on what a person can reasonably
   // type — name or occupation. Tags moved to their own discoverable
   // structured filter (people.directory.tags_*) below, since a search box
@@ -1796,7 +1806,7 @@ export const en = {
      ------------------------------------------------------------------- */
   "meta.landing.title": "The Great Inside — Who in History Thinks Like You?",
   "meta.landing.description":
-    "A quiz-based comparison against real historical and contemporary figures — no accounts, no generative AI, every number reproducible from your own answers.",
+    "A quiz-based comparison against real historical and contemporary figures — no account needed, no generative AI, every number reproducible from your own answers.",
   "meta.people.title": "Explore Great Minds — The Great Inside",
   "meta.people.description":
     "Browse the people in The Great Inside by era, region, and trait — historical and contemporary figures with authored trait profiles.",
