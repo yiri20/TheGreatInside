@@ -32,8 +32,8 @@ questions, not routine deployment work.
 - **Database**: Supabase Postgres. Application code reads and writes
   `user_profiles` (RLS-protected, owner-scoped) and adds to `daily_counts`
   through one function (`docs/reference/anonymous-counts.md`). The other
-  tables in `db/schema.sql` are unused; migration `0005` closes them to the
-  public key.
+  tables in `db/schema.sql` are unused and empty. All 48 live tables have row
+  level security on (checked 2026-12-23, after migration `0005`).
 - **What's stored per saved result**: `user_id`, `result_token`,
   `completed_at`, ten version-string columns, and an immutable
   `result_snapshot` (frozen numbers/person-ids only — never biography or

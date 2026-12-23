@@ -42,12 +42,12 @@ $$;
 revoke all on function public.add_daily_count(text, text, text) from public, anon, authenticated;
 grant execute on function public.add_daily_count(text, text, text) to anon;
 
--- Unused tables (analytics_events, people, quiz_* and others) were created
--- without row level security, which leaves them to whatever privileges the API
--- roles hold by default. The app reads and writes only user_profiles, so every
--- other table is closed: security on, no policy, no rows visible or writable
--- with the public key. Foreign-key checks do not use row level security, so
--- saving a result still finds its quiz_versions row.
+-- schema.sql creates the unused tables (analytics_events, people, quiz_* and
+-- others) without row level security. The live project already had it on for
+-- all of them (checked 2026-12-23), so there this changes nothing; it makes
+-- sure of it in any other project. With security on and no policy, no row is
+-- visible or writable with the public key. Foreign-key checks do not use row
+-- level security, so saving a result still finds its quiz_versions row.
 do $$
 declare
   t text;
