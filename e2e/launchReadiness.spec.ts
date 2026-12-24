@@ -10,6 +10,7 @@ test("an unknown profile address gives a 404 in the page's own language, with wa
   const response = await page.goto("/ko-KR/people/nobody-by-this-name");
   expect(response?.status()).toBe(404);
   await expect(page.getByRole("heading", { level: 1 })).toHaveText("페이지를 찾을 수 없습니다");
+  await expect(page).toHaveTitle("페이지를 찾을 수 없습니다 — The Great Inside");
   await expect(page.locator("header.tgi-header")).toBeVisible();
   await page.getByRole("link", { name: "모든 인물 둘러보기" }).click();
   await expect(page).toHaveURL(/\/ko-KR\/people$/);

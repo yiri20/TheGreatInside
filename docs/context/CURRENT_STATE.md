@@ -122,11 +122,11 @@ its scores are in production.
 
 ## Test baseline
 
-2026-12-23, on the app code of `6a93a82`:
+2026-12-23, on `fix/launch-readiness`:
 
-- `tsc --noEmit` clean; Vitest **11,574 / 11,574** (111 files).
-- `next build --webpack` clean, 2,046 static pages.
-- Playwright **1,110 / 1,110** (with the match-first Results order) with `--workers=4`. With the default 11 workers,
+- `tsc --noEmit` clean; Vitest **11,623 / 11,623** (112 files).
+- `next build --webpack` clean, 2,047 static pages.
+- Playwright **1,127 / 1,127** in three shards of 3 workers. With the default 11 workers,
   three quiz-completion tests in `interestAreaMatching.spec.ts` time out on this
   machine, on unchanged `main` too.
 
