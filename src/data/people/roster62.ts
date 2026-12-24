@@ -217,7 +217,7 @@ const seeds: PersonSeed[] = [
     externalIdentity: { wikidataId: "Q162043" },
     portrait: {
       url: "/portraits/eusebio-punt-1972.jpg",
-      source: "Black-and-white press photograph of Eusébio on the arrival of the Benfica team at Schiphol airport, Netherlands, 3 April 1972, by W. Punt for Anefo; Nationaal Archief (Dutch National Archives), Fotocollectie Anefo, file number 925-5025, titled 'Aankomst Benfica op Schiphol, Eusebio' (permanent link hdl.handle.net/10648/abe5ba56-d0b4-102d-bcf8-003048976d84). Rights review: the live Nationaal Archief record (opened 2026-11-01) gives the photographer as Punt, W. / Anefo, the date 1972-04-03, the person keyword 'Eusebio' and the rights holder as 'Nationaal Archief, CC0', and the image served by the archive's own file service is this photograph; no conflicting notice was found. Identity rests on the archive's title and person keyword and agrees with other archive photographs of him taken in 1963. The lead image (an uploader's scan of a 1973 sticker) was not used; a separate Commons file of a 1963 Anefo frame was rejected because the live archive record for that file number shows a different, head-less frame marked as a failed shot, so the Commons image could not be tied to the archive record. Original 2450 x 3691 pixels, downscaled to 797 x 1200 (no cropping, never upscaled).",
+      source: "Black-and-white press photograph of Eusébio on the arrival of the Benfica team at Schiphol airport, Netherlands, 3 April 1972, by W. Punt for Anefo; Nationaal Archief (Dutch National Archives), Fotocollectie Anefo, file number 925-5025, titled 'Aankomst Benfica op Schiphol, Eusebio' (permanent link hdl.handle.net/10648/abe5ba56-d0b4-102d-bcf8-003048976d84). Rights review: the live Nationaal Archief record (opened 2026-11-01) gives the photographer as Punt, W. / Anefo, the date 1972-04-03, the person keyword 'Eusebio' and the rights holder as 'Nationaal Archief, CC0', and the image served by the archive's own file service is this photograph; no conflicting notice was found. Identity rests on the archive's title and person keyword and agrees with other archive photographs of him taken in 1963. Original 2450 x 3691 pixels, downscaled to 797 x 1200 (no cropping, never upscaled).",
       license: "CC0 1.0 (public domain dedication by the Nationaal Archief)",
       width: 797,
       height: 1200,
@@ -651,11 +651,11 @@ const seeds: PersonSeed[] = [
     portrait: {
       url: "/portraits/jose-raul-capablanca-agence-rol-1921.jpg",
       source: "Press photograph 'M. [José Raúl] Capablanca, champion d'échecs' by the Paris press-photo agency Agence Rol (the individual photographer is not named), January 1921, reference Rol 63115, glass negative 18 x 13 cm, Bibliothèque nationale de France (Estampes et photographie, EI-13 (755)), digitised on Gallica. The BnF's own catalogue record for this item (read through its OAI service) gives the date as January 1921, identifies the subject as Capablanca and states the rights as 'domaine public' / 'public domain'; the image was taken in 1921, well over 95 years ago. The file is the Gallica scan as mirrored on Wikimedia Commons (6105 x 8511 pixels), cropped to remove the negative's frame and edge labels and reduced (downscaled only, never enlarged) to 859 x 1200 pixels.",
-      license: "Public domain (item-level statement by the Bibliothèque nationale de France; 1921 press photograph by Agence Rol)",
+      license: "Public domain (item-level statement by the Bibliothèque nationale de France; 1921 press photograph by Agence Rol). Gallica's terms: free for non-commercial reuse with this source line; commercial reuse needs a licence from the BnF.",
       width: 859,
       height: 1200,
       licenseUrl: "https://gallica.bnf.fr/ark:/12148/btv1b53045803j",
-      attribution: "Agence Rol, M. Capablanca, champion d'échecs, January 1921, Bibliothèque nationale de France (Gallica), public domain",
+      attribution: "Source gallica.bnf.fr / Bibliothèque nationale de France. Agence Rol, M. Capablanca, champion d'échecs, January 1921, Bibliothèque nationale de France (Gallica), public domain",
       attributionUrl: "https://gallica.bnf.fr/ark:/12148/btv1b53045803j",
       kind: "likeness",
       

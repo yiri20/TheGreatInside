@@ -39,6 +39,7 @@ const seeds: PersonSeed[] = [
       height: 1600,
       licenseUrl: "https://creativecommons.org/publicdomain/zero/1.0/",
       attribution: "Joop van Bilsen / Anefo, 17 September 1964",
+      attributionUrl: "https://commons.wikimedia.org/wiki/File:Agatha_Christie_in_Nederland_(detectiveschrijfster),_bij_aankomst_op_Schiphol_me,_Bestanddeelnr_916-8898_(cropped).jpg",
       
     },
     directoryVisible: true,
@@ -113,6 +114,7 @@ const seeds: PersonSeed[] = [
       height: 599,
       licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0/",
       attribution: "Elke Wetzig, 28 November 2007, lecture at the University of Cologne",
+      attributionUrl: "https://commons.wikimedia.org/wiki/File:Amartya_Sen_20071128_cologne_cropped.jpg",
       
     },
     directoryVisible: true,
@@ -185,6 +187,7 @@ const seeds: PersonSeed[] = [
       width: 1150,
       height: 1600,
       attribution: "Unknown photographer, by 1957 -- Museo Frida Kahlo (the Blue House), Coyoacan",
+      licenseUrl: "https://commons.wikimedia.org/wiki/File:Diego_Rivera_-_Google_Art_Project_(cropped).jpg",
       
     },
     directoryVisible: true,
@@ -258,6 +261,7 @@ const seeds: PersonSeed[] = [
       height: 1600,
       licenseUrl: "https://creativecommons.org/licenses/by/2.0/",
       attribution: "FDR Presidential Library & Museum, circa 1946-1947, at the United Nations",
+      attributionUrl: "https://commons.wikimedia.org/wiki/File:Eleanor_Roosevelt_at_the_United_Nations,_circa_1946-1947_(3x4_cropped).jpg",
       
     },
     directoryVisible: true,
@@ -328,6 +332,7 @@ const seeds: PersonSeed[] = [
       width: 1200,
       height: 1600,
       attribution: "Ford Motor Company Photographic Department, 25 May 1915 -- The Henry Ford Collections",
+      licenseUrl: "https://commons.wikimedia.org/wiki/File:Henry_Ford_portrait_1915_original_(3x4_cropped).png",
       
     },
     directoryVisible: true,
@@ -402,6 +407,7 @@ const seeds: PersonSeed[] = [
       width: 1120,
       height: 1600,
       attribution: "Mary Garrity, c. 1893",
+      licenseUrl: "https://commons.wikimedia.org/wiki/File:Mary_Garrity_-_Ida_B._Wells-Barnett_-_Google_Art_Project_-_restoration_crop.jpg",
       
     },
     directoryVisible: true,
@@ -469,6 +475,7 @@ const seeds: PersonSeed[] = [
       height: 769,
       licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/",
       attribution: "Jaan Kunnap, 1985",
+      attributionUrl: "https://commons.wikimedia.org/wiki/File:Junko_Tabei_85_(3to4).jpg",
       
     },
     directoryVisible: true,
@@ -543,6 +550,7 @@ const seeds: PersonSeed[] = [
       width: 1207,
       height: 1600,
       attribution: "Metro-Goldwyn-Mayer Studios, 1941 -- studio publicity photograph, restored by Adam Cuerden",
+      licenseUrl: "https://commons.wikimedia.org/wiki/File:Katharine_Hepburn_publicity_photograph.jpg",
       
     },
     directoryVisible: true,
@@ -619,6 +627,7 @@ const seeds: PersonSeed[] = [
       licenseUrl: "https://creativecommons.org/licenses/by/3.0/",
       attribution: "Photograph by Bertramz, December 2008 -- memorial statue, Midan Sphinx, Cairo",
       kind: "editorial_nonlikeness",
+      attributionUrl: "https://commons.wikimedia.org/wiki/File:Nagib_Machfus_Statue_(cropped).jpg",
       
     },
     directoryVisible: true,
@@ -691,6 +700,7 @@ const seeds: PersonSeed[] = [
       height: 1600,
       licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/",
       attribution: "Markgoff2972, August 1969, at Woodstock",
+      attributionUrl: "https://commons.wikimedia.org/wiki/File:Ravi_Shankar.jpg",
       
     },
     directoryVisible: true,
@@ -758,6 +768,7 @@ const seeds: PersonSeed[] = [
       width: 1600,
       height: 1600,
       attribution: "NASA / Paul Alers, 21 April 2008 -- NASA 50th anniversary lecture",
+      licenseUrl: "https://commons.wikimedia.org/wiki/File:Stephen_hawking_2008_nasa_cropped.jpg",
       
     },
     directoryVisible: true,
@@ -824,6 +835,7 @@ const seeds: PersonSeed[] = [
       width: 1219,
       height: 1600,
       attribution: "Bo'er Photo Studio, Shanghai, 15 November 1922 -- the widely-used 'standard portrait'",
+      licenseUrl: "https://commons.wikimedia.org/wiki/File:%E5%AD%99%E4%B8%AD%E5%B1%B1%E8%82%96%E5%83%8F.jpg",
       
     },
     directoryVisible: true,
@@ -892,6 +904,7 @@ const seeds: PersonSeed[] = [
       width: 1342,
       height: 1600,
       attribution: "Rembrandt Peale, 1800 -- Official Presidential Portrait, White House Collection",
+      licenseUrl: "https://commons.wikimedia.org/wiki/File:Official_Presidential_portrait_of_Thomas_Jefferson_(by_Rembrandt_Peale,_1800).jpg",
       
     },
     directoryVisible: true,
@@ -967,6 +980,7 @@ const seeds: PersonSeed[] = [
       height: 768,
       licenseUrl: "https://creativecommons.org/licenses/by-sa/2.0/",
       attribution: "John Mathew Smith / www.celebrity-photos.com, 15 April 1996, Washington D.C.",
+      attributionUrl: "https://commons.wikimedia.org/wiki/File:Winnie_Mandela.jpg",
       
     },
     directoryVisible: true,
@@ -1033,6 +1047,7 @@ const seeds: PersonSeed[] = [
       width: 620,
       height: 824,
       attribution: "UK National Archives (Kew), 9 February 1945, Yalta Conference",
+      licenseUrl: "https://commons.wikimedia.org/wiki/File:Winston_Churchill_1945.jpg",
       
     },
     directoryVisible: true,

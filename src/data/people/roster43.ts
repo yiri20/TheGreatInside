@@ -36,11 +36,11 @@ const seeds: PersonSeed[] = [
     portrait: {
       url: "/portraits/antonin-dvorak-unknown-bnf-1900.jpg",
       source: "Bibliothèque nationale de France, département Musique, Est. Dvořák 001 (photomechanical print, 'Anton Dvorák', plate p. 4), via Gallica ark:/12148/btv1b8417521d and Wikimedia Commons 'Dvorak.jpg'",
-      license: "Public domain",
+      license: "Public domain; Gallica's terms: free for non-commercial reuse with this source line; commercial reuse needs a licence from the BnF.",
       width: 1292,
       height: 1600,
-      licenseUrl: "https://commons.wikimedia.org/wiki/Template:PD-old-assumed-expired",
-      attribution: "Unknown photographer; Anton Dvorák, photomechanical print of a studio portrait photograph, dated 1900 by the Bibliothèque nationale de France (Commons gives c. 1882 for the underlying photograph); BnF rights note: public domain (domaine public)",
+      licenseUrl: "https://gallica.bnf.fr/ark:/12148/btv1b8417521d",
+      attribution: "Source gallica.bnf.fr / Bibliothèque nationale de France. Unknown photographer; Anton Dvorák, photomechanical print of a studio portrait photograph, dated 1900 by the Bibliothèque nationale de France (Commons gives c. 1882 for the underlying photograph); BnF rights note: public domain (domaine public)",
       attributionUrl: "https://gallica.bnf.fr/ark:/12148/btv1b8417521d",
       kind: "likeness",
       
@@ -606,11 +606,11 @@ const seeds: PersonSeed[] = [
     portrait: {
       url: "/portraits/paavo-nurmi-agence-rol-1923.jpg",
       source: "Bibliotheque nationale de France, Gallica, Agence Rol press photograph (glass negative), Stade Pershing, 30 September 1923, Rol 87116, ark:/12148/btv1b531190573, via Wikimedia Commons (cropped to Nurmi and downsized from a 2,100 x 3,150 px crop of the 6,192 x 8,508 px scan)",
-      license: "Public domain (Gallica: 'domaine public / public domain'; Commons: PD-France, PD-1996, PD-US-expired)",
+      license: "Public domain (Gallica: 'domaine public / public domain'; Commons: PD-France, PD-1996, PD-US-expired). Gallica's terms: free for non-commercial reuse with this source line; commercial reuse needs a licence from the BnF.",
       width: 1067,
       height: 1600,
       licenseUrl: "https://gallica.bnf.fr/ark:/12148/btv1b531190573",
-      attribution: "Agence Rol (photographic agency), 'Stade Pershing, 30/9/23, match d'athletisme, portraits des coureurs a pied, Paavo Nurmi et Lucien Duquesne', 30 September 1923; Bibliotheque nationale de France, Gallica; published in Le Petit Parisien, 1 October 1923, p. 4",
+      attribution: "Source gallica.bnf.fr / Bibliothèque nationale de France. Agence Rol (photographic agency), 'Stade Pershing, 30/9/23, match d'athletisme, portraits des coureurs a pied, Paavo Nurmi et Lucien Duquesne', 30 September 1923; Bibliotheque nationale de France, Gallica; published in Le Petit Parisien, 1 October 1923, p. 4",
       attributionUrl: "https://catalogue.bnf.fr/ark:/12148/cb44482553t",
       kind: "likeness",
       

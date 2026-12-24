@@ -1,4 +1,4 @@
-import { describe, expect, it } from "vitest";
+import { describe, expect, it, vi } from "vitest";
 import { CURRENT_VERSIONS } from "@core/versions";
 import { personDataFingerprint } from "@core/people/dataVersion";
 import type { Person } from "@core/types";
@@ -410,5 +410,19 @@ describe("pending own-completion queue", () => {
     expect(() => enqueuePendingOwnResult("quiz_v2.x", TEST_PEOPLE, undefined)).not.toThrow();
     expect(readPendingOwnResults(undefined)).toEqual([]);
     expect(() => clearPendingOwnResult("quiz_v2.x", undefined)).not.toThrow();
+  });
+
+  it("does not throw when the browser blocks site data", () => {
+    vi.stubGlobal("window", {
+      get localStorage(): never {
+        throw new DOMException("The operation is insecure.", "SecurityError");
+      },
+    });
+    try {
+      expect(readPendingOwnResults()).toEqual([]);
+      expect(() => enqueuePendingOwnResult("quiz_v2.x", TEST_PEOPLE)).not.toThrow();
+    } finally {
+      vi.unstubAllGlobals();
+    }
   });
 });

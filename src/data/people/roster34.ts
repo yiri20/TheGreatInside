@@ -182,6 +182,7 @@ const seeds: PersonSeed[] = [
       licenseUrl: "https://creativecommons.org/licenses/by/4.0",
       attribution: "James Northcote (1803), Wellcome Collection, CC BY 4.0",
       kind: "likeness",
+      attributionUrl: "https://commons.wikimedia.org/wiki/File:Portrait_of_Edward_Jenner_by_J._Northcote._Wellcome_M0009130.jpg",
       
     },
     directoryVisible: true,
@@ -379,6 +380,7 @@ const seeds: PersonSeed[] = [
       licenseUrl: "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
       attribution: "Photographer unknown / Anefo, 22 May 1975 (guest at a meeting of the Dutch Newspaper Press, NDP); retouched crop by Wikimedia Commons contributor Der Angemeldete",
       kind: "likeness",
+      attributionUrl: "https://commons.wikimedia.org/wiki/File:Katharine_Graham_927-9432_(cropped_retouched).jpg",
       
     },
     directoryVisible: true,

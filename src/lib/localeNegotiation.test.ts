@@ -1,8 +1,10 @@
+import { readdirSync } from "node:fs";
 import { describe, expect, it } from "vitest";
 import {
   LOCALE_COOKIE_MAX_AGE_SECONDS,
   LOCALE_COOKIE_NAME,
   localeCookieString,
+  namesNoLaunchLocale,
   parseAcceptLanguage,
   resolveEntryLocale,
 } from "./localeNegotiation";
@@ -140,5 +142,27 @@ describe("localeCookieString", () => {
   it("only ever encodes a real LAUNCH_LOCALES value passed to it", () => {
     const cookie = localeCookieString("ko-KR", { secure: true });
     expect(cookie.startsWith("tgi_locale=ko-KR;")).toBe(true);
+  });
+});
+
+describe("namesNoLaunchLocale", () => {
+  it("is true when the first part is not a launch locale", () => {
+    for (const path of ["/people", "/people/marie-curie", "/fr-FR", "/fr-FR/quiz"]) {
+      expect(namesNoLaunchLocale(path), path).toBe(true);
+    }
+  });
+
+  it("is false for the home page, launch locales, files and framework paths", () => {
+    for (const path of ["/", "/en-US", "/ko-KR/people/nobody", "/sitemap.xml", "/robots.txt", "/_next/data/x"]) {
+      expect(namesNoLaunchLocale(path), path).toBe(false);
+    }
+  });
+
+  it("is false for every other route in app/", () => {
+    const routes = readdirSync("app", { withFileTypes: true })
+      .filter((e) => (e.isDirectory() && !/^[[(]/.test(e.name) && e.name !== "actions") || e.name.startsWith("opengraph-image"))
+      .map((e) => e.name.replace(/\.tsx?$/, ""));
+    expect(routes).toEqual(expect.arrayContaining(["api", "auth", "opengraph-image"]));
+    for (const route of routes) expect(namesNoLaunchLocale(`/${route}`), route).toBe(false);
   });
 });

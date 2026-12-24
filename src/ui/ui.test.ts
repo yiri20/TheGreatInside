@@ -158,7 +158,8 @@ describe("accessible data display", () => {
     const html = render(ScoreBar, { label: "Curiosity", score: 91, locale: "en-US" });
     expect(html).toContain('role="progressbar"');
     expect(html).toContain('aria-valuenow="91"');
-    expect(html).toContain('aria-valuetext="Curiosity 91 / 100"');
+    expect(html).toContain('aria-label="Curiosity"');
+    expect(html).toContain('aria-valuetext="91 / 100"');
     expect(html).toContain("width:91%");
   });
 
@@ -343,6 +344,27 @@ describe("PortraitCredit", () => {
     expect(html).toContain("A fixture attribution string");
   });
 
+  it("keeps the visible line short and puts a long provenance note in the details", () => {
+    const source = "Photograph from a very long archive record. ".repeat(5);
+    const html = render(PortraitCredit, {
+      locale: "en-US",
+      portrait: { ...basePortrait, source, license: "Public domain (published in 1905)", licenseUrl: "https://example.org/l" },
+    });
+    expect(html).toContain('rel="noreferrer">Public domain</a>');
+    const details = html.slice(html.indexOf("<details"));
+    expect(html.indexOf("Photograph from")).toBeGreaterThan(html.indexOf("<details"));
+    expect(details).toContain("Public domain (published in 1905)");
+  });
+
+  it("links the image's source page when it differs from the licence page", () => {
+    const portrait = { ...basePortrait, licenseUrl: "https://example.org/l", attributionUrl: "https://example.org/s" };
+    expect(render(PortraitCredit, { locale: "en-US", portrait })).toContain('href="https://example.org/s"');
+    expect(render(PortraitCredit, { locale: "ko-KR", portrait })).toContain("이미지 출처");
+    const same = render(PortraitCredit, { locale: "en-US", portrait: { ...portrait, attributionUrl: "https://example.org/l" } });
+    expect(same).not.toContain("Image source");
+    expect(same).not.toContain("<details");
+  });
+
   it("does NOT show the label for a likeness portrait", () => {
     const html = render(PortraitCredit, {
       locale: "en-US",
@@ -436,7 +458,7 @@ describe("trait card", () => {
     expect(html).toContain("Curiosity");
     expect(html).toContain("91");
     // The score bar's own accessible text is untouched by the explain wrapper.
-    expect(html).toContain("Curiosity 91 / 100");
+    expect(html).toContain('aria-label="Curiosity"');
   });
 
   it("renders a trait chip without a percent sign", () => {

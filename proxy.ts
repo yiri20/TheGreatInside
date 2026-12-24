@@ -1,6 +1,6 @@
 import { NextResponse, type NextRequest } from "next/server";
 import { updateSession } from "@lib/supabase/middleware";
-import { LOCALE_COOKIE_NAME, resolveEntryLocale } from "@lib/localeNegotiation";
+import { LOCALE_COOKIE_NAME, namesNoLaunchLocale, resolveEntryLocale } from "@lib/localeNegotiation";
 import { canonicalRedirectUrl } from "@lib/canonicalHost";
 
 /**
@@ -42,6 +42,11 @@ export async function proxy(request: NextRequest) {
     const target = new URL(`/${locale}`, request.url);
     target.search = request.nextUrl.search;
     return NextResponse.redirect(target);
+  }
+  // No route has this path, so the visitor gets `app/global-not-found.tsx` with
+  // a 404 at the address they typed.
+  if (namesNoLaunchLocale(request.nextUrl.pathname)) {
+    return NextResponse.rewrite(new URL("/en-US/not-found", request.url));
   }
   return updateSession(request);
 }

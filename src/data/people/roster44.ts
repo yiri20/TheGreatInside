@@ -87,11 +87,11 @@ const seeds: PersonSeed[] = [
     portrait: {
       url: "/portraits/claude-debussy-nadar-1890-1910.jpg",
       source: "Atelier Nadar, 'Claude Debussy. Compositeur' (studio demonstration print, albumen print from a gelatin silver bromide glass negative, 22.3 x 16.2 cm, Album de reference de l'Atelier Nadar vol. 13, Atelier Nadar commercial no. 2075), Bibliotheque nationale de France, Estampes et photographie, FT 4-NA-237 (6), digital copy on Gallica btv1b53118843k; digitally restored image by Adam Cuerden hosted on Wikimedia Commons",
-      license: "Public domain (Atelier Nadar photograph, dated 1890-1910 by the BnF; Gallica metadata states 'domaine public'; Commons tag PD-Old-auto-1923 for the restored file)",
+      license: "Public domain (Atelier Nadar photograph, dated 1890-1910 by the BnF; Gallica metadata states 'domaine public'; Commons tag PD-Old-auto-1923 for the restored file). Gallica's terms: free for non-commercial reuse with this source line; commercial reuse needs a licence from the BnF.",
       width: 1144,
       height: 1600,
       licenseUrl: "https://commons.wikimedia.org/wiki/File:Claude_Debussy_by_Atelier_Nadar.jpg",
-      attribution: "Atelier Nadar, c. 1890-1910, Bibliotheque nationale de France (Gallica); restoration by Adam Cuerden",
+      attribution: "Source gallica.bnf.fr / Bibliothèque nationale de France. Atelier Nadar, c. 1890-1910, Bibliotheque nationale de France (Gallica); restoration by Adam Cuerden",
       attributionUrl: "https://gallica.bnf.fr/ark:/12148/btv1b53118843k",
       kind: "likeness",
       

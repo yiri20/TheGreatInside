@@ -178,7 +178,7 @@ export async function generateMetadata({
   const { locale: localeParam, slug } = await params;
   const locale = LAUNCH_LOCALES.includes(localeParam as Locale) ? (localeParam as Locale) : "en-US";
   const person = personBySlug(slug);
-  if (!person) return {};
+  if (!person) return { title: `${t(locale, "error.not_found.title")} — The Great Inside` };
   const name = personDisplayName(locale, person);
   return {
     title: `${name} — The Great Inside`,

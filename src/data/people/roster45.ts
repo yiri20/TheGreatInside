@@ -297,11 +297,11 @@ const seeds: PersonSeed[] = [
     portrait: {
       url: "/portraits/edouard-manet-nadar-1860s.jpg",
       source: "Bibliotheque nationale de France, departement Estampes et photographie, FOL-EO-15 (9), digitised on Gallica (ark:/12148/btv1b10535676j): photograph of Edouard Manet, bust, full face, by Nadar, enlargement by Paul Nadar (positive print, 39.6 x 29.8 cm), via the Wikimedia Commons file 'Edouard Manet, en buste, de face - Nadar.jpg'",
-      license: "Public domain (Nadar died 1910; BnF Gallica rights field: public domain)",
+      license: "Public domain (Nadar died 1910; BnF Gallica rights field: public domain). Gallica's terms: free for non-commercial reuse with this source line; commercial reuse needs a licence from the BnF.",
       width: 1203,
       height: 1600,
       licenseUrl: "https://gallica.bnf.fr/ark:/12148/btv1b10535676j",
-      attribution: "Nadar (Gaspard-Felix Tournachon), photograph of Edouard Manet, before 1870 (BnF catalogue date given only as 18..; subject heading Portraits 1800-1869), enlargement by Paul Nadar; Bibliotheque nationale de France / Gallica; digital restoration (dust and stain removal) by Adam Cuerden on Wikimedia Commons, no separate rights claimed",
+      attribution: "Source gallica.bnf.fr / Bibliothèque nationale de France. Nadar (Gaspard-Felix Tournachon), photograph of Edouard Manet, before 1870 (BnF catalogue date given only as 18..; subject heading Portraits 1800-1869), enlargement by Paul Nadar; Bibliotheque nationale de France / Gallica; digital restoration (dust and stain removal) by Adam Cuerden on Wikimedia Commons, no separate rights claimed",
       attributionUrl: "https://commons.wikimedia.org/wiki/File:%C3%89douard_Manet,_en_buste,_de_face_-_Nadar.jpg",
       kind: "likeness",
       

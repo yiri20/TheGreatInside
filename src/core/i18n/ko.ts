@@ -489,6 +489,13 @@ export const ko: Partial<Record<MessageKey, string>> & Partial<Record<PersonName
   "compare.invalid.body": "먼저 결과가 필요합니다 — 설문은 약 10–15분 걸립니다.",
   "compare.invalid.cta": "설문 시작하기",
 
+  "error.not_found.title": "페이지를 찾을 수 없습니다",
+  "error.not_found.body": "주소가 잘못 입력되었거나 페이지가 이동했을 수 있습니다.",
+  "error.not_found.browse": "모든 인물 둘러보기",
+  "error.not_found.home": "홈으로 이동",
+  "error.unexpected.title": "문제가 발생했습니다",
+  "error.unexpected.body": "이 페이지를 표시할 수 없습니다. 저장된 퀴즈 답변과 결과에는 영향이 없습니다.",
+  "error.unexpected.retry": "다시 시도",
   "compare.person_not_found.title": "해당 인물을 찾을 수 없습니다",
   "compare.person_not_found.cta": "전체 인물 보기",
 
@@ -787,6 +794,8 @@ export const ko: Partial<Record<MessageKey, string>> & Partial<Record<PersonName
   "sort.confidence_desc": "근거가 충분한 순",
 
   "portrait.editorial_nonlikeness": "편집용 이미지 · 실제 초상 아님",
+  "portrait.source_page": "이미지 출처",
+  "portrait.details": "이미지 출처 전체 보기",
   "person.trait_constellation": "핵심 특성",
   "person.traits.show_all": "모든 특성 보기",
   "person.traits.show_fewer": "특성 접기",

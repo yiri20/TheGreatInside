@@ -1186,11 +1186,11 @@ const seeds: PersonSeed[] = [
     portrait: {
       url: "/portraits/truong-vinh-ky-unknown-1926.jpg",
       source: "Halftone portrait of Trương Vĩnh Ký (photographer or original maker not named) printed on page 61 of 'Đông Dương ngày xưa và ngày nay' (L'Indochine d'hier et d'aujourd'hui) by Henri Cucherousset, translated by Vũ Công Nghị (Hanoi, 1926), with the printed bilingual caption 'Un savant Cochinchinois : Pétrus Truong-Vinh-Ky / Một nhà bác-học Nam-kỳ : Ông Pétrus Trương-Vĩnh-Ký'. The book is digitised on Gallica (ark bpt6k6151241r; Gallica item record rights field 'domaine public'). The image file is the Wikimedia Commons extract of that page (1862 x 2609) downscaled to 642 x 900 with no upscaling; the caption is not part of the crop and was read in the book's PDF page.",
-      license: "Public domain: published in Hanoi in 1926 (before 1931, so public domain in the United States); the maker of the portrait is not named and the digitising library's item record states 'public domain'",
+      license: "Public domain: published in Hanoi in 1926 (before 1931, so public domain in the United States); the maker of the portrait is not named and the digitising library's item record states 'public domain'. Gallica's terms: free for non-commercial reuse with this source line; commercial reuse needs a licence from the BnF.",
       width: 642,
       height: 900,
       licenseUrl: "https://creativecommons.org/publicdomain/mark/1.0/",
-      attribution: "Unnamed maker, portrait of Pétrus Trương Vĩnh Ký, plate in Henri Cucherousset, Đông Dương ngày xưa và ngày nay (Hanoi, 1926), p. 61; digitised by the Bibliothèque nationale de France (Gallica).",
+      attribution: "Source gallica.bnf.fr / Bibliothèque nationale de France. Unnamed maker, portrait of Pétrus Trương Vĩnh Ký, plate in Henri Cucherousset, Đông Dương ngày xưa và ngày nay (Hanoi, 1926), p. 61; digitised by the Bibliothèque nationale de France (Gallica).",
       attributionUrl: "https://gallica.bnf.fr/ark:/12148/bpt6k6151241r",
       kind: "likeness",
       

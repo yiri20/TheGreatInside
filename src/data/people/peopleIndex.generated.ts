@@ -1987,7 +1987,7 @@ const PEOPLE_INDEX_PART_1: readonly PersonIndexEntry[] = [
     isDirectoryVisible: true,
     overallProfileConfidence: 0.5825,
     attributes: [["analytical_rigor", 62, 0.42, "advantage"], ["independent_thinking", 85, 0.68, "advantage"], ["creative_originality", 92, 0.75, "advantage"], ["experimentation", 75, 0.55, "advantage"], ["cross_domain_range", 68, 0.5, "advantage"], ["aesthetic_sensitivity", 90, 0.7, "advantage"], ["discipline", 82, 0.62, "advantage"], ["deep_focus", 80, 0.58, "advantage"], ["persistence", 88, 0.68, "advantage"], ["adaptability", 80, 0.62, "advantage"], ["risk_tolerance", 82, 0.62, "advantage"], ["decisiveness", 70, 0.5, "advantage"], ["social_assertiveness", 72, 0.52, "advantage"], ["collaboration", 68, 0.55, "advantage"], ["leadership_drive", 75, 0.55, "advantage"], ["persuasiveness", 70, 0.5, "advantage"], ["conflict_tolerance", 82, 0.62, "dual_edged"], ["mastery_orientation", 85, 0.65, "advantage"], ["achievement_drive", 90, 0.7, "advantage"], ["autonomy_need", 78, 0.58, "advantage"], ["impact_motivation", 80, 0.6, "advantage"], ["opportunity_sensing", 65, 0.42, "advantage"], ["resourcefulness", 65, 0.42, "advantage"], ["proactive_agency", 85, 0.65, "advantage"]],
-    portraitUrl: "/portraits/oscar-niemeyer-pic-1977.jpg",
+    portraitUrl: "/portraits/oscar-niemeyer-campanato-2008.jpg",
   },
   {
     id: "p_miriam_makeba",
@@ -5697,7 +5697,7 @@ const PEOPLE_INDEX_PART_2: readonly PersonIndexEntry[] = [
     isDirectoryVisible: true,
     overallProfileConfidence: 0.5671428571428572,
     attributes: [["creative_originality", 85, 0.68, "advantage"], ["experimentation", 82, 0.62, "advantage"], ["ambiguity_tolerance", 78, 0.55, "advantage"], ["collaboration", 78, 0.62, "dual_edged"], ["persuasiveness", 72, 0.5, "dual_edged"], ["perfectionism", 65, 0.5, "neutral"], ["intuitive_synthesis", 68, 0.5, "advantage"]],
-    portraitUrl: "/portraits/pina-bausch-avignon-1981.jpg",
+    portraitUrl: "/portraits/pina-bausch-suels-2006.jpg",
   },
   {
     id: "p_robert_noyce",
@@ -17138,7 +17138,7 @@ const PEOPLE_INDEX_PART_4: readonly PersonIndexEntry[] = [
     isDirectoryVisible: true,
     overallProfileConfidence: 0.5366666666666666,
     attributes: [["persistence", 76, 0.64, "advantage"], ["competitiveness", 78, 0.62, "dual_edged"], ["conflict_tolerance", 68, 0.52, "dual_edged"], ["risk_tolerance", 68, 0.48, "dual_edged"], ["planning_orientation", 62, 0.46, "advantage"], ["proactive_agency", 68, 0.5, "advantage"]],
-    portraitUrl: "/portraits/fanny-bullock-workman-desgranges-c1908.jpg",
+    portraitUrl: "/portraits/fanny-bullock-workman-maull-fox-1890s.jpg",
   },
   {
     id: "p_hormuzd_rassam",

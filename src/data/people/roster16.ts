@@ -52,6 +52,7 @@ const seeds: PersonSeed[] = [
       height: 1600,
       licenseUrl: "https://creativecommons.org/publicdomain/zero/1.0/",
       attribution: "Photographer: Keystone, Rijksmuseum Amsterdam (RP-F-F01636), Nobel Prize press conference, 10 Nov 1950",
+      attributionUrl: "https://commons.wikimedia.org/wiki/File:Nobelprijswinnaar_Bertrand_Russell,_10-11-1950,_RP-F-F01636.jpg",
       
     },
     sources: [{ id: "src_br_autobiography", kind: "archive", title: "Bertrand Russell, The Autobiography of Bertrand Russell (3 volumes, 1967-1969) — his own account, read critically alongside independent biography" }, { id: "src_br_monk", kind: "biography", title: "Ray Monk, Bertrand Russell: The Spirit of Solitude (1996) and Bertrand Russell: The Ghost of Madness (2000) — an independent, critical two-volume biography" }, { id: "src_br_wives", kind: "archive", title: "Correspondence and separately published accounts from more than one of Russell's four wives and long-term partners (including Dora Russell's own memoir The Tamarisk Tree, 1975), providing independent corroboration from multiple distinct relationships across different decades" }, { id: "src_br_wikipedia", kind: "wikipedia", title: "Bertrand Russell", url: "https://en.wikipedia.org/wiki/Bertrand_Russell" }],
@@ -497,7 +498,7 @@ const seeds: PersonSeed[] = [
       license: "Public domain",
       width: 1279,
       height: 1600,
-      licenseUrl: "https://dp.la/",
+      licenseUrl: "https://commons.wikimedia.org/wiki/File:Rockefeller,_John_D._1911-b_-_DPLA_-_70a190ed37886c2349cb4b4bfcd036d5.jpg",
       attribution: "George Mountain Edmondson (1866-1948), 1911",
       
     },
@@ -573,6 +574,7 @@ const seeds: PersonSeed[] = [
       height: 1600,
       licenseUrl: "https://creativecommons.org/licenses/by/4.0/",
       attribution: "Los Angeles Daily News, courtesy UCLA Library Digital Collections",
+      attributionUrl: "https://commons.wikimedia.org/wiki/File:Martha_Graham,_seated,_c._1940_(cropped).jpg",
       
     },
     sources: [{ id: "src_mg_own_memoir", kind: "archive", title: "Martha Graham, Blood Memory (1991, published posthumously) — her own memoir, read critically alongside independent accounts" }, { id: "src_mg_degooyer", kind: "biography", title: "Agnes de Mille, Martha: The Life and Work of Martha Graham (1991) — written by a former student and fellow choreographer who knew her for decades" }, { id: "src_mg_company_dancers", kind: "biography", title: "Accounts from multiple named former Martha Graham Dance Company members across different decades of the company's history (including Merce Cunningham's, Erick Hawkins's, and Yuriko's own separate published/recorded recollections), independently corroborating a consistent picture of her studio practice and leadership style across a 60-plus-year span" }, { id: "src_mg_wikipedia", kind: "wikipedia", title: "Martha Graham", url: "https://en.wikipedia.org/wiki/Martha_Graham" }],

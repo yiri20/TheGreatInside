@@ -125,8 +125,16 @@ export interface PendingResultStorage {
   removeItem(key: string): void;
 }
 
+/** `undefined` also when the visitor blocks site data: browsers then throw on
+ *  the mere read of `window.localStorage`. The layout calls this on every
+ *  page, so an uncaught error here would take the whole site down for them. */
 function browserStorage(): PendingResultStorage | undefined {
-  return typeof window === "undefined" ? undefined : window.localStorage;
+  if (typeof window === "undefined") return undefined;
+  try {
+    return window.localStorage;
+  } catch {
+    return undefined;
+  }
 }
 
 /** The CURRENT (Roster-1000 session 10, 11-field) `VersionSnapshot` shape —

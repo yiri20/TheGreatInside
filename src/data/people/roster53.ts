@@ -34,7 +34,7 @@ const seeds: PersonSeed[] = [
     externalIdentity: { wikidataId: "Q108560" },
     portrait: {
       url: "/portraits/a-r-rahman-herzfelder-2025.jpg",
-      source: "Wikimedia Commons, 'A.R. Rahman at the 2025 Toronto International Film Festival.jpg' -- photograph by Desmond Herzfelder, taken 6 September 2025 at the Toronto International Film Festival (WikiPortraits campaign), uploaded to Commons by the photographer himself ('Own work') under CC BY 4.0. Original 6000 x 4000 pixels (SHA-1 fdf9a65098f678859943ce19d0f2549cf44b2c46); saved as a 960 x 1240 crop from a downscaled 1920 x 1280 rendition of the original, never upscaled. The lead's first-listed lead image (Silverscreen Media, 'Marvel Anthem Launch', CC BY-SA 3.0) was checked and not chosen: it is a press-outlet event photograph whose Commons page cites the outlet's website gallery as source and rests on a licence review, whereas the chosen file is the photographer's own upload.",
+      source: "Wikimedia Commons, 'A.R. Rahman at the 2025 Toronto International Film Festival.jpg' -- photograph by Desmond Herzfelder, taken 6 September 2025 at the Toronto International Film Festival (WikiPortraits campaign), uploaded to Commons by the photographer himself ('Own work') under CC BY 4.0. Original 6000 x 4000 pixels; saved as a 960 x 1240 crop from a downscaled 1920 x 1280 rendition of the original, never upscaled.",
       license: "CC BY 4.0",
       width: 960,
       height: 1240,
@@ -170,7 +170,7 @@ const seeds: PersonSeed[] = [
     externalIdentity: { wikidataId: "Q172505" },
     portrait: {
       url: "/portraits/astor-piazzolla-ebert-undated.jpg",
-      source: "Wikimedia Commons, 'Astor Piazzola - Composer & Bandoneonist (60228686).jpg' -- black-and-white head-and-shoulders photograph of Astor Piazzolla published on Flickr by Carlos Ebert (Sao Paulo), who describes himself as co-director and director of photography of a documentary made on Piazzolla in Buenos Aires and Mar del Plata, under CC BY 2.0; the Commons file was imported 2020-09-21 and passed the FlickreviewR licence check. Original 1272 x 1832 pixels (SHA-1 28d566b6, matches the Commons record); saved downscaled only (never upscaled) to 833 x 1200. The date of the photograph is not stated (the Flickr/Commons date 2005-11-05 is the upload time; Piazzolla died in 1992).",
+      source: "Wikimedia Commons, 'Astor Piazzola - Composer & Bandoneonist (60228686).jpg' -- black-and-white head-and-shoulders photograph of Astor Piazzolla published on Flickr by Carlos Ebert (Sao Paulo), who describes himself as co-director and director of photography of a documentary made on Piazzolla in Buenos Aires and Mar del Plata, under CC BY 2.0; the Commons file was imported 2020-09-21 and passed the FlickreviewR licence check. Original 1272 x 1832 pixels; saved downscaled only (never upscaled) to 833 x 1200. The date of the photograph is not stated (the Flickr/Commons date 2005-11-05 is the upload time; Piazzolla died in 1992).",
       license: "CC BY 2.0",
       width: 833,
       height: 1200,
@@ -270,7 +270,7 @@ const seeds: PersonSeed[] = [
     externalIdentity: { wikidataId: "Q9124" },
     portrait: {
       url: "/portraits/eliud-kipchoge-barthel-2015.jpg",
-      source: "Wikimedia Commons 'File:Berlin-Marathon 2015 Runners 1.jpg' -- photograph by Denis Barthel, taken 27 September 2015 at the Berlin Marathon (Commons description 'Kipchoge, Eliud (KEN)'), own work published under CC BY-SA 4.0 ({{self|cc-by-sa-4.0}}). Original 1774 x 2298 pixels (SHA-1 960eb612 matches the Commons record); downscaled to 926 x 1200 (no upscaling, no crop).",
+      source: "Wikimedia Commons 'File:Berlin-Marathon 2015 Runners 1.jpg' -- photograph by Denis Barthel, taken 27 September 2015 at the Berlin Marathon (Commons description 'Kipchoge, Eliud (KEN)'), own work published under CC BY-SA 4.0 ({{self|cc-by-sa-4.0}}). Original 1774 x 2298 pixels; downscaled to 926 x 1200 (no upscaling, no crop).",
       license: "CC BY-SA 4.0",
       width: 926,
       height: 1200,
@@ -315,7 +315,7 @@ const seeds: PersonSeed[] = [
     externalIdentity: { wikidataId: "Q92894" },
     portrait: {
       url: "/portraits/geoffrey-hinton-michel-2026.jpg",
-      source: "Wikimedia Commons, 'Geoffrey Hinton in 2026.jpg' -- portrait photograph by Christopher Michel, dated 13 May 2026 and uploaded to Commons by the photographer himself (account Cmichel67, 'Own work') under CC BY-SA 4.0. Original 4131 x 5784 pixels (SHA-1 4f67d2b0, matches the Commons record); saved downscaled only (never upscaled) to 857 x 1200.",
+      source: "Wikimedia Commons, 'Geoffrey Hinton in 2026.jpg' -- portrait photograph by Christopher Michel, dated 13 May 2026 and uploaded to Commons by the photographer himself (account Cmichel67, 'Own work') under CC BY-SA 4.0. Original 4131 x 5784 pixels; saved downscaled only (never upscaled) to 857 x 1200.",
       license: "CC BY-SA 4.0",
       width: 857,
       height: 1200,
@@ -357,7 +357,7 @@ const seeds: PersonSeed[] = [
     externalIdentity: { wikidataId: "Q5928" },
     portrait: {
       url: "/portraits/jimi-hendrix-vente-1967.jpg",
-      source: "Wikimedia Commons, 'HendrixHoepla1967-2.jpg' -- photograph by A. Vente (VPRO) of Jimi Hendrix performing on the Dutch television programme Hoepla, studio Vitus, Bussum, 10 November 1967, taken from the Netherlands Institute for Sound and Vision (Beeld en Geluid) wiki gallery and uploaded to Commons by User:Vysotsky on 12 October 2020 under CC BY-SA 3.0. Original 746 x 1206 pixels (SHA-1 18c61abbd710fae9999a3f25145102048b7ca1f7, 142791 bytes, matches the downloaded file); saved unchanged, never upscaled. Note: the institution's wiki page for the source image shows a 500 x 509 pixel version only, so the larger Commons crop's own derivation is not independently documented; the institution's wiki states its content is CC BY-SA unless otherwise stated and carries no conflicting notice. A Dutch Nationaal Archief / Anefo CC0 photograph of Hendrix was looked for in a Commons search and none was found.",
+      source: "Wikimedia Commons, 'HendrixHoepla1967-2.jpg' -- photograph by A. Vente (VPRO) of Jimi Hendrix performing on the Dutch television programme Hoepla, studio Vitus, Bussum, 10 November 1967, taken from the Netherlands Institute for Sound and Vision (Beeld en Geluid) wiki gallery and uploaded to Commons by User:Vysotsky on 12 October 2020 under CC BY-SA 3.0. Original 746 x 1206 pixels; saved unchanged, never upscaled. Note: the institution's wiki page for the source image shows a 500 x 509 pixel version only, so the larger Commons crop's own derivation is not independently documented; the institution's wiki states its content is CC BY-SA unless otherwise stated and carries no conflicting notice. A Dutch Nationaal Archief / Anefo CC0 photograph of Hendrix was looked for in a Commons search and none was found.",
       license: "CC BY-SA 3.0",
       width: 746,
       height: 1206,
@@ -446,7 +446,7 @@ const seeds: PersonSeed[] = [
     externalIdentity: { wikidataId: "Q272855" },
     portrait: {
       url: "/portraits/kazuo-ishiguro-fouganthin-2017.jpg",
-      source: "Wikimedia Commons, 'Kazuo Ishiguro in Stockholm 2017 02.jpg' -- own work by photographer Frankie Fouganthin, taken 6 December 2017 at the Swedish Academy press conference in Stockholm, released by the photographer under CC BY-SA 4.0. Original 1219 x 1500 pixels, downscaled only (never upscaled) to 975 x 1200. Chosen over the Commons P18 'Kazuo Ishiguro by Kubik.JPG' (CC BY 2.5, 360 x 450, 2005).",
+      source: "Wikimedia Commons, 'Kazuo Ishiguro in Stockholm 2017 02.jpg' -- own work by photographer Frankie Fouganthin, taken 6 December 2017 at the Swedish Academy press conference in Stockholm, released by the photographer under CC BY-SA 4.0. Original 1219 x 1500 pixels, downscaled only (never upscaled) to 975 x 1200.",
       license: "CC BY-SA 4.0",
       width: 975,
       height: 1200,
@@ -492,7 +492,7 @@ const seeds: PersonSeed[] = [
     externalIdentity: { wikidataId: "Q234583" },
     portrait: {
       url: "/portraits/lynn-margulis-pedreira-2005.jpg",
-      source: "Wikimedia Commons, 'Lynn Margulis.jpg' -- photograph by Javier Pedreira (Wicho) taken 9 November 2005 (EXIF-confirmed) at the III Congress on scientific communication in La Coruna, self-published by the photographer under CC BY-SA 2.5. Original 600 x 900 pixels (SHA-1 85400a7f matches the Commons record); saved unchanged, never upscaled.",
+      source: "Wikimedia Commons, 'Lynn Margulis.jpg' -- photograph by Javier Pedreira (Wicho) taken 9 November 2005 (EXIF-confirmed) at the III Congress on scientific communication in La Coruna, self-published by the photographer under CC BY-SA 2.5. Original 600 x 900 pixels; saved unchanged, never upscaled.",
       license: "CC BY-SA 2.5",
       width: 600,
       height: 900,
@@ -540,7 +540,7 @@ const seeds: PersonSeed[] = [
     externalIdentity: { wikidataId: "Q258662" },
     portrait: {
       url: "/portraits/oliver-sacks-novi-2009.jpg",
-      source: "Wikimedia Commons, '9.13.09OliverSacksByLuigiNovi (cropped).jpg' (crop of '9.13.09OliverSacksByLuigiNovi.jpg', 1610 x 1412) -- photograph by Luigi Novi taken 13 September 2009 at the Brooklyn Book Festival, own work, uploaded by the photographer under CC BY 3.0 with a request for a visible credit line. Crop original 780 x 1131 pixels (SHA-1 51175822e69f, matches the Commons record); saved unchanged, never upscaled.",
+      source: "Wikimedia Commons, '9.13.09OliverSacksByLuigiNovi (cropped).jpg' (crop of '9.13.09OliverSacksByLuigiNovi.jpg', 1610 x 1412) -- photograph by Luigi Novi taken 13 September 2009 at the Brooklyn Book Festival, own work, uploaded by the photographer under CC BY 3.0 with a request for a visible credit line. Crop original 780 x 1131 pixels; saved unchanged, never upscaled.",
       license: "CC BY 3.0",
       width: 780,
       height: 1131,
@@ -630,7 +630,7 @@ const seeds: PersonSeed[] = [
     externalIdentity: { wikidataId: "Q439046" },
     portrait: {
       url: "/portraits/sylvia-earle-noaa-nurp-undated.jpg",
-      source: "Wikimedia Commons 'File:Sylvia Earle-nur07563.jpg' = NOAA Photo Library image nur07563, 'Dr. Sylvia Earle prepares to dive in a JIM suit', credit OAR/National Undersea Research Program (NURP), Commons template PD-USGov-NOAA, undated. Original 1816 x 1208 (SHA-1 ad58692b matches the Commons record); cropped to 650 x 700 around her face inside the suit window (crop only, never upscaled). NOAA's own digital-library page could not be opened (CAPTCHA), so no institutional notice could be read directly; no conflicting notice was observed.",
+      source: "Wikimedia Commons 'File:Sylvia Earle-nur07563.jpg' = NOAA Photo Library image nur07563, 'Dr. Sylvia Earle prepares to dive in a JIM suit', credit OAR/National Undersea Research Program (NURP), Commons template PD-USGov-NOAA, undated. Original 1816 x 1208; cropped to 650 x 700 around her face inside the suit window (crop only, never upscaled). NOAA's own digital-library page could not be opened (CAPTCHA), so no institutional notice could be read directly; no conflicting notice was observed.",
       license: "Public domain (US Government work, NOAA/NURP)",
       width: 650,
       height: 700,

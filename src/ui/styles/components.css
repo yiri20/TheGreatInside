@@ -675,6 +675,11 @@ body {
 /* Stretched link: the whole card is the target, but only one focusable element
    exists, so keyboard and screen-reader users get one stop instead of three. */
 .tgi-personcard__link::after { content: ""; position: absolute; inset: 0; }
+/* The link draws no outline of its own, so show focus on the card. */
+.tgi-personcard__link:focus-visible::after {
+  border-radius: var(--tgi-radius-md);
+  box-shadow: inset 0 0 0 2px var(--tgi-focus);
+}
 .tgi-personcard--linked { position: relative; }
 
 /* ----------------------------------------------------------------- fields */
@@ -1626,6 +1631,13 @@ details > summary > .tgi-text {
   text-overflow: ellipsis;
   white-space: nowrap;
 }
+.tgi-portrait-credit-block:has(details[open]) .tgi-portrait-credit__prose {
+  white-space: normal;
+}
+/* Provenance notes contain long file names and URLs that must wrap. */
+.tgi-portrait-credit__details .tgi-text {
+  overflow-wrap: anywhere;
+}
 
 /* ------------------------------------------------------------- Results
    Phase 10D-3. Results-scoped only — none of this affects Landing/Person/
@@ -1838,11 +1850,6 @@ details > summary > .tgi-text {
 }
 .tgi-explorer__compare:hover { color: var(--tgi-accent-hover); }
 .tgi-explorer__compare:focus-visible { outline: none; box-shadow: var(--tgi-focus-ring); }
-/* The card link draws no outline of its own, so show focus on the card. */
-.tgi-explorer__grid .tgi-personcard__link:focus-visible::after {
-  border-radius: var(--tgi-radius-md);
-  box-shadow: inset 0 0 0 2px var(--tgi-focus);
-}
 .tgi-explorer__count { margin: 0; }
 .tgi-explorer__directory { color: var(--tgi-accent); }
 .tgi-explorer__directory:hover { color: var(--tgi-accent-hover); }

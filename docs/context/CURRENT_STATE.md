@@ -5,15 +5,17 @@ figures here. Re-run the tool if a task depends on an exact number. Overwrite
 values in this file; do not append session notes (history goes to
 `docs/archive/` or `docs/checkpoints/`).
 
-Last verified: **2026-12-23**, on `main` at `2c389f9`.
+Last verified: **2026-12-23**, on `main` at `3a630ec`.
 
 ## Production
 
 - `main` is production. Vercel deploys it automatically to
   `https://thegreatinside.com`.
-- Latest checked app release: UX Phase 1 (PR #101, merge `6a93a82`) and the
-  match-first Results order (PR #103, merge `2c389f9`), deployed and checked
-  on the live site in EN and KO (`docs/checkpoints/ux-phase-1.md`). Latest roster: Roster74 (PR #91, `139cbed`).
+- Latest checked app release: anonymous daily counts (PR #104, merge `3a630ec`).
+  Before it: UX Phase 1 and the match-first Results order (PRs #101, #103;
+  `docs/checkpoints/ux-phase-1.md`). Latest roster: Roster74 (PR #91, `139cbed`).
+- Launch readiness (Phase 3A) is on `fix/launch-readiness`, not merged
+  (`docs/checkpoints/launch-readiness.md`).
 - **Standing merge blocker: none.** (The former one, mobile quiz Likert
   wrapping, is fixed and guarded by `e2e/quizLikert.spec.ts`.)
 
@@ -50,10 +52,10 @@ Owner's decisions:
 - **David Unaipon** stays held on Indigenous cultural permission. The State
   Library Victoria permission question is drafted and unsent, as is the Deutsche
   Fotothek online-use notice for Hikmet (`docs/checkpoints/roster70.md`).
-- **Portrait rights**, to settle before any monetization: BnF commercial-reuse
-  terms behind the Alice Milliat and Florence Mills portraits; 13 portraits that
-  rest on Internet Archive scans (`docs/checkpoints/roster71.md`).
-- **Kuroda Seiki** portrait text overstates an NDL rights code.
+- **Portrait rights**, to settle before any monetization: 20 portraits come from
+  Gallica, whose terms charge for commercial reuse (no replacement found for
+  Alice Milliat and Florence Mills); 13 rest on the expired copyright of printed
+  works scanned by the Internet Archive (`docs/checkpoints/launch-readiness.md`).
 - **Six people have no portrait**: Coco Chanel, Bruce Lee, Zheng He, Rumi, Umm
   Kulthum, Fela Kuti.
 - Held candidates and unpublished complexity notes are listed in each
@@ -67,8 +69,7 @@ Owner's decisions:
 
 Known debt and limits:
 
-- 189 older people still show raw trait ids in editorial text (480 texts). A
-  ratchet in `src/core/people/editorialValidation.test.ts` stops it growing.
+- 343 source titles on 254 profiles hold research notes in visitors' view.
 - No Oceania region value exists, which blocks Oceania nationals.
 - Results' match explorer does not keep filters in the URL.
 - The Directory's full list takes longer to finish redrawing than before
@@ -121,11 +122,11 @@ its scores are in production.
 
 ## Test baseline
 
-2026-12-23, on the app code of `6a93a82`:
+2026-12-23, on `fix/launch-readiness`:
 
-- `tsc --noEmit` clean; Vitest **11,574 / 11,574** (111 files).
-- `next build --webpack` clean, 2,046 static pages.
-- Playwright **1,110 / 1,110** (with the match-first Results order) with `--workers=4`. With the default 11 workers,
+- `tsc --noEmit` clean; Vitest **11,623 / 11,623** (112 files).
+- `next build --webpack` clean, 2,047 static pages.
+- Playwright **1,127 / 1,127** in three shards of 3 workers. With the default 11 workers,
   three quiz-completion tests in `interestAreaMatching.spec.ts` time out on this
   machine, on unchanged `main` too.
 
@@ -136,7 +137,7 @@ What to run for which change: [`TESTING.md`](TESTING.md).
 The 1,000-person scale checkpoint is done
 (`docs/checkpoints/1000-person-performance.md`, **EXPANSION_GREEN**). Its first
 two follow-ups, performance/accessibility and the matching-pool diagnostic, are
-done. Portrait-rights remediation remains, before any monetization. No further
+done. The portrait-rights points above remain, before any monetization. No further
 expansion is scheduled. UX Phase 1 left a short list of owner's decisions and
 untested areas in `docs/checkpoints/ux-phase-1.md`.
 

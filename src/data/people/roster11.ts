@@ -46,7 +46,7 @@ const seeds: PersonSeed[] = [
       url: "/portraits/miriam-makeba-grand-gala-1969.jpg",
       width: 1236,
       height: 1123,
-      source: "Wikimedia Commons (resized/recompressed derivative of a Nationaal Archief/Anefo cropped extract; see licenseUrl for the original)",
+      source: "Wikimedia Commons (resized and compressed of a Nationaal Archief/Anefo cropped extract)",
       license: "CC0 1.0 Universal Public Domain Dedication",
       licenseUrl: "https://commons.wikimedia.org/wiki/File:Miriam_Makeba,_Bestanddeelnr_922-1835_(cropped).jpg",
       attribution: "Rob Mieremet / Anefo, 7 March 1969 — Nationaal Archief (Dutch National Archives), CC0",

@@ -42,6 +42,7 @@ const seeds: PersonSeed[] = [
       licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0",
       attribution: "Miki Koren, Weizmann Institute of Science",
       kind: "likeness",
+      attributionUrl: "https://commons.wikimedia.org/wiki/File:Ada_Yonath_Weizmann_Institute_of_Science.jpg",
       
     },
     directoryVisible: true,
@@ -445,14 +446,15 @@ const seeds: PersonSeed[] = [
     archetypeIds: ["creative_creator", "independent_creator"],
     externalIdentity: { wikidataId: "Q155538" },
     portrait: {
-      url: "/portraits/pina-bausch-avignon-1981.jpg",
-      source: "Bibliotheque nationale de France, via Wikimedia Commons",
-      license: "Public domain (released into the public domain by the photographer)",
-      width: 985,
-      height: 1361,
-      licenseUrl: "https://commons.wikimedia.org/wiki/File:Pina_Bausch_(festival_d%27Avignon,_1981).jpg",
-      attribution: "Fernand Michaud (1929-2012), 1981, Festival d'Avignon",
+      url: "/portraits/pina-bausch-suels-2006.jpg",
+      source: "Wikimedia Commons (permission from the photographer confirmed by its volunteers; cropped)",
+      license: "CC BY-SA 4.0",
+      width: 276,
+      height: 368,
+      licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/",
+      attribution: "Fernando Suels, 2006, CC BY-SA 4.0; cropped from a photograph of Pina Bausch and Pau Aran Gimeno",
       kind: "likeness",
+      attributionUrl: "https://commons.wikimedia.org/wiki/File:Pina_Bausch_and_Pau_Aran_Gimeno_by_Fernando_Suels.jpg",
       
     },
     directoryVisible: true,
@@ -499,6 +501,7 @@ const seeds: PersonSeed[] = [
       height: 360,
       licenseUrl: "https://creativecommons.org/licenses/by-sa/2.0",
       attribution: "Intel Free Press",
+      attributionUrl: "https://commons.wikimedia.org/wiki/File:Robert_Noyce_with_Motherboard_1959.png",
       
     },
     directoryVisible: true,
@@ -599,6 +602,7 @@ const seeds: PersonSeed[] = [
       licenseUrl: "https://creativecommons.org/licenses/by/2.0",
       attribution: "Photograph by Bengt Nyman, Stockholm, December 6, 2015 (Nobel Prize ceremony week) -- cropped by Nyman from his own original Flickr upload; downloaded from Wikimedia Commons and resized from 1409x1892 to 1192x1600 to meet the 1600px-long-edge convention.",
       kind: "likeness",
+      attributionUrl: "https://commons.wikimedia.org/wiki/File:D810_4987_Tu_Youyou,_medicine_(22945001843)_(cropped_2).jpg",
       
     },
     directoryVisible: true,
@@ -645,6 +649,7 @@ const seeds: PersonSeed[] = [
       licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0",
       attribution: "Alexander Mokletsov / RIA Novosti archive, image #612748",
       kind: "likeness",
+      attributionUrl: "https://commons.wikimedia.org/wiki/File:RIAN_archive_612748_Valentina_Tereshkova.jpg",
       
     },
     directoryVisible: true,

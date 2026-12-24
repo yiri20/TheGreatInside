@@ -458,6 +458,13 @@ export const en = {
   "compare.invalid.body": "You'll need a result first — the quiz takes about 10–15 minutes.",
   "compare.invalid.cta": "Take the Quiz",
 
+  "error.not_found.title": "We couldn't find that page",
+  "error.not_found.body": "The link may be mistyped, or the page may have moved.",
+  "error.not_found.browse": "Browse All People",
+  "error.not_found.home": "Go to the home page",
+  "error.unexpected.title": "Something went wrong",
+  "error.unexpected.body": "This page couldn't be shown. Your saved quiz answers and results are not affected.",
+  "error.unexpected.retry": "Try Again",
   "compare.person_not_found.title": "We couldn't find that person",
   "compare.person_not_found.cta": "Browse All People",
 
@@ -1110,6 +1117,8 @@ export const en = {
   // attribution/license caption, only when portrait.kind ===
   // "editorial_nonlikeness" — see src/ui/components/portraitCredit.tsx.
   "portrait.editorial_nonlikeness": "Editorial visual · Not a likeness",
+  "portrait.source_page": "Image source",
+  "portrait.details": "Full image credit",
   "person.trait_constellation": "Trait Constellation",
   "person.traits.show_all": "Show all traits",
   "person.traits.show_fewer": "Show fewer traits",
