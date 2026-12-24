@@ -447,7 +447,7 @@ const seeds: PersonSeed[] = [
     externalIdentity: { wikidataId: "Q1679925" },
     portrait: {
       url: "/portraits/kwegyir-aggrey-dennis-1929.jpg",
-      source: "Photograph of James Emman Kwegyir Aggrey printed as the frontispiece of Edwin W. Smith, Aggrey of Africa: A Study in Black and White (Doubleday, Doran and Company, New York, first published May 1929), with the printed credit 'Photo by Albert Dennis' and a facsimile of his signature; taken from the Internet Archive page scan of that book (original page image 1774 x 2926 pixels), cropped to the oval photograph and downscaled to 892 x 1200 pixels, no upscaling. Basis: the photograph was published in 1929, so under United States law it is in the public domain (95 years from publication ended on 31 December 2024); rights outside the United States, the photographer's dates and the photograph's date of sitting were not established. The Commons file suggested by the lead (a Columbia finding-aid picture of unknown author, dated by an uploader's guess to 1917) was not used.",
+      source: "Photograph of James Emman Kwegyir Aggrey printed as the frontispiece of Edwin W. Smith, Aggrey of Africa: A Study in Black and White (Doubleday, Doran and Company, New York, first published May 1929), with the printed credit 'Photo by Albert Dennis' and a facsimile of his signature; taken from the Internet Archive page scan of that book (original page image 1774 x 2926 pixels), cropped to the oval photograph and downscaled to 892 x 1200 pixels, no upscaling. Basis: the photograph was published in 1929, so under United States law it is in the public domain (95 years from publication ended on 31 December 2024); rights outside the United States, the photographer's dates and the photograph's date of sitting were not established.",
       license: "Public domain in the United States (published 1929)",
       width: 892,
       height: 1200,
@@ -680,11 +680,11 @@ const seeds: PersonSeed[] = [
     portrait: {
       url: "/portraits/pierre-de-coubertin-agence-rol-1921.jpg",
       source: "Bibliothèque nationale de France (Gallica), 'Baron Pierre de Coubertin : photographie de presse', Agence Rol, May 1921, glass negative, Rol 65728; Wikimedia Commons copy of the 6042 x 8446 scan, cropped to the upper body and downscaled to 1005 x 1200",
-      license: "Public domain (BnF item-level statement; 1921 press photograph, France and US term expired)",
+      license: "Public domain (BnF item-level statement; 1921 press photograph, France and US term expired). Gallica's terms: free for non-commercial reuse with this source line; commercial reuse needs a licence from the BnF.",
       width: 1005,
       height: 1200,
       licenseUrl: "https://gallica.bnf.fr/ark:/12148/btv1b530675028",
-      attribution: "Photo: Agence Rol, May 1921, Bibliothèque nationale de France (Gallica), public domain, cropped and resized",
+      attribution: "Source gallica.bnf.fr / Bibliothèque nationale de France. Photo: Agence Rol, May 1921, Bibliothèque nationale de France (Gallica), public domain, cropped and resized",
       attributionUrl: "https://commons.wikimedia.org/wiki/File:Baron_Pierre_de_Coubertin_-_btv1b530675028.jpg",
       kind: "likeness",
       
@@ -988,12 +988,12 @@ const seeds: PersonSeed[] = [
     portrait: {
       url: "/portraits/victor-hugo-carjat-1876.jpg",
       source: "Portrait photograph of Victor Hugo by Etienne Carjat, published in 1876 in the serial Galerie contemporaine, litteraire, artistique (Goupil & Cie) as a woodburytype; Commons file 'Victor Hugo by Etienne Carjat 1876 - full.jpg', cited to the Gallica copy of the Bibliotheque nationale de France. Downscaled from 2140 x 2632 pixels to 976 x 1200 with no cropping and no upscaling.",
-      license: "Public domain (photographer died 1906; published 1876)",
+      license: "Public domain (photographer died 1906; published 1876). Gallica's terms: free for non-commercial reuse with this source line; commercial reuse needs a licence from the BnF.",
       width: 976,
       height: 1200,
       licenseUrl: "https://commons.wikimedia.org/wiki/File:Victor_Hugo_by_%C3%89tienne_Carjat_1876_-_full.jpg",
-      attribution: "Etienne Carjat, Victor Hugo, 1876, public domain, via Wikimedia Commons (original from the Bibliotheque nationale de France)",
-      attributionUrl: "https://commons.wikimedia.org/wiki/File:Victor_Hugo_by_%C3%89tienne_Carjat_1876_-_full.jpg",
+      attribution: "Source gallica.bnf.fr / Bibliothèque nationale de France. Etienne Carjat, Victor Hugo, 1876, public domain, via Wikimedia Commons (original from the Bibliotheque nationale de France)",
+      attributionUrl: "https://gallica.bnf.fr/ark:/12148/btv1b8452744n",
       kind: "likeness",
       
     },

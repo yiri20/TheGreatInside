@@ -317,11 +317,11 @@ const seeds: PersonSeed[] = [
     portrait: {
       url: "/portraits/emanuel-lasker-agence-rol-1921.jpg",
       source: "Press photograph 'Dr [Emanuel] Lasker (echecs)' by the Paris press-photo agency Agence Rol (the individual photographer is not named), January 1921, reference Rol 63114, glass negative 18 x 13 cm, Bibliotheque nationale de France (Estampes et photographie, EI-13 (755)), digitised on Gallica. The BnF's own catalogue record for this item (read through its OAI service) gives the date as January 1921, identifies the subject as Lasker and states the rights as 'domaine public' / 'public domain'. The scan was 6105 x 8511 pixels; this project cropped away the negative's frame and edge labels (to 5060 x 7690) and reduced it to 790 x 1200 pixels, never enlarging it",
-      license: "Public domain (item-level statement by the Bibliotheque nationale de France; 1921 press photograph by Agence Rol)",
+      license: "Public domain (item-level statement by the Bibliotheque nationale de France; 1921 press photograph by Agence Rol). Gallica's terms: free for non-commercial reuse with this source line; commercial reuse needs a licence from the BnF.",
       width: 790,
       height: 1200,
       licenseUrl: "https://gallica.bnf.fr/ark:/12148/btv1b53045805f",
-      attribution: "Agence Rol, Dr Emanuel Lasker, January 1921, Bibliotheque nationale de France (Gallica), public domain",
+      attribution: "Source gallica.bnf.fr / Bibliothèque nationale de France. Agence Rol, Dr Emanuel Lasker, January 1921, Bibliotheque nationale de France (Gallica), public domain",
       attributionUrl: "https://gallica.bnf.fr/ark:/12148/btv1b53045805f",
       kind: "likeness",
       

@@ -97,6 +97,7 @@ const seeds: PersonSeed[] = [
       licenseUrl: "https://creativecommons.org/licenses/by/4.0/",
       attribution: "Landesarchiv Baden-Württemberg, Fotograf: Willy Pragher",
       kind: "likeness",
+      attributionUrl: "https://commons.wikimedia.org/wiki/File:20._Tagung_1970_Chemiker;_Auf_dem_Schiff-_Dorthy_Hodgkin_Portr%C3%A4t_-_LABW_-_Staatsarchiv_Freiburg_W_134_Nr._092478c.jpeg",
       
     },
     directoryVisible: true,
@@ -141,11 +142,12 @@ const seeds: PersonSeed[] = [
     portrait: {
       url: "/portraits/emilio-segre-nobel-1959.jpg",
       source: "Nobel Foundation (official 1959 Nobel Prize photograph)",
-      license: "PD-Sweden",
+      license: "Public domain in Sweden (Nobel Foundation photograph)",
       width: 960,
       height: 1344,
       attribution: "Nobel Foundation",
       kind: "likeness",
+      licenseUrl: "https://commons.wikimedia.org/wiki/File:Segre.jpg",
       
     },
     directoryVisible: true,
@@ -199,6 +201,7 @@ const seeds: PersonSeed[] = [
       height: 1187,
       attribution: "National Archives and Records Administration",
       kind: "likeness",
+      licenseUrl: "https://commons.wikimedia.org/wiki/File:Enrico_Fermi_1943-49.jpg",
       
     },
     directoryVisible: true,
@@ -245,11 +248,12 @@ const seeds: PersonSeed[] = [
     portrait: {
       url: "/portraits/gregor-mendel-1862.jpg",
       source: "Wikimedia Commons (pre-1931 photograph, unknown author)",
-      license: "PD-US (pre-1931 publication)",
+      license: "Public domain in the United States (published before 1931)",
       width: 1000,
       height: 1357,
       attribution: "Unknown photographer, c. 1862",
       kind: "likeness",
+      licenseUrl: "https://commons.wikimedia.org/wiki/File:Gregor_Mendel_2.jpg",
       
     },
     directoryVisible: true,
@@ -357,6 +361,7 @@ const seeds: PersonSeed[] = [
       licenseUrl: "https://creativecommons.org/licenses/by/3.0/de/",
       attribution: "Landesarchiv Baden-Württemberg, Fotograf: Willy Pragher",
       kind: "likeness",
+      attributionUrl: "https://commons.wikimedia.org/wiki/File:27._Tagung_1977_Chemiker;_Linus_C._Pauling_Portr%C3%A4t_-_W134Nr.108890d_-_Willy_Pragher.jpg",
       
     },
     directoryVisible: true,
@@ -416,6 +421,7 @@ const seeds: PersonSeed[] = [
       height: 1243,
       attribution: "Lawrence Berkeley National Laboratory / Department of Energy",
       kind: "likeness",
+      licenseUrl: "https://commons.wikimedia.org/wiki/File:Luis_Alvarez_with_a_magnetic_monopole_detector_-_Restoration.jpg",
       
     },
     directoryVisible: true,
@@ -468,11 +474,12 @@ const seeds: PersonSeed[] = [
     portrait: {
       url: "/portraits/maria-goeppert-mayer-nobel-1963.jpg",
       source: "Nobel Foundation (official 1963 Nobel Prize photograph)",
-      license: "PD-Sweden",
+      license: "Public domain in Sweden (Nobel Foundation photograph)",
       width: 280,
       height: 396,
       attribution: "Nobel Foundation",
       kind: "likeness",
+      licenseUrl: "https://commons.wikimedia.org/wiki/File:Maria_Goeppert-Mayer.jpg",
       
     },
     directoryVisible: true,
@@ -519,11 +526,12 @@ const seeds: PersonSeed[] = [
     portrait: {
       url: "/portraits/michael-faraday-1850s.jpg",
       source: "Wikimedia Commons (UK photograph, author unknown)",
-      license: "PD-UK-unknown",
+      license: "Public domain (UK photograph, photographer unknown)",
       width: 960,
       height: 1269,
       attribution: "Unknown photographer, c. 1850s",
       kind: "likeness",
+      licenseUrl: "https://commons.wikimedia.org/wiki/File:Michael_Faraday_sitting_crop.jpg",
       
     },
     directoryVisible: true,
@@ -573,6 +581,7 @@ const seeds: PersonSeed[] = [
       height: 1307,
       attribution: "Bain News Service, Library of Congress",
       kind: "likeness",
+      licenseUrl: "https://commons.wikimedia.org/wiki/File:Capt._R.F._Scott_LCCN2014686697.jpg",
       
     },
     directoryVisible: true,
@@ -632,6 +641,7 @@ const seeds: PersonSeed[] = [
       height: 639,
       attribution: "United States Information Agency",
       kind: "likeness",
+      licenseUrl: "https://commons.wikimedia.org/wiki/File:Rosalyn_Yalow.jpg",
       
     },
     directoryVisible: true,
@@ -676,11 +686,12 @@ const seeds: PersonSeed[] = [
     portrait: {
       url: "/portraits/sofia-kovalevskaya-1888.jpg",
       source: "Wikimedia Commons (likely Mittag-Leffler Institute collection)",
-      license: "PD (life+70, author unknown)",
+      license: "Public domain (photograph from 1888, photographer unknown)",
       width: 345,
       height: 420,
       attribution: "Unknown photographer, 1888",
       kind: "likeness",
+      licenseUrl: "https://commons.wikimedia.org/wiki/File:Sofja_Wassiljewna_Kowalewskaja_1.jpg",
       
     },
     directoryVisible: true,
@@ -727,11 +738,12 @@ const seeds: PersonSeed[] = [
     portrait: {
       url: "/portraits/taha-hussein-ahram.jpg",
       source: "Al-Ahram (Egypt) archive photograph, via Wikimedia Commons",
-      license: "PD-Egypt (copyright expired)",
+      license: "Public domain in Egypt (copyright expired)",
       width: 233,
       height: 300,
       attribution: "Al-Ahram",
       kind: "likeness",
+      licenseUrl: "https://commons.wikimedia.org/wiki/File:TahaHussein.jpg",
       
     },
     directoryVisible: true,

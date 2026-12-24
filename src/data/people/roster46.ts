@@ -469,6 +469,7 @@ const seeds: PersonSeed[] = [
       licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0",
       attribution: "Krd (photo); Von Sprat (crop), Wikimedia Commons, CC BY-SA 4.0",
       kind: "likeness",
+      attributionUrl: "https://commons.wikimedia.org/wiki/File:LinuxCon_Europe_Linus_Torvalds_03_(cropped).jpg",
       
     },
     directoryVisible: true,
@@ -664,11 +665,11 @@ const seeds: PersonSeed[] = [
     portrait: {
       url: "/portraits/pierre-auguste-renoir-dornac-1910.jpg",
       source: "Photograph by Dornac (Paul Marsan), about 1910, from the album 'Nos contemporains chez eux' (1887-1917), Bibliotheque nationale de France, Gallica; file as hosted on Wikimedia Commons",
-      license: "Public domain (photographer died 1941; Bibliotheque nationale de France Gallica record states 'domaine public'; photograph made about 1910)",
+      license: "Public domain (photographer died 1941; Bibliotheque nationale de France Gallica record states 'domaine public'; photograph made about 1910). Gallica's terms: free for non-commercial reuse with this source line; commercial reuse needs a licence from the BnF.",
       width: 1491,
       height: 1600,
       licenseUrl: "https://commons.wikimedia.org/wiki/File:Renoir,_Pierre-Auguste,_by_Dornac,_BNF_Gallica.jpg",
-      attribution: "Dornac, about 1910, Bibliotheque nationale de France (Gallica)",
+      attribution: "Source gallica.bnf.fr / Bibliothèque nationale de France. Dornac, about 1910, Bibliotheque nationale de France (Gallica)",
       attributionUrl: "https://gallica.bnf.fr/ark:/12148/btv1b8432964j",
       kind: "likeness",
       
@@ -714,11 +715,11 @@ const seeds: PersonSeed[] = [
     portrait: {
       url: "/portraits/sonja-henie-agence-rol-1924.jpg",
       source: "Agence Rol press photograph, Bibliothèque nationale de France (Estampes et photographie, EI-13 (1077)), via Wikimedia Commons; cropped to the skater from the full frame",
-      license: "Public domain (1924 press photograph; public domain in France and the United States)",
+      license: "Public domain (1924 press photograph; public domain in France and the United States). Gallica's terms: free for non-commercial reuse with this source line; commercial reuse needs a licence from the BnF.",
       width: 1600,
       height: 1482,
-      licenseUrl: "https://commons.wikimedia.org/wiki/Template:PD-1996",
-      attribution: "Agence Rol, photograph of Sonja Henie at the 1924 Winter Olympics, Chamonix, 27 January 1924; Bibliothèque nationale de France; public domain",
+      licenseUrl: "https://gallica.bnf.fr/ark:/12148/btv1b531245725",
+      attribution: "Source gallica.bnf.fr / Bibliothèque nationale de France. Agence Rol, photograph of Sonja Henie at the 1924 Winter Olympics, Chamonix, 27 January 1924; Bibliothèque nationale de France; public domain",
       attributionUrl: "https://commons.wikimedia.org/wiki/File:Chamonix,_27-1-24,_miss_Sonya_Heurie_(i.e._Sonja_Henie,_aux_Jeux_olympiques_d%27hiver)_-_btv1b531245725.jpg",
       kind: "likeness",
       

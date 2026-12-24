@@ -25,6 +25,8 @@ const nextConfig = {
     resolveExtensions: [".tsx", ".ts", ".jsx", ".js", ".mjs", ".json"],
   },
   experimental: {
+    // app/global-not-found.tsx: a 404 page for addresses outside both root layouts.
+    globalNotFound: true,
     extensionAlias: {
       ".js": [".ts", ".tsx", ".js"],
     },

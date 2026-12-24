@@ -83,7 +83,7 @@ const seeds: PersonSeed[] = [
     externalIdentity: { wikidataId: "Q153717" },
     portrait: {
       url: "/portraits/freeman-dyson-appelbaum-2005.jpg",
-      source: "Wikimedia Commons, 'Freeman Dyson.jpg' -- photograph by Jacob Appelbaum (Flickr user ioerror) at a Long Now Foundation seminar, San Francisco, 5 October 2005; original Commons file 683 x 1024 pixels, saved unchanged (no scaling); the Commons page records an automated Flickr licence review ('FlickreviewR' pass, 1 April 2008) for CC BY-SA 2.0; the Flickr page itself could not be opened (HTTP 403) so the review record on Commons is the verification; no conflicting notice was found in the IAS or AIP pages read (the AIP Emilio Segre Visual Archives group photograph of 1979 was seen but not used).",
+      source: "Wikimedia Commons, 'Freeman Dyson.jpg' -- photograph by Jacob Appelbaum (Flickr user ioerror) at a Long Now Foundation seminar, San Francisco, 5 October 2005; original Commons file 683 x 1024 pixels, saved unchanged (no scaling); the Commons page records an automated Flickr licence review ('FlickreviewR' pass, 1 April 2008) for CC BY-SA 2.0; the Flickr page itself could not be opened so the review record on Commons is the verification; no conflicting notice was found in the IAS or AIP pages read (the AIP Emilio Segre Visual Archives group photograph of 1979 was seen but not used).",
       license: "CC BY-SA 2.0",
       width: 683,
       height: 1024,

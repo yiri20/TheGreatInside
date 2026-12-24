@@ -781,6 +781,7 @@ const seeds: PersonSeed[] = [
       licenseUrl: "https://creativecommons.org/licenses/by-sa/2.0/",
       attribution: "Richter Frank-Jurgen / Horasis (via Flickr)",
       kind: "likeness",
+      attributionUrl: "https://commons.wikimedia.org/wiki/File:Strive_Masiwia,_Chairman,_Econet_Wireless_(34345475883).jpg",
       
     },
     directoryVisible: true,

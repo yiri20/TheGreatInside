@@ -41,6 +41,8 @@ const seeds: PersonSeed[] = [
       height: 1793,
       attribution: "Muntadher Saleh, 2022",
       kind: "historical_depiction",
+      attributionUrl: "https://commons.wikimedia.org/wiki/File:Al-Khwarizmi.jpg",
+      licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/",
       
     },
     directoryVisible: true,
@@ -103,11 +105,12 @@ const seeds: PersonSeed[] = [
     portrait: {
       url: "/portraits/andrew-carnegie-1895.jpg",
       source: "Dedication Souvenir of the Carnegie Library, Pittsburgh (Historic Pittsburgh)",
-      license: "PD-anon-expired (published pre-1931)",
+      license: "Public domain (published before 1931)",
       width: 1280,
       height: 1923,
       attribution: "Unknown artist, 1895",
       kind: "likeness",
+      licenseUrl: "https://commons.wikimedia.org/wiki/File:Andrew_Carnegie,_1895,_from_frontispiece_to_Dedication_Souvenir_of_the_Carnegie_Library,_Pittsburgh.jpg",
       
     },
     directoryVisible: true,
@@ -144,11 +147,12 @@ const seeds: PersonSeed[] = [
     portrait: {
       url: "/portraits/antoni-gaudi-1878.jpg",
       source: "Gaudí and Barcelona Club (Wikimedia Commons)",
-      license: "PD-old-100-expired (photographer d. 1918)",
+      license: "Public domain (photographer died in 1918)",
       width: 1280,
       height: 1741,
       attribution: "Pau Audouard Deglaire, 1878",
       kind: "likeness",
+      licenseUrl: "https://commons.wikimedia.org/wiki/File:Antoni_Gaudi_1878.jpg",
       
     },
     directoryVisible: true,
@@ -192,6 +196,7 @@ const seeds: PersonSeed[] = [
       height: 1898,
       attribution: "Bernard Gotfryd, 1981",
       kind: "likeness",
+      licenseUrl: "https://commons.wikimedia.org/wiki/File:Portrait_of_Barbara_McClintock_(by_Bernard_Gotfryd)_%E2%80%93_LOC.jpg",
       
     },
     directoryVisible: true,
@@ -260,11 +265,12 @@ const seeds: PersonSeed[] = [
     portrait: {
       url: "/portraits/baruch-spinoza-1665.jpg",
       source: "Herzog August Bibliothek, Wolfenbüttel",
-      license: "PD-Art (PD-old-100-expired)",
+      license: "Public domain (painting from about 1665)",
       width: 1280,
       height: 1487,
       attribution: "Unknown artist, circa 1665",
       kind: "likeness",
+      licenseUrl: "https://commons.wikimedia.org/wiki/File:Spinoza.jpg",
       
     },
     directoryVisible: true,
@@ -332,6 +338,7 @@ const seeds: PersonSeed[] = [
       height: 1633,
       attribution: "Smithsonian Institution Archives, 1963",
       kind: "likeness",
+      licenseUrl: "https://commons.wikimedia.org/wiki/File:Chien-shiung_Wu_(1912-1997)_-_Flickr_-_Smithsonian_Institution.jpg",
       
     },
     directoryVisible: true,
@@ -396,11 +403,12 @@ const seeds: PersonSeed[] = [
     portrait: {
       url: "/portraits/frederick-sanger-nlm.jpg",
       source: "U.S. National Library of Medicine (NIH)",
-      license: "PD-USGov",
+      license: "Public domain (marked as a U.S. government work on Wikimedia Commons)",
       width: 897,
       height: 1196,
       attribution: "U.S. National Library of Medicine",
       kind: "likeness",
+      licenseUrl: "https://commons.wikimedia.org/wiki/File:Frederick_Sanger2.jpg",
       
     },
     directoryVisible: true,
@@ -472,6 +480,7 @@ const seeds: PersonSeed[] = [
       height: 1593,
       attribution: "Carl Van Vechten, 1950",
       kind: "likeness",
+      licenseUrl: "https://commons.wikimedia.org/wiki/File:Portrait_of_Georgia_O%27Keeffe,_Abiquiu,_N.M._LCCN2004663416.jpg",
       
     },
     directoryVisible: true,
@@ -510,11 +519,12 @@ const seeds: PersonSeed[] = [
     portrait: {
       url: "/portraits/hypatia-engraving-1850.jpg",
       source: "Wikimedia Commons",
-      license: "PD-Art (PD-old-100)",
+      license: "Public domain (engraving from about 1850)",
       width: 695,
       height: 1000,
       attribution: "Unknown engraver, circa 1850",
       kind: "historical_depiction",
+      licenseUrl: "https://commons.wikimedia.org/wiki/File:Hypatia_-_mid_19th_century_engraving.jpg",
       
     },
     directoryVisible: true,
@@ -581,11 +591,12 @@ const seeds: PersonSeed[] = [
     portrait: {
       url: "/portraits/jean-francois-champollion-cogniet-1831.jpg",
       source: "Musée du Louvre",
-      license: "PD-Art (artist d. 1880, published pre-1931)",
+      license: "Public domain (painter died in 1880)",
       width: 1280,
       height: 1572,
       attribution: "Léon Cogniet, 1831",
       kind: "likeness",
+      licenseUrl: "https://commons.wikimedia.org/wiki/File:Jean-Fran%C3%A7ois_Champollion,_by_L%C3%A9on_Cogniet.jpg",
       
     },
     directoryVisible: true,
@@ -652,11 +663,12 @@ const seeds: PersonSeed[] = [
     portrait: {
       url: "/portraits/jesse-owens-1936.jpg",
       source: "Wikimedia Commons (International News Photos)",
-      license: "PD-scan (PD-US-not-renewed)",
+      license: "Public domain in the United States (1936 press photograph, copyright not renewed)",
       width: 1280,
       height: 1409,
       attribution: "International News Photos, 1936",
       kind: "likeness",
+      licenseUrl: "https://commons.wikimedia.org/wiki/File:Jesse_Owens_holding_medals.jpg",
       
     },
     directoryVisible: true,
@@ -704,11 +716,12 @@ const seeds: PersonSeed[] = [
     portrait: {
       url: "/portraits/jrr-tolkien-1911.jpg",
       source: "The Morgan Library & Museum",
-      license: "PD (published pre-1931)",
+      license: "Public domain in the United States (published before 1931)",
       width: 654,
       height: 1000,
       attribution: "H.J. Whitlock & Sons Ltd., 1911",
       kind: "likeness",
+      licenseUrl: "https://commons.wikimedia.org/wiki/File:J._R._R._Tolkien,_1911.jpg",
       
     },
     directoryVisible: true,
@@ -763,11 +776,12 @@ const seeds: PersonSeed[] = [
     portrait: {
       url: "/portraits/madam-cj-walker-scurlock-1914.jpg",
       source: "National Portrait Gallery, Smithsonian Institution",
-      license: "PD-US-expired (published pre-1931)",
+      license: "Public domain in the United States (published before 1931)",
       width: 1280,
       height: 1886,
       attribution: "Addison N. Scurlock, circa 1914",
       kind: "likeness",
+      licenseUrl: "https://commons.wikimedia.org/wiki/File:Madam_C._J._Walker_by_Addison_N._Scurlock.jpg",
       
     },
     directoryVisible: true,
@@ -804,11 +818,12 @@ const seeds: PersonSeed[] = [
     portrait: {
       url: "/portraits/mary-anning-painting.jpg",
       source: "Natural History Museum, London",
-      license: "PD-Art (PD-old-auto)",
+      license: "Public domain (painting from before 1842)",
       width: 1280,
       height: 1655,
       attribution: "Unknown artist (credited to \"Mr. Grey\"), before 1842",
       kind: "likeness",
+      licenseUrl: "https://commons.wikimedia.org/wiki/File:Mary_Anning_painting.jpg",
       
     },
     directoryVisible: true,
@@ -874,11 +889,12 @@ const seeds: PersonSeed[] = [
     portrait: {
       url: "/portraits/mary-shelley-rothwell-1840.jpg",
       source: "National Portrait Gallery, London",
-      license: "PD-Art (artist d. 1868, published pre-1931)",
+      license: "Public domain (painter died in 1868)",
       width: 1228,
       height: 1496,
       attribution: "Richard Rothwell, exhibited 1840",
       kind: "likeness",
+      licenseUrl: "https://commons.wikimedia.org/wiki/File:RothwellMaryShelley.jpg",
       
     },
     directoryVisible: true,
@@ -951,6 +967,8 @@ const seeds: PersonSeed[] = [
       height: 1464,
       attribution: "A. Venediktov",
       kind: "historical_depiction",
+      attributionUrl: "https://commons.wikimedia.org/wiki/File:Omar_Khayyam2.JPG",
+      licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0/",
       
     },
     directoryVisible: true,
@@ -1022,6 +1040,8 @@ const seeds: PersonSeed[] = [
       height: 411,
       attribution: "Kmhkmh, 1992",
       kind: "likeness",
+      attributionUrl: "https://commons.wikimedia.org/wiki/File:Paul_Erd%C5%91s.jpg",
+      licenseUrl: "https://creativecommons.org/licenses/by/3.0/",
       
     },
     directoryVisible: true,
@@ -1074,11 +1094,12 @@ const seeds: PersonSeed[] = [
     portrait: {
       url: "/portraits/roald-amundsen-1913.jpg",
       source: "Library of Congress",
-      license: "PD-old-70-expired (published pre-1931)",
+      license: "Public domain (published before 1931)",
       width: 1280,
       height: 1574,
       attribution: "Library of Congress, 1913",
       kind: "likeness",
+      licenseUrl: "https://commons.wikimedia.org/wiki/File:Roald_Amundsen,_half-length_portrait,_standing,_facing_slightly_right_LCCN2001696802.jpg",
       
     },
     directoryVisible: true,
@@ -1121,6 +1142,8 @@ const seeds: PersonSeed[] = [
       height: 1361,
       attribution: "Fernando Frazão/Agência Brasil, 2016",
       kind: "likeness",
+      attributionUrl: "https://commons.wikimedia.org/wiki/File:Sebasti%C3%A3o_Salgado_(cropped).jpg",
+      licenseUrl: "https://creativecommons.org/licenses/by/3.0/br/",
       
     },
     directoryVisible: true,

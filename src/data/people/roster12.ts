@@ -47,7 +47,7 @@ const seeds: PersonSeed[] = [
       url: "/portraits/marcus-aurelius-louvre-bust.jpg",
       width: 1246,
       height: 1869,
-      source: "Wikimedia Commons (resized/recompressed derivative; see licenseUrl for the original)",
+      source: "Wikimedia Commons (resized and compressed)",
       license: "CC BY 2.5",
       licenseUrl: "https://commons.wikimedia.org/wiki/File:Marcus_Aurelius_Louvre_MR561_n02.jpg",
       attribution: "Marie-Lan Nguyen, 2011 — Musée du Louvre, MR 561 (Ma 1166), CC BY 2.5",

@@ -254,14 +254,18 @@ limited beta:
 - Consent-screen branding (logo), a homepage link, a visible support
   contact.
 
-### D. Google Search Console (2026-08 domain migration — not yet done)
+### D. Google Search Console
+
+Done: the Domain property `thegreatinside.com` exists, and its sitemap was
+submitted on 2026-08-21 (seen read-only on 2026-12-23). Background, in case it
+has to be set up again:
 
 The existing `GOOGLE_SITE_VERIFICATION` HTML meta tag (`src/lib/seo.ts`)
 is rendered on every page regardless of domain, but Search Console
 verification is tied to a specific **property**, not to the tag alone.
 The token currently in code was obtained for a property on the old
 `the-great-inside.vercel.app` hostname; it does not automatically extend
-to `thegreatinside.com`. Manual step, not done from this repository:
+to `thegreatinside.com`. Manual step:
 verify a new property for `thegreatinside.com` in Google Search Console
 (a **Domain property**, verified via a DNS TXT record, is recommended
 over a URL-prefix property — it covers the apex domain, `www`, and both

@@ -107,16 +107,17 @@
   },
   "doNotCopyKeys": [],
   "portrait": {
-    "status": "found",
-    "url": "/portraits/pina-bausch-avignon-1981.jpg",
-    "width": 985,
-    "height": 1361,
-    "source": "Bibliotheque nationale de France, via Wikimedia Commons",
-    "license": "Public domain (released into the public domain by the photographer)",
-    "licenseUrl": "https://commons.wikimedia.org/wiki/File:Pina_Bausch_(festival_d%27Avignon,_1981).jpg",
-    "attribution": "Fernand Michaud (1929-2012), 1981, Festival d'Avignon",
-    "kind": "likeness",
-    "sourcePageUrl": "https://commons.wikimedia.org/wiki/File:Pina_Bausch_(festival_d%27Avignon,_1981).jpg"
+   "status": "found",
+   "url": "/portraits/pina-bausch-suels-2006.jpg",
+   "width": 276,
+   "height": 368,
+   "source": "Wikimedia Commons (permission from the photographer confirmed by its volunteers; cropped)",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "attribution": "Fernando Suels, 2006, CC BY-SA 4.0; cropped from a photograph of Pina Bausch and Pau Aran Gimeno",
+   "kind": "likeness",
+   "sourcePageUrl": "https://commons.wikimedia.org/wiki/File:Pina_Bausch_and_Pau_Aran_Gimeno_by_Fernando_Suels.jpg",
+   "attributionUrl": "https://commons.wikimedia.org/wiki/File:Pina_Bausch_and_Pau_Aran_Gimeno_by_Fernando_Suels.jpg"
   },
   "provenance": {
     "createdAt": "2026-09-17T00:00:00Z",

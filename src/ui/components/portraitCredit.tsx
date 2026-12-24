@@ -17,15 +17,33 @@
  * `historical_depiction` and unclassified (`undefined`) portraits render
  * exactly what this block already rendered before this component existed —
  * no visible change for either.
+ *
+ * The visible line stays short: attribution (one line), a short source and a
+ * short licence name, plus a link to the image's source page, which CC
+ * licences ask for. Many records also hold a long provenance note. That goes
+ * into a native `<details>`, which also unclamps the attribution when open.
  */
 import type { ReactElement } from "react";
 import type { Locale, PersonPortrait } from "../../core/types.js";
 import { t } from "../../core/i18n/index.js";
 import { Stack, Text } from "./primitives.js";
 
+/** A source text longer than this is a provenance note, not a caption. */
+const SHORT_SOURCE_LIMIT = 80;
+
+/** The licence's name without its explanation: "Public domain (published 1905)" -> "Public domain". */
+export function shortLicense(license: string): string {
+  const name = license.split(/ \(|[:;,]/)[0]!.trim();
+  // "Dual-licensed: CC BY-SA 3.0 ..." names no licence before the colon.
+  return name === "" || name === "Dual-licensed" ? license : name;
+}
+
 export function PortraitCredit({ locale, portrait }: { locale: Locale; portrait: PersonPortrait }): ReactElement {
+  const license = shortLicense(portrait.license);
+  const sourceIsShort = portrait.source.length <= SHORT_SOURCE_LIMIT;
+  const hasMore = !sourceIsShort || license !== portrait.license;
   return (
-    <Stack gap={1}>
+    <Stack gap={1} className="tgi-portrait-credit-block">
       {portrait.kind === "editorial_nonlikeness" ? (
         <Text className="tgi-portrait-credit__nonlikeness">{t(locale, "portrait.editorial_nonlikeness")}</Text>
       ) : null}
@@ -37,16 +55,31 @@ export function PortraitCredit({ locale, portrait }: { locale: Locale; portrait:
         ) : null}
         <span>
           {portrait.attribution ? " · " : ""}
-          {portrait.source} ·{" "}
+          {sourceIsShort ? <>{portrait.source} · </> : null}
           {portrait.licenseUrl ? (
             <a href={portrait.licenseUrl} target="_blank" rel="noreferrer">
-              {portrait.license}
+              {license}
             </a>
           ) : (
-            portrait.license
+            license
           )}
+          {portrait.attributionUrl && portrait.attributionUrl !== portrait.licenseUrl ? (
+            <>
+              {" · "}
+              <a href={portrait.attributionUrl} target="_blank" rel="noreferrer">
+                {t(locale, "portrait.source_page")}
+              </a>
+            </>
+          ) : null}
         </span>
       </Text>
+      {hasMore ? (
+        <details className="tgi-portrait-credit__details">
+          <summary className="tgi-text tgi-text--muted">{t(locale, "portrait.details")}</summary>
+          {sourceIsShort ? null : <Text tone="muted">{portrait.source}</Text>}
+          {license === portrait.license ? null : <Text tone="muted">{portrait.license}</Text>}
+        </details>
+      ) : null}
     </Stack>
   );
 }

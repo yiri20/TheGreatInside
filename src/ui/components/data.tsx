@@ -4,8 +4,8 @@
  * Non-negotiable across all of these:
  *  - Colour is never the only signal. Every impact ships with a text label and
  *    a glyph; every bar carries its value as text.
- *  - Charts are accessible: bars use progressbar semantics with aria-valuetext
- *    that reads the trait name and score, not a bare number.
+ *  - Charts are accessible: bars use progressbar semantics with a label and aria-valuetext
+ *    that read the trait name and score, not a bare number.
  *  - A trait score renders WITHOUT a "%" — it is a location on a dimension, not
  *    a percentage. Only Profile Match uses "%".
  */
@@ -119,11 +119,12 @@ export function ScoreBar({
       <div
         className="tgi-scorebar__track"
         role="progressbar"
+        aria-label={label}
         aria-valuemin={0}
         aria-valuemax={100}
         aria-valuenow={Math.round(value)}
-        /* Reads "Curiosity 91 out of 100" rather than a naked number. */
-        aria-valuetext={`${label} ${formatScore(value)} / 100`}
+        /* With the label, reads "Curiosity, 91 out of 100" rather than a naked number. */
+        aria-valuetext={`${formatScore(value)} / 100`}
       >
         <div className={cx("tgi-scorebar__fill", fillModifier)} style={{ width: barWidth(value) }} />
       </div>

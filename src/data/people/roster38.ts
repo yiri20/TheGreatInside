@@ -554,6 +554,7 @@ const seeds: PersonSeed[] = [
       licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0/",
       attribution: "Wolfgang Hunscher, Dortmund, CC BY-SA 3.0",
       kind: "likeness",
+      attributionUrl: "https://commons.wikimedia.org/wiki/File:Konrad_Zuse_(1992).jpg",
       
     },
     directoryVisible: true,

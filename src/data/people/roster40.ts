@@ -94,11 +94,11 @@ const seeds: PersonSeed[] = [
     portrait: {
       url: "/portraits/auguste-rodin-atelier-nadar-1875-95.jpg",
       source: "Atelier Nadar, 'M. Rodin', studio demonstration print no. 9115 B, albumen print, Bibliotheque nationale de France, departement Estampes et photographie, FT 4-NA-238 (25) (Gallica ark:/12148/btv1b531708194), via Wikimedia Commons",
-      license: "Public domain",
+      license: "Public domain; Gallica's terms: free for non-commercial reuse with this source line; commercial reuse needs a licence from the BnF.",
       width: 1169,
       height: 1600,
-      licenseUrl: "https://commons.wikimedia.org/wiki/Template:PD-France",
-      attribution: "Atelier Nadar, portrait of Auguste Rodin (c. 1891; BnF dates the print 1875-1895), Bibliotheque nationale de France / Gallica; public domain; cropped to the photograph and downscaled",
+      licenseUrl: "https://gallica.bnf.fr/ark:/12148/btv1b531708194",
+      attribution: "Source gallica.bnf.fr / Bibliothèque nationale de France. Atelier Nadar, portrait of Auguste Rodin (c. 1891; BnF dates the print 1875-1895), Bibliotheque nationale de France / Gallica; public domain; cropped to the photograph and downscaled",
       attributionUrl: "https://gallica.bnf.fr/ark:/12148/btv1b531708194",
       kind: "likeness",
       

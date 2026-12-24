@@ -35,7 +35,7 @@ const seeds: PersonSeed[] = [
     externalIdentity: { wikidataId: "Q104358" },
     portrait: {
       url: "/portraits/billie-holiday-gottlieb-1947.jpg",
-      source: "Wikimedia Commons, 'Billie Holiday, Downbeat, New York, N.Y., ca. Feb. 1947 (William P. Gottlieb 04251).jpg' -- photograph by William P. Gottlieb at the Downbeat club, New York, about February 1947, Library of Congress William P. Gottlieb Collection item gottlieb.04251 (Commons source field {{LOC-image|id=gottlieb.04251|division=music}}); uploaded to Commons 13 June 2018 (SHA-1 0dc1f0af matches the downloaded file). Original 4936 x 5152 pixels (6,235,422 bytes, grayscale); saved here downscaled once to 1150 x 1200 pixels, no crop, never upscaled.",
+      source: "Wikimedia Commons, 'Billie Holiday, Downbeat, New York, N.Y., ca. Feb. 1947 (William P. Gottlieb 04251).jpg' -- photograph by William P. Gottlieb at the Downbeat club, New York, about February 1947, Library of Congress William P. Gottlieb Collection item gottlieb.04251 (Commons source field {{LOC-image|id=gottlieb.04251|division=music}}); uploaded to Commons 13 June 2018. Original 4936 x 5152 pixels (6,235,422 bytes, grayscale); saved here downscaled once to 1150 x 1200 pixels, no crop, never upscaled.",
       license: "Public domain: released by the photographer; Library of Congress Gottlieb Collection 'Rights and Access' page states that 'in accordance with the wishes of William Gottlieb, the photographs in this collection entered into the public domain on February 16, 2010, but rights of privacy and publicity may apply'",
       width: 1150,
       height: 1200,
@@ -76,7 +76,7 @@ const seeds: PersonSeed[] = [
     externalIdentity: { wikidataId: "Q104506" },
     portrait: {
       url: "/portraits/bjorn-borg-bemelmans-2014.jpg",
-      source: "Wikimedia Commons, 'Bjorn Borg en 2014.jpg' -- photograph by Michaël Bemelmans, taken 10 May 2014 and uploaded to Commons by the photographer himself ('Own work', 7 May 2016) under CC BY-SA 4.0. Original 622 x 934 pixels (SHA-1 f6a4ed5b, matches the Commons record); saved unchanged at its original size, never upscaled.",
+      source: "Wikimedia Commons, 'Bjorn Borg en 2014.jpg' -- photograph by Michaël Bemelmans, taken 10 May 2014 and uploaded to Commons by the photographer himself ('Own work', 7 May 2016) under CC BY-SA 4.0. Original 622 x 934 pixels; saved unchanged at its original size, never upscaled.",
       license: "CC BY-SA 4.0",
       width: 622,
       height: 934,
@@ -120,7 +120,7 @@ const seeds: PersonSeed[] = [
     externalIdentity: { wikidataId: "Q296898" },
     portrait: {
       url: "/portraits/george-washington-carver-johnston-1906.jpg",
-      source: "Library of Congress, Prints and Photographs Division, LCCN 95507555 (LC-J694-520; cph.3c14302; Booker T. Washington Collection): 'George Washington Carver, full-length portrait, standing in field, probably at Tuskegee, holding piece of soil', photograph by Frances Benjamin Johnston (1864-1952), 1906. The image is the Library's own scan as mirrored on Wikimedia Commons (3282 x 4096 pixels, 839,321 bytes, SHA-1 33ff2bd0d46beca115967024d243377facca83d8, checked against the Library's 821 x 1024 pixel download at cdn.loc.gov: mean grey-level difference about 2 of 255, the same photograph); the Commons record carries the Library's rights line 'No known restrictions on publication' and the Library credit. It is the unrestored Library scan, not a third-party restoration. Saved as a crop of the figure's upper body (about 1999 x 2499 pixels of the original) downscaled once to 959 x 1200 (never upscaled).",
+      source: "Library of Congress, Prints and Photographs Division, LCCN 95507555 (LC-J694-520; cph.3c14302; Booker T. Washington Collection): 'George Washington Carver, full-length portrait, standing in field, probably at Tuskegee, holding piece of soil', photograph by Frances Benjamin Johnston (1864-1952), 1906. The image is the Library's own scan as mirrored on Wikimedia Commons (3282 x 4096 pixels, 839,321 bytes, checked against the Library's 821 x 1024 pixel download at cdn.loc.gov: mean grey-level difference about 2 of 255, the same photograph); the Commons record carries the Library's rights line 'No known restrictions on publication' and the Library credit. It is the unrestored Library scan, not a third-party restoration. Saved as a crop of the figure's upper body (about 1999 x 2499 pixels of the original) downscaled once to 959 x 1200 (never upscaled).",
       license: "Public Domain (published 1906; photographer died 1952; Library of Congress: no known restrictions on publication)",
       width: 959,
       height: 1200,
@@ -209,7 +209,7 @@ const seeds: PersonSeed[] = [
     externalIdentity: { wikidataId: "Q34091" },
     portrait: {
       url: "/portraits/mae-jemison-nasa-1992.jpg",
-      source: "NASA Johnson Space Center photograph S92-40463, 'Official portrait of STS-47 Mission Specialist Mae C. Jemison in LES' (NASA record date 1 July 1992; Commons 'Taken on 1 July 1992'), downloaded from the NASA Image and Video Library original (6204 x 7755 pixels, 5,122,051 bytes), the same size as the Wikimedia Commons file 'Mae Carol Jemison.jpg' (author NASA, tagged public domain as a work solely created by NASA; the Commons file's embedded metadata names Adobe Photoshop CS3, but this file was taken from NASA's own asset server, not from Commons). NASA's Media Usage Guidelines say NASA content is generally not subject to copyright in the United States and that third-party copyrighted material is marked with the holder's name; this record carries only a NASA credit, no third-party credit, and the mission patch visible on the suit is part of the official crew portrait. The guidelines also warn that commercial use of an astronaut's likeness must not imply NASA endorsement and that an identifiable person may have publicity rights; this record is for editorial identification of the subject and the lead should decide whether the product counts as commercial use (the same caveat already applies to other living astronauts in the roster). Downscaled once to 960 x 1200 (never upscaled).",
+      source: "NASA Johnson Space Center photograph S92-40463, 'Official portrait of STS-47 Mission Specialist Mae C. Jemison in LES' (NASA record date 1 July 1992; Commons 'Taken on 1 July 1992'), downloaded from the NASA Image and Video Library original (6204 x 7755 pixels, 5,122,051 bytes), the same size as the Wikimedia Commons file 'Mae Carol Jemison.jpg' (author NASA, tagged public domain as a work solely created by NASA; the Commons file's embedded metadata names Adobe Photoshop CS3, but this file was taken from NASA's own asset server, not from Commons). NASA's Media Usage Guidelines say NASA content is generally not subject to copyright in the United States and that third-party copyrighted material is marked with the holder's name; this record carries only a NASA credit, no third-party credit, and the mission patch visible on the suit is part of the official crew portrait. The guidelines also warn that commercial use of an astronaut's likeness must not imply NASA endorsement and that an identifiable person may have publicity rights; the photograph is used here to identify the subject. Downscaled once to 960 x 1200 (never upscaled).",
       license: "Public Domain (NASA work)",
       width: 960,
       height: 1200,
@@ -295,7 +295,7 @@ const seeds: PersonSeed[] = [
     externalIdentity: { wikidataId: "Q3772" },
     portrait: {
       url: "/portraits/quentin-tarantino-skidmore-2015.jpg",
-      source: "Wikimedia Commons, 'Quentin Tarantino by Gage Skidmore.jpg' -- photograph by Gage Skidmore, taken 11 July 2015 at the San Diego Comic-Con International (The Hateful Eight panel) and uploaded to Commons by the photographer himself ('Own work', 15 July 2015); the current file version is byte-identical (SHA-1 838f504f) to his original upload, two later edited versions by other users having been reverted. Original 2256 x 3016 pixels, Canon EOS 5D Mark II; saved here downscaled once to 898 x 1200 pixels (no crop, never upscaled).",
+      source: "Wikimedia Commons, 'Quentin Tarantino by Gage Skidmore.jpg' -- photograph by Gage Skidmore, taken 11 July 2015 at the San Diego Comic-Con International (The Hateful Eight panel) and uploaded to Commons by the photographer himself ('Own work', 15 July 2015); the current file version is byte-identical to his original upload, two later edited versions by other users having been reverted. Original 2256 x 3016 pixels, Canon EOS 5D Mark II; saved here downscaled once to 898 x 1200 pixels (no crop, never upscaled).",
       license: "CC BY-SA 3.0",
       width: 898,
       height: 1200,
@@ -338,7 +338,7 @@ const seeds: PersonSeed[] = [
     externalIdentity: { wikidataId: "Q193803" },
     portrait: {
       url: "/portraits/roger-penrose-ganguly-2011.jpg",
-      source: "Wikimedia Commons, 'Roger Penrose 9558.JPG' -- photograph by Biswarup Ganguly, taken 7 January 2011 (the photographer's sibling files of that date are named for Science City, Kolkata) and uploaded to Commons by the photographer himself ('Own work', 10 January 2011, a single file version, Nikon D90); published under CC BY 3.0 (originally also GFDL) with attribution required. Original 2848 x 4288 pixels (6,455,603 bytes; the downloaded file's SHA-1 1719fc78 matches the Commons record); saved here downscaled once to 797 x 1200 pixels (no crop, never upscaled).",
+      source: "Wikimedia Commons, 'Roger Penrose 9558.JPG' -- photograph by Biswarup Ganguly, taken 7 January 2011 (the photographer's sibling files of that date are named for Science City, Kolkata) and uploaded to Commons by the photographer himself ('Own work', 10 January 2011, a single file version, Nikon D90); published under CC BY 3.0 (originally also GFDL) with attribution required. Original 2848 x 4288 pixels (6,455,603 bytes); saved here downscaled once to 797 x 1200 pixels (no crop, never upscaled).",
       license: "CC BY 3.0",
       width: 797,
       height: 1200,
@@ -381,7 +381,7 @@ const seeds: PersonSeed[] = [
     externalIdentity: { wikidataId: "Q12382" },
     portrait: {
       url: "/portraits/shigeru-miyamoto-mext-2015.jpg",
-      source: "Wikimedia Commons, 'Shigeru Miyamoto 20150610.jpg' -- portrait photograph by the Minister's Secretariat Personnel Division of Japan's Ministry of Education, Culture, Sports, Science and Technology, published on the ministry's Person of Cultural Merit page. Original 2000 x 1670 pixels (SHA-1 c3cc612b, matches the Commons record); saved here downscaled once to 1200 x 1002 pixels (no crop, never upscaled). Lead review: photograph date unresolved - the Commons EXIF/description say 10 June 2015 but the credited ministry page is the 2019 honours list (Wikipedia gives the Person of Cultural Merit as 2019); both dates are recorded and the file does not depend on the date for its CC BY 4.0 basis.",
+      source: "Wikimedia Commons, 'Shigeru Miyamoto 20150610.jpg' -- portrait photograph by the Minister's Secretariat Personnel Division of Japan's Ministry of Education, Culture, Sports, Science and Technology, published on the ministry's Person of Cultural Merit page. Original 2000 x 1670 pixels; saved here downscaled once to 1200 x 1002 pixels (no crop, never upscaled). Lead review: photograph date unresolved - the Commons EXIF/description say 10 June 2015 but the credited ministry page is the 2019 honours list (Wikipedia gives the Person of Cultural Merit as 2019); both dates are recorded and the file does not depend on the date for its CC BY 4.0 basis.",
       license: "CC BY 4.0",
       width: 1200,
       height: 1002,
@@ -422,7 +422,7 @@ const seeds: PersonSeed[] = [
     externalIdentity: { wikidataId: "Q3503829" },
     portrait: {
       url: "/portraits/sundar-pichai-kobus-2023.jpg",
-      source: "European Commission Audiovisual Service photograph P-061142/00-14, 'Visit of Sundar Pichai, CEO of Google, to the European Commission', 24 May 2023, Brussels (Berlaymont), photographer Lukasz Kobus (European Commission). Downloaded the Wikimedia Commons original of 'Pichai-Schinas meeting (2023).jpg' (5612 x 3741 pixels, 4,176,149 bytes, SHA-1 d55af0250fba5ca47582e2c653fab6af677104d3, matching the Commons record), uploaded by the Commons user Sikander on 2024-03-12 under the template for EC Audiovisual content, which links to the EC page above. EC Conditions of use (audiovisual.ec.europa.eu/en/conditions-of-use, read): EU-owned content is licensed under Creative Commons Attribution 4.0 International, reuse requires credit '(c) European Union, 202X, licensed under CC BY 4.0' and a clear statement of changes; the licence does not cover third-party copyright, personality or publicity rights, or logos. Changes: cropped to the left-hand subject (the EC Vice-President standing beside him is removed) and downscaled once to 960 x 1200 (never upscaled). Residual risk noted for the lead: the EC page warns that identifiable private individuals may need separate clearance, but the sitter is a public executive photographed at an official EC visit.",
+      source: "European Commission Audiovisual Service photograph P-061142/00-14, 'Visit of Sundar Pichai, CEO of Google, to the European Commission', 24 May 2023, Brussels (Berlaymont), photographer Lukasz Kobus (European Commission). Downloaded the Wikimedia Commons original of 'Pichai-Schinas meeting (2023).jpg' (5612 x 3741 pixels, 4,176,149 bytes), uploaded by the Commons user Sikander on 2024-03-12 under the template for EC Audiovisual content, which links to the EC page above. EC Conditions of use (audiovisual.ec.europa.eu/en/conditions-of-use, read): EU-owned content is licensed under Creative Commons Attribution 4.0 International, reuse requires credit '(c) European Union, 202X, licensed under CC BY 4.0' and a clear statement of changes; the licence does not cover third-party copyright, personality or publicity rights, or logos. Changes: cropped to the left-hand subject (the EC Vice-President standing beside him is removed) and downscaled once to 960 x 1200 (never upscaled). Note: the EC page warns that identifiable private individuals may need separate clearance, but the sitter is a public executive photographed at an official EC visit.",
       license: "CC BY 4.0",
       width: 960,
       height: 1200,
@@ -464,7 +464,7 @@ const seeds: PersonSeed[] = [
     externalIdentity: { wikidataId: "Q81438" },
     portrait: {
       url: "/portraits/walt-whitman-cox-1887.jpg",
-      source: "Wikimedia Commons, 'Walt Whitman by George C. Cox cph.3b20763.jpg' -- photograph of Walt Whitman by George C. Cox, 1887, the Library of Congress Prints and Photographs record cph.3b20763 (Commons source field {{LOC-image|id=cph.3b20763}}). Uploaded to Commons 6 February 2013 (SHA-1 15638c65 matches the downloaded file). Original 1188 x 1494 pixels (grayscale scan, 760,410 bytes); saved here downscaled once to 954 x 1200 pixels, no crop, never upscaled. The unrestored LOC scan was chosen over the featured restoration so that no restorer attribution applies.",
+      source: "Wikimedia Commons, 'Walt Whitman by George C. Cox cph.3b20763.jpg' -- photograph of Walt Whitman by George C. Cox, 1887, the Library of Congress Prints and Photographs record cph.3b20763 (Commons source field {{LOC-image|id=cph.3b20763}}). Uploaded to Commons 6 February 2013. Original 1188 x 1494 pixels (grayscale scan, 760,410 bytes); saved here downscaled once to 954 x 1200 pixels, no crop, never upscaled. The unrestored LOC scan was chosen over the featured restoration so that no restorer attribution applies.",
       license: "Public domain (published 1887 in the United States, before 1930; photographer George C. Cox died in 1903, so the term of life plus 70 years has also expired)",
       width: 954,
       height: 1200,

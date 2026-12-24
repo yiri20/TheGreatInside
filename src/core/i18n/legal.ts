@@ -52,20 +52,20 @@ export const PRIVACY_POLICY: Record<"en-US" | "ko-KR", LegalDocument> = {
         heading: "Using the quiz without an account",
         paragraphs: [
           "You can take the quiz and view your results without ever creating an account or signing in. Your in-progress answers are saved only in your own browser, so you can leave and come back without losing progress. Your answers are not sent to our servers while you're taking the quiz; we only count which section is reached (see \"Anonymous counts\").",
-          "Your finished result lives entirely in a link — a URL containing a token that encodes your answers. The Great Inside recomputes your results from that token every time the page loads; we do not keep a server-side record of anonymous results. Anyone who has that link can view that result, so treat it the way you'd treat any link you don't want strangers to see — the same thing is disclosed next to the Share button on your results page.",
+          "Your finished result lives entirely in a link — a URL containing a token that encodes your answers. The Great Inside recomputes your results from that token every time the page loads; we do not store anonymous results in our database. Anyone who has that link can view that result, so treat it the way you'd treat any link you don't want strangers to see — the same thing is disclosed next to the Share button on your results page.",
         ],
       },
       {
         heading: "Signing in with Google (optional)",
         paragraphs: [
-          `Signing in is entirely optional and unlocks one thing: saving your results to an account so you can find them again later, instead of relying on the link. We use Google Sign-In through our authentication provider, Supabase, and request only the minimum needed to know who you are — your basic Google identity (the "openid," "email," and "profile" scopes). We do not request access to your Gmail, Google Drive, contacts, calendar, or anything beyond identity verification.`,
+          `Signing in is entirely optional and unlocks one thing: saving your results to an account so you can find them again later, instead of relying on the link. When you sign in, results you completed in this browser are saved to your account automatically, and so are results you complete while signed in. We use Google Sign-In through our authentication provider, Supabase, and request only the minimum needed to know who you are — your basic Google identity (the "openid," "email," and "profile" scopes). We do not request access to your Gmail, Google Drive, contacts, calendar, or anything beyond identity verification.`,
           "When you sign in, Supabase — not The Great Inside directly — receives and stores basic profile information Google provides as part of that sign-in; this is standard behavior for any app using Google Sign-In. The Great Inside's own database does not store your name, email address, or profile picture. What we store is an internal account identifier issued by Supabase, used only to link your saved results to your account.",
         ],
       },
       {
         heading: "What we store once you save a result",
         paragraphs: [
-          "If you sign in and save a result, our database stores: an internal account identifier (not your email or name); the same result token used in your results link; the date and time you completed the quiz; a frozen snapshot of your results page — the same trait scores, comparisons, and matches you already saw, kept so it stays accurate even if we later improve our matching methodology; and version information about the quiz and scoring methodology used, so we can tell which version of the site produced your result.",
+          "When a result is saved to your account, our database stores: an internal account identifier (not your email or name); the same result token used in your results link; the date and time you completed the quiz; a frozen snapshot of your results page — the same trait scores, comparisons, and matches you already saw, kept so it stays accurate even if we later improve our matching methodology; and version information about the quiz and scoring methodology used, so we can tell which version of the site produced your result.",
           "This data is protected by database-level access rules restricting it to your account only — enforced by the database itself, not just our application code.",
           "We do not sell, rent, or share this data with advertisers or data brokers. The Great Inside uses no third-party analytics, no advertising network, and no behavioral profiling. We keep only our own anonymous daily totals.",
         ],
@@ -73,7 +73,7 @@ export const PRIVACY_POLICY: Record<"en-US" | "ko-KR", LegalDocument> = {
       {
         heading: "Anonymous counts",
         paragraphs: [
-          "To learn where the site is confusing, we count a few actions: how a visit starts, opening and starting the quiz, reaching each of its six sections, finishing it, and using the explorer, comparisons and sharing. We also count visits from a browser that already holds a result. Each action adds one to a total for that day, split only by language and by phone or larger screen.",
+          "To learn where the site is confusing, we count a few actions: how a visit starts, opening and starting the quiz, reaching each of its six sections, finishing it, and using the explorer, comparisons and sharing. We also count visits from a browser that already holds a result. Each action adds one to a total for that day, split only by language and by whether the browser window is phone-width or wider. We look at the width of the window, not at which device you use.",
           "We do not store your answers, your result or its link, who you matched with or looked at, your IP address, or anything that identifies you. The totals are kept in our own database and are not shared with anyone. If your browser sends a Global Privacy Control or Do Not Track signal, we count nothing.",
         ],
       },
@@ -88,14 +88,14 @@ export const PRIVACY_POLICY: Record<"en-US" | "ko-KR", LegalDocument> = {
         heading: "Cookies and local storage",
         paragraphs: [
           "The Great Inside uses a small number of cookies and browser-storage entries, none for advertising or cross-site tracking:",
-          "A cookie remembering your language preference (English or Korean), kept for about a year. A short-lived cookie (a few minutes) used only during the Google sign-in process, to return you to the right page afterward. If you sign in, Supabase sets its own session cookies to keep you signed in between visits, governed by Supabase's standard authentication behavior.",
-          "A few browser-storage entries (not cookies) hold your in-progress quiz answers, the token of the last result you viewed, and a short queue of results you've completed in this browser so they can be offered for saving if you sign in afterward. These stay on your device and are never sent to any server except when you explicitly complete or save a result.",
+          "A cookie remembering your language preference (English or Korean), kept for about a year. A short-lived cookie (a few minutes) used only during the Google sign-in process, holding the address of the page you were on so you can return to it afterward. If you sign in, Supabase sets its own session cookies to keep you signed in between visits, governed by Supabase's standard authentication behavior.",
+          "A few browser-storage entries (not cookies) hold your in-progress quiz answers, the token of the last result you viewed, and a short list of results you've completed in this browser, which are saved to your account if you sign in afterward. Unfinished answers stay on your device. A result token leaves your device when you open a results or comparison page, because it is part of the page address, or when the result is saved to your account.",
         ],
       },
       {
         heading: "Other services this site talks to",
         paragraphs: [
-          "Supabase hosts our database and handles sign-in. Vercel hosts the website itself. Google provides the optional sign-in.",
+          "Supabase hosts our database and handles sign-in. Vercel hosts the website itself. Google provides the optional sign-in. Like any web host, Vercel receives your IP address, basic browser information and the address of each page you open, and may keep technical logs of these requests. The address of a results or comparison page includes the result token.",
           "Links to Wikipedia and Wikidata pages appear on some profiles for reference. These only load if you click them.",
         ],
       },
@@ -135,20 +135,20 @@ export const PRIVACY_POLICY: Record<"en-US" | "ko-KR", LegalDocument> = {
         heading: "계정 없이 설문 이용하기",
         paragraphs: [
           "계정을 만들거나 로그인하지 않고도 설문에 참여하고 결과를 볼 수 있습니다. 진행 중인 답변은 여러분의 브라우저에만 저장되므로, 페이지를 벗어났다가 다시 돌아와도 진행 상황이 남아 있습니다. 설문을 진행하는 동안 답변은 저희 서버로 전송되지 않으며, 어느 섹션에 도달했는지만 셉니다(\"익명 집계\" 참고).",
-          "완료된 결과는 전적으로 링크(답변을 인코딩한 토큰이 담긴 URL) 안에 존재합니다. The Great Inside는 페이지를 불러올 때마다 이 토큰으로 결과를 다시 계산할 뿐, 익명 결과를 서버에 별도로 저장해 두지 않습니다. 이 링크를 가진 사람은 누구나 해당 결과를 볼 수 있으므로, 낯선 사람에게 보이고 싶지 않은 링크를 다루듯 취급해 주세요 — 결과 페이지의 공유 버튼 옆에도 같은 안내가 표시됩니다.",
+          "완료된 결과는 전적으로 링크(답변을 인코딩한 토큰이 담긴 URL) 안에 존재합니다. The Great Inside는 페이지를 불러올 때마다 이 토큰으로 결과를 다시 계산할 뿐, 익명 결과를 데이터베이스에 저장하지 않습니다. 이 링크를 가진 사람은 누구나 해당 결과를 볼 수 있으므로, 낯선 사람에게 보이고 싶지 않은 링크를 다루듯 취급해 주세요 — 결과 페이지의 공유 버튼 옆에도 같은 안내가 표시됩니다.",
         ],
       },
       {
         heading: "Google 로그인(선택 사항)",
         paragraphs: [
-          `로그인은 전적으로 선택 사항이며, 로그인하면 결과를 계정에 저장해 링크 없이도 나중에 다시 찾아볼 수 있게 됩니다. 저희는 인증 제공업체인 Supabase를 통해 Google 로그인을 사용하며, 신원 확인에 필요한 최소한의 정보(openid, email, profile 범위)만 요청합니다. Gmail, Google 드라이브, 연락처, 캘린더 등 신원 확인 이상의 접근 권한은 요청하지 않습니다.`,
+          `로그인은 전적으로 선택 사항이며, 로그인하면 결과를 계정에 저장해 링크 없이도 나중에 다시 찾아볼 수 있게 됩니다. 로그인하면 이 브라우저에서 완료한 결과가 계정에 자동으로 저장되며, 로그인한 상태에서 완료한 결과도 자동으로 저장됩니다. 저희는 인증 제공업체인 Supabase를 통해 Google 로그인을 사용하며, 신원 확인에 필요한 최소한의 정보(openid, email, profile 범위)만 요청합니다. Gmail, Google 드라이브, 연락처, 캘린더 등 신원 확인 이상의 접근 권한은 요청하지 않습니다.`,
           "로그인하면 The Great Inside가 아니라 Supabase가 Google이 로그인 과정에서 제공하는 기본 프로필 정보를 전달받아 보관합니다 — 이는 Google 로그인을 사용하는 앱의 일반적인 방식입니다. The Great Inside 자체 데이터베이스에는 여러분의 이름, 이메일 주소, 프로필 사진이 저장되지 않습니다. 저희가 저장하는 것은 Supabase가 발급한 내부 계정 식별자뿐이며, 이는 저장된 결과를 계정과 연결하는 용도로만 사용됩니다.",
         ],
       },
       {
         heading: "결과를 저장하면 저장되는 정보",
         paragraphs: [
-          "로그인 후 결과를 저장하면 데이터베이스에는 다음이 저장됩니다: 내부 계정 식별자(이메일이나 이름이 아님), 결과 링크에 사용된 것과 동일한 결과 토큰, 설문을 완료한 날짜와 시간, 이미 화면에서 보신 특성 점수·비교·매칭 결과를 그대로 얼려둔 스냅샷(추후 매칭 방식을 개선하더라도 당시 결과가 정확하게 유지되도록), 그리고 어떤 버전의 설문·채점 방식으로 만들어진 결과인지 알 수 있는 버전 정보입니다.",
+          "결과가 계정에 저장되면 데이터베이스에는 다음이 저장됩니다: 내부 계정 식별자(이메일이나 이름이 아님), 결과 링크에 사용된 것과 동일한 결과 토큰, 설문을 완료한 날짜와 시간, 이미 화면에서 보신 특성 점수·비교·매칭 결과를 그대로 얼려둔 스냅샷(추후 매칭 방식을 개선하더라도 당시 결과가 정확하게 유지되도록), 그리고 어떤 버전의 설문·채점 방식으로 만들어진 결과인지 알 수 있는 버전 정보입니다.",
           "이 데이터는 계정 소유자만 접근할 수 있도록 데이터베이스 자체에 적용된 접근 규칙으로 보호됩니다 — 애플리케이션 코드뿐 아니라 데이터베이스 계층에서도 강제됩니다.",
           "저희는 이 데이터를 광고주나 데이터 브로커에게 판매·대여·공유하지 않습니다. The Great Inside는 제3자 분석 도구, 광고 네트워크, 행동 프로파일링을 사용하지 않습니다. 자체적으로 집계한 익명 일별 합계만 보관합니다.",
         ],
@@ -156,7 +156,7 @@ export const PRIVACY_POLICY: Record<"en-US" | "ko-KR", LegalDocument> = {
       {
         heading: "익명 집계",
         paragraphs: [
-          "사이트의 어느 부분이 불편한지 알기 위해 몇 가지 행동의 횟수를 셉니다. 방문이 시작된 페이지 유형, 설문 열기와 시작, 여섯 개 섹션 각각에 도달한 횟수, 설문 완료, 그리고 탐색·비교·공유 기능의 사용입니다. 이전 결과가 남아 있는 브라우저로 다시 방문한 횟수도 셉니다. 각 행동은 그날의 합계에 1을 더할 뿐이며, 합계는 언어와 화면 크기(휴대전화 또는 그보다 큰 화면)로만 나뉩니다.",
+          "사이트의 어느 부분이 불편한지 알기 위해 몇 가지 행동의 횟수를 셉니다. 방문이 시작된 페이지 유형, 설문 열기와 시작, 여섯 개 섹션 각각에 도달한 횟수, 설문 완료, 그리고 탐색·비교·공유 기능의 사용입니다. 이전 결과가 남아 있는 브라우저로 다시 방문한 횟수도 셉니다. 각 행동은 그날의 합계에 1을 더할 뿐이며, 합계는 언어와 브라우저 창의 너비(휴대전화 너비 또는 그보다 넓은 너비)로만 나뉩니다. 창의 너비만 확인하며 어떤 기기인지는 확인하지 않습니다.",
           "답변, 결과와 결과 링크, 매칭되거나 살펴본 인물, IP 주소, 그 밖에 본인을 식별할 수 있는 정보는 저장하지 않습니다. 합계는 자체 데이터베이스에 보관하며 누구와도 공유하지 않습니다. 브라우저가 Global Privacy Control 또는 Do Not Track 신호를 보내면 아무것도 세지 않습니다.",
         ],
       },
@@ -171,14 +171,14 @@ export const PRIVACY_POLICY: Record<"en-US" | "ko-KR", LegalDocument> = {
         heading: "쿠키 및 로컬 저장소",
         paragraphs: [
           "The Great Inside는 소수의 쿠키와 브라우저 저장 항목을 사용하며, 광고나 사이트 간 추적 목적은 전혀 없습니다:",
-          "언어 설정(한국어/영어)을 약 1년간 기억하는 쿠키. Google 로그인 과정에서만 사용되는 짧은 수명(몇 분)의 쿠키로, 로그인 후 원래 페이지로 돌아가기 위한 것입니다. 로그인하면 Supabase가 자체 세션 쿠키를 설정해 방문 사이에 로그인 상태를 유지합니다 — 이는 Supabase의 표준 인증 방식을 따릅니다.",
-          "몇 가지 브라우저 저장 항목(쿠키 아님)은 진행 중인 설문 답변, 마지막으로 본 결과의 토큰, 이 브라우저에서 완료한 결과 목록(로그인 시 저장 여부를 물어보기 위한 짧은 대기열)을 담고 있습니다. 이 정보들은 기기에만 남아 있으며, 결과를 실제로 완료하거나 저장할 때를 제외하고는 어떤 서버로도 전송되지 않습니다.",
+          "언어 설정(한국어/영어)을 약 1년간 기억하는 쿠키. Google 로그인 과정에서만 사용되는 짧은 수명(몇 분)의 쿠키로, 로그인 후 원래 페이지로 돌아갈 수 있도록 보고 있던 페이지의 주소를 담습니다. 로그인하면 Supabase가 자체 세션 쿠키를 설정해 방문 사이에 로그인 상태를 유지합니다 — 이는 Supabase의 표준 인증 방식을 따릅니다.",
+          "몇 가지 브라우저 저장 항목(쿠키 아님)은 진행 중인 설문 답변, 마지막으로 본 결과의 토큰, 이 브라우저에서 완료한 결과의 짧은 목록(이후 로그인하면 계정에 저장됨)을 담고 있습니다. 완료하지 않은 답변은 기기에만 남아 있습니다. 결과 토큰은 결과 페이지나 비교 페이지를 열 때(페이지 주소에 포함되어 있으므로), 또는 결과가 계정에 저장될 때 기기 밖으로 전송됩니다.",
         ],
       },
       {
         heading: "이 사이트가 연동하는 다른 서비스",
         paragraphs: [
-          "Supabase는 데이터베이스와 로그인을 처리합니다. Vercel은 웹사이트 자체를 호스팅합니다. Google은 선택적 로그인을 제공합니다.",
+          "Supabase는 데이터베이스와 로그인을 처리합니다. Vercel은 웹사이트 자체를 호스팅합니다. Google은 선택적 로그인을 제공합니다. 다른 웹 호스팅 서비스와 마찬가지로 Vercel은 IP 주소, 기본적인 브라우저 정보, 열어 본 각 페이지의 주소를 전달받으며, 이러한 요청의 기술 로그를 보관할 수 있습니다. 결과 페이지와 비교 페이지의 주소에는 결과 토큰이 포함됩니다.",
           "일부 인물 프로필에는 참고용으로 위키백과·위키데이터 링크가 있습니다. 이 링크는 클릭했을 때만 로드됩니다.",
         ],
       },
@@ -209,7 +209,7 @@ export const PRIVACY_POLICY: Record<"en-US" | "ko-KR", LegalDocument> = {
 export const TERMS_OF_SERVICE: Record<"en-US" | "ko-KR", LegalDocument> = {
   "en-US": {
     title: "Terms of Service",
-    lastUpdated: "Last updated: August 14, 2026",
+    lastUpdated: "Last updated: December 23, 2026",
     intro: [
       "By using The Great Inside, you agree to these terms. If you don't agree, please don't use the site.",
     ],
@@ -259,7 +259,7 @@ export const TERMS_OF_SERVICE: Record<"en-US" | "ko-KR", LegalDocument> = {
       {
         heading: "Third-party links and materials",
         paragraphs: [
-          "The site links to, and on some profile pages embeds, material from third parties (Wikipedia, Wikidata, Wikimedia Commons). We don't control and aren't responsible for third-party content, sites, or their availability.",
+          "The site links to third-party sites (such as Wikipedia, Wikidata and Wikimedia Commons), and profile pages show copies of images from third-party sources, credited on the page. We don't control and aren't responsible for third-party content, sites, or their availability.",
         ],
       },
       {
@@ -288,7 +288,7 @@ export const TERMS_OF_SERVICE: Record<"en-US" | "ko-KR", LegalDocument> = {
   },
   "ko-KR": {
     title: "이용약관",
-    lastUpdated: "최종 업데이트: 2026년 8월 14일",
+    lastUpdated: "최종 업데이트: 2026년 12월 23일",
     intro: ["The Great Inside를 이용하시면 이 약관에 동의하는 것으로 간주됩니다. 동의하지 않으시면 사이트를 이용하지 말아 주세요."],
     sections: [
       {
@@ -318,7 +318,7 @@ export const TERMS_OF_SERVICE: Record<"en-US" | "ko-KR", LegalDocument> = {
       {
         heading: "서비스 제공",
         paragraphs: [
-          "The Great Inside는 있는 그대로(as-available) 제공됩니다. 저희는 특정 기능, 매칭 알고리즘, 인물 데이터셋을 포함해 사이트의 어느 부분이든 언제든지 변경, 중단, 또는 종료할 수 있습니다. 그런 변경 이후에도 저장된 결과를 계속 볼 수 있도록 최선을 다하지만, 과거의 모든 결과가 영구히 유지된다고 보장할 수는 없습니다.",
+          "The Great Inside는 이용 가능한 범위에서(as-available) 제공됩니다. 저희는 특정 기능, 매칭 알고리즘, 인물 데이터셋을 포함해 사이트의 어느 부분이든 언제든지 변경, 중단, 또는 종료할 수 있습니다. 그런 변경 이후에도 저장된 결과를 계속 볼 수 있도록 최선을 다하지만, 과거의 모든 결과가 영구히 유지된다고 보장할 수는 없습니다.",
         ],
       },
       {
@@ -336,7 +336,7 @@ export const TERMS_OF_SERVICE: Record<"en-US" | "ko-KR", LegalDocument> = {
       {
         heading: "제3자 링크 및 자료",
         paragraphs: [
-          "사이트는 제3자(위키백과, 위키데이터, Wikimedia Commons)의 자료를 링크하며, 일부 프로필 페이지에는 이를 직접 표시합니다. 저희는 제3자 콘텐츠·사이트나 그 이용 가능 여부를 통제하지 않으며 책임지지 않습니다.",
+          "사이트는 제3자 사이트(위키백과, 위키데이터, Wikimedia Commons 등)로 연결되는 링크를 제공하며, 프로필 페이지에는 제3자 출처의 이미지 사본을 출처와 함께 표시합니다. 저희는 제3자 콘텐츠·사이트나 그 이용 가능 여부를 통제하지 않으며 책임지지 않습니다.",
         ],
       },
       {

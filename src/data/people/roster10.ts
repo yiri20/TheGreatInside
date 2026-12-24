@@ -51,7 +51,7 @@ const seeds: PersonSeed[] = [
       url: "/portraits/akio-morita-sao-paulo-1972.jpg",
       width: 681,
       height: 972,
-      source: "Wikimedia Commons (cropped/recompressed derivative; see licenseUrl for the original)",
+      source: "Wikimedia Commons (cropped and compressed)",
       license: "Public Domain (Brazilian pre-1983 government work — Law 3071/1916 art. 662, Law 5988/1973 art. 46)",
       licenseUrl: "https://commons.wikimedia.org/wiki/File:Akio_Morita_e_Laudo_Natel_(1972).jpg",
       attribution: "Avelino Ginjo, 8 May 1972 — Arquivo Público do Estado de São Paulo",
@@ -135,7 +135,7 @@ const seeds: PersonSeed[] = [
       url: "/portraits/anna-pavlova-portrait-early1900s.jpg",
       width: 1236,
       height: 1600,
-      source: "Wikimedia Commons (resized/recompressed derivative)",
+      source: "Wikimedia Commons (resized and compressed)",
       license: "Public Domain (life+70 years or fewer)",
       licenseUrl: "https://commons.wikimedia.org/wiki/File:Anna_Pavlova,_portrait.jpg",
       attribution: "Photographer unknown, early 20th century, Public Domain",
@@ -222,7 +222,7 @@ const seeds: PersonSeed[] = [
       url: "/portraits/aung-san-suu-kyi-naruhito-enthronement.jpg",
       width: 444,
       height: 592,
-      source: "Wikimedia Commons (hosted locally by this app as a recompressed derivative; see licenseUrl for the original)",
+      source: "Wikimedia Commons (compressed)",
       license: "CC BY 4.0",
       licenseUrl: "https://commons.wikimedia.org/wiki/File:Aung_San_Suu_Kyi_at_the_Enthronement_of_Naruhito_(1).jpg",
       attribution: "Cabinet Public Relations Office, Japan",
@@ -321,7 +321,7 @@ const seeds: PersonSeed[] = [
       url: "/portraits/mustafa-kemal-ataturk-1930s.jpg",
       width: 732,
       height: 987,
-      source: "Wikimedia Commons (hosted locally by this app as a recompressed derivative; see licenseUrl for the original)",
+      source: "Wikimedia Commons (compressed)",
       license: "Public Domain",
       licenseUrl: "https://commons.wikimedia.org/wiki/File:Ataturk1930s.jpg",
       attribution: "Photographer unknown, 29 March 1932",
@@ -404,24 +404,20 @@ const seeds: PersonSeed[] = [
     tagIds: ["innovator", "nonconformist", "sustained_excellence"],
     archetypeIds: ["creative_creator", "independent_creator"],
     externalIdentity: { wikidataId: "Q134165" },
-    // No-Portrait Fill Batch 2 (2026-08): photographer Roger Pic personally
-    // released this into the public domain ("grants anyone the right to use
-    // this work for any purpose"), sourced via the Bibliothèque nationale
-    // de France's Gallica archive. Chosen over an Agência Brasil CC BY 3.0
-    // BR 2008 photo (a source family already used elsewhere in this
-    // roster) after visual inspection: that photo shows him looking down at
-    // an object he's holding, with another person's hand intruding at the
-    // frame edge -- this file's direct, engaged gaze is the stronger
-    // composition. Resized/recompressed derivative. Verified live against
-    // the Commons file page.
+    // Replaced 2026-12-23: the earlier 1977 Roger Pic photograph rested on a
+    // Commons "released by the author" tag with no evidence, while the BnF's
+    // own record for it says "restricted use" (an agreement with the holder).
+    // This Agência Brasil photograph has a stated licence; the crop leaves
+    // out the other person and the object in his hands.
     portrait: {
-      url: "/portraits/oscar-niemeyer-pic-1977.jpg",
-      width: 1399,
-      height: 1600,
-      source: "Wikimedia Commons (resized/recompressed derivative)",
-      license: "Public Domain",
-      licenseUrl: "https://commons.wikimedia.org/wiki/File:Oscar_Niemeyer,_Pic,_9_-_edit.jpg",
-      attribution: "Photograph by Roger Pic, 1977, Public Domain (released by the photographer)",
+      url: "/portraits/oscar-niemeyer-campanato-2008.jpg",
+      width: 800,
+      height: 1000,
+      source: "Agência Brasil, via Wikimedia Commons (cropped and resized)",
+      license: "CC BY 3.0 BR",
+      licenseUrl: "https://creativecommons.org/licenses/by/3.0/br/",
+      attribution: "Valter Campanato/Agência Brasil, Brasília, 11 December 2008, CC BY 3.0 BR; cropped and resized",
+      attributionUrl: "https://commons.wikimedia.org/wiki/File:Oscar_Niemeyer.jpg",
     },
     sources: [{ id: "src_niemeyer_vice", kind: "press", title: "Vice Magazine — \"Oscar Niemeyer: The 101-Year-Old Man Who Invented Brazil's Capital\"", url: "https://www.vice.com/en/article/oscar-niemeyer-856-v16n5/" }, { id: "src_niemeyer_parisupdate", kind: "press", title: "Paris Update — \"Oscar Niemeyer in France: Creative Exile\"", url: "https://www.parisupdate.com/oscar-niemeyer-in-france/" }, { id: "src_niemeyer_wr", kind: "press", title: "Whipple Russell Architects — \"The Genius of Oscar Niemeyer\" (Parts I & II)", url: "https://whipplerussell.com/blog/the-genius-of-oscar-niemeyer-part-1" }, { id: "src_niemeyer_pritzker", kind: "award_body", title: "The Pritzker Architecture Prize — 1988 Laureate page and Jury Citation" }, { id: "src_niemeyer_un", kind: "institution", title: "UN Archives (official United Nations archival record) — \"Oscar Niemeyer and the United Nations Headquarters\"", url: "https://archives.un.org/en/node/245" }, { id: "src_niemeyer_philippou", kind: "biography", title: "Styliane Philippou, Oscar Niemeyer: Curves of Irreverence (Yale University Press, 2008)" }, { id: "src_niemeyer_wapo", kind: "press", title: "The Washington Post — Oscar Niemeyer obituary (December 2012)" }, { id: "src_niemeyer_nyt", kind: "press", title: "The New York Times — Nicolai Ouroussoff, obituary and prior critical coverage" }, { id: "src_niemeyer_riba", kind: "award_body", title: "RIBA Royal Gold Medal (1998) — Architects' Journal coverage" }, { id: "src_niemeyer_domus", kind: "press", title: "Domus (Domus Web archive) — \"Oscar Niemeyer: the French Communist Party headquarters in Paris\"" }],
     rows: {

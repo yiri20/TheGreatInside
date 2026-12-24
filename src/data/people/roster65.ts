@@ -330,11 +330,11 @@ const seeds: PersonSeed[] = [
     portrait: {
       url: "/portraits/duke-kahanamoku-agence-rol-1920.jpg",
       source: "Press photograph 'Ile des cygnes, 5/9/20, [Duke] Kahanamoku' by Agence Rol (glass negative, Paris, 5 September 1920), Bibliotheque nationale de France, Gallica, ark:/12148/btv1b53051776b. The 6103 x 8702 pixel scan was cropped to the sitter's head and torso and downscaled to 978 x 1200 with no upscaling.",
-      license: "Public domain: Bibliotheque nationale de France states 'domaine public' for this 1920 Agence Rol press photograph (individual photographer not named)",
+      license: "Public domain: Bibliotheque nationale de France states 'domaine public' for this 1920 Agence Rol press photograph (individual photographer not named). Gallica's terms: free for non-commercial reuse with this source line; commercial reuse needs a licence from the BnF.",
       width: 978,
       height: 1200,
       licenseUrl: "https://gallica.bnf.fr/ark:/12148/btv1b53051776b",
-      attribution: "Agence Rol (photographer not named), 1920, Bibliotheque nationale de France, Gallica, public domain",
+      attribution: "Source gallica.bnf.fr / Bibliothèque nationale de France. Agence Rol (photographer not named), 1920, Bibliotheque nationale de France, Gallica, public domain",
       attributionUrl: "https://gallica.bnf.fr/ark:/12148/btv1b53051776b",
       kind: "likeness",
       

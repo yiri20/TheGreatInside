@@ -39,6 +39,7 @@ const seeds: PersonSeed[] = [
       height: 1279,
       attribution: "Benny Gool; released for public use by Tutu's personal assistant Lavinia Browne, 2004",
       kind: "likeness",
+      licenseUrl: "https://commons.wikimedia.org/wiki/File:Archbishop-Tutu-medium_(cropped).jpg",
       
     },
     directoryVisible: true,
@@ -107,11 +108,12 @@ const seeds: PersonSeed[] = [
     portrait: {
       url: "/portraits/dorothea-lange-1936.jpg",
       source: "Wikimedia Commons / Library of Congress (Farm Security Administration)",
-      license: "Public Domain (PD-USGov)",
+      license: "Public domain (U.S. government work)",
       width: 1280,
       height: 1280,
       attribution: "Rondal Partridge, February 1936 -- Library of Congress",
       kind: "likeness",
+      licenseUrl: "https://commons.wikimedia.org/wiki/File:Dorothea_Lange_1936.jpg",
       
     },
     directoryVisible: true,
@@ -186,6 +188,7 @@ const seeds: PersonSeed[] = [
       licenseUrl: "https://creativecommons.org/licenses/by/2.0/",
       attribution: "Festival Internacional de Cine en Guadalajara, 19 March 2009",
       kind: "likeness",
+      attributionUrl: "https://commons.wikimedia.org/wiki/File:Gabriel_Garc%C3%ADa_Marquez_(recadrage).jpg",
       
     },
     directoryVisible: true,
@@ -263,6 +266,7 @@ const seeds: PersonSeed[] = [
       height: 1494,
       attribution: "Johannes Hevelius, 1647 engraving (Selenographia frontispiece) -- National Library of Poland",
       kind: "historical_depiction",
+      licenseUrl: "https://commons.wikimedia.org/wiki/File:Alhazen_(122459248).jpg",
       
     },
     directoryVisible: true,
@@ -334,6 +338,8 @@ const seeds: PersonSeed[] = [
       height: 1600,
       attribution: "Prime Minister's Office, Government of India, 1983",
       kind: "likeness",
+      attributionUrl: "https://commons.wikimedia.org/wiki/File:Indira_Gandhi_official_portrait.png",
+      licenseUrl: "https://data.gov.in/government-open-data-license-india",
       
     },
     directoryVisible: true,
@@ -406,6 +412,7 @@ const seeds: PersonSeed[] = [
       licenseUrl: "https://creativecommons.org/publicdomain/zero/1.0/",
       attribution: "Fotograaf Onbekend / Anefo, 7 June 1972 (Erasmus Prize ceremony, Amsterdam) -- Nationaal Archief; cropped from a 2-person ceremony photo to isolate Piaget",
       kind: "likeness",
+      attributionUrl: "https://commons.wikimedia.org/wiki/File:Uitreiking_van_de_prijs_door_prins_Bernhard_aan_de_Zwitserse_psycholoog-pedagoog,_Bestanddeelnr_925-6520.jpg",
       
     },
     directoryVisible: true,
@@ -479,6 +486,7 @@ const seeds: PersonSeed[] = [
       height: 1600,
       attribution: "Carl Van Vechten, 10 May 1940 -- Library of Congress",
       kind: "likeness",
+      licenseUrl: "https://commons.wikimedia.org/wiki/File:Katherine_Dunham_by_Van_Vechten_cph.3b46690.jpg",
       
     },
     directoryVisible: true,
@@ -551,6 +559,7 @@ const seeds: PersonSeed[] = [
       height: 1284,
       attribution: "Tosa Mitsuoki (1617-1691), c. late 17th century (Ishiyama-dera tradition)",
       kind: "historical_depiction",
+      licenseUrl: "https://commons.wikimedia.org/wiki/File:Tosa_Mitsuoki_001.jpg",
       
     },
     directoryVisible: true,
@@ -626,6 +635,7 @@ const seeds: PersonSeed[] = [
       licenseUrl: "https://creativecommons.org/licenses/by-sa/2.0/",
       attribution: "Sarvajanik Puralekh (via Flickr)",
       kind: "likeness",
+      attributionUrl: "https://commons.wikimedia.org/wiki/File:Ratan_Tata_(1937-2024).jpg",
       
     },
     directoryVisible: true,
@@ -695,6 +705,7 @@ const seeds: PersonSeed[] = [
       licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/",
       attribution: "Unknown artist -- Wawel Royal Castle Museum, Krakow; photographed by Wikimedia contributor Scotch Mist, 2024",
       kind: "historical_depiction",
+      attributionUrl: "https://commons.wikimedia.org/wiki/File:Krakow_2024_389_Wawel_Castle_Museum_-_Seneca_Portrait_Painting.jpg",
       
     },
     directoryVisible: true,
@@ -764,6 +775,7 @@ const seeds: PersonSeed[] = [
       height: 1600,
       attribution: "Melchior Lorck, 1562 engraving -- Statens Museum for Kunst, Copenhagen",
       kind: "historical_depiction",
+      licenseUrl: "https://commons.wikimedia.org/wiki/File:Melchior_Lorck_Sultan_Suleiman.jpg",
       
     },
     directoryVisible: true,
@@ -833,6 +845,7 @@ const seeds: PersonSeed[] = [
       height: 1587,
       attribution: "Library of Congress, 1860",
       kind: "likeness",
+      licenseUrl: "https://commons.wikimedia.org/wiki/File:Ulysses_S._Grant,_in_uniform,_head-and-shoulders_portrait,_facing_front_LCCN2004678568.jpg",
       
     },
     directoryVisible: true,
@@ -903,11 +916,12 @@ const seeds: PersonSeed[] = [
     portrait: {
       url: "/portraits/william-wilberforce-russell.jpg",
       source: "Wikimedia Commons / National Portrait Gallery, London",
-      license: "Public Domain (PD-Art, artist died 1806)",
+      license: "Public domain (artist died in 1806)",
       width: 1280,
       height: 1549,
       attribution: "John Russell (d. 1806) -- National Portrait Gallery, London, NPG 759",
       kind: "likeness",
+      licenseUrl: "https://commons.wikimedia.org/wiki/File:William_Wilberforce_by_John_Russell.jpg",
       
     },
     directoryVisible: true,
@@ -975,6 +989,7 @@ const seeds: PersonSeed[] = [
       height: 1215,
       attribution: "New York World-Telegram & Sun staff photographer, 1961 -- Library of Congress",
       kind: "likeness",
+      licenseUrl: "https://commons.wikimedia.org/wiki/File:Wilma_Rudolph.jpg",
       
     },
     directoryVisible: true,
@@ -1046,6 +1061,7 @@ const seeds: PersonSeed[] = [
       height: 1600,
       attribution: "Carl Van Vechten, 1938 -- Library of Congress",
       kind: "likeness",
+      licenseUrl: "https://commons.wikimedia.org/wiki/File:Portrait_of_Zora_Neale_Hurston_LCCN2004663047.jpg",
       
     },
     directoryVisible: true,

@@ -129,7 +129,7 @@ test.describe("desktop trait explanation (albert-einstein, en-US)", () => {
     await expect(trigger).toHaveCount(1);
     await trigger.click();
     const body = dialog(page).locator(".tgi-trait-explain__body");
-    await expect(body).toContainText("belief_updating score");
+    await expect(body).toContainText("belief updating score");
     // Divider present — the visual fact/interpretation split this project
     // already uses for editorial sections (EditorialSection in page.tsx).
     await expect(dialog(page).locator("hr.tgi-divider")).toBeVisible();

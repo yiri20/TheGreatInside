@@ -136,18 +136,16 @@
   },
   "portrait": {
     "status": "found",
-    "url": "/portraits/fanny-bullock-workman-desgranges-c1908.jpg",
-    "width": 656,
+    "url": "/portraits/fanny-bullock-workman-maull-fox-1890s.jpg",
+    "width": 750,
     "height": 1000,
-    "source": "Studio photograph of Fanny Bullock Workman by André Desgranges (1842-1915), Nice (the mount carries the imprint 'Desgranges, Inaltérable, 14 Avenue Masséna, Nice' and a handwritten caption 'Fanny Bullock Workman'), held in the Bibliothèque nationale de France, département Société de Géographie, shelfmark SG PORTRAIT-2445, digitised on Gallica (ark:/12148/btv1b10500759s). The BnF catalogue notice (ark:/12148/cb405876935) names the photographer Desgranges, André (1842-1915), gives the title and date as handwritten on the back of the print, dates the publication '[Après 1908]' (after 1908), and lists the subject as Workman, Fanny Bullock (1859-1925), portraits. The file is the Wikimedia Commons copy of the Gallica image (3062 x 4090), cropped to the photograph itself (mount, imprint and caption removed) and downscaled to 656 x 1000, with no upscaling.",
-    "license": "Public domain: the photographer André Desgranges died in 1915 (more than 70 years), so the photograph is out of copyright in France and, as a pre-1931 work, in the United States; Commons tags it PD-old-auto-expired (1915), PD-France and PD-US-expired. The Gallica item page itself could not be read (bot wall), so the holder's own reuse wording was not seen; the BnF manifest links Gallica's general terms of use.",
-    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
-    "attribution": "André Desgranges (1842-1915), photograph of Fanny Bullock Workman, Nice, after 1908; Bibliothèque nationale de France, département Société de Géographie, SG PORTRAIT-2445 (Gallica); via Wikimedia Commons, cropped and downscaled.",
-    "attributionUrl": "https://gallica.bnf.fr/ark:/12148/btv1b10500759s",
-    "creator": "André Desgranges (1842-1915), photographer, Nice",
-    "date": "after 1908 (BnF catalogue notice; Gallica and Commons give 1908)",
+    "source": "Library of Congress, Prints and Photographs Division (LCCN 97513258, reproduction number cph 3c18944), via Wikimedia Commons: studio cabinet photograph marked 'Copyright Maull & Fox, 187A Piccadilly, London', cropped to the sitter and downscaled",
+    "license": "Public domain by age: studio photograph dated 1890 in the Library of Congress record (Wikimedia Commons gives 1890 to 1910); the studio's founders, Henry Maull and John Fox, died in 1914 and 1907, and the Library's record lists no restriction",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/File:Fanny_Bullock_Workman,_three-quarter_length_portrait,_standing,_facing_slightly_left_LCCN97513258.jpg",
+    "attribution": "Maull & Fox, London, about 1890; Library of Congress, Prints and Photographs Division",
+    "attributionUrl": "https://www.loc.gov/item/97513258/",
     "kind": "likeness",
-    "sourcePageUrl": "https://commons.wikimedia.org/wiki/File:Fanny_Bullock_Workman_-_Desgranges_-_btv1b10500759s_(1_of_2).jpg"
+    "sourcePageUrl": "https://commons.wikimedia.org/wiki/File:Fanny_Bullock_Workman,_three-quarter_length_portrait,_standing,_facing_slightly_left_LCCN97513258.jpg"
   },
   "provenance": {
     "createdAt": "2026-11-15T00:00:00Z",

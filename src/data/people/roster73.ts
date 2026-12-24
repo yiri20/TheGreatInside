@@ -395,7 +395,7 @@ const seeds: PersonSeed[] = [
     portrait: {
       url: "/portraits/christina-rossetti-elliott-fry-1895.jpg",
       source: "Photograph of Christina Rossetti, credited beneath the plate 'Photo: Elliott & Fry, Baker Street, W.' and carrying a facsimile of her signature 'Christina G. Rossetti', printed as the unnumbered plate following her entry on p. 24 ('Miss Christina Rossetti') of Cassell's Universal Portrait Gallery (London: Cassell and Company, 1895); University of California Libraries scan on the Internet Archive (item cassellsuniversa00londiala, 2140 x 3242 native page image). The file is a 737 x 1000 pixel greyscale crop of the photograph area only, downscaled from a 1440 x 1955 native crop (not upscaled).",
-      license: "Public domain: photograph by the London studio Elliott & Fry first published in London in 1895 (and published in the United States before 1931); any term for a photograph of that age has long expired in the United Kingdom and the United States; sourced from the 1895 book, not from the National Portrait Gallery, which holds an Elliott & Fry print and applies its own terms to its own reproductions (its pages were bot-walled and not read)",
+      license: "Public domain: photograph by the London studio Elliott & Fry first published in London in 1895 (and published in the United States before 1931); any term for a photograph of that age has long expired in the United Kingdom and the United States; sourced from the 1895 book, not from the National Portrait Gallery, which holds an Elliott & Fry print and applies its own terms to its own reproductions (its pages could not be opened)",
       width: 737,
       height: 1000,
       licenseUrl: "https://creativecommons.org/publicdomain/mark/1.0/",
@@ -1303,7 +1303,7 @@ const seeds: PersonSeed[] = [
     portrait: {
       url: "/portraits/princess-isabel-of-brazil-insley-pacheco.jpg",
       source: "Full-length portrait photograph of Princess Isabel by Joaquim Jose Insley Pacheco (1830-1912), Photographer to the Imperial House, from the Thereza Christina Maria Collection of the National Library of Brazil (collection of Emperor Pedro II, Memory of the World register), shown in the World Digital Library item 'Isabel, Brazilian Princess' (Library of Congress record 2021669217). The print bears Pacheco's embossed studio mark. Cropped to the print (scanner border and colour card removed) and downscaled to 785 x 1000 from the Library of Congress 1956 x 2086 derivative of a 7824 x 8341 master; no upscaling.",
-      license: "Public domain by age: the photographer Pacheco died in 1912, so the life-plus-70-year term ended long ago in Brazil (source country) and in the United States whether the print was published or not. The Library of Congress record states it is unaware of any copyright or other restrictions in the World Digital Library collection; the National Library of Brazil's own item record and reuse terms could not be opened (bot walls).",
+      license: "Public domain by age: the photographer Pacheco died in 1912, so the life-plus-70-year term ended long ago in Brazil (source country) and in the United States whether the print was published or not. The Library of Congress record states it is unaware of any copyright or other restrictions in the World Digital Library collection; the National Library of Brazil's own item record and reuse terms could not be opened.",
       width: 785,
       height: 1000,
       licenseUrl: "https://creativecommons.org/publicdomain/mark/1.0/",

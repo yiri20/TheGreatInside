@@ -803,7 +803,7 @@ const seeds: PersonSeed[] = [
     portrait: {
       url: "/portraits/zaha-hadid-baku-2013.jpg",
       source: "Wikimedia Commons",
-      license: "Free use, copyright holder permission verified by Wikimedia VRT (ticket #2018022210006826)",
+      license: "Free Art License (permission confirmed by Wikimedia volunteers)",
       width: 1268,
       height: 1238,
       licenseUrl: "https://commons.wikimedia.org/wiki/File:Zaha_Hadid_in_Heydar_Aliyev_Cultural_center_in_Baku_nov_2013.jpg",

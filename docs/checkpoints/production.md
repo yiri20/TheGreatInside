@@ -61,11 +61,9 @@ questions, not routine deployment work.
 
 - Google OAuth brand verification (name/logo on consent screen) — not
   required for current scope to function, only for a polished look.
-- Google Search Console property for the new domain — manual step, not
-  yet confirmed done from this repository.
 - Ads/monetization activation, portraits pipeline completion,
   dataset scaling beyond current roster, dynamic Results/Compare OG,
-  web app manifest, custom 404 — all explicitly out of scope until their
+  web app manifest — all explicitly out of scope until their
   own fresh decision.
 
 ## Next recommended step

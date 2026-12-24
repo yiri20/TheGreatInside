@@ -187,6 +187,7 @@ const seeds: PersonSeed[] = [
       licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0",
       attribution: "Joost Evers / Anefo, 10 October 1966",
       kind: "likeness",
+      attributionUrl: "https://commons.wikimedia.org/wiki/File:Ingmar_Bergman_(1966).jpg",
       
     },
     directoryVisible: true,
@@ -271,7 +272,7 @@ const seeds: PersonSeed[] = [
     portrait: {
       url: "/portraits/john-von-neumann-los-alamos-1943.jpg",
       source: "Wikimedia Commons / Los Alamos National Laboratory",
-      license: "Public domain",
+      license: "Free use with attribution (Los Alamos National Laboratory)",
       width: 982,
       height: 1274,
       licenseUrl: "https://commons.wikimedia.org/wiki/File:JohnvonNeumann-LosAlamos.jpg",
@@ -339,6 +340,7 @@ const seeds: PersonSeed[] = [
       licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0",
       attribution: "Marcin Mycielski / European Parliament, June 17, 2009",
       kind: "likeness",
+      attributionUrl: "https://commons.wikimedia.org/wiki/File:Larry_Page_in_the_European_Parliament,_17.06.2009.jpg",
       
     },
     directoryVisible: true,
@@ -378,6 +380,7 @@ const seeds: PersonSeed[] = [
       licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0/",
       attribution: "Steve Lipofsky, Basketballphoto.com, 1997",
       kind: "likeness",
+      attributionUrl: "https://commons.wikimedia.org/wiki/File:Steve_Lipfosky_--_Michael_Jordan_(1997).jpg",
       
     },
     directoryVisible: true,
@@ -466,6 +469,7 @@ const seeds: PersonSeed[] = [
       licenseUrl: "https://creativecommons.org/publicdomain/mark/1.0/",
       attribution: "George Bush Presidential Library and Museum, March 17, 1992",
       kind: "likeness",
+      attributionUrl: "https://commons.wikimedia.org/wiki/File:Sam_Walton_(1992).jpg",
       
     },
     directoryVisible: true,

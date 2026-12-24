@@ -17,6 +17,22 @@ function isLaunchLocale(value: string): value is Locale {
   return (LAUNCH_LOCALES as readonly string[]).includes(value);
 }
 
+/** First path segments that are routes of their own beside `[locale]`. Names
+ *  with a dot (`sitemap.xml`) or a leading underscore (`_next`) are never
+ *  taken for a locale. Guarded by a test that reads `app/`. */
+const ROUTES_WITHOUT_LOCALE = ["api", "auth", "opengraph-image"];
+
+/**
+ * True for `/people` or `/fr-FR`: the `[locale]` route would match, but the
+ * first segment is not a launch locale. Rejecting that inside the route shows
+ * the framework's bare 404, so `proxy.ts` sends these to our own.
+ */
+export function namesNoLaunchLocale(pathname: string): boolean {
+  const first = pathname.split("/")[1] ?? "";
+  if (first === "" || first.startsWith("_") || first.includes(".")) return false;
+  return !isLaunchLocale(first) && !ROUTES_WITHOUT_LOCALE.includes(first);
+}
+
 function primarySubtag(tag: string): string {
   return tag.split("-")[0]!.toLowerCase();
 }

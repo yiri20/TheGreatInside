@@ -214,7 +214,7 @@ const seeds: PersonSeed[] = [
     externalIdentity: { wikidataId: "Q7371" },
     portrait: {
       url: "/portraits/federico-fellini-albertin-1965.jpg",
-      source: "Wikimedia Commons, from the Library of Congress New York World-Telegram and Sun Collection (resized derivative of the original photograph)",
+      source: "Wikimedia Commons, from the Library of Congress New York World-Telegram and Sun Collection (resized of the original photograph)",
       license: "No known copyright restrictions (Library of Congress staff-photographer collection; reproduction rights transferred to the Library of Congress by Instrument of Gift)",
       width: 1600,
       height: 1311,
