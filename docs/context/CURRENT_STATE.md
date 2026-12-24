@@ -5,18 +5,18 @@ figures here. Re-run the tool if a task depends on an exact number. Overwrite
 values in this file; do not append session notes (history goes to
 `docs/archive/` or `docs/checkpoints/`).
 
-Last verified: **2026-12-23**, on `main` at `1c431ee`.
+Last verified: **2026-12-24**, on `main` at `800d70a`.
 
 ## Production
 
 - `main` is production. Vercel deploys it automatically to
   `https://thegreatinside.com`.
-- Latest checked app release: launch readiness (PR #105, merge `1c431ee`;
-  `docs/checkpoints/launch-readiness.md`). Before it: anonymous daily counts
-  (PR #104) and UX Phase 1 and the match-first Results order (PRs #101, #103;
-  `docs/checkpoints/ux-phase-1.md`). Latest roster: Roster74 (PR #91, `139cbed`).
-- Content and beta readiness (Phase 3B) is on `fix/content-beta-readiness`, not
-  merged (`docs/checkpoints/content-beta-readiness.md`).
+- Latest checked app release: content and beta readiness (PR #106, merge
+  `800d70a`, live 2026-12-24 06:59 UTC; `docs/checkpoints/content-beta-readiness.md`).
+  Before it: launch readiness (PR #105, `1c431ee`), anonymous daily counts (PR
+  #104, `3a630ec`), UX Phase 1 and the match-first Results order (PRs #101,
+  #103). Latest roster: Roster74 (PR #91, `139cbed`).
+- Beta: set up on 2026-12-24, no invitations sent yet (`docs/checkpoints/beta-round-1.md`).
 - **Standing merge blocker: none.** (The former one, mobile quiz Likert
   wrapping, is fixed and guarded by `e2e/quizLikert.spec.ts`.)
 
@@ -65,13 +65,14 @@ Owner's decisions:
   (`docs/reference/anonymous-counts.md`). First reading after four weeks or 100
   quiz starts, whichever is later. Vercel Web Analytics (PRs #27, #48) was
   closed unmerged by owner decision.
-- Vercel Deployment Storage read 7.71 of 10 GB on 2026-12-23, before later
-  builds of about 0.62 GB each.
+- Vercel Deployment Storage read 7.71 of 10 GB on 2026-12-23, before four later
+  builds of about 0.62 GB each. Read it again before the next push.
 
 Known debt and limits:
 
 - One dead source link has no known copy (Pablo Neruda, ASK Rare Books).
-- Safari and a real sign-in, save and delete have not been tested.
+- Safari and a real sign-in, save and delete have not been tested. Android was
+  checked only on a virtual phone (`docs/checkpoints/beta-round-1.md`).
 - No Oceania region value exists, which blocks Oceania nationals.
 - Results' match explorer does not keep filters in the URL.
 - The Directory's full list takes longer to finish redrawing than before
@@ -123,7 +124,7 @@ its scores are in production.
 
 ## Test baseline
 
-2026-12-23, on `fix/content-beta-readiness`:
+2026-12-23, on `fix/content-beta-readiness` (merged as `800d70a`):
 
 - `tsc --noEmit` clean; Vitest **11,638 / 11,638** (114 files).
 - `next build --webpack` clean, 2,047 static pages.
