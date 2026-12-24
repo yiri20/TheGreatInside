@@ -42,7 +42,7 @@ const CONTACT_EMAIL = "thegreatinside.web@gmail.com";
 export const PRIVACY_POLICY: Record<"en-US" | "ko-KR", LegalDocument> = {
   "en-US": {
     title: "Privacy Policy",
-    lastUpdated: "Last updated: December 23, 2026",
+    lastUpdated: "Last updated: December 24, 2026",
     intro: [
       `The Great Inside ("the site," "we," "us") is a small, independent project that lets you take a quiz and compare your answers to historical and contemporary people using a deterministic algorithm — no AI generates your results. This page explains, in plain language, what information the site actually collects, stores, and shares, based on how the product works today.`,
       `Questions about this policy, or a request about your data: ${CONTACT_EMAIL}`,
@@ -51,7 +51,7 @@ export const PRIVACY_POLICY: Record<"en-US" | "ko-KR", LegalDocument> = {
       {
         heading: "Using the quiz without an account",
         paragraphs: [
-          "You can take the quiz and view your results without ever creating an account or signing in. Your in-progress answers are saved only in your own browser, so you can leave and come back without losing progress. Your answers are not sent to our servers while you're taking the quiz; we only count which section is reached (see \"Anonymous counts\").",
+          "You can take the quiz and view your results without ever creating an account or signing in. Your in-progress answers are saved only in your own browser, so you can leave and come back without losing progress. Your answers are not sent to our servers while you're taking the quiz. Separately, we add to a few anonymous totals, such as how many quizzes were started, reached each section, were continued later or were finished; those totals never include your answers (see \"Anonymous usage counts\").",
           "Your finished result lives entirely in a link — a URL containing a token that encodes your answers. The Great Inside recomputes your results from that token every time the page loads; we do not store anonymous results in our database. Anyone who has that link can view that result, so treat it the way you'd treat any link you don't want strangers to see — the same thing is disclosed next to the Share button on your results page.",
         ],
       },
@@ -67,14 +67,14 @@ export const PRIVACY_POLICY: Record<"en-US" | "ko-KR", LegalDocument> = {
         paragraphs: [
           "When a result is saved to your account, our database stores: an internal account identifier (not your email or name); the same result token used in your results link; the date and time you completed the quiz; a frozen snapshot of your results page — the same trait scores, comparisons, and matches you already saw, kept so it stays accurate even if we later improve our matching methodology; and version information about the quiz and scoring methodology used, so we can tell which version of the site produced your result.",
           "This data is protected by database-level access rules restricting it to your account only — enforced by the database itself, not just our application code.",
-          "We do not sell, rent, or share this data with advertisers or data brokers. The Great Inside uses no third-party analytics, no advertising network, and no behavioral profiling. We keep only our own anonymous daily totals.",
+          "We do not sell, rent, or share this data with advertisers or data brokers. The Great Inside uses no third-party analytics, no advertising network, and no behavioral profiling. To understand how the site is used, we keep only anonymous daily totals, and these are separate from the results saved to your account (see \"Anonymous usage counts\").",
         ],
       },
       {
-        heading: "Anonymous counts",
+        heading: "Anonymous usage counts",
         paragraphs: [
-          "To learn where the site is confusing, we count a few actions: how a visit starts, opening and starting the quiz, reaching each of its six sections, finishing it, and using the explorer, comparisons and sharing. We also count visits from a browser that already holds a result. Each action adds one to a total for that day, split only by language and by whether the browser window is phone-width or wider. We look at the width of the window, not at which device you use.",
-          "We do not store your answers, your result or its link, who you matched with or looked at, your IP address, or anything that identifies you. The totals are kept in our own database and are not shared with anyone. If your browser sends a Global Privacy Control or Do Not Track signal, we count nothing.",
+          "To learn where the site is confusing, we count a few actions: the kind of page a visit starts on; opening, starting, continuing and finishing the quiz, and reaching each of its sections; using the areas of the results page, its explorer, and the profiles and comparisons opened from it; pressing a share button; and going on to the quiz from a result someone shared. We also count visits from a browser that already holds a result. Each action adds one to a total for that day, split only by language and by whether the browser window is phone-width or wider. We look at the width of the window, not at which device you use.",
+          "These counts do not include your answers, your result or its link, who you matched with or looked at, your IP address, or anything else that identifies you. For usage counting, the daily totals are all we keep; they are stored in our own database and are not shared with anyone. If your browser sends a Global Privacy Control or Do Not Track signal, we count nothing. This section is only about counting: what your browser holds, what a results link contains and what is saved when you sign in are described in the other sections.",
         ],
       },
       {
@@ -125,7 +125,7 @@ export const PRIVACY_POLICY: Record<"en-US" | "ko-KR", LegalDocument> = {
   },
   "ko-KR": {
     title: "개인정보처리방침",
-    lastUpdated: "최종 업데이트: 2026년 12월 23일",
+    lastUpdated: "최종 업데이트: 2026년 12월 24일",
     intro: [
       `The Great Inside("이 사이트", "저희")는 설문에 답하면 결정론적 알고리즘으로 여러분의 답변을 역사 속 인물 및 동시대 인물들과 비교해 주는 작은 독립 프로젝트입니다. 결과를 만드는 과정에는 AI가 사용되지 않습니다. 이 페이지는 현재 서비스가 실제로 어떤 정보를 수집·저장·공유하는지 쉬운 말로 설명합니다.`,
       `이 방침에 대한 문의나 개인정보 관련 요청: ${CONTACT_EMAIL}`,
@@ -134,7 +134,7 @@ export const PRIVACY_POLICY: Record<"en-US" | "ko-KR", LegalDocument> = {
       {
         heading: "계정 없이 설문 이용하기",
         paragraphs: [
-          "계정을 만들거나 로그인하지 않고도 설문에 참여하고 결과를 볼 수 있습니다. 진행 중인 답변은 여러분의 브라우저에만 저장되므로, 페이지를 벗어났다가 다시 돌아와도 진행 상황이 남아 있습니다. 설문을 진행하는 동안 답변은 저희 서버로 전송되지 않으며, 어느 섹션에 도달했는지만 셉니다(\"익명 집계\" 참고).",
+          "계정을 만들거나 로그인하지 않고도 설문에 참여하고 결과를 볼 수 있습니다. 진행 중인 답변은 여러분의 브라우저에만 저장되므로, 페이지를 벗어났다가 다시 돌아와도 진행 상황이 남아 있습니다. 설문을 진행하는 동안 답변은 저희 서버로 전송되지 않습니다. 이와 별도로 설문을 시작하거나 각 섹션에 도달하거나 이어서 하거나 완료한 횟수 등을 익명 합계로 세지만, 이 합계에 답변은 포함되지 않습니다(\"익명 이용 집계\" 참고).",
           "완료된 결과는 전적으로 링크(답변을 인코딩한 토큰이 담긴 URL) 안에 존재합니다. The Great Inside는 페이지를 불러올 때마다 이 토큰으로 결과를 다시 계산할 뿐, 익명 결과를 데이터베이스에 저장하지 않습니다. 이 링크를 가진 사람은 누구나 해당 결과를 볼 수 있으므로, 낯선 사람에게 보이고 싶지 않은 링크를 다루듯 취급해 주세요 — 결과 페이지의 공유 버튼 옆에도 같은 안내가 표시됩니다.",
         ],
       },
@@ -150,14 +150,14 @@ export const PRIVACY_POLICY: Record<"en-US" | "ko-KR", LegalDocument> = {
         paragraphs: [
           "결과가 계정에 저장되면 데이터베이스에는 다음이 저장됩니다: 내부 계정 식별자(이메일이나 이름이 아님), 결과 링크에 사용된 것과 동일한 결과 토큰, 설문을 완료한 날짜와 시간, 이미 화면에서 보신 특성 점수·비교·매칭 결과를 그대로 얼려둔 스냅샷(추후 매칭 방식을 개선하더라도 당시 결과가 정확하게 유지되도록), 그리고 어떤 버전의 설문·채점 방식으로 만들어진 결과인지 알 수 있는 버전 정보입니다.",
           "이 데이터는 계정 소유자만 접근할 수 있도록 데이터베이스 자체에 적용된 접근 규칙으로 보호됩니다 — 애플리케이션 코드뿐 아니라 데이터베이스 계층에서도 강제됩니다.",
-          "저희는 이 데이터를 광고주나 데이터 브로커에게 판매·대여·공유하지 않습니다. The Great Inside는 제3자 분석 도구, 광고 네트워크, 행동 프로파일링을 사용하지 않습니다. 자체적으로 집계한 익명 일별 합계만 보관합니다.",
+          "저희는 이 데이터를 광고주나 데이터 브로커에게 판매·대여·공유하지 않습니다. The Great Inside는 제3자 분석 도구, 광고 네트워크, 행동 프로파일링을 사용하지 않습니다. 사이트가 어떻게 이용되는지 파악하기 위해 보관하는 것은 익명 일별 합계뿐이며, 이는 계정에 저장된 결과와는 별개입니다(\"익명 이용 집계\" 참고).",
         ],
       },
       {
-        heading: "익명 집계",
+        heading: "익명 이용 집계",
         paragraphs: [
-          "사이트의 어느 부분이 불편한지 알기 위해 몇 가지 행동의 횟수를 셉니다. 방문이 시작된 페이지 유형, 설문 열기와 시작, 여섯 개 섹션 각각에 도달한 횟수, 설문 완료, 그리고 탐색·비교·공유 기능의 사용입니다. 이전 결과가 남아 있는 브라우저로 다시 방문한 횟수도 셉니다. 각 행동은 그날의 합계에 1을 더할 뿐이며, 합계는 언어와 브라우저 창의 너비(휴대전화 너비 또는 그보다 넓은 너비)로만 나뉩니다. 창의 너비만 확인하며 어떤 기기인지는 확인하지 않습니다.",
-          "답변, 결과와 결과 링크, 매칭되거나 살펴본 인물, IP 주소, 그 밖에 본인을 식별할 수 있는 정보는 저장하지 않습니다. 합계는 자체 데이터베이스에 보관하며 누구와도 공유하지 않습니다. 브라우저가 Global Privacy Control 또는 Do Not Track 신호를 보내면 아무것도 세지 않습니다.",
+          "사이트의 어느 부분이 불편한지 알기 위해 몇 가지 행동의 횟수를 셉니다. 방문이 시작된 페이지의 유형, 설문을 열거나 시작하거나 이어서 하거나 완료한 횟수와 각 섹션에 도달한 횟수, 결과 페이지의 각 영역과 탐색 기능의 사용, 결과 페이지에서 연 프로필과 비교, 공유 버튼 누르기, 그리고 다른 사람이 공유한 결과를 보고 설문으로 이동한 횟수입니다. 이전 결과가 남아 있는 브라우저로 다시 방문한 횟수도 셉니다. 각 행동은 그날의 합계에 1을 더할 뿐이며, 합계는 언어와 브라우저 창의 너비(휴대전화 너비 또는 그보다 넓은 너비)로만 나뉩니다. 창의 너비만 확인하며 어떤 기기인지는 확인하지 않습니다.",
+          "이 집계에는 답변, 결과와 결과 링크, 매칭되거나 살펴본 인물, IP 주소, 그 밖에 본인을 식별할 수 있는 정보가 포함되지 않습니다. 이용 집계를 위해 보관하는 것은 일별 합계뿐이며, 자체 데이터베이스에 보관하고 누구와도 공유하지 않습니다. 브라우저가 Global Privacy Control 또는 Do Not Track 신호를 보내면 아무것도 세지 않습니다. 이 항목은 집계에 관한 설명입니다. 브라우저에 남는 정보, 결과 링크에 담기는 정보, 로그인했을 때 저장되는 정보는 다른 항목에서 설명합니다.",
         ],
       },
       {

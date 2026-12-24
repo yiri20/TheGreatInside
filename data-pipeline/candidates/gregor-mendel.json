@@ -149,16 +149,18 @@
   "doNotCopyKeys": [],
   "portrait": {
     "status": "found",
-    "url": "/portraits/gregor-mendel-1862.jpg",
-    "width": 1000,
-    "height": 1357,
-    "source": "Wikimedia Commons (pre-1931 photograph, unknown author)",
-    "license": "PD-US (pre-1931 publication)",
-    "creator": "unknown",
-    "date": "c. 1862",
+    "url": "/portraits/gregor-mendel-bateson-1902.jpg",
+    "width": 960,
+    "height": 1280,
+    "source": "Frontispiece of W. Bateson, Mendel's Principles of Heredity, 1902",
+    "license": "Public domain (published in 1902, photographer not named; Mendel died in 1884)",
+    "creator": "Unknown photographer",
+    "date": "before 1884; printed 1902",
     "kind": "likeness",
-    "sourcePageUrl": "https://commons.wikimedia.org/wiki/File:Gregor_Mendel_2.jpg",
-    "attribution": "Unknown photographer, c. 1862"
+    "sourcePageUrl": "https://commons.wikimedia.org/wiki/File:Gregor_Mendel_Monk.jpg",
+    "attribution": "Unknown photographer; printed in William Bateson's 1902 book (cropped)",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "attributionUrl": "https://commons.wikimedia.org/wiki/File:Gregor_Mendel_Monk.jpg"
   },
   "provenance": {
     "createdAt": "2026-08-19T00:00:00Z",
