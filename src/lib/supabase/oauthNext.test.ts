@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { buildOAuthReturnPath } from "./oauthNext.js";
+import { buildOAuthReturnPath, safeOAuthReturnPath } from "./oauthNext.js";
 
 describe("buildOAuthReturnPath", () => {
   it("preserves the locale-bearing pathname and the full query string through the OAuth round-trip", () => {
@@ -26,5 +26,27 @@ describe("buildOAuthReturnPath", () => {
 
   it("preserves exact locale for GoogleSignInCta's return path from /account itself (signed-out inline CTA, Phase 10C post-E2E)", () => {
     expect(buildOAuthReturnPath("/en-US/account", "")).toBe("/en-US/account");
+  });
+});
+
+describe("safeOAuthReturnPath", () => {
+  const origin = "https://example.test";
+
+  it("returns the visitor to the page they came from, query string included", () => {
+    const path = "/ko-KR/results?r=quiz_v2.abcd";
+    expect(safeOAuthReturnPath(encodeURIComponent(path), origin)).toBe(path);
+    expect(safeOAuthReturnPath("/en-US/account", origin)).toBe("/en-US/account");
+  });
+
+  it.each(["//evil.test", "/\\evil.test", "/\t/evil.test", "https://evil.test", "evil.test", "javascript:alert(1)"])(
+    "never leaves the site for %j",
+    (value) => {
+      expect(safeOAuthReturnPath(encodeURIComponent(value), origin)).toBe("/");
+    },
+  );
+
+  it("falls back to the home page when the value is missing or cannot be decoded", () => {
+    expect(safeOAuthReturnPath(undefined, origin)).toBe("/");
+    expect(safeOAuthReturnPath("%E0%A4%A", origin)).toBe("/");
   });
 });

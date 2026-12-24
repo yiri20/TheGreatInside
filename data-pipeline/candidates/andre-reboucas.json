@@ -199,18 +199,18 @@
   },
   "portrait": {
     "status": "found",
-    "url": "/portraits/andre-reboucas-unknown-1927.jpg",
-    "width": 706,
-    "height": 940,
-    "source": "Unsigned pen drawing printed with the caption 'André Rebouças' on a plate of four captioned portraits in Oliveira Lima, O Imperio Brazileiro, 1822-1889 (São Paulo: Comp. Melhoramentos de São Paulo, 1927), University of Texas at Austin library copy scanned by the Internet Archive (item oimperiobrazilei0000oliv, image 140). The file is a crop of the 1880 x 3057 pixel page image to the drawing's ruled frame (706 x 940), not resized and not upscaled.",
-    "license": "Public domain by age: unsigned illustration in a book published in Brazil in 1927 (before 1931, so public domain in the United States; the Brazilian term for an anonymous work has expired); the scan's item record states no rights restriction",
+    "url": "/portraits/andre-reboucas-bernardelli.jpg",
+    "width": 600,
+    "height": 800,
+    "source": "Oil painting of André Rebouças by Rodolfo Bernardelli, Museu Histórico Nacional, Rio de Janeiro; reproduced in the museum's published catalogue and taken from Wikimedia Commons (862 x 1128 pixels), cropped from the oval canvas to 600 x 800, not enlarged",
+    "license": "Public domain (painted in the 1880s or 1890s; the artist died in 1931)",
     "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
-    "attribution": "Unsigned drawing, a later depiction printed in 1927 after his death and not a documented lifetime likeness; plate in Oliveira Lima, O Imperio Brazileiro (Comp. Melhoramentos de São Paulo, 1927); scan: Internet Archive, University of Texas at Austin copy (cropped).",
-    "attributionUrl": "https://archive.org/details/oimperiobrazilei0000oliv",
-    "creator": "Unknown artist",
-    "date": "printed 1927; date of the drawing unknown",
+    "attribution": "Rodolfo Bernardelli, late 19th century (cropped from the oval painting)",
+    "attributionUrl": "https://commons.wikimedia.org/wiki/File:Rodolfo_Bernardelli_-_Retrato_de_Andr%C3%A9_Rebou%C3%A7as.jpg",
+    "creator": "Rodolfo Bernardelli (1852-1931)",
+    "date": "1897 on Wikimedia Commons; about 1885 on Google Arts & Culture",
     "kind": "historical_depiction",
-    "sourcePageUrl": "https://archive.org/details/oimperiobrazilei0000oliv"
+    "sourcePageUrl": "https://commons.wikimedia.org/wiki/File:Rodolfo_Bernardelli_-_Retrato_de_Andr%C3%A9_Rebou%C3%A7as.jpg"
   },
   "provenance": {
     "createdAt": "2026-11-30T00:00:00Z",

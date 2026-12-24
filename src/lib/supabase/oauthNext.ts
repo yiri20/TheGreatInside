@@ -18,3 +18,21 @@ export const OAUTH_NEXT_COOKIE = "tgi_oauth_next";
 export function buildOAuthReturnPath(pathname: string, search: string): string {
   return `${pathname}${search}`;
 }
+
+/**
+ * Reads the cookie back after sign-in. Only a path on this site is accepted:
+ * a missing, unreadable or off-site value falls back to the home page. The
+ * origin check matters because browsers read `/\host` and `/<tab>/host` the
+ * same way as `//host`, which a plain prefix test lets through.
+ */
+export function safeOAuthReturnPath(raw: string | undefined, origin: string): string {
+  if (!raw) return "/";
+  try {
+    const path = decodeURIComponent(raw);
+    if (!path.startsWith("/")) return "/";
+    const url = new URL(path, origin);
+    return url.origin === new URL(origin).origin ? `${url.pathname}${url.search}${url.hash}` : "/";
+  } catch {
+    return "/";
+  }
+}

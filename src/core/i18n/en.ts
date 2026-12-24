@@ -162,9 +162,9 @@ export const en = {
   "result.profile_match.explainer":
     "Profile Match represents similarity across the traits measured by The Great Inside. It is not a psychological diagnosis or a prediction of future success.",
   "result.greatness.explainer":
-    "Greatness Potential is an entertainment-oriented profile score based on patterns found across The Great Inside dataset. It is not a prediction of future success.",
+    "Greatness Potential is an entertainment-oriented profile score based on patterns found across the people in The Great Inside. It is not a prediction of future success.",
   "result.greatness.how":
-    "This score measures how your trait pattern aligns with multiple achievement patterns found in The Great Inside dataset.",
+    "This score measures how your trait pattern aligns with multiple achievement patterns found among the people in The Great Inside.",
   "result.match.how":
     "We compare your questionnaire-derived trait profile with the same set of measured traits assigned to each person in our database. Traits with stronger supporting evidence carry more weight.",
   "result.confidence.explainer":
@@ -239,13 +239,13 @@ export const en = {
 
   "archetype_result.strong_match.body": "Your profile aligns closely with your closest match.",
   "archetype_result.distinctive_profile.body":
-    "Your particular combination of traits is relatively unusual in this dataset — that is worth noticing on its own, even before any single match.",
+    "Your particular combination of traits is relatively unusual among the people here — that is worth noticing on its own, even before any single match.",
   "archetype_result.cross_field_match.body":
     "Your closest match built a life in a different world than you might expect.",
   "archetype_result.balanced_profile.body":
     "Your traits spread broadly rather than clustering tightly around one strong pattern.",
   "archetype_result.unusual_combination.body":
-    "Your profile doesn't cluster tightly around any one person in this dataset — which is its own kind of interesting result.",
+    "Your profile doesn't cluster tightly around any one person here — which is its own kind of interesting result.",
 
   /* --------------------------------------------------- Phase 6: results UI */
   "site.name": "The Great Inside",
@@ -324,7 +324,7 @@ export const en = {
     "No part of this process uses generative AI. Every number below is produced by a fixed, repeatable calculation.",
   "results.method.step1": "Your answers are converted into scores across 34 measured traits.",
   "results.method.step2":
-    "That trait profile is compared against the same 34 traits recorded for each person in the dataset.",
+    "That trait profile is compared against the same 34 traits recorded for each person on the site.",
   "results.method.step3":
     "Similarity considers the overall pattern of your traits, your general level, and how much you vary — not just how many traits happen to line up.",
   "results.method.step4":

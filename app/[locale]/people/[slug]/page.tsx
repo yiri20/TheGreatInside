@@ -6,6 +6,7 @@ import { editorialText } from "@core/i18n/editorial";
 import { localizedAlternates } from "@lib/seo";
 import { siteUrl } from "@lib/env";
 import { SEED_PEOPLE } from "@data/people/seed";
+import { sourceCitation } from "@core/people/sourceCitation";
 import { traitConstellation, type ConstellationTrait } from "@core/interpretation/constellation";
 import { personTraitExplanationItem } from "@core/interpretation/traitExplanation";
 import type { AttributeId } from "@core/attributes/attributes";
@@ -535,10 +536,10 @@ export default async function PersonPage({ params }: { params: Promise<PageParam
                     <li key={source.id}>
                       {source.url ? (
                         <a href={source.url} target="_blank" rel="noreferrer">
-                          {source.title}
+                          {sourceCitation(person.slug, source)}
                         </a>
                       ) : (
-                        source.title
+                        sourceCitation(person.slug, source)
                       )}
                     </li>
                   ))}

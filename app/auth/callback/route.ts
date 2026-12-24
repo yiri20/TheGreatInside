@@ -42,16 +42,7 @@
 import { NextResponse } from "next/server";
 import { cookies } from "next/headers";
 import { createClient } from "@lib/supabase/server";
-import { OAUTH_NEXT_COOKIE } from "@lib/supabase/oauthNext";
-
-/** Only ever a same-origin relative path — never follows a value that
- *  could redirect off this site (open-redirect guard). Applied the same
- *  way regardless of whether the raw value came from a cookie or (in the
- *  past) a query param. */
-function safeNextPath(next: string | undefined): string {
-  if (!next || !next.startsWith("/") || next.startsWith("//")) return "/";
-  return next;
-}
+import { OAUTH_NEXT_COOKIE, safeOAuthReturnPath } from "@lib/supabase/oauthNext";
 
 function withAuthError(origin: string, path: string, reason: string): string {
   const url = new URL(path, origin);
@@ -72,8 +63,7 @@ export async function GET(request: Request): Promise<NextResponse> {
   const providerErrorCode = searchParams.get("error_code") ?? searchParams.get("error");
 
   const cookieStore = await cookies();
-  const rawNext = cookieStore.get(OAUTH_NEXT_COOKIE)?.value;
-  const next = safeNextPath(rawNext ? decodeURIComponent(rawNext) : undefined);
+  const next = safeOAuthReturnPath(cookieStore.get(OAUTH_NEXT_COOKIE)?.value, origin);
 
   function redirectAndClear(url: string): NextResponse {
     const response = NextResponse.redirect(url);

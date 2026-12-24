@@ -54,8 +54,8 @@ const CANDIDATES = [
   },
   {
     slug: "hypatia",
-    portraitUrl: "/portraits/hypatia-engraving-1850.jpg",
-    attributionSnippet: "1850",
+    portraitUrl: "/portraits/hypatia-gaspard-1908.jpg",
+    attributionSnippet: "Jules Maurice Gaspard, 1908",
     achievementSnippetEn: "Neoplatonist",
     koName: "히파티아",
     koAchievementSnippet: "신플라톤주의",
@@ -82,8 +82,8 @@ const CANDIDATES = [
   },
   {
     slug: "omar-khayyam",
-    portraitUrl: "/portraits/omar-khayyam-venediktov.jpg",
-    attributionSnippet: "Venediktov",
+    portraitUrl: "/portraits/omar-khayyam-hanscom-1905.jpg",
+    attributionSnippet: "Adelaide Hanscom, 1905",
     achievementSnippetEn: "cubic",
     koName: "오마르 하이얌",
     koAchievementSnippet: "삼차방정식",

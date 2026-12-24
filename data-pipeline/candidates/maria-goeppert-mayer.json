@@ -147,15 +147,17 @@
   },
   "portrait": {
     "status": "found",
-    "url": "/portraits/maria-goeppert-mayer-nobel-1963.jpg",
-    "width": 280,
-    "height": 396,
-    "source": "Nobel Foundation (official 1963 Nobel Prize photograph)",
-    "license": "PD-Sweden",
-    "attribution": "Nobel Foundation",
-    "creator": "Nobel Foundation",
-    "date": "1963",
+    "url": "/portraits/maria-goeppert-mayer-doe.jpg",
+    "width": 960,
+    "height": 1280,
+    "source": "U.S. Department of Energy, photograph HD.3A.050",
+    "license": "Public domain (work of the U.S. federal government)",
+    "attribution": "U.S. Department of Energy, undated (cropped)",
+    "creator": "U.S. Department of Energy",
+    "date": "undated",
     "kind": "likeness",
-    "sourcePageUrl": "https://commons.wikimedia.org/wiki/File:Maria_Goeppert-Mayer.jpg"
+    "sourcePageUrl": "https://commons.wikimedia.org/wiki/File:Maria_Goeppert-Mayer_portrait.jpg",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "attributionUrl": "https://commons.wikimedia.org/wiki/File:Maria_Goeppert-Mayer_portrait.jpg"
   }
 }

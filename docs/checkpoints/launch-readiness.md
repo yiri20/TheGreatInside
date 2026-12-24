@@ -35,12 +35,11 @@ portrait and editorial fields are left out. Counts stay 1011 / 1010 / 114.
 - **Before any monetization**: 20 portraits come from Gallica. No replacement was found for Alice
   Milliat or Florence Mills.
 - 30 portraits claim public domain in the United States only; 16 say "presumed" or "treated as".
-- 343 source titles on 254 profiles still hold research notes ("not used for any scored row",
-  "returned HTTP 403").
-- 13 of 2,450 sampled external source links are dead.
+- Research notes in source titles, 13 dead source links and a Firefox check: done in
+  `content-beta-readiness.md`.
 - `x-default` points to `/` on every page, by an earlier decision; for profiles the English page
   would fit better.
 - Search Console (read 2026-12-23): 863 pages indexed, 1,005 crawled and not indexed, 290 found and
   not crawled. No technical block was found.
-- No physical phone, Safari, Firefox or screen reader was used. Sign-in, saving and deletion were
+- No physical phone, Safari or screen reader was used. Sign-in, saving and deletion were
   not exercised.

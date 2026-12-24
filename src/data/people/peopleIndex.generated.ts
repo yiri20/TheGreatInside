@@ -4065,7 +4065,7 @@ const PEOPLE_INDEX_PART_1: readonly PersonIndexEntry[] = [
     isDirectoryVisible: true,
     overallProfileConfidence: 0.46950000000000003,
     attributes: [["analytical_rigor", 74, 0.58, "advantage"], ["curiosity", 70, 0.52, "advantage"], ["leadership_drive", 72, 0.55, "advantage"], ["persuasiveness", 68, 0.52, "advantage"], ["social_assertiveness", 65, 0.5, "advantage"], ["independent_thinking", 70, 0.52, "advantage"], ["risk_tolerance", 66, 0.48, "risk"], ["mastery_orientation", 62, 0.45, "advantage"], ["collaboration", 60, 0.48, "advantage"], ["conflict_tolerance", 58, 0.45, "risk"], ["cross_domain_range", 68, 0.5, "advantage"], ["creative_originality", 58, 0.42, "neutral"], ["experimentation", 55, 0.4, "neutral"], ["systems_abstraction", 60, 0.45, "advantage"], ["persistence", 60, 0.45, "advantage"], ["autonomy_need", 62, 0.46, "advantage"], ["discipline", 58, 0.42, "advantage"], ["detail_orientation", 52, 0.4, "neutral"], ["planning_orientation", 60, 0.44, "advantage"], ["perfectionism", 55, 0.4, "neutral"]],
-    portraitUrl: "/portraits/hypatia-engraving-1850.jpg",
+    portraitUrl: "/portraits/hypatia-gaspard-1908.jpg",
   },
   {
     id: "p_jean_francois_champollion",
@@ -4212,7 +4212,7 @@ const PEOPLE_INDEX_PART_1: readonly PersonIndexEntry[] = [
     isDirectoryVisible: true,
     overallProfileConfidence: 0.48200000000000004,
     attributes: [["cross_domain_range", 84, 0.65, "advantage"], ["systems_abstraction", 82, 0.65, "advantage"], ["analytical_rigor", 78, 0.65, "advantage"], ["creative_originality", 76, 0.65, "advantage"], ["detail_orientation", 72, 0.65, "advantage"], ["impact_motivation", 62, 0.44, "advantage"], ["curiosity", 68, 0.48, "advantage"], ["independent_thinking", 66, 0.46, "advantage"], ["mastery_orientation", 64, 0.45, "advantage"], ["discipline", 58, 0.42, "neutral"], ["achievement_drive", 55, 0.4, "neutral"], ["collaboration", 58, 0.42, "neutral"], ["leadership_drive", 58, 0.42, "neutral"], ["deep_focus", 60, 0.42, "neutral"], ["planning_orientation", 60, 0.44, "advantage"], ["risk_tolerance", 55, 0.4, "neutral"], ["adaptability", 56, 0.4, "neutral"], ["conflict_tolerance", 54, 0.4, "neutral"], ["opportunity_sensing", 60, 0.42, "advantage"], ["persistence", 58, 0.42, "neutral"]],
-    portraitUrl: "/portraits/omar-khayyam-venediktov.jpg",
+    portraitUrl: "/portraits/omar-khayyam-hanscom-1905.jpg",
   },
   {
     id: "p_paul_erdos",
@@ -4380,7 +4380,7 @@ const PEOPLE_INDEX_PART_1: readonly PersonIndexEntry[] = [
     isDirectoryVisible: true,
     overallProfileConfidence: 0.5299999999999999,
     attributes: [["analytical_rigor", 92, 0.6, "advantage"], ["detail_orientation", 88, 0.55, "advantage"], ["persistence", 82, 0.72, "advantage"], ["conflict_tolerance", 80, 0.72, "advantage"], ["independent_thinking", 78, 0.68, "advantage"], ["discipline", 74, 0.62, "advantage"], ["leadership_drive", 65, 0.55, "neutral"], ["curiosity", 64, 0.48, "advantage"], ["adaptability", 62, 0.42, "neutral"], ["collaboration", 52, 0.35, "neutral"], ["planning_orientation", 58, 0.35, "neutral"], ["social_assertiveness", 40, 0.32, "neutral"]],
-    portraitUrl: "/portraits/gregor-mendel-1862.jpg",
+    portraitUrl: "/portraits/gregor-mendel-bateson-1902.jpg",
   },
   {
     id: "p_homi_bhabha",
@@ -4464,7 +4464,7 @@ const PEOPLE_INDEX_PART_1: readonly PersonIndexEntry[] = [
     isDirectoryVisible: true,
     overallProfileConfidence: 0.48,
     attributes: [["persistence", 82, 0.58, "advantage"], ["intuitive_synthesis", 88, 0.6, "advantage"], ["curiosity", 65, 0.45, "advantage"], ["adaptability", 78, 0.52, "advantage"], ["risk_tolerance", 55, 0.42, "dual_edged"], ["independent_thinking", 70, 0.48, "advantage"], ["discipline", 60, 0.42, "advantage"], ["achievement_drive", 75, 0.5, "advantage"], ["social_assertiveness", 50, 0.38, "neutral"], ["cross_domain_range", 62, 0.45, "advantage"]],
-    portraitUrl: "/portraits/maria-goeppert-mayer-nobel-1963.jpg",
+    portraitUrl: "/portraits/maria-goeppert-mayer-doe.jpg",
   },
   {
     id: "p_michael_faraday",
@@ -4548,7 +4548,7 @@ const PEOPLE_INDEX_PART_1: readonly PersonIndexEntry[] = [
     isDirectoryVisible: true,
     overallProfileConfidence: 0.512,
     attributes: [["analytical_rigor", 88, 0.65, "advantage"], ["resourcefulness", 78, 0.62, "advantage"], ["persistence", 76, 0.65, "advantage"], ["conflict_tolerance", 72, 0.58, "advantage"], ["achievement_drive", 74, 0.55, "advantage"], ["cross_domain_range", 68, 0.5, "advantage"], ["collaboration", 68, 0.52, "advantage"], ["risk_tolerance", 62, 0.38, "advantage"], ["opportunity_sensing", 58, 0.35, "neutral"], ["curiosity", 55, 0.32, "neutral"]],
-    portraitUrl: "/portraits/sofia-kovalevskaya-1888.jpg",
+    portraitUrl: "/portraits/sofia-kovalevskaya-1895.jpg",
   },
   {
     id: "p_taha_hussein",
@@ -18838,7 +18838,7 @@ const PEOPLE_INDEX_PART_4: readonly PersonIndexEntry[] = [
     isDirectoryVisible: true,
     overallProfileConfidence: 0.506923076923077,
     attributes: [["proactive_agency", 78, 0.68, "advantage"], ["impact_motivation", 78, 0.66, "advantage"], ["cross_domain_range", 74, 0.62, "advantage"], ["experimentation", 66, 0.48, "advantage"], ["analytical_rigor", 62, 0.45, "advantage"], ["curiosity", 68, 0.48, "advantage"], ["persistence", 66, 0.5, "dual_edged"], ["conflict_tolerance", 66, 0.52, "dual_edged"], ["persuasiveness", 56, 0.42, "dual_edged"], ["systems_abstraction", 66, 0.46, "advantage"], ["independent_thinking", 62, 0.45, "dual_edged"], ["belief_updating", 60, 0.42, "neutral"], ["collaboration", 58, 0.45, "neutral"]],
-    portraitUrl: "/portraits/andre-reboucas-unknown-1927.jpg",
+    portraitUrl: "/portraits/andre-reboucas-bernardelli.jpg",
   },
   {
     id: "p_apolo_kagwa",

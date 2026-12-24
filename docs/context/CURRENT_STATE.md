@@ -5,17 +5,18 @@ figures here. Re-run the tool if a task depends on an exact number. Overwrite
 values in this file; do not append session notes (history goes to
 `docs/archive/` or `docs/checkpoints/`).
 
-Last verified: **2026-12-23**, on `main` at `3a630ec`.
+Last verified: **2026-12-23**, on `main` at `1c431ee`.
 
 ## Production
 
 - `main` is production. Vercel deploys it automatically to
   `https://thegreatinside.com`.
-- Latest checked app release: anonymous daily counts (PR #104, merge `3a630ec`).
-  Before it: UX Phase 1 and the match-first Results order (PRs #101, #103;
+- Latest checked app release: launch readiness (PR #105, merge `1c431ee`;
+  `docs/checkpoints/launch-readiness.md`). Before it: anonymous daily counts
+  (PR #104) and UX Phase 1 and the match-first Results order (PRs #101, #103;
   `docs/checkpoints/ux-phase-1.md`). Latest roster: Roster74 (PR #91, `139cbed`).
-- Launch readiness (Phase 3A) is on `fix/launch-readiness`, not merged
-  (`docs/checkpoints/launch-readiness.md`).
+- Content and beta readiness (Phase 3B) is on `fix/content-beta-readiness`, not
+  merged (`docs/checkpoints/content-beta-readiness.md`).
 - **Standing merge blocker: none.** (The former one, mobile quiz Likert
   wrapping, is fixed and guarded by `e2e/quizLikert.spec.ts`.)
 
@@ -64,18 +65,18 @@ Owner's decisions:
   (`docs/reference/anonymous-counts.md`). First reading after four weeks or 100
   quiz starts, whichever is later. Vercel Web Analytics (PRs #27, #48) was
   closed unmerged by owner decision.
-- Vercel Deployment Storage read 3.36 of 10 GB on 2026-12-23, before two more
+- Vercel Deployment Storage read 7.71 of 10 GB on 2026-12-23, before later
   builds of about 0.62 GB each.
 
 Known debt and limits:
 
-- 343 source titles on 254 profiles hold research notes in visitors' view.
+- One dead source link has no known copy (Pablo Neruda, ASK Rare Books).
+- Safari and a real sign-in, save and delete have not been tested.
 - No Oceania region value exists, which blocks Oceania nationals.
 - Results' match explorer does not keep filters in the URL.
 - The Directory's full list takes longer to finish redrawing than before
   batching (about 1.1-1.7 s against 0.2-0.4 s at 4x CPU, by PR #94's measure).
-- Neither the explorer nor the count announcements were tried with a real screen
-  reader or a physical phone.
+- No real screen reader or physical phone has been used.
 - Smaller production gaps: `docs/checkpoints/production.md`.
 
 ## Matching pool
@@ -122,9 +123,9 @@ its scores are in production.
 
 ## Test baseline
 
-2026-12-23, on `fix/launch-readiness`:
+2026-12-23, on `fix/content-beta-readiness`:
 
-- `tsc --noEmit` clean; Vitest **11,623 / 11,623** (112 files).
+- `tsc --noEmit` clean; Vitest **11,638 / 11,638** (114 files).
 - `next build --webpack` clean, 2,047 static pages.
 - Playwright **1,127 / 1,127** in three shards of 3 workers. With the default 11 workers,
   three quiz-completion tests in `interestAreaMatching.spec.ts` time out on this

@@ -229,7 +229,7 @@ export const EDITORIAL_EN: Record<string, string> = {
   "anna-pavlova.interpretation.moment.2":
     "This is one expression of the profile's dual-edged competitiveness score: an intensity about her own standing that, in this moment, showed up as open jealousy toward a close collaborator rather than channeling into her performance.",
   "anna-pavlova.interpretation.turning_point.1":
-    "This helps explain the profile's high risk tolerance score, scored dual-edged for exactly this kind of moment — a willingness to accept the largest possible stakes rather than compromise on what mattered most to her.",
+    "This helps explain the profile's high, dual-edged risk tolerance score — a willingness to accept the largest possible stakes rather than compromise on what mattered most to her.",
 
   /* ------------------------------------------------- Tier-B backfill batch 1 */
 
@@ -745,7 +745,7 @@ export const EDITORIAL_EN: Record<string, string> = {
   "franz-kafka.moment.2":
     "His letters to Felice Bauer document a sustained, explicit conflict between wanting a conventional domestic life and needing solitary time to write — a conflict that ultimately ended both of his engagements to her.",
   "franz-kafka.moment.3":
-    "His own letters and diaries, corroborated by contemporaries including Max Brod, consistently describe him as socially anxious and self-doubting in his personal relationships — an honestly low trait score drawn directly from that documented pattern rather than inferred from his literary reputation.",
+    "His own letters and diaries, corroborated by contemporaries including Max Brod, consistently describe him as socially anxious and self-doubting in his personal relationships — a documented pattern, not an inference from his literary reputation.",
   "franz-kafka.interpretation.moment.1":
     "A milder pattern of ordinary revision doesn't quite cover this — wanting nearly all of it erased is closer to what the profile's dual-edged perfectionism score is describing.",
   "franz-kafka.interpretation.moment.2":
@@ -916,7 +916,7 @@ export const EDITORIAL_EN: Record<string, string> = {
   "katherine-johnson.moment.2":
     "She completed high school by 14 and college by 18, advancing rapidly through West Virginia's segregated school system on the strength of sustained early mathematical interest.",
   "katherine-johnson.moment.3":
-    "She is documented primarily as an individual technical contributor across her NASA career rather than in a formal team-leadership role — an honestly lower, specifically-scored finding rather than an assumption drawn from her wider public renown.",
+    "She is documented primarily as an individual technical contributor across her NASA career rather than in a formal team-leadership role — a picture drawn from that record rather than from her wider public renown.",
   "katherine-johnson.interpretation.moment.1":
     "The profile's proactive agency score is a fairly literal match here: she wasn't invited into that room, she asked to be.",
 
@@ -1120,7 +1120,7 @@ export const EDITORIAL_EN: Record<string, string> = {
   "ludwig-wittgenstein.turning_point.1":
     "During the First World War's aftermath he sustained six years of demanding work as a rural Austrian primary-school teacher — a role, and social position, far outside his prior academic standing and family wealth — part of what his biography describes as a deliberate, sustained pursuit of what he called \"the duty of full self-expression\" across a series of exacting roles: soldier, schoolteacher, architect, wartime hospital orderly, and returning philosopher.",
   "ludwig-wittgenstein.interpretation.achievement.2":
-    "This is one of the more direct, self-documented instances of belief updating in the roster: not a private reconsideration, but a public statement naming his own earlier work's errors.",
+    "This is one of the more direct, self-documented instances of belief updating among the people profiled here: not a private reconsideration, but a public statement naming his own earlier work's errors.",
   "ludwig-wittgenstein.interpretation.turning_point.1":
     "This sequence — each role taken up with total commitment and completed rather than abandoned partway — is the central documented thesis of his biography, and is consistent with the profile's persistence score.",
 
@@ -1174,7 +1174,7 @@ export const EDITORIAL_EN: Record<string, string> = {
   "malcolm-x.interpretation.moment.1":
     "This sustained, self-imposed program is the specific, self-narrated evidence behind the profile's deep focus and discipline scores.",
   "malcolm-x.interpretation.turning_point.1":
-    "This is among the more extensively self-documented instances of belief updating in the roster: a first-person account of revising a deeply held public position after direct experience, not a characterization applied by others.",
+    "This is among the more extensively self-documented instances of belief updating among the people profiled here: a first-person account of revising a deeply held public position after direct experience, not a characterization applied by others.",
   "malcolm-x.life_arc.1": "Born.",
   "malcolm-x.life_arc.2":
     "Incarcerated; converted to the Nation of Islam and undertook an intense self-directed education, copying the dictionary by hand.",
@@ -1557,7 +1557,7 @@ export const EDITORIAL_EN: Record<string, string> = {
   "warren-buffett.turning_point.3":
     "For decades, avoided investing in technology companies, citing an inability to reliably forecast their long-term economics under his own \"circle of competence\" principle. He has since acknowledged in shareholder letters that this caution came at a real cost, including missing years of gains in companies he eventually did invest in, such as Apple in 2016.",
   "warren-buffett.interpretation.turning_point.3":
-    "This profile marks the trade-off dual-edged, matching the roster's own reasoning: the same narrow-frame discipline behind the tech-investing miss also protected Berkshire from the dot-com crash.",
+    "This profile marks the trade-off as dual-edged: the same narrow-frame discipline behind the tech-investing miss also protected Berkshire from the dot-com crash.",
   "warren-buffett.life_arc.1": "Born in Omaha, Nebraska.",
   "warren-buffett.life_arc.2": "Earned a master's degree in economics at Columbia University, studying under Benjamin Graham.",
   "warren-buffett.life_arc.3": "Worked as a securities analyst at Graham's firm, Graham-Newman Corporation, in New York.",
@@ -2174,7 +2174,7 @@ export const EDITORIAL_EN: Record<string, string> = {
   "rumi.turning_point.1":
     "On November 15, 1244, Rumi met the wandering mystic Shams-e Tabrizi in Konya, an encounter that transformed him from a respected jurist and teacher into a devotee of intense mystical practice. Their relationship was close but brief: on December 5, 1248, Shams disappeared, with several competing explanations circulating, including murder, none established with certainty. Rumi's grief and search for Shams afterward became the wellspring of the lyric poetry later collected as the Diwan-e Shams-e Tabrizi.",
   "rumi.interpretation.turning_point.1":
-    "This matches the profile's belief updating score, the strongest such case in this cohort: a documented, repeatedly attested reorientation from formal legal and scholarly religious authority toward direct mystical experience, reflected extensively in his own later poetry rather than inferred from silence.",
+    "This matches the profile's belief updating score: a documented, repeatedly attested reorientation from formal legal and scholarly religious authority toward direct mystical experience, reflected extensively in his own later poetry rather than inferred from silence.",
   "rumi.life_arc.1": "Born in Wakhsh, in Persian-speaking Greater Khorasan (present-day Tajikistan).",
   "rumi.life_arc.2": "As Mongol invasions swept Central Asia, his father led the family west through Iran, Baghdad, and Damascus.",
   "rumi.life_arc.3": "The family settled in Konya, Anatolia, where Rumi inherited his father's position as a jurist and teacher.",
@@ -2487,7 +2487,7 @@ export const EDITORIAL_EN: Record<string, string> = {
   "abraham-lincoln.turning_point.1":
     "His own recorded position on slavery moved in three documented stages as the war's meaning changed: preserving the Union without touching it (his 1861 letter to Horace Greeley), the Emancipation Proclamation as a wartime measure (1863), then actively pushing the Thirteenth Amendment to end slavery outright (1865).",
   "abraham-lincoln.interpretation.moment.1":
-    "This is consistent with the profile's high conflict tolerance and dual_edged decisiveness: sustained tolerance for friction before a final, complete break, rather than either avoiding conflict or reacting to it immediately.",
+    "This is consistent with the profile's high conflict tolerance and dual-edged decisiveness: sustained tolerance for friction before a final, complete break, rather than either avoiding conflict or reacting to it immediately.",
   "abraham-lincoln.interpretation.turning_point.1":
     "This tracks the profile's high adaptability score: a documented, staged change in position driven by circumstances, recorded in his own words at each stage rather than reconstructed afterward.",
 
@@ -2537,7 +2537,7 @@ export const EDITORIAL_EN: Record<string, string> = {
   "mark-twain.interpretation.moment.1":
     "This is consistent with the profile's moderate, mood-dependent discipline score: real but uneven productivity, rather than the sustained daily-output pattern a more disciplined writer's record would show.",
   "mark-twain.interpretation.turning_point.1":
-    "This is scored at lower ambiguity tolerance and ties to the profile's documented anxiety during this period — grief and financial uncertainty together, rather than either alone, correspond to the lowest-confidence stretch of his recorded life.",
+    "This is consistent with the profile's lower ambiguity tolerance and with his documented anxiety during this period — grief and financial uncertainty came together, rather than either alone.",
 
   /* ------------------------------------------------------- Roster 14: Ernest Hemingway */
   "ernest-hemingway.achievement.1":
@@ -2553,7 +2553,7 @@ export const EDITORIAL_EN: Record<string, string> = {
   "ernest-hemingway.interpretation.moment.1":
     "This is consistent with the profile's documented perfectionism and competitiveness: exacting revision paired with a pattern of measuring his own standing directly against specific named rivals.",
   "ernest-hemingway.interpretation.turning_point.1":
-    "This is scored at low ambiguity tolerance in the profile — the documented behavioral pattern of his final years, not a claimed diagnosis, is the basis for that score.",
+    "This is part of why the profile's ambiguity tolerance is low — it rests on the documented pattern of his final years, not on a claimed diagnosis.",
 
   /* ------------------------------------------------------- Roster 14: Elizabeth I */
   "elizabeth-i.achievement.1":
@@ -2601,7 +2601,7 @@ export const EDITORIAL_EN: Record<string, string> = {
   "leo-tolstoy.interpretation.moment.1":
     "This is consistent with the profile's high belief updating score: a rare, self-authored account of large-scale personal and philosophical revision, not inferred from behavior alone.",
   "leo-tolstoy.interpretation.turning_point.1":
-    "This is scored at low decisiveness on this specific question despite his generally high persistence — years of documented agonizing before an action taken only at the very end of his life.",
+    "This is consistent with low decisiveness on this specific question, despite his generally high persistence — years of documented agonizing before an action taken only at the very end of his life.",
 
   /* ------------------------------------------------------- Roster 14: Sigmund Freud */
   "sigmund-freud.achievement.1":
@@ -2745,7 +2745,7 @@ export const EDITORIAL_EN: Record<string, string> = {
   "miles-davis.interpretation.moment.1":
     "This is consistent with the profile's high risk tolerance and creative originality: a specific, corroborated instance of pursuing a new direction despite the certain cost of alienating his existing audience.",
   "miles-davis.interpretation.turning_point.1":
-    "This is scored directly in the profile's low collaboration score with risk impact — documented conduct, not omitted for the sake of a more flattering profile.",
+    "This is part of the basis for the profile's low collaboration score — documented conduct that carried a real cost for the people around him.",
 
   /* ------------------------------------------------------- Roster 15: Nina Simone */
   "nina-simone.achievement.1":
@@ -2793,7 +2793,7 @@ export const EDITORIAL_EN: Record<string, string> = {
   "duke-ellington.interpretation.moment.1":
     "This is consistent with the profile's high aesthetic sensitivity and mastery orientation: recognizing and acting on a specific, unplanned opportunity in the moment rather than sticking to a fixed plan.",
   "duke-ellington.interpretation.turning_point.1":
-    "This is scored directly in the profile's moderate conflict tolerance score with dual-edged impact — a real, corroborated leadership limitation, not smoothed over for a more flattering profile.",
+    "This is part of the basis for the profile's moderate, dual-edged conflict tolerance score — a real leadership limitation that more than one source describes.",
 
   "martha-graham.achievement.1":
     "Developed the \"contraction and release\" technique as a systematized alternative to classical ballet vocabulary, documented by dance historians as a foundational technique still taught internationally today.",
@@ -2808,7 +2808,7 @@ export const EDITORIAL_EN: Record<string, string> = {
   "martha-graham.interpretation.moment.1":
     "This is consistent with the profile's high persistence and need for autonomy: a specific, corroborated instance of rebuilding after losing the only professional identity she had held for 50 years.",
   "martha-graham.interpretation.turning_point.1":
-    "This is scored directly in the profile's moderate, dual-edged collaboration score — documented from more than one dancer's account, not smoothed over for a more flattering profile.",
+    "This is part of the basis for the profile's moderate, dual-edged collaboration score — documented in more than one dancer's account.",
 
   "bertrand-russell.achievement.1":
     "Principia Mathematica (with Alfred North Whitehead, 1910-1913) is documented by mathematicians and logicians as a foundational, rigorously systematic attempt to derive mathematics from logical axioms, still cited in the field today.",
@@ -2823,7 +2823,7 @@ export const EDITORIAL_EN: Record<string, string> = {
   "bertrand-russell.interpretation.moment.1":
     "This is consistent with the profile's high risk tolerance and independent thinking: a specific, accepted professional and personal cost for a public position, repeated decades apart.",
   "bertrand-russell.interpretation.turning_point.1":
-    "This is scored directly in the profile's low collaboration score with risk impact — documented across separate relationships, not omitted for a more flattering profile.",
+    "This is part of the basis for the profile's low collaboration score — a pattern documented across separate relationships.",
 
   "charles-dickens.achievement.1":
     "Documented by literary historians as pioneering the serialized novel's narrative techniques — cliffhanger chapter endings tuned to monthly publication — later widely adopted by other novelists.",
@@ -2838,7 +2838,7 @@ export const EDITORIAL_EN: Record<string, string> = {
   "charles-dickens.interpretation.moment.1":
     "This is consistent with the profile's high achievement drive and persistence, which biographers trace directly to his childhood poverty.",
   "charles-dickens.interpretation.turning_point.1":
-    "This is scored directly in the profile's low collaboration score with risk impact — conduct independent observers criticized at the time, not omitted for a more flattering profile.",
+    "This is part of the basis for the profile's low collaboration score — conduct that independent observers criticized at the time.",
 
   "george-orwell.achievement.1":
     "His political essays, including \"Politics and the English Language\" and his Spanish Civil War analysis, are independently cited by later scholars as methodically precise in tracing specific causal claims.",
@@ -2853,7 +2853,7 @@ export const EDITORIAL_EN: Record<string, string> = {
   "george-orwell.interpretation.moment.1":
     "This is consistent with the profile's high risk tolerance: a specific, severe, well-corroborated risk accepted at the front.",
   "george-orwell.interpretation.turning_point.1":
-    "This is scored directly in the profile's high independent thinking: a documented ideological break made against his own political milieu's prevailing view, at real and sustained cost.",
+    "This is part of the basis for the profile's high independent thinking score: a documented ideological break made against his own political milieu's prevailing view, at real and sustained cost.",
 
   "t-e-lawrence.achievement.1":
     "Personally planned and led the 1917 Aqaba raid via an overland desert crossing considered impassable, corroborated by both British and Arab accounts of the campaign.",
@@ -2868,7 +2868,7 @@ export const EDITORIAL_EN: Record<string, string> = {
   "t-e-lawrence.interpretation.moment.1":
     "This is consistent with the profile's high risk tolerance: a specific, severe, independently corroborated risk accepted in the campaign.",
   "t-e-lawrence.interpretation.turning_point.1":
-    "This is scored directly in the profile's moderate, dual-edged achievement drive and leadership drive — a documented ambivalence about fame and formal status, not smoothed into a simple narrative of ambition.",
+    "This is part of the basis for the profile's moderate, dual-edged achievement drive and leadership drive — a documented ambivalence about fame and formal status rather than simple ambition.",
 
   "elizabeth-cady-stanton.achievement.1":
     "Personally drafted the Declaration of Sentiments (1848), a structurally precise legal and rhetorical argument historians credit with framing the emerging women's rights movement's core arguments for decades afterward.",
@@ -2883,7 +2883,7 @@ export const EDITORIAL_EN: Record<string, string> = {
   "elizabeth-cady-stanton.interpretation.moment.1":
     "This is consistent with the profile's high independent thinking: a specific, dated instance of holding a minority position within her own movement.",
   "elizabeth-cady-stanton.interpretation.turning_point.1":
-    "This is scored directly in the profile's dual-edged conflict tolerance — a documented split within her own movement, not omitted for a more flattering profile.",
+    "This is part of the basis for the profile's dual-edged conflict tolerance score — a documented split within her own movement.",
 
   "john-d-rockefeller.achievement.1":
     "Personally reviewed detailed cost-accounting ledgers down to fractions of a cent per barrel across Standard Oil's operations, and developed byproduct-utilization methods to cut costs below competitors' reach.",
@@ -2894,11 +2894,11 @@ export const EDITORIAL_EN: Record<string, string> = {
   "john-d-rockefeller.moment.2":
     "Rebuilt his health and public standing across a decade-long retirement following a severe stress-induced illness in his fifties.",
   "john-d-rockefeller.turning_point.1":
-    "Sustained a decades-long pattern of systematically outcompeting and acquiring rival refiners through calculated pressure tactics, independently corroborated by Ida Tarbell's contemporary adversarial account naming specific competitors driven out or bought out — culminating in a 1911 Supreme Court-ordered breakup of Standard Oil under antitrust law.",
+    "Sustained a decades-long pattern of systematically outcompeting and acquiring rival refiners through calculated pressure tactics, independently corroborated by Ida Tarbell's critical contemporary account naming specific competitors driven out or bought out — culminating in a 1911 Supreme Court-ordered breakup of Standard Oil under antitrust law.",
   "john-d-rockefeller.interpretation.moment.1":
-    "This is consistent with the profile's high decisiveness and opportunity sensing: a specific, rapidly executed consolidation independently corroborated by contemporary business records and by an adversarial contemporary account of the same events.",
+    "This is consistent with the profile's high decisiveness and opportunity sensing: a specific, rapidly executed consolidation independently corroborated by contemporary business records and by a critical contemporary account of the same events.",
   "john-d-rockefeller.interpretation.turning_point.1":
-    "This is scored directly in the profile's dual-edged competitiveness score — tactics independently attested by an adversarial contemporary source, not smoothed over by his later philanthropic reputation.",
+    "This is part of the basis for the profile's dual-edged competitiveness score — tactics described by a critical contemporary source, alongside his later philanthropic reputation.",
 
   "bette-davis.achievement.1":
     "Sued Warner Bros. in 1936 UK courts to break a contract she considered exploitative — the only major contracted star of the studio era to publicly challenge the entire studio-contract system in court.",
@@ -2913,7 +2913,7 @@ export const EDITORIAL_EN: Record<string, string> = {
   "bette-davis.interpretation.moment.1":
     "This is consistent with the profile's high need for autonomy and proactive agency: the only major contracted star of her era to sue her own studio over creative control.",
   "bette-davis.interpretation.turning_point.1":
-    "This is scored directly in the profile's low collaboration score with risk impact — documented from both sides of the rivalry, not softened for a more flattering profile.",
+    "This is part of the basis for the profile's low collaboration score — documented from both sides of the rivalry.",
 
   /* ---------------------------------------------------- Roster24: Giuseppe Garibaldi */
   "giuseppe-garibaldi.achievement.1":
@@ -2957,7 +2957,7 @@ export const EDITORIAL_EN: Record<string, string> = {
   "anton-chekhov.interpretation.turning_point.1":
     "This documented shift, tied to a specific outside intervention rather than a gradual change of mind, is one instance behind the profile's belief updating score.",
   "anton-chekhov.interpretation.turning_point.2":
-    "Recovering specifically after a friend's letter, not merely \"over time,\" is the documented basis for the profile's adaptability score being scored dual_edged rather than a simple strength.",
+    "Recovering specifically after a friend's letter, not merely \"over time,\" is why the profile treats his adaptability as dual-edged rather than a simple strength.",
 
   /* ------------------------------------------------------------- Roster25: Nellie Bly */
   "nellie-bly.achievement.1":
@@ -3027,7 +3027,7 @@ export const EDITORIAL_EN: Record<string, string> = {
   "subrahmanyan-chandrasekhar.turning_point.2":
     "After the Eddington affair closed doors to him in England, Chandrasekhar rebuilt his career by shifting to a new research field roughly once a decade for the next fifty years — stellar dynamics, radiative transfer, hydrodynamic stability, and general relativity — rather than continuing to contest the same ground.",
   "subrahmanyan-chandrasekhar.interpretation.moment.1":
-    "A real, multi-year professional humiliation that he did not retract or publicly fight, choosing instead to leave the field, is the documented basis for the profile's conflict tolerance score being scored dual-edged.",
+    "A real, multi-year professional humiliation that he did not retract or publicly fight, choosing instead to leave the field, is why the profile treats his conflict tolerance as dual-edged.",
   "subrahmanyan-chandrasekhar.interpretation.turning_point.2":
     "This sustained, multi-decade pattern of redirection rather than repeated confrontation is the documented instance behind the profile's persistence and adaptability scores.",
 
@@ -3061,7 +3061,7 @@ export const EDITORIAL_EN: Record<string, string> = {
   "isabella-bird.turning_point.1":
     "Travel, prescribed to Bird as a medical treatment for a chronic spinal condition, unexpectedly energized rather than depleted her — after a seven-month 1854 voyage she was recorded as \"better in health, full of animation,\" reversing what she and her doctors had assumed she could tolerate.",
   "isabella-bird.interpretation.moment.1":
-    "Acting despite documented fear, rather than in its absence, is the basis for the profile's risk tolerance score being scored dual-edged.",
+    "Acting despite documented fear, rather than in its absence, is why the profile treats her risk tolerance as dual-edged.",
   "isabella-bird.interpretation.turning_point.1":
     "An atypical, documented positive response to changed circumstances is consistent with the profile's adaptability score.",
 
@@ -4107,7 +4107,7 @@ export const EDITORIAL_EN: Record<string, string> = {
   "emilio-segre.moment.2":
     "A National Academy of Sciences memoir directly describes him as \"proud, aloof, and somewhat intimidating,\" a pattern the memoir traces to his feeling insufficiently recognized for the technetium discovery -- his own son separately described him as \"often remote, preoccupied with work and critical rather than encouraging.\"",
   "emilio-segre.interpretation.moment.2":
-    "This documented, sustained interpersonal pattern -- corroborated independently by his own son -- is part of the basis for the profile's conflict tolerance score, scored dual-edged rather than a simple advantage.",
+    "This documented, sustained interpersonal pattern -- corroborated independently by his own son -- is part of why the profile treats his conflict tolerance as dual-edged rather than a simple advantage.",
   "taha-hussein.achievement.1":
     "Lost his sight to illness at around age three, and by his own account in his autobiography Al-Ayyam, pursued formal education first at Al-Azhar and then at the newly founded Cairo University and the Sorbonne despite his blindness and the era's lack of adapted educational infrastructure.",
   "taha-hussein.achievement.2":
@@ -4151,7 +4151,7 @@ export const EDITORIAL_EN: Record<string, string> = {
   "michael-faraday.moment.1":
     "Within a week of his 1821 discovery of electromagnetic rotation, was publicly accused of plagiarism by his own mentor, Humphry Davy, who then cast the sole vote against his Royal Society nomination -- Faraday responded by withdrawing from electromagnetism research for nearly a decade, until Davy's death.",
   "michael-faraday.interpretation.moment.1":
-    "Responding to this sustained professional conflict with withdrawal rather than continued engagement is part of the basis for the profile's conflict tolerance score, scored on the low side to reflect that documented response honestly.",
+    "Responding to this sustained professional conflict with withdrawal rather than continued engagement is part of why the profile's conflict tolerance score is on the low side.",
   "michael-faraday.moment.2":
     "Declined the Presidency of the Royal Society on two separate occasions, and refused to profit from patents on his own inventions on religious and ethical grounds, sustained across decades.",
   "michael-faraday.interpretation.moment.2":
@@ -5463,7 +5463,7 @@ export const EDITORIAL_EN: Record<string, string> = {
   "emil-zatopek.moment.1":
     "The Times obituary records that Zátopek trained in heavy army boots so that racing shoes would feel light, tried a gas mask to see whether it helped his breathing (it did not), and ran on the spot in a spare room when curfew kept him indoors. World Athletics adds that as an army trainee he ran 10-12 km through deep snow in boots and several layers of clothing, and that in 1951, a year before Helsinki, he ran two 20,000 m races within two weeks to test his endurance.",
   "emil-zatopek.interpretation.moment.1":
-    "Trying out equipment and conditions this way is consistent with the experimentation scored on his profile; the Times's own aside that the gas mask did not help shows that not every trial paid off.",
+    "Trying out equipment and conditions this way is consistent with the experimentation score on his profile; the Times's own aside that the gas mask did not help shows that not every trial paid off.",
   "emil-zatopek.moment.2":
     "When Ron Clarke, an Australian who held many world records but no Olympic gold medal, visited Prague in 1966, Zátopek, long retired, drove him to the airport and handed him a small package. Clarke opened it on the flight and found Zátopek's 1952 Olympic 10,000 m gold medal, inscribed with Clarke's name and the day's date. By Clarke's recollection, as reported by World Athletics, Zátopek said it was 'not out of friendship but because you deserve it', and Clarke wept.",
   "emil-zatopek.turning_point.1":
@@ -5503,7 +5503,7 @@ export const EDITORIAL_EN: Record<string, string> = {
   "george-westinghouse.turning_point.1":
     "On 23 October 1907, a day after the Knickerbocker Trust failure set off a financial panic, the directors of Westinghouse Electric and Manufacturing Company asked a federal court to appoint receivers; the company's debt was about $43 million. Westinghouse worked out the merchandise creditors' plan, under which creditors took stock in settlement, and the company came out of receivership in 1908 after about fourteen months. The reorganised board mostly represented banks and creditors, he stayed on as president with reduced powers, and in 1911 he ended his official relations with the company. He died in March 1914.",
   "george-westinghouse.interpretation.turning_point.1":
-    "Prout ties the 1907 failure to the risks of his practice of financing the companies through personal appeals and his own holdings rather than a bankers' syndicate, and records his earlier refusal to accept bankers' control. That is consistent with the strong need for autonomy scored on his profile, though the facts above do not by themselves show that it explains the outcome.",
+    "Prout ties the 1907 failure to the risks of his practice of financing the companies through personal appeals and his own holdings rather than a bankers' syndicate, and records his earlier refusal to accept bankers' control. That is consistent with the strong need for autonomy on his profile, though the facts above do not by themselves show that it explains the outcome.",
   /* ---------------------------------------------------------- gustav-klimt (Roster42) */
   "gustav-klimt.achievement.1":
     "From about 1904 Klimt developed the 'golden' manner of his mature work, laying gold leaf and mosaic-like ornament over flat figures in Portrait of Adele Bloch-Bauer I (1907) and The Kiss (1908-09). The Austrian ministry bought The Kiss at the 1908 Kunstschau for the state's Modern Gallery, and the painting belongs to the Belvedere in Vienna.",
@@ -17875,7 +17875,7 @@ export const EDITORIAL_KO: Record<string, string> = {
   "anna-pavlova.interpretation.moment.2":
     "프로필의 양면적인 경쟁 성향 점수가 드러나는 한 장면이다 — 자신의 위치에 대한 강렬한 의식이, 이 순간에는 무대가 아니라 가까운 동료를 향한 노골적인 질투로 표출되었다.",
   "anna-pavlova.interpretation.turning_point.1":
-    "프로필의 높은 위험 감수 점수를 이해하는 데 도움이 된다 — 바로 이런 순간을 염두에 두고 양면적으로 평가된 점수다 — 자신에게 가장 중요한 것을 타협하느니 가장 큰 위험을 감수하려는 태도다.",
+    "프로필의 높고 양면적인 위험 감수 점수를 이해하는 데 도움이 된다 — 자신에게 가장 중요한 것을 타협하느니 가장 큰 위험을 감수하려는 태도다.",
 
   /* ------------------------------------------------- Tier-B backfill batch 1 */
 
@@ -18362,7 +18362,7 @@ export const EDITORIAL_KO: Record<string, string> = {
   "franz-kafka.moment.2":
     "펠리체 바우어에게 보낸 편지들은 평범한 가정생활에 대한 바람과 홀로 글을 쓸 시간에 대한 필요 사이의 지속적이고 명시적인 갈등을 담고 있다 — 이 갈등은 결국 그녀와의 두 차례 약혼을 모두 파혼으로 이끌었다.",
   "franz-kafka.moment.3":
-    "그 자신의 편지와 일기, 그리고 막스 브로트를 비롯한 동시대인들의 증언은 한결같이 그를 사적인 관계에서 사회적으로 불안하고 자신에 대한 확신이 부족한 인물로 그린다 — 이는 그의 문학적 명성에서 유추한 것이 아니라 이 같은 기록된 패턴에서 직접 도출한, 있는 그대로의 낮은 점수다.",
+    "그 자신의 편지와 일기, 그리고 막스 브로트를 비롯한 동시대인들의 증언은 한결같이 그를 사적인 관계에서 사회적으로 불안하고 자신에 대한 확신이 부족한 인물로 그린다 — 이는 그의 문학적 명성에서 유추한 것이 아니라 기록으로 확인되는 모습이다.",
   "franz-kafka.interpretation.moment.1":
     "단순한 통상적 퇴고로는 이 상황을 다 설명하지 못한다 — 거의 모든 것을 없애고 싶어 했다는 사실은 프로필의 양면적인 완벽주의 점수가 가리키는 바에 더 가깝다.",
   "franz-kafka.interpretation.moment.2":
@@ -18528,7 +18528,7 @@ export const EDITORIAL_KO: Record<string, string> = {
   "katherine-johnson.moment.2":
     "그는 웨스트버지니아주의 인종 분리 학교 제도 속에서도 어릴 때부터 이어진 수학에 대한 관심을 바탕으로 빠르게 나아가, 14세에 고등학교를, 18세에 대학을 마쳤다.",
   "katherine-johnson.moment.3":
-    "그는 NASA 경력 전반에 걸쳐 공식적인 팀 지도자 역할보다는 개인 기술 기여자로서의 활동이 주로 기록되어 있다 — 이는 그의 폭넓은 대중적 명성에서 짐작한 것이 아니라, 있는 그대로 구체적으로 낮게 매겨진 정직한 결과다.",
+    "그는 NASA 경력 전반에 걸쳐 공식적인 팀 지도자 역할보다는 개인 기술 기여자로서의 활동이 주로 기록되어 있다 — 이는 그의 폭넓은 대중적 명성에서 짐작한 것이 아니라 실제 기록에 근거한 모습이다.",
   "katherine-johnson.interpretation.moment.1":
     "프로필의 선제적 행동력 점수는 이 사례에서 거의 문자 그대로 들어맞는다 — 그는 그 자리에 초대받은 것이 아니라, 스스로 요청해 들어간 것이다.",
 
@@ -18711,7 +18711,7 @@ export const EDITORIAL_KO: Record<string, string> = {
   "ludwig-wittgenstein.turning_point.1":
     "제1차 세계대전 직후 그는 오스트리아 시골 초등학교 교사로서 6년간의 고된 근무를 이어갔다 — 이전의 학문적 지위와 가문의 부와는 거리가 먼 역할이자 사회적 위치였다 — 그의 전기는 이를 군인, 초등학교 교사, 건축가, 전시 병원 잡역부, 그리고 다시 돌아온 철학자에 이르기까지 그가 스스로 '온전한 자기 표현의 의무'라 부른 것을 여러 힘든 역할을 통해 꾸준히 추구한 과정의 일부로 설명한다.",
   "ludwig-wittgenstein.interpretation.achievement.2":
-    "이는 이 데이터셋 전체에서도 손꼽히게 직접적이고 스스로 기록한 입장 수정 성향의 사례다 — 사적인 재고가 아니라, 자신의 이전 저작의 오류를 공개적으로 명시한 선언이었다.",
+    "이는 여기서 소개하는 인물들 가운데서도 손꼽히게 직접적이고 스스로 기록한 입장 수정 성향의 사례다 — 사적인 재고가 아니라, 자신의 이전 저작의 오류를 공개적으로 명시한 선언이었다.",
   "ludwig-wittgenstein.interpretation.turning_point.1":
     "각 역할을 온전히 헌신해 완수하고 중도에 그만두지 않았다는 이 흐름은 그의 전기가 다루는 핵심 논지이며, 프로필의 끈기 점수와 부합한다.",
 
@@ -18765,7 +18765,7 @@ export const EDITORIAL_KO: Record<string, string> = {
   "malcolm-x.interpretation.moment.1":
     "이 지속적이고 스스로 부과한 학습 프로그램은 프로필의 몰입 및 자기 자기 규율 점수를 뒷받침하는, 본인이 직접 서술한 구체적인 증거다.",
   "malcolm-x.interpretation.turning_point.1":
-    "이는 이 데이터셋 안에서도 손꼽히게 폭넓게 스스로 기록된 입장 수정 성향의 사례다 — 타인이 규정한 특징이 아니라, 직접적인 경험 이후 깊이 지녔던 공적 입장을 수정한 과정을 1인칭으로 서술한 기록이다.",
+    "이는 여기서 소개하는 인물들 가운데서도 손꼽히게 폭넓게 스스로 기록된 입장 수정 성향의 사례다 — 타인이 규정한 특징이 아니라, 직접적인 경험 이후 깊이 지녔던 공적 입장을 수정한 과정을 1인칭으로 서술한 기록이다.",
   "malcolm-x.life_arc.1": "태어났다.",
   "malcolm-x.life_arc.2": "수감되었으며, 이 시기 네이션 오브 이슬람으로 개종하고 사전을 손으로 옮겨 적는 등 치열한 독학을 이어갔다.",
   "malcolm-x.life_arc.3": "민권 운동 시대의 가장 널리 알려진 공적 연설가 중 한 명으로 떠올랐다.",
@@ -19130,7 +19130,7 @@ export const EDITORIAL_KO: Record<string, string> = {
   "warren-buffett.turning_point.3":
     "수십 년 동안, 자신의 '능력범위' 원칙에 따라 장기적인 경제성을 신뢰성 있게 예측할 수 없다는 이유로 기술 기업 투자를 피해왔다. 이후 주주서한에서 이 신중함이 실제로 대가를 치렀다고 인정했는데, 2016년에야 투자한 애플처럼 결국 투자하게 된 기업들에서 여러 해의 수익 기회를 놓친 것이 그 예다.",
   "warren-buffett.interpretation.turning_point.3":
-    "이 프로필은 이 대목을 양면적인 것으로 평가하며, 이는 애초의 평가 근거와도 일치한다 — 기술 투자를 놓치게 만든 바로 그 좁은 범위의 원칙이 동시에 버크셔를 닷컴 붕괴로부터 지켜주었다.",
+    "이 프로필은 이 대목을 양면적인 것으로 평가한다 — 기술 투자를 놓치게 만든 바로 그 좁은 범위의 원칙이 동시에 버크셔를 닷컴 붕괴로부터 지켜주었다.",
   "warren-buffett.life_arc.1": "네브래스카주 오마하에서 태어났다.",
   "warren-buffett.life_arc.2": "컬럼비아 대학교에서 벤저민 그레이엄에게 배우며 경제학 석사 학위를 받았다.",
   "warren-buffett.life_arc.3": "뉴욕에서 그레이엄의 회사인 그레이엄-뉴먼에서 증권분석가로 일했다.",
@@ -19704,7 +19704,7 @@ export const EDITORIAL_KO: Record<string, string> = {
   "rumi.turning_point.1":
     "1244년 11월 15일, 루미는 코니아에서 방랑하는 신비주의자 샴스 에 타브리지를 만났다 — 이 만남은 그를 존경받는 법학자이자 교사에서 강렬한 신비주의적 수행에 몰두하는 인물로 바꾸어 놓았다. 두 사람의 관계는 가까웠지만 짧았다 — 1248년 12월 5일, 샴스는 자취를 감추었고, 살해설을 포함해 여러 설명이 엇갈려 전해지지만 확실히 밝혀진 것은 없다. 이후 샴스를 향한 그리움과 그를 찾아 헤맨 경험은, 훗날 《샴스 에 타브리지 시집》으로 묶이는 서정시의 원천이 되었다.",
   "rumi.interpretation.turning_point.1":
-    "프로필의 입장 수정 성향 점수와 맞닿아 있다 — 이 배치 안에서 가장 강력한 사례로, 침묵으로부터 추론한 것이 아니라 그의 후기 시 전반에 걸쳐 폭넓게 반영된, 공식적인 법학·종교적 권위에서 직접적인 신비 체험으로의 방향 전환이 거듭 입증되어 있다.",
+    "프로필의 입장 수정 성향 점수와 맞닿아 있다 — 침묵으로부터 추론한 것이 아니라 그의 후기 시 전반에 걸쳐 폭넓게 반영된, 공식적인 법학·종교적 권위에서 직접적인 신비 체험으로의 방향 전환이 거듭 입증되어 있다.",
   "rumi.life_arc.1": "페르시아어권 대(大)호라산 지역의 바흐시(현재의 타지키스탄)에서 태어났다.",
   "rumi.life_arc.2": "몽골이 중앙아시아를 침공해 오자, 아버지가 가족을 이끌고 이란, 바그다드, 다마스쿠스를 거쳐 서쪽으로 이주했다.",
   "rumi.life_arc.3": "가족은 아나톨리아의 코니아에 정착했고, 루미는 그곳에서 아버지의 지위인 법학자이자 교사의 자리를 물려받았다.",
@@ -20063,7 +20063,7 @@ export const EDITORIAL_KO: Record<string, string> = {
   "mark-twain.interpretation.moment.1":
     "이는 이 프로필의 중간 수준이면서 기분에 좌우되는 규율성 점수와 부합한다 — 더 규율적인 작가의 기록에서 보일 법한 꾸준한 산출 패턴이 아니라, 실재하지만 고르지 않은 생산성이다.",
   "mark-twain.interpretation.turning_point.1":
-    "이 시기는 낮은 모호함 감내력으로 평가되며, 이 프로필에 기록된 이 시기의 불안과도 맞닿아 있다 — 슬픔과 재정적 불확실성이 겹친 이 구간은 그의 생애 기록 중 확신도가 가장 낮은 대목에 해당한다.",
+    "이는 이 프로필의 낮은 모호함 감내력과 부합하며, 이 시기에 기록된 그의 불안과도 맞닿아 있다 — 슬픔과 재정적 불확실성이 한꺼번에 겹친 시기였다.",
 
   /* ------------------------------------------------------- Roster 14: Ernest Hemingway */
   "ernest-hemingway.achievement.1":
@@ -20271,7 +20271,7 @@ export const EDITORIAL_KO: Record<string, string> = {
   "miles-davis.interpretation.moment.1":
     "이는 이 프로필의 높은 위험 감수성과 창의적 독창성과 부합한다 — 기존 청중을 소외시킬 것이 확실했음에도 새로운 방향을 밀어붙인 구체적이고 뒷받침되는 사례다.",
   "miles-davis.interpretation.turning_point.1":
-    "이는 이 프로필에서 낮은 협업 성향과 위험 요소로 직접 반영되어 있다 — 더 나은 인상을 위해 생략된 것이 아니라 문서로 뒷받침되는 행동이다.",
+    "이는 이 프로필의 협업 점수가 낮은 이유 가운데 하나다 — 문서로 뒷받침되는 행동이며, 주변 사람들에게 실제로 대가를 치르게 했다.",
 
   /* ------------------------------------------------------- Roster 15: Nina Simone */
   "nina-simone.achievement.1":
@@ -20319,7 +20319,7 @@ export const EDITORIAL_KO: Record<string, string> = {
   "duke-ellington.interpretation.moment.1":
     "이는 이 프로필의 높은 심미적 감수성과 숙련 지향성과 부합한다 — 고정된 계획을 고수하기보다 그 순간의 구체적이고 예정에 없던 기회를 포착해 행동에 옮긴 사례다.",
   "duke-ellington.interpretation.turning_point.1":
-    "이는 이 프로필에서 이중적 영향을 지닌 중간 수준의 갈등 감내 점수로 직접 반영되어 있다 — 더 나은 인상을 위해 완화되지 않은, 실제로 뒷받침되는 리더십의 한계다.",
+    "이는 이 프로필의 갈등 감내 점수가 중간 수준이고 양면적인 이유 가운데 하나다 — 여러 자료가 함께 전하는 실제 리더십의 한계다.",
 
   "martha-graham.achievement.1":
     "고전 발레 어휘의 체계화된 대안으로 '수축과 이완' 기법을 개발했으며, 무용사가들은 이를 오늘날까지 국제적으로 교육되는 기초적인 기법으로 기록하고 있다.",
@@ -20334,7 +20334,7 @@ export const EDITORIAL_KO: Record<string, string> = {
   "martha-graham.interpretation.moment.1":
     "이는 이 프로필의 높은 인내심과 자율성 욕구와 부합한다 — 50년간 지녔던 유일한 직업적 정체성을 잃은 뒤 다시 일어선, 구체적이고 뒷받침되는 사례다.",
   "martha-graham.interpretation.turning_point.1":
-    "이는 이 프로필에서 이중적 영향을 지닌 중간 수준의 협업 점수로 직접 반영되어 있다 — 한 사람이 아닌 여러 무용수의 증언으로 뒷받침되며, 더 나은 인상을 위해 완화되지 않았다.",
+    "이는 이 프로필의 협업 점수가 중간 수준이고 양면적인 이유 가운데 하나다 — 한 사람이 아닌 여러 무용수의 증언으로 뒷받침된다.",
 
   "bertrand-russell.achievement.1":
     "화이트헤드와 함께 쓴 《수학 원리》(1910-1913)는 수학자와 논리학자들에 의해 논리적 공리로부터 수학을 도출하려는 근본적이고 엄밀하게 체계적인 시도로 기록되어 있으며, 오늘날에도 이 분야에서 계속 인용된다.",
@@ -20349,7 +20349,7 @@ export const EDITORIAL_KO: Record<string, string> = {
   "bertrand-russell.interpretation.moment.1":
     "이는 이 프로필의 높은 위험 감수성과 독립적 사고와 부합한다 — 수십 년의 간격을 두고 반복적으로, 공개적 입장을 위해 감수한 구체적이고 뒷받침되는 직업적·개인적 대가다.",
   "bertrand-russell.interpretation.turning_point.1":
-    "이는 이 프로필에서 위험 요소를 지닌 낮은 협업 점수로 직접 반영되어 있다 — 서로 다른 관계들에 걸쳐 뒷받침되며, 더 나은 인상을 위해 생략되지 않았다.",
+    "이는 이 프로필의 협업 점수가 낮은 이유 가운데 하나다 — 서로 다른 여러 관계에 걸쳐 기록된 모습이다.",
 
   "charles-dickens.achievement.1":
     "문학사가들에 따르면, 그는 월간 연재 출판에 맞춘 각 장 말미의 클리프행어 기법 등 연재소설의 서사 기법을 개척한 것으로 기록되어 있으며, 이후 다른 소설가들에게 널리 채택되었다.",
@@ -20364,7 +20364,7 @@ export const EDITORIAL_KO: Record<string, string> = {
   "charles-dickens.interpretation.moment.1":
     "이는 전기 작가들이 그의 어린 시절 빈곤과 직접 연결짓는 프로필의 높은 성취 욕구와 인내심과 부합한다.",
   "charles-dickens.interpretation.turning_point.1":
-    "이는 이 프로필에서 위험 요소를 지닌 낮은 협업 점수로 직접 반영되어 있다 — 당대의 독립적인 관찰자들에게 비판받은 행동이며, 더 나은 인상을 위해 생략되지 않았다.",
+    "이는 이 프로필의 협업 점수가 낮은 이유 가운데 하나다 — 당대의 독립적인 관찰자들에게 비판받은 행동이었다.",
 
   "george-orwell.achievement.1":
     "〈정치와 영어〉를 비롯한 그의 정치 에세이와 스페인 내전 분석은, 인상비평이 아니라 구체적인 인과 관계를 체계적으로 추적했다는 점에서 이후 학자들에 의해 독립적으로 인용된다.",
@@ -20379,7 +20379,7 @@ export const EDITORIAL_KO: Record<string, string> = {
   "george-orwell.interpretation.moment.1":
     "이는 이 프로필의 높은 위험 감수성과 부합한다 — 전선에서 감수한 구체적이고 심각하며 충분히 뒷받침되는 위험이다.",
   "george-orwell.interpretation.turning_point.1":
-    "이는 이 프로필의 높은 독립적 사고 점수로 직접 반영되어 있다 — 실질적이고 지속적인 대가를 치르면서도 자신이 속한 정치적 진영의 지배적 견해에 맞선, 기록으로 남은 이념적 결별이다.",
+    "이는 이 프로필의 독립적 사고 점수가 높은 이유 가운데 하나다 — 실질적이고 지속적인 대가를 치르면서도 자신이 속한 정치적 진영의 지배적 견해에 맞선, 기록으로 남은 이념적 결별이다.",
 
   "t-e-lawrence.achievement.1":
     "통과가 불가능하다고 여겨지던 육로 사막 횡단을 통해 1917년 아카바 습격을 직접 계획하고 지휘했으며, 이는 영국 측과 아랍 측 기록 모두로 뒷받침된다.",
@@ -20394,7 +20394,7 @@ export const EDITORIAL_KO: Record<string, string> = {
   "t-e-lawrence.interpretation.moment.1":
     "이는 이 프로필의 높은 위험 감수성과 부합한다 — 작전 중 감수한 구체적이고 심각하며 독립적으로 뒷받침되는 위험이다.",
   "t-e-lawrence.interpretation.turning_point.1":
-    "이는 이 프로필에서 이중적 영향을 지닌 중간 수준의 성취 욕구와 리더십 욕구로 직접 반영되어 있다 — 명성과 공식적 지위에 대한 기록으로 남은 양가감정이며, 단순한 야망의 서사로 매끄럽게 다듬어지지 않았다.",
+    "이는 이 프로필의 성취 욕구와 리더십 욕구가 중간 수준이고 양면적인 이유 가운데 하나다 — 단순한 야망이 아니라, 명성과 공식적 지위에 대해 기록으로 남은 양가감정이다.",
 
   "elizabeth-cady-stanton.achievement.1":
     "1848년 감정 선언문을 직접 작성했으며, 역사가들은 이 문서가 이후 수십 년간 신생 여성권리 운동의 핵심 논지를 구성하는 틀이 되었다고 평가한다.",
@@ -20409,7 +20409,7 @@ export const EDITORIAL_KO: Record<string, string> = {
   "elizabeth-cady-stanton.interpretation.moment.1":
     "이는 이 프로필의 높은 독립적 사고와 부합한다 — 자신이 속한 운동 내에서 소수 입장을 고수한 구체적이고 시기가 특정된 사례다.",
   "elizabeth-cady-stanton.interpretation.turning_point.1":
-    "이는 이 프로필에서 이중적 영향을 지닌 갈등 감내 점수로 직접 반영되어 있다 — 자신이 속한 운동 내부의 분열로 기록되어 있으며, 더 나은 인상을 위해 생략되지 않았다.",
+    "이는 이 프로필의 갈등 감내 점수가 양면적인 이유 가운데 하나다 — 자신이 속한 운동 내부의 분열로 기록되어 있다.",
 
   "john-d-rockefeller.achievement.1":
     "스탠더드 오일의 운영 전반에 걸쳐 배럴당 몇 분의 1센트 단위까지 비용 회계 장부를 직접 검토했으며, 부산물 활용 방법을 개발해 경쟁사들이 따라올 수 없는 수준까지 비용을 낮췄다.",
@@ -20424,7 +20424,7 @@ export const EDITORIAL_KO: Record<string, string> = {
   "john-d-rockefeller.interpretation.moment.1":
     "이는 이 프로필의 높은 결단력과 기회 포착 능력과 부합한다 — 당대의 사업 기록과 동일한 사건에 대한 비판적인 당대 기록 모두로 독립적으로 뒷받침되는, 신속하게 실행된 구체적인 통합 사례다.",
   "john-d-rockefeller.interpretation.turning_point.1":
-    "이는 이 프로필에서 이중적 영향을 지닌 경쟁심 점수로 직접 반영되어 있다 — 비판적인 당대 출처로 독립적으로 뒷받침되는 전술이며, 이후의 자선가로서의 평판으로 덮이지 않았다.",
+    "이는 이 프로필의 경쟁심 점수가 양면적인 이유 가운데 하나다 — 비판적인 당대 자료가 전하는 전술로, 이후 자선가로서의 평판과 나란히 놓고 볼 대목이다.",
 
   "bette-davis.achievement.1":
     "1936년 영국 법정에서 자신이 착취적이라고 여긴 계약을 깨기 위해 워너 브라더스를 상대로 소송을 제기했다 — 스튜디오 시스템 전체에 법적으로 맞선 그 시대의 유일한 주요 전속 스타였다.",
@@ -20439,7 +20439,7 @@ export const EDITORIAL_KO: Record<string, string> = {
   "bette-davis.interpretation.moment.1":
     "이는 이 프로필의 높은 자율성 욕구와 주도적 행위성과 부합한다 — 창작 통제권을 두고 자신의 스튜디오를 상대로 소송을 제기한 그 시대의 유일한 주요 전속 스타였다.",
   "bette-davis.interpretation.turning_point.1":
-    "이는 이 프로필에서 위험 요소를 지닌 낮은 협업 점수로 직접 반영되어 있다 — 경쟁 관계의 양쪽 모두로부터 뒷받침되며, 더 나은 인상을 위해 완화되지 않았다.",
+    "이는 이 프로필의 협업 점수가 낮은 이유 가운데 하나다 — 경쟁 관계에 있던 양쪽 모두의 기록이 뒷받침한다.",
 
   /* ---------------------------------------------------- Roster24: Giuseppe Garibaldi */
   "giuseppe-garibaldi.achievement.1":
@@ -21633,7 +21633,7 @@ export const EDITORIAL_KO: Record<string, string> = {
   "emilio-segre.moment.2":
     "미국 국립과학원의 전기(傳記)는 그를 '자존심이 강하고, 냉담하며, 다소 위압적'이라고 직접적으로 묘사하며, 이러한 성향을 테크네튬 발견에 대한 인정이 충분치 않다고 느낀 데서 비롯된 것으로 설명한다 -- 그의 아들 또한 별도로 그를 '종종 소원하고, 일에 몰두하며, 격려보다는 비판적인' 사람으로 묘사했다.",
   "emilio-segre.interpretation.moment.2":
-    "그의 아들에 의해서도 독립적으로 확인된 이 지속적인 대인관계 패턴은 프로필의 갈등 감내 점수의 근거이며, 단순한 장점이 아니라 양면적 특성으로 채점되었다.",
+    "그의 아들에 의해서도 독립적으로 확인된 이 지속적인 대인관계 패턴은 프로필의 갈등 감내 점수의 근거이며, 단순한 장점이 아니라 양면적 특성으로 평가된다.",
   "taha-hussein.achievement.1":
     "세 살 무렵 질병으로 시력을 잃었으나, 자신의 자서전 『알아이얌』에 따르면 시각장애와 당시의 미비한 교육 인프라에도 불구하고 알아즈하르에 이어 신설된 카이로 대학교, 그리고 소르본 대학교에서 정규 교육을 추구했다.",
   "taha-hussein.achievement.2":
@@ -21677,7 +21677,7 @@ export const EDITORIAL_KO: Record<string, string> = {
   "michael-faraday.moment.1":
     "1821년 전자기 회전을 발견한 지 일주일 만에 자신의 스승인 험프리 데이비로부터 공개적으로 표절 혐의를 받았으며, 데이비는 이후 그의 왕립학회 회원 지명에 유일한 반대표를 던졌다 -- 패러데이는 데이비가 사망할 때까지 거의 10년간 전자기학 연구에서 물러나는 것으로 대응했다.",
   "michael-faraday.interpretation.moment.1":
-    "이러한 지속적인 직업적 갈등에 계속된 관여가 아닌 물러남으로 대응한 것은 프로필의 갈등 감내 점수의 근거이며, 이 기록된 반응을 정직하게 반영하기 위해 낮은 편으로 채점되었다.",
+    "이러한 지속적인 직업적 갈등에 계속된 관여가 아닌 물러남으로 대응한 것은 프로필의 갈등 감내 점수가 낮은 편인 이유 가운데 하나다.",
   "michael-faraday.moment.2":
     "왕립학회 회장직을 두 차례 고사했으며, 자신의 발명에 대한 특허로 이익을 얻는 것을 종교적, 윤리적 근거에서 수십 년에 걸쳐 거부했다.",
   "michael-faraday.interpretation.moment.2":
@@ -31932,7 +31932,7 @@ export const EDITORIAL_KO: Record<string, string> = {
   "konstantin-tsiolkovsky.turning_point.1":
     "1917년 혁명 이후 국가는 1921년 11월 그에게 평생 명예 연금을 주었고, 1923년 헤르만 오베르트의 저서가 우주 비행에 대한 세계의 관심을 불러일으키자 소련 언론은 그를 선구자로 소개하기 시작했습니다. 학자 하게마이스터와 시디키는 1920년대에 실제 물질적 지원은 작았고, 그가 공산당에 가입한 적이 없으며, 공식 노선 밖에서 철학 소책자를 계속 자비로 펴냈다고 지적합니다.",
   "konstantin-tsiolkovsky.interpretation.turning_point.1":
-    "이러한 양상은 사고의 독립성과 부합합니다. 인정은 늦게 찾아왔지만 그가 무엇을 펴낼지는 바뀌지 않았습니다. 학자들은 이 자비 출판물에 오늘날 해로운 것으로 평가되는 우생학적 생각이 담겨 있었다고도 기록하며, 그래서 이 프로필은 이 특성을 양면적으로 표시합니다.",
+    "이러한 양상은 사고의 독립성과 부합한다. 인정은 늦게 찾아왔지만 그가 무엇을 펴낼지는 바뀌지 않았다. 학자들은 이 자비 출판물에 오늘날 해로운 것으로 평가되는 우생학적 생각이 담겨 있었다고도 기록하며, 그래서 이 프로필은 이 특성을 양면적으로 표시한다.",
   "lazzaro-spallanzani.achievement.1":
     "스팔란차니는 1765년 니덤과 뷔퐁의 실험을 되풀이하여, 끓인 침출액 속의 미생물이 저절로 생겨나는 것이 아님을 보였다. 끓인 뒤 공기를 차단해 봉한 침출액에서는 생물이 자라지 않았고, 금이 간 틈으로 공기가 들어가면 생물이 번식했다. 그는 니덤의 반론에 실험 설계를 바꾸어 답했으며, 이 연구는 훗날 파스퇴르가 이어받았고 열을 이용한 식품 보존과도 관련된다.",
   "lazzaro-spallanzani.achievement.2":

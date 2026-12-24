@@ -3,7 +3,7 @@
 The site keeps its own daily totals to show where visitors get stuck. Each count adds one to a row
 holding a day (UTC), an action, a language and a screen size. Nothing about the visitor is sent or
 stored: no answers, result link, person, id, address or time. Approved by the owner on 2026-12-23;
-the privacy policy section "Anonymous counts" describes it to visitors. **Adding an action, a split or
+the privacy policy section "Anonymous usage counts" describes it to visitors. **Adding an action, a split or
 any other field needs the owner's approval and a policy change in the same release.**
 
 ## Where things are

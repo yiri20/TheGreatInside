@@ -187,7 +187,7 @@ export const ko: Partial<Record<MessageKey, string>> & Partial<Record<PersonName
   "result.greatness.explainer":
     "Greatness Potential은 The Great Inside의 인물 데이터에서 나타난 패턴을 바탕으로 만든 참고용 프로필 점수입니다. 미래의 성공 가능성을 예측하는 지표는 아닙니다.",
   "result.greatness.how":
-    "이 점수는 당신의 특성 패턴이 데이터셋에 나타나는 여러 성취 패턴들과 얼마나 가깝게 정렬되는지를 나타냅니다.",
+    "이 점수는 당신의 특성 패턴이 이곳의 인물들에게서 나타나는 여러 성취 패턴들과 얼마나 가깝게 정렬되는지를 나타냅니다.",
   "result.match.how":
     "설문으로 산출된 당신의 특성 프로필을, 데이터베이스의 각 인물에게 동일한 기준으로 부여된 특성과 비교합니다. 근거가 더 확실한 특성일수록 비중이 커집니다.",
   "result.confidence.explainer":
@@ -269,13 +269,13 @@ export const ko: Partial<Record<MessageKey, string>> & Partial<Record<PersonName
 
   "archetype_result.strong_match.body": "가장 가까운 인물과 여러 성향에서 비슷한 패턴이 나타났습니다.",
   "archetype_result.distinctive_profile.body":
-    "당신의 특성 조합은 이 데이터셋 안에서 비교적 드뭅니다 — 특정 인물과의 일치 여부와 별개로 그 자체로 주목할 만합니다.",
+    "당신의 특성 조합은 이곳의 인물들 가운데서 비교적 드뭅니다 — 특정 인물과의 일치 여부와 별개로 그 자체로 주목할 만합니다.",
   "archetype_result.cross_field_match.body":
     "가장 가까운 인물은 예상과는 전혀 다른 분야에서 삶을 만들어간 사람입니다.",
   "archetype_result.balanced_profile.body":
     "당신의 특성은 하나의 뚜렷한 패턴으로 쏠리기보다 폭넓게 분포되어 있습니다.",
   "archetype_result.unusual_combination.body":
-    "당신의 프로필은 이 데이터셋의 특정 인물에게 뚜렷하게 수렴하지 않습니다 — 그 자체로 흥미로운 결과입니다.",
+    "당신의 프로필은 이곳의 특정 인물에게 뚜렷하게 수렴하지 않습니다 — 그 자체로 흥미로운 결과입니다.",
 
   "site.name": "The Great Inside",
   "results.hero.title": "당신의 프로필",

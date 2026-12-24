@@ -209,15 +209,17 @@
   },
   "portrait": {
     "status": "found",
-    "url": "/portraits/hypatia-engraving-1850.jpg",
-    "width": 695,
-    "height": 1000,
-    "source": "Wikimedia Commons",
-    "license": "PD-Art (PD-old-100)",
-    "creator": "unknown",
-    "date": "circa 1850",
+    "url": "/portraits/hypatia-gaspard-1908.jpg",
+    "width": 960,
+    "height": 1280,
+    "source": "Jules Maurice Gaspard, in Elbert Hubbard, Little Journeys, 1908",
+    "license": "Public domain (published in 1908; the artist died in 1919)",
+    "creator": "Jules Maurice Gaspard",
+    "date": "1908",
     "kind": "historical_depiction",
-    "sourcePageUrl": "https://commons.wikimedia.org/wiki/File:Hypatia_-_mid_19th_century_engraving.jpg",
-    "attribution": "Unknown engraver, circa 1850"
+    "sourcePageUrl": "https://commons.wikimedia.org/wiki/File:Hypatia_portrait.png",
+    "attribution": "Jules Maurice Gaspard, 1908; an imagined portrait, no likeness from her lifetime survives (cropped)",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "attributionUrl": "https://commons.wikimedia.org/wiki/File:Hypatia_portrait.png"
   }
 }

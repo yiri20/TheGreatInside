@@ -206,15 +206,17 @@
   },
   "portrait": {
     "status": "found",
-    "url": "/portraits/omar-khayyam-venediktov.jpg",
-    "width": 990,
-    "height": 1464,
-    "source": "Wikimedia Commons",
-    "license": "CC BY-SA 3.0 Unported / GFDL",
-    "creator": "A. Venediktov",
-    "date": "undated",
+    "url": "/portraits/omar-khayyam-hanscom-1905.jpg",
+    "width": 585,
+    "height": 780,
+    "source": "The Rubaiyat of Omar Khayyam, illustrated edition, 1905",
+    "license": "Public domain (published in 1905; the photographer died in 1931)",
+    "creator": "Adelaide Hanscom",
+    "date": "1905",
     "kind": "historical_depiction",
-    "sourcePageUrl": "https://commons.wikimedia.org/wiki/File:Omar_Khayyam2.JPG",
-    "attribution": "A. Venediktov"
+    "sourcePageUrl": "https://commons.wikimedia.org/wiki/File:033-Earth-could-not-answer-nor-the-Seas-that-mourn-q75-829x1159.jpg",
+    "attribution": "Adelaide Hanscom, 1905; an imagined scene for an edition of his poems, not a likeness (cropped)",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "attributionUrl": "https://commons.wikimedia.org/wiki/File:033-Earth-could-not-answer-nor-the-Seas-that-mourn-q75-829x1159.jpg"
   }
 }

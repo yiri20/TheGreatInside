@@ -131,16 +131,18 @@
   "doNotCopyKeys": [],
   "portrait": {
     "status": "found",
-    "url": "/portraits/sofia-kovalevskaya-1888.jpg",
-    "width": 345,
-    "height": 420,
-    "source": "Wikimedia Commons (likely Mittag-Leffler Institute collection)",
-    "license": "PD (life+70, author unknown)",
-    "creator": "unknown",
-    "date": "1888",
+    "url": "/portraits/sofia-kovalevskaya-1895.jpg",
+    "width": 780,
+    "height": 1040,
+    "source": "Sonia Kovalevsky: Biography and Autobiography, Macmillan, 1895",
+    "license": "Public domain (published in 1895, photographer not named)",
+    "creator": "Unknown photographer",
+    "date": "about 1890; printed 1895",
     "kind": "likeness",
-    "sourcePageUrl": "https://commons.wikimedia.org/wiki/File:Sofja_Wassiljewna_Kowalewskaja_1.jpg",
-    "attribution": "Unknown photographer, 1888"
+    "sourcePageUrl": "https://commons.wikimedia.org/wiki/File:Sofya_Kovalevskaya,_1890.jpg",
+    "attribution": "Unknown photographer, c. 1890; printed in an 1895 biography (cropped)",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "attributionUrl": "https://commons.wikimedia.org/wiki/File:Sofya_Kovalevskaya,_1890.jpg"
   },
   "provenance": {
     "createdAt": "2026-08-19T00:00:00Z",
