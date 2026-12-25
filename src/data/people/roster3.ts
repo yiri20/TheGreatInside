@@ -673,7 +673,10 @@ const seeds: PersonSeed[] = [
     tagIds: ["polymath", "systematic_thinker", "prolific"],
     archetypeIds: ["scientific_explorer", "scholarly_specialist"],
     externalIdentity: { wikidataId: "Q935" },
-    sources: [{ id: "src_newton_wikipedia", kind: "wikipedia", title: "Isaac Newton", url: "https://en.wikipedia.org/wiki/Isaac_Newton" }, { id: "src_newton_westfall", kind: "biography", title: "Richard S. Westfall, Never at Rest: A Biography of Isaac Newton (1980)" }, { id: "src_newton_royalsociety", kind: "institution", title: "The Royal Society — Isaac Newton biography" }],
+    sources: [
+      { id: "src_newton_wikipedia", kind: "wikipedia", title: "Isaac Newton", url: "https://en.wikipedia.org/wiki/Isaac_Newton" }, { id: "src_newton_westfall", kind: "biography", title: "Richard S. Westfall, Never at Rest: A Biography of Isaac Newton (1980)" }, { id: "src_newton_royalsociety", kind: "institution", title: "The Royal Society — Isaac Newton biography" },
+      { id: "src_newton_principia_book3", kind: "archive", title: "Isaac Newton, The Mathematical Principles of Natural Philosophy, Book III, Proposition IV (trans. Andrew Motte, 1846 edition, Wikisource)", url: "https://en.wikisource.org/wiki/The_Mathematical_Principles_of_Natural_Philosophy_(1846)/BookIII-Prop1" },
+    ],
     // Verified 2026-08 via a direct fetch of the Commons file page: Godfrey
     // Kneller, 1702, National Portrait Gallery London (NPG 2881). Public
     // domain (artist died 1723).
@@ -1358,6 +1361,7 @@ const seeds: PersonSeed[] = [
       { id: "src_wright_wikipedia", kind: "wikipedia", title: "Wilbur Wright", url: "https://en.wikipedia.org/wiki/Wilbur_Wright" }, { id: "src_wright_mccullough", kind: "biography", title: "David McCullough, The Wright Brothers (2015)" },
       { id: "src_wright_early_history", kind: "archive", title: "Orville and Wilbur Wright, The Early History of the Airplane (Project Gutenberg)", url: "https://gutenberg.org/cache/epub/25420/pg25420-images.html" },
       { id: "src_wright_flyer3_wikipedia", kind: "wikipedia", title: "Wright Flyer III", url: "https://en.wikipedia.org/wiki/Wright_Flyer_III" },
+      { id: "src_wright_brothers_wikipedia", kind: "wikipedia", title: "Wright brothers", url: "https://en.wikipedia.org/wiki/Wright_brothers" },
     ],
     rows: {
       // Identified specific, quantified errors in Otto Lilienthal's previously-published aerodynamic lift tables through their own systematic testing, and corrected them — documented via the brothers' own technical notes and correspondence.

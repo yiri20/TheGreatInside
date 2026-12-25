@@ -7,6 +7,7 @@ import { personDisplayName, t, type MessageKey } from "@core/i18n/index";
 import { editorialText } from "@core/i18n/editorial";
 import { QUIZ } from "@core/quiz/bank";
 import { scoreQuiz } from "@core/quiz/scoring";
+import { growthTheme, GROWTH_THEME_IDS } from "@data/mentors";
 import { SEED_PEOPLE } from "@data/people/seed";
 import { computeResultView } from "@core/results/resultView";
 import {
@@ -18,7 +19,8 @@ import {
   type MatchStory,
   type TraitStory,
 } from "@core/results/storySelection";
-import { bandForScore, developmentGuide } from "@core/interpretation/development";
+import { bandForScore } from "@core/interpretation/development";
+import { growthPlan, growthPlanText, mentorPair, resolveMentors } from "@core/growth/growthThemes";
 import { attributeName } from "@core/interpretation/rules";
 import { helpsWhenKey, selectDoNotCopy } from "@core/interpretation/targetComparison";
 import { PROFESSION_CATEGORIES } from "@core/people/directoryTaxonomy";
@@ -41,6 +43,7 @@ import {
   formatMatch,
   formatPotential,
   Grid,
+  GrowthPlanCard,
   Heading,
   IdentityHero,
   initialsFromName,
@@ -385,7 +388,14 @@ export default async function ResultsPage({
   );
   const ownPattern = selectOwnPattern(user, used);
   const dontCopy = closest ? selectDoNotCopy(closest.person, user.scores, 1)[0] : undefined;
-  const themes = selectGrowthThemes(user, story?.personFurther?.comparison.attributeId);
+  const themes = selectGrowthThemes(user, story?.personFurther?.comparison.attributeId, GROWTH_THEME_IDS);
+  // Each theme shows people the visitor has not met yet on this page, where it can.
+  const met = new Set(closest ? [closest.person.slug] : []);
+  const growth = themes.map((id) => {
+    const mentors = mentorPair(resolveMentors(growthTheme(id)!, SEED_PEOPLE), met);
+    if (mentors[0]) met.add(mentors[0].person.slug);
+    return { id, mentors };
+  });
   const others = [
     ...results.ranked
       .filter((m) => m.personId !== closest?.personId && m.personId !== results.unexpected?.personId)
@@ -404,15 +414,19 @@ export default async function ResultsPage({
           <Stack gap={4}>
             <Text tone="secondary">{t(locale, "results.share.intro", { person: closestName })}</Text>
             <div className="tgi-pair">
-              {/* One moment here is enough; the full comparison shows the others. */}
+              {/* The first page has already told one moment, so this one waits a tap away. */}
               {story.shared.map((s, i) => (
                 <Stack gap={3} key={s.comparison.attributeId}>
                   <StoryBar locale={locale} story={s} name={closestName} />
-                  {i === 0 ? (
-                    <Moment locale={locale} person={closest.person} story={s} />
-                  ) : (
-                    <Text tone="secondary">{storyLine(locale, s)}</Text>
-                  )}
+                  <Text tone="secondary">{storyLine(locale, s)}</Text>
+                  {i === 0 && s.moment ? (
+                    <details className="tgi-fold">
+                      <summary>{t(locale, "story.evidence_label", { person: closestName })}</summary>
+                      <div className="tgi-details-body">
+                        <Moment locale={locale} person={closest.person} story={s} />
+                      </div>
+                    </details>
+                  ) : null}
                 </Stack>
               ))}
             </div>
@@ -587,26 +601,39 @@ export default async function ResultsPage({
         <Stack gap={3}>
           <Text tone="secondary">{t(locale, "results.growth.intro")}</Text>
           <div>
-            {themes.map((id) => {
-              const guide = developmentGuide(id)![bandForScore(user.scores[id])];
+            {growth.map(({ id, mentors: [mentor, another] }) => {
+              const plan = growthPlan(locale, id, bandForScore(user.scores[id]));
               return (
                 <details className="tgi-fold" key={id}>
                   <summary>{attributeName(locale, id)}</summary>
                   <Stack gap={3} className="tgi-details-body">
-                    <Stack gap={1}>
-                      <Text tone="muted">{t(locale, "results.growth.try")}</Text>
-                      <p className="tgi-match__reason">{t(locale, guide.experimentKeys[0] as MessageKey)}</p>
-                    </Stack>
-                    {guide.cautionKeys[0] ? (
+                    {mentor ? (
+                      <EvidenceMoment
+                        locale={locale}
+                        person={personDisplayName(locale, mentor.person)}
+                        text={editorialText(locale, mentor.moment.textKey)!}
+                        sources={momentSources(mentor.person, mentor.moment)}
+                      />
+                    ) : null}
+                    <Heading level={3}>{t(locale, "results.growth.try")}</Heading>
+                    <GrowthPlanCard
+                      locale={locale}
+                      plan={plan}
+                      copyText={growthPlanText(locale, id, plan, `${siteUrl()}/${locale}/grow/${id}`)}
+                    />
+                    {another ? (
                       <Text tone="secondary">
-                        <strong>{t(locale, "compare.learn.watch_for")}</strong> {t(locale, guide.cautionKeys[0] as MessageKey)}
+                        {t(locale, "growth.else")}{" "}
+                        <a href={`/${locale}/people/${another.person.slug}`}>{personDisplayName(locale, another.person)}</a>
                       </Text>
                     ) : null}
+                    <a href={`/${locale}/grow/${id}`}>{t(locale, "growth.more")}</a>
                   </Stack>
                 </details>
               );
             })}
           </div>
+          <a href={`/${locale}/grow`}>{t(locale, "growth.all")}</a>
         </Stack>
       ),
     });

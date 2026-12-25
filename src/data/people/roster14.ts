@@ -286,7 +286,10 @@ const seeds: PersonSeed[] = [
       attribution: "1923 U.S. passport photograph",
       
     },
-    sources: [{ id: "src_eh_reynolds", kind: "biography", title: "Michael Reynolds, The Hemingway biography series (The Young Hemingway, Hemingway: The Paris Years, etc.)" }, { id: "src_eh_letters", kind: "archive", title: "Sandra Spanier et al., eds., The Letters of Ernest Hemingway (Cambridge University Press)" }, { id: "src_eh_movable_feast", kind: "archive", title: "Ernest Hemingway, A Moveable Feast (posthumous memoir) — read critically alongside independent biography" }, { id: "src_eh_wikipedia", kind: "wikipedia", title: "Ernest Hemingway", url: "https://en.wikipedia.org/wiki/Ernest_Hemingway" }],
+    sources: [
+      { id: "src_eh_reynolds", kind: "biography", title: "Michael Reynolds, The Hemingway biography series (The Young Hemingway, Hemingway: The Paris Years, etc.)" }, { id: "src_eh_letters", kind: "archive", title: "Sandra Spanier et al., eds., The Letters of Ernest Hemingway (Cambridge University Press)" }, { id: "src_eh_movable_feast", kind: "archive", title: "Ernest Hemingway, A Moveable Feast (posthumous memoir) — read critically alongside independent biography" }, { id: "src_eh_wikipedia", kind: "wikipedia", title: "Ernest Hemingway", url: "https://en.wikipedia.org/wiki/Ernest_Hemingway" },
+      { id: "src_eh_paris_review", kind: "archive", title: "Ernest Hemingway, The Art of Fiction No. 21, The Paris Review (1958)", url: "https://www.theparisreview.org/interviews/4825/the-art-of-fiction-no-21-ernest-hemingway" },
+    ],
     rows: {
       // Documented sustained engagement with bullfighting, deep-sea fishing, and big-game hunting as subjects he researched in real technical depth (Death in the Afternoon's bullfighting detail is documented as drawing on years of firsthand study) — genuine but narrower than a general intellectual curiosity, hence inference-level.
       curiosity: [62, 0.48, "i", "N"],

@@ -120,6 +120,7 @@ const seeds: PersonSeed[] = [
       },
       { id: "src_mozart_linz_wikipedia", kind: "wikipedia", title: "Symphony No. 36 (Mozart)", url: "https://en.wikipedia.org/wiki/Symphony_No._36_(Mozart)" },
       { id: "src_mozart_haydn_quartets_wikipedia", kind: "wikipedia", title: "Haydn Quartets (Mozart)", url: "https://en.wikipedia.org/wiki/Haydn_Quartets_(Mozart)" },
+      { id: "src_mozart_wikipedia", kind: "wikipedia", title: "Wolfgang Amadeus Mozart", url: "https://en.wikipedia.org/wiki/Wolfgang_Amadeus_Mozart" },
     ],
     rows: {
       curiosity: [78, 0.6, "s", "N"],
@@ -1606,6 +1607,7 @@ const seeds: PersonSeed[] = [
       wiki("ibnkhaldun", "Ibn Khaldun"),
       bio("ibnkhaldun", "Ibn Khaldun, The Muqaddimah (1377), trans. Franz Rosenthal (1958)"),
       { id: "src_ibnkhaldun_muqaddimah_wikipedia", kind: "wikipedia", title: "Muqaddimah", url: "https://en.wikipedia.org/wiki/Muqaddimah" },
+      { id: "src_ibnkhaldun_wikipedia", kind: "wikipedia", title: "Ibn Khaldun", url: "https://en.wikipedia.org/wiki/Ibn_Khaldun" },
     ],
     rows: {
       // Evidence base: his own autobiography (At-Ta'rif) plus the Muqaddimah

@@ -340,6 +340,10 @@ export const EDITORIAL_EN: Record<string, string> = {
   /* ------------------------------------------------- Tier-B backfill batch 1 */
 
   /* ---------------------------------------------------------- I. Newton */
+  "isaac-newton.moment.3":
+    "In Book 3 of the Principia, Newton worked out how far the Moon would fall towards the Earth in one minute if it stopped moving sideways. Scaled to the Earth's surface, the figure matched how bodies fall here. He concluded that the same gravity holds the Moon in its orbit.",
+  "isaac-newton.interpretation.moment.3":
+    "One rule was made to cover a falling body and the Moon.",
   "isaac-newton.achievement.1":
     "During the plague closures of 1665–1667, working alone at his family home in Woolsthorpe rather than at Cambridge, he laid the mathematical and experimental foundations of calculus, his theory of colors, and early gravitational theory — years before any of it reached print.",
   "isaac-newton.achievement.2":
@@ -640,13 +644,13 @@ export const EDITORIAL_EN: Record<string, string> = {
   "frederick-douglass.turning_point.1":
     "Hired out to a man named Edward Covey, known locally for 'breaking' enslaved people who resisted, Douglass eventually made a deliberate decision to physically resist a beating rather than submit, and prevailed in the ensuing confrontation. He described this moment, across all three of his autobiographies, as the point after which he ceased to feel himself a slave in spirit, even though years of actual enslavement remained ahead of him.",
   "frederick-douglass.turning_point.2":
-    "Douglass originally held William Lloyd Garrison's position that the U.S. Constitution was inherently a pro-slavery document. Influenced by the legal arguments of Lysander Spooner, he later publicly reversed this view, arguing the Constitution could be read as an anti-slavery text and used as a political tool — a reasoned position change that cost him his long alliance with Garrison's faction.",
+    "Douglass once shared William Lloyd Garrison's view that the US Constitution protected slavery. He came to read it as a text that could be used against slavery, said so publicly by 1851, and the split between the two men became one of the abolitionist movement's best-known divisions.",
   "frederick-douglass.interpretation.moment.1":
     "Read against the profile's proactive agency score, this is the same pattern in a different arena: rather than waiting to see how Black soldiers' treatment would be decided, he sought out the country's most powerful office directly.",
   "frederick-douglass.interpretation.turning_point.1":
     "The profile's high need for autonomy score sits close to this account: Douglass frames the change not as a shift in legal status, which did not change that day, but as a shift in his own sense of who actually controlled him.",
   "frederick-douglass.interpretation.turning_point.2":
-    "This is an unusually checkable case for the profile's belief updating score: the position change is dated, reasoned, and openly acknowledged at the time, rather than something read back into his life from a later retelling.",
+    "He changed a public position in public, although it cost him an ally.",
   "frederick-douglass.life_arc.1": "Born into slavery in Talbot County, Maryland; his exact birth date was unknown even to him.",
   "frederick-douglass.life_arc.2":
     "Physically resisted a beating from an overseer known for \"breaking\" enslaved people, and prevailed.",
@@ -670,6 +674,10 @@ export const EDITORIAL_EN: Record<string, string> = {
     "Ibn Sina wrote that he had studied logic, the natural sciences, mathematics and metaphysics largely by himself, in that order, and had mastered them by the age of eighteen.",
   "ibn-sina.interpretation.moment.6":
     "It is his own account, and it is also an argument for studying in the right order.",
+  "ibn-sina.moment.7":
+    "Ibn Sina wrote The Canon of Medicine, a medical encyclopedia in five books. He also wrote The Cure, a survey of philosophy and the sciences that fills twenty-two volumes in its modern Cairo edition.",
+  "ibn-sina.interpretation.moment.7":
+    "The two works belong to different fields, and he wrote both.",
   "ibn-sina.achievement.1":
     "His Canon of Medicine organized then-known medical knowledge — diseases, their causes, and their treatments — into a single, structured taxonomy rather than a loose compilation of case notes, and the resulting text was used as a standard medical reference in both the Islamic world and Europe for several centuries.",
   "ibn-sina.achievement.2":
@@ -823,11 +831,11 @@ export const EDITORIAL_EN: Record<string, string> = {
   "umm-kulthum.moment.1":
     "As a child, she trained rigorously in vocal performance and was, per multiple biographical accounts, initially disguised as a boy so she could perform religious recitations in public — training that continued and deepened across a performing career that eventually spanned roughly fifty years.",
   "umm-kulthum.moment.2":
-    "In performance, she would repeat a single line of a song many times in succession, varying the vocal ornamentation each time, extending it until she judged the emotional effect on the audience had landed — a documented, deliberate technique, not an occasional flourish.",
+    "In concert Umm Kulthum could sing a single line over and over, changing its emphasis, its intensity and sometimes its musical mode each time. The practice belonged to older classical Arabic singing, and the length of a song was never fixed in advance.",
   "umm-kulthum.turning_point.1":
     "Following Egypt's defeat in the 1967 Arab-Israeli war, Umm Kulthum organized extensive fundraising concert tours on her own initiative, rather than in response to a government request, using her public standing to mobilize concrete financial support for the country.",
   "umm-kulthum.interpretation.moment.2":
-    "This is closer to the profile's experimentation score than to simple repetition: each pass through the line was a variation being tested against the audience's response, not the same phrase repeated for effect.",
+    "Each repeat was a small variation, tried in front of the audience.",
   "umm-kulthum.interpretation.turning_point.1":
     "The profile's impact motivation score is worth reading against the specific timing here: this was a self-initiated expansion of her public role into a national one, arriving at a moment of genuine national crisis rather than as a routine extension of an existing charitable pattern.",
   "umm-kulthum.life_arc.1": "Born.",
@@ -929,13 +937,13 @@ export const EDITORIAL_EN: Record<string, string> = {
   "vincent-van-gogh.moment.3":
     "He moved to Arles specifically to secure his own independent studio space, which his letters describe as a deliberate choice for creative independence rather than a matter of circumstance.",
   "vincent-van-gogh.turning_point.1":
-    "At 27, after leaving a series of earlier, more conventional paths — art dealing, teaching, lay preaching — with no proven ability as a painter, he committed to painting full-time, relying on his brother Theo's financial support to make the shift possible.",
+    "In 1880, aged 27, Van Gogh took up art in earnest at his brother Theo's suggestion. He had already worked as an art dealer, a teacher and a lay preacher. Theo supported him financially in the years that followed.",
   "vincent-van-gogh.interpretation.moment.1":
     "The profile's collaboration score is drawn narrowly from this one arrangement's documented outcome, not from a broader claim about how he got along with people.",
   "vincent-van-gogh.interpretation.moment.3":
     "Worth noting for the profile's need for autonomy score: the studio wasn't where he happened to end up, but a space his own letters describe seeking out deliberately.",
   "vincent-van-gogh.interpretation.turning_point.1":
-    "The profile's risk tolerance score is grounded in this one dated, comparatively late decision, not a general claim about risk running through his whole life.",
+    "He began again without proof that it would work, and with someone who backed him.",
   "vincent-van-gogh.life_arc.1": "Born.",
   "vincent-van-gogh.life_arc.2":
     "Committed to painting full-time at 27, after leaving earlier paths in art dealing, teaching, and preaching.",
@@ -1183,7 +1191,7 @@ export const EDITORIAL_EN: Record<string, string> = {
   "fyodor-dostoevsky.achievement.2":
     "He repeatedly converted real, observed events into major fiction across four decades: a courier's roadside cruelty witnessed as a teenager reappeared in two later novels, a newspaper account of a seamstress's suicide became The Meek One within the same publication cycle, and the 1869 murder by a radical political circle became The Possessed.",
   "fyodor-dostoevsky.moment.1":
-    "Facing a publishing contract that required delivering an entirely new novel within about a month or forfeiting his rights to existing and future work for nine years, he hired a stenographer and dictated The Gambler to the deadline, then filed the finished manuscript with a notary roughly two hours before the publisher's office would have closed.",
+    "Dostoevsky had signed a contract that let a publisher print his work for nine years without paying him if no new novel arrived by 1 November 1866. He hired a stenographer, Anna Snitkina, and dictated The Gambler to her in twenty-six days.",
   "fyodor-dostoevsky.moment.2":
     "His second wife Anna's contemporaneous 1867 diary records a repeating pattern in their early marriage: sharp quarrels — he would \"get into a terrible rage\" over something as small as poor restaurant service — followed by quick reconciliation within the same day, a firsthand account from the person who observed it daily.",
   "fyodor-dostoevsky.turning_point.1":
@@ -1193,7 +1201,7 @@ export const EDITORIAL_EN: Record<string, string> = {
   "fyodor-dostoevsky.interpretation.achievement.1":
     "This pattern — output sustained through crisis rather than only after it — is consistent with the profile's high persistence score.",
   "fyodor-dostoevsky.interpretation.moment.1":
-    "This single, specific episode is the clearest documented instance behind the profile's high execution speed score.",
+    "He changed the way he worked to meet the date. The pressure came from a contract he had signed himself.",
   "fyodor-dostoevsky.interpretation.turning_point.1":
     "This response to a near-death event, before it was later revealed to have been staged terror, is consistent with the profile's high belief updating and adaptability scores — reframing an extreme, unchosen circumstance rather than being paralyzed by it.",
   "fyodor-dostoevsky.interpretation.turning_point.2":
@@ -1255,7 +1263,7 @@ export const EDITORIAL_EN: Record<string, string> = {
   "akio-morita.achievement.1":
     "In 1953 Morita signed a licence for Western Electric's transistor patents on behalf of a company that was still small. At the time the main consumer use anyone expected for transistors was hearing aids.",
   "akio-morita.achievement.2":
-    "He pushed the Walkman project forward in 1979 against near-unanimous internal opposition — market research predicted rejection, sales projected an unachievable volume target, marketing called the name embarrassing — and personally told Sony's board he would resign if it failed.",
+    "When Sony was preparing the Walkman in 1979, many people inside the company doubted it would sell. Akio Morita later wrote that he was so confident in it that he said he would take personal responsibility for the project.",
   "akio-morita.moment.1":
     "When the new pocket transistor radio (1957) proved slightly too large for a standard shirt pocket, he had sales staff wear specially tailored shirts with enlarged pockets during demonstrations, so the product would visibly read as pocket-sized to buyers.",
   "akio-morita.moment.2":
@@ -1265,7 +1273,7 @@ export const EDITORIAL_EN: Record<string, string> = {
   "akio-morita.turning_point.1":
     "From 1960 he rejected offers to market the company's products under established American brand names, insisting on building an independent identity abroad, and personally relocated to the United States with his wife and children to learn the market firsthand before committing further — sustaining roughly a decade of unprofitable U.S. operations before the American business became a major contributor.",
   "akio-morita.interpretation.achievement.2":
-    "Telling the board he would resign over a product almost everyone around him doubted is consistent with the profile's high decisiveness and risk tolerance scores.",
+    "This is his own account. He committed himself before anyone could know the result.",
   "akio-morita.interpretation.turning_point.1":
     "Choosing an unproven independent identity over an established one, backed by personally relocating to learn the market rather than delegating it, is one of the clearer documented instances behind the profile's risk tolerance and adaptability scores.",
 
@@ -1444,11 +1452,11 @@ export const EDITORIAL_EN: Record<string, string> = {
   "wilbur-wright.moment.3":
     "In the years after their invention became public, the Wrights pursued years of aggressive patent litigation against rival aviation developers, including Glenn Curtiss — a documented pattern that protected their invention but that some aviation historians also credit with slowing the broader development of American aviation in the following decade.",
   "wilbur-wright.turning_point.1":
-    "After years of guarding their invention from public view, Wilbur organized public demonstration flights in France in 1908 that directly and successfully convinced skeptical press and government observers who had previously doubted their flight claims — a deliberate shift from years of secrecy to public proof, not a change forced by outside pressure.",
+    "The Wrights had flown for years with few witnesses, and some French newspapers called Wilbur a bluffer. On 8 August 1908 he flew in public near Le Mans. The flight lasted 1 minute 45 seconds, and its banked turns astonished the onlookers, Louis Blériot among them.",
   "wilbur-wright.interpretation.moment.1":
     "Trusting first-hand test results over an established authority's published figures, and then building the tool needed to confirm it, is consistent with the profile's independent thinking and resourcefulness scores.",
   "wilbur-wright.interpretation.turning_point.1":
-    "Choosing exactly when to end years of self-imposed secrecy, rather than being forced into the open, is consistent with the profile's persuasiveness score — a strategic decision, not a change in temperament.",
+    "He answered doubt with something people could see for themselves.",
   "wilbur-wright.life_arc.1": "Born.",
   "wilbur-wright.life_arc.2":
     "With his brother Orville, ran a systematic research program at Kitty Hawk, building their own wind tunnel after published lift data proved unreliable.",
@@ -1505,7 +1513,7 @@ export const EDITORIAL_EN: Record<string, string> = {
   "galileo-galilei.interpretation.moment.5":
     "He wrote down his first, mistaken explanation as well as the one that replaced it.",
   "galileo-galilei.achievement.1":
-    "In 1609 Galileo heard a report of a Dutch instrument that made distant things look near. He worked out how to build one, kept improving it, and turned it on the sky. In January 1610 he saw moons circling Jupiter, and his book announcing them came out that March.",
+    "In 1609 Galileo heard of a Dutch instrument that made distant things look near. He worked out how to build one, kept improving it and turned it on the sky. In January 1610 he saw moons circling Jupiter, and by March he had published them.",
   "galileo-galilei.achievement.2":
     "His inclined-plane and pendulum experiments produced quantitative, repeatable measurements of falling-body motion — a documented, distinctly quantitative methodology apart from the qualitative physics that dominated the period, reconstructed in detail from his own notebooks by historian Stillman Drake.",
   "galileo-galilei.moment.1":
@@ -1513,7 +1521,7 @@ export const EDITORIAL_EN: Record<string, string> = {
   "galileo-galilei.moment.2":
     "Despite Johannes Kepler's published evidence for elliptical planetary orbits, Galileo continued to favor circular orbits for the rest of his life — a specific, documented instance in which he did not revise a particular technical position after new evidence became available.",
   "galileo-galilei.turning_point.1":
-    "In 1616 the Catholic Church formally prohibited Galileo from teaching or defending heliocentrism. He continued making the case for it regardless, including in the 1632 Dialogue, published after an explicit prior warning. In 1633 he was tried by the Roman Inquisition, forced to recant, and spent the remainder of his life under house arrest.",
+    "In 1616 the Catholic Church told Galileo not to teach or defend the idea that the Earth moves around the Sun. In 1632 he published the Dialogue, which argued for it. A year later the Inquisition tried him, made him recant and placed him under house arrest for life.",
   "galileo-galilei.interpretation.moment.2":
     "This is the concrete, source-grounded basis for the profile's comparatively low belief updating score on this point — not a general claim about his openness to evidence elsewhere in his career, where the telescope itself shows the opposite pattern.",
   "galileo-galilei.interpretation.turning_point.1":
@@ -1608,13 +1616,13 @@ export const EDITORIAL_EN: Record<string, string> = {
   "octavia-butler.legacy":
     "Butler's influence continued to grow after her death in 2006: Kindred became a bestselling 2017 graphic novel and a 2022 FX television series, Parable of the Sower was adapted into a stage opera in 2015, and she is now widely situated in the vanguard of Afrofuturism, a movement whose name was coined only in 1993, after most of her major work had already been published. In 2021, NASA named the Mars Perseverance rover's landing site \"Octavia E. Butler Landing\" in her honor, and the Carl Brandon Society's Octavia E. Butler Memorial Scholarship, established the year she died, continues to fund writers of color attending the Clarion workshop she once attended herself as a student.",
   "octavia-butler.moment.1":
-    "Her surviving personal notebooks, now archived at the Huntington Library, include dated personal affirmations about becoming a bestselling author, written years before that outcome — a documented record of goal-directed intent that precedes the success, not a claim reconstructed after the fact.",
+    "Octavia Butler wrote notes to herself about her goals. On a page dated 1988, now at the Huntington Library, she wrote: \"I shall be a bestselling writer.\"",
   "octavia-butler.moment.2":
     "By her own account in interviews, she worked a series of unrelated day jobs for years while sustaining her writing practice, continuing to submit work through documented years of rejection before her first novel sale.",
   "octavia-butler.moment.3":
     "Early in her career she attended the Clarion Science Fiction Writers' Workshop, a documented formative collaborative experience — notable in a career that she and her biographers otherwise describe as more comfortable in solitary writing than in public or group settings.",
   "octavia-butler.interpretation.moment.1":
-    "This kind of self-authored, dated evidence is unusually direct for grounding a trait score — most items in this profile rely on secondhand biographical description; this one rests on her own hand.",
+    "She put the goal in her own words. The Huntington describes such pages as a way to stay focused.",
 
   /* --------------------------------------------- Batch 5: Rabindranath Tagore */
   "rabindranath-tagore.achievement.1":
@@ -1624,13 +1632,13 @@ export const EDITORIAL_EN: Record<string, string> = {
   "rabindranath-tagore.moment.1":
     "Tagore composed both India's and Bangladesh's national anthems — a documented, unusual fact that reflects the reach of his creative output well beyond literature alone, into a form that would later become part of two nations' civic identity.",
   "rabindranath-tagore.moment.2":
-    "He took up painting seriously only in his sixties, decades after his literary reputation was already internationally established, pursuing it purely from continued creative interest rather than any external need.",
+    "At about sixty, with the Nobel Prize already behind him, Tagore took up drawing and painting. Artists he met in the south of France encouraged him to show the work, which was first exhibited in Paris and then across Europe.",
   "rabindranath-tagore.turning_point.1":
-    "In 1919, Tagore publicly renounced the British knighthood he had been awarded, in protest of the Jallianwala Bagh massacre in Amritsar — a high-profile act of dissent against the same colonial establishment that had honored him, carrying real social and political risk within it. In his own letter to the Viceroy explaining the decision, he wrote that he wished to \"stand, shorn of all special distinctions, by the side of my countrymen.\"",
+    "In 1919, after British-led troops fired on a crowd at Jallianwala Bagh in Amritsar, Tagore gave up the knighthood George V had awarded him four years earlier. He wrote to the Viceroy that he wished to stand, \"shorn of all special distinctions\", by the side of his countrymen.",
   "rabindranath-tagore.interpretation.moment.2":
-    "Beginning a new discipline from scratch well after mastery in another was already secure, and while there was nothing left to prove, is consistent with the profile's mastery orientation score.",
+    "He became a beginner again in a second art, late in life.",
   "rabindranath-tagore.interpretation.turning_point.1":
-    "Giving up a formal honor already granted, rather than voicing private disapproval while keeping it, is consistent with the profile's independent thinking and risk tolerance scores.",
+    "He gave up an honour he already held and said why in writing.",
   "rabindranath-tagore.life_arc.1": "Born.",
   "rabindranath-tagore.life_arc.2": "Founded an experimental school at Santiniketan that grew into Visva-Bharati University.",
   "rabindranath-tagore.life_arc.3": "Awarded the Nobel Prize in Literature for Gitanjali.",
@@ -2182,6 +2190,10 @@ export const EDITORIAL_EN: Record<string, string> = {
     "Mozart dedicated six string quartets to Joseph Haydn in 1785. In the dedication he called them the fruit of a long and laborious effort.",
   "wolfgang-amadeus-mozart.interpretation.moment.4":
     "The composer known for ease said plainly that these had been hard.",
+  "wolfgang-amadeus-mozart.moment.5":
+    "In 1782 and 1783, already an established composer, Mozart studied works by Bach and Handel in the collection of Gottfried van Swieten. Fugues in his later music show what he took from them.",
+  "wolfgang-amadeus-mozart.interpretation.moment.5":
+    "He went on studying other composers' work after his own was known.",
   "wolfgang-amadeus-mozart.achievement.1":
     "Across roughly three decades of composing, Mozart completed more than 800 works, catalogued by Köchel number from K. 1 (an early minuet from his childhood) to K. 626 (the unfinished Requiem) — an output spanning symphony (41 completed), concerto (27 for piano alone), opera, chamber music, and sacred music, each pursued as a sustained body of work rather than an occasional exercise.",
   "wolfgang-amadeus-mozart.achievement.2":
@@ -2313,6 +2325,10 @@ export const EDITORIAL_EN: Record<string, string> = {
     "Respected historians had repeated that Moses led an army of 600,000. Ibn Khaldun asked whether so many soldiers could have been fed, marched or fitted on the ground, and said that the figure could not be right.",
   "ibn-khaldun.interpretation.moment.3":
     "A number everyone had copied was checked against what is possible.",
+  "ibn-khaldun.moment.4":
+    "In 1375 Ibn Khaldun left court politics and took shelter with a Berber tribe at Qalat Ibn Salama, in what is now Algeria. He stayed for more than three years and used the seclusion to write the Muqaddimah. He left when he needed books he did not have there.",
+  "ibn-khaldun.interpretation.moment.4":
+    "He gave one book a long stretch of undisturbed time.",
   "ibn-khaldun.achievement.1":
     "In the Muqaddimah of 1377, Ibn Khaldun set out to explain why dynasties rise and fall. His answer turned on asabiyyah, the solidarity that holds a group together and weakens over generations of rule.",
   "ibn-khaldun.achievement.2":
@@ -3059,13 +3075,13 @@ export const EDITORIAL_EN: Record<string, string> = {
   "ernest-hemingway.achievement.2":
     "Volunteered as an ambulance driver on the Italian front at 18 and was severely wounded, then insisted on covering the Spanish Civil War and the D-Day landings from the front lines as a journalist two decades later.",
   "ernest-hemingway.moment.1":
-    "Told an interviewer late in life that he rewrote the ending of A Farewell to Arms 39 times before he was satisfied — a specific, quantified instance of revision rather than a general claim of care.",
+    "Asked in a Paris Review interview how much he rewrote, Hemingway said he had rewritten the last page of A Farewell to Arms thirty-nine times before he was satisfied. Asked what the problem had been, he answered: \"Getting the words right.\"",
   "ernest-hemingway.moment.2":
     "Documented across his own letters and later biography as ending several close friendships permanently over perceived rivalry, most publicly with F. Scott Fitzgerald, whom he criticized by name in his posthumously published memoir A Moveable Feast.",
   "ernest-hemingway.turning_point.1":
     "Survived two plane crashes on the same 1954 African trip, sustaining injuries from which he never fully recovered, a physical decline that coincided with the last, sparser phase of his writing career before his 1961 death.",
   "ernest-hemingway.interpretation.moment.1":
-    "This is consistent with the profile's documented perfectionism and competitiveness: exacting revision paired with a pattern of measuring his own standing directly against specific named rivals.",
+    "The count is his own. It describes one page, not every page he wrote.",
   "ernest-hemingway.interpretation.turning_point.1":
     "This is part of why the profile's ambiguity tolerance is low — it rests on the documented pattern of his final years, not on a claimed diagnosis.",
 
@@ -3102,6 +3118,10 @@ export const EDITORIAL_EN: Record<string, string> = {
     "In June 1877, while staying at the spa of Bad Kissingen, Bismarck dictated a note on the position he wanted for Germany. Every power except France should need it, and their rivalries should keep them from joining against it.",
   "otto-von-bismarck.interpretation.moment.3":
     "He wrote down the whole board and not only the next move.",
+  "otto-von-bismarck.moment.4":
+    "In 1862 the Prussian parliament rejected the government's budget. Bismarck argued that the constitution did not say what should happen then, and the government went on collecting taxes under the old budget for four years.",
+  "otto-von-bismarck.interpretation.moment.4":
+    "The conflict stayed open for years, and he did not back away from it.",
   "otto-von-bismarck.achievement.1":
     "Prussia fought Denmark in 1864, Austria in 1866 and France in 1870–71 while Bismarck was its minister-president. Before each war he worked to keep the other powers from joining in.",
   "otto-von-bismarck.achievement.2":
@@ -4399,13 +4419,13 @@ export const EDITORIAL_EN: Record<string, string> = {
   "ulysses-s-grant.moment.2":
     "Freed the one enslaved person he personally owned, William Jones, in 1859 at his own financial cost during a period of hardship, when selling him would have been more profitable.",
   "ulysses-s-grant.turning_point.1":
-    "Continued the attack on the second day of the Battle of Shiloh rather than retreating after the first day's near-defeat -- a documented instance of rapid, committed decision-making under pressure that shaped his reputation as a commander.",
+    "On the first day at Shiloh, 6 April 1862, Grant's army was surprised and driven back towards the river. Reinforcements arrived overnight. At dawn it was Grant who attacked, and by the end of the day the Confederates had withdrawn.",
   "ulysses-s-grant.interpretation.moment.1":
     "A string of civilian failures followed by rebuilding a career from a lower rank is the basis for the profile's persistence score.",
   "ulysses-s-grant.interpretation.moment.2":
     "Freeing the one person he enslaved at his own financial cost, rather than selling him when it would have been profitable, is the basis for the profile's belief updating score.",
   "ulysses-s-grant.interpretation.turning_point.1":
-    "Continuing to fight rather than retreating after a near-defeat is the basis for the profile's decisiveness score.",
+    "He acted at dawn, once help had arrived. The cost was heavy: the National Park Service counts 23,746 casualties on both sides.",
 
   "suleiman-the-magnificent.achievement.1":
     "Compiled and sustained a comprehensive legal reform program (the Kanunname) across his 46-year reign, earning him the epithet 'Kanuni' (the Lawgiver).",
@@ -4709,9 +4729,9 @@ export const EDITORIAL_EN: Record<string, string> = {
   "emilio-segre.achievement.2":
     "Persuaded Ernest Lawrence in 1936 to let him take discarded, cyclotron-irradiated molybdenum parts back to his under-resourced Palermo laboratory specifically to search for undiscovered radioactivity in them -- the act that directly led to the technetium discovery.",
   "emilio-segre.moment.1":
-    "At a contentious 1970 Berkeley meeting over splitting the Livermore weapons lab from the pure-science lab, spoke up decisively against his own reputation for caution: \"Logic argues for separation... If funding suffers, so be it\" -- a position credited with carrying the vote.",
+    "In 1970 Berkeley physicists met to discuss separating the Livermore weapons laboratory from their own. Senior colleagues feared for their funding. Segrè, thought of as cautious, listened and then said that logic argued for separation: \"If funding suffers, so be it.\" A colleague's memoir says this seemed to carry the day.",
   "emilio-segre.interpretation.moment.1":
-    "Taking a decisive public stance at a high-stakes institutional meeting, against his usual caution, is part of the basis for the profile's decisiveness score.",
+    "He listened first, then named the cost he was willing to accept.",
   "emilio-segre.moment.2":
     "A National Academy of Sciences memoir directly describes him as \"proud, aloof, and somewhat intimidating,\" a pattern the memoir traces to his feeling insufficiently recognized for the technetium discovery -- his own son separately described him as \"often remote, preoccupied with work and critical rather than encouraging.\"",
   "emilio-segre.interpretation.moment.2":
@@ -6255,9 +6275,9 @@ export const EDITORIAL_EN: Record<string, string> = {
   "pyotr-ilyich-tchaikovsky.interpretation.moment.1":
     "The episode is consistent with the profile's independent thinking: he held to his own judgement against the most authoritative pianist in Moscow, although his later revisions show he did not treat the concerto as beyond change.",
   "pyotr-ilyich-tchaikovsky.moment.2":
-    "Tchaikovsky destroyed the scores of several early works. He cut bars from the symphonic fantasia Fatum before its 1869 premiere and later destroyed the full score; he reused parts of the opera Undina in other works and then destroyed that score; and he destroyed most of the score of his first opera, The Voyevoda. In 1891 he tore up the score of a later symphonic ballad, also called The Voyevoda, after hearing it performed. Fatum, the ballad and most of the opera were reconstructed after his death, largely from surviving orchestral parts; of Undina only extracts survive.",
+    "Soon after the first performance of his symphonic ballad The Voyevoda in 1891, Tchaikovsky tore up the score. He had destroyed the score of an earlier work, Fatum, in the 1870s. Both were rebuilt after his death from the surviving orchestral parts.",
   "pyotr-ilyich-tchaikovsky.interpretation.moment.2":
-    "This pattern is consistent with the profile's perfectionism, with the loss of the originals as its visible cost. Tchaikovsky Research notes that for Fatum it is unclear whether Balakirev's criticism or a changed view of the piece lay behind the destruction.",
+    "The works survived because the players' parts were kept. High standards can also discard something others would value.",
   "pyotr-ilyich-tchaikovsky.turning_point.1":
     "Tchaikovsky had repeatedly said he could not conduct, and in October 1886 he wrote to von Meck that the very thought of the podium made him tremble. In December 1886 he took his first orchestral rehearsal, and on 19/31 January 1887 he conducted the premiere of his revised opera Cherevichki at the Bolshoi Theatre in Moscow. By the end of 1887 he had set out on a first European tour as a conductor, and over the next six years he conducted his own music in Prague, Paris, London and, in 1891, at the opening week of the new Music Hall in New York, later called Carnegie Hall.",
   "pyotr-ilyich-tchaikovsky.interpretation.turning_point.1":
@@ -18594,6 +18614,10 @@ export const EDITORIAL_KO: Record<string, string> = {
   /* ------------------------------------------------- Tier-B backfill batch 1 */
 
   /* ---------------------------------------------------------- I. Newton */
+  "isaac-newton.moment.3":
+    "《프린키피아》 3권에서 뉴턴은 달이 옆으로 움직이기를 멈춘다면 1분 동안 지구 쪽으로 얼마나 떨어질지 계산했다. 이를 지구 표면에 맞춰 환산하자 이곳에서 물체가 떨어지는 정도와 일치했다. 그는 같은 중력이 달을 궤도에 붙들고 있다고 결론지었다.",
+  "isaac-newton.interpretation.moment.3":
+    "떨어지는 물체와 달을 하나의 규칙으로 설명했다.",
   "isaac-newton.achievement.1":
     "1665~1667년 흑사병으로 케임브리지가 문을 닫았던 시기, 그는 대학 대신 울즈소프의 본가에서 홀로 지내며 미적분학과 색채 이론, 초기 중력 이론의 수학적·실험적 토대를 마련했다 — 이 성과들이 실제로 출판되기까지는 그 후로도 몇 년이 더 걸렸다.",
   "isaac-newton.achievement.2":
@@ -18882,13 +18906,13 @@ export const EDITORIAL_KO: Record<string, string> = {
   "frederick-douglass.turning_point.1":
     "저항하는 노예를 '길들이는' 것으로 지역에 알려져 있던 에드워드 코비 밑에서 일하게 된 더글러스는 결국 매질에 굴복하는 대신 물리적으로 저항하기로 결심했고, 그 대결에서 이겼다. 그는 세 편의 자서전 모두에서 이 순간을, 이후로도 여러 해 동안 실제 노예 신분은 그대로였지만 스스로를 더 이상 정신적으로 노예라고 느끼지 않게 된 분기점으로 묘사했다.",
   "frederick-douglass.turning_point.2":
-    "더글러스는 원래 미국 헌법이 본질적으로 노예제를 옹호하는 문서라는 윌리엄 로이드 개리슨의 입장을 따르고 있었다. 그러나 라이샌더 스푸너의 법률적 논증에 영향을 받아 이후 공개적으로 입장을 뒤집어, 헌법을 반노예제 문서로 읽고 정치적 도구로 활용할 수 있다고 주장했다 — 오랜 동맹이었던 개리슨 진영과의 결별이라는 대가를 치른, 근거를 갖춘 입장 변화였다.",
+    "더글러스는 한때 미국 헌법이 노예제를 보호한다는 윌리엄 로이드 개리슨의 견해를 함께했다. 그러나 헌법을 노예제에 맞서는 데 쓸 수 있는 문서로 읽게 되었고, 1851년에는 이를 공개적으로 밝혔다. 두 사람의 결별은 노예제 폐지 운동에서 가장 널리 알려진 분열 가운데 하나가 되었다.",
   "frederick-douglass.interpretation.moment.1":
     "프로필의 선제적 행동력 점수에 비추어 보면, 이는 다른 무대에서 나타난 같은 패턴이다 — 흑인 병사들의 처우가 어떻게 결정될지 지켜보는 대신, 나라에서 가장 강력한 자리를 직접 찾아간 것이다.",
   "frederick-douglass.interpretation.turning_point.1":
     "프로필의 높은 자율성 욕구 점수는 이 서술과 가깝게 맞닿아 있다 — 더글러스는 이 변화를, 그날 바뀌지 않은 법적 신분의 변화가 아니라 자신을 실제로 통제하는 존재가 누구인가에 대한 스스로의 인식 변화로 그리고 있다.",
   "frederick-douglass.interpretation.turning_point.2":
-    "프로필의 입장 수정 성향 점수를 실제 역사적 기록에 비추어 검증하기 유난히 쉬운 사례다 — 이 입장 변화는 시점이 분명하고 근거가 제시되어 있으며, 나중에 와서야 재구성된 것이 아니라 당시에 공개적으로 인정된 변화였다.",
+    "동지를 잃으면서도, 공개적으로 지녔던 입장을 공개적으로 바꾸었다.",
   "frederick-douglass.life_arc.1": "메릴랜드주 탤벗 카운티에서 노예로 태어났다; 정확한 생일은 그 자신도 알지 못했다.",
   "frederick-douglass.life_arc.2": "노예를 '길들이기'로 알려진 감독관의 매질에 맞서 몸으로 저항했고, 그를 제압했다.",
   "frederick-douglass.life_arc.3": "치밀하게 준비한 계획과 빌린 서류를 이용해 노예 신분에서 탈출했다.",
@@ -18910,6 +18934,10 @@ export const EDITORIAL_KO: Record<string, string> = {
     "이븐 시나는 논리학, 자연학, 수학, 형이상학을 이 순서대로 거의 혼자 공부했으며, 열여덟 살 무렵에는 모두 익혔다고 적었다.",
   "ibn-sina.interpretation.moment.6":
     "스스로 남긴 기록이며, 올바른 순서로 공부해야 한다는 주장이기도 하다.",
+  "ibn-sina.moment.7":
+    "이븐 시나는 다섯 권으로 된 의학 백과 《의학정전》을 썼다. 철학과 여러 학문을 두루 다룬 《치유의 서》도 썼는데, 현대 카이로판으로 스물두 권에 이른다.",
+  "ibn-sina.interpretation.moment.7":
+    "서로 다른 분야의 두 저작을 모두 그가 썼다.",
   "ibn-sina.achievement.1":
     "그의 『의학정전』(Canon of Medicine)은 당시까지 알려진 의학 지식 — 질병과 그 원인, 치료법 — 을 단편적인 임상 기록 모음이 아니라 하나의 체계적인 분류 구조로 정리했으며, 이 저작은 이슬람 세계와 유럽 모두에서 여러 세기 동안 표준 의학 참고서로 쓰였다.",
   "ibn-sina.achievement.2":
@@ -19052,11 +19080,11 @@ export const EDITORIAL_KO: Record<string, string> = {
   "umm-kulthum.moment.1":
     "어린 시절 그는 엄격한 성악 훈련을 받았는데, 여러 전기 기록에 따르면 처음에는 남자아이로 변장한 채 종교 낭송을 공개적으로 공연했다고 한다 — 이 훈련은 이후 약 50년에 이르는 공연 경력 내내 계속 이어지고 깊어졌다.",
   "umm-kulthum.moment.2":
-    "공연 중 그는 한 소절을 여러 차례 반복해 부르면서 매번 다른 장식음을 얹었고, 청중에게 원하는 감정적 효과가 전해졌다고 판단할 때까지 이를 이어갔다 — 이는 이따금의 즉흥이 아니라 기록으로 남은 의도적인 기법이었다.",
+    "움 쿨숨은 공연에서 한 소절을 거듭 부르며 그때마다 강조와 세기를, 때로는 선법까지 바꾸었다. 이는 옛 고전 아랍 성악의 방식이었고, 노래의 길이는 미리 정해져 있지 않았다.",
   "umm-kulthum.turning_point.1":
     "1967년 제3차 중동전쟁에서 이집트가 패배한 뒤, 움 쿨숨은 정부의 요청이 아니라 스스로의 판단으로 대규모 모금 콘서트 순회공연을 조직해, 자신의 대중적 영향력을 활용해 나라를 위한 실질적인 재정 지원을 이끌어냈다.",
   "umm-kulthum.interpretation.moment.2":
-    "이는 단순한 반복보다는 프로필의 실험 성향 점수에 더 가까운 대목이다 — 한 소절을 거듭 반복할 때마다 그것은 같은 구절을 효과를 위해 되풀이한 것이 아니라, 청중의 반응에 비추어 시험된 하나의 변주였다.",
+    "반복할 때마다 청중 앞에서 작은 변주를 시도한 셈이다.",
   "umm-kulthum.interpretation.turning_point.1":
     "프로필의 영향 창출 동기 점수는 여기서 시점과 함께 읽어볼 필요가 있다 — 이는 기존의 자선 활동을 관행적으로 확장한 것이 아니라, 실제 국가적 위기의 순간에 스스로 자신의 공적 역할을 국가적 차원으로 넓힌 자발적 선택이었다.",
   "umm-kulthum.life_arc.1": "태어났다.",
@@ -19154,13 +19182,13 @@ export const EDITORIAL_KO: Record<string, string> = {
   "vincent-van-gogh.moment.3":
     "그는 자신만의 독립된 작업 공간을 확보하기 위해 특별히 아를로 이주했으며, 그의 편지는 이를 상황에 떠밀린 것이 아니라 창작의 독립을 위한 의도적인 선택으로 묘사한다.",
   "vincent-van-gogh.turning_point.1":
-    "27세에, 미술상, 교사, 평신도 설교자 등 그 이전의 여러 관습적인 길을 떠난 뒤 — 화가로서 검증된 재능이 전혀 없는 상태에서 — 그는 전업 화가의 길을 택했으며, 동생 테오의 재정적 지원에 힘입어 이 전환을 감행할 수 있었다.",
+    "1880년, 스물일곱 살의 반 고흐는 동생 테오의 권유로 본격적으로 미술을 시작했다. 그전에는 미술상 직원, 교사, 평신도 설교자로 일했다. 이후 여러 해 동안 테오가 그를 재정적으로 도왔다.",
   "vincent-van-gogh.interpretation.moment.1":
     "프로필의 협업 성향 점수는 이 한 차례 작업실 공유 시도의 기록된 결과만을 좁게 반영한 것이지, 그가 사람들과 전반적으로 어떻게 지냈는지에 대한 폭넓은 판단은 아니다.",
   "vincent-van-gogh.interpretation.moment.3":
     "프로필의 자율성 욕구 점수와 관련해 주목할 점은, 그 작업실이 우연히 머물게 된 곳이 아니라 그의 편지가 직접 밝히듯 스스로 찾아 나선 공간이었다는 사실이다.",
   "vincent-van-gogh.interpretation.turning_point.1":
-    "프로필의 위험 감수 점수는 이 한 차례의, 비교적 늦은 나이에 내린 결정에 근거를 둔 것이지, 그의 삶 전체를 관통하는 위험 성향에 대한 일반적인 주장은 아니다.",
+    "잘되리라는 보장 없이, 그러나 뒷받침해 주는 사람이 있는 상태에서 다시 시작했다.",
   "vincent-van-gogh.life_arc.1": "태어났다.",
   "vincent-van-gogh.life_arc.2": "화상, 교사, 전도사 등 앞서 거친 여러 진로를 뒤로하고 27세에 전업 화가의 길을 택했다.",
   "vincent-van-gogh.life_arc.3": "독립된 자신만의 작업실을 마련하기 위해 아를로 이주했다.",
@@ -19401,7 +19429,7 @@ export const EDITORIAL_KO: Record<string, string> = {
   "fyodor-dostoevsky.achievement.2":
     "그는 사십 년에 걸쳐 실제로 목격하거나 접한 사건들을 거듭 소설로 옮겼다 — 십대 시절 길에서 목격한 마부의 잔인한 행동은 훗날 두 편의 소설에 다시 등장했고, 재봉사의 자살을 다룬 신문 기사는 같은 발행 주기 안에 『온순한 여인』으로 완성되었으며, 1869년 급진 정치 집단 내부의 살인 사건은 『악령』이 되었다.",
   "fyodor-dostoevsky.moment.1":
-    "출판 계약에 따라 약 한 달 안에 완전히 새로운 소설을 넘기지 못하면 향후 9년간 기존작과 신작 전체에 대한 권리를 잃게 될 위기에 처하자, 그는 속기사를 고용해 마감까지 『노름꾼』을 구술했고, 출판사 사무실이 문을 닫기 약 두 시간 전에 완성된 원고를 공증인에게 제출했다.",
+    "도스토옙스키가 맺은 계약에는 1866년 11월 1일까지 새 소설을 넘기지 못하면 출판업자가 9년 동안 대가 없이 그의 작품을 출간할 수 있다는 조건이 있었다. 그는 속기사 안나 스닛키나를 고용해 26일 만에 《노름꾼》을 구술했다.",
   "fyodor-dostoevsky.moment.2":
     "그의 두 번째 아내 안나가 남긴 1867년 당시의 일기에는 신혼 초기의 반복되는 패턴이 기록되어 있다 — 식당의 형편없는 접대처럼 사소한 일에도 그는 '격렬하게 화를 냈'지만, 같은 날 안에 곧 화해가 이어졌다는, 그 모습을 매일 곁에서 지켜본 사람이 남긴 1인칭 기록이다.",
   "fyodor-dostoevsky.turning_point.1":
@@ -19411,7 +19439,7 @@ export const EDITORIAL_KO: Record<string, string> = {
   "fyodor-dostoevsky.interpretation.achievement.1":
     "위기를 지나고 나서가 아니라 위기 한가운데서도 이어진 이 작업 패턴은 프로필의 높은 끈기 점수와 부합한다.",
   "fyodor-dostoevsky.interpretation.moment.1":
-    "이 하나의 구체적인 일화는 프로필의 높은 실행 속도 점수를 뒷받침하는 가장 명확한 기록된 사례다.",
+    "기한에 맞추려고 일하는 방식을 바꾸었다. 다만 그 압박은 스스로 맺은 계약에서 나왔다.",
   "fyodor-dostoevsky.interpretation.turning_point.1":
     "훗날 조작된 공포극이었음이 밝혀지는 죽음 직전의 사건에 대한 이러한 반응은 프로필의 높은 입장 수정 성향 및 적응력 점수와 부합한다 — 극단적이고 스스로 선택하지 않은 상황 앞에서 얼어붙는 대신 그것을 다시 해석해낸 것이다.",
   "fyodor-dostoevsky.interpretation.turning_point.2":
@@ -19473,7 +19501,7 @@ export const EDITORIAL_KO: Record<string, string> = {
   "akio-morita.achievement.1":
     "1953년 모리타는 아직 작은 회사를 대표해 웨스턴 일렉트릭의 트랜지스터 특허 사용 계약을 맺었다. 당시 트랜지스터를 쓸 만한 소비자 제품으로는 주로 보청기가 꼽혔다.",
   "akio-morita.achievement.2":
-    "1979년 그는 사내 거의 만장일치의 반대를 무릅쓰고 워크맨 프로젝트를 밀어붙였다 — 시장 조사는 실패를 예측했고, 영업 부서는 달성 불가능한 판매 목표를 제시했으며, 마케팅 부서는 제품명이 민망하다고 했다 — 그리고 그는 소니 이사회에 이 제품이 실패하면 사임하겠다고 직접 말했다.",
+    "1979년 소니가 워크맨을 준비할 때 회사 안에서는 팔리지 않을 것이라는 의견이 많았다. 모리타 아키오는 훗날, 자신은 확신이 있었기에 이 프로젝트에 개인적으로 책임을 지겠다고 말했다고 썼다.",
   "akio-morita.moment.1":
     "새로 나온 포켓형 트랜지스터 라디오(1957년)가 일반 셔츠 주머니에 넣기에는 조금 컸을 때, 그는 영업 직원들에게 시연 시 주머니를 크게 만든 특별 맞춤 셔츠를 입게 했다 — 그렇게 하면 구매자들 눈에 제품이 실제로 주머니에 들어가는 크기로 보이도록 하기 위해서였다.",
   "akio-morita.moment.2":
@@ -19483,7 +19511,7 @@ export const EDITORIAL_KO: Record<string, string> = {
   "akio-morita.turning_point.1":
     "1960년부터 그는 기존의 미국 브랜드 이름으로 제품을 유통하자는 제안을 거절하고 해외에서 독자적인 정체성을 구축하겠다고 고집했으며, 시장을 직접 파악하기 위해 아내와 자녀들과 함께 미국으로 이주했다 — 미국 사업이 주요한 수익원이 되기까지 약 십 년간의 적자를 감내한 끝의 결정이었다.",
   "akio-morita.interpretation.achievement.2":
-    "주변 거의 모두가 의심하던 제품을 두고 이사회에 사임까지 걸겠다고 말한 것은 프로필의 높은 결단력 및 위험 감수 점수와 부합한다.",
+    "본인이 남긴 기록이다. 결과를 아무도 알 수 없을 때 먼저 책임을 걸었다.",
   "akio-morita.interpretation.turning_point.1":
     "검증된 기존 브랜드 대신 검증되지 않은 독자적인 정체성을 선택하고, 이를 남에게 맡기지 않고 직접 이주해 시장을 익힌 것은 프로필의 위험 감수와 적응력 점수를 뒷받침하는 비교적 뚜렷한 기록 중 하나다.",
 
@@ -19640,11 +19668,11 @@ export const EDITORIAL_KO: Record<string, string> = {
   "wilbur-wright.moment.3":
     "발명품이 공개된 이후 몇 년 동안 라이트 형제는 글렌 커티스를 포함한 경쟁 항공 개발자들을 상대로 수년간의 공격적인 특허 소송을 벌였다 — 자신들의 발명을 보호한 기록된 패턴이지만, 일부 항공사 연구자들은 이후 수십 년간 미국 항공 산업 전반의 발전을 늦추는 데도 일조했다고 평가한다.",
   "wilbur-wright.turning_point.1":
-    "발명품을 대중의 시야로부터 여러 해 동안 지켜온 뒤, 윌버는 1908년 프랑스에서 공개 시연 비행을 조직해 그동안 비행 주장을 의심해 온 회의적인 언론과 정부 관찰자들을 직접적이고 성공적으로 설득했다 — 오랜 비밀 유지에서 공개적 증명으로의 의도적인 전환이었지, 외부 압력에 의해 강요된 변화가 아니었다.",
+    "라이트 형제는 몇 해 동안 지켜보는 사람이 거의 없는 가운데 비행했고, 일부 프랑스 신문은 윌버를 허풍쟁이라고 불렀다. 1908년 8월 8일 그는 르망 근처에서 공개 비행을 했다. 비행은 1분 45초였지만, 기체를 기울여 도는 모습에 루이 블레리오를 비롯한 구경꾼들이 놀랐다.",
   "wilbur-wright.interpretation.moment.1":
     "확립된 권위자가 발표한 수치보다 직접 얻은 시험 결과를 신뢰하고, 이를 확인할 도구를 직접 만든 것은 프로필의 독립적 사고 및 자원 활용 성향 점수와 부합한다.",
   "wilbur-wright.interpretation.turning_point.1":
-    "여러 해에 걸친 자발적인 비밀 유지를 언제 끝낼지 스스로 선택한 것은, 외부에 의해 공개로 떠밀린 것이 아니라는 점에서 프로필의 설득력 점수와 부합한다 — 성격의 변화가 아니라 전략적 결정이다.",
+    "의심에 말 대신 직접 볼 수 있는 것으로 답했다.",
   "wilbur-wright.life_arc.1": "태어났다.",
   "wilbur-wright.life_arc.2":
     "동생 오빌과 함께 키티호크에서 체계적인 연구를 진행했으며, 기존에 발표된 양력 데이터를 신뢰할 수 없다고 판단해 직접 풍동을 제작했다.",
@@ -19701,7 +19729,7 @@ export const EDITORIAL_KO: Record<string, string> = {
   "galileo-galilei.interpretation.moment.5":
     "처음에 했던 잘못된 설명도, 그것을 대신한 설명도 함께 적어 남겼다.",
   "galileo-galilei.achievement.1":
-    "1609년 갈릴레오는 먼 것을 가까이 보이게 하는 네덜란드의 기구에 관한 소식을 들었다. 그는 원리를 연구해 직접 만들고 거듭 개량한 뒤 하늘로 향했다. 1610년 1월 목성 둘레를 도는 위성을 보았고, 이를 알리는 책은 그해 3월에 나왔다.",
+    "1609년 갈릴레오는 먼 것을 가깝게 보이게 하는 네덜란드의 기구에 대해 들었다. 그는 만드는 방법을 알아내 계속 개량했고, 그것으로 하늘을 보았다. 1610년 1월에는 목성 둘레를 도는 위성들을 보았고, 3월에는 이를 책으로 펴냈다.",
   "galileo-galilei.achievement.2":
     "그의 경사면 및 진자 실험은 낙하 운동에 대한 정량적이고 반복 가능한 측정 결과를 만들어냈다 — 당대를 지배하던 정성적 물리학과는 뚜렷이 구별되는 정량적 방법론으로, 역사학자 스틸먼 드레이크가 그의 노트를 바탕으로 상세히 재구성했다.",
   "galileo-galilei.moment.1":
@@ -19709,7 +19737,7 @@ export const EDITORIAL_KO: Record<string, string> = {
   "galileo-galilei.moment.2":
     "요하네스 케플러가 타원 궤도에 대한 증거를 발표했음에도, 갈릴레오는 여생 동안 원 궤도를 계속 선호했다 — 새로운 증거가 나온 뒤에도 특정한 기술적 입장을 수정하지 않은, 구체적으로 기록된 사례다.",
   "galileo-galilei.turning_point.1":
-    "1616년 가톨릭교회는 갈릴레오가 태양 중심설을 가르치거나 옹호하는 것을 공식적으로 금지했다. 그럼에도 그는 1632년 『대화』를 포함해 계속해서 이를 주장했고, 이는 사전에 명시적인 경고를 받은 뒤 출판된 것이었다. 1633년 그는 로마 종교재판소에서 재판을 받았고, 철회를 강요받았으며, 남은 생애를 가택 연금 상태로 보냈다.",
+    "1616년 가톨릭교회는 갈릴레오에게 지구가 태양 둘레를 돈다는 생각을 가르치거나 옹호하지 말라고 했다. 1632년 그는 이를 옹호하는 《대화》를 펴냈다. 이듬해 종교재판소는 그를 재판해 주장을 철회하게 했고, 그는 남은 생애를 가택 연금 상태로 보냈다.",
   "galileo-galilei.interpretation.moment.2":
     "이는 이 지점에서 프로필의 상대적으로 낮은 입장 수정 성향 점수를 뒷받침하는 구체적이고 사료에 근거한 대목이다 — 그의 경력 전반에 걸친 개방성에 대한 일반적 주장이 아니며, 오히려 망원경 관측 자체는 정반대의 패턴을 보여준다.",
   "galileo-galilei.interpretation.turning_point.1":
@@ -19801,13 +19829,13 @@ export const EDITORIAL_KO: Record<string, string> = {
   "octavia-butler.legacy":
     "버틀러의 영향력은 2006년 세상을 떠난 뒤에도 계속 커졌다. 『킨드레드』는 2017년 베스트셀러 그래픽노블로, 2022년에는 FX 텔레비전 시리즈로 각색되었고, 『씨앗을 뿌리는 사람의 우화』는 2015년 무대 오페라로 만들어졌으며, 그는 오늘날 아프로퓨처리즘 — 그의 주요 작품 대부분이 이미 발표된 뒤인 1993년에야 이름이 붙은 사조 — 의 선구자 대열에 놓인다. 2021년 나사(NASA)는 화성 탐사선 퍼서비어런스의 착륙 지점을 그를 기려 '옥타비아 E. 버틀러 착륙지'로 명명했으며, 그가 세상을 떠난 해에 설립된 칼 브랜던 소사이어티의 '옥타비아 E. 버틀러 기념 장학금'은 그 자신이 학생으로 참여했던 클라리온 워크숍에 유색인종 작가들이 참가할 수 있도록 지금도 지원을 이어가고 있다.",
   "octavia-butler.moment.1":
-    "헌팅턴 도서관에 소장된 그의 개인 노트에는 베스트셀러 작가가 되겠다는, 그 결과가 이루어지기 여러 해 전에 작성된 날짜 있는 자기 다짐이 담겨 있다 — 성공을 뒤늦게 재구성한 주장이 아니라, 그 성공에 앞서 존재했던 목표 지향적 의지에 대한 기록이다.",
+    "옥타비아 버틀러는 목표에 관한 글을 스스로에게 써 두곤 했다. 지금 헌팅턴 도서관에 있는 1988년의 한 쪽에는 베스트셀러 작가가 되겠다는 다짐이 적혀 있다.",
   "octavia-butler.moment.2":
     "본인의 인터뷰에 따르면, 그는 첫 소설 판매 이전 여러 해 동안 거절이 이어지는 가운데서도 작품 투고를 계속하면서, 동시에 글쓰기와 무관한 여러 직업을 전전하며 집필 활동을 이어갔다.",
   "octavia-butler.moment.3":
     "경력 초기에 그는 클라리온 SF 작가 워크숍에 참여했는데, 이는 기록으로 남아 있는 형성기 협업 경험이다 — 본인과 전기 작가들이 대체로 공적·집단적 자리보다 혼자 글을 쓰는 것을 더 편안해했다고 묘사하는 경력 안에서 특히 눈에 띄는 사례다.",
   "octavia-butler.interpretation.moment.1":
-    "이런 종류의, 스스로 작성하고 날짜까지 남긴 증거는 특성 점수의 근거로서 이례적으로 직접적이다 — 이 프로필의 대다수 항목은 간접적인 전기적 서술에 의존하지만, 이 항목은 그 자신의 손으로 남긴 기록에 근거한다.",
+    "목표를 자신의 말로 적어 두었다. 헌팅턴 도서관은 이런 글이 집중을 이어 가는 방법이었다고 설명한다.",
 
   /* --------------------------------------------- Batch 5: Rabindranath Tagore */
   "rabindranath-tagore.achievement.1":
@@ -19817,13 +19845,13 @@ export const EDITORIAL_KO: Record<string, string> = {
   "rabindranath-tagore.moment.1":
     "타고르는 인도와 방글라데시 양국의 국가를 모두 작곡했다 — 문학을 넘어선 그의 창작 활동의 범위를 보여주는, 훗날 두 나라의 시민적 정체성의 일부가 된 이례적이고 기록된 사실이다.",
   "rabindranath-tagore.moment.2":
-    "그는 문학적 명성이 이미 국제적으로 확고히 자리 잡은 지 수십 년이 지난 예순 무렵에야 진지하게 그림을 시작했으며, 외부적 필요가 아니라 순전히 지속된 창작적 관심에서 비롯된 일이었다.",
+    "이미 노벨상을 받은 뒤인 예순 무렵, 타고르는 소묘와 그림을 시작했다. 프랑스 남부에서 만난 화가들의 권유로 파리에서 처음 작품을 선보였고, 이어 유럽 여러 곳에서 전시했다.",
   "rabindranath-tagore.turning_point.1":
-    "1919년 타고르는 암리차르에서 벌어진 잘리안왈라 바그 학살에 항의해 자신이 받은 영국 기사 작위를 공개적으로 반납했다 — 그를 그 작위로 서훈했던 바로 그 식민지 체제에 맞선 고위층 차원의 저항 행위였으며, 그 체제 안에서 실질적인 사회적·정치적 위험을 안고 있었다. 이 결정을 설명하며 총독에게 보낸 편지에서 그는 '모든 특별한 지위를 벗어던지고 동포들 곁에 서고자 한다'고 썼다.",
+    "1919년 영국군 지휘 아래의 병력이 암리차르 잘리안왈라 바그의 군중에게 총을 쏜 뒤, 타고르는 4년 전 조지 5세에게 받은 기사 작위를 반납했다. 그는 총독에게 보낸 편지에서 모든 특별한 지위를 벗고 동포들 곁에 서고 싶다고 썼다.",
   "rabindranath-tagore.interpretation.moment.2":
-    "이미 다른 분야에서 숙련이 확고히 자리 잡은 뒤에도, 더는 증명할 것이 남아 있지 않은 상태에서 처음부터 새로운 분야를 시작한 것은 프로필의 숙련 지향 점수와 부합한다.",
+    "인생 후반에 또 하나의 예술에서 다시 초보자가 되었다.",
   "rabindranath-tagore.interpretation.turning_point.1":
-    "이미 받은 공식적인 서훈을 유지한 채 사적으로만 불만을 표하는 대신 그것을 반납한 것은 프로필의 독립적 사고 및 위험 감수 점수와 부합한다.",
+    "이미 받은 영예를 내려놓고 그 이유를 글로 밝혔다.",
   "rabindranath-tagore.life_arc.1": "태어났다.",
   "rabindranath-tagore.life_arc.2": "산티니케탄에 실험 학교를 세웠고, 이는 훗날 비스바바라티 대학교로 성장했다.",
   "rabindranath-tagore.life_arc.3": "시집 『기탄잘리』로 노벨 문학상을 수상했다.",
@@ -20353,6 +20381,10 @@ export const EDITORIAL_KO: Record<string, string> = {
     "1785년 모차르트는 현악 사중주 여섯 곡을 요제프 하이든에게 헌정했다. 헌정사에서 그는 이 곡들을 길고 힘든 노력의 결실이라고 불렀다.",
   "wolfgang-amadeus-mozart.interpretation.moment.4":
     "쉽게 쓰는 것으로 알려진 작곡가가 이 곡들은 힘들었다고 분명히 밝혔다.",
+  "wolfgang-amadeus-mozart.moment.5":
+    "이미 작곡가로 자리를 잡은 1782년과 1783년, 모차르트는 고트프리트 판 스비텐이 소장한 바흐와 헨델의 작품을 공부했다. 그 영향은 후기 작품의 푸가에서 드러난다.",
+  "wolfgang-amadeus-mozart.interpretation.moment.5":
+    "자신의 음악이 알려진 뒤에도 그는 다른 작곡가의 작품을 계속 공부했다.",
   "wolfgang-amadeus-mozart.achievement.1":
     "약 30년에 걸친 작곡 활동 동안 모차르트는 쾨헬 번호로 정리된 800곡이 넘는 작품을 남겼다 — 어린 시절에 쓴 초기 미뉴에트인 K.1부터 미완성으로 남은 레퀴엠 K.626까지다. 그의 작품은 교향곡(41곡), 협주곡(피아노협주곡만 27곡), 오페라, 실내악, 종교음악에 이르기까지 각 장르를 일회성이 아닌 지속적인 작업으로 다뤘다.",
   "wolfgang-amadeus-mozart.achievement.2":
@@ -20465,6 +20497,10 @@ export const EDITORIAL_KO: Record<string, string> = {
     "이름난 역사가들은 모세가 60만 군대를 이끌었다는 이야기를 되풀이해 왔다. 이븐 할둔은 그 많은 병사를 먹이고 행군시키고 그 땅에 세울 수 있었겠느냐고 물으며, 옳은 숫자일 수 없다고 했다.",
   "ibn-khaldun.interpretation.moment.3":
     "모두가 옮겨 적던 숫자를 실제로 가능한지 따져 보았다.",
+  "ibn-khaldun.moment.4":
+    "1375년 이븐 할둔은 궁정 정치를 떠나 지금의 알제리에 있는 칼라트 이븐 살라마에서 한 베르베르 부족의 보호를 받았다. 그는 그곳에 3년 넘게 머물며 외부와 떨어진 시간을 《무깟디마》를 쓰는 데 썼다. 그곳에 없는 책이 필요해지자 떠났다.",
+  "ibn-khaldun.interpretation.moment.4":
+    "그는 한 권의 책에 방해받지 않는 긴 시간을 내주었다.",
   "ibn-khaldun.achievement.1":
     "1377년 《무깟디마》에서 이븐 할둔은 왕조가 왜 일어나고 무너지는지 설명하려 했다. 그가 찾은 답은 아사비야, 곧 집단을 묶어 주지만 통치가 여러 세대 이어지면 약해지는 연대감이었다.",
   "ibn-khaldun.achievement.2":
@@ -21193,13 +21229,13 @@ export const EDITORIAL_KO: Record<string, string> = {
   "ernest-hemingway.achievement.2":
     "18세에 이탈리아 전선에서 구급차 운전병으로 자원했다가 중상을 입었고, 20년 뒤에는 스페인 내전과 노르망디 상륙작전을 종군기자로서 굳이 최전선에서 취재하겠다고 고집했다.",
   "ernest-hemingway.moment.1":
-    "말년의 한 인터뷰에서 《무기여 잘 있거라》의 결말을 만족할 때까지 39번 다시 썼다고 밝혔다 — 막연한 성실함의 주장이 아니라 구체적으로 수치화된 퇴고 사례다.",
+    "《파리 리뷰》 인터뷰에서 얼마나 고쳐 쓰느냐는 질문을 받자, 헤밍웨이는 《무기여 잘 있거라》의 마지막 쪽을 서른아홉 번 고쳐 쓴 뒤에야 만족했다고 답했다. 무엇이 문제였느냐는 물음에는 알맞은 말을 찾는 일이었다고 했다.",
   "ernest-hemingway.moment.2":
     "자신의 편지와 후일 전기에 따르면 경쟁 관계로 여겨지는 감정 때문에 가까운 우정을 여러 차례 완전히 끊었으며, 가장 공개적인 사례는 F. 스콧 피츠제럴드로, 사후에 출판된 회고록 《movable Feast》에서 그를 실명으로 비판했다.",
   "ernest-hemingway.turning_point.1":
     "1954년 아프리카 여행 중 같은 해에 두 차례 비행기 추락 사고에서 살아남았으나 완전히 회복하지 못할 부상을 입었고, 이 육체적 쇠락은 1961년 사망하기 전 더 성겨진 마지막 창작 시기와 겹친다.",
   "ernest-hemingway.interpretation.moment.1":
-    "이는 이 프로필에 기록된 완벽주의 및 경쟁심과 부합한다 — 엄격한 퇴고와 더불어, 특정하게 이름을 밝힌 경쟁자들과 자신의 위치를 직접 견주는 패턴이 함께 나타난다.",
+    "횟수는 그가 직접 밝힌 것이다. 그가 쓴 모든 글이 아니라 한 쪽에 관한 이야기다.",
   "ernest-hemingway.interpretation.turning_point.1":
     "이 프로필에서 모호함 감내력이 낮게 평가된 근거는 진단을 내리는 것이 아니라, 말년에 기록된 행동 패턴 자체다.",
 
@@ -21236,6 +21272,10 @@ export const EDITORIAL_KO: Record<string, string> = {
     "1877년 6월 온천 도시 바트키싱겐에 머물던 비스마르크는 독일이 어떤 위치에 있어야 하는지 구술해 남겼다. 프랑스를 뺀 모든 강대국이 독일을 필요로 하고, 서로의 관계 때문에 독일에 맞서 뭉치지 못하는 상태였다.",
   "otto-von-bismarck.interpretation.moment.3":
     "다음 한 수가 아니라 판 전체를 그려 둔 글이다.",
+  "otto-von-bismarck.moment.4":
+    "1862년 프로이센 의회는 정부 예산안을 부결했다. 비스마르크는 그런 경우에 어떻게 해야 하는지 헌법에 나와 있지 않다고 주장했고, 정부는 4년 동안 이전 예산에 따라 세금을 계속 거두었다.",
+  "otto-von-bismarck.interpretation.moment.4":
+    "갈등은 여러 해 동안 풀리지 않았고, 그는 물러서지 않았다.",
   "otto-von-bismarck.achievement.1":
     "비스마르크가 총리로 있는 동안 프로이센은 1864년 덴마크, 1866년 오스트리아, 1870~71년 프랑스와 전쟁을 벌였다. 그는 전쟁마다 다른 강대국이 끼어들지 못하도록 먼저 손을 썼다.",
   "otto-von-bismarck.achievement.2":
@@ -22533,13 +22573,13 @@ export const EDITORIAL_KO: Record<string, string> = {
   "ulysses-s-grant.moment.2":
     "1859년, 자신이 소유했던 유일한 노예 윌리엄 존스를 경제적 어려움 속에서도 사비를 들여 해방시켰다 -- 그를 팔았다면 더 이득이었을 시기였다.",
   "ulysses-s-grant.turning_point.1":
-    "샤일로 전투 첫날 거의 패배에 가까운 상황에서 물러나는 대신 둘째 날 공격을 이어갔다 -- 이는 압박 속에서 신속하고 결단력 있게 행동한 구체적 사례로, 그의 지휘관으로서의 평판을 형성했다.",
+    "1862년 4월 6일 샤일로 전투 첫날, 그랜트의 군대는 기습을 받아 강 쪽으로 밀려났다. 밤사이 증원군이 도착했다. 이튿날 새벽 먼저 공격에 나선 쪽은 그랜트였고, 그날이 저물 무렵 남군은 물러났다.",
   "ulysses-s-grant.interpretation.moment.1":
     "여러 차례의 민간 경력 실패 이후 더 낮은 계급에서부터 경력을 재건한 것은 프로필의 끈기 점수의 근거다.",
   "ulysses-s-grant.interpretation.moment.2":
     "이득이 될 수 있었음에도 자신이 소유한 단 한 명을 사비를 들여 해방시킨 것은 프로필의 입장 수정 성향 점수의 근거다.",
   "ulysses-s-grant.interpretation.turning_point.1":
-    "거의 패배할 뻔한 상황에서 물러나지 않고 싸움을 이어간 것은 프로필의 결단력 점수의 근거다.",
+    "도움이 도착하자 새벽에 바로 움직였다. 대가는 컸다. 미국 국립공원관리청은 양측 사상자를 23,746명으로 집계한다.",
 
   "suleiman-the-magnificent.achievement.1":
     "46년의 치세 동안 포괄적인 법률 개혁 프로그램(카눈나메)을 편찬하고 유지했으며, 이로 인해 '카누니'(입법자)라는 칭호를 얻었다.",
@@ -22843,9 +22883,9 @@ export const EDITORIAL_KO: Record<string, string> = {
   "emilio-segre.achievement.2":
     "1936년 어니스트 로런스를 설득해 사이클로트론으로 조사(照射)된 후 폐기된 몰리브데넘 부품을 자원이 부족한 팔레르모 연구실로 가져갔으며, 그 안에서 미확인 방사능을 찾아낸 이 행동이 테크네튬 발견으로 직접 이어졌다.",
   "emilio-segre.moment.1":
-    "리버모어 무기 연구소를 순수 과학 연구소에서 분리하는 문제를 둘러싼 1970년의 논쟁적인 버클리 회의에서, 평소 신중하다는 자신의 평판과 달리 단호하게 발언했다 -- '논리적으로는 분리가 맞다... 예산에 지장이 생긴다면 그것도 감수해야 한다' -- 이 발언이 표결을 이끌어낸 것으로 평가된다.",
+    "1970년 버클리의 물리학자들은 리버모어 무기 연구소를 분리하는 문제를 두고 회의를 열었다. 원로들은 예산이 줄어들까 걱정했다. 신중한 사람으로 여겨지던 세그레는 의견을 들은 뒤, 논리적으로 분리가 맞으며 예산이 줄더라도 어쩔 수 없다고 말했다. 한 동료의 회고에 따르면 이 말이 회의의 방향을 정한 듯했다.",
   "emilio-segre.interpretation.moment.1":
-    "평소의 신중함과 달리 중대한 기로에 선 회의에서 단호한 공개적 입장을 취한 것은 프로필의 결단력 점수의 근거다.",
+    "먼저 듣고, 감수할 대가를 분명히 말했다.",
   "emilio-segre.moment.2":
     "미국 국립과학원의 전기(傳記)는 그를 '자존심이 강하고, 냉담하며, 다소 위압적'이라고 직접적으로 묘사하며, 이러한 성향을 테크네튬 발견에 대한 인정이 충분치 않다고 느낀 데서 비롯된 것으로 설명한다 -- 그의 아들 또한 별도로 그를 '종종 소원하고, 일에 몰두하며, 격려보다는 비판적인' 사람으로 묘사했다.",
   "emilio-segre.interpretation.moment.2":
@@ -24389,9 +24429,9 @@ export const EDITORIAL_KO: Record<string, string> = {
   "pyotr-ilyich-tchaikovsky.interpretation.moment.1":
     "이 일화는 모스크바에서 가장 권위 있는 피아니스트의 평가에 맞서 자신의 판단을 지킨 모습으로, 이 프로필의 독립적 사고와 어울린다. 다만 이후 스스로 수정한 점으로 보아 그가 이 협주곡을 고칠 수 없는 작품으로 여긴 것은 아니다.",
   "pyotr-ilyich-tchaikovsky.moment.2":
-    "차이콥스키는 초기 작품 여러 편의 악보를 파기했다. 교향적 환상곡 「운명」은 1869년 초연 전에 몇 마디를 삭제했고 이후 총보를 없앴다. 오페라 「운디나」는 일부를 다른 작품에 재사용한 뒤 총보를 없앴으며, 첫 오페라 「보예보다」도 대부분의 총보를 파기했다. 1891년에는 이후에 쓴 같은 제목의 교향적 발라드 「보예보다」를 연주회에서 듣고 악보를 찢어 버렸다. 「운명」과 이 발라드, 그리고 오페라 「보예보다」의 대부분은 작곡가 사후에 주로 남아 있던 관현악 파트보를 바탕으로 복원되었고, 「운디나」는 일부 발췌곡만 전한다.",
+    "1891년 교향적 발라드 「보예보다」를 초연한 직후 차이콥스키는 악보를 찢어 버렸다. 1870년대에는 그보다 앞선 작품 「운명」의 악보도 없앴다. 두 곡 모두 그가 세상을 떠난 뒤 남아 있던 관현악 파트보를 바탕으로 복원되었다.",
   "pyotr-ilyich-tchaikovsky.interpretation.moment.2":
-    "이러한 모습은 이 프로필의 완벽주의와 어울리며, 원본이 사라졌다는 점이 그 대가로 드러난다. 다만 「운명」의 경우 발라키레프의 비판 때문인지 작품에 대한 생각이 바뀌어서인지는 차이콥스키 리서치도 분명히 말하지 못한다.",
+    "연주자들의 파트보가 남아 있었기에 작품도 살아남았다. 높은 기준은 다른 사람이 아낄 만한 것까지 버리게 할 수 있다.",
   "pyotr-ilyich-tchaikovsky.turning_point.1":
     "차이콥스키는 자신이 지휘를 할 수 없다는 말을 여러 차례 했고, 1886년 10월에는 폰 메크에게 지휘대를 떠올리기만 해도 몸이 떨린다고 썼다. 그는 1886년 12월 첫 오케스트라 리허설을 직접 이끌었고, 1887년 1월 31일(구력 19일) 모스크바 볼쇼이 극장에서 개작한 오페라 「체레비츠키」의 초연을 지휘했다. 1887년이 가기 전에 첫 유럽 지휘 순회를 떠났으며, 이후 6년 동안 프라하, 파리, 런던에서 자신의 곡을 지휘했고 1891년에는 뉴욕에 새로 문을 연 뮤직 홀(훗날 카네기 홀)의 개관 주간에도 출연했다.",
   "pyotr-ilyich-tchaikovsky.interpretation.turning_point.1":

@@ -5,9 +5,11 @@ import { personDisplayName, t, tOptional, type MessageKey } from "@core/i18n/ind
 import { editorialText } from "@core/i18n/editorial";
 import { localizedAlternates } from "@lib/seo";
 import { siteUrl } from "@lib/env";
+import { themesOfPerson } from "@data/mentors";
 import { SEED_PEOPLE } from "@data/people/seed";
 import { sourceCitation } from "@core/people/sourceCitation";
 import { traitConstellation, type ConstellationTrait } from "@core/interpretation/constellation";
+import { attributeName } from "@core/interpretation/rules";
 import { personTraitExplanationItem } from "@core/interpretation/traitExplanation";
 import type { AttributeId } from "@core/attributes/attributes";
 import { rankSimilarPeople, selectOppositePerson } from "@core/matching/personSimilarity";
@@ -434,6 +436,17 @@ export default async function PersonPage({ params }: { params: Promise<PageParam
             </>
           );
         })()}
+
+        {themesOfPerson(person.slug).length > 0 ? (
+          <Stack gap={2}>
+            <Heading level={2} visualLevel={3}>{t(locale, "growth.person_page")}</Heading>
+            <Cluster gap={4}>
+              {themesOfPerson(person.slug).map((id) => (
+                <a key={id} href={`/${locale}/grow/${id}`}>{attributeName(locale, id)}</a>
+              ))}
+            </Cluster>
+          </Stack>
+        ) : null}
 
         <Divider />
 

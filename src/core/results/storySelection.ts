@@ -23,6 +23,7 @@ import { developmentGuide } from "../interpretation/development.js";
 import { advantageTraits, distinctiveTraits, HELPS_WHEN_HIGHER_SHAPES, type DistinctiveTrait } from "../interpretation/rules.js";
 import { selectLearnFromSuggestions } from "../interpretation/targetComparison.js";
 import { matchUserToPerson, type RankedMatch } from "../matching/similarity.js";
+import { sourceCitation } from "../people/sourceCitation.js";
 import { LAUNCH_LOCALES, type Person, type PersonEditorialItem, type TraitComparison, type UserProfile } from "../types.js";
 
 /** How far from the reference mean, in standard deviations, a visitor's score must be to be worth leading with. */
@@ -130,21 +131,32 @@ export function selectOwnPattern(user: UserProfile, used: ReadonlySet<AttributeI
 }
 
 /**
- * Themes the visitor may pick to try something. `first` is the difference the
- * page has just shown, so the theme follows from it; the rest are the visitor's
- * lower scores on traits where more can plausibly help. These are offers, not
- * weaknesses, and the copy must keep saying so.
+ * Themes the visitor may pick to try something, out of the `offered` ones.
+ * `first` is the difference the page has just shown, so the theme follows from
+ * it; then come the visitor's lower scores on traits where more can plausibly
+ * help. If those run out, the next lowest fill the list, so that everyone has a
+ * choice. These are offers, not weaknesses, and the copy must keep saying so.
  */
-export function selectGrowthThemes(user: UserProfile, first: AttributeId | undefined, limit = 3): AttributeId[] {
+export function selectGrowthThemes(
+  user: UserProfile,
+  first: AttributeId | undefined,
+  offered: ReadonlySet<AttributeId>,
+  limit = 3,
+): AttributeId[] {
   const others = ATTRIBUTE_IDS.filter(
     (id) =>
       id !== first &&
+      offered.has(id) &&
       HELPS_WHEN_HIGHER_SHAPES.has(ATTRIBUTES[id].contributionShape) &&
       (user.confidence[id] ?? 0) >= MIN_STORY_CONFIDENCE &&
-      (user.scores[id] ?? 50) <= GROWTH_SCORE_CEILING &&
       developmentGuide(id) !== undefined,
-  ).sort((a, b) => zScore(a, user.scores[a]) - zScore(b, user.scores[b]) || a.localeCompare(b));
-  return [...(first && developmentGuide(first) ? [first] : []), ...others].slice(0, limit);
+  ).sort(
+    (a, b) =>
+      Number((user.scores[a] ?? 50) > GROWTH_SCORE_CEILING) - Number((user.scores[b] ?? 50) > GROWTH_SCORE_CEILING) ||
+      zScore(a, user.scores[a]) - zScore(b, user.scores[b]) ||
+      a.localeCompare(b),
+  );
+  return [...(first && offered.has(first) ? [first] : []), ...others].slice(0, limit);
 }
 
 export interface MomentSource {
@@ -157,8 +169,7 @@ export function momentSources(person: Person, item: PersonEditorialItem): Moment
   return (item.sourceIds ?? []).flatMap((id) => {
     const source = person.sources.find((s) => s.id === id);
     if (!source) return [];
-    // Some long titles carry a research note after " -- "; the title itself is enough here.
-    const title = source.title.length > 100 ? source.title.split(" -- ")[0]! : source.title;
-    return [{ label: source.kind === "wikipedia" ? `Wikipedia: ${title}` : title, url: source.url }];
+    // The record behind a source carries research notes; readers get the citation.
+    return [{ label: sourceCitation(person.slug, source), url: source.url }];
   });
 }

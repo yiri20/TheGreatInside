@@ -1881,6 +1881,7 @@ details > summary > .tgi-text {
    reading order at every width. */
 .tgi-chapter {
   display: grid;
+  grid-template-columns: minmax(0, 1fr);
   gap: var(--tgi-space-4);
   padding-top: var(--tgi-space-5);
   border-top: var(--tgi-border-width) solid var(--tgi-rule);
@@ -1960,6 +1961,8 @@ details > summary > .tgi-text {
 .tgi-fold { border-bottom: var(--tgi-border-width) solid var(--tgi-rule); }
 .tgi-fold > summary { padding-block: var(--tgi-space-3); min-height: 2.75rem; font-weight: var(--tgi-weight-medium); }
 .tgi-fold > .tgi-details-body { padding-block: var(--tgi-space-3) var(--tgi-space-5); }
+/* The fold is already titled with the label. */
+.tgi-pair .tgi-fold .tgi-moment__label { display: none; }
 .tgi-results { padding-top: var(--tgi-space-6); padding-bottom: var(--tgi-space-9); }
 .tgi-potential { margin: 0; font-family: var(--tgi-font-display); font-size: var(--tgi-text-xl); color: var(--tgi-ink); }
 
@@ -2025,4 +2028,79 @@ details > summary > .tgi-text {
 @media (min-width: 768px) {
   .tgi-card-dialog__body { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); align-items: center; padding: var(--tgi-space-6); }
   .tgi-card-dialog__preview img { max-height: 70vh; }
+}
+
+/* --------------------------------------------------------- growth themes */
+.tgi-plan { display: grid; gap: var(--tgi-space-4); max-width: 40rem; }
+.tgi-plan__steps { margin: 0; display: grid; gap: var(--tgi-space-3); }
+.tgi-plan__steps dt { font-size: var(--tgi-text-sm); color: var(--tgi-ink-muted); }
+.tgi-plan__steps dd { margin: 0; font-size: var(--tgi-text-md); line-height: var(--tgi-leading-normal); }
+.tgi-plan__caution { margin: 0; color: var(--tgi-ink-secondary); }
+.tgi-plan__copy { flex-wrap: wrap; }
+.tgi-theme-list { list-style: none; margin: 0; padding: 0; display: grid; column-gap: var(--tgi-space-6); }
+.tgi-theme-list a { display: block; padding-block: var(--tgi-space-3); border-bottom: var(--tgi-border-width) solid var(--tgi-rule); color: inherit; text-decoration: none; }
+.tgi-theme-list a:hover .tgi-theme-list__name { text-decoration: underline; }
+.tgi-theme-list a:focus-visible { outline: none; box-shadow: var(--tgi-focus-ring); }
+.tgi-theme-list__name { display: block; font-family: var(--tgi-font-display); font-size: var(--tgi-text-md); }
+.tgi-theme-list__idea { display: block; font-size: var(--tgi-text-sm); color: var(--tgi-ink-secondary); }
+:lang(ko) .tgi-theme-list__idea, :lang(ko) .tgi-plan__steps dd { word-break: keep-all; }
+@media (min-width: 768px) {
+  .tgi-theme-list { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+/* ------------------------------------------------- Deep Inside (long report) */
+.tgi-report__body { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--tgi-space-4); max-width: 42rem; }
+.tgi-report__body .tgi-text { line-height: var(--tgi-leading-normal); }
+.tgi-report__heading { margin-top: var(--tgi-space-4); }
+.tgi-report__trait, .tgi-report__compare { display: grid; gap: var(--tgi-space-2); }
+.tgi-report__body > .tgi-identity-hero:not(:first-child) { margin-top: var(--tgi-space-4); }
+.tgi-report__notice {
+  display: grid;
+  gap: var(--tgi-space-2);
+  margin: 0;
+  max-width: 42rem;
+  padding: var(--tgi-space-4);
+  background: var(--tgi-surface);
+  border: var(--tgi-border-width) solid var(--tgi-rule);
+  border-radius: var(--tgi-radius-md);
+}
+.tgi-report__contents ol { margin: var(--tgi-space-3) 0 0; padding-inline-start: var(--tgi-space-5); }
+.tgi-report__contents a { display: inline-block; padding-block: var(--tgi-space-2); }
+.tgi-report__tables { display: grid; gap: var(--tgi-space-5); }
+.tgi-report__table { width: 100%; border-collapse: collapse; font-size: var(--tgi-text-sm); }
+.tgi-report__table caption { padding-bottom: var(--tgi-space-2); text-align: start; font-weight: var(--tgi-weight-medium); }
+.tgi-report__table th, .tgi-report__table td {
+  padding: var(--tgi-space-2) var(--tgi-space-2) var(--tgi-space-2) 0;
+  border-top: var(--tgi-border-width) solid var(--tgi-rule);
+  text-align: start;
+  font-weight: inherit;
+  overflow-wrap: anywhere;
+}
+.tgi-report__table td { color: var(--tgi-ink-secondary); }
+.tgi-report__table td:last-child { width: 3rem; padding-inline-end: 0; text-align: end; }
+.tgi-report__cite { display: inline-block; padding-inline: 0.15em; font-size: var(--tgi-text-sm); }
+.tgi-report__sources { margin: 0; padding-inline-start: var(--tgi-space-5); display: grid; gap: var(--tgi-space-3); font-size: var(--tgi-text-sm); overflow-wrap: anywhere; }
+.tgi-report__sources li:target { background: var(--tgi-surface); }
+:lang(ko) .tgi-report__body .tgi-text, :lang(ko) .tgi-report__notice { word-break: keep-all; }
+
+@media print {
+  @page { margin: 18mm 16mm; }
+  .tgi-root { background: #fff; }
+  .tgi-root:has(.tgi-report) > :not(main) { display: none; }
+  .tgi-report__screen { display: none; }
+  .tgi-report { max-width: none; padding: 0; }
+  /* Browsers keep headings with their text only in block layout, not in grid or flex. */
+  .tgi-report > .tgi-stack, .tgi-report .tgi-chapter, .tgi-report__body { display: block; max-width: none; }
+  .tgi-report > .tgi-stack > * + * { margin-top: var(--tgi-space-6); }
+  .tgi-report__body { margin-top: var(--tgi-space-4); }
+  .tgi-report__body > * { margin-block: 0 var(--tgi-space-4); }
+  .tgi-report__body > .tgi-report__heading { margin-top: var(--tgi-space-5); }
+  .tgi-report__tables { grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: var(--tgi-space-6); }
+  .tgi-report a { color: inherit; text-decoration: none; }
+  .tgi-report__sources a[href^="http"]::after { content: " (" attr(href) ")"; }
+  .tgi-report .tgi-heading, .tgi-report .tgi-chapter__n, .tgi-report .tgi-identity-hero { break-after: avoid; }
+  .tgi-report__trait, .tgi-report__compare, .tgi-report__table, .tgi-report__plan > div, .tgi-report__sources li,
+  .tgi-report .tgi-moment, .tgi-report__notice { break-inside: avoid; }
+  .tgi-report p { orphans: 3; widows: 3; }
+  .tgi-report .tgi-compare, .tgi-report .tgi-identity-hero { print-color-adjust: exact; -webkit-print-color-adjust: exact; }
 }

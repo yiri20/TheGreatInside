@@ -15,6 +15,7 @@ import {
   traitMoment,
   UNUSUAL_Z,
 } from "./storySelection.js";
+import { GROWTH_THEME_IDS } from "@data/mentors";
 
 const cases = Array.from({ length: 150 }, (_, i) => {
   const user = simulateQuizProfile(41_000 + i);
@@ -84,10 +85,11 @@ describe("story selection", () => {
   it("offers growth themes, starting with the difference just shown, without repeats", () => {
     for (const { user, story } of cases) {
       const first = story.personFurther?.comparison.attributeId;
-      const themes = selectGrowthThemes(user, first);
-      if (first) expect(themes[0]).toBe(first);
+      const themes = selectGrowthThemes(user, first, GROWTH_THEME_IDS);
+      if (first && GROWTH_THEME_IDS.has(first)) expect(themes[0]).toBe(first);
       expect(new Set(themes).size).toBe(themes.length);
-      expect(themes.length).toBeGreaterThan(0);
+      expect(themes).toHaveLength(3);
+      for (const id of themes) expect(GROWTH_THEME_IDS.has(id)).toBe(true);
     }
   });
 

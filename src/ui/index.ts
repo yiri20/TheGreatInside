@@ -31,7 +31,7 @@ export { IdentityHero, Rail } from "./components/layout.js";
 
 export { EvidenceMoment } from "./components/moment.js";
 
-export { PortraitCredit } from "./components/portraitCredit.js";
+export { PortraitCredit, shortLicense } from "./components/portraitCredit.js";
 
 export {
   ComparisonBar,
@@ -70,3 +70,4 @@ export {
 } from "./lib/display.js";
 
 export type { ConfidenceLevel, ImpactPresentation } from "./lib/display.js";
+export { GrowthPlanCard, GrowthPlanPicker } from "./components/growthPlan.js";

@@ -742,6 +742,13 @@ export const PERSON_EDITORIAL: Record<string, PersonEditorial> = {
         attributeId: "collaboration",
         sourceIds: ["src_newton_westfall", "src_newton_wikipedia"],
       },
+      {
+        id: "isaac-newton-moment-3",
+        textKey: "isaac-newton.moment.3",
+        interpretationKey: "isaac-newton.interpretation.moment.3",
+        attributeId: "systems_abstraction",
+        sourceIds: ["src_newton_principia_book3"],
+      },
     ],
     turningPoints: [
       {
@@ -1342,7 +1349,7 @@ export const PERSON_EDITORIAL: Record<string, PersonEditorial> = {
         textKey: "frederick-douglass.turning_point.2",
         interpretationKey: "frederick-douglass.interpretation.turning_point.2",
         attributeId: "belief_updating",
-        sourceIds: ["src_douglass_blight"],
+        sourceIds: ["src_douglass_wikipedia"],
       },
     ],
     // Life Arc Backfill Batch 2 (2026-08): 6 beats. Per the person-specific
@@ -1403,6 +1410,13 @@ export const PERSON_EDITORIAL: Record<string, PersonEditorial> = {
         interpretationKey: "ibn-sina.interpretation.moment.6",
         attributeId: "discipline",
         sourceIds: ["src_ibnsina_sep_web"],
+      },
+      {
+        id: "ibn-sina-moment-7",
+        textKey: "ibn-sina.moment.7",
+        interpretationKey: "ibn-sina.interpretation.moment.7",
+        attributeId: "cross_domain_range",
+        sourceIds: ["src_ibnsina_sep_web", "src_ibnsina_wikipedia"],
       },
     ],
     turningPoints: [
@@ -1672,7 +1686,7 @@ export const PERSON_EDITORIAL: Record<string, PersonEditorial> = {
         textKey: "umm-kulthum.moment.2",
         interpretationKey: "umm-kulthum.interpretation.moment.2",
         attributeId: "experimentation",
-        sourceIds: ["src_ummkulthum_britannica"],
+        sourceIds: ["src_ummkulthum_wikipedia"],
       },
     ],
     turningPoints: [
@@ -1939,7 +1953,7 @@ export const PERSON_EDITORIAL: Record<string, PersonEditorial> = {
         textKey: "vincent-van-gogh.turning_point.1",
         interpretationKey: "vincent-van-gogh.interpretation.turning_point.1",
         attributeId: "risk_tolerance",
-        sourceIds: ["src_vangogh_naifeh", "src_vangogh_wikipedia"],
+        sourceIds: ["src_vangogh_wikipedia"],
       },
     ],
     // Life Arc Backfill Batch 3 (2026-08): 6 beats. His Arles move (moment.3
@@ -2466,7 +2480,7 @@ export const PERSON_EDITORIAL: Record<string, PersonEditorial> = {
         textKey: "fyodor-dostoevsky.moment.1",
         interpretationKey: "fyodor-dostoevsky.interpretation.moment.1",
         attributeId: "execution_speed",
-        sourceIds: ["src_dostoevsky_encyc"],
+        sourceIds: ["src_dostoevsky_gambler_wikipedia", "src_dostoevsky_encyc"],
       },
       { id: "fyodor-dostoevsky-moment-2", textKey: "fyodor-dostoevsky.moment.2", sourceIds: ["src_dostoevsky_annadiary"] },
     ],
@@ -3058,7 +3072,7 @@ export const PERSON_EDITORIAL: Record<string, PersonEditorial> = {
         textKey: "wilbur-wright.turning_point.1",
         interpretationKey: "wilbur-wright.interpretation.turning_point.1",
         attributeId: "persuasiveness",
-        sourceIds: ["src_wright_mccullough", "src_wright_wikipedia"],
+        sourceIds: ["src_wright_brothers_wikipedia"],
       },
     ],
     // Life Arc Backfill Batch 3 (2026-08): 6 beats, entirely P1 -- every
@@ -3457,7 +3471,7 @@ export const PERSON_EDITORIAL: Record<string, PersonEditorial> = {
         textKey: "octavia-butler.moment.1",
         interpretationKey: "octavia-butler.interpretation.moment.1",
         attributeId: "achievement_drive",
-        sourceIds: ["src_butler_huntington"],
+        sourceIds: ["src_butler_huntington_page"],
       },
       { id: "octavia-butler-moment-2", textKey: "octavia-butler.moment.2", sourceIds: ["src_butler_wikipedia"] },
       { id: "octavia-butler-moment-3", textKey: "octavia-butler.moment.3", sourceIds: ["src_butler_wikipedia"] },
@@ -4654,6 +4668,13 @@ export const PERSON_EDITORIAL: Record<string, PersonEditorial> = {
         attributeId: "persistence",
         sourceIds: ["src_mozart_haydn_quartets_wikipedia"],
       },
+      {
+        id: "wolfgang-amadeus-mozart-moment-5",
+        textKey: "wolfgang-amadeus-mozart.moment.5",
+        interpretationKey: "wolfgang-amadeus-mozart.interpretation.moment.5",
+        attributeId: "mastery_orientation",
+        sourceIds: ["src_mozart_wikipedia"],
+      },
     ],
     turningPoints: [
       {
@@ -4837,6 +4858,13 @@ export const PERSON_EDITORIAL: Record<string, PersonEditorial> = {
         interpretationKey: "ibn-khaldun.interpretation.moment.3",
         attributeId: "independent_thinking",
         sourceIds: ["src_ibnkhaldun_muqaddimah_wikipedia"],
+      },
+      {
+        id: "ibn-khaldun-moment-4",
+        textKey: "ibn-khaldun.moment.4",
+        interpretationKey: "ibn-khaldun.interpretation.moment.4",
+        attributeId: "deep_focus",
+        sourceIds: ["src_ibnkhaldun_wikipedia"],
       },
     ],
     turningPoints: [
@@ -5603,7 +5631,7 @@ export const PERSON_EDITORIAL: Record<string, PersonEditorial> = {
         textKey: "ernest-hemingway.moment.1",
         interpretationKey: "ernest-hemingway.interpretation.moment.1",
         attributeId: "perfectionism",
-        sourceIds: ["src_eh_letters"],
+        sourceIds: ["src_eh_paris_review"],
       },
       { id: "ernest-hemingway-moment-2", textKey: "ernest-hemingway.moment.2", sourceIds: ["src_eh_movable_feast"] },
     ],
@@ -5680,6 +5708,13 @@ export const PERSON_EDITORIAL: Record<string, PersonEditorial> = {
         interpretationKey: "otto-von-bismarck.interpretation.moment.3",
         attributeId: "planning_orientation",
         sourceIds: ["src_ob_kissingen_wikipedia"],
+      },
+      {
+        id: "otto-von-bismarck-moment-4",
+        textKey: "otto-von-bismarck.moment.4",
+        interpretationKey: "otto-von-bismarck.interpretation.moment.4",
+        attributeId: "conflict_tolerance",
+        sourceIds: ["src_ob_wikipedia"],
       },
     ],
     turningPoints: [
@@ -7794,7 +7829,7 @@ export const PERSON_EDITORIAL: Record<string, PersonEditorial> = {
         textKey: "ulysses-s-grant.turning_point.1",
         interpretationKey: "ulysses-s-grant.interpretation.turning_point.1",
         attributeId: "decisiveness",
-        sourceIds: ["src_usg_chernow", "src_usg_white"],
+        sourceIds: ["src_usg_nps_shiloh", "src_usg_chernow", "src_usg_white"],
       },
     ],
   },
@@ -9763,7 +9798,7 @@ export const PERSON_EDITORIAL: Record<string, PersonEditorial> = {
     ],
     moments: [
       { id: "pyotr-ilyich-tchaikovsky-moment-1", textKey: "pyotr-ilyich-tchaikovsky.moment.1", interpretationKey: "pyotr-ilyich-tchaikovsky.interpretation.moment.1", attributeId: "independent_thinking", sourceIds: ["src_tchaikovsky_modest_life_letters", "src_tchaikovsky_tr_concertos", "src_tchaikovsky_poznansky_life"] },
-      { id: "pyotr-ilyich-tchaikovsky-moment-2", textKey: "pyotr-ilyich-tchaikovsky.moment.2", interpretationKey: "pyotr-ilyich-tchaikovsky.interpretation.moment.2", attributeId: "perfectionism", sourceIds: ["src_tchaikovsky_tr_early_works", "src_tchaikovsky_poznansky_life"] },
+      { id: "pyotr-ilyich-tchaikovsky-moment-2", textKey: "pyotr-ilyich-tchaikovsky.moment.2", interpretationKey: "pyotr-ilyich-tchaikovsky.interpretation.moment.2", attributeId: "perfectionism", sourceIds: ["src_tchaikovsky_tr_fatum", "src_tchaikovsky_tr_voyevoda", "src_tchaikovsky_tr_early_works", "src_tchaikovsky_poznansky_life"] },
     ],
     turningPoints: [
       { id: "pyotr-ilyich-tchaikovsky-turning-point-1", textKey: "pyotr-ilyich-tchaikovsky.turning_point.1", interpretationKey: "pyotr-ilyich-tchaikovsky.interpretation.turning_point.1", attributeId: "adaptability", sourceIds: ["src_tchaikovsky_modest_life_letters", "src_tchaikovsky_poznansky_life", "src_tchaikovsky_tr_new_york_1891"] },
