@@ -5,7 +5,7 @@ figures here. Re-run the tool if a task depends on an exact number. Overwrite
 values in this file; do not append session notes (history goes to
 `docs/archive/` or `docs/checkpoints/`).
 
-Last verified: **2026-12-24**, on `main` at `800d70a`.
+Last verified: **2026-12-25**, on `docs/beta-round-1` (local). `main` is at `800d70a`.
 
 ## Production
 
@@ -18,8 +18,10 @@ Last verified: **2026-12-24**, on `main` at `800d70a`.
   #103). Latest roster: Roster74 (PR #91, `139cbed`).
 - Beta: set up on 2026-12-24, then paused by the owner until the enhancement
   roadmap is done; no invitations sent (`docs/checkpoints/beta-round-1.md`).
-- Built, not released: the new Landing page and story-led Results, on
-  `docs/beta-round-1`, local only (`docs/checkpoints/landing-and-results-story.md`).
+- Built, not released, local only on `docs/beta-round-1`: the new Landing page and
+  story-led Results (`docs/checkpoints/landing-and-results-story.md`), then
+  sharing cards, growth themes and the Deep Inside sample
+  (`docs/checkpoints/sharing-mentors-deep-inside.md`).
 - **Standing merge blocker: none.** (The former one, mobile quiz Likert
   wrapping, is fixed and guarded by `e2e/quizLikert.spec.ts`.)
 
@@ -78,8 +80,7 @@ Known debt and limits:
   checked only on a virtual phone (`docs/checkpoints/beta-round-1.md`).
 - No Oceania region value exists, which blocks Oceania nationals.
 - Results' match explorer does not keep filters in the URL.
-- The Directory's full list takes longer to finish redrawing than before
-  batching (about 1.1-1.7 s against 0.2-0.4 s at 4x CPU, by PR #94's measure).
+- The Directory's full list redraws more slowly since batching (PR #94).
 - No real screen reader or physical phone has been used.
 - Smaller production gaps: `docs/checkpoints/production.md`.
 
@@ -127,28 +128,22 @@ its scores are in production.
 
 ## Test baseline
 
-2026-12-23, on `fix/content-beta-readiness` (merged as `800d70a`):
+2026-12-25, on `docs/beta-round-1` (local, unreleased):
 
-- `tsc --noEmit` clean; Vitest **11,638 / 11,638** (114 files).
-- `next build --webpack` clean, 2,047 static pages.
-- Playwright **1,127 / 1,127** in three shards of 3 workers. With the default 11 workers,
-  three quiz-completion tests in `interestAreaMatching.spec.ts` time out on this
-  machine, on unchanged `main` too.
+- `tsc --noEmit` clean; Vitest **11,675 / 11,675** (119 files).
+- `next build --webpack` clean, 2,093 static pages.
+- Playwright **1,156 / 1,156** in three shards of 3 workers. The default 11 workers
+  time out in `interestAreaMatching.spec.ts` on this machine, on `main` too.
 
 What to run for which change: [`TESTING.md`](TESTING.md).
 
 ## Next checkpoint
 
-The 1,000-person scale checkpoint is done
-(`docs/checkpoints/1000-person-performance.md`, **EXPANSION_GREEN**). Its first
-two follow-ups, performance/accessibility and the matching-pool diagnostic, are
-done. The portrait-rights points above remain, before any monetization. No further
-expansion is scheduled. UX Phase 1 left a short list of owner's decisions and
-untested areas in `docs/checkpoints/ux-phase-1.md`.
+The portrait-rights points above remain, before any monetization. No further
+expansion is scheduled. Owner's decisions from UX Phase 1: `docs/checkpoints/ux-phase-1.md`.
 
 ## History
 
-Everything this file used to hold, including per-roster notes, older branch
-rows, the old Product section and earlier test baselines:
+Everything this file used to hold:
 [`current-state-history-through-2026-12.md`](../archive/current-state-history-through-2026-12.md).
 Open it only for a named historical question.

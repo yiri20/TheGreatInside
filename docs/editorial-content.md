@@ -278,6 +278,9 @@ elegance is not evidence.
 - Explicitly interpretive, calibrated ("is consistent with", "helps
   explain", "illustrates", "offers one example of", "sits alongside") —
   never "proves", "shows he was", or any diagnostic phrasing.
+- Or a plain observation that makes no claim about character ("One rule was made
+  to cover a falling body and the Moon."). Never a motive or a feeling that no
+  source records. Used for the story moments since 2026-12.
 - No unsupported causality. Before writing "the same X that helped Y
   also caused Z," check: is X actually evidenced in BOTH episodes, or is
   this stitching two only-loosely-related life events into a

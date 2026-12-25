@@ -48,6 +48,7 @@ export default async function GrowthIndexPage({ params }: { params: Promise<Page
             {t(locale, "growth.quiz")}
           </Button>
         </div>
+        <a href={`/${locale}/deep-inside`}>{t(locale, "results.deep_sample")}</a>
       </Stack>
     </main>
   );

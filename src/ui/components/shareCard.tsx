@@ -27,6 +27,10 @@ interface Picture {
   file: File;
 }
 
+/** A slow font or portrait must not keep the picture from appearing: go on without it. */
+const within = <T,>(ms: number, work: Promise<T>): Promise<T | undefined> =>
+  Promise.race([work, new Promise<undefined>((resolve) => setTimeout(() => resolve(undefined), ms))]);
+
 function loadImage(url: string): Promise<HTMLImageElement | undefined> {
   return new Promise((resolve) => {
     const img = new Image();
@@ -106,9 +110,9 @@ export function ShareCardButton({
       };
       const words = `${content.name} ${content.line} ${content.heading} ${content.meta}`;
       const [portrait] = await Promise.all([
-        style === "portrait" && content.portrait ? loadImage(content.portrait.url) : undefined,
+        style === "portrait" && content.portrait ? within(6000, loadImage(content.portrait.url)) : undefined,
         // The Korean face arrives in pieces; ask for the ones this card needs.
-        document.fonts?.load(`400 48px ${fonts.display}`, words).catch(() => []),
+        document.fonts ? within(3000, document.fonts.load(`400 48px ${fonts.display}`, words).catch(() => [])) : undefined,
       ]);
       const { width, height } = SHARE_CARD_SIZE[format];
       const canvas = document.createElement("canvas");

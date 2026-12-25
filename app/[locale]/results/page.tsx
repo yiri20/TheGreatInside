@@ -725,6 +725,7 @@ export default async function ResultsPage({
             {t(locale, "person.back_to_people")}
           </Button>
         </Cluster>
+        <a href={`/${locale}/deep-inside`}>{t(locale, "results.deep_sample")}</a>
       </Stack>
     </main>
   );

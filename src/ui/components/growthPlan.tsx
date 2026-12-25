@@ -50,11 +50,11 @@ export function GrowthPlanCard({ locale, plan, copyText }: { locale: Locale; pla
       <p className="tgi-plan__caution">
         <strong>{t(locale, "compare.learn.watch_for")}</strong> {plan.caution}
       </p>
-      <span className="tgi-share tgi-plan__copy">
+      <span className="tgi-plan__copy">
         <Button variant="secondary" onClick={copy}>
           {t(locale, "growth.plan.copy")}
         </Button>
-        <span aria-live="polite" className="tgi-share__feedback tgi-text--muted">
+        <span aria-live="polite" className="tgi-plan__feedback tgi-text--muted">
           {state ? t(locale, state) : ""}
         </span>
       </span>

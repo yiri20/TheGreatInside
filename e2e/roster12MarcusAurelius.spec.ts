@@ -68,7 +68,7 @@ test("Marcus Aurelius's detail page renders meaningful editorial content (Key Ac
   await page.goto("/en-US/people/marcus-aurelius", { waitUntil: "networkidle" });
 
   await expect(page.getByRole("heading", { name: "Key Achievements" })).toBeVisible();
-  await expect(page.getByText(/never intended for publication/)).toBeVisible();
+  await expect(page.getByText(/nothing suggests that he meant them to be published/)).toBeVisible();
 
   await expect(page.getByRole("heading", { name: "Moments That Reveal Them" })).toBeVisible();
   await expect(page.getByText(/Avidius Cassius declared himself emperor/)).toBeVisible();

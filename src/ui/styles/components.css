@@ -2009,7 +2009,7 @@ details > summary > .tgi-text {
   border: var(--tgi-border-width) solid var(--tgi-rule-strong);
   border-radius: var(--tgi-radius-md);
 }
-.tgi-card-dialog::backdrop { background: rgba(28, 26, 23, 0.55); }
+.tgi-card-dialog::backdrop { background: var(--tgi-scrim-strong); }
 .tgi-card-dialog__body { display: grid; gap: var(--tgi-space-5); padding: var(--tgi-space-5); }
 .tgi-card-dialog__preview { display: grid; place-items: center; min-height: 12rem; }
 .tgi-card-dialog__preview img {
@@ -2036,7 +2036,8 @@ details > summary > .tgi-text {
 .tgi-plan__steps dt { font-size: var(--tgi-text-sm); color: var(--tgi-ink-muted); }
 .tgi-plan__steps dd { margin: 0; font-size: var(--tgi-text-md); line-height: var(--tgi-leading-normal); }
 .tgi-plan__caution { margin: 0; color: var(--tgi-ink-secondary); }
-.tgi-plan__copy { flex-wrap: wrap; }
+.tgi-plan__copy { display: flex; flex-wrap: wrap; align-items: center; gap: var(--tgi-space-3); }
+.tgi-plan__feedback { font-size: var(--tgi-text-sm); }
 .tgi-theme-list { list-style: none; margin: 0; padding: 0; display: grid; column-gap: var(--tgi-space-6); }
 .tgi-theme-list a { display: block; padding-block: var(--tgi-space-3); border-bottom: var(--tgi-border-width) solid var(--tgi-rule); color: inherit; text-decoration: none; }
 .tgi-theme-list a:hover .tgi-theme-list__name { text-decoration: underline; }
@@ -2085,7 +2086,7 @@ details > summary > .tgi-text {
 
 @media print {
   @page { margin: 18mm 16mm; }
-  .tgi-root { background: #fff; }
+  .tgi-root { background: none; }
   .tgi-root:has(.tgi-report) > :not(main) { display: none; }
   .tgi-report__screen { display: none; }
   .tgi-report { max-width: none; padding: 0; }

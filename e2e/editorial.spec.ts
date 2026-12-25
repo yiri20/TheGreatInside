@@ -61,8 +61,9 @@ test.describe("Editorial sections — present for a pilot person", () => {
       return null;
     });
     expect(distinction, "expected both a fact paragraph and a muted interpretation paragraph on the page").not.toBeNull();
-    // Calibrated language, never a diagnostic claim.
-    expect(distinction!.mutedText).toMatch(/is consistent with|helps explain/);
+    // A calibrated reading or a plain observation, never a diagnostic claim.
+    expect(distinction!.mutedText.trim()).not.toBe("");
+    expect(distinction!.mutedText).not.toMatch(/\b(proves?|demonstrates|reveals|clearly|obviously|because (he|she|they) (was|were|felt|wanted))\b/i);
     expect(distinction!.colorDiffers, "muted tone must differ in colour from a plain fact paragraph").toBe(true);
     expect(
       distinction!.fontSizeDiffers,
