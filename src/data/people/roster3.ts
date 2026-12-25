@@ -36,6 +36,8 @@ const seeds: PersonSeed[] = [
     sources: [
       { id: "src_einstein_wikipedia", kind: "wikipedia", title: "Albert Einstein", url: "https://en.wikipedia.org/wiki/Albert_Einstein" }, { id: "src_einstein_isaacson", kind: "biography", title: "Walter Isaacson, Einstein: His Life and Universe (2007)" },
       { id: "src_einstein_russell_manifesto_wikipedia", kind: "wikipedia", title: "Russell–Einstein Manifesto", url: "https://en.wikipedia.org/wiki/Russell%E2%80%93Einstein_Manifesto" },
+      { id: "src_einstein_pugwash_manifesto", kind: "archive", title: "Pugwash Conferences — The Russell-Einstein Manifesto (9 July 1955)", url: "https://pugwash.org/1955/07/09/statement-manifesto/" },
+      { id: "src_einstein_pugwash_about", kind: "institution", title: "Pugwash Conferences — About Pugwash", url: "https://pugwash.org/about/" },
     ],
     // Verified 2026-08 via a direct fetch of the Commons file page: Underwood
     // & Underwood, New York, April 1921. Public domain (published before
@@ -228,7 +230,9 @@ const seeds: PersonSeed[] = [
       attribution: "Frank Hurley, 1916 — the expedition's own official photographer; cropped by this project from the full mounted print to remove the card mount and signature",
     },
     sources: [
-      { id: "src_shackleton_wikipedia", kind: "wikipedia", title: "Ernest Shackleton", url: "https://en.wikipedia.org/wiki/Ernest_Shackleton" }, { id: "src_shackleton_lansing", kind: "biography", title: "Alfred Lansing, Endurance: Shackleton's Incredible Voyage (1959)" },
+      { id: "src_shackleton_wikipedia", kind: "wikipedia", title: "Ernest Shackleton", url: "https://en.wikipedia.org/wiki/Ernest_Shackleton" },
+      { id: "src_shackleton_rmg", kind: "institution", title: "Royal Museums Greenwich — Shackleton's search for the South Pole", url: "https://www.rmg.co.uk/stories/maritime-history/south-pole-exploration-sir-ernest-shackleton" },
+      { id: "src_shackleton_ukaht", kind: "institution", title: "UK Antarctic Heritage Trust — 16 interesting facts about Ernest Shackleton", url: "https://ukaht.org/latest-news/interesting-facts-about-ernest-shackleton/" }, { id: "src_shackleton_lansing", kind: "biography", title: "Alfred Lansing, Endurance: Shackleton's Incredible Voyage (1959)" },
       { id: "src_shackleton_south", kind: "archive", title: "Ernest Shackleton, South (1919, Project Gutenberg)", url: "https://www.gutenberg.org/cache/epub/5199/pg5199-images.html" },
     ],
     rows: {
@@ -316,7 +320,8 @@ const seeds: PersonSeed[] = [
       licenseUrl: "https://commons.wikimedia.org/wiki/File:Frederick_Douglass_(circa_1879).jpg",
       attribution: "George Kendall Warren, circa 1879, US National Archives (NAID 558770), Public Domain",
     },
-    sources: [{ id: "src_douglass_wikipedia", kind: "wikipedia", title: "Frederick Douglass", url: "https://en.wikipedia.org/wiki/Frederick_Douglass" }, { id: "src_douglass_narrative", kind: "archive", title: "Frederick Douglass, Narrative of the Life of Frederick Douglass, an American Slave (1845)" }, { id: "src_douglass_blight", kind: "biography", title: "David Blight, Frederick Douglass: Prophet of Freedom (2018)" }],
+    sources: [{ id: "src_douglass_wikipedia", kind: "wikipedia", title: "Frederick Douglass", url: "https://en.wikipedia.org/wiki/Frederick_Douglass" },
+      { id: "src_douglass_bondage", kind: "archive", title: "Frederick Douglass, My Bondage and My Freedom (1855, Project Gutenberg)", url: "https://www.gutenberg.org/cache/epub/202/pg202-images.html" }, { id: "src_douglass_narrative", kind: "archive", title: "Frederick Douglass, Narrative of the Life of Frederick Douglass, an American Slave (1845)" }, { id: "src_douglass_blight", kind: "biography", title: "David Blight, Frederick Douglass: Prophet of Freedom (2018)" }],
     rows: {
       // Documented in his own narrative: taught himself to read as an enslaved child by trading bread for reading lessons from poor white children and by studying discarded newspapers, in direct defiance of laws prohibiting it.
       curiosity: [88, 0.78, "d", "A"],
@@ -401,7 +406,8 @@ const seeds: PersonSeed[] = [
       attribution: "Painted by Justus Sustermans, 1636, National Maritime Museum, Greenwich, Public Domain",
     },
     sources: [
-      { id: "src_galileo_wikipedia", kind: "wikipedia", title: "Galileo Galilei", url: "https://en.wikipedia.org/wiki/Galileo_Galilei" }, { id: "src_galileo_drake", kind: "biography", title: "Stillman Drake, Galileo at Work: His Scientific Biography (1978)" },
+      { id: "src_galileo_wikipedia", kind: "wikipedia", title: "Galileo Galilei", url: "https://en.wikipedia.org/wiki/Galileo_Galilei" },
+      { id: "src_galileo_ebsco_dialogue", kind: "institution", title: "EBSCO Research Starters — Galileo's Dialogue Concerning the Two Chief World Systems", url: "https://www.ebsco.com/research-starters/astronomy-and-astrophysics/galileos-dialogue-concerning-two-chief-world-systems/" }, { id: "src_galileo_drake", kind: "biography", title: "Stillman Drake, Galileo at Work: His Scientific Biography (1978)" },
       { id: "src_galileo_oxford_nuncius", kind: "institution", title: "University of Oxford, Cabinet — Sidereus Nuncius, 1610", url: "https://www.cabinet.ox.ac.uk/node/6002" },
       { id: "src_galileo_sep", kind: "institution", title: "Stanford Encyclopedia of Philosophy — Galileo Galilei", url: "https://plato.stanford.edu/entries/galileo/" },
       { id: "src_galileo_jhup_two_sciences", kind: "institution", title: "Johns Hopkins University Press — Reading Galileo: Scribal Technologies and the Two New Sciences", url: "https://www.press.jhu.edu/books/title/11633/reading-galileo" },
@@ -502,7 +508,8 @@ const seeds: PersonSeed[] = [
       licenseUrl: "https://commons.wikimedia.org/wiki/File:Hildegard_von_Bingen.jpg",
       attribution: "Illumination from the Rupertsberg Codex of the Liber Scivias, c. 1175 — a traditional depiction, not a lifetime likeness, showing Hildegard receiving a vision and dictating to her scribe Volmar, Public Domain",
     },
-    sources: [{ id: "src_hildegard_wikipedia", kind: "wikipedia", title: "Hildegard of Bingen", url: "https://en.wikipedia.org/wiki/Hildegard_of_Bingen" }, { id: "src_hildegard_correspondence", kind: "archive", title: "The Letters of Hildegard of Bingen (surviving correspondence with popes, emperors, and bishops)" }, { id: "src_hildegard_worldhistory", kind: "institution", title: "World History Encyclopedia — Hildegard of Bingen" }],
+    sources: [{ id: "src_hildegard_wikipedia", kind: "wikipedia", title: "Hildegard of Bingen", url: "https://en.wikipedia.org/wiki/Hildegard_of_Bingen" },
+      { id: "src_hildegard_stanford_text", kind: "institution", title: "Stanford University — Hildegard of Bingen: life and works", url: "https://bartholomew.stanford.edu/authors/hildegardtext.html" }, { id: "src_hildegard_correspondence", kind: "archive", title: "The Letters of Hildegard of Bingen (surviving correspondence with popes, emperors, and bishops)" }, { id: "src_hildegard_worldhistory", kind: "institution", title: "World History Encyclopedia — Hildegard of Bingen" }],
     rows: {
       // Authored Physica and Causae et Curae, systematic surviving texts cataloguing plants, animals, stones, and their medicinal uses — the works themselves are the direct documented evidence.
       curiosity: [78, 0.6, "d", "A"],
@@ -950,7 +957,9 @@ const seeds: PersonSeed[] = [
       licenseUrl: "https://commons.wikimedia.org/wiki/File:Rabindranath_Tagore_in_1909.jpg",
       attribution: "Generalstabens litografiska anstalt, 1909, published in Les Prix Nobel 1913 (1914), Public Domain",
     },
-    sources: [{ id: "src_tagore_wikipedia", kind: "wikipedia", title: "Rabindranath Tagore", url: "https://en.wikipedia.org/wiki/Rabindranath_Tagore" }, { id: "src_tagore_nobel", kind: "award_body", title: "The Nobel Prize — Rabindranath Tagore, Literature 1913" }],
+    sources: [{ id: "src_tagore_wikipedia", kind: "wikipedia", title: "Rabindranath Tagore", url: "https://en.wikipedia.org/wiki/Rabindranath_Tagore" },
+      { id: "src_tagore_nobel_bio", kind: "award_body", title: "The Nobel Prize — Rabindranath Tagore, biographical", url: "https://www.nobelprize.org/prizes/literature/1913/tagore/biographical/" },
+      { id: "src_tagore_artic", kind: "institution", title: "Art Institute of Chicago — The Last Harvest: Paintings of Rabindranath Tagore, early works", url: "https://archive.artic.edu/tagore/early-works" }, { id: "src_tagore_nobel", kind: "award_body", title: "The Nobel Prize — Rabindranath Tagore, Literature 1913" }],
     rows: {
       // Produced thousands of poems and songs, novels, plays, and (later in life) paintings — the 1913 Nobel Prize in Literature for Gitanjali is a documented, independently-verified recognition of a specific body of original work.
       creative_originality: [90, 0.78, "d", "A"],
@@ -1034,7 +1043,8 @@ const seeds: PersonSeed[] = [
       kind: "historical_depiction",
     },
     sources: [
-      { id: "src_aquinas_wikipedia", kind: "wikipedia", title: "Thomas Aquinas", url: "https://en.wikipedia.org/wiki/Thomas_Aquinas" }, { id: "src_aquinas_sep", kind: "institution", title: "Stanford Encyclopedia of Philosophy — Thomas Aquinas" },
+      { id: "src_aquinas_wikipedia", kind: "wikipedia", title: "Thomas Aquinas", url: "https://en.wikipedia.org/wiki/Thomas_Aquinas" },
+      { id: "src_aquinas_summa_text", kind: "archive", title: "Thomas Aquinas, Summa Theologiae I, question 2 (New Advent)", url: "https://www.newadvent.org/summa/1002.htm" }, { id: "src_aquinas_sep", kind: "institution", title: "Stanford Encyclopedia of Philosophy — Thomas Aquinas" },
       { id: "src_aquinas_sep_web", kind: "institution", title: "Stanford Encyclopedia of Philosophy — Thomas Aquinas (online entry)", url: "https://plato.stanford.edu/entries/aquinas/" },
     ],
     rows: {
@@ -1185,7 +1195,8 @@ const seeds: PersonSeed[] = [
     tagIds: ["sustained_excellence", "independent", "self_taught"],
     archetypeIds: ["creative_creator", "social_influencer"],
     externalIdentity: { wikidataId: "Q1110560" },
-    sources: [{ id: "src_ummkulthum_wikipedia", kind: "wikipedia", title: "Umm Kulthum", url: "https://en.wikipedia.org/wiki/Umm_Kulthum" }, { id: "src_ummkulthum_britannica", kind: "institution", title: "Encyclopaedia Britannica — Umm Kulthum" }],
+    sources: [{ id: "src_ummkulthum_wikipedia", kind: "wikipedia", title: "Umm Kulthum", url: "https://en.wikipedia.org/wiki/Umm_Kulthum" },
+      { id: "src_ummkulthum_harvard_magazine", kind: "press", title: "Harvard Magazine — Umm Kulthum Ibrahim, by Virginia Danielson (1997)", url: "https://www.harvardmagazine.com/1997/07/umm-kulthum-ibrahim" }, { id: "src_ummkulthum_britannica", kind: "institution", title: "Encyclopaedia Britannica — Umm Kulthum" }],
     rows: {
       // Documented rigorous vocal training from childhood (initially disguised as a boy to perform religious recitations, per multiple biographical accounts), continuing to refine technique across a roughly 50-year performing career.
       mastery_orientation: [92, 0.78, "d", "A"],
@@ -1271,7 +1282,9 @@ const seeds: PersonSeed[] = [
       licenseUrl: "https://commons.wikimedia.org/wiki/File:Vincent_van_Gogh_-_Self-Portrait_-_Google_Art_Project.jpg",
       attribution: "Vincent van Gogh, self-portrait, 1889, Musée d'Orsay, Paris, Public Domain",
     },
-    sources: [{ id: "src_vangogh_wikipedia", kind: "wikipedia", title: "Vincent van Gogh", url: "https://en.wikipedia.org/wiki/Vincent_van_Gogh" }, { id: "src_vangogh_letters", kind: "archive", title: "Van Gogh Museum — Vincent van Gogh: The Letters (complete surviving correspondence)" }, { id: "src_vangogh_naifeh", kind: "biography", title: "Steven Naifeh and Gregory White Smith, Van Gogh: The Life (2011)" }, { id: "src_vangogh_museum_death", kind: "institution", title: "Van Gogh Museum — Vincent's Death", url: "https://www.vangoghmuseum.nl/en/art-and-stories/stories/all-stories/vincents-death" }, { id: "src_vangogh_death_wiki", kind: "wikipedia", title: "Death of Vincent van Gogh", url: "https://en.wikipedia.org/wiki/Death_of_Vincent_van_Gogh" }],
+    sources: [{ id: "src_vangogh_wikipedia", kind: "wikipedia", title: "Vincent van Gogh", url: "https://en.wikipedia.org/wiki/Vincent_van_Gogh" },
+      { id: "src_vangogh_museum_search", kind: "institution", title: "Van Gogh Museum — Vincent van Gogh's Search for His Purpose in Life: 1873–1881", url: "https://www.vangoghmuseum.nl/en/art-and-stories/vincents-life-1853-1890/looking-for-a-direction" },
+      { id: "src_vangogh_museum_first_steps", kind: "institution", title: "Van Gogh Museum — First Steps as an Artist", url: "https://www.vangoghmuseum.nl/en/art-and-stories/vincents-life-1853-1890/first-steps-as-an-artist" }, { id: "src_vangogh_letters", kind: "archive", title: "Van Gogh Museum — Vincent van Gogh: The Letters (complete surviving correspondence)" }, { id: "src_vangogh_naifeh", kind: "biography", title: "Steven Naifeh and Gregory White Smith, Van Gogh: The Life (2011)" }, { id: "src_vangogh_museum_death", kind: "institution", title: "Van Gogh Museum — Vincent's Death", url: "https://www.vangoghmuseum.nl/en/art-and-stories/stories/all-stories/vincents-death" }, { id: "src_vangogh_death_wiki", kind: "wikipedia", title: "Death of Vincent van Gogh", url: "https://en.wikipedia.org/wiki/Death_of_Vincent_van_Gogh" }],
     rows: {
       // Nearly 900 surviving letters, mostly to his brother Theo, directly document his deliberate reasoning about color relationships, composition, and technique alongside a body of over 2,000 surviving works — an unusually direct, first-person documentary record.
       aesthetic_sensitivity: [94, 0.85, "d", "A"],
@@ -1361,6 +1374,10 @@ const seeds: PersonSeed[] = [
       { id: "src_wright_wikipedia", kind: "wikipedia", title: "Wilbur Wright", url: "https://en.wikipedia.org/wiki/Wilbur_Wright" }, { id: "src_wright_mccullough", kind: "biography", title: "David McCullough, The Wright Brothers (2015)" },
       { id: "src_wright_early_history", kind: "archive", title: "Orville and Wilbur Wright, The Early History of the Airplane (Project Gutenberg)", url: "https://gutenberg.org/cache/epub/25420/pg25420-images.html" },
       { id: "src_wright_flyer3_wikipedia", kind: "wikipedia", title: "Wright Flyer III", url: "https://en.wikipedia.org/wiki/Wright_Flyer_III" },
+      { id: "src_wright_nps_huffman", kind: "institution", title: "US National Park Service — Huffman Prairie Flying Field", url: "https://www.nps.gov/daav/learn/historyculture/huffman-prairie-flying-field.htm" },
+      { id: "src_wright_nasm_lemans", kind: "institution", title: "Smithsonian National Air and Space Museum — On This Day: Wilbur Wright Flies in Europe", url: "https://airandspace.si.edu/stories/editorial/day-wilbur-wright-flies-europe" },
+      { id: "src_wright_henry_ford", kind: "institution", title: "The Henry Ford — The Wrights: Wowing the World", url: "https://www.thehenryford.org/collections/explore/sets/detail/the-wrights-wowing-the-world" },
+      { id: "src_wright_centennial_1908", kind: "institution", title: "US Centennial of Flight Commission — Chronology, 1908", url: "https://www.centennialofflight.net/chrono/1908.htm" },
       { id: "src_wright_brothers_wikipedia", kind: "wikipedia", title: "Wright brothers", url: "https://en.wikipedia.org/wiki/Wright_brothers" },
     ],
     rows: {

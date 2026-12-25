@@ -52,6 +52,8 @@ const seeds: PersonSeed[] = [
     },
     sources: [
       { id: "src_cg_memoirs", kind: "archive", title: "Catherine the Great, The Memoirs of Catherine the Great (written across her life, various manuscript sections, first published in edited form 1859) — her own account, read critically alongside independent biography" }, { id: "src_cg_montefiore", kind: "biography", title: "Simon Sebag Montefiore, Catherine the Great and Potemkin (2000)" }, { id: "src_cg_massie", kind: "biography", title: "Robert K. Massie, Catherine the Great: Portrait of a Woman (2011)" }, { id: "src_cg_wikipedia", kind: "wikipedia", title: "Catherine the Great", url: "https://en.wikipedia.org/wiki/Catherine_the_Great" },
+      { id: "src_cg_nypl", kind: "institution", title: "New York Public Library — Russia Engages the World: Catherine and the Enlightenment", url: "http://web-static.nypl.org/exhibitions/russia/history4/enlightened.html" },
+      { id: "src_cg_dict_montesquieu", kind: "institution", title: "Dictionnaire Montesquieu, ENS de Lyon — Catherine II", url: "https://dictionnaire-montesquieu.ens-lyon.fr/en/article/1377669577/en/" },
       { id: "src_cg_cdc_dimsdale", kind: "institution", title: "CDC, Emerging Infectious Diseases — Catherine the Great and Thomas Dimsdale (2022)", url: "https://wwwnc.cdc.gov/eid/article/28/10/AC-2810_article" },
       { id: "src_cg_nakaz_wikipedia", kind: "wikipedia", title: "Nakaz", url: "https://en.wikipedia.org/wiki/Nakaz" },
     ],
@@ -581,6 +583,9 @@ const seeds: PersonSeed[] = [
     },
     sources: [
       { id: "src_rbg_denotorious", kind: "biography", title: "Irin Carmon & Shana Knizhnik, Notorious RBG: The Life and Times of Ruth Bader Ginsburg (2015)" }, { id: "src_rbg_hirshman", kind: "biography", title: "Linda Hirshman, Sisters in Law: How Sandra Day O'Connor and Ruth Bader Ginsburg Went to the Supreme Court and Changed the World (2015)" }, { id: "src_rbg_own_writing", kind: "archive", title: "Ruth Bader Ginsburg, My Own Words (2016, co-edited essay/speech collection) — her own writing, read alongside independent biography" }, { id: "src_rbg_wikipedia", kind: "wikipedia", title: "Ruth Bader Ginsburg", url: "https://en.wikipedia.org/wiki/Ruth_Bader_Ginsburg" },
+      { id: "src_rbg_columbia_law", kind: "institution", title: "Columbia Law School — In Memoriam: Ruth Bader Ginsburg '59", url: "https://www.law.columbia.edu/news/archive/memoriam-ruth-bader-ginsburg-59" },
+      { id: "src_rbg_schs_advocate", kind: "institution", title: "Supreme Court Historical Society — Ruth Bader Ginsburg as an Advocate", url: "https://civics.supremecourthistory.org/article/ruth-bader-ginsburg-as-an-advocate/" },
+      { id: "src_rbg_bar_resolutions", kind: "archive", title: "Supreme Court Bar — Resolutions honoring Justice Ginsburg (2023)", url: "https://www.supremecourt.gov/about/barmemorials/Resolutions_of_the_Supreme_Court_Bar_Honoring_RBG_031723.pdf" },
       { id: "src_rbg_ledbetter_wikipedia", kind: "wikipedia", title: "Ledbetter v. Goodyear Tire & Rubber Co.", url: "https://en.wikipedia.org/wiki/Ledbetter_v._Goodyear_Tire_%26_Rubber_Co." },
       { id: "src_rbg_ledbetter_dissent", kind: "archive", title: "Ledbetter v. Goodyear — Ginsburg, J., dissenting (Cornell Legal Information Institute)", url: "https://www.law.cornell.edu/supct/html/05-1074.ZD.html" },
     ],

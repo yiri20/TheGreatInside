@@ -121,6 +121,10 @@ const seeds: PersonSeed[] = [
       { id: "src_mozart_linz_wikipedia", kind: "wikipedia", title: "Symphony No. 36 (Mozart)", url: "https://en.wikipedia.org/wiki/Symphony_No._36_(Mozart)" },
       { id: "src_mozart_haydn_quartets_wikipedia", kind: "wikipedia", title: "Haydn Quartets (Mozart)", url: "https://en.wikipedia.org/wiki/Haydn_Quartets_(Mozart)" },
       { id: "src_mozart_wikipedia", kind: "wikipedia", title: "Wolfgang Amadeus Mozart", url: "https://en.wikipedia.org/wiki/Wolfgang_Amadeus_Mozart" },
+      { id: "src_mozart_own_words", kind: "archive", title: "Mozart: The Man and the Artist, as Revealed in His Own Words (letters, ed. Friedrich Kerst, Project Gutenberg)", url: "https://www.gutenberg.org/cache/epub/4042/pg4042.txt" },
+      { id: "src_mozart_cambridge_dedication", kind: "archive", title: "Cambridge University Press — Mozart's Dedication Page (1785), translated", url: "https://www.cambridge.org/core/books/abs/mozart-the-haydn-quartets/appendix-mozarts-dedication-page-1785/4AD67F009CF900027487DF71668E37F4" },
+      { id: "src_mozart_hollywood_bowl_linz", kind: "institution", title: "Hollywood Bowl — Symphony No. 36, \"Linz\" (programme note, quoting the letter of 31 October 1783)", url: "https://www.hollywoodbowl.com/works/symphony-no-36-linz" },
+      { id: "src_mozart_indianapolis_39", kind: "institution", title: "Indianapolis Symphony Orchestra — Mozart: Symphony No. 39 (programme note)", url: "https://www.indianapolissymphony.org/backstage/program-notes/mozart-symphony-no-39/" },
     ],
     rows: {
       curiosity: [78, 0.6, "s", "N"],
@@ -347,7 +351,10 @@ const seeds: PersonSeed[] = [
     tagIds: ["leader", "reconciliation", "endured_imprisonment"],
     archetypeIds: ["organizational_leader", "social_influencer"],
     sources: [
-      wiki("mandela", "Nelson Mandela"), bio("mandela", "Nelson Mandela, Long Walk to Freedom (1994)"),
+      wiki("mandela", "Nelson Mandela"),
+      { id: "src_mandela_trc", kind: "archive", title: "Truth and Reconciliation Commission — official website", url: "https://www.justice.gov.za/trc/" },
+      { id: "src_mandela_foundation_language", kind: "institution", title: "Nelson Mandela Foundation — Learning the Language of the Enemy: 1962 to 1985", url: "https://www.nelsonmandela.org/learning-the-language-of-the-enemy-1962-to-1985" },
+      { id: "src_mandela_world_rugby", kind: "institution", title: "World Rugby — On this day in 1995: Mandela, Williams and Pienaar help unite South Africa", url: "https://www.world.rugby/news/572348/on-this-day-in-1995-mandela-williams-and-pienaar-help-to-change-south-africa" }, bio("mandela", "Nelson Mandela, Long Walk to Freedom (1994)"),
       { id: "src_mandela_foundation_1985", kind: "institution", title: "Nelson Mandela Foundation — 25 years since Nelson Mandela rejected PW Botha's offer", url: "https://nelsonmandela.org/news/entry/foundation-marks-25-years-since-nelson-mandela-rejected-pw-bothas-offer-of-" },
       { id: "src_mandela_rivonia_speech_wikipedia", kind: "wikipedia", title: "I Am Prepared to Die", url: "https://en.wikipedia.org/wiki/I_Am_Prepared_to_Die" },
       { id: "src_mandela_foundation_dock", kind: "archive", title: "Nelson Mandela Foundation — I am prepared to die", url: "https://www.nelsonmandela.org/news/entry/i-am-prepared-to-die" },
@@ -470,7 +477,9 @@ const seeds: PersonSeed[] = [
       licenseUrl: "https://commons.wikimedia.org/wiki/File:Gandhi_as_a_student_in_London.png",
       attribution: "Photographer unknown — Gandhi as a law student in London, c. 1888–1891; reproduced via the Gandhi Heritage Portal (Collected Works of Mahatma Gandhi archive)",
     },
-    sources: [wiki("gandhi", "Mahatma Gandhi"), bio("gandhi", "Gandhi, An Autobiography: The Story of My Experiments with Truth (1927)")],
+    sources: [wiki("gandhi", "Mahatma Gandhi"),
+      { id: "src_gandhi_ucla_dandi", kind: "institution", title: "UCLA, MANAS — Dandi: Salt March", url: "https://southasia.ucla.edu/history-politics/gandhi/dandi-march/" },
+      { id: "src_gandhi_mkgandhi_salt", kind: "institution", title: "mkgandhi.org (Gandhi foundations) — Salt Satyagraha and Dandi March", url: "https://www.mkgandhi.org/articles/salt_satya.php" }, bio("gandhi", "Gandhi, An Autobiography: The Story of My Experiments with Truth (1927)")],
     doNotCopyKeys: ["dontcopy.gandhi.self_denial"],
     rows: {
       curiosity: [62, 0.45, "i", "N"],
@@ -593,7 +602,8 @@ const seeds: PersonSeed[] = [
     //     as a Complexity item (a prior draft of this profile had
     //     mis-categorized it as one; corrected here).
     sources: [
-      wiki("confucius", "Confucius"), bio("confucius", "The Analects (compiled by disciples)"),
+      wiki("confucius", "Confucius"),
+      { id: "src_confucius_sep", kind: "institution", title: "Stanford Encyclopedia of Philosophy — Confucius", url: "https://plato.stanford.edu/entries/confucius/" }, bio("confucius", "The Analects (compiled by disciples)"),
       { id: "src_confucius_analects_legge", kind: "archive", title: "The Analects of Confucius, Book VII (trans. James Legge, Project Gutenberg)", url: "https://www.gutenberg.org/cache/epub/3330/pg3330.html" },
     ],
     rows: {
@@ -955,7 +965,9 @@ const seeds: PersonSeed[] = [
     // doesn't necessarily mean she was personally involved." She was
     // interrogated after Paris's 1944 liberation but never charged, then
     // lived in Switzerland for several years before her 1954 return.
-    sources: [wiki("chanel", "Coco Chanel"), bio("chanel_vaughan", "Hal Vaughan, Sleeping with the Enemy: Coco Chanel's Secret War (2011)")],
+    sources: [wiki("chanel", "Coco Chanel"),
+      { id: "src_chanel_house_1910s", kind: "institution", title: "Chanel — The 1910s (company history)", url: "https://www.chanel.com/us/about-chanel/the-house-of-chanel/1910/" },
+      { id: "src_chanel_vam", kind: "institution", title: "Victoria and Albert Museum — Gabrielle Chanel: dressing the modern woman", url: "https://www.vam.ac.uk/articles/gabrielle-chanel-dressing-the-modern-woman" }, bio("chanel_vaughan", "Hal Vaughan, Sleeping with the Enemy: Coco Chanel's Secret War (2011)")],
     rows: {
       curiosity: [72, 0.55, "s", "N"],
       analytical_rigor: [58, 0.45, "i", "N"],
@@ -1309,6 +1321,7 @@ const seeds: PersonSeed[] = [
       },
       { id: "src_goodall_gombe_review", kind: "archive", title: "Research at Gombe, 1960 onward — review article (PubMed Central)", url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC7743041/" },
       { id: "src_goodall_wikipedia", kind: "wikipedia", title: "Jane Goodall", url: "https://en.wikipedia.org/wiki/Jane_Goodall" },
+      { id: "src_goodall_natgeo_education", kind: "institution", title: "National Geographic Education — Jane Goodall", url: "https://education.nationalgeographic.org/resource/jane-goodall/" },
     ],
     // Verified 2026-08 via a direct fetch of the Commons file page: a U.S.
     // Department of State photograph, dated 27 October 2015. Public domain
@@ -1608,6 +1621,7 @@ const seeds: PersonSeed[] = [
       bio("ibnkhaldun", "Ibn Khaldun, The Muqaddimah (1377), trans. Franz Rosenthal (1958)"),
       { id: "src_ibnkhaldun_muqaddimah_wikipedia", kind: "wikipedia", title: "Muqaddimah", url: "https://en.wikipedia.org/wiki/Muqaddimah" },
       { id: "src_ibnkhaldun_wikipedia", kind: "wikipedia", title: "Ibn Khaldun", url: "https://en.wikipedia.org/wiki/Ibn_Khaldun" },
+      { id: "src_ibnkhaldun_leezenberg", kind: "institution", title: "Michiel Leezenberg, \"Ibn Khaldūn, The Muqaddima, 1377\" (History of Humanities, 2024; University of Amsterdam)", url: "https://pure.uva.nl/ws/files/233263302/leezenberg-2024-ibn-khald_n-the-muqaddima-1377.pdf" },
     ],
     rows: {
       // Evidence base: his own autobiography (At-Ta'rif) plus the Muqaddimah
@@ -1695,6 +1709,8 @@ const seeds: PersonSeed[] = [
     },
     sources: [
       wiki("maathai", "Wangari Maathai"),
+      { id: "src_maathai_lse", kind: "institution", title: "London School of Economics, Hub for African Thought — Wangari Maathai", url: "https://www.lse.ac.uk/africa/hub-for-african-thought/thinkers/Wangari-Maathai" },
+      { id: "src_maathai_baltimore_sun_1992", kind: "press", title: "The Baltimore Sun — Kenya: Where Environmentalism Clashes with Authoritarianism (31 May 1992)", url: "https://www.baltimoresun.com/1992/05/31/kenya-where-environmentalism-clashes-with-authoritarianism/" },
       { id: "src_maathai_yes_magazine", kind: "press", title: "YES! Magazine — The Green Belt Movement: The Story of Wangari Maathai", url: "https://www.yesmagazine.org/issue/media/2005/03/26/the-green-belt-movement-the-story-of-wangari-maathai" },
       { id: "src_maathai_nobel_lecture", kind: "archive", title: "The Nobel Prize — Wangari Maathai, Nobel Lecture (2004)", url: "https://www.nobelprize.org/prizes/peace/2004/maathai/lecture/" },
     ],
@@ -1812,7 +1828,9 @@ const seeds: PersonSeed[] = [
     //     conduct -- kept in Legacy, not treated as a Complexity, per this
     //     project's own rule that reception material belongs in Legacy
     //     unless the person's own conduct is genuinely at issue.
-    sources: [wiki("malala", "Malala Yousafzai")],
+    sources: [wiki("malala", "Malala Yousafzai"),
+      { id: "src_malala_nobel_bio", kind: "award_body", title: "The Nobel Prize — Malala Yousafzai, biographical", url: "https://www.nobelprize.org/prizes/peace/2014/yousafzai/biographical/" },
+      { id: "src_malala_bbc_diary", kind: "archive", title: "BBC News — Diary of a Pakistani schoolgirl (19 January 2009)", url: "http://news.bbc.co.uk/1/hi/world/south_asia/7834402.stm" }],
     rows: {
       curiosity: [68, 0.55, "s", "N"],
       analytical_rigor: [62, 0.48, "i", "N"],

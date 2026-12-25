@@ -129,7 +129,8 @@ const seeds: PersonSeed[] = [
       attribution: "Leonardo da Vinci — Biblioteca Reale di Torino",
     },
     sources: [
-      wiki("davinci", "Leonardo da Vinci"), bio("davinci", "Walter Isaacson, Leonardo da Vinci (2017)"),
+      wiki("davinci", "Leonardo da Vinci"),
+      { id: "src_davinci_ng_sfumato", kind: "institution", title: "National Gallery, London — Sfumato (glossary)", url: "https://www.nationalgallery.org.uk/paintings/glossary/sfumato" }, bio("davinci", "Walter Isaacson, Leonardo da Vinci (2017)"),
       { id: "src_davinci_rct_water", kind: "institution", title: "Royal Collection Trust — Studies of water and a seated old man", url: "https://www.rct.uk/collection/exhibitions/leonardo-da-vinci-a-life-in-drawing/the-queens-gallery-palace-of/recto-studies-of-water-and-a-seated-old-man-verso-architectural-studies" },
       { id: "src_davinci_notebooks_richter", kind: "archive", title: "The Notebooks of Leonardo da Vinci, §389 (trans. J. P. Richter, Project Gutenberg)", url: "https://www.gutenberg.org/cache/epub/5000/pg5000-images.html" },
       { id: "src_davinci_mona_lisa_wikipedia", kind: "wikipedia", title: "Mona Lisa", url: "https://en.wikipedia.org/wiki/Mona_Lisa" },
@@ -249,6 +250,7 @@ const seeds: PersonSeed[] = [
       { id: "src_curie_aip_1906", kind: "institution", title: "American Institute of Physics — Marie Curie: Tragedy and Adjustment", url: "https://history.aip.org/exhibits/curie/trag1.htm" },
       { id: "src_curie_aip_radium", kind: "institution", title: "American Institute of Physics — Marie Curie: The Discovery of Polonium and Radium", url: "https://history.aip.org/exhibits/curie/resbr2.htm" },
       { id: "src_curie_wikipedia", kind: "wikipedia", title: "Marie Curie", url: "https://en.wikipedia.org/wiki/Marie_Curie" },
+      { id: "src_curie_nobel_discovery", kind: "archive", title: "The Nobel Prize — Marie and Pierre Curie and the Discovery of Polonium and Radium", url: "https://www.nobelprize.org/prizes/themes/marie-and-pierre-curie-and-the-discovery-of-polonium-and-radium/" },
       { id: "src_curie_nobel_1911", kind: "archive", title: "The Nobel Prize — Marie Curie, Nobel Lecture (1911)", url: "https://www.nobelprize.org/prizes/chemistry/1911/marie-curie/lecture/" },
       { id: "src_curie_aip_student", kind: "institution", title: "American Institute of Physics — Marie Curie: A Student in Paris", url: "https://history.aip.org/exhibits/curie/stud1.htm" },
     ],
@@ -862,7 +864,9 @@ const seeds: PersonSeed[] = [
       attribution: "War Memorial of Korea (modern reconstruction — no contemporary depiction survives)",
     },
     sources: [
-      wiki("yisunsin", "Yi Sun-sin"), bio("yisunsin", "Nanjung Ilgi (War Diary of Yi Sun-sin)"),
+      wiki("yisunsin", "Yi Sun-sin"),
+      { id: "src_yi_history_go_kr", kind: "institution", title: "National Institute of Korean History, 우리역사넷 — Myeongnyang (in Korean)", url: "https://contents.history.go.kr/mobile/kc/view.do?levelId=kc_i302300&code=kc_age_30" },
+      { id: "src_yi_unesco_nanjung", kind: "institution", title: "UNESCO Memory of the World — Nanjung Ilgi: War Diary of Admiral Yi Sun-sin", url: "https://www.unesco.org/en/memory-world/nanjung-ilgi-war-diary-admiral-yi-sun-sin" }, bio("yisunsin", "Nanjung Ilgi (War Diary of Yi Sun-sin)"),
       { id: "src_yi_myeongnyang_wikipedia", kind: "wikipedia", title: "Battle of Myeongnyang", url: "https://en.wikipedia.org/wiki/Battle_of_Myeongnyang" },
       { id: "src_yi_nanjung_ilgi_wikipedia", kind: "wikipedia", title: "Nanjung ilgi", url: "https://en.wikipedia.org/wiki/Nanjung_ilgi" },
     ],
@@ -1143,6 +1147,9 @@ const seeds: PersonSeed[] = [
     // Turing came to police attention, only that he was prosecuted.
     sources: [
       wiki("turing", "Alan Turing"),
+      { id: "src_turing_sep_machines", kind: "institution", title: "Stanford Encyclopedia of Philosophy — Turing Machines", url: "https://plato.stanford.edu/entries/turing-machine/" },
+      { id: "src_turing_sep_test", kind: "institution", title: "Stanford Encyclopedia of Philosophy — The Turing Test", url: "https://plato.stanford.edu/entries/turing-test/" },
+      { id: "src_turing_national_archives", kind: "archive", title: "The National Archives (UK) — A dramatic plea for Churchill's help from Bletchley Park (HW 1/155, 1941)", url: "https://www.nationalarchives.gov.uk/explore-the-collection/stories/a-dramatic-plea-for-churchills-help/" },
       bio("turing", "Andrew Hodges, Alan Turing: The Enigma (1983)"),
       {
         id: "src_turing_aps_burglary",

@@ -132,6 +132,8 @@ const seeds: PersonSeed[] = [
     sources: [
       { id: "src_ah_chernow", kind: "biography", title: "Ron Chernow, Alexander Hamilton (2004)" }, { id: "src_ah_papers", kind: "archive", title: "Harold C. Syrett et al., eds., The Papers of Alexander Hamilton — his own correspondence, published essays, and the Reynolds Pamphlet" }, { id: "src_ah_federalist", kind: "archive", title: "The Federalist Papers (Hamilton's 51 of 85 essays, published under \"Publius\")" }, { id: "src_ah_wikipedia", kind: "wikipedia", title: "Alexander Hamilton", url: "https://en.wikipedia.org/wiki/Alexander_Hamilton" },
       { id: "src_ah_federalist_wikipedia", kind: "wikipedia", title: "The Federalist Papers", url: "https://en.wikipedia.org/wiki/The_Federalist_Papers" },
+      { id: "src_ah_founders_july_1781", kind: "archive", title: "Founders Online, National Archives (US) — Alexander Hamilton to Elizabeth Hamilton, 10 July 1781", url: "https://founders.archives.gov/documents/Hamilton/01-02-02-1178" },
+      { id: "src_ah_loc_federalist", kind: "institution", title: "Library of Congress — Federalist Papers: Primary Documents in American History", url: "https://guides.loc.gov/federalist-papers/full-text" },
     ],
     rows: {
       // Documented self-directed reading as a teenage clerk in the Caribbean before any formal education, then rapid, largely self-taught mastery of law, economics, and constitutional theory sufficient to design the entire federal financial system from first principles — a sustained pattern across distinct fields, not one subject.
@@ -212,6 +214,7 @@ const seeds: PersonSeed[] = [
       { id: "src_e1_starkey", kind: "biography", title: "David Starkey, Elizabeth: The Struggle for the Throne (2000)" }, { id: "src_e1_collected_works", kind: "archive", title: "Leah S. Marcus, Janel Mueller, Mary Beth Rose, eds., Elizabeth I: Collected Works — her own speeches, letters, and poems" }, { id: "src_e1_somerset", kind: "biography", title: "Anne Somerset, Elizabeth I (1991)" }, { id: "src_e1_wikipedia", kind: "wikipedia", title: "Elizabeth I", url: "https://en.wikipedia.org/wiki/Elizabeth_I" },
       { id: "src_elizabeth_hop_1559", kind: "institution", title: "The History of Parliament — Elizabeth I, the 'estate of marriage', and the 1559 Parliament", url: "https://historyofparliament.com/2021/03/23/elizabeth-i-the-estate-of-marriage-and-the-1559-parliament/" },
       { id: "src_elizabeth_wikipedia", kind: "wikipedia", title: "Elizabeth I", url: "https://en.wikipedia.org/wiki/Elizabeth_I" },
+      { id: "src_e1_tilbury_text", kind: "archive", title: "Elizabeth I, speech at Tilbury, 1588 (Internet Modern History Sourcebook, Fordham University)", url: "https://sourcebooks.fordham.edu/mod/1588elizabeth.asp" },
     ],
     rows: {
       // Documented as fluent in multiple languages (Latin, French, Italian, some Greek) through a sustained humanist education continued by her own choice well past the point required of a monarch, corroborated by her tutor Roger Ascham's own surviving accounts of her study habits.
@@ -589,6 +592,8 @@ const seeds: PersonSeed[] = [
     sources: [
       { id: "src_ob_steinberg", kind: "biography", title: "Jonathan Steinberg, Bismarck: A Life (2011)" }, { id: "src_ob_memoirs", kind: "archive", title: "Otto von Bismarck, Gedanken und Erinnerungen (Reflections and Reminiscences, his own memoirs, dictated 1890s) — read critically alongside independent biography" }, { id: "src_ob_taylor", kind: "biography", title: "A. J. P. Taylor, Bismarck: The Man and the Statesman (1955)" }, { id: "src_ob_wikipedia", kind: "wikipedia", title: "Otto von Bismarck", url: "https://en.wikipedia.org/wiki/Otto_von_Bismarck" },
       { id: "src_ob_kissingen_wikipedia", kind: "wikipedia", title: "Kissingen Dictation", url: "https://en.wikipedia.org/wiki/Kissingen_Dictation" },
+      { id: "src_ob_bpb_1878", kind: "institution", title: "Federal Agency for Civic Education (bpb) — The Berlin Congress of 1878 (in German)", url: "https://www.bpb.de/shop/zeitschriften/apuz/archiv/531010/der-berliner-kongress-1878-sicherheit-und-zusammenarbeit-in-europa-vor-100-jahren/" },
+      { id: "src_ob_ghdi_indemnity", kind: "archive", title: "German History in Documents and Images — Bismarck's speech on the Indemnity Bill (1866)", url: "https://germanhistorydocs.org/en/forging-an-empire-bismarckian-germany-1866-1890/bismarck-s-speech-on-the-prussian-indemnity-bill-september-1-1866-text-of-the-prussian-indemnity-law-september-14-1866" },
     ],
     rows: {
       // The three wars of unification (against Denmark, Austria, France) are documented by independent diplomatic historians as each engineered through specific, deliberately sequenced diplomatic isolation of the target state beforehand — a repeatable analytical method attested across three separate campaigns, not a single success.
@@ -818,6 +823,7 @@ const seeds: PersonSeed[] = [
     sources: [
       { id: "src_tr_morris_rise", kind: "biography", title: "Edmund Morris, The Rise of Theodore Roosevelt (1979)" }, { id: "src_tr_morris_tr", kind: "biography", title: "Edmund Morris, Theodore Rex (2001)" }, { id: "src_tr_autobiography", kind: "archive", title: "Theodore Roosevelt, An Autobiography (1913) — his own account, read critically alongside independent biography" }, { id: "src_tr_letters", kind: "archive", title: "Elting E. Morison, ed., The Letters of Theodore Roosevelt" }, { id: "src_tr_wikipedia", kind: "wikipedia", title: "Theodore Roosevelt", url: "https://en.wikipedia.org/wiki/Theodore_Roosevelt" },
       { id: "src_troosevelt_wikipedia", kind: "wikipedia", title: "Theodore Roosevelt", url: "https://en.wikipedia.org/wiki/Theodore_Roosevelt" },
+      { id: "src_troosevelt_nps_conservation", kind: "institution", title: "US National Park Service — Theodore Roosevelt and Conservation", url: "https://www.nps.gov/thro/learn/historyculture/theodore-roosevelt-and-conservation.htm" },
     ],
     rows: {
       // Kept detailed naturalist field journals from childhood through his final African and Amazon expeditions, personally collected and catalogued specimens for the Smithsonian, and authored serious ornithological notes alongside his political writing — a documented, lifelong pattern, not a single interest.

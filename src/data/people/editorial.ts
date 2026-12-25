@@ -37,7 +37,7 @@ export const PERSON_EDITORIAL: Record<string, PersonEditorial> = {
   "leonardo-da-vinci": {
     achievements: [
       { id: "leonardo-da-vinci-achievement-1", textKey: "leonardo-da-vinci.achievement.1", sourceIds: ["src_davinci_biography"] },
-      { id: "leonardo-da-vinci-achievement-2", textKey: "leonardo-da-vinci.achievement.2", interpretationKey: "leonardo-da-vinci.interpretation.achievement.2", attributeId: "creative_originality", sourceIds: ["src_davinci_wikipedia"] },
+      { id: "leonardo-da-vinci-achievement-2", textKey: "leonardo-da-vinci.achievement.2", interpretationKey: "leonardo-da-vinci.interpretation.achievement.2", attributeId: "creative_originality", sourceIds: ["src_davinci_ng_sfumato", "src_davinci_wikipedia"] },
       { id: "leonardo-da-vinci-achievement-3", textKey: "leonardo-da-vinci.achievement.3", interpretationKey: "leonardo-da-vinci.interpretation.achievement.3", attributeId: "experimentation", sourceIds: ["src_davinci_notebooks_richter", "src_davinci_biography"] },
     ],
     moments: [
@@ -161,7 +161,7 @@ export const PERSON_EDITORIAL: Record<string, PersonEditorial> = {
         textKey: "marie-curie.moment.9",
         interpretationKey: "marie-curie.interpretation.moment.9",
         attributeId: "impact_motivation",
-        sourceIds: ["src_curie_wikipedia"],
+        sourceIds: ["src_curie_nobel_discovery"],
       },
       {
         id: "marie-curie-moment-10",
@@ -261,7 +261,7 @@ export const PERSON_EDITORIAL: Record<string, PersonEditorial> = {
         textKey: "yi-sun-sin.achievement.3",
         interpretationKey: "yi-sun-sin.interpretation.achievement.3",
         attributeId: "resourcefulness",
-        sourceIds: ["src_yisunsin_wikipedia"],
+        sourceIds: ["src_yi_history_go_kr"],
       },
     ],
     moments: [
@@ -271,14 +271,14 @@ export const PERSON_EDITORIAL: Record<string, PersonEditorial> = {
         textKey: "yi-sun-sin.moment.2",
         interpretationKey: "yi-sun-sin.interpretation.moment.2",
         attributeId: "persistence",
-        sourceIds: ["src_yi_myeongnyang_wikipedia"],
+        sourceIds: ["src_yi_history_go_kr"],
       },
       {
         id: "yi-sun-sin-moment-3",
         textKey: "yi-sun-sin.moment.3",
         interpretationKey: "yi-sun-sin.interpretation.moment.3",
         attributeId: "discipline",
-        sourceIds: ["src_yi_nanjung_ilgi_wikipedia"],
+        sourceIds: ["src_yi_unesco_nanjung", "src_yi_nanjung_ilgi_wikipedia"],
       },
     ],
     turningPoints: [
@@ -396,7 +396,7 @@ export const PERSON_EDITORIAL: Record<string, PersonEditorial> = {
   "nelson-mandela": {
     achievements: [
       { id: "nelson-mandela-achievement-1", textKey: "nelson-mandela.achievement.1", sourceIds: ["src_mandela_wikipedia"] },
-      { id: "nelson-mandela-achievement-2", textKey: "nelson-mandela.achievement.2", interpretationKey: "nelson-mandela.interpretation.achievement.2", attributeId: "leadership_drive", sourceIds: ["src_mandela_wikipedia"] },
+      { id: "nelson-mandela-achievement-2", textKey: "nelson-mandela.achievement.2", interpretationKey: "nelson-mandela.interpretation.achievement.2", attributeId: "leadership_drive", sourceIds: ["src_mandela_trc", "src_mandela_wikipedia"] },
     ],
     moments: [
       {
@@ -432,17 +432,18 @@ export const PERSON_EDITORIAL: Record<string, PersonEditorial> = {
         textKey: "nelson-mandela.moment.5",
         interpretationKey: "nelson-mandela.interpretation.moment.5",
         attributeId: "persuasiveness",
-        sourceIds: ["src_mandela_wikipedia"],
+        sourceIds: ["src_mandela_foundation_language", "src_mandela_wikipedia"],
       },
       {
         id: "nelson-mandela-moment-6",
         textKey: "nelson-mandela.moment.6",
         interpretationKey: "nelson-mandela.interpretation.moment.6",
         attributeId: "collaboration",
-        sourceIds: ["src_mandela_wikipedia"],
+        sourceIds: ["src_mandela_world_rugby", "src_mandela_wikipedia"],
       },
       {
         id: "nelson-mandela-moment-7",
+        profileOnly: true,
         textKey: "nelson-mandela.moment.7",
         interpretationKey: "nelson-mandela.interpretation.moment.7",
         attributeId: "discipline",
@@ -483,7 +484,7 @@ export const PERSON_EDITORIAL: Record<string, PersonEditorial> = {
         textKey: "albert-einstein.moment.2",
         interpretationKey: "albert-einstein.interpretation.moment.2",
         attributeId: "impact_motivation",
-        sourceIds: ["src_einstein_russell_manifesto_wikipedia"],
+        sourceIds: ["src_einstein_pugwash_manifesto", "src_einstein_pugwash_about"],
       },
     ],
     turningPoints: [
@@ -792,10 +793,11 @@ export const PERSON_EDITORIAL: Record<string, PersonEditorial> = {
       },
       {
         id: "harriet-tubman-moment-2",
+        profileOnly: true,
         textKey: "harriet-tubman.moment.2",
         interpretationKey: "harriet-tubman.interpretation.moment.2",
         attributeId: "proactive_agency",
-        sourceIds: ["src_tubman_wikipedia"],
+        sourceIds: ["src_tubman_nps", "src_tubman_bradford"],
       },
     ],
     turningPoints: [
@@ -1072,11 +1074,12 @@ export const PERSON_EDITORIAL: Record<string, PersonEditorial> = {
         textKey: "ernest-shackleton.moment.1",
         interpretationKey: "ernest-shackleton.interpretation.moment.1",
         attributeId: "risk_tolerance",
-        sourceIds: ["src_shackleton_wikipedia"],
+        sourceIds: ["src_shackleton_rmg", "src_shackleton_ukaht"],
       },
       { id: "ernest-shackleton-moment-2", textKey: "ernest-shackleton.moment.2", sourceIds: ["src_shackleton_lansing"] },
       {
         id: "ernest-shackleton-moment-3",
+        profileOnly: true,
         textKey: "ernest-shackleton.moment.3",
         interpretationKey: "ernest-shackleton.interpretation.moment.3",
         attributeId: "collaboration",
@@ -1349,7 +1352,7 @@ export const PERSON_EDITORIAL: Record<string, PersonEditorial> = {
         textKey: "frederick-douglass.turning_point.2",
         interpretationKey: "frederick-douglass.interpretation.turning_point.2",
         attributeId: "belief_updating",
-        sourceIds: ["src_douglass_wikipedia"],
+        sourceIds: ["src_douglass_bondage", "src_douglass_wikipedia"],
       },
     ],
     // Life Arc Backfill Batch 2 (2026-08): 6 beats. Per the person-specific
@@ -1580,7 +1583,7 @@ export const PERSON_EDITORIAL: Record<string, PersonEditorial> = {
         textKey: "hildegard-of-bingen.moment.2",
         interpretationKey: "hildegard-of-bingen.interpretation.moment.2",
         attributeId: "autonomy_need",
-        sourceIds: ["src_hildegard_wikipedia"],
+        sourceIds: ["src_hildegard_stanford_text"],
       },
       { id: "hildegard-of-bingen-moment-3", textKey: "hildegard-of-bingen.moment.3", sourceIds: ["src_hildegard_worldhistory"] },
     ],
@@ -1686,7 +1689,7 @@ export const PERSON_EDITORIAL: Record<string, PersonEditorial> = {
         textKey: "umm-kulthum.moment.2",
         interpretationKey: "umm-kulthum.interpretation.moment.2",
         attributeId: "experimentation",
-        sourceIds: ["src_ummkulthum_wikipedia"],
+        sourceIds: ["src_ummkulthum_harvard_magazine", "src_ummkulthum_wikipedia"],
       },
     ],
     turningPoints: [
@@ -1695,7 +1698,7 @@ export const PERSON_EDITORIAL: Record<string, PersonEditorial> = {
         textKey: "umm-kulthum.turning_point.1",
         interpretationKey: "umm-kulthum.interpretation.turning_point.1",
         attributeId: "impact_motivation",
-        sourceIds: ["src_ummkulthum_wikipedia"],
+        sourceIds: ["src_ummkulthum_harvard_magazine"],
       },
     ],
     // Life Arc Backfill Batch 3 (2026-08): 6 beats. Her 1923 move to Cairo
@@ -1787,7 +1790,7 @@ export const PERSON_EDITORIAL: Record<string, PersonEditorial> = {
         textKey: "emmy-noether.moment.1",
         interpretationKey: "emmy-noether.interpretation.moment.1",
         attributeId: "resourcefulness",
-        sourceIds: ["src_noether_wikipedia"],
+        sourceIds: ["src_noether_mactutor"],
       },
       { id: "emmy-noether-moment-2", textKey: "emmy-noether.moment.2", sourceIds: ["src_noether_wikipedia"] },
     ],
@@ -1953,7 +1956,7 @@ export const PERSON_EDITORIAL: Record<string, PersonEditorial> = {
         textKey: "vincent-van-gogh.turning_point.1",
         interpretationKey: "vincent-van-gogh.interpretation.turning_point.1",
         attributeId: "risk_tolerance",
-        sourceIds: ["src_vangogh_wikipedia"],
+        sourceIds: ["src_vangogh_museum_search", "src_vangogh_museum_first_steps"],
       },
     ],
     // Life Arc Backfill Batch 3 (2026-08): 6 beats. His Arles move (moment.3
@@ -1987,7 +1990,7 @@ export const PERSON_EDITORIAL: Record<string, PersonEditorial> = {
 
   "thomas-aquinas": {
     achievements: [
-      { id: "thomas-aquinas-achievement-1", textKey: "thomas-aquinas.achievement.1", interpretationKey: "thomas-aquinas.interpretation.achievement.1", attributeId: "systems_abstraction", sourceIds: ["src_aquinas_wikipedia"] },
+      { id: "thomas-aquinas-achievement-1", textKey: "thomas-aquinas.achievement.1", interpretationKey: "thomas-aquinas.interpretation.achievement.1", attributeId: "systems_abstraction", sourceIds: ["src_aquinas_summa_text", "src_aquinas_sep_web"] },
       { id: "thomas-aquinas-achievement-2", textKey: "thomas-aquinas.achievement.2", sourceIds: ["src_aquinas_wikipedia"] },
       {
         id: "thomas-aquinas-achievement-3",
@@ -2071,9 +2074,9 @@ export const PERSON_EDITORIAL: Record<string, PersonEditorial> = {
   // the instruction not to flatten later tradition into exact biography.
   maimonides: {
     achievements: [
-      { id: "maimonides-achievement-1", textKey: "maimonides.achievement.1", interpretationKey: "maimonides.interpretation.achievement.1", attributeId: "systems_abstraction", sourceIds: ["src_maimonides_wikipedia"] },
+      { id: "maimonides-achievement-1", textKey: "maimonides.achievement.1", interpretationKey: "maimonides.interpretation.achievement.1", attributeId: "systems_abstraction", sourceIds: ["src_maimonides_sep_web"] },
       { id: "maimonides-achievement-2", textKey: "maimonides.achievement.2", interpretationKey: "maimonides.interpretation.achievement.2", attributeId: "curiosity", sourceIds: ["src_maimonides_wikipedia", "src_maimonides_sep"] },
-      { id: "maimonides-achievement-3", textKey: "maimonides.achievement.3", interpretationKey: "maimonides.interpretation.achievement.3", attributeId: "leadership_drive", sourceIds: ["src_maimonides_wikipedia"] },
+      { id: "maimonides-achievement-3", textKey: "maimonides.achievement.3", interpretationKey: "maimonides.interpretation.achievement.3", attributeId: "leadership_drive", sourceIds: ["src_maimonides_stanford_text"] },
     ],
     moments: [
       { id: "maimonides-moment-1", textKey: "maimonides.moment.1", sourceIds: ["src_maimonides_wikipedia"] },
@@ -2096,7 +2099,7 @@ export const PERSON_EDITORIAL: Record<string, PersonEditorial> = {
         textKey: "maimonides.moment.4",
         interpretationKey: "maimonides.interpretation.moment.4",
         attributeId: "planning_orientation",
-        sourceIds: ["src_maimonides_wikipedia"],
+        sourceIds: ["src_maimonides_sefaria_mitzvot"],
       },
       {
         id: "maimonides-moment-5",
@@ -2126,7 +2129,7 @@ export const PERSON_EDITORIAL: Record<string, PersonEditorial> = {
         textKey: "maimonides.turning_point.1",
         interpretationKey: "maimonides.interpretation.turning_point.1",
         attributeId: "resourcefulness",
-        sourceIds: ["src_maimonides_wikipedia"],
+        sourceIds: ["src_maimonides_sep_web", "src_maimonides_stanford_text"],
       },
     ],
     lifeArc: [
@@ -2152,7 +2155,7 @@ export const PERSON_EDITORIAL: Record<string, PersonEditorial> = {
         textKey: "sequoyah.moment.2",
         interpretationKey: "sequoyah.interpretation.moment.2",
         attributeId: "adaptability",
-        sourceIds: ["src_sequoyah_wikipedia"],
+        sourceIds: ["src_sequoyah_history", "src_sequoyah_nps_language"],
       },
     ],
     turningPoints: [
@@ -2332,14 +2335,14 @@ export const PERSON_EDITORIAL: Record<string, PersonEditorial> = {
         textKey: "katherine-johnson.moment.5",
         interpretationKey: "katherine-johnson.interpretation.moment.5",
         attributeId: "curiosity",
-        sourceIds: ["src_johnson_wikipedia"],
+        sourceIds: ["src_johnson_nasa_lifetime"],
       },
       {
         id: "katherine-johnson-moment-6",
         textKey: "katherine-johnson.moment.6",
         interpretationKey: "katherine-johnson.interpretation.moment.6",
         attributeId: "social_assertiveness",
-        sourceIds: ["src_johnson_wikipedia"],
+        sourceIds: ["src_johnson_mactutor"],
       },
     ],
     turningPoints: [],
@@ -2690,7 +2693,7 @@ export const PERSON_EDITORIAL: Record<string, PersonEditorial> = {
         textKey: "akio-morita.moment.4",
         interpretationKey: "akio-morita.interpretation.moment.4",
         attributeId: "persuasiveness",
-        sourceIds: ["src_morita_wikipedia"],
+        sourceIds: ["src_morita_vam_tr63"],
       },
       {
         id: "akio-morita-moment-5",
@@ -3042,7 +3045,7 @@ export const PERSON_EDITORIAL: Record<string, PersonEditorial> = {
         textKey: "wilbur-wright.moment.5",
         interpretationKey: "wilbur-wright.interpretation.moment.5",
         attributeId: "mastery_orientation",
-        sourceIds: ["src_wright_flyer3_wikipedia"],
+        sourceIds: ["src_wright_nps_huffman"],
       },
       {
         id: "wilbur-wright-moment-6",
@@ -3072,7 +3075,7 @@ export const PERSON_EDITORIAL: Record<string, PersonEditorial> = {
         textKey: "wilbur-wright.turning_point.1",
         interpretationKey: "wilbur-wright.interpretation.turning_point.1",
         attributeId: "persuasiveness",
-        sourceIds: ["src_wright_brothers_wikipedia"],
+        sourceIds: ["src_wright_nasm_lemans", "src_wright_henry_ford", "src_wright_centennial_1908"],
       },
     ],
     // Life Arc Backfill Batch 3 (2026-08): 6 beats, entirely P1 -- every
@@ -3176,7 +3179,7 @@ export const PERSON_EDITORIAL: Record<string, PersonEditorial> = {
         textKey: "susan-b-anthony.turning_point.1",
         interpretationKey: "susan-b-anthony.interpretation.turning_point.1",
         attributeId: "proactive_agency",
-        sourceIds: ["src_anthony_wikipedia"],
+        sourceIds: ["src_anthony_rochester", "src_anthony_museum"],
       },
     ],
     lifeArc: [
@@ -3201,7 +3204,7 @@ export const PERSON_EDITORIAL: Record<string, PersonEditorial> = {
         textKey: "galileo-galilei.moment.2",
         interpretationKey: "galileo-galilei.interpretation.moment.2",
         attributeId: "belief_updating",
-        sourceIds: ["src_galileo_wikipedia"],
+        sourceIds: ["src_galileo_ebsco_dialogue"],
       },
       {
         id: "galileo-galilei-moment-3",
@@ -3231,7 +3234,7 @@ export const PERSON_EDITORIAL: Record<string, PersonEditorial> = {
         textKey: "galileo-galilei.turning_point.1",
         interpretationKey: "galileo-galilei.interpretation.turning_point.1",
         attributeId: "independent_thinking",
-        sourceIds: ["src_galileo_wikipedia"],
+        sourceIds: ["src_galileo_sep"],
       },
     ],
     // Life Arc Backfill Batch 2 (2026-08): 6 beats, entirely P1 -- every
@@ -3281,7 +3284,7 @@ export const PERSON_EDITORIAL: Record<string, PersonEditorial> = {
         textKey: "niels-bohr.moment.4",
         interpretationKey: "niels-bohr.interpretation.moment.4",
         attributeId: "collaboration",
-        sourceIds: ["src_bohr_wikipedia"],
+        sourceIds: ["src_bohr_ahf_exodus", "src_bohr_wikipedia"],
       },
       {
         id: "niels-bohr-moment-5",
@@ -3295,7 +3298,7 @@ export const PERSON_EDITORIAL: Record<string, PersonEditorial> = {
         textKey: "niels-bohr.moment.6",
         interpretationKey: "niels-bohr.interpretation.moment.6",
         attributeId: "risk_tolerance",
-        sourceIds: ["src_bohr_wikipedia"],
+        sourceIds: ["src_bohr_nobel_bio"],
       },
     ],
     turningPoints: [
@@ -3503,7 +3506,7 @@ export const PERSON_EDITORIAL: Record<string, PersonEditorial> = {
         textKey: "rabindranath-tagore.moment.2",
         interpretationKey: "rabindranath-tagore.interpretation.moment.2",
         attributeId: "mastery_orientation",
-        sourceIds: ["src_tagore_wikipedia"],
+        sourceIds: ["src_tagore_artic"],
       },
     ],
     turningPoints: [
@@ -3512,7 +3515,7 @@ export const PERSON_EDITORIAL: Record<string, PersonEditorial> = {
         textKey: "rabindranath-tagore.turning_point.1",
         interpretationKey: "rabindranath-tagore.interpretation.turning_point.1",
         attributeId: "independent_thinking",
-        sourceIds: ["src_tagore_wikipedia"],
+        sourceIds: ["src_tagore_nobel_bio", "src_tagore_wikipedia"],
       },
     ],
     // Life Arc Backfill Batch 2 (2026-08): 6 beats. Achievement.2 states he
@@ -3572,7 +3575,7 @@ export const PERSON_EDITORIAL: Record<string, PersonEditorial> = {
         textKey: "aristotle.moment.5",
         interpretationKey: "aristotle.interpretation.moment.5",
         attributeId: "cross_domain_range",
-        sourceIds: ["src_aristotle_constitutions_wikipedia"],
+        sourceIds: ["src_aristotle_bl_papyrus", "src_aristotle_constitutions_wikipedia"],
       },
       {
         id: "aristotle-moment-6",
@@ -3588,7 +3591,7 @@ export const PERSON_EDITORIAL: Record<string, PersonEditorial> = {
         textKey: "aristotle.turning_point.1",
         interpretationKey: "aristotle.interpretation.turning_point.1",
         attributeId: "risk_tolerance",
-        sourceIds: ["src_aristotle_wikipedia"],
+        sourceIds: ["src_aristotle_sep_web"],
       },
     ],
     // Life Arc Backfill Batch 4 (2026-08): D-CAUTION profile, 5 beats (not
@@ -3635,7 +3638,7 @@ export const PERSON_EDITORIAL: Record<string, PersonEditorial> = {
         textKey: "simon-bolivar.moment.3",
         interpretationKey: "simon-bolivar.interpretation.moment.3",
         attributeId: "risk_tolerance",
-        sourceIds: ["src_bolivar_new_granada_wikipedia"],
+        sourceIds: ["src_bolivar_loc_boyaca", "src_bolivar_radio_nacional"],
       },
     ],
     turningPoints: [
@@ -3680,7 +3683,7 @@ export const PERSON_EDITORIAL: Record<string, PersonEditorial> = {
         textKey: "grace-hopper.turning_point.1",
         interpretationKey: "grace-hopper.interpretation.turning_point.1",
         attributeId: "mastery_orientation",
-        sourceIds: ["src_hopper_wikipedia"],
+        sourceIds: ["src_hopper_yale"],
       },
     ],
     // Life Arc Backfill Batch 3 (2026-08): 6 beats, entirely P1 -- every
@@ -3744,7 +3747,7 @@ export const PERSON_EDITORIAL: Record<string, PersonEditorial> = {
         textKey: "cv-raman.turning_point.1",
         interpretationKey: "cv-raman.interpretation.turning_point.1",
         attributeId: "curiosity",
-        sourceIds: ["src_raman_wikipedia"],
+        sourceIds: ["src_raman_acs", "src_raman_wikipedia"],
       },
     ],
     lifeArc: [
@@ -3960,9 +3963,9 @@ export const PERSON_EDITORIAL: Record<string, PersonEditorial> = {
   // source itself does.
   "alan-turing": {
     achievements: [
-      { id: "alan-turing-achievement-1", textKey: "alan-turing.achievement.1", interpretationKey: "alan-turing.interpretation.achievement.1", attributeId: "systems_abstraction", sourceIds: ["src_turing_wikipedia"] },
+      { id: "alan-turing-achievement-1", textKey: "alan-turing.achievement.1", interpretationKey: "alan-turing.interpretation.achievement.1", attributeId: "systems_abstraction", sourceIds: ["src_turing_sep_machines"] },
       { id: "alan-turing-achievement-2", textKey: "alan-turing.achievement.2", sourceIds: ["src_turing_wikipedia"] },
-      { id: "alan-turing-achievement-3", textKey: "alan-turing.achievement.3", interpretationKey: "alan-turing.interpretation.achievement.3", attributeId: "creative_originality", sourceIds: ["src_turing_wikipedia"] },
+      { id: "alan-turing-achievement-3", textKey: "alan-turing.achievement.3", interpretationKey: "alan-turing.interpretation.achievement.3", attributeId: "creative_originality", sourceIds: ["src_turing_sep_test"] },
     ],
     moments: [
       {
@@ -3985,7 +3988,7 @@ export const PERSON_EDITORIAL: Record<string, PersonEditorial> = {
         textKey: "alan-turing.moment.4",
         interpretationKey: "alan-turing.interpretation.moment.4",
         attributeId: "decisiveness",
-        sourceIds: ["src_turing_wikipedia"],
+        sourceIds: ["src_turing_national_archives"],
       },
       {
         id: "alan-turing-moment-5",
@@ -4243,7 +4246,7 @@ export const PERSON_EDITORIAL: Record<string, PersonEditorial> = {
         textKey: "jane-goodall.moment.1",
         interpretationKey: "jane-goodall.interpretation.moment.1",
         attributeId: "resourcefulness",
-        sourceIds: ["src_goodall_wikipedia"],
+        sourceIds: ["src_goodall_natgeo_education", "src_goodall_gombe_review"],
       },
       {
         id: "jane-goodall-moment-2",
@@ -4257,21 +4260,21 @@ export const PERSON_EDITORIAL: Record<string, PersonEditorial> = {
         textKey: "jane-goodall.moment.3",
         interpretationKey: "jane-goodall.interpretation.moment.3",
         attributeId: "independent_thinking",
-        sourceIds: ["src_goodall_wikipedia"],
+        sourceIds: ["src_goodall_natgeo_education"],
       },
       {
         id: "jane-goodall-moment-4",
         textKey: "jane-goodall.moment.4",
         interpretationKey: "jane-goodall.interpretation.moment.4",
         attributeId: "adaptability",
-        sourceIds: ["src_goodall_wikipedia"],
+        sourceIds: ["src_goodall_natgeo_education"],
       },
       {
         id: "jane-goodall-moment-5",
         textKey: "jane-goodall.moment.5",
         interpretationKey: "jane-goodall.interpretation.moment.5",
         attributeId: "impact_motivation",
-        sourceIds: ["src_goodall_wikipedia"],
+        sourceIds: ["src_goodall_natgeo_education"],
       },
     ],
     turningPoints: [
@@ -4280,7 +4283,7 @@ export const PERSON_EDITORIAL: Record<string, PersonEditorial> = {
         textKey: "jane-goodall.turning_point.1",
         interpretationKey: "jane-goodall.interpretation.turning_point.1",
         attributeId: "proactive_agency",
-        sourceIds: ["src_goodall_wikipedia"],
+        sourceIds: ["src_goodall_natgeo_education"],
       },
     ],
     // Life Arc Backfill Batch 1 (2026-08): 6 beats. Two facts were not
@@ -4551,7 +4554,7 @@ export const PERSON_EDITORIAL: Record<string, PersonEditorial> = {
         textKey: "wangari-maathai.moment.1",
         interpretationKey: "wangari-maathai.interpretation.moment.1",
         attributeId: "resourcefulness",
-        sourceIds: ["src_maathai_wikipedia"],
+        sourceIds: ["src_maathai_nobel_lecture"],
       },
       {
         id: "wangari-maathai-moment-2",
@@ -4565,7 +4568,7 @@ export const PERSON_EDITORIAL: Record<string, PersonEditorial> = {
         textKey: "wangari-maathai.moment.3",
         interpretationKey: "wangari-maathai.interpretation.moment.3",
         attributeId: "conflict_tolerance",
-        sourceIds: ["src_maathai_wikipedia"],
+        sourceIds: ["src_maathai_lse"],
       },
       {
         id: "wangari-maathai-moment-4",
@@ -4576,10 +4579,11 @@ export const PERSON_EDITORIAL: Record<string, PersonEditorial> = {
       },
       {
         id: "wangari-maathai-moment-5",
+        profileOnly: true,
         textKey: "wangari-maathai.moment.5",
         interpretationKey: "wangari-maathai.interpretation.moment.5",
         attributeId: "risk_tolerance",
-        sourceIds: ["src_maathai_wikipedia"],
+        sourceIds: ["src_maathai_baltimore_sun_1992", "src_maathai_lse"],
       },
       {
         id: "wangari-maathai-moment-6",
@@ -4641,7 +4645,7 @@ export const PERSON_EDITORIAL: Record<string, PersonEditorial> = {
   "wolfgang-amadeus-mozart": {
     achievements: [
       { id: "wolfgang-amadeus-mozart-achievement-1", textKey: "wolfgang-amadeus-mozart.achievement.1", sourceIds: ["src_mozart_wikipedia"] },
-      { id: "wolfgang-amadeus-mozart-achievement-2", textKey: "wolfgang-amadeus-mozart.achievement.2", interpretationKey: "wolfgang-amadeus-mozart.interpretation.achievement.2", attributeId: "creative_originality", sourceIds: ["src_mozart_wikipedia"] },
+      { id: "wolfgang-amadeus-mozart-achievement-2", textKey: "wolfgang-amadeus-mozart.achievement.2", interpretationKey: "wolfgang-amadeus-mozart.interpretation.achievement.2", attributeId: "creative_originality", sourceIds: ["src_mozart_own_words", "src_mozart_wikipedia"] },
     ],
     moments: [
       {
@@ -4652,28 +4656,28 @@ export const PERSON_EDITORIAL: Record<string, PersonEditorial> = {
       {
         id: "wolfgang-amadeus-mozart-moment-2",
         textKey: "wolfgang-amadeus-mozart.moment.2",
-        interpretationKey: "wolfgang-amadeus-mozart.interpretation.moment.2", attributeId: "deep_focus", sourceIds: ["src_mozart_wikipedia", "src_mozart_symphony41_wikipedia"],
+        interpretationKey: "wolfgang-amadeus-mozart.interpretation.moment.2", attributeId: "deep_focus", sourceIds: ["src_mozart_indianapolis_39", "src_mozart_wikipedia", "src_mozart_symphony41_wikipedia"],
       },
       {
         id: "wolfgang-amadeus-mozart-moment-3",
         textKey: "wolfgang-amadeus-mozart.moment.3",
         interpretationKey: "wolfgang-amadeus-mozart.interpretation.moment.3",
         attributeId: "execution_speed",
-        sourceIds: ["src_mozart_linz_wikipedia"],
+        sourceIds: ["src_mozart_hollywood_bowl_linz", "src_mozart_linz_wikipedia"],
       },
       {
         id: "wolfgang-amadeus-mozart-moment-4",
         textKey: "wolfgang-amadeus-mozart.moment.4",
         interpretationKey: "wolfgang-amadeus-mozart.interpretation.moment.4",
         attributeId: "persistence",
-        sourceIds: ["src_mozart_haydn_quartets_wikipedia"],
+        sourceIds: ["src_mozart_cambridge_dedication", "src_mozart_own_words"],
       },
       {
         id: "wolfgang-amadeus-mozart-moment-5",
         textKey: "wolfgang-amadeus-mozart.moment.5",
         interpretationKey: "wolfgang-amadeus-mozart.interpretation.moment.5",
         attributeId: "mastery_orientation",
-        sourceIds: ["src_mozart_wikipedia"],
+        sourceIds: ["src_mozart_own_words"],
       },
     ],
     turningPoints: [
@@ -4682,7 +4686,7 @@ export const PERSON_EDITORIAL: Record<string, PersonEditorial> = {
         textKey: "wolfgang-amadeus-mozart.turning_point.1",
         interpretationKey: "wolfgang-amadeus-mozart.interpretation.turning_point.1",
         attributeId: "proactive_agency",
-        sourceIds: ["src_mozart_wikipedia"],
+        sourceIds: ["src_mozart_own_words", "src_mozart_wikipedia"],
       },
     ],
     lifeArc: [
@@ -4723,7 +4727,7 @@ export const PERSON_EDITORIAL: Record<string, PersonEditorial> = {
         textKey: "mahatma-gandhi.turning_point.1",
         interpretationKey: "mahatma-gandhi.interpretation.turning_point.1",
         attributeId: "proactive_agency",
-        sourceIds: ["src_gandhi_wikipedia"],
+        sourceIds: ["src_gandhi_ucla_dandi", "src_gandhi_mkgandhi_salt"],
       },
     ],
     lifeArc: [
@@ -4846,7 +4850,7 @@ export const PERSON_EDITORIAL: Record<string, PersonEditorial> = {
 
   "ibn-khaldun": {
     achievements: [
-      { id: "ibn-khaldun-achievement-1", textKey: "ibn-khaldun.achievement.1", interpretationKey: "ibn-khaldun.interpretation.achievement.1", attributeId: "systems_abstraction", sourceIds: ["src_ibnkhaldun_wikipedia"] },
+      { id: "ibn-khaldun-achievement-1", textKey: "ibn-khaldun.achievement.1", interpretationKey: "ibn-khaldun.interpretation.achievement.1", attributeId: "systems_abstraction", sourceIds: ["src_ibnkhaldun_leezenberg", "src_ibnkhaldun_wikipedia"] },
       { id: "ibn-khaldun-achievement-2", textKey: "ibn-khaldun.achievement.2", sourceIds: ["src_ibnkhaldun_wikipedia"] },
     ],
     moments: [
@@ -4857,14 +4861,14 @@ export const PERSON_EDITORIAL: Record<string, PersonEditorial> = {
         textKey: "ibn-khaldun.moment.3",
         interpretationKey: "ibn-khaldun.interpretation.moment.3",
         attributeId: "independent_thinking",
-        sourceIds: ["src_ibnkhaldun_muqaddimah_wikipedia"],
+        sourceIds: ["src_ibnkhaldun_biography", "src_ibnkhaldun_muqaddimah_wikipedia"],
       },
       {
         id: "ibn-khaldun-moment-4",
         textKey: "ibn-khaldun.moment.4",
         interpretationKey: "ibn-khaldun.interpretation.moment.4",
         attributeId: "deep_focus",
-        sourceIds: ["src_ibnkhaldun_wikipedia"],
+        sourceIds: ["src_ibnkhaldun_leezenberg", "src_ibnkhaldun_wikipedia"],
       },
     ],
     turningPoints: [
@@ -4873,7 +4877,7 @@ export const PERSON_EDITORIAL: Record<string, PersonEditorial> = {
         textKey: "ibn-khaldun.turning_point.1",
         interpretationKey: "ibn-khaldun.interpretation.turning_point.1",
         attributeId: "proactive_agency",
-        sourceIds: ["src_ibnkhaldun_wikipedia"],
+        sourceIds: ["src_ibnkhaldun_leezenberg", "src_ibnkhaldun_wikipedia"],
       },
     ],
     lifeArc: [
@@ -4905,7 +4909,7 @@ export const PERSON_EDITORIAL: Record<string, PersonEditorial> = {
   "confucius": {
     achievements: [{ id: "confucius-achievement-1", textKey: "confucius.achievement.1", sourceIds: ["src_confucius_wikipedia"] }],
     moments: [
-      { id: "confucius-moment-1", textKey: "confucius.moment.1", interpretationKey: "confucius.interpretation.moment.1", attributeId: "persistence", sourceIds: ["src_confucius_wikipedia"] },
+      { id: "confucius-moment-1", textKey: "confucius.moment.1", interpretationKey: "confucius.interpretation.moment.1", attributeId: "persistence", sourceIds: ["src_confucius_sep", "src_confucius_wikipedia"] },
       { id: "confucius-moment-2", textKey: "confucius.moment.2", sourceIds: ["src_confucius_wikipedia"] },
       {
         id: "confucius-moment-3",
@@ -4953,6 +4957,7 @@ export const PERSON_EDITORIAL: Record<string, PersonEditorial> = {
     turningPoints: [
       {
         id: "yayoi-kusama-turning-point-1",
+        profileOnly: true,
         textKey: "yayoi-kusama.turning_point.1",
         interpretationKey: "yayoi-kusama.interpretation.turning_point.1",
         attributeId: "autonomy_need",
@@ -5199,7 +5204,7 @@ export const PERSON_EDITORIAL: Record<string, PersonEditorial> = {
         textKey: "coco-chanel.moment.2",
         interpretationKey: "coco-chanel.interpretation.moment.2",
         attributeId: "opportunity_sensing",
-        sourceIds: ["src_chanel_wikipedia"],
+        sourceIds: ["src_chanel_house_1910s", "src_chanel_vam"],
       },
     ],
     turningPoints: [
@@ -5267,7 +5272,7 @@ export const PERSON_EDITORIAL: Record<string, PersonEditorial> = {
         textKey: "malala-yousafzai.moment.1",
         interpretationKey: "malala-yousafzai.interpretation.moment.1",
         attributeId: "proactive_agency",
-        sourceIds: ["src_malala_wikipedia"],
+        sourceIds: ["src_malala_nobel_bio", "src_malala_bbc_diary"],
       },
       { id: "malala-yousafzai-moment-2", textKey: "malala-yousafzai.moment.2", sourceIds: ["src_malala_wikipedia"] },
     ],
@@ -5537,7 +5542,7 @@ export const PERSON_EDITORIAL: Record<string, PersonEditorial> = {
         textKey: "theodore-roosevelt.moment.3",
         interpretationKey: "theodore-roosevelt.interpretation.moment.3",
         attributeId: "impact_motivation",
-        sourceIds: ["src_troosevelt_wikipedia"],
+        sourceIds: ["src_troosevelt_nps_conservation"],
       },
     ],
     turningPoints: [
@@ -5571,14 +5576,14 @@ export const PERSON_EDITORIAL: Record<string, PersonEditorial> = {
         textKey: "alexander-hamilton.moment.3",
         interpretationKey: "alexander-hamilton.interpretation.moment.3",
         attributeId: "leadership_drive",
-        sourceIds: ["src_ah_federalist_wikipedia"],
+        sourceIds: ["src_ah_loc_federalist", "src_ah_federalist", "src_ah_federalist_wikipedia"],
       },
       {
         id: "alexander-hamilton-moment-4",
         textKey: "alexander-hamilton.moment.4",
         interpretationKey: "alexander-hamilton.interpretation.moment.4",
         attributeId: "risk_tolerance",
-        sourceIds: ["src_ah_wikipedia"],
+        sourceIds: ["src_ah_founders_july_1781", "src_ah_wikipedia"],
       },
     ],
     turningPoints: [
@@ -5673,7 +5678,7 @@ export const PERSON_EDITORIAL: Record<string, PersonEditorial> = {
         textKey: "elizabeth-i.moment.4",
         interpretationKey: "elizabeth-i.interpretation.moment.4",
         attributeId: "risk_tolerance",
-        sourceIds: ["src_elizabeth_wikipedia"],
+        sourceIds: ["src_e1_tilbury_text"],
       },
     ],
     turningPoints: [
@@ -5707,14 +5712,14 @@ export const PERSON_EDITORIAL: Record<string, PersonEditorial> = {
         textKey: "otto-von-bismarck.moment.3",
         interpretationKey: "otto-von-bismarck.interpretation.moment.3",
         attributeId: "planning_orientation",
-        sourceIds: ["src_ob_kissingen_wikipedia"],
+        sourceIds: ["src_ob_bpb_1878", "src_ob_kissingen_wikipedia"],
       },
       {
         id: "otto-von-bismarck-moment-4",
         textKey: "otto-von-bismarck.moment.4",
         interpretationKey: "otto-von-bismarck.interpretation.moment.4",
         attributeId: "conflict_tolerance",
-        sourceIds: ["src_ob_wikipedia"],
+        sourceIds: ["src_ob_ghdi_indemnity"],
       },
     ],
     turningPoints: [
@@ -5865,14 +5870,14 @@ export const PERSON_EDITORIAL: Record<string, PersonEditorial> = {
         textKey: "catherine-the-great.moment.4",
         interpretationKey: "catherine-the-great.interpretation.moment.4",
         attributeId: "leadership_drive",
-        sourceIds: ["src_cg_wikipedia"],
+        sourceIds: ["src_cg_nypl", "src_cg_wikipedia"],
       },
       {
         id: "catherine-the-great-moment-5",
         textKey: "catherine-the-great.moment.5",
         interpretationKey: "catherine-the-great.interpretation.moment.5",
         attributeId: "persistence",
-        sourceIds: ["src_cg_nakaz_wikipedia"],
+        sourceIds: ["src_cg_dict_montesquieu", "src_cg_nakaz_wikipedia"],
       },
     ],
     turningPoints: [
@@ -6082,14 +6087,14 @@ export const PERSON_EDITORIAL: Record<string, PersonEditorial> = {
         textKey: "ruth-bader-ginsburg.moment.4",
         interpretationKey: "ruth-bader-ginsburg.interpretation.moment.4",
         attributeId: "planning_orientation",
-        sourceIds: ["src_rbg_wikipedia"],
+        sourceIds: ["src_rbg_columbia_law", "src_rbg_schs_advocate"],
       },
       {
         id: "ruth-bader-ginsburg-moment-5",
         textKey: "ruth-bader-ginsburg.moment.5",
         interpretationKey: "ruth-bader-ginsburg.interpretation.moment.5",
         attributeId: "discipline",
-        sourceIds: ["src_rbg_wikipedia"],
+        sourceIds: ["src_rbg_bar_resolutions", "src_rbg_columbia_law"],
       },
     ],
     turningPoints: [
@@ -6246,7 +6251,7 @@ export const PERSON_EDITORIAL: Record<string, PersonEditorial> = {
         textKey: "t-e-lawrence.moment.4",
         interpretationKey: "t-e-lawrence.interpretation.moment.4",
         attributeId: "persistence",
-        sourceIds: ["src_tel_seven_pillars_wikipedia"],
+        sourceIds: ["src_tel_seven_pillars_text", "src_tel_victoria_library"],
       },
     ],
     turningPoints: [
@@ -6286,7 +6291,7 @@ export const PERSON_EDITORIAL: Record<string, PersonEditorial> = {
         textKey: "elizabeth-cady-stanton.moment.4",
         interpretationKey: "elizabeth-cady-stanton.interpretation.moment.4",
         attributeId: "risk_tolerance",
-        sourceIds: ["src_ecs_wikipedia"],
+        sourceIds: ["src_ecs_rochester_seneca", "src_ecs_nps_report"],
       },
     ],
     turningPoints: [
@@ -6461,7 +6466,7 @@ export const PERSON_EDITORIAL: Record<string, PersonEditorial> = {
         textKey: "nellie-bly.moment.4",
         interpretationKey: "nellie-bly.interpretation.moment.4",
         attributeId: "persistence",
-        sourceIds: ["src_nb_wikipedia"],
+        sourceIds: ["src_nb_pbs_writers", "src_nb_wikipedia"],
       },
     ],
     turningPoints: [

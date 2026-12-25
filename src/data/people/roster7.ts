@@ -167,7 +167,8 @@ const seeds: PersonSeed[] = [
       attribution: "Nobel Lectures, Physics 1922–1941, Elsevier Publishing Company, Amsterdam, 1965 — © The Nobel Foundation, 1930",
     },
     sources: [
-      { id: "src_raman_wikipedia", kind: "wikipedia", title: "C. V. Raman", url: "https://en.wikipedia.org/wiki/C._V._Raman" }, { id: "src_raman_nobel", kind: "award_body", title: "The Nobel Prize — C.V. Raman, Physics 1930" },
+      { id: "src_raman_wikipedia", kind: "wikipedia", title: "C. V. Raman", url: "https://en.wikipedia.org/wiki/C._V._Raman" },
+      { id: "src_raman_acs", kind: "institution", title: "American Chemical Society — The Raman Effect (historic landmark)", url: "https://www.acs.org/education/whatischemistry/landmarks/ramaneffect.html" }, { id: "src_raman_nobel", kind: "award_body", title: "The Nobel Prize — C.V. Raman, Physics 1930" },
       { id: "src_raman_aps", kind: "institution", title: "American Physical Society — This Month in Physics History: Raman scattering discovered", url: "https://www.aps.org/publications/apsnews/200902/physicshistory.cfm" },
       { id: "src_raman_nobel_bio", kind: "institution", title: "The Nobel Prize — Sir Chandrasekhara Venkata Raman, biographical", url: "https://www.nobelprize.org/prizes/physics/1930/raman/biographical/" },
     ],
@@ -329,7 +330,9 @@ const seeds: PersonSeed[] = [
       attribution: "NASA, 1966; restored by Adam Cuerden",
     },
     sources: [
-      { id: "src_johnson_wikipedia", kind: "wikipedia", title: "Katherine Johnson", url: "https://en.wikipedia.org/wiki/Katherine_Johnson" }, { id: "src_johnson_nasa", kind: "institution", title: "NASA — Katherine Johnson biography and oral history" }, { id: "src_johnson_shetterly", kind: "biography", title: "Margot Lee Shetterly, Hidden Figures (2016)" },
+      { id: "src_johnson_wikipedia", kind: "wikipedia", title: "Katherine Johnson", url: "https://en.wikipedia.org/wiki/Katherine_Johnson" },
+      { id: "src_johnson_nasa_lifetime", kind: "institution", title: "NASA — Katherine Johnson: A Lifetime of STEM", url: "https://www.nasa.gov/learning-resources/katherine-johnson-a-lifetime-of-stem/" },
+      { id: "src_johnson_mactutor", kind: "institution", title: "MacTutor, University of St Andrews — Katherine Johnson", url: "https://mathshistory.st-andrews.ac.uk/Biographies/Johnson_Katherine/" }, { id: "src_johnson_nasa", kind: "institution", title: "NASA — Katherine Johnson biography and oral history" }, { id: "src_johnson_shetterly", kind: "biography", title: "Margot Lee Shetterly, Hidden Figures (2016)" },
       { id: "src_johnson_space_com", kind: "press", title: "Space.com — When Did John Glenn Ask for \"the Girl\" to Check the Numbers?", url: "https://www.space.com/35218-hidden-figures-when-did-john-glenn-ask-for-the-girl-to-check-the-numbers.html" },
       { id: "src_johnson_nasa_bio", kind: "institution", title: "NASA — Katherine Johnson biography", url: "https://www.nasa.gov/centers-and-facilities/langley/katherine-johnson-biography/" },
     ],
@@ -414,7 +417,8 @@ const seeds: PersonSeed[] = [
       attribution: "Modern statue (not a lifetime likeness)",
     },
     sources: [
-      { id: "src_maimonides_wikipedia", kind: "wikipedia", title: "Maimonides", url: "https://en.wikipedia.org/wiki/Maimonides" }, { id: "src_maimonides_sep", kind: "institution", title: "Stanford Encyclopedia of Philosophy — Maimonides" },
+      { id: "src_maimonides_wikipedia", kind: "wikipedia", title: "Maimonides", url: "https://en.wikipedia.org/wiki/Maimonides" },
+      { id: "src_maimonides_sefaria_mitzvot", kind: "archive", title: "Maimonides, Sefer HaMitzvot, with its fourteen principles (Sefaria)", url: "https://www.sefaria.org/Sefer_HaMitzvot" }, { id: "src_maimonides_sep", kind: "institution", title: "Stanford Encyclopedia of Philosophy — Maimonides" },
       { id: "src_maimonides_stanford_text", kind: "institution", title: "Stanford University — Maimonides: life and works", url: "https://bartholomew.stanford.edu/authors/maimonidestext.html" },
       { id: "src_maimonides_guide_text", kind: "archive", title: "Maimonides, The Guide for the Perplexed (trans. M. Friedländer, Project Gutenberg)", url: "https://www.gutenberg.org/cache/epub/73584/pg73584-images.html" },
       { id: "src_maimonides_sep_web", kind: "institution", title: "Stanford Encyclopedia of Philosophy — Maimonides (online entry)", url: "https://plato.stanford.edu/entries/maimonides/" },
@@ -738,7 +742,9 @@ const seeds: PersonSeed[] = [
       licenseUrl: "https://commons.wikimedia.org/wiki/File:Susan_B._Anthony_by_Frances_Benjamin_Johnston.jpg",
       attribution: "Frances Benjamin Johnston, circa 1900, Public Domain (published before 1931)",
     },
-    sources: [{ id: "src_anthony_wikipedia", kind: "wikipedia", title: "Susan B. Anthony", url: "https://en.wikipedia.org/wiki/Susan_B._Anthony" }, { id: "src_anthony_nps", kind: "institution", title: "US National Park Service -- Susan B. Anthony", url: "https://www.nps.gov/people/susan-b-anthony.htm" }],
+    sources: [{ id: "src_anthony_wikipedia", kind: "wikipedia", title: "Susan B. Anthony", url: "https://en.wikipedia.org/wiki/Susan_B._Anthony" },
+      { id: "src_anthony_museum", kind: "institution", title: "National Susan B. Anthony Museum & House — Her Life", url: "https://susanb.org/her-life/" },
+      { id: "src_anthony_rochester", kind: "institution", title: "University of Rochester — Susan B. Anthony and Elizabeth Cady Stanton", url: "https://rbscp.lib.rochester.edu/exhibits/show/womens-rights-movement/anthony-and-stanton" }, { id: "src_anthony_nps", kind: "institution", title: "US National Park Service -- Susan B. Anthony", url: "https://www.nps.gov/people/susan-b-anthony.htm" }],
     rows: {
       // Deliberately registered to vote and cast an illegal ballot in the 1872 presidential election specifically to force a legal test case, resulting in her arrest and prosecution -- a specific, well-documented act of calculated legal risk-taking, not a spontaneous act.
       risk_tolerance: [85, 0.7, "d", "A"],

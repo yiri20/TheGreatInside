@@ -197,7 +197,8 @@ const seeds: PersonSeed[] = [
     tagIds: ["overcame_adversity", "founder", "self_taught"],
     archetypeIds: ["scholarly_specialist"],
     externalIdentity: { wikidataId: "Q7099" },
-    sources: [{ id: "src_noether_wikipedia", kind: "wikipedia", title: "Emmy Noether", url: "https://en.wikipedia.org/wiki/Emmy_Noether" }, { id: "src_noether_einstein", kind: "press", title: "Albert Einstein, letter to The New York Times on Emmy Noether's death (1935)" }],
+    sources: [{ id: "src_noether_wikipedia", kind: "wikipedia", title: "Emmy Noether", url: "https://en.wikipedia.org/wiki/Emmy_Noether" },
+      { id: "src_noether_mactutor", kind: "institution", title: "MacTutor, University of St Andrews — Emmy Noether", url: "https://mathshistory.st-andrews.ac.uk/Biographies/Noether_Emmy/" }, { id: "src_noether_einstein", kind: "press", title: "Albert Einstein, letter to The New York Times on Emmy Noether's death (1935)" }],
     // Verified 2026-08 via a direct fetch of the Commons file page:
     // photographer unknown, before 1910. Public domain (published before
     // 1931; life+70 years expired).
@@ -418,7 +419,8 @@ const seeds: PersonSeed[] = [
       licenseUrl: "https://commons.wikimedia.org/wiki/File:Commodore_Grace_M._Hopper,_USN_(covered).jpg",
       attribution: "Photograph by James S. Davis, U.S. Navy, 1984, Public Domain",
     },
-    sources: [{ id: "src_hopper_wikipedia", kind: "wikipedia", title: "Grace Hopper", url: "https://en.wikipedia.org/wiki/Grace_Hopper" }, { id: "src_hopper_beyer", kind: "biography", title: "Kurt W. Beyer, Grace Hopper and the Invention of the Information Age (2009)" }],
+    sources: [{ id: "src_hopper_wikipedia", kind: "wikipedia", title: "Grace Hopper", url: "https://en.wikipedia.org/wiki/Grace_Hopper" },
+      { id: "src_hopper_yale", kind: "institution", title: "Yale University — Biography of Grace Murray Hopper", url: "https://president.yale.edu/biography-grace-murray-hopper" }, { id: "src_hopper_beyer", kind: "biography", title: "Kurt W. Beyer, Grace Hopper and the Invention of the Information Age (2009)" }],
     rows: {
       // Led development of the first compiler (A-0) and the concept of machine-independent programming languages, directly leading to COBOL — documented via the patent and publication record of these specific technical contributions.
       creative_originality: [86, 0.72, "d", "A"],
@@ -757,7 +759,8 @@ const seeds: PersonSeed[] = [
       attribution: "Bain News Service, c. 1910 — George Grantham Bain Collection, Library of Congress Prints and Photographs Division",
     },
     sources: [
-      { id: "src_bohr_wikipedia", kind: "wikipedia", title: "Niels Bohr", url: "https://en.wikipedia.org/wiki/Niels_Bohr" }, { id: "src_bohr_nobel", kind: "award_body", title: "The Nobel Prize — Niels Bohr, Physics 1922" }, { id: "src_bohr_pais", kind: "biography", title: "Abraham Pais, Niels Bohr's Times (1991)" },
+      { id: "src_bohr_wikipedia", kind: "wikipedia", title: "Niels Bohr", url: "https://en.wikipedia.org/wiki/Niels_Bohr" },
+      { id: "src_bohr_ahf_exodus", kind: "institution", title: "Atomic Heritage Foundation, National Museum of Nuclear Science & History — Scientific Exodus", url: "https://ahf.nuclearmuseum.org/ahf/history/scientific-exodus/" }, { id: "src_bohr_nobel", kind: "award_body", title: "The Nobel Prize — Niels Bohr, Physics 1922" }, { id: "src_bohr_pais", kind: "biography", title: "Abraham Pais, Niels Bohr's Times (1991)" },
       { id: "src_bohr_photon_box", kind: "archive", title: "H. Nikolic, \"EPR before EPR: a 1930 Einstein-Bohr thought experiment revisited\" (2012)", url: "https://arxiv.org/abs/1203.1139" },
       { id: "src_bohr_discussion_einstein", kind: "archive", title: "Niels Bohr, Discussions with Einstein on Epistemological Problems in Atomic Physics (1949)", url: "https://www.marxists.org/reference/subject/philosophy/works/dk/bohr.htm" },
       { id: "src_bohr_nobel_bio", kind: "institution", title: "The Nobel Prize — Niels Bohr, biographical", url: "https://www.nobelprize.org/prizes/physics/1922/bohr/biographical/" },
@@ -927,6 +930,8 @@ const seeds: PersonSeed[] = [
     sources: [
       { id: "src_bolivar_wikipedia", kind: "wikipedia", title: "Simón Bolívar", url: "https://en.wikipedia.org/wiki/Sim%C3%B3n_Bol%C3%ADvar" }, { id: "src_bolivar_lynch", kind: "biography", title: "John Lynch, Simón Bolívar: A Life (2006)" },
       { id: "src_bolivar_new_granada_wikipedia", kind: "wikipedia", title: "Bolívar's campaign to liberate New Granada", url: "https://en.wikipedia.org/wiki/Bol%C3%ADvar%27s_campaign_to_liberate_New_Granada" },
+      { id: "src_bolivar_loc_boyaca", kind: "institution", title: "Library of Congress — The Bicentennial of the Battle of Boyacá", url: "https://blogs.loc.gov/international-collections/2019/07/the-bicentennial-of-the-battle-of-boyac/" },
+      { id: "src_bolivar_radio_nacional", kind: "press", title: "Radio Nacional de Colombia — the crossing of the Páramo de Pisba (in Spanish)", url: "https://www.radionacional.co/cultura/por-que-fue-tan-heroico-el-paso-del-ejercito-libertador-por-el-paramo-de-pisba" },
     ],
     rows: {
       // Led independence campaigns across present-day Venezuela, Colombia, Ecuador, Peru, and Bolivia and served as President of Gran Colombia — documented across the extensive military and political record of the era.
