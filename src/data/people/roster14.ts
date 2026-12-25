@@ -129,7 +129,10 @@ const seeds: PersonSeed[] = [
       kind: "historical_depiction",
       
     },
-    sources: [{ id: "src_ah_chernow", kind: "biography", title: "Ron Chernow, Alexander Hamilton (2004)" }, { id: "src_ah_papers", kind: "archive", title: "Harold C. Syrett et al., eds., The Papers of Alexander Hamilton — his own correspondence, published essays, and the Reynolds Pamphlet" }, { id: "src_ah_federalist", kind: "archive", title: "The Federalist Papers (Hamilton's 51 of 85 essays, published under \"Publius\")" }, { id: "src_ah_wikipedia", kind: "wikipedia", title: "Alexander Hamilton", url: "https://en.wikipedia.org/wiki/Alexander_Hamilton" }],
+    sources: [
+      { id: "src_ah_chernow", kind: "biography", title: "Ron Chernow, Alexander Hamilton (2004)" }, { id: "src_ah_papers", kind: "archive", title: "Harold C. Syrett et al., eds., The Papers of Alexander Hamilton — his own correspondence, published essays, and the Reynolds Pamphlet" }, { id: "src_ah_federalist", kind: "archive", title: "The Federalist Papers (Hamilton's 51 of 85 essays, published under \"Publius\")" }, { id: "src_ah_wikipedia", kind: "wikipedia", title: "Alexander Hamilton", url: "https://en.wikipedia.org/wiki/Alexander_Hamilton" },
+      { id: "src_ah_federalist_wikipedia", kind: "wikipedia", title: "The Federalist Papers", url: "https://en.wikipedia.org/wiki/The_Federalist_Papers" },
+    ],
     rows: {
       // Documented self-directed reading as a teenage clerk in the Caribbean before any formal education, then rapid, largely self-taught mastery of law, economics, and constitutional theory sufficient to design the entire federal financial system from first principles — a sustained pattern across distinct fields, not one subject.
       curiosity: [72, 0.58, "s", "A"],
@@ -579,7 +582,10 @@ const seeds: PersonSeed[] = [
       attribution: "Bundesarchiv, Bild 146-2005-0057, 31 August 1890",
       
     },
-    sources: [{ id: "src_ob_steinberg", kind: "biography", title: "Jonathan Steinberg, Bismarck: A Life (2011)" }, { id: "src_ob_memoirs", kind: "archive", title: "Otto von Bismarck, Gedanken und Erinnerungen (Reflections and Reminiscences, his own memoirs, dictated 1890s) — read critically alongside independent biography" }, { id: "src_ob_taylor", kind: "biography", title: "A. J. P. Taylor, Bismarck: The Man and the Statesman (1955)" }, { id: "src_ob_wikipedia", kind: "wikipedia", title: "Otto von Bismarck", url: "https://en.wikipedia.org/wiki/Otto_von_Bismarck" }],
+    sources: [
+      { id: "src_ob_steinberg", kind: "biography", title: "Jonathan Steinberg, Bismarck: A Life (2011)" }, { id: "src_ob_memoirs", kind: "archive", title: "Otto von Bismarck, Gedanken und Erinnerungen (Reflections and Reminiscences, his own memoirs, dictated 1890s) — read critically alongside independent biography" }, { id: "src_ob_taylor", kind: "biography", title: "A. J. P. Taylor, Bismarck: The Man and the Statesman (1955)" }, { id: "src_ob_wikipedia", kind: "wikipedia", title: "Otto von Bismarck", url: "https://en.wikipedia.org/wiki/Otto_von_Bismarck" },
+      { id: "src_ob_kissingen_wikipedia", kind: "wikipedia", title: "Kissingen Dictation", url: "https://en.wikipedia.org/wiki/Kissingen_Dictation" },
+    ],
     rows: {
       // The three wars of unification (against Denmark, Austria, France) are documented by independent diplomatic historians as each engineered through specific, deliberately sequenced diplomatic isolation of the target state beforehand — a repeatable analytical method attested across three separate campaigns, not a single success.
       analytical_rigor: [82, 0.7, "d", "A"],

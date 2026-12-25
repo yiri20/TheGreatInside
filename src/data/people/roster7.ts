@@ -416,6 +416,8 @@ const seeds: PersonSeed[] = [
     sources: [
       { id: "src_maimonides_wikipedia", kind: "wikipedia", title: "Maimonides", url: "https://en.wikipedia.org/wiki/Maimonides" }, { id: "src_maimonides_sep", kind: "institution", title: "Stanford Encyclopedia of Philosophy — Maimonides" },
       { id: "src_maimonides_stanford_text", kind: "institution", title: "Stanford University — Maimonides: life and works", url: "https://bartholomew.stanford.edu/authors/maimonidestext.html" },
+      { id: "src_maimonides_guide_text", kind: "archive", title: "Maimonides, The Guide for the Perplexed (trans. M. Friedländer, Project Gutenberg)", url: "https://www.gutenberg.org/cache/epub/73584/pg73584-images.html" },
+      { id: "src_maimonides_sep_web", kind: "institution", title: "Stanford Encyclopedia of Philosophy — Maimonides (online entry)", url: "https://plato.stanford.edu/entries/maimonides/" },
     ],
     rows: {
       // The Mishneh Torah systematically organizes the entire body of Jewish religious law into one coherent, topically structured code — a documented, unprecedented organizational undertaking directly observable in the surviving text.

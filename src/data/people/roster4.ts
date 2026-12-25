@@ -504,7 +504,10 @@ const seeds: PersonSeed[] = [
       licenseUrl: "https://commons.wikimedia.org/wiki/File:Immanuel_Kant_portrait_c1790.jpg",
       attribution: "Unknown painter, possibly Elisabeth von Stägemann (Anton Graff school), circa 1790, Public Domain",
     },
-    sources: [{ id: "src_kant_wikipedia", kind: "wikipedia", title: "Immanuel Kant", url: "https://en.wikipedia.org/wiki/Immanuel_Kant" }, { id: "src_kant_sep", kind: "institution", title: "Stanford Encyclopedia of Philosophy — Immanuel Kant" }, { id: "src_kant_kuehn", kind: "biography", title: "Manfred Kuehn, Kant: A Biography (2001)" }],
+    sources: [
+      { id: "src_kant_wikipedia", kind: "wikipedia", title: "Immanuel Kant", url: "https://en.wikipedia.org/wiki/Immanuel_Kant" }, { id: "src_kant_sep", kind: "institution", title: "Stanford Encyclopedia of Philosophy — Immanuel Kant" }, { id: "src_kant_kuehn", kind: "biography", title: "Manfred Kuehn, Kant: A Biography (2001)" },
+      { id: "src_kant_sep_web", kind: "institution", title: "Stanford Encyclopedia of Philosophy — Immanuel Kant (online entry)", url: "https://plato.stanford.edu/entries/kant/" },
+    ],
     rows: {
       // The Critique of Pure Reason builds an extraordinarily systematic, tightly argued philosophical framework, directly observable in the text's own structure and widely regarded by the Stanford Encyclopedia of Philosophy as among the most rigorous in the Western canon.
       analytical_rigor: [92, 0.78, "d", "A"],

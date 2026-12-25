@@ -119,6 +119,7 @@ const seeds: PersonSeed[] = [
         url: "https://en.wikipedia.org/wiki/Symphony_No._41_(Mozart)",
       },
       { id: "src_mozart_linz_wikipedia", kind: "wikipedia", title: "Symphony No. 36 (Mozart)", url: "https://en.wikipedia.org/wiki/Symphony_No._36_(Mozart)" },
+      { id: "src_mozart_haydn_quartets_wikipedia", kind: "wikipedia", title: "Haydn Quartets (Mozart)", url: "https://en.wikipedia.org/wiki/Haydn_Quartets_(Mozart)" },
     ],
     rows: {
       curiosity: [78, 0.6, "s", "N"],
@@ -1306,6 +1307,7 @@ const seeds: PersonSeed[] = [
         url: "https://janegoodall.org/remembering-jane/",
       },
       { id: "src_goodall_gombe_review", kind: "archive", title: "Research at Gombe, 1960 onward — review article (PubMed Central)", url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC7743041/" },
+      { id: "src_goodall_wikipedia", kind: "wikipedia", title: "Jane Goodall", url: "https://en.wikipedia.org/wiki/Jane_Goodall" },
     ],
     // Verified 2026-08 via a direct fetch of the Commons file page: a U.S.
     // Department of State photograph, dated 27 October 2015. Public domain

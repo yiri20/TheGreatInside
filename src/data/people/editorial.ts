@@ -56,6 +56,20 @@ export const PERSON_EDITORIAL: Record<string, PersonEditorial> = {
         attributeId: "systems_abstraction",
         sourceIds: ["src_davinci_notebooks_richter"],
       },
+      {
+        id: "leonardo-da-vinci-moment-4",
+        textKey: "leonardo-da-vinci.moment.4",
+        interpretationKey: "leonardo-da-vinci.interpretation.moment.4",
+        attributeId: "curiosity",
+        sourceIds: ["src_davinci_notebooks_richter"],
+      },
+      {
+        id: "leonardo-da-vinci-moment-5",
+        textKey: "leonardo-da-vinci.moment.5",
+        interpretationKey: "leonardo-da-vinci.interpretation.moment.5",
+        attributeId: "detail_orientation",
+        sourceIds: ["src_davinci_notebooks_richter"],
+      },
     ],
     turningPoints: [
       {
@@ -107,6 +121,62 @@ export const PERSON_EDITORIAL: Record<string, PersonEditorial> = {
         attributeId: "experimentation",
         sourceIds: ["src_curie_aip_discover", "src_curie_1898_paper"],
       },
+      {
+        id: "marie-curie-moment-4",
+        textKey: "marie-curie.moment.4",
+        interpretationKey: "marie-curie.interpretation.moment.4",
+        attributeId: "planning_orientation",
+        sourceIds: ["src_curie_aip_governess"],
+      },
+      {
+        id: "marie-curie-moment-5",
+        textKey: "marie-curie.moment.5",
+        interpretationKey: "marie-curie.interpretation.moment.5",
+        attributeId: "detail_orientation",
+        sourceIds: ["src_curie_aip_radioactivity"],
+      },
+      {
+        id: "marie-curie-moment-6",
+        textKey: "marie-curie.moment.6",
+        interpretationKey: "marie-curie.interpretation.moment.6",
+        attributeId: "autonomy_need",
+        sourceIds: ["src_curie_aip_1906"],
+      },
+      {
+        id: "marie-curie-moment-7",
+        textKey: "marie-curie.moment.7",
+        interpretationKey: "marie-curie.interpretation.moment.7",
+        attributeId: "deep_focus",
+        sourceIds: ["src_curie_aip_radium", "src_curie_wikipedia"],
+      },
+      {
+        id: "marie-curie-moment-8",
+        textKey: "marie-curie.moment.8",
+        interpretationKey: "marie-curie.interpretation.moment.8",
+        attributeId: "perfectionism",
+        sourceIds: ["src_curie_nobel_1911"],
+      },
+      {
+        id: "marie-curie-moment-9",
+        textKey: "marie-curie.moment.9",
+        interpretationKey: "marie-curie.interpretation.moment.9",
+        attributeId: "impact_motivation",
+        sourceIds: ["src_curie_wikipedia"],
+      },
+      {
+        id: "marie-curie-moment-10",
+        textKey: "marie-curie.moment.10",
+        interpretationKey: "marie-curie.interpretation.moment.10",
+        attributeId: "systems_abstraction",
+        sourceIds: ["src_curie_aip_radioactivity"],
+      },
+      {
+        id: "marie-curie-moment-11",
+        textKey: "marie-curie.moment.11",
+        interpretationKey: "marie-curie.interpretation.moment.11",
+        attributeId: "achievement_drive",
+        sourceIds: ["src_curie_aip_student"],
+      },
     ],
     turningPoints: [
       {
@@ -148,6 +218,20 @@ export const PERSON_EDITORIAL: Record<string, PersonEditorial> = {
         interpretationKey: "ada-lovelace.interpretation.moment.3",
         attributeId: "analytical_rigor",
         sourceIds: ["src_babbage_passages", "src_lovelace_note_g_wikipedia"],
+      },
+      {
+        id: "ada-lovelace-moment-4",
+        textKey: "ada-lovelace.moment.4",
+        interpretationKey: "ada-lovelace.interpretation.moment.4",
+        attributeId: "intuitive_synthesis",
+        sourceIds: ["src_lovelace_notes_text"],
+      },
+      {
+        id: "ada-lovelace-moment-5",
+        textKey: "ada-lovelace.moment.5",
+        interpretationKey: "ada-lovelace.interpretation.moment.5",
+        attributeId: "creative_originality",
+        sourceIds: ["src_lovelace_notes_text"],
       },
     ],
     turningPoints: [
@@ -328,6 +412,27 @@ export const PERSON_EDITORIAL: Record<string, PersonEditorial> = {
         interpretationKey: "nelson-mandela.interpretation.moment.4",
         attributeId: "impact_motivation",
         sourceIds: ["src_mandela_foundation_dock", "src_mandela_rivonia_speech_wikipedia"],
+      },
+      {
+        id: "nelson-mandela-moment-5",
+        textKey: "nelson-mandela.moment.5",
+        interpretationKey: "nelson-mandela.interpretation.moment.5",
+        attributeId: "persuasiveness",
+        sourceIds: ["src_mandela_wikipedia"],
+      },
+      {
+        id: "nelson-mandela-moment-6",
+        textKey: "nelson-mandela.moment.6",
+        interpretationKey: "nelson-mandela.interpretation.moment.6",
+        attributeId: "collaboration",
+        sourceIds: ["src_mandela_wikipedia"],
+      },
+      {
+        id: "nelson-mandela-moment-7",
+        textKey: "nelson-mandela.moment.7",
+        interpretationKey: "nelson-mandela.interpretation.moment.7",
+        attributeId: "discipline",
+        sourceIds: ["src_mandela_wikipedia"],
       },
     ],
     turningPoints: [
@@ -949,6 +1054,20 @@ export const PERSON_EDITORIAL: Record<string, PersonEditorial> = {
         attributeId: "collaboration",
         sourceIds: ["src_shackleton_wikipedia"],
       },
+      {
+        id: "ernest-shackleton-moment-4",
+        textKey: "ernest-shackleton.moment.4",
+        interpretationKey: "ernest-shackleton.interpretation.moment.4",
+        attributeId: "leadership_drive",
+        sourceIds: ["src_shackleton_south"],
+      },
+      {
+        id: "ernest-shackleton-moment-5",
+        textKey: "ernest-shackleton.moment.5",
+        interpretationKey: "ernest-shackleton.interpretation.moment.5",
+        attributeId: "persistence",
+        sourceIds: ["src_shackleton_wikipedia", "src_shackleton_south"],
+      },
     ],
     turningPoints: [
       {
@@ -1100,6 +1219,41 @@ export const PERSON_EDITORIAL: Record<string, PersonEditorial> = {
         attributeId: "collaboration",
         sourceIds: ["src_darwin_letters_project"],
       },
+      {
+        id: "charles-darwin-moment-6",
+        textKey: "charles-darwin.moment.6",
+        interpretationKey: "charles-darwin.interpretation.moment.6",
+        attributeId: "belief_updating",
+        sourceIds: ["src_darwin_autobiography"],
+      },
+      {
+        id: "charles-darwin-moment-7",
+        textKey: "charles-darwin.moment.7",
+        interpretationKey: "charles-darwin.interpretation.moment.7",
+        attributeId: "curiosity",
+        sourceIds: ["src_darwin_autobiography"],
+      },
+      {
+        id: "charles-darwin-moment-8",
+        textKey: "charles-darwin.moment.8",
+        interpretationKey: "charles-darwin.interpretation.moment.8",
+        attributeId: "experimentation",
+        sourceIds: ["src_darwin_origin_text"],
+      },
+      {
+        id: "charles-darwin-moment-9",
+        textKey: "charles-darwin.moment.9",
+        interpretationKey: "charles-darwin.interpretation.moment.9",
+        attributeId: "analytical_rigor",
+        sourceIds: ["src_darwin_autobiography"],
+      },
+      {
+        id: "charles-darwin-moment-10",
+        textKey: "charles-darwin.moment.10",
+        interpretationKey: "charles-darwin.interpretation.moment.10",
+        attributeId: "intuitive_synthesis",
+        sourceIds: ["src_darwin_autobiography"],
+      },
     ],
     turningPoints: [
       {
@@ -1214,6 +1368,20 @@ export const PERSON_EDITORIAL: Record<string, PersonEditorial> = {
         interpretationKey: "ibn-sina.interpretation.moment.4",
         attributeId: "curiosity",
         sourceIds: ["src_ibnsina_autobiography", "src_ibnsina_mactutor"],
+      },
+      {
+        id: "ibn-sina-moment-5",
+        textKey: "ibn-sina.moment.5",
+        interpretationKey: "ibn-sina.interpretation.moment.5",
+        attributeId: "adaptability",
+        sourceIds: ["src_ibnsina_sep_web"],
+      },
+      {
+        id: "ibn-sina-moment-6",
+        textKey: "ibn-sina.moment.6",
+        interpretationKey: "ibn-sina.interpretation.moment.6",
+        attributeId: "discipline",
+        sourceIds: ["src_ibnsina_sep_web"],
       },
     ],
     turningPoints: [
@@ -1797,6 +1965,13 @@ export const PERSON_EDITORIAL: Record<string, PersonEditorial> = {
     moments: [
       { id: "thomas-aquinas-moment-1", textKey: "thomas-aquinas.moment.1", sourceIds: ["src_aquinas_sep"] },
       { id: "thomas-aquinas-moment-2", textKey: "thomas-aquinas.moment.2", sourceIds: ["src_aquinas_wikipedia"] },
+      {
+        id: "thomas-aquinas-moment-3",
+        textKey: "thomas-aquinas.moment.3",
+        interpretationKey: "thomas-aquinas.interpretation.moment.3",
+        attributeId: "execution_speed",
+        sourceIds: ["src_aquinas_sep_web"],
+      },
     ],
     turningPoints: [
       {
@@ -1880,6 +2055,34 @@ export const PERSON_EDITORIAL: Record<string, PersonEditorial> = {
         interpretationKey: "maimonides.interpretation.moment.3",
         attributeId: "persistence",
         sourceIds: ["src_maimonides_stanford_text"],
+      },
+      {
+        id: "maimonides-moment-4",
+        textKey: "maimonides.moment.4",
+        interpretationKey: "maimonides.interpretation.moment.4",
+        attributeId: "planning_orientation",
+        sourceIds: ["src_maimonides_wikipedia"],
+      },
+      {
+        id: "maimonides-moment-5",
+        textKey: "maimonides.moment.5",
+        interpretationKey: "maimonides.interpretation.moment.5",
+        attributeId: "detail_orientation",
+        sourceIds: ["src_maimonides_guide_text"],
+      },
+      {
+        id: "maimonides-moment-6",
+        textKey: "maimonides.moment.6",
+        interpretationKey: "maimonides.interpretation.moment.6",
+        attributeId: "independent_thinking",
+        sourceIds: ["src_maimonides_sep_web"],
+      },
+      {
+        id: "maimonides-moment-7",
+        textKey: "maimonides.moment.7",
+        interpretationKey: "maimonides.interpretation.moment.7",
+        attributeId: "deep_focus",
+        sourceIds: ["src_maimonides_guide_text"],
       },
     ],
     turningPoints: [
@@ -2088,6 +2291,20 @@ export const PERSON_EDITORIAL: Record<string, PersonEditorial> = {
         interpretationKey: "katherine-johnson.interpretation.moment.4",
         attributeId: "discipline",
         sourceIds: ["src_johnson_nasa", "src_johnson_space_com"],
+      },
+      {
+        id: "katherine-johnson-moment-5",
+        textKey: "katherine-johnson.moment.5",
+        interpretationKey: "katherine-johnson.interpretation.moment.5",
+        attributeId: "curiosity",
+        sourceIds: ["src_johnson_wikipedia"],
+      },
+      {
+        id: "katherine-johnson-moment-6",
+        textKey: "katherine-johnson.moment.6",
+        interpretationKey: "katherine-johnson.interpretation.moment.6",
+        attributeId: "social_assertiveness",
+        sourceIds: ["src_johnson_wikipedia"],
       },
     ],
     turningPoints: [],
@@ -2433,6 +2650,20 @@ export const PERSON_EDITORIAL: Record<string, PersonEditorial> = {
       { id: "akio-morita-moment-1", textKey: "akio-morita.moment.1", sourceIds: ["src_morita_memoir"] },
       { id: "akio-morita-moment-2", textKey: "akio-morita.moment.2", interpretationKey: "akio-morita.interpretation.moment.2", attributeId: "collaboration", sourceIds: ["src_morita_wikipedia", "src_morita_nathan"] },
       { id: "akio-morita-moment-3", textKey: "akio-morita.moment.3", sourceIds: ["src_morita_encyc"] },
+      {
+        id: "akio-morita-moment-4",
+        textKey: "akio-morita.moment.4",
+        interpretationKey: "akio-morita.interpretation.moment.4",
+        attributeId: "persuasiveness",
+        sourceIds: ["src_morita_wikipedia"],
+      },
+      {
+        id: "akio-morita-moment-5",
+        textKey: "akio-morita.moment.5",
+        interpretationKey: "akio-morita.interpretation.moment.5",
+        attributeId: "leadership_drive",
+        sourceIds: ["src_morita_wikipedia", "src_morita_encyclopedia_com"],
+      },
     ],
     turningPoints: [
       {
@@ -2778,6 +3009,27 @@ export const PERSON_EDITORIAL: Record<string, PersonEditorial> = {
         attributeId: "mastery_orientation",
         sourceIds: ["src_wright_flyer3_wikipedia"],
       },
+      {
+        id: "wilbur-wright-moment-6",
+        textKey: "wilbur-wright.moment.6",
+        interpretationKey: "wilbur-wright.interpretation.moment.6",
+        attributeId: "detail_orientation",
+        sourceIds: ["src_wright_early_history"],
+      },
+      {
+        id: "wilbur-wright-moment-7",
+        textKey: "wilbur-wright.moment.7",
+        interpretationKey: "wilbur-wright.interpretation.moment.7",
+        attributeId: "analytical_rigor",
+        sourceIds: ["src_wright_early_history"],
+      },
+      {
+        id: "wilbur-wright-moment-8",
+        textKey: "wilbur-wright.moment.8",
+        interpretationKey: "wilbur-wright.interpretation.moment.8",
+        attributeId: "resourcefulness",
+        sourceIds: ["src_wright_early_history"],
+      },
     ],
     turningPoints: [
       {
@@ -2930,6 +3182,13 @@ export const PERSON_EDITORIAL: Record<string, PersonEditorial> = {
         attributeId: "persistence",
         sourceIds: ["src_galileo_sep", "src_galileo_jhup_two_sciences"],
       },
+      {
+        id: "galileo-galilei-moment-5",
+        textKey: "galileo-galilei.moment.5",
+        interpretationKey: "galileo-galilei.interpretation.moment.5",
+        attributeId: "analytical_rigor",
+        sourceIds: ["src_galileo_sidereal_messenger"],
+      },
     ],
     turningPoints: [
       {
@@ -2982,6 +3241,27 @@ export const PERSON_EDITORIAL: Record<string, PersonEditorial> = {
         attributeId: "analytical_rigor",
         sourceIds: ["src_bohr_discussion_einstein", "src_bohr_photon_box"],
       },
+      {
+        id: "niels-bohr-moment-4",
+        textKey: "niels-bohr.moment.4",
+        interpretationKey: "niels-bohr.interpretation.moment.4",
+        attributeId: "collaboration",
+        sourceIds: ["src_bohr_wikipedia"],
+      },
+      {
+        id: "niels-bohr-moment-5",
+        textKey: "niels-bohr.moment.5",
+        interpretationKey: "niels-bohr.interpretation.moment.5",
+        attributeId: "systems_abstraction",
+        sourceIds: ["src_bohr_nobel_bio"],
+      },
+      {
+        id: "niels-bohr-moment-6",
+        textKey: "niels-bohr.moment.6",
+        interpretationKey: "niels-bohr.interpretation.moment.6",
+        attributeId: "risk_tolerance",
+        sourceIds: ["src_bohr_wikipedia"],
+      },
     ],
     turningPoints: [
       {
@@ -3028,6 +3308,20 @@ export const PERSON_EDITORIAL: Record<string, PersonEditorial> = {
         interpretationKey: "immanuel-kant.interpretation.moment.2",
         attributeId: "perfectionism",
         sourceIds: ["src_kant_kuehn"],
+      },
+      {
+        id: "immanuel-kant-moment-3",
+        textKey: "immanuel-kant.moment.3",
+        interpretationKey: "immanuel-kant.interpretation.moment.3",
+        attributeId: "persistence",
+        sourceIds: ["src_kant_sep_web"],
+      },
+      {
+        id: "immanuel-kant-moment-4",
+        textKey: "immanuel-kant.moment.4",
+        interpretationKey: "immanuel-kant.interpretation.moment.4",
+        attributeId: "discipline",
+        sourceIds: ["src_kant_sep_web"],
       },
     ],
     turningPoints: [
@@ -3230,6 +3524,20 @@ export const PERSON_EDITORIAL: Record<string, PersonEditorial> = {
         interpretationKey: "aristotle.interpretation.moment.3",
         attributeId: "deep_focus",
         sourceIds: ["src_aristotle_history_animals_mit", "src_aristotle_corpus"],
+      },
+      {
+        id: "aristotle-moment-4",
+        textKey: "aristotle.moment.4",
+        interpretationKey: "aristotle.interpretation.moment.4",
+        attributeId: "systems_abstraction",
+        sourceIds: ["src_aristotle_sep_web"],
+      },
+      {
+        id: "aristotle-moment-5",
+        textKey: "aristotle.moment.5",
+        interpretationKey: "aristotle.interpretation.moment.5",
+        attributeId: "cross_domain_range",
+        sourceIds: ["src_aristotle_constitutions_wikipedia"],
       },
     ],
     turningPoints: [
@@ -3616,6 +3924,20 @@ export const PERSON_EDITORIAL: Record<string, PersonEditorial> = {
         attributeId: "persistence",
         sourceIds: ["src_turing_enigma_wikipedia", "src_turing_dnb_hodges", "src_turing_iwm_enigma"],
       },
+      {
+        id: "alan-turing-moment-4",
+        textKey: "alan-turing.moment.4",
+        interpretationKey: "alan-turing.interpretation.moment.4",
+        attributeId: "decisiveness",
+        sourceIds: ["src_turing_wikipedia"],
+      },
+      {
+        id: "alan-turing-moment-5",
+        textKey: "alan-turing.moment.5",
+        interpretationKey: "alan-turing.interpretation.moment.5",
+        attributeId: "experimentation",
+        sourceIds: ["src_turing_dnb_hodges"],
+      },
     ],
     // No interpretationKey, deliberately -- see Editorial Writing Standard v1:
     // adding a trait-interpretive gloss to a account of his prosecution risked
@@ -3788,6 +4110,34 @@ export const PERSON_EDITORIAL: Record<string, PersonEditorial> = {
         attributeId: "persistence",
         sourceIds: ["src_rfranklin_nlm_dna"],
       },
+      {
+        id: "rosalind-franklin-moment-7",
+        textKey: "rosalind-franklin.moment.7",
+        interpretationKey: "rosalind-franklin.interpretation.moment.7",
+        attributeId: "analytical_rigor",
+        sourceIds: ["src_rfranklin_nlm_coal"],
+      },
+      {
+        id: "rosalind-franklin-moment-8",
+        textKey: "rosalind-franklin.moment.8",
+        interpretationKey: "rosalind-franklin.interpretation.moment.8",
+        attributeId: "deep_focus",
+        sourceIds: ["src_rfranklin_nlm_coal"],
+      },
+      {
+        id: "rosalind-franklin-moment-9",
+        textKey: "rosalind-franklin.moment.9",
+        interpretationKey: "rosalind-franklin.interpretation.moment.9",
+        attributeId: "detail_orientation",
+        sourceIds: ["src_rfranklin_nlm_viruses"],
+      },
+      {
+        id: "rosalind-franklin-moment-10",
+        textKey: "rosalind-franklin.moment.10",
+        interpretationKey: "rosalind-franklin.interpretation.moment.10",
+        attributeId: "autonomy_need",
+        sourceIds: ["src_rfranklin_nlm_viruses"],
+      },
     ],
     turningPoints: [
       { id: "rosalind-franklin-turning-point-1", textKey: "rosalind-franklin.turning_point.1", sourceIds: ["src_rfranklin_wikipedia"] },
@@ -3831,6 +4181,20 @@ export const PERSON_EDITORIAL: Record<string, PersonEditorial> = {
         interpretationKey: "jane-goodall.interpretation.moment.2",
         attributeId: "persistence",
         sourceIds: ["src_goodall_gombe_review"],
+      },
+      {
+        id: "jane-goodall-moment-3",
+        textKey: "jane-goodall.moment.3",
+        interpretationKey: "jane-goodall.interpretation.moment.3",
+        attributeId: "independent_thinking",
+        sourceIds: ["src_goodall_wikipedia"],
+      },
+      {
+        id: "jane-goodall-moment-4",
+        textKey: "jane-goodall.moment.4",
+        interpretationKey: "jane-goodall.interpretation.moment.4",
+        attributeId: "adaptability",
+        sourceIds: ["src_goodall_wikipedia"],
       },
     ],
     turningPoints: [
@@ -3942,6 +4306,48 @@ export const PERSON_EDITORIAL: Record<string, PersonEditorial> = {
         textKey: "benjamin-franklin.moment.7",
         interpretationKey: "benjamin-franklin.interpretation.moment.7",
         attributeId: "impact_motivation",
+        sourceIds: ["src_bfranklin_autobiography"],
+      },
+      {
+        id: "benjamin-franklin-moment-8",
+        textKey: "benjamin-franklin.moment.8",
+        interpretationKey: "benjamin-franklin.interpretation.moment.8",
+        attributeId: "curiosity",
+        sourceIds: ["src_bfranklin_autobiography"],
+      },
+      {
+        id: "benjamin-franklin-moment-9",
+        textKey: "benjamin-franklin.moment.9",
+        interpretationKey: "benjamin-franklin.interpretation.moment.9",
+        attributeId: "planning_orientation",
+        sourceIds: ["src_bfranklin_autobiography"],
+      },
+      {
+        id: "benjamin-franklin-moment-10",
+        textKey: "benjamin-franklin.moment.10",
+        interpretationKey: "benjamin-franklin.interpretation.moment.10",
+        attributeId: "proactive_agency",
+        sourceIds: ["src_bfranklin_autobiography"],
+      },
+      {
+        id: "benjamin-franklin-moment-11",
+        textKey: "benjamin-franklin.moment.11",
+        interpretationKey: "benjamin-franklin.interpretation.moment.11",
+        attributeId: "collaboration",
+        sourceIds: ["src_bfranklin_autobiography"],
+      },
+      {
+        id: "benjamin-franklin-moment-12",
+        textKey: "benjamin-franklin.moment.12",
+        interpretationKey: "benjamin-franklin.interpretation.moment.12",
+        attributeId: "adaptability",
+        sourceIds: ["src_bfranklin_autobiography"],
+      },
+      {
+        id: "benjamin-franklin-moment-13",
+        textKey: "benjamin-franklin.moment.13",
+        interpretationKey: "benjamin-franklin.interpretation.moment.13",
+        attributeId: "execution_speed",
         sourceIds: ["src_bfranklin_autobiography"],
       },
     ],
@@ -4077,6 +4483,27 @@ export const PERSON_EDITORIAL: Record<string, PersonEditorial> = {
         attributeId: "collaboration",
         sourceIds: ["src_maathai_yes_magazine"],
       },
+      {
+        id: "wangari-maathai-moment-3",
+        textKey: "wangari-maathai.moment.3",
+        interpretationKey: "wangari-maathai.interpretation.moment.3",
+        attributeId: "conflict_tolerance",
+        sourceIds: ["src_maathai_wikipedia"],
+      },
+      {
+        id: "wangari-maathai-moment-4",
+        textKey: "wangari-maathai.moment.4",
+        interpretationKey: "wangari-maathai.interpretation.moment.4",
+        attributeId: "persistence",
+        sourceIds: ["src_maathai_nobel_lecture"],
+      },
+      {
+        id: "wangari-maathai-moment-5",
+        textKey: "wangari-maathai.moment.5",
+        interpretationKey: "wangari-maathai.interpretation.moment.5",
+        attributeId: "risk_tolerance",
+        sourceIds: ["src_maathai_wikipedia"],
+      },
     ],
     turningPoints: [
       {
@@ -4149,6 +4576,13 @@ export const PERSON_EDITORIAL: Record<string, PersonEditorial> = {
         interpretationKey: "wolfgang-amadeus-mozart.interpretation.moment.3",
         attributeId: "execution_speed",
         sourceIds: ["src_mozart_linz_wikipedia"],
+      },
+      {
+        id: "wolfgang-amadeus-mozart-moment-4",
+        textKey: "wolfgang-amadeus-mozart.moment.4",
+        interpretationKey: "wolfgang-amadeus-mozart.interpretation.moment.4",
+        attributeId: "persistence",
+        sourceIds: ["src_mozart_haydn_quartets_wikipedia"],
       },
     ],
     turningPoints: [
@@ -5020,6 +5454,20 @@ export const PERSON_EDITORIAL: Record<string, PersonEditorial> = {
         sourceIds: ["src_ah_papers"],
       },
       { id: "alexander-hamilton-moment-2", textKey: "alexander-hamilton.moment.2", sourceIds: ["src_ah_chernow"] },
+      {
+        id: "alexander-hamilton-moment-3",
+        textKey: "alexander-hamilton.moment.3",
+        interpretationKey: "alexander-hamilton.interpretation.moment.3",
+        attributeId: "leadership_drive",
+        sourceIds: ["src_ah_federalist_wikipedia"],
+      },
+      {
+        id: "alexander-hamilton-moment-4",
+        textKey: "alexander-hamilton.moment.4",
+        interpretationKey: "alexander-hamilton.interpretation.moment.4",
+        attributeId: "risk_tolerance",
+        sourceIds: ["src_ah_wikipedia"],
+      },
     ],
     turningPoints: [
       {
@@ -5135,6 +5583,13 @@ export const PERSON_EDITORIAL: Record<string, PersonEditorial> = {
         sourceIds: ["src_ob_memoirs"],
       },
       { id: "otto-von-bismarck-moment-2", textKey: "otto-von-bismarck.moment.2", sourceIds: ["src_ob_steinberg"] },
+      {
+        id: "otto-von-bismarck-moment-3",
+        textKey: "otto-von-bismarck.moment.3",
+        interpretationKey: "otto-von-bismarck.interpretation.moment.3",
+        attributeId: "planning_orientation",
+        sourceIds: ["src_ob_kissingen_wikipedia"],
+      },
     ],
     turningPoints: [
       {
@@ -5278,6 +5733,20 @@ export const PERSON_EDITORIAL: Record<string, PersonEditorial> = {
         interpretationKey: "catherine-the-great.interpretation.moment.3",
         attributeId: "independent_thinking",
         sourceIds: ["src_cg_cdc_dimsdale"],
+      },
+      {
+        id: "catherine-the-great-moment-4",
+        textKey: "catherine-the-great.moment.4",
+        interpretationKey: "catherine-the-great.interpretation.moment.4",
+        attributeId: "leadership_drive",
+        sourceIds: ["src_cg_wikipedia"],
+      },
+      {
+        id: "catherine-the-great-moment-5",
+        textKey: "catherine-the-great.moment.5",
+        interpretationKey: "catherine-the-great.interpretation.moment.5",
+        attributeId: "persistence",
+        sourceIds: ["src_cg_nakaz_wikipedia"],
       },
     ],
     turningPoints: [
@@ -5481,6 +5950,20 @@ export const PERSON_EDITORIAL: Record<string, PersonEditorial> = {
         interpretationKey: "ruth-bader-ginsburg.interpretation.moment.3",
         attributeId: "independent_thinking",
         sourceIds: ["src_rbg_ledbetter_dissent", "src_rbg_ledbetter_wikipedia"],
+      },
+      {
+        id: "ruth-bader-ginsburg-moment-4",
+        textKey: "ruth-bader-ginsburg.moment.4",
+        interpretationKey: "ruth-bader-ginsburg.interpretation.moment.4",
+        attributeId: "planning_orientation",
+        sourceIds: ["src_rbg_wikipedia"],
+      },
+      {
+        id: "ruth-bader-ginsburg-moment-5",
+        textKey: "ruth-bader-ginsburg.moment.5",
+        interpretationKey: "ruth-bader-ginsburg.interpretation.moment.5",
+        attributeId: "discipline",
+        sourceIds: ["src_rbg_wikipedia"],
       },
     ],
     turningPoints: [
@@ -5692,6 +6175,20 @@ export const PERSON_EDITORIAL: Record<string, PersonEditorial> = {
         sourceIds: ["src_jdr_business_rivals", "src_jdr_chernow"],
       },
       { id: "john-d-rockefeller-moment-2", textKey: "john-d-rockefeller.moment.2", sourceIds: ["src_jdr_chernow"] },
+      {
+        id: "john-d-rockefeller-moment-3",
+        textKey: "john-d-rockefeller.moment.3",
+        interpretationKey: "john-d-rockefeller.interpretation.moment.3",
+        attributeId: "detail_orientation",
+        sourceIds: ["src_rockefeller_reminiscences"],
+      },
+      {
+        id: "john-d-rockefeller-moment-4",
+        textKey: "john-d-rockefeller.moment.4",
+        interpretationKey: "john-d-rockefeller.interpretation.moment.4",
+        attributeId: "discipline",
+        sourceIds: ["src_rockefeller_reminiscences"],
+      },
     ],
     turningPoints: [
       {

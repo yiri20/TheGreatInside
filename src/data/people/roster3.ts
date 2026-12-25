@@ -116,6 +116,8 @@ const seeds: PersonSeed[] = [
       { id: "src_darwin_worms_cambridge", kind: "institution", title: "Christ's College, Cambridge — Darwin and worms", url: "https://darwin200.christs.cam.ac.uk/worms" },
       { id: "src_darwin_letters_project", kind: "archive", title: "Darwin Correspondence Project — Darwin's scientific networks", url: "https://www.darwinproject.ac.uk/learning/universities/letters-primary-source/scientific-networks" },
       { id: "src_darwin_vegetable_mould", kind: "archive", title: "Charles Darwin, The Formation of Vegetable Mould (1881, Project Gutenberg)", url: "https://www.gutenberg.org/cache/epub/2355/pg2355-images.html" },
+      { id: "src_darwin_autobiography", kind: "archive", title: "Charles Darwin, The Autobiography (Project Gutenberg)", url: "https://www.gutenberg.org/cache/epub/2010/pg2010-images.html" },
+      { id: "src_darwin_origin_text", kind: "archive", title: "Charles Darwin, On the Origin of Species (Project Gutenberg)", url: "https://www.gutenberg.org/cache/epub/1228/pg1228-images.html" },
     ],
     // Verified 2026-08 via a direct fetch of the Commons file page:
     // photograph by Julia Margaret Cameron, 1869. Public domain (artist
@@ -222,7 +224,10 @@ const seeds: PersonSeed[] = [
       licenseUrl: "https://commons.wikimedia.org/wiki/File:Shakleton_by_Hurley,_1916.jpg",
       attribution: "Frank Hurley, 1916 — the expedition's own official photographer; cropped by this project from the full mounted print to remove the card mount and signature",
     },
-    sources: [{ id: "src_shackleton_wikipedia", kind: "wikipedia", title: "Ernest Shackleton", url: "https://en.wikipedia.org/wiki/Ernest_Shackleton" }, { id: "src_shackleton_lansing", kind: "biography", title: "Alfred Lansing, Endurance: Shackleton's Incredible Voyage (1959)" }],
+    sources: [
+      { id: "src_shackleton_wikipedia", kind: "wikipedia", title: "Ernest Shackleton", url: "https://en.wikipedia.org/wiki/Ernest_Shackleton" }, { id: "src_shackleton_lansing", kind: "biography", title: "Alfred Lansing, Endurance: Shackleton's Incredible Voyage (1959)" },
+      { id: "src_shackleton_south", kind: "archive", title: "Ernest Shackleton, South (1919, Project Gutenberg)", url: "https://www.gutenberg.org/cache/epub/5199/pg5199-images.html" },
+    ],
     rows: {
       // Led the 1914-1917 Imperial Trans-Antarctic Expedition, keeping all 28 crew members alive for nearly two years after their ship Endurance was crushed by pack ice — one of the most extensively documented leadership case studies in exploration history, corroborated by multiple crew members' own diaries.
       leadership_drive: [94, 0.85, "d", "A"],
@@ -603,6 +608,7 @@ const seeds: PersonSeed[] = [
     sources: [
       { id: "src_ibnsina_wikipedia", kind: "wikipedia", title: "Avicenna", url: "https://en.wikipedia.org/wiki/Avicenna" }, { id: "src_ibnsina_autobiography", kind: "archive", title: "Ibn Sina's autobiography (dictated to his student al-Juzjani)" }, { id: "src_ibnsina_sep", kind: "institution", title: "Stanford Encyclopedia of Philosophy — Ibn Sina" },
       { id: "src_ibnsina_mactutor", kind: "institution", title: "MacTutor, University of St Andrews — Avicenna (Ibn Sina)", url: "https://mathshistory.st-andrews.ac.uk/Biographies/Avicenna/" },
+      { id: "src_ibnsina_sep_web", kind: "institution", title: "Stanford Encyclopedia of Philosophy — Ibn Sina (online entry)", url: "https://plato.stanford.edu/entries/ibn-sina/" },
     ],
     rows: {
       // His own dictated autobiography describes mastering logic, physics, mathematics, and medicine in sequence as a teenager, unprompted, before beginning formal study of Aristotelian metaphysics — a self-reported but historically treated-as-reliable primary account; medieval sourcing caps confidence.
@@ -1021,7 +1027,10 @@ const seeds: PersonSeed[] = [
       attribution: "Carlo Crivelli, Saint Thomas Aquinas, 1476, National Gallery, London (NG788.9) — a later idealized/devotional depiction, painted approximately two centuries after Aquinas's death, not a lifetime likeness",
       kind: "historical_depiction",
     },
-    sources: [{ id: "src_aquinas_wikipedia", kind: "wikipedia", title: "Thomas Aquinas", url: "https://en.wikipedia.org/wiki/Thomas_Aquinas" }, { id: "src_aquinas_sep", kind: "institution", title: "Stanford Encyclopedia of Philosophy — Thomas Aquinas" }],
+    sources: [
+      { id: "src_aquinas_wikipedia", kind: "wikipedia", title: "Thomas Aquinas", url: "https://en.wikipedia.org/wiki/Thomas_Aquinas" }, { id: "src_aquinas_sep", kind: "institution", title: "Stanford Encyclopedia of Philosophy — Thomas Aquinas" },
+      { id: "src_aquinas_sep_web", kind: "institution", title: "Stanford Encyclopedia of Philosophy — Thomas Aquinas (online entry)", url: "https://plato.stanford.edu/entries/aquinas/" },
+    ],
     rows: {
       // The Summa Theologica's question-objection-response structure, applied across thousands of individual articles, is directly documented in the surviving text's own organization — a specific, sustained methodology, not a single instance.
       analytical_rigor: [92, 0.8, "d", "A"],

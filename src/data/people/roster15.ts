@@ -53,6 +53,7 @@ const seeds: PersonSeed[] = [
     sources: [
       { id: "src_cg_memoirs", kind: "archive", title: "Catherine the Great, The Memoirs of Catherine the Great (written across her life, various manuscript sections, first published in edited form 1859) — her own account, read critically alongside independent biography" }, { id: "src_cg_montefiore", kind: "biography", title: "Simon Sebag Montefiore, Catherine the Great and Potemkin (2000)" }, { id: "src_cg_massie", kind: "biography", title: "Robert K. Massie, Catherine the Great: Portrait of a Woman (2011)" }, { id: "src_cg_wikipedia", kind: "wikipedia", title: "Catherine the Great", url: "https://en.wikipedia.org/wiki/Catherine_the_Great" },
       { id: "src_cg_cdc_dimsdale", kind: "institution", title: "CDC, Emerging Infectious Diseases — Catherine the Great and Thomas Dimsdale (2022)", url: "https://wwwnc.cdc.gov/eid/article/28/10/AC-2810_article" },
+      { id: "src_cg_nakaz_wikipedia", kind: "wikipedia", title: "Nakaz", url: "https://en.wikipedia.org/wiki/Nakaz" },
     ],
     rows: {
       // Documented, sustained correspondence with Voltaire and Diderot across decades on philosophy and Enlightenment ideas, and personal patronage of specific scientific and cultural institutions (the Hermitage's founding collection, the Smolny Institute), corroborated independently by the surviving correspondence itself.

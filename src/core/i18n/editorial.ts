@@ -34,6 +34,14 @@ export const EDITORIAL_EN: Record<string, string> = {
     "An outline was the usual way to mark an edge; he found another.",
   "leonardo-da-vinci.interpretation.achievement.3":
     "By his own account he looked, then looked again to see what had changed.",
+  "leonardo-da-vinci.moment.4":
+    "Among Leonardo's notes on animals is a reminder to himself to describe the tongue of the woodpecker and the jaw of the crocodile.",
+  "leonardo-da-vinci.interpretation.moment.4":
+    "No painting needed either of them.",
+  "leonardo-da-vinci.moment.5":
+    "To study the veins, Leonardo wrote, he removed the smallest particles of flesh around them, one body after another, until his knowledge of them was complete.",
+  "leonardo-da-vinci.interpretation.moment.5":
+    "The drawings look effortless. The notes say how they were made.",
   "leonardo-da-vinci.achievement.1":
     "Left behind thousands of notebook pages combining anatomical dissection studies, engineering designs, and observations of water and flight — most never published or seen by anyone else in his lifetime.",
   "leonardo-da-vinci.achievement.2":
@@ -65,6 +73,38 @@ export const EDITORIAL_EN: Record<string, string> = {
     "One well-chosen test pointed past the simpler explanation before years of hard labour began.",
   "marie-curie.interpretation.achievement.3":
     "The equipment existed in hospitals; she found a way to bring it to where it was needed.",
+  "marie-curie.moment.4":
+    "Before either could study abroad, Curie and her sister Bronya made a pact. The younger would work and pay for the elder's medical training in Paris, and then Bronya would help her in turn.",
+  "marie-curie.interpretation.moment.4":
+    "The plan took years as a tutor and governess before it paid her back.",
+  "marie-curie.moment.5":
+    "After studying uranium, Curie went on to test every element then known, and many minerals too. In April 1898 she found that thorium gives off rays as well.",
+  "marie-curie.interpretation.moment.5":
+    "Checking the whole list is slow, and the finding was one entry on it.",
+  "marie-curie.moment.6":
+    "When Pierre Curie died in 1906, the French government offered his widow a pension. She refused it and said that she could support herself and her children.",
+  "marie-curie.interpretation.moment.6":
+    "Weeks later the Sorbonne offered her Pierre's teaching post, and she took it.",
+  "marie-curie.moment.7":
+    "It took Curie more than three years to separate a tenth of a gram of pure radium chloride from tonnes of ore.",
+  "marie-curie.interpretation.moment.7":
+    "One substance, one shed and one question filled those years.",
+  "marie-curie.moment.8":
+    "As Curie purified radium she measured its atomic weight again and again: 138, then 146, 174, 225 and, in 1907, 226.45. She repeated the last measurement to be sure of it.",
+  "marie-curie.interpretation.moment.8":
+    "Each number was a real result, and each was replaced by a purer one.",
+  "marie-curie.moment.9":
+    "Curie did not patent her method of isolating radium. Other laboratories, and a growing industry, could use it freely.",
+  "marie-curie.interpretation.moment.9":
+    "Others profited from it, and the research could spread.",
+  "marie-curie.moment.10":
+    "Curie found that the strength of uranium's rays depended only on how much uranium was present, not on heat, light or chemical form. She suggested that the rays came from the atom itself.",
+  "marie-curie.interpretation.moment.10":
+    "Everything that did not matter was set aside until one general idea was left.",
+  "marie-curie.moment.11":
+    "In 1893 Curie came first in the examination for her physics degree at the Sorbonne. A year later she came second in mathematics.",
+  "marie-curie.interpretation.moment.11":
+    "She had reached Paris only in 1891 and was studying in a foreign language.",
   "marie-curie.achievement.1":
     "The first person to win Nobel Prizes in two different sciences — Physics in 1903 and Chemistry in 1911 — for work that named and established the field of radioactivity.",
   "marie-curie.achievement.2":
@@ -93,6 +133,14 @@ export const EDITORIAL_EN: Record<string, string> = {
     "While Lovelace was writing her Notes on the Analytical Engine, Babbage offered to do the algebra for one example to save her trouble. By his own later account, she sent it back, having found a serious mistake in his working.",
   "ada-lovelace.interpretation.moment.3":
     "She checked the work of the machine's own inventor before putting it into print.",
+  "ada-lovelace.moment.4":
+    "Lovelace wrote that the Analytical Engine weaves algebraic patterns just as the Jacquard loom weaves flowers and leaves. Both machines were run by punched cards.",
+  "ada-lovelace.interpretation.moment.4":
+    "The comparison is exact as well as pretty.",
+  "ada-lovelace.moment.5":
+    "Lovelace saw that the Analytical Engine could work on things other than numbers. If the rules of harmony could be put in its terms, she wrote, it might compose elaborate pieces of music.",
+  "ada-lovelace.interpretation.moment.5":
+    "The engine was never built, so all of this had to be imagined.",
   "ada-lovelace.achievement.1":
     "Her 1843 \"Notes\" on Charles Babbage's proposed Analytical Engine include what is widely considered the first published algorithm written for a machine — a method for computing Bernoulli numbers.",
   "ada-lovelace.achievement.2":
@@ -167,6 +215,18 @@ export const EDITORIAL_EN: Record<string, string> = {
     "The lines he was advised to drop were the ones that said what the speech was for.",
   "nelson-mandela.interpretation.achievement.2":
     "The country was asked to look at what had happened, and many people disagreed about the price.",
+  "nelson-mandela.moment.5":
+    "In prison on Robben Island Mandela studied Afrikaans, the language of his guards. He hoped to build respect between them and to win them over.",
+  "nelson-mandela.interpretation.moment.5":
+    "To change someone's mind, he began by learning how they spoke.",
+  "nelson-mandela.moment.6":
+    "At the 1995 Rugby World Cup final Mandela wore the shirt of the Springboks, a team many Black South Africans had hated. He had urged them to support it, and he handed the trophy to its Afrikaner captain.",
+  "nelson-mandela.interpretation.moment.6":
+    "He used something that had divided people as a place for them to meet.",
+  "nelson-mandela.moment.7":
+    "Mandela helped to start what prisoners called the University of Robben Island. Inmates gave one another lectures on the subjects they knew best.",
+  "nelson-mandela.interpretation.moment.7":
+    "The prison set the hours. The prisoners decided what some of them were for.",
   "nelson-mandela.achievement.1":
     "Led the anti-apartheid movement, was imprisoned for 27 years — most of it on Robben Island — and became South Africa's first Black president in 1994 following a negotiated end to apartheid.",
   "nelson-mandela.achievement.2":
@@ -408,6 +468,14 @@ export const EDITORIAL_EN: Record<string, string> = {
     "On the open-boat journey to Elephant Island in 1916, Shackleton gave his mittens to the photographer Frank Hurley, who had lost his own. Shackleton's fingers were frostbitten as a result.",
   "ernest-shackleton.interpretation.moment.3":
     "The cost of the shortage fell on the leader and not on the man who had lost his gloves.",
+  "ernest-shackleton.moment.4":
+    "On the day the Endurance had to be abandoned in the ice, Shackleton thanked his men and told them that if they worked and trusted him they would all reach safety. He wrote that he himself could not sleep that night.",
+  "ernest-shackleton.interpretation.moment.4":
+    "The confidence was for the men. The sleepless night went into the book.",
+  "ernest-shackleton.moment.5":
+    "Shackleton tried three times in 1916 to reach the 22 men he had left on Elephant Island and was driven back each time. On 30 August, on the fourth attempt, he got through. All of them were alive.",
+  "ernest-shackleton.interpretation.moment.5":
+    "Each failure sent him to look for another ship.",
   "ernest-shackleton.achievement.1":
     "Led the 1914–1917 Imperial Trans-Antarctic Expedition, keeping all 28 crew members alive for nearly two years after their ship, Endurance, was crushed by pack ice and sank — a sustained survival effort with zero fatalities, corroborated by multiple crew members' own diaries.",
   "ernest-shackleton.achievement.2":
@@ -490,6 +558,26 @@ export const EDITORIAL_EN: Record<string, string> = {
     "He worked mostly at home, but not alone: much of his evidence arrived by post.",
   "charles-darwin.interpretation.achievement.2":
     "Eight years went into a narrow subject, and he finished it before moving on.",
+  "charles-darwin.moment.6":
+    "Darwin wrote that he followed a golden rule for many years. Whenever he met a fact that went against his general results, he wrote it down at once, because he found that such facts slipped from memory more easily than the welcome ones.",
+  "charles-darwin.interpretation.moment.6":
+    "He built a habit around a weakness he had noticed in himself.",
+  "charles-darwin.moment.7":
+    "As a student Darwin collected beetles. One day, with a rare one in each hand, he saw a third and put one of them in his mouth to free a hand. It squirted something burning, and he lost it.",
+  "charles-darwin.interpretation.moment.7":
+    "He told the story himself, as proof of how keen he was.",
+  "charles-darwin.moment.8":
+    "To find out whether plants could cross oceans, Darwin put 87 kinds of seed in salt water. After 28 days, 64 kinds still sprouted, and a few survived 137 days.",
+  "charles-darwin.interpretation.moment.8":
+    "A question about whole oceans was tried out in a salt-water bath.",
+  "charles-darwin.moment.9":
+    "Darwin had the idea of natural selection in 1838 but was so anxious to avoid prejudice that he wrote nothing for some time. A pencil sketch of 35 pages followed in 1842, and one of 230 pages in 1844.",
+  "charles-darwin.interpretation.moment.9":
+    "He treated his best idea as the one most in need of testing.",
+  "charles-darwin.moment.10":
+    "For years Darwin could not explain why related species grow so different from one another. He later remembered the very spot on the road where the answer came to him, while he was riding in his carriage.",
+  "charles-darwin.interpretation.moment.10":
+    "The answer arrived in a moment, after years of holding the question.",
   "charles-darwin.achievement.1":
     "Darwin spent roughly twenty years gathering evidence — across selective breeding, the geographic distribution of species, and the fossil record — before publishing On the Origin of Species in 1859, building his case as an accumulation of independent lines of evidence rather than a single argument. He went on revising the book across six editions, incorporating direct responses to specific critics such as the naturalist St. George Mivart.",
   "charles-darwin.achievement.2":
@@ -562,6 +650,14 @@ export const EDITORIAL_EN: Record<string, string> = {
     "After Ibn Sina helped cure the Samanid ruler of an illness, his reward was permission to use the royal library.",
   "ibn-sina.interpretation.moment.4":
     "Of the things a young physician might be given by a ruler, it is the books that his life story remembers.",
+  "ibn-sina.moment.5":
+    "By his pupil's account, Ibn Sina put together one of his books on the road, during a military campaign on which he had to accompany the ruler he served.",
+  "ibn-sina.interpretation.moment.5":
+    "Reports like this may have been polished by admirers. The book survives.",
+  "ibn-sina.moment.6":
+    "Ibn Sina wrote that he had studied logic, the natural sciences, mathematics and metaphysics largely by himself, in that order, and had mastered them by the age of eighteen.",
+  "ibn-sina.interpretation.moment.6":
+    "It is his own account, and it is also an argument for studying in the right order.",
   "ibn-sina.achievement.1":
     "His Canon of Medicine organized then-known medical knowledge — diseases, their causes, and their treatments — into a single, structured taxonomy rather than a loose compilation of case notes, and the resulting text was used as a standard medical reference in both the Islamic world and Europe for several centuries.",
   "ibn-sina.achievement.2":
@@ -841,6 +937,10 @@ export const EDITORIAL_EN: Record<string, string> = {
   /* -------------------------------------------------- Batch 3: T. Aquinas */
   "thomas-aquinas.interpretation.achievement.1":
     "Every question gets the same treatment, so thousands of pages can be read as one structure.",
+  "thomas-aquinas.moment.3":
+    "During his second period of teaching in Paris, Aquinas worked to finish the Summa Theologiae and wrote commentaries on Aristotle's main works at the same time.",
+  "thomas-aquinas.interpretation.moment.3":
+    "What survives of his writing runs to more than eight million words.",
   "thomas-aquinas.achievement.1":
     "The Summa Theologiae treats theology as a long series of questions. Each article gives the objections first, then Aquinas's answer, then a reply to every objection.",
   "thomas-aquinas.achievement.2":
@@ -878,6 +978,22 @@ export const EDITORIAL_EN: Record<string, string> = {
     "He took on public duties that scholarship alone would not have asked of him.",
   "maimonides.interpretation.achievement.2":
     "Law, philosophy and medicine each held his attention long enough to produce serious work.",
+  "maimonides.moment.4":
+    "Maimonides wrote a separate Book of Commandments listing the 613 laws of the Torah, and set out fourteen principles for deciding what should count as one.",
+  "maimonides.interpretation.moment.4":
+    "The rules for the list came with the list.",
+  "maimonides.moment.5":
+    "In the introduction to the Guide for the Perplexed, Maimonides asked readers not to judge it in haste, because every word had been weighed before it was written down.",
+  "maimonides.interpretation.moment.5":
+    "He expected to be read as closely as he had written.",
+  "maimonides.moment.6":
+    "Many scholars suspected that Maimonides meant his law code to replace the Talmud rather than comment on it. He had also argued in it that every law serves a rational purpose.",
+  "maimonides.interpretation.moment.6":
+    "He was honoured as an authority and argued with as one.",
+  "maimonides.moment.7":
+    "Maimonides wrote the Guide for the Perplexed for a former pupil who had moved away. He sent it to him chapter by chapter as each one was finished.",
+  "maimonides.interpretation.moment.7":
+    "One reader's questions held his attention through a whole book.",
   "maimonides.achievement.1":
     "The Mishneh Torah arranges the whole of Jewish law by subject in fourteen books. The rulings had been spread across the Talmud and later writings.",
   "maimonides.achievement.2":
@@ -981,6 +1097,14 @@ export const EDITORIAL_EN: Record<string, string> = {
     "No spacecraft had yet carried a person into orbit when the report set out how to choose where one would come down.",
   "katherine-johnson.interpretation.achievement.1":
     "An astronaut wanted her check before he would trust the machine's answer.",
+  "katherine-johnson.moment.5":
+    "Johnson took every mathematics course her college offered. One of her professors, W. W. Schieffelin Claytor, then added new courses just for her.",
+  "katherine-johnson.interpretation.moment.5":
+    "She reached the end of the list and someone made it longer.",
+  "katherine-johnson.moment.6":
+    "Women at Johnson's workplace did not attend editorial meetings. She asked to be let in, and said that she had done the work and belonged there.",
+  "katherine-johnson.interpretation.moment.6":
+    "The argument was simple, and it was about the work.",
   "katherine-johnson.achievement.1":
     "Johnson did the trajectory analysis for Alan Shepard's 1961 flight, the first American human spaceflight. In 1962 John Glenn asked for her to check the computer's figures by hand before he flew.",
   "katherine-johnson.achievement.2":
@@ -1108,6 +1232,14 @@ export const EDITORIAL_EN: Record<string, string> = {
     "The harshest letter of complaint turned into the start of a long working relationship.",
   "akio-morita.interpretation.achievement.1":
     "He paid for a use of the transistor that most of the industry did not yet see.",
+  "akio-morita.moment.4":
+    "Sony's radio of 1957 was slightly too big for a shirt pocket. Morita had his staff wear shirts with larger pockets so that it could be shown slipping in.",
+  "akio-morita.interpretation.moment.4":
+    "It sold the idea of a pocket radio a little ahead of the radio.",
+  "akio-morita.moment.5":
+    "Morita set up Sony's American company in 1960 and moved to New York to run it. In 1961 Sony became the first Japanese company to offer its shares for sale in the United States.",
+  "akio-morita.interpretation.moment.5":
+    "He went to the market he wanted to understand.",
   "akio-morita.achievement.1":
     "In 1953 Morita signed a licence for Western Electric's transistor patents on behalf of a company that was still small. At the time the main consumer use anyone expected for transistors was hearing aids.",
   "akio-morita.achievement.2":
@@ -1277,6 +1409,18 @@ export const EDITORIAL_EN: Record<string, string> = {
     "The famous first flight was not where they stopped; they kept working until the machine was useful.",
   "wilbur-wright.interpretation.achievement.1":
     "The order is the point: measure, glide, and only then add an engine.",
+  "wilbur-wright.moment.6":
+    "In their wind tunnel the Wright brothers measured nearly 50 wing shapes at every angle from zero to 45 degrees, in steps of two and a half degrees.",
+  "wilbur-wright.interpretation.moment.6":
+    "They filled in the whole table, not only the angles that looked promising.",
+  "wilbur-wright.moment.7":
+    "The Wright brothers hoped to borrow a theory of propellers from ship engineers and found that there was none, only rules of thumb. They worked one out by treating a propeller as a wing moving in a spiral.",
+  "wilbur-wright.interpretation.moment.7":
+    "A missing answer became a problem to reason through.",
+  "wilbur-wright.moment.8":
+    "The Wright brothers needed a light engine for their aircraft, and in the end decided to build one themselves. The only one they had built before ran the machines in their workshop.",
+  "wilbur-wright.interpretation.moment.8":
+    "One modest success was enough to start from.",
   "wilbur-wright.achievement.1":
     "When their gliders lifted less than published tables predicted, Wilbur and his brother Orville built a wind tunnel and measured for themselves. After three seasons of gliding they added an engine, and flew under power in December 1903.",
   "wilbur-wright.achievement.2":
@@ -1344,6 +1488,10 @@ export const EDITORIAL_EN: Record<string, string> = {
     "The trial ended his freedom, not his work, though this book kept to physics.",
   "galileo-galilei.interpretation.achievement.1":
     "A second-hand report was enough to send him looking, first into how it worked and then at the sky.",
+  "galileo-galilei.moment.5":
+    "On 7 January 1610 Galileo saw three small stars beside Jupiter and took them for ordinary ones. The next night they had moved. By 11 January he had concluded that they circled the planet, and he went on recording their places night after night.",
+  "galileo-galilei.interpretation.moment.5":
+    "He wrote down his first, mistaken explanation as well as the one that replaced it.",
   "galileo-galilei.achievement.1":
     "In 1609 Galileo heard a report of a Dutch instrument that made distant things look near. He worked out how to build one, kept improving it, and turned it on the sky. In January 1610 he saw moons circling Jupiter, and his book announcing them came out that March.",
   "galileo-galilei.achievement.2":
@@ -1372,6 +1520,18 @@ export const EDITORIAL_EN: Record<string, string> = {
     "The strongest objection got the closest reading. Physicists have since questioned parts of his answer.",
   "niels-bohr.interpretation.achievement.1":
     "The idea broke a rule of the physics he had been taught, and it fitted what was observed.",
+  "niels-bohr.moment.4":
+    "When scholars were driven out of Germany in the 1930s, Bohr gave many of them temporary posts at his institute in Copenhagen, raised money for them and helped them find work elsewhere.",
+  "niels-bohr.interpretation.moment.4":
+    "The institute had always run on visitors. Now it also kept them safe.",
+  "niels-bohr.moment.5":
+    "In the 1930s Bohr helped to picture the nucleus of an atom as a drop of liquid. The picture later made it possible to understand how a uranium nucleus can split.",
+  "niels-bohr.interpretation.moment.5":
+    "Something nobody could see was explained by something everybody has seen.",
+  "niels-bohr.moment.6":
+    "In June 1950, as the Cold War deepened, Bohr sent an open letter to the United Nations. It called for countries to share what they knew about nuclear energy.",
+  "niels-bohr.interpretation.moment.6":
+    "He had argued for this in private during the war and been distrusted for it.",
   "niels-bohr.achievement.1":
     "In 1913 Bohr proposed that electrons in an atom can move only in certain orbits, and that light is given off when one jumps between them. Classical physics did not allow this, but it matched the colours of light that hydrogen gives off.",
   "niels-bohr.achievement.2":
@@ -1397,6 +1557,14 @@ export const EDITORIAL_EN: Record<string, string> = {
   "niels-bohr.life_arc.6": "Died.",
 
   /* -------------------------------------------------- Batch 5: Immanuel Kant */
+  "immanuel-kant.moment.3":
+    "Kant spent about a decade on the Critique of Pure Reason, and published nothing else of importance between 1770 and 1781.",
+  "immanuel-kant.interpretation.moment.3":
+    "For ten years there was little to show that the work was going on.",
+  "immanuel-kant.moment.4":
+    "For fifteen years Kant was paid by the students who came to his lectures. He taught about twenty hours a week, on subjects from logic and ethics to mathematics and geography.",
+  "immanuel-kant.interpretation.moment.4":
+    "It was steady work, done for years before the books that made his name.",
   "immanuel-kant.achievement.1":
     "Across the Critique of Pure Reason (1781), the Critique of Practical Reason, and the Critique of Judgment, Kant built a unified philosophical system spanning epistemology, ethics, and aesthetics under one coherent framework — work the Stanford Encyclopedia of Philosophy regards as among the most rigorous in the Western philosophical canon.",
   "immanuel-kant.achievement.2":
@@ -1465,6 +1633,14 @@ export const EDITORIAL_EN: Record<string, string> = {
     "It is patient looking, written down stage by stage. How many of the eggs he opened himself is not recorded.",
   "aristotle.interpretation.achievement.2":
     "He asked what makes any argument valid, whatever it is about.",
+  "aristotle.moment.4":
+    "Aristotle divided knowledge into three kinds: theoretical, which seeks to understand; practical, which is about how to act; and productive, which is about making things.",
+  "aristotle.interpretation.moment.4":
+    "He sorted not only the facts but the kinds of question behind them.",
+  "aristotle.moment.5":
+    "Ancient writers credit Aristotle with accounts of the constitutions of 158 states. Many were probably written by his students. The one on Athens was found on papyrus in the nineteenth century.",
+  "aristotle.interpretation.moment.5":
+    "It is the same way of working as in his books on animals: collect many cases, then compare.",
   "aristotle.achievement.1":
     "Aristotle's surviving works span logic, physics, metaphysics, ethics, politics, rhetoric, poetics, and biology — a documented breadth of original, cross-referenced work that the Stanford Encyclopedia of Philosophy describes as touching nearly every field of inquiry known in antiquity.",
   "aristotle.achievement.2":
@@ -1643,6 +1819,14 @@ export const EDITORIAL_EN: Record<string, string> = {
     "He described every possible computation with one imagined machine.",
   "alan-turing.interpretation.achievement.3":
     "He swapped a question nobody could settle for one that could be tried.",
+  "alan-turing.moment.4":
+    "In October 1941 Turing and three colleagues at Bletchley Park had asked for more staff and got nowhere. They wrote directly to Winston Churchill, who ordered that they be given what they needed.",
+  "alan-turing.interpretation.moment.4":
+    "They had tried the usual route first. Then they skipped it.",
+  "alan-turing.moment.5":
+    "From 1950 Turing turned to biology and asked how patterns form in living things. He was among the first to use an electronic computer for research like this, trying his ideas out in numbers.",
+  "alan-turing.interpretation.moment.5":
+    "The machine he had imagined in 1936 was now something he could try ideas on.",
   "alan-turing.achievement.1":
     "In a 1936 paper on a problem in logic, Turing described an imaginary machine that could carry out any calculation a set of rules can spell out. A single such machine could do the work of all the others. No such machine had been built.",
   "alan-turing.achievement.2":
@@ -1718,6 +1902,22 @@ export const EDITORIAL_EN: Record<string, string> = {
     "One form of DNA, called the A form, showed no clear helix. Through 1952 Franklin kept taking sharper photographs of it and working through the mathematics of the pattern.",
   "rosalind-franklin.interpretation.moment.6":
     "The evidence had not settled the question, so she went back to it.",
+  "rosalind-franklin.moment.7":
+    "To learn how gases pass through coal, Franklin measured its density in water, methanol, hexane and benzene. She compared each result with helium, whose small particles could reach into spaces the others could not.",
+  "rosalind-franklin.interpretation.moment.7":
+    "The gaps between the measurements were the finding: they showed how narrow the passages were.",
+  "rosalind-franklin.moment.8":
+    "X-ray work in Franklin's time was slow. Some of her exposures ran for 100 hours or more, and each photograph then needed hundreds of calculations done by hand.",
+  "rosalind-franklin.interpretation.moment.8":
+    "Work at that pace gives very little back from day to day.",
+  "rosalind-franklin.moment.9":
+    "In her work on tobacco mosaic virus, Franklin found that the particles were all of one length and that their protein units were all of one size.",
+  "rosalind-franklin.interpretation.moment.9":
+    "A regularity like that only shows up when small differences are measured with care.",
+  "rosalind-franklin.moment.10":
+    "In 1954 a leading virus researcher called Franklin's conclusions hasty. She replied respectfully, kept to her results and published them. He stopped sending her virus samples, so she learned to grow her own.",
+  "rosalind-franklin.interpretation.moment.10":
+    "Her results were later shown to be right. Holding to them cost her a supplier and gave her a new skill.",
   "rosalind-franklin.achievement.1":
     "At King's College London between 1951 and 1953, Franklin used X-ray diffraction to capture the sharpest images yet made of DNA fibers, including the image later known as Photograph 51, and was the first to establish that DNA existed in two distinct structural forms depending on humidity and that its phosphate backbone sat on the outside of the molecule. Colleague Maurice Wilkins showed Photograph 51 to James Watson without Franklin's permission, and Watson and Crick's April 1953 Nature paper announcing the double-helix model credited being \"stimulated by a general knowledge of Franklin and Wilkins' unpublished contribution\" in a single footnote; her own paper, presenting independently derived supporting evidence, was published alongside theirs in the same issue.",
   "rosalind-franklin.achievement.2":
@@ -1747,6 +1947,14 @@ export const EDITORIAL_EN: Record<string, string> = {
     "Goodall reached Gombe in 1960, where the chimpanzees at first ran from her. Only after months of patient searching and watching did she see them eat meat and make tools.",
   "jane-goodall.interpretation.moment.2":
     "The discovery everyone remembers came after a long stretch with little to show.",
+  "jane-goodall.moment.3":
+    "Goodall gave the chimpanzees she watched names, such as David Greybeard. Researchers were expected to use numbers. She was criticized for it, and for writing that chimpanzees had personalities.",
+  "jane-goodall.interpretation.moment.3":
+    "She kept both the names and the claim.",
+  "jane-goodall.moment.4":
+    "Goodall said that a conference on chimpanzees in 1986 changed the direction of her work. After it she turned from field observation to conservation.",
+  "jane-goodall.interpretation.moment.4":
+    "She had more than twenty-five years of field research behind her when she changed course.",
   "jane-goodall.achievement.1":
     "At Gombe in 1960, observed a chimpanzee stripping the leaves from a grass stalk and using it to fish termites out of a mound — direct evidence of both tool use and toolmaking in a non-human species. Her mentor Louis Leakey received the news by writing that scientists would now have to \"redefine man, redefine tool, or accept chimpanzees as human,\" since toolmaking had until then been treated as a defining line between humans and other animals.",
   "jane-goodall.achievement.2":
@@ -1793,6 +2001,30 @@ export const EDITORIAL_EN: Record<string, string> = {
     "After Franklin wrote a paper on how houses catch fire, thirty people formed a company to help one another put fires out. More companies followed, until most property owners in the city belonged to one.",
   "benjamin-franklin.interpretation.moment.7":
     "The paper led to something practical: neighbours who turned up with buckets.",
+  "benjamin-franklin.moment.8":
+    "Franklin taught himself French, then took up Italian. A friend kept tempting him to play chess, so they made a rule: the winner of each game could set the loser a piece of Italian to learn.",
+  "benjamin-franklin.interpretation.moment.8":
+    "He did not give up the game. He made it carry the thing he wanted to learn.",
+  "benjamin-franklin.moment.9":
+    "Franklin wanted to practise thirteen virtues. He decided to take them one at a time, and put them in an order in which each would make the next one easier.",
+  "benjamin-franklin.interpretation.moment.9":
+    "The order was part of the plan. By his own account the results were mixed.",
+  "benjamin-franklin.moment.10":
+    "Mud kept covering the new pavement near the market in Philadelphia. Franklin found a man willing to sweep it, worked out a price of sixpence a month for each house, and printed a paper explaining to his neighbours why it was worth it.",
+  "benjamin-franklin.interpretation.moment.10":
+    "Many people had seen the mud. He turned up with a man, a price and a reason.",
+  "benjamin-franklin.moment.11":
+    "In 1727 Franklin formed a club called the Junto. Its members met on Friday evenings, and each in turn had to bring a question for the others to discuss.",
+  "benjamin-franklin.interpretation.moment.11":
+    "The rules asked everyone to contribute, not only to attend.",
+  "benjamin-franklin.moment.12":
+    "After a friend told him that he was overbearing in conversation, Franklin stopped using words such as certainly and undoubtedly. He took to saying that a thing appeared to him to be so.",
+  "benjamin-franklin.interpretation.moment.12":
+    "He admitted that he changed the habit more than the pride behind it.",
+  "benjamin-franklin.moment.13":
+    "As a young printer Franklin set himself a sheet of a large book each day. One night two finished pages were knocked over by accident. He sorted the type and set them again before going to bed.",
+  "benjamin-franklin.interpretation.moment.13":
+    "The day's target held even when the day went wrong.",
   "benjamin-franklin.achievement.1":
     "In 1754, proposed the Albany Plan of Union — a framework for unified colonial governance that read a structural need others hadn't yet judged urgent — decades before independence became a live political question. It was rejected at the time, but has since been seen historically as prescient.",
   "benjamin-franklin.achievement.2":
@@ -1863,6 +2095,18 @@ export const EDITORIAL_EN: Record<string, string> = {
     "The plan depended on trusting the people whom the experts had ruled out.",
   "wangari-maathai.interpretation.achievement.1":
     "Five needs that sounded separate were treated as one problem.",
+  "wangari-maathai.moment.3":
+    "In 1989 Maathai learned of a plan to put up a 60-storey tower in Uhuru Park in Nairobi. She wrote letters of protest to officials, to United Nations agencies and to a British diplomat. The foreign investors withdrew, and the project was cancelled in 1990.",
+  "wangari-maathai.interpretation.moment.3":
+    "Parliament had called her movement bogus. The park is still a park.",
+  "wangari-maathai.moment.4":
+    "By the time Maathai received the Nobel Peace Prize in 2004, the movement she had started in 1977 had planted more than 30 million trees.",
+  "wangari-maathai.interpretation.moment.4":
+    "The unit of work stayed the same for almost thirty years: one tree.",
+  "wangari-maathai.moment.5":
+    "In 1992 Maathai joined a hunger strike in Uhuru Park for the release of political prisoners. Police broke it up by force, and she was knocked unconscious.",
+  "wangari-maathai.interpretation.moment.5":
+    "The risk was not a figure of speech.",
   "wangari-maathai.achievement.1":
     "Rural women in Kenya told Maathai what they lacked: firewood, clean water, balanced diets, shelter and income. In 1977 she started the Green Belt Movement, which answered all of these by planting trees.",
   "wangari-maathai.achievement.2":
@@ -1894,6 +2138,10 @@ export const EDITORIAL_EN: Record<string, string> = {
     "Mozart reached Linz at the end of October 1783 to find that a concert had been announced for him. He had no symphony with him, so he wrote a new one in about four days. It was performed on 4 November.",
   "wolfgang-amadeus-mozart.interpretation.moment.3":
     "The deadline was days away, and the piece is still in the repertoire.",
+  "wolfgang-amadeus-mozart.moment.4":
+    "Mozart dedicated six string quartets to Joseph Haydn in 1785. In the dedication he called them the fruit of a long and laborious effort.",
+  "wolfgang-amadeus-mozart.interpretation.moment.4":
+    "The composer known for ease said plainly that these had been hard.",
   "wolfgang-amadeus-mozart.achievement.1":
     "Across roughly three decades of composing, Mozart completed more than 800 works, catalogued by Köchel number from K. 1 (an early minuet from his childhood) to K. 626 (the unfinished Requiem) — an output spanning symphony (41 completed), concerto (27 for piano alone), opera, chamber music, and sacred music, each pursued as a sustained body of work rather than an occasional exercise.",
   "wolfgang-amadeus-mozart.achievement.2":
@@ -2718,6 +2966,14 @@ export const EDITORIAL_EN: Record<string, string> = {
   /* ------------------------------------------------------- Roster 14: Alexander Hamilton */
   "alexander-hamilton.interpretation.achievement.1":
     "Debt, bank and mint each needed its own long report, and he kept delivering them.",
+  "alexander-hamilton.moment.3":
+    "In 1787 Hamilton planned a series of newspaper essays to win support for the new US Constitution. He recruited John Jay and James Madison to write with him, and wrote 51 of the 85 essays himself.",
+  "alexander-hamilton.interpretation.moment.3":
+    "He found the partners and then carried the largest share.",
+  "alexander-hamilton.moment.4":
+    "Hamilton wanted a field command and was not given one. In July 1781 he sent George Washington his commission back in a letter. He got the command, and that autumn he led troops in the attack at Yorktown.",
+  "alexander-hamilton.interpretation.moment.4":
+    "He staked the place he had on the one he wanted.",
   "alexander-hamilton.achievement.1":
     "As first Secretary of the Treasury, Hamilton sent Congress long reports on the public debt, a national bank and a mint within about sixteen months of taking office.",
   "alexander-hamilton.achievement.2":
@@ -2790,6 +3046,10 @@ export const EDITORIAL_EN: Record<string, string> = {
     "Planning can be very exact and still serve a war; the score describes the method, not its results.",
   "otto-von-bismarck.interpretation.achievement.2":
     "With the state he wanted in place, the work turned from gaining to keeping.",
+  "otto-von-bismarck.moment.3":
+    "In June 1877, while staying at the spa of Bad Kissingen, Bismarck dictated a note on the position he wanted for Germany. Every power except France should need it, and their rivalries should keep them from joining against it.",
+  "otto-von-bismarck.interpretation.moment.3":
+    "He wrote down the whole board and not only the next move.",
   "otto-von-bismarck.achievement.1":
     "Prussia fought Denmark in 1864, Austria in 1866 and France in 1870–71 while Bismarck was its minister-president. Before each war he worked to keep the other powers from joining in.",
   "otto-von-bismarck.achievement.2":
@@ -2876,6 +3136,14 @@ export const EDITORIAL_EN: Record<string, string> = {
     "She took the risk herself before the wider court did.",
   "catherine-the-great.interpretation.achievement.2":
     "She went on exchanging letters with a philosopher while she ruled an empire.",
+  "catherine-the-great.moment.4":
+    "In 1767 Catherine called a commission of 652 people to Moscow to discuss new laws for Russia. It included nobles, townspeople and some peasants. It never produced a code.",
+  "catherine-the-great.interpretation.moment.4":
+    "Calling people together was within her power. Getting an agreement was another matter.",
+  "catherine-the-great.moment.5":
+    "Catherine worked for two years on an Instruction to guide the writing of new Russian laws. She admitted in a letter that she had pillaged Montesquieu for it without naming him.",
+  "catherine-the-great.interpretation.moment.5":
+    "Two years of writing, and frank about where much of it came from.",
   "catherine-the-great.achievement.1":
     "Personally drafted the Nakaz (1767), a detailed legal-reform document synthesizing Montesquieu and Beccaria into a proposed code for Russia — a sustained intellectual project, not a delegated document.",
   "catherine-the-great.achievement.2":
@@ -3002,6 +3270,14 @@ export const EDITORIAL_EN: Record<string, string> = {
     "She had lost the vote, and used the dissent to speak to someone other than the majority.",
   "ruth-bader-ginsburg.interpretation.achievement.2":
     "Every one of those wins had to persuade a bench made up only of men.",
+  "ruth-bader-ginsburg.moment.4":
+    "As a lawyer Ginsburg did not ask the Supreme Court to end all sex discrimination at once. She took on one law at a time and built each case on the last. Some of her clients were men, which showed that the laws harmed everyone.",
+  "ruth-bader-ginsburg.interpretation.moment.4":
+    "Each case was chosen for what it would make possible next.",
+  "ruth-bader-ginsburg.moment.5":
+    "In the early 1960s Ginsburg learned Swedish so that she could write a book on Sweden's civil courts with a Swedish jurist. She did research for it at the university in Lund.",
+  "ruth-bader-ginsburg.interpretation.moment.5":
+    "A whole language came first, because the book needed it.",
   "ruth-bader-ginsburg.achievement.1":
     "Designed and executed a deliberate, sequenced litigation strategy at the ACLU Women's Rights Project in the 1970s, choosing specific plaintiffs — including male plaintiffs — to build sex-discrimination precedent incrementally.",
   "ruth-bader-ginsburg.achievement.2":
@@ -3141,6 +3417,14 @@ export const EDITORIAL_EN: Record<string, string> = {
   "elizabeth-cady-stanton.interpretation.turning_point.1":
     "This is part of the basis for the profile's dual-edged conflict tolerance score — a documented split within her own movement.",
 
+  "john-d-rockefeller.moment.3":
+    "As a young bookkeeper Rockefeller checked every item on the plumber's bills, even if only a few cents were at stake. When he saw a neighbour's firm pay the same plumber without looking, he decided that such methods could not succeed.",
+  "john-d-rockefeller.interpretation.moment.3":
+    "He said he took more care with his employer's money than with his own.",
+  "john-d-rockefeller.moment.4":
+    "From boyhood Rockefeller kept a small account book, which he called Ledger A. It recorded what he earned, what he spent and what he gave away.",
+  "john-d-rockefeller.interpretation.moment.4":
+    "He still had the book when he wrote his memoirs.",
   "john-d-rockefeller.achievement.1":
     "Personally reviewed detailed cost-accounting ledgers down to fractions of a cent per barrel across Standard Oil's operations, and developed byproduct-utilization methods to cut costs below competitors' reach.",
   "john-d-rockefeller.achievement.2":
@@ -17951,6 +18235,14 @@ export const EDITORIAL_KO: Record<string, string> = {
     "윤곽은 선으로 그리는 것이 보통이었지만, 그는 다른 방법을 찾았다.",
   "leonardo-da-vinci.interpretation.achievement.3":
     "그의 기록에 따르면, 한 번 보고 나서 무엇이 다른지 알기 위해 다시 보았다.",
+  "leonardo-da-vinci.moment.4":
+    "레오나르도가 동물에 관해 적은 글에는 딱따구리의 혀와 악어의 턱을 설명하라고 자신에게 일러둔 메모가 있다.",
+  "leonardo-da-vinci.interpretation.moment.4":
+    "어느 그림에도 필요하지 않은 것이었다.",
+  "leonardo-da-vinci.moment.5":
+    "레오나르도는 혈관을 살피려고 둘레의 아주 작은 살점까지 걷어 냈으며, 완전히 알게 될 때까지 시신을 하나씩 차례로 해부했다고 적었다.",
+  "leonardo-da-vinci.interpretation.moment.5":
+    "그림은 힘들이지 않은 듯 보이지만, 메모는 그것이 어떻게 만들어졌는지 말해 준다.",
   "leonardo-da-vinci.achievement.1":
     "해부 연구, 공학 설계, 물과 비행에 대한 관찰을 한데 모은 수천 페이지의 노트를 남겼다 — 대부분은 생전에 출판되거나 다른 사람에게 보여진 적이 없었다.",
   "leonardo-da-vinci.achievement.2":
@@ -17981,6 +18273,38 @@ export const EDITORIAL_KO: Record<string, string> = {
     "몇 년에 걸친 고된 작업에 앞서, 잘 고른 실험 하나가 더 단순한 설명 너머를 가리켰다.",
   "marie-curie.interpretation.achievement.3":
     "장비는 병원에 있었고, 그는 그것을 필요한 곳까지 가져갈 방법을 찾아냈다.",
+  "marie-curie.moment.4":
+    "유학을 떠나기 전 퀴리와 언니 브로냐는 약속을 맺었다. 동생이 먼저 일해서 언니의 파리 의과 대학 학비를 대고, 그다음에는 브로냐가 동생을 돕기로 한 것이다.",
+  "marie-curie.interpretation.moment.4":
+    "이 계획이 자신에게 돌아오기까지 그는 여러 해 동안 가정 교사로 일해야 했다.",
+  "marie-curie.moment.5":
+    "우라늄을 연구한 퀴리는 이어서 당시 알려진 모든 원소와 여러 광물을 하나하나 시험했다. 1898년 4월, 그는 토륨에서도 같은 종류의 방사선이 나온다는 것을 알아냈다.",
+  "marie-curie.interpretation.moment.5":
+    "목록 전체를 확인하는 일은 더디지만, 발견은 그 목록의 한 줄에 있었다.",
+  "marie-curie.moment.6":
+    "1906년 피에르 퀴리가 세상을 떠나자 프랑스 정부는 퀴리에게 연금을 제안했다. 그는 자신과 아이들을 스스로 부양할 수 있다며 거절했다.",
+  "marie-curie.interpretation.moment.6":
+    "몇 주 뒤 소르본 대학교가 피에르가 맡던 자리를 제안하자 그는 받아들였다.",
+  "marie-curie.moment.7":
+    "퀴리가 수 톤의 광석에서 순수한 염화라듐 0.1g을 분리해 내기까지는 3년이 넘게 걸렸다.",
+  "marie-curie.interpretation.moment.7":
+    "그 세월을 채운 것은 한 가지 물질과 헛간 하나, 그리고 하나의 물음이었다.",
+  "marie-curie.moment.8":
+    "퀴리는 라듐을 정제하면서 원자량을 거듭 측정했다. 138에서 시작해 146, 174, 225를 거쳐 1907년에는 226.45가 나왔다. 그는 마지막 측정도 여러 번 되풀이해 확인했다.",
+  "marie-curie.interpretation.moment.8":
+    "모두 실제로 얻은 값이었지만, 더 순수한 시료가 나올 때마다 새 값으로 바뀌었다.",
+  "marie-curie.moment.9":
+    "퀴리는 라듐을 분리하는 방법에 특허를 내지 않았다. 다른 연구소들과 막 성장하던 산업계는 그 방법을 자유롭게 쓸 수 있었다.",
+  "marie-curie.interpretation.moment.9":
+    "이익은 다른 이들이 얻었지만, 연구는 널리 퍼질 수 있었다.",
+  "marie-curie.moment.10":
+    "퀴리는 우라늄이 내는 방사선의 세기가 열이나 빛, 화학적 형태와 상관없이 우라늄의 양에만 달려 있다는 사실을 알아냈다. 그는 방사선이 원자 자체에서 나온다고 보았다.",
+  "marie-curie.interpretation.moment.10":
+    "상관없는 것을 하나씩 걷어 내자 하나의 일반적인 생각이 남았다.",
+  "marie-curie.moment.11":
+    "1893년 퀴리는 소르본 대학교 물리학 학위 시험에서 1등을 했다. 1년 뒤에는 수학 학위 시험에서 2등을 했다.",
+  "marie-curie.interpretation.moment.11":
+    "파리에 온 것은 1891년이었고, 공부는 모국어가 아닌 언어로 했다.",
   "marie-curie.achievement.1":
     "1903년 물리학상과 1911년 화학상으로, 서로 다른 두 과학 분야에서 노벨상을 받은 최초의 인물이 되었다 — 방사능이라는 분야 자체를 명명하고 정립한 연구였다.",
   "marie-curie.achievement.2":
@@ -18009,6 +18333,14 @@ export const EDITORIAL_KO: Record<string, string> = {
     "러브레이스가 해석기관에 관한 주석을 쓰는 동안, 배비지는 수고를 덜어 주려고 한 예시의 수식을 대신 풀어 주겠다고 했다. 훗날 배비지가 남긴 기록에 따르면, 그는 풀이에서 중대한 실수를 찾아내 돌려보냈다.",
   "ada-lovelace.interpretation.moment.3":
     "기계를 고안한 당사자의 계산도 그대로 싣지 않고 먼저 확인했다.",
+  "ada-lovelace.moment.4":
+    "러브레이스는 자카르 직기가 꽃과 잎을 짜듯 해석기관은 대수의 무늬를 짠다고 썼다. 두 기계 모두 구멍을 뚫은 카드로 움직였다.",
+  "ada-lovelace.interpretation.moment.4":
+    "아름다울 뿐 아니라 정확한 비유다.",
+  "ada-lovelace.moment.5":
+    "러브레이스는 해석기관이 숫자가 아닌 것도 다룰 수 있다고 보았다. 화성의 규칙을 기계가 다룰 수 있게 나타낸다면 정교한 음악을 작곡할 수도 있을 것이라고 썼다.",
+  "ada-lovelace.interpretation.moment.5":
+    "기계는 끝내 만들어지지 않았으니, 모두 상상으로 내다본 것이었다.",
   "ada-lovelace.achievement.1":
     "1843년에 쓴 '주석'에는 찰스 배비지가 구상한 해석기관을 위한, 기계를 위해 작성된 최초의 알고리즘으로 널리 인정받는 내용이 담겨 있다 — 베르누이 수를 계산하는 방법이었다.",
   "ada-lovelace.achievement.2":
@@ -18080,6 +18412,18 @@ export const EDITORIAL_KO: Record<string, string> = {
     "빼라는 충고를 받은 바로 그 대목이 연설의 목적을 말하고 있었다.",
   "nelson-mandela.interpretation.achievement.2":
     "나라 전체가 지난 일을 마주하게 되었고, 그 대가를 두고는 의견이 크게 갈렸다.",
+  "nelson-mandela.moment.5":
+    "로벤섬에 갇혀 있던 만델라는 교도관들이 쓰는 아프리칸스어를 공부했다. 서로 존중하는 관계를 만들고 그들을 자기편으로 끌어들이기를 바랐다.",
+  "nelson-mandela.interpretation.moment.5":
+    "상대의 마음을 바꾸기 위해 먼저 상대의 말을 배웠다.",
+  "nelson-mandela.moment.6":
+    "1995년 럭비 월드컵 결승전에서 만델라는 많은 흑인이 미워하던 대표팀 스프링복스의 유니폼을 입었다. 그는 흑인들에게도 이 팀을 응원하자고 권했고, 아프리카너인 주장에게 우승컵을 건넸다.",
+  "nelson-mandela.interpretation.moment.6":
+    "사람들을 갈라놓던 것을 함께 만나는 자리로 바꾸었다.",
+  "nelson-mandela.moment.7":
+    "만델라는 수감자들이 '로벤섬 대학교'라고 부른 모임을 시작하는 데 힘을 보탰다. 수감자들은 저마다 가장 잘 아는 분야를 서로에게 강의했다.",
+  "nelson-mandela.interpretation.moment.7":
+    "시간표는 교도소가 정했지만, 그 시간의 일부를 무엇에 쓸지는 수감자들이 정했다.",
   "nelson-mandela.achievement.1":
     "반아파르트헤이트 운동을 이끌었고, 27년간 — 대부분 로벤섬에서 — 수감되었으며, 협상을 통한 아파르트헤이트 종식 이후인 1994년 남아프리카공화국 최초의 흑인 대통령이 되었다.",
   "nelson-mandela.achievement.2":
@@ -18316,6 +18660,14 @@ export const EDITORIAL_KO: Record<string, string> = {
     "1916년 갑판 없는 보트로 엘리펀트섬을 향하던 중, 섀클턴은 장갑을 잃어버린 사진가 프랭크 헐리에게 자기 장갑을 주었다. 그 때문에 섀클턴은 손가락에 동상을 입었다.",
   "ernest-shackleton.interpretation.moment.3":
     "장갑이 모자란 대가는 장갑을 잃은 사람이 아니라 대장이 치렀다.",
+  "ernest-shackleton.moment.4":
+    "얼음에 갇힌 인듀어런스호를 버려야 했던 날, 섀클턴은 대원들에게 고맙다고 말하고 힘껏 일하며 자신을 믿어 준다면 모두 무사히 돌아갈 것이라고 했다. 정작 자신은 그날 밤 잠을 이루지 못했다고 적었다.",
+  "ernest-shackleton.interpretation.moment.4":
+    "대원들에게는 확신을 보였고, 잠 못 이룬 밤은 책에만 적었다.",
+  "ernest-shackleton.moment.5":
+    "1916년 섀클턴은 엘리펀트섬에 남겨 둔 대원 22명에게 가려고 세 차례 나섰지만 번번이 물러나야 했다. 네 번째로 나선 8월 30일, 마침내 섬에 닿았다. 대원들은 모두 살아 있었다.",
+  "ernest-shackleton.interpretation.moment.5":
+    "실패할 때마다 그는 다른 배를 찾아 나섰다.",
   "ernest-shackleton.achievement.1":
     "1914~1917년 제국 남극 횡단 탐험대를 이끌었다. 탐험선 인듀어런스호가 유빙에 부서져 침몰한 뒤에도 28명의 대원 전원을 거의 2년 가까이 생존시켰다 — 단 한 명의 사망자도 없이 이어간 생존 노력이며, 여러 대원의 개인 일기로도 뒷받침된다.",
   "ernest-shackleton.achievement.2":
@@ -18394,6 +18746,26 @@ export const EDITORIAL_KO: Record<string, string> = {
     "그는 주로 집에서 일했지만 혼자 일한 것은 아니었다. 근거의 상당 부분이 우편으로 도착했다.",
   "charles-darwin.interpretation.achievement.2":
     "좁은 주제 하나에 8년을 들였고, 끝을 본 뒤에야 다음으로 넘어갔다.",
+  "charles-darwin.moment.6":
+    "다윈은 여러 해 동안 한 가지 황금률을 지켰다고 썼다. 자신의 결론과 맞지 않는 사실을 만나면 곧바로 적어 두는 것이었다. 그런 사실이 반가운 사실보다 훨씬 쉽게 잊힌다는 것을 알았기 때문이다.",
+  "charles-darwin.interpretation.moment.6":
+    "스스로 알아차린 약점에 맞추어 습관을 만든 셈이다.",
+  "charles-darwin.moment.7":
+    "학생 시절 다윈은 딱정벌레를 모았다. 어느 날 양손에 희귀한 딱정벌레를 한 마리씩 쥐고 있다가 세 번째를 발견하자, 손을 비우려고 한 마리를 입에 넣었다. 벌레는 타는 듯한 액체를 내뿜었고, 그는 그만 놓치고 말았다.",
+  "charles-darwin.interpretation.moment.7":
+    "자신이 얼마나 열심이었는지 보여 주려고 그가 직접 들려준 이야기다.",
+  "charles-darwin.moment.8":
+    "식물이 바다를 건널 수 있는지 알아보려고 다윈은 87종의 씨앗을 소금물에 담갔다. 28일이 지난 뒤에도 64종이 싹을 틔웠고, 몇몇은 137일을 버텼다.",
+  "charles-darwin.interpretation.moment.8":
+    "드넓은 바다에 관한 물음을 소금물 그릇에서 시험해 보았다.",
+  "charles-darwin.moment.9":
+    "다윈은 1838년 자연 선택이라는 생각에 이르렀지만, 치우친 판단을 피하고 싶어 한동안 아무것도 쓰지 않았다. 1842년에 연필로 35쪽의 초안을 썼고, 1844년에는 이를 230쪽으로 늘렸다.",
+  "charles-darwin.interpretation.moment.9":
+    "그는 가장 뛰어난 생각을 가장 많이 검증해야 할 생각으로 대했다.",
+  "charles-darwin.moment.10":
+    "다윈은 가까운 종들이 왜 그토록 서로 달라지는지 여러 해 동안 설명하지 못했다. 그는 마차를 타고 가다 답이 떠오른 길 위의 그 자리를 훗날에도 또렷이 기억했다.",
+  "charles-darwin.interpretation.moment.10":
+    "답은 한순간에 왔지만, 그전에 여러 해 동안 물음을 품고 있었다.",
   "charles-darwin.achievement.1":
     "다윈은 사육 품종, 종의 지리적 분포, 화석 기록 등 여러 독립적인 증거 계열을 축적하며 약 20년에 걸쳐 근거를 모은 끝에 1859년 『종의 기원』을 출간했다 — 하나의 논증이 아니라 여러 갈래의 증거가 쌓여 만들어진 논리였다. 이후에도 그는 세인트 조지 마이바트 등 구체적인 비판자들의 반론에 직접 대응하며 이 책을 여섯 판에 걸쳐 계속 수정했다.",
   "charles-darwin.achievement.2":
@@ -18458,6 +18830,14 @@ export const EDITORIAL_KO: Record<string, string> = {
     "이븐 시나는 사만 왕조 군주의 병을 고치는 데 힘을 보탠 뒤, 그 보상으로 왕실 도서관을 이용할 수 있게 되었다.",
   "ibn-sina.interpretation.moment.4":
     "젊은 의사가 군주에게서 받을 수 있는 많은 것 가운데 그의 생애 기록이 기억하는 것은 책이다.",
+  "ibn-sina.moment.5":
+    "제자의 기록에 따르면 이븐 시나는 자신이 섬기던 군주를 따라 군사 원정에 나선 길 위에서 책 한 권을 엮었다.",
+  "ibn-sina.interpretation.moment.5":
+    "존경하는 이들이 다듬은 이야기일 수 있지만, 그 책은 지금도 남아 있다.",
+  "ibn-sina.moment.6":
+    "이븐 시나는 논리학, 자연학, 수학, 형이상학을 이 순서대로 거의 혼자 공부했으며, 열여덟 살 무렵에는 모두 익혔다고 적었다.",
+  "ibn-sina.interpretation.moment.6":
+    "스스로 남긴 기록이며, 올바른 순서로 공부해야 한다는 주장이기도 하다.",
   "ibn-sina.achievement.1":
     "그의 『의학정전』(Canon of Medicine)은 당시까지 알려진 의학 지식 — 질병과 그 원인, 치료법 — 을 단편적인 임상 기록 모음이 아니라 하나의 체계적인 분류 구조로 정리했으며, 이 저작은 이슬람 세계와 유럽 모두에서 여러 세기 동안 표준 의학 참고서로 쓰였다.",
   "ibn-sina.achievement.2":
@@ -18721,6 +19101,10 @@ export const EDITORIAL_KO: Record<string, string> = {
   /* -------------------------------------------------- Batch 3: T. Aquinas */
   "thomas-aquinas.interpretation.achievement.1":
     "모든 물음을 같은 방식으로 다루기에 수천 쪽을 하나의 구조로 읽을 수 있다.",
+  "thomas-aquinas.moment.3":
+    "파리에서 두 번째로 가르치던 시기에 아퀴나스는 《신학대전》을 마무리하는 작업과 아리스토텔레스의 주요 저작에 주해를 다는 작업을 함께 해 나갔다.",
+  "thomas-aquinas.interpretation.moment.3":
+    "지금까지 전하는 그의 글은 800만 단어가 넘는다.",
   "thomas-aquinas.achievement.1":
     "《신학대전》은 신학을 긴 물음의 연속으로 다룬다. 항목마다 반론을 먼저 싣고, 이어서 아퀴나스의 답을, 끝으로 각 반론에 대한 답변을 싣는다.",
   "thomas-aquinas.achievement.2":
@@ -18757,6 +19141,22 @@ export const EDITORIAL_KO: Record<string, string> = {
     "그는 학문만 했다면 맡지 않아도 되었을 공적인 책임을 짊어졌다.",
   "maimonides.interpretation.achievement.2":
     "율법과 철학, 의학 모두 그의 관심을 오래 붙들어 진지한 저작으로 이어졌다.",
+  "maimonides.moment.4":
+    "마이모니데스는 토라의 613가지 계율을 정리한 《계율의 책》을 따로 썼다. 무엇을 계율로 볼지 정하는 열네 가지 원칙도 함께 세웠다.",
+  "maimonides.interpretation.moment.4":
+    "목록과 함께 목록을 만드는 규칙까지 밝혀 두었다.",
+  "maimonides.moment.5":
+    "《방황하는 자들을 위한 안내서》의 머리말에서 마이모니데스는 성급하게 판단하지 말아 달라고 독자에게 청했다. 모든 낱말을 충분히 따져 보고 썼기 때문이라는 것이다.",
+  "maimonides.interpretation.moment.5":
+    "자신이 쓴 만큼 꼼꼼하게 읽어 주기를 바란 것이다.",
+  "maimonides.moment.6":
+    "많은 학자는 마이모니데스가 탈무드를 풀이하는 데 그치지 않고 자신의 법전으로 대신하려 한다고 의심했다. 그는 그 책에서 모든 율법에는 합리적인 목적이 있다고 주장하기도 했다.",
+  "maimonides.interpretation.moment.6":
+    "그는 권위자로 존경받았고, 그만큼 반론도 많이 받았다.",
+  "maimonides.moment.7":
+    "마이모니데스는 멀리 떠난 옛 제자를 위해 《방황하는 자들을 위한 안내서》를 썼다. 한 장이 끝날 때마다 제자에게 보내 주기로 했다.",
+  "maimonides.interpretation.moment.7":
+    "한 독자의 물음이 책 한 권을 끝까지 이끌었다.",
   "maimonides.achievement.1":
     "《미슈네 토라》는 유대 율법 전체를 주제별로 나누어 열네 권으로 정리한 책이다. 그전까지 율법의 판단은 탈무드와 후대의 여러 글에 흩어져 있었다.",
   "maimonides.achievement.2":
@@ -18857,6 +19257,14 @@ export const EDITORIAL_KO: Record<string, string> = {
     "아직 사람을 태운 우주선이 궤도에 오르기도 전에, 어디로 내려올지 정하는 방법을 계산해 놓은 것이다.",
   "katherine-johnson.interpretation.achievement.1":
     "우주비행사는 기계가 낸 답을 믿기 전에 그의 확인을 원했다.",
+  "katherine-johnson.moment.5":
+    "존슨은 대학에 개설된 수학 과목을 모두 들었다. 그러자 교수 가운데 한 사람인 W. W. 시플린 클레이터가 그를 위해 새 과목을 만들었다.",
+  "katherine-johnson.interpretation.moment.5":
+    "목록의 끝에 이르자 누군가 목록을 늘려 주었다.",
+  "katherine-johnson.moment.6":
+    "존슨이 일하던 곳에서 여성은 편집 회의에 들어가지 않았다. 그는 참석하게 해 달라고 요청했고, 자신이 그 일을 했으니 그 자리에 있어야 한다고 말했다.",
+  "katherine-johnson.interpretation.moment.6":
+    "논리는 단순했고, 근거는 자신이 한 일이었다.",
   "katherine-johnson.achievement.1":
     "존슨은 미국 최초의 유인 우주 비행인 1961년 앨런 셰퍼드 비행의 궤도를 분석했다. 1962년 존 글렌은 비행에 앞서 컴퓨터가 낸 수치를 그가 직접 계산해 확인해 달라고 요청했다.",
   "katherine-johnson.achievement.2":
@@ -18982,6 +19390,14 @@ export const EDITORIAL_KO: Record<string, string> = {
     "가장 매서운 항의 편지가 오랜 협력의 시작이 되었다.",
   "akio-morita.interpretation.achievement.1":
     "그는 업계 대부분이 아직 보지 못한 트랜지스터의 쓰임새에 돈을 걸었다.",
+  "akio-morita.moment.4":
+    "소니가 1957년에 내놓은 라디오는 셔츠 주머니에 넣기에는 조금 컸다. 모리타는 직원들에게 주머니가 더 큰 셔츠를 입혀, 라디오가 쏙 들어가는 모습을 보여 주게 했다.",
+  "akio-morita.interpretation.moment.4":
+    "실제 제품보다 조금 앞서 '주머니에 들어가는 라디오'라는 생각을 팔았다.",
+  "akio-morita.moment.5":
+    "모리타는 1960년 소니의 미국 회사를 세우고 뉴욕으로 옮겨 가 직접 이끌었다. 1961년 소니는 일본 기업 가운데 처음으로 미국에서 주식을 판매했다.",
+  "akio-morita.interpretation.moment.5":
+    "이해하고 싶은 시장으로 직접 들어갔다.",
   "akio-morita.achievement.1":
     "1953년 모리타는 아직 작은 회사를 대표해 웨스턴 일렉트릭의 트랜지스터 특허 사용 계약을 맺었다. 당시 트랜지스터를 쓸 만한 소비자 제품으로는 주로 보청기가 꼽혔다.",
   "akio-morita.achievement.2":
@@ -19129,6 +19545,18 @@ export const EDITORIAL_KO: Record<string, string> = {
     "유명한 첫 비행에서 멈추지 않고 쓸 만한 기계가 될 때까지 작업을 이어 갔다.",
   "wilbur-wright.interpretation.achievement.1":
     "중요한 것은 순서다. 먼저 재고, 활공하고, 그다음에야 엔진을 달았다.",
+  "wilbur-wright.moment.6":
+    "라이트 형제는 풍동에서 거의 50가지 날개 모양을 시험했다. 0도에서 45도까지 2.5도씩 각도를 바꾸어 가며 모두 측정했다.",
+  "wilbur-wright.interpretation.moment.6":
+    "가능성이 있어 보이는 각도만이 아니라 표 전체를 채웠다.",
+  "wilbur-wright.moment.7":
+    "라이트 형제는 선박 기술자들에게서 프로펠러 이론을 빌려 오려 했지만, 경험에서 나온 어림셈만 있을 뿐 이론은 없었다. 그들은 프로펠러를 나선을 그리며 움직이는 날개로 보고 이론을 직접 세웠다.",
+  "wilbur-wright.interpretation.moment.7":
+    "답이 없다는 사실이 스스로 따져 볼 문제가 되었다.",
+  "wilbur-wright.moment.8":
+    "라이트 형제에게는 비행기에 달 가벼운 엔진이 필요했고, 결국 직접 만들기로 했다. 그전에 만들어 본 엔진은 작업장의 기계를 돌리던 것 하나뿐이었다.",
+  "wilbur-wright.interpretation.moment.8":
+    "소박한 성공 하나면 시작하기에 충분했다.",
   "wilbur-wright.achievement.1":
     "글라이더가 기존 자료의 예측만큼 뜨지 않자, 윌버와 동생 오빌은 풍동을 만들어 직접 측정했다. 세 시즌에 걸친 활공 시험을 마친 뒤에야 엔진을 달았고, 1903년 12월 동력 비행에 성공했다.",
   "wilbur-wright.achievement.2":
@@ -19196,6 +19624,10 @@ export const EDITORIAL_KO: Record<string, string> = {
     "재판은 그의 자유를 빼앗았지만 연구를 끝내지는 못했다. 다만 이 책은 물리학에 머물렀다.",
   "galileo-galilei.interpretation.achievement.1":
     "전해 들은 소식 하나에서 출발해, 먼저 원리를 파고들고 이어서 하늘을 들여다보았다.",
+  "galileo-galilei.moment.5":
+    "1610년 1월 7일 갈릴레오는 목성 옆에서 작은 별 셋을 보고 평범한 별이라고 여겼다. 다음 날 밤 별들의 자리가 바뀌어 있었다. 1월 11일 그는 이것들이 목성 둘레를 돈다고 결론 내렸고, 그 뒤로도 밤마다 위치를 기록했다.",
+  "galileo-galilei.interpretation.moment.5":
+    "처음에 했던 잘못된 설명도, 그것을 대신한 설명도 함께 적어 남겼다.",
   "galileo-galilei.achievement.1":
     "1609년 갈릴레오는 먼 것을 가까이 보이게 하는 네덜란드의 기구에 관한 소식을 들었다. 그는 원리를 연구해 직접 만들고 거듭 개량한 뒤 하늘로 향했다. 1610년 1월 목성 둘레를 도는 위성을 보았고, 이를 알리는 책은 그해 3월에 나왔다.",
   "galileo-galilei.achievement.2":
@@ -19224,6 +19656,18 @@ export const EDITORIAL_KO: Record<string, string> = {
     "가장 강한 반론을 가장 꼼꼼히 검토했다. 그의 답 일부에는 이후 물리학자들이 의문을 제기하기도 했다.",
   "niels-bohr.interpretation.achievement.1":
     "그가 배운 물리학의 규칙은 어겼지만, 관측된 사실과는 맞는 생각이었다.",
+  "niels-bohr.moment.4":
+    "1930년대 학자들이 독일에서 쫓겨나자 보어는 코펜하겐에 있는 자신의 연구소에 임시 자리를 마련해 주었다. 지원금을 구해 주고 다른 곳에서 일자리를 찾도록 돕기도 했다.",
+  "niels-bohr.interpretation.moment.4":
+    "연구소는 늘 찾아오는 이들로 움직이던 곳이었다. 이제는 그들을 지켜 주는 곳이 되었다.",
+  "niels-bohr.moment.5":
+    "1930년대 보어는 원자핵을 액체 방울처럼 바라보는 그림을 발전시켰다. 이 그림은 훗날 우라늄 원자핵이 어떻게 쪼개지는지 이해하는 바탕이 되었다.",
+  "niels-bohr.interpretation.moment.5":
+    "아무도 볼 수 없는 것을 누구나 본 적 있는 것으로 설명했다.",
+  "niels-bohr.moment.6":
+    "냉전이 깊어지던 1950년 6월, 보어는 유엔에 공개서한을 보냈다. 핵에너지에 관한 지식을 나라끼리 나누자는 내용이었다.",
+  "niels-bohr.interpretation.moment.6":
+    "그는 전쟁 중에도 이를 비공개로 주장했다가 의심을 산 적이 있었다.",
   "niels-bohr.achievement.1":
     "1913년 보어는 원자 속 전자가 정해진 궤도에서만 움직이며, 궤도를 건너뛸 때 빛이 나온다고 제안했다. 고전 물리학으로는 허용되지 않는 생각이었지만, 수소가 내는 빛의 색깔과 들어맞았다.",
   "niels-bohr.achievement.2":
@@ -19247,6 +19691,14 @@ export const EDITORIAL_KO: Record<string, string> = {
   "niels-bohr.life_arc.6": "사망했다.",
 
   /* -------------------------------------------------- Batch 5: Immanuel Kant */
+  "immanuel-kant.moment.3":
+    "칸트는 《순수 이성 비판》에 약 10년을 들였다. 1770년부터 1781년까지 그 밖에 중요한 글은 발표하지 않았다.",
+  "immanuel-kant.interpretation.moment.3":
+    "10년 동안 그 작업이 이어지고 있다는 것을 보여 줄 만한 결과는 거의 없었다.",
+  "immanuel-kant.moment.4":
+    "15년 동안 칸트는 강의를 듣는 학생들에게서 직접 수업료를 받았다. 그는 논리학과 윤리학부터 수학, 지리학까지 매주 스무 시간가량 가르쳤다.",
+  "immanuel-kant.interpretation.moment.4":
+    "이름을 알린 책들이 나오기 전 여러 해 동안 꾸준히 이어 간 일이었다.",
   "immanuel-kant.achievement.1":
     "『순수이성비판』(1781), 『실천이성비판』, 『판단력비판』에 걸쳐 칸트는 인식론, 윤리학, 미학을 하나의 일관된 틀 아래 아우르는 통합된 철학 체계를 구축했다 — 스탠퍼드 철학 백과사전이 서양 철학사에서 가장 엄밀한 저작 중 하나로 평가하는 작업이다.",
   "immanuel-kant.achievement.2":
@@ -19314,6 +19766,14 @@ export const EDITORIAL_KO: Record<string, string> = {
     "단계마다 끈기 있게 보고 적은 기록이다. 그가 직접 연 알이 몇 개인지는 알려져 있지 않다.",
   "aristotle.interpretation.achievement.2":
     "그는 주제가 무엇이든 논증을 타당하게 만드는 것이 무엇인지 물었다.",
+  "aristotle.moment.4":
+    "아리스토텔레스는 지식을 세 가지로 나누었다. 이해하려는 이론적 지식, 어떻게 행동할지에 관한 실천적 지식, 무언가를 만드는 데 필요한 제작적 지식이다.",
+  "aristotle.interpretation.moment.4":
+    "사실뿐 아니라 그 뒤에 놓인 물음의 종류까지 정리했다.",
+  "aristotle.moment.5":
+    "고대의 기록은 아리스토텔레스가 158개 나라의 정치 체제를 다룬 글을 남겼다고 전한다. 많은 글은 제자들이 썼을 것으로 보인다. 아테네를 다룬 글은 19세기에 파피루스에서 발견되었다.",
+  "aristotle.interpretation.moment.5":
+    "동물에 관한 책에서처럼 많은 사례를 모은 뒤 비교하는 방식이다.",
   "aristotle.achievement.1":
     "아리스토텔레스가 남긴 저작은 논리학, 자연학, 형이상학, 윤리학, 정치학, 수사학, 시학, 생물학에까지 이른다 — 스탠퍼드 철학 백과사전이 고대에 알려진 거의 모든 탐구 분야를 아우른다고 평가하는, 독창적이며 상호 참조된 방대한 저술이다.",
   "aristotle.achievement.2":
@@ -19480,6 +19940,14 @@ export const EDITORIAL_KO: Record<string, string> = {
     "그는 상상 속 기계 하나로 가능한 모든 계산을 설명했다.",
   "alan-turing.interpretation.achievement.3":
     "그는 아무도 결론 낼 수 없는 질문을 직접 시험해 볼 수 있는 질문으로 바꾸었다.",
+  "alan-turing.moment.4":
+    "1941년 10월, 블레츨리 파크의 튜링과 동료 세 사람은 인력을 늘려 달라고 요청했지만 소용이 없었다. 그들은 윈스턴 처칠에게 직접 편지를 썼고, 처칠은 필요한 것을 모두 주라고 지시했다.",
+  "alan-turing.interpretation.moment.4":
+    "먼저 정해진 절차를 밟아 보았고, 안 되자 건너뛰었다.",
+  "alan-turing.moment.5":
+    "1950년 무렵부터 튜링은 생물학으로 눈을 돌려 생물에 무늬가 어떻게 생기는지 물었다. 그는 이런 연구에 전자 컴퓨터를 쓴 최초의 인물 가운데 하나였고, 자신의 생각을 숫자로 시험해 보았다.",
+  "alan-turing.interpretation.moment.5":
+    "1936년에 상상했던 기계가 이제는 생각을 시험하는 도구가 되었다.",
   "alan-turing.achievement.1":
     "1936년 논리학의 한 문제를 다룬 논문에서 튜링은 규칙으로 적을 수 있는 계산이라면 무엇이든 해내는 상상 속 기계를 설명했다. 이런 기계 한 대가 다른 모든 기계의 일을 대신할 수 있었다. 당시 그런 기계는 아직 만들어진 적이 없었다.",
   "alan-turing.achievement.2":
@@ -19555,6 +20023,22 @@ export const EDITORIAL_KO: Record<string, string> = {
     "DNA의 두 형태 가운데 A형에서는 나선이 뚜렷이 보이지 않았다. 프랭클린은 1952년 내내 A형을 더 선명하게 촬영하고 그 무늬를 수학으로 분석했다.",
   "rosalind-franklin.interpretation.moment.6":
     "증거만으로는 아직 답이 나오지 않았기에 그는 다시 그 문제로 돌아갔다.",
+  "rosalind-franklin.moment.7":
+    "석탄 속으로 기체가 어떻게 드나드는지 알기 위해 프랭클린은 물, 메탄올, 헥산, 벤젠 속에서 석탄의 밀도를 쟀다. 그리고 각 결과를 헬륨으로 잰 값과 비교했다. 헬륨은 입자가 작아 다른 물질이 닿지 못하는 틈까지 들어갈 수 있었다.",
+  "rosalind-franklin.interpretation.moment.7":
+    "측정값 사이의 차이가 곧 발견이었다. 그 차이가 통로의 좁은 정도를 알려 주었다.",
+  "rosalind-franklin.moment.8":
+    "프랭클린이 활동하던 때의 X선 연구는 더뎠다. 한 장을 찍는 데 100시간 넘게 걸리기도 했고, 사진마다 수백 번의 계산을 손으로 해야 했다.",
+  "rosalind-franklin.interpretation.moment.8":
+    "그런 속도의 작업은 하루하루 눈에 보이는 성과가 거의 없다.",
+  "rosalind-franklin.moment.9":
+    "담배 모자이크 바이러스를 연구한 프랭클린은 입자의 길이가 모두 같고, 입자를 이루는 단백질 단위의 크기도 모두 같다는 사실을 알아냈다.",
+  "rosalind-franklin.interpretation.moment.9":
+    "이런 규칙성은 작은 차이까지 꼼꼼히 재어야만 드러난다.",
+  "rosalind-franklin.moment.10":
+    "1954년 한 저명한 바이러스 연구자는 프랭클린의 결론이 성급하다고 평했다. 그는 정중히 답하면서도 결과를 굽히지 않고 논문을 발표했다. 그 연구자가 바이러스 시료를 더 보내 주지 않자, 그는 직접 배양하는 법을 익혔다.",
+  "rosalind-franklin.interpretation.moment.10":
+    "결과는 훗날 옳은 것으로 확인되었다. 뜻을 지킨 대가로 공급처를 잃었지만 새로운 기술을 얻었다.",
   "rosalind-franklin.achievement.1":
     "1951년부터 1953년까지 킹스칼리지 런던에서 프랭클린은 X선 회절을 이용해 그때까지 나온 것 중 가장 선명한 DNA 섬유 이미지 — 훗날 '사진 51번'으로 알려지는 이미지를 포함해 — 를 촬영했고, DNA가 습도에 따라 두 가지 뚜렷한 구조 형태로 존재한다는 것과 인산기 골격이 분자 바깥쪽에 위치한다는 것을 처음으로 규명했다. 동료 모리스 윌킨스는 프랭클린의 동의 없이 사진 51번을 제임스 왓슨에게 보여주었고, 왓슨과 크릭이 1953년 4월 네이처에 발표해 이중나선 모델을 공개한 논문은 '프랭클린과 윌킨스의 미발표 기여에 대한 전반적인 인지에서 자극받았다'는 짧은 각주 하나로만 그 점을 밝혔다. 프랭클린 자신의 논문은 독자적으로 도출한 근거자료를 담아 같은 호에 나란히 게재되었다.",
   "rosalind-franklin.achievement.2":
@@ -19585,6 +20069,14 @@ export const EDITORIAL_KO: Record<string, string> = {
     "구달은 1960년 곰베에 도착했지만 침팬지들은 처음에 그를 보고 달아났다. 몇 달 동안 끈기 있게 찾아다니고 지켜본 끝에야 침팬지가 고기를 먹고 도구를 만드는 모습을 볼 수 있었다.",
   "jane-goodall.interpretation.moment.2":
     "모두가 기억하는 발견은 보여 줄 것이 거의 없던 긴 시간 뒤에 찾아왔다.",
+  "jane-goodall.moment.3":
+    "구달은 관찰하던 침팬지들에게 데이비드 그레이비어드 같은 이름을 붙였다. 당시 연구자들은 번호를 쓰는 것이 보통이었다. 이 때문에, 그리고 침팬지에게도 성격이 있다고 쓴 일 때문에 그는 비판을 받았다.",
+  "jane-goodall.interpretation.moment.3":
+    "그는 이름도, 주장도 거두지 않았다.",
+  "jane-goodall.moment.4":
+    "구달은 1986년에 열린 침팬지 학회가 자신의 방향을 바꾸었다고 말했다. 그 뒤로 그는 현장 관찰에서 보전 활동으로 일의 중심을 옮겼다.",
+  "jane-goodall.interpretation.moment.4":
+    "방향을 바꾸었을 때 그에게는 이미 25년이 넘는 현장 연구 경력이 있었다.",
   "jane-goodall.achievement.1":
     "1960년 곰비에서, 침팬지가 나뭇가지의 잎을 훑어내고 그것을 흰개미집에 넣어 흰개미를 낚아 올리는 모습을 관찰했다 — 인간이 아닌 동물의 도구 사용과 도구 제작을 보여주는 직접적인 증거였다. 이 소식을 접한 스승 루이스 리키는 \"이제 우리는 인간을 다시 정의하거나, 도구를 다시 정의하거나, 아니면 침팬지를 인간으로 받아들여야 한다\"고 썼다 — 그때까지 도구 제작은 인간과 다른 동물을 가르는 결정적 경계로 여겨져 왔다.",
   "jane-goodall.achievement.2":
@@ -19630,6 +20122,30 @@ export const EDITORIAL_KO: Record<string, string> = {
     "프랭클린이 집에 불이 나는 까닭을 다룬 글을 쓴 뒤, 서른 명이 모여 서로 불 끄는 일을 돕는 조직을 만들었다. 비슷한 조직이 잇따라 생겨 도시의 재산 소유자 대부분이 참여하게 되었다.",
   "benjamin-franklin.interpretation.moment.7":
     "글은 실제 행동으로 이어졌다. 이웃들이 양동이를 들고 불난 집으로 달려왔다.",
+  "benjamin-franklin.moment.8":
+    "프랭클린은 프랑스어를 독학한 뒤 이탈리아어를 시작했다. 친구가 자꾸 체스를 두자고 하자 두 사람은 규칙을 정했다. 이긴 사람이 진 사람에게 이탈리아어 과제를 내는 것이었다.",
+  "benjamin-franklin.interpretation.moment.8":
+    "놀이를 끊는 대신, 배우고 싶은 것을 놀이에 실었다.",
+  "benjamin-franklin.moment.9":
+    "프랭클린은 열세 가지 덕목을 익히고 싶었다. 그는 한 번에 하나씩 연습하기로 하고, 앞의 것이 다음 것을 쉽게 만들도록 순서를 정했다.",
+  "benjamin-franklin.interpretation.moment.9":
+    "순서까지 계획의 일부였다. 다만 스스로 밝힌 결과는 그리 완벽하지 않았다.",
+  "benjamin-franklin.moment.10":
+    "필라델피아 시장 근처의 새 포장길은 늘 진흙으로 덮였다. 프랭클린은 길을 쓸어 줄 사람을 찾고, 집마다 한 달에 6펜스라는 값을 정한 뒤, 왜 그만한 값어치가 있는지 이웃에게 알리는 글을 인쇄해 돌렸다.",
+  "benjamin-franklin.interpretation.moment.10":
+    "진흙은 누구나 보고 있었다. 그는 일할 사람과 값, 이유를 갖추어 나섰다.",
+  "benjamin-franklin.moment.11":
+    "1727년 프랭클린은 준토라는 모임을 만들었다. 회원들은 금요일 저녁마다 모였고, 차례가 된 사람은 함께 토론할 질문을 가져와야 했다.",
+  "benjamin-franklin.interpretation.moment.11":
+    "참석만 하는 것이 아니라 누구나 무언가를 내놓게 한 규칙이었다.",
+  "benjamin-franklin.moment.12":
+    "대화할 때 거만하다는 친구의 말을 들은 뒤, 프랭클린은 '확실히', '의심할 여지 없이' 같은 말을 쓰지 않기로 했다. 대신 자신에게는 그렇게 보인다고 말하기 시작했다.",
+  "benjamin-franklin.interpretation.moment.12":
+    "그는 속의 자만심보다는 겉의 습관을 고친 것이라고 스스로 인정했다.",
+  "benjamin-franklin.moment.13":
+    "젊은 인쇄업자 프랭클린은 큰 책을 하루에 한 장씩 조판하기로 정했다. 어느 날 밤 다 짜 놓은 두 쪽이 실수로 무너지자, 그는 활자를 정리해 다시 짠 뒤에야 잠자리에 들었다.",
+  "benjamin-franklin.interpretation.moment.13":
+    "일이 틀어진 날에도 하루의 목표는 그대로였다.",
   "benjamin-franklin.achievement.1":
     "1754년, 독립이 현실적인 정치적 쟁점이 되기 수십 년 전에, 당시 다른 사람들은 아직 시급하다고 여기지 않았던 구조적 필요를 읽어낸 올버니 연합안 — 식민지들의 통합된 통치를 위한 틀 — 을 내놓았다. 당시에는 거부되었지만, 이후 역사적으로 선견지명이 있었다고 평가받아 왔다.",
   "benjamin-franklin.achievement.2":
@@ -19693,6 +20209,18 @@ export const EDITORIAL_KO: Record<string, string> = {
     "전문가들이 제외한 바로 그 사람들을 믿는 데서 출발한 계획이었다.",
   "wangari-maathai.interpretation.achievement.1":
     "서로 다른 듯한 다섯 가지 필요를 하나의 문제로 다루었다.",
+  "wangari-maathai.moment.3":
+    "1989년 마타이는 나이로비의 우후루 공원에 60층 건물을 세우려는 계획을 알게 되었다. 그는 관리들과 유엔 기구, 영국 외교관에게 항의 편지를 썼다. 외국 투자자들은 손을 뗐고, 계획은 1990년에 취소되었다.",
+  "wangari-maathai.interpretation.moment.3":
+    "의회는 그의 운동을 엉터리라고 비난했다. 공원은 지금도 공원으로 남아 있다.",
+  "wangari-maathai.moment.4":
+    "마타이가 2004년 노벨 평화상을 받을 무렵, 1977년에 시작한 운동은 이미 3천만 그루가 넘는 나무를 심은 뒤였다.",
+  "wangari-maathai.interpretation.moment.4":
+    "30년 가까이 일의 단위는 언제나 같았다. 나무 한 그루였다.",
+  "wangari-maathai.moment.5":
+    "1992년 마타이는 정치범 석방을 요구하며 우후루 공원에서 벌인 단식 농성에 참여했다. 경찰은 농성을 강제로 해산했고, 그는 의식을 잃고 쓰러졌다.",
+  "wangari-maathai.interpretation.moment.5":
+    "위험은 말뿐인 것이 아니었다.",
   "wangari-maathai.achievement.1":
     "케냐 농촌의 여성들은 마타이에게 땔감과 깨끗한 물, 균형 잡힌 음식, 살 곳, 수입이 부족하다고 말했다. 마타이는 1977년 그린벨트 운동을 시작해, 나무 심기로 이 문제들에 함께 답하려 했다.",
   "wangari-maathai.achievement.2":
@@ -19721,6 +20249,10 @@ export const EDITORIAL_KO: Record<string, string> = {
     "1783년 10월 말 린츠에 도착한 모차르트는 자신의 연주회가 이미 예고되어 있다는 사실을 알게 되었다. 가져온 교향곡이 없었던 그는 나흘 남짓 만에 새 곡을 썼고, 그 곡은 11월 4일에 연주되었다.",
   "wolfgang-amadeus-mozart.interpretation.moment.3":
     "남은 시간은 며칠뿐이었지만, 그 곡은 지금도 꾸준히 연주된다.",
+  "wolfgang-amadeus-mozart.moment.4":
+    "1785년 모차르트는 현악 사중주 여섯 곡을 요제프 하이든에게 헌정했다. 헌정사에서 그는 이 곡들을 길고 힘든 노력의 결실이라고 불렀다.",
+  "wolfgang-amadeus-mozart.interpretation.moment.4":
+    "쉽게 쓰는 것으로 알려진 작곡가가 이 곡들은 힘들었다고 분명히 밝혔다.",
   "wolfgang-amadeus-mozart.achievement.1":
     "약 30년에 걸친 작곡 활동 동안 모차르트는 쾨헬 번호로 정리된 800곡이 넘는 작품을 남겼다 — 어린 시절에 쓴 초기 미뉴에트인 K.1부터 미완성으로 남은 레퀴엠 K.626까지다. 그의 작품은 교향곡(41곡), 협주곡(피아노협주곡만 27곡), 오페라, 실내악, 종교음악에 이르기까지 각 장르를 일회성이 아닌 지속적인 작업으로 다뤘다.",
   "wolfgang-amadeus-mozart.achievement.2":
@@ -20508,6 +21040,14 @@ export const EDITORIAL_KO: Record<string, string> = {
   /* ------------------------------------------------------- Roster 14: Alexander Hamilton */
   "alexander-hamilton.interpretation.achievement.1":
     "부채, 은행, 조폐국마다 긴 보고서가 필요했고 그는 하나하나 내놓았다.",
+  "alexander-hamilton.moment.3":
+    "1787년 해밀턴은 새 미국 헌법에 대한 지지를 얻으려고 신문에 연재할 글을 기획했다. 그는 존 제이와 제임스 매디슨을 끌어들여 함께 썼고, 85편 가운데 51편을 직접 썼다.",
+  "alexander-hamilton.interpretation.moment.3":
+    "함께할 사람을 찾은 뒤 가장 큰 몫을 스스로 맡았다.",
+  "alexander-hamilton.moment.4":
+    "해밀턴은 전투 부대를 지휘하고 싶어 했지만 기회를 얻지 못했다. 1781년 7월 그는 편지와 함께 임명장을 조지 워싱턴에게 돌려보냈다. 결국 지휘권을 얻었고, 그해 가을 요크타운 공격에서 병사들을 이끌었다.",
+  "alexander-hamilton.interpretation.moment.4":
+    "바라는 자리를 위해 이미 가진 자리를 걸었다.",
   "alexander-hamilton.achievement.1":
     "초대 재무장관이 된 해밀턴은 취임한 뒤 약 1년 4개월 사이에 국가 부채, 국립 은행, 조폐국에 관한 긴 보고서를 잇따라 의회에 제출했다.",
   "alexander-hamilton.achievement.2":
@@ -20580,6 +21120,10 @@ export const EDITORIAL_KO: Record<string, string> = {
     "아주 치밀한 계획이 전쟁에 쓰일 수도 있다. 이 점수는 방법을 가리킬 뿐 결과를 평가하지 않는다.",
   "otto-von-bismarck.interpretation.achievement.2":
     "원하던 국가를 세운 뒤, 그의 일은 얻는 것에서 지키는 것으로 옮겨 갔다.",
+  "otto-von-bismarck.moment.3":
+    "1877년 6월 온천 도시 바트키싱겐에 머물던 비스마르크는 독일이 어떤 위치에 있어야 하는지 구술해 남겼다. 프랑스를 뺀 모든 강대국이 독일을 필요로 하고, 서로의 관계 때문에 독일에 맞서 뭉치지 못하는 상태였다.",
+  "otto-von-bismarck.interpretation.moment.3":
+    "다음 한 수가 아니라 판 전체를 그려 둔 글이다.",
   "otto-von-bismarck.achievement.1":
     "비스마르크가 총리로 있는 동안 프로이센은 1864년 덴마크, 1866년 오스트리아, 1870~71년 프랑스와 전쟁을 벌였다. 그는 전쟁마다 다른 강대국이 끼어들지 못하도록 먼저 손을 썼다.",
   "otto-von-bismarck.achievement.2":
@@ -20666,6 +21210,14 @@ export const EDITORIAL_KO: Record<string, string> = {
     "궁정 사람들보다 먼저 자신이 위험을 감수했다.",
   "catherine-the-great.interpretation.achievement.2":
     "제국을 다스리는 동안에도 한 철학자와 편지를 계속 주고받았다.",
+  "catherine-the-great.moment.4":
+    "1767년 예카테리나는 러시아의 새 법을 논의하려고 652명으로 이루어진 위원회를 모스크바에 소집했다. 귀족과 도시민, 일부 농민도 참여했다. 그러나 법전은 끝내 나오지 않았다.",
+  "catherine-the-great.interpretation.moment.4":
+    "사람을 불러 모으는 일은 그의 권한으로 할 수 있었지만, 합의를 이끌어 내는 일은 달랐다.",
+  "catherine-the-great.moment.5":
+    "예카테리나는 러시아의 새 법을 만드는 데 길잡이가 될 《훈령》을 2년에 걸쳐 썼다. 그는 한 편지에서 몽테스키외의 글을 이름도 밝히지 않고 마구 가져다 썼다고 인정했다.",
+  "catherine-the-great.interpretation.moment.5":
+    "2년을 들여 쓴 글이며, 상당 부분을 어디서 가져왔는지 숨기지 않았다.",
   "catherine-the-great.achievement.1":
     "몽테스키외와 베카리아의 사상을 종합해 러시아를 위한 법전 초안인 나카즈(1767)를 직접 작성했다 — 위임한 문서가 아니라 그녀가 직접 수행한 지속적인 지적 작업이었다.",
   "catherine-the-great.achievement.2":
@@ -20792,6 +21344,14 @@ export const EDITORIAL_KO: Record<string, string> = {
     "표결에서는 졌지만, 반대 의견을 통해 다수 의견이 아닌 다른 상대에게 말을 건넨 것이다.",
   "ruth-bader-ginsburg.interpretation.achievement.2":
     "그때마다 남성으로만 이루어진 재판부를 설득해야 했다.",
+  "ruth-bader-ginsburg.moment.4":
+    "변호사 시절 긴즈버그는 성차별을 한꺼번에 없애 달라고 대법원에 청하지 않았다. 한 번에 법 하나씩 겨냥했고, 앞선 승소를 다음 사건의 발판으로 삼았다. 의뢰인 가운데에는 남성도 있었는데, 이는 그런 법이 모두에게 해롭다는 점을 보여 주었다.",
+  "ruth-bader-ginsburg.interpretation.moment.4":
+    "사건마다 그다음에 무엇이 가능해질지 생각하고 골랐다.",
+  "ruth-bader-ginsburg.moment.5":
+    "1960년대 초 긴즈버그는 스웨덴 법학자와 함께 스웨덴의 민사 재판에 관한 책을 쓰려고 스웨덴어를 배웠다. 룬드의 대학교에서 자료를 조사하기도 했다.",
+  "ruth-bader-ginsburg.interpretation.moment.5":
+    "책에 필요했기에 언어 하나를 먼저 익혔다.",
   "ruth-bader-ginsburg.achievement.1":
     "1970년대 미국시민자유연맹(ACLU) 여성권리프로젝트에서 의도적이고 순차적인 소송 전략을 설계하고 실행했으며, 남성 원고를 포함한 특정 원고들을 선택해 성차별 관련 판례를 단계적으로 쌓아 올렸다.",
   "ruth-bader-ginsburg.achievement.2":
@@ -20931,6 +21491,14 @@ export const EDITORIAL_KO: Record<string, string> = {
   "elizabeth-cady-stanton.interpretation.turning_point.1":
     "이는 이 프로필의 갈등 감내 점수가 양면적인 이유 가운데 하나다 — 자신이 속한 운동 내부의 분열로 기록되어 있다.",
 
+  "john-d-rockefeller.moment.3":
+    "젊은 경리 록펠러는 배관공이 보낸 청구서의 항목을 몇 센트짜리까지 모두 확인했다. 이웃 회사가 같은 배관공의 청구서를 들여다보지도 않고 지급하는 것을 보고, 그런 방식으로는 성공할 수 없다고 생각했다.",
+  "john-d-rockefeller.interpretation.moment.3":
+    "그는 자기 돈을 쓸 때보다 고용주의 돈을 다룰 때 더 조심했다고 말했다.",
+  "john-d-rockefeller.moment.4":
+    "록펠러는 소년 시절부터 작은 장부를 썼고, 이를 '장부 A'라고 불렀다. 거기에는 번 돈과 쓴 돈, 남에게 준 돈이 적혀 있었다.",
+  "john-d-rockefeller.interpretation.moment.4":
+    "회고록을 쓸 때까지도 그 장부를 간직하고 있었다.",
   "john-d-rockefeller.achievement.1":
     "스탠더드 오일의 운영 전반에 걸쳐 배럴당 몇 분의 1센트 단위까지 비용 회계 장부를 직접 검토했으며, 부산물 활용 방법을 개발해 경쟁사들이 따라올 수 없는 수준까지 비용을 낮췄다.",
   "john-d-rockefeller.achievement.2":

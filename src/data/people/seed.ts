@@ -244,6 +244,13 @@ const seeds: PersonSeed[] = [
       { id: "src_curie_aip_discover", kind: "institution", title: "American Institute of Physics — Marie Curie and the Science of Radioactivity", url: "https://history.aip.org/exhibits/curie/discover.htm" },
       { id: "src_curie_1898_paper", kind: "archive", title: "Marie Curie, \"Rays emitted by compounds of uranium and of thorium\" (1898, translated)", url: "https://web.lemoyne.edu/giunta/EA/CURIEann.HTML" },
       { id: "src_curie_aip_war", kind: "institution", title: "American Institute of Physics — Marie Curie: War Duty (1914–1919)", url: "https://history.aip.org/exhibits/curie/war1.htm" },
+      { id: "src_curie_aip_governess", kind: "institution", title: "American Institute of Physics — Marie Curie: Polish Girlhood", url: "https://history.aip.org/exhibits/curie/polgirl2.htm" },
+      { id: "src_curie_aip_radioactivity", kind: "institution", title: "American Institute of Physics — Marie Curie: Research Breakthroughs", url: "https://history.aip.org/exhibits/curie/resbr1.htm" },
+      { id: "src_curie_aip_1906", kind: "institution", title: "American Institute of Physics — Marie Curie: Tragedy and Adjustment", url: "https://history.aip.org/exhibits/curie/trag1.htm" },
+      { id: "src_curie_aip_radium", kind: "institution", title: "American Institute of Physics — Marie Curie: The Discovery of Polonium and Radium", url: "https://history.aip.org/exhibits/curie/resbr2.htm" },
+      { id: "src_curie_wikipedia", kind: "wikipedia", title: "Marie Curie", url: "https://en.wikipedia.org/wiki/Marie_Curie" },
+      { id: "src_curie_nobel_1911", kind: "archive", title: "The Nobel Prize — Marie Curie, Nobel Lecture (1911)", url: "https://www.nobelprize.org/prizes/chemistry/1911/marie-curie/lecture/" },
+      { id: "src_curie_aip_student", kind: "institution", title: "American Institute of Physics — Marie Curie: A Student in Paris", url: "https://history.aip.org/exhibits/curie/stud1.htm" },
     ],
     rows: {
       curiosity: [92, 0.85, "d", "A"],
@@ -428,6 +435,7 @@ const seeds: PersonSeed[] = [
       { id: "src_lovelace_letter_1843", kind: "archive", title: "Letter from Ada Lovelace to Charles Babbage, 10 July 1843 (TAPAS)", url: "https://tapas.neu.edu/node/3356" },
       { id: "src_lovelace_note_g_wikipedia", kind: "wikipedia", title: "Note G", url: "https://en.wikipedia.org/wiki/Note_G" },
       { id: "src_babbage_passages", kind: "archive", title: "Charles Babbage, Passages from the Life of a Philosopher (1864, Project Gutenberg)", url: "https://www.gutenberg.org/cache/epub/57532/pg57532-images.html" },
+      { id: "src_lovelace_notes_text", kind: "archive", title: "Sketch of the Analytical Engine, with Notes by the Translator (1843)", url: "https://www.fourmilab.ch/babbage/sketch.html" },
     ],
     // Verified 2026-08 via a direct fetch of the Commons file page: Alfred
     // Edward Chalon's 1840 watercolor, held by the Science Museum, London
