@@ -1605,6 +1605,7 @@ const seeds: PersonSeed[] = [
     sources: [
       wiki("ibnkhaldun", "Ibn Khaldun"),
       bio("ibnkhaldun", "Ibn Khaldun, The Muqaddimah (1377), trans. Franz Rosenthal (1958)"),
+      { id: "src_ibnkhaldun_muqaddimah_wikipedia", kind: "wikipedia", title: "Muqaddimah", url: "https://en.wikipedia.org/wiki/Muqaddimah" },
     ],
     rows: {
       // Evidence base: his own autobiography (At-Ta'rif) plus the Muqaddimah

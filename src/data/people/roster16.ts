@@ -666,6 +666,7 @@ const seeds: PersonSeed[] = [
     sources: [
       { id: "src_tel_seven_pillars", kind: "archive", title: "T. E. Lawrence, Seven Pillars of Wisdom (1926) — his own account, read critically alongside independent corroboration" }, { id: "src_tel_wilson", kind: "biography", title: "Jeremy Wilson, Lawrence of Arabia: The Authorised Biography of T. E. Lawrence (1989) — an independent, extensively archive-sourced biography" }, { id: "src_tel_arab_commanders", kind: "archive", title: "Independent accounts from Arab Revolt commanders who served alongside him (documented in later Arab historical accounts of the Revolt, and corroborated by British military records of the same campaigns from officers other than Lawrence)" }, { id: "src_tel_wikipedia", kind: "wikipedia", title: "T. E. Lawrence", url: "https://en.wikipedia.org/wiki/T._E._Lawrence" },
       { id: "src_tel_jesus_college", kind: "institution", title: "Jesus College, Oxford — T. E. Lawrence", url: "https://www.jesus.ox.ac.uk/?p=5585" },
+      { id: "src_tel_seven_pillars_wikipedia", kind: "wikipedia", title: "Seven Pillars of Wisdom", url: "https://en.wikipedia.org/wiki/Seven_Pillars_of_Wisdom" },
     ],
     rows: {
       // Documented, sustained pre-war archaeological fieldwork in Syria and self-directed study of Arabic language and Bedouin tribal custom over several years before the war, corroborated by Wilson's independent review of his archaeological correspondence and site reports.

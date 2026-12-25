@@ -33,7 +33,10 @@ const seeds: PersonSeed[] = [
     tagIds: ["independent", "theorist", "nonconformist"],
     archetypeIds: ["scientific_explorer", "independent_creator"],
     externalIdentity: { wikidataId: "Q937" },
-    sources: [{ id: "src_einstein_wikipedia", kind: "wikipedia", title: "Albert Einstein", url: "https://en.wikipedia.org/wiki/Albert_Einstein" }, { id: "src_einstein_isaacson", kind: "biography", title: "Walter Isaacson, Einstein: His Life and Universe (2007)" }],
+    sources: [
+      { id: "src_einstein_wikipedia", kind: "wikipedia", title: "Albert Einstein", url: "https://en.wikipedia.org/wiki/Albert_Einstein" }, { id: "src_einstein_isaacson", kind: "biography", title: "Walter Isaacson, Einstein: His Life and Universe (2007)" },
+      { id: "src_einstein_russell_manifesto_wikipedia", kind: "wikipedia", title: "Russell–Einstein Manifesto", url: "https://en.wikipedia.org/wiki/Russell%E2%80%93Einstein_Manifesto" },
+    ],
     // Verified 2026-08 via a direct fetch of the Commons file page: Underwood
     // & Underwood, New York, April 1921. Public domain (published before
     // 1931, no renewal).

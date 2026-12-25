@@ -924,7 +924,10 @@ const seeds: PersonSeed[] = [
       licenseUrl: "https://commons.wikimedia.org/wiki/File:Sim%C3%B3n_Bol%C3%ADvar_by_Jos%C3%A9_Gil_de_Castro.jpg",
       attribution: "Painted by José Gil de Castro, circa 1823-1825, Lima Art Museum, Public Domain",
     },
-    sources: [{ id: "src_bolivar_wikipedia", kind: "wikipedia", title: "Simón Bolívar", url: "https://en.wikipedia.org/wiki/Sim%C3%B3n_Bol%C3%ADvar" }, { id: "src_bolivar_lynch", kind: "biography", title: "John Lynch, Simón Bolívar: A Life (2006)" }],
+    sources: [
+      { id: "src_bolivar_wikipedia", kind: "wikipedia", title: "Simón Bolívar", url: "https://en.wikipedia.org/wiki/Sim%C3%B3n_Bol%C3%ADvar" }, { id: "src_bolivar_lynch", kind: "biography", title: "John Lynch, Simón Bolívar: A Life (2006)" },
+      { id: "src_bolivar_new_granada_wikipedia", kind: "wikipedia", title: "Bolívar's campaign to liberate New Granada", url: "https://en.wikipedia.org/wiki/Bol%C3%ADvar%27s_campaign_to_liberate_New_Granada" },
+    ],
     rows: {
       // Led independence campaigns across present-day Venezuela, Colombia, Ecuador, Peru, and Bolivia and served as President of Gran Colombia — documented across the extensive military and political record of the era.
       leadership_drive: [92, 0.72, "d", "A"],

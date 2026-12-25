@@ -162,6 +162,14 @@ export const EDITORIAL_EN: Record<string, string> = {
   "ada-lovelace.life_arc.6": "Died.",
 
   /* ----------------------------------------------------------- Yi Sun-sin */
+  "yi-sun-sin.moment.2":
+    "In 1597, after a crushing defeat, the Korean court wrote to disband the navy. Admiral Yi answered that he still had twelve warships. That autumn he turned back a far larger Japanese fleet in the strait of Myeongnyang.",
+  "yi-sun-sin.interpretation.moment.2":
+    "He counted what was left and not what had been lost.",
+  "yi-sun-sin.moment.3":
+    "During the war of 1592 to 1598 Yi kept a diary in camp. It records the weather, visitors, orders, battles and his own thoughts. There are gaps, but seven volumes of it survive.",
+  "yi-sun-sin.interpretation.moment.3":
+    "Most entries are about ordinary days. The habit is what stands out.",
   "yi-sun-sin.achievement.1":
     "Pushed for turtle-ship construction and coastal naval defenses in the years before Japan's 1592 invasion of Korea, while much of the wider Joseon court remained unprepared for the threat.",
   "yi-sun-sin.achievement.2":
@@ -254,6 +262,10 @@ export const EDITORIAL_EN: Record<string, string> = {
     "It is his own memory, told decades later, and it is about something he could not explain.",
   "albert-einstein.interpretation.achievement.1":
     "Four separate problems got new answers in one year, from someone who held no university post.",
+  "albert-einstein.moment.2":
+    "Shortly before he died in April 1955, Einstein signed a statement written by Bertrand Russell. It warned of the danger of nuclear weapons and asked scientists to meet and discuss it. The first such conference was held in 1957.",
+  "albert-einstein.interpretation.moment.2":
+    "One of the last things he put his name to asked other people to act.",
   "albert-einstein.achievement.1":
     "In 1905, while working full-time at the Swiss patent office, Einstein published papers on light, on the motion of tiny particles, on special relativity, and on the link between mass and energy.",
   "albert-einstein.achievement.2":
@@ -1641,6 +1653,10 @@ export const EDITORIAL_EN: Record<string, string> = {
     "Ancient writers credit Aristotle with accounts of the constitutions of 158 states. Many were probably written by his students. The one on Athens was found on papyrus in the nineteenth century.",
   "aristotle.interpretation.moment.5":
     "It is the same way of working as in his books on animals: collect many cases, then compare.",
+  "aristotle.moment.6":
+    "Aristotle came to Athens at about seventeen to study at Plato's Academy. He was still part of it when Plato died, some twenty years later.",
+  "aristotle.interpretation.moment.6":
+    "He opened a school of his own only after that long time in someone else's.",
   "aristotle.achievement.1":
     "Aristotle's surviving works span logic, physics, metaphysics, ethics, politics, rhetoric, poetics, and biology — a documented breadth of original, cross-referenced work that the Stanford Encyclopedia of Philosophy describes as touching nearly every field of inquiry known in antiquity.",
   "aristotle.achievement.2":
@@ -1664,6 +1680,10 @@ export const EDITORIAL_EN: Record<string, string> = {
     "Charged with impiety amid anti-Macedonian sentiment after Alexander's death; left Athens for Chalcis, where he died the same year.",
 
   /* ------------------------------------------------------- Batch 6: Simón Bolívar */
+  "simon-bolivar.moment.3":
+    "In 1819, in the rainy season, Bolívar led his army over the Andes by the Pisba pass. It was the hardest route, and the Spanish commander thought it could not be used. In August he won at Boyacá.",
+  "simon-bolivar.interpretation.moment.3":
+    "The route was chosen because it was hard: nobody was guarding it.",
   "simon-bolivar.achievement.1":
     "Between 1813 and 1825, Bolívar led military campaigns that ended Spanish colonial rule across the territories that became Venezuela, Colombia, Ecuador, Panama, Peru, and Bolivia — the last named for him — and served as President of the short-lived confederation of Gran Colombia.",
   "simon-bolivar.achievement.2":
@@ -1720,6 +1740,10 @@ export const EDITORIAL_EN: Record<string, string> = {
     "For ten years physics was what he did after work; then he took a pay cut to do it all day.",
   "cv-raman.interpretation.achievement.2":
     "After the prize he spent years building places where others could do research.",
+  "cv-raman.moment.3":
+    "For ten years Raman's duties at the Indian Finance Department took up most of his time. He still found hours for experiments at a research association in Calcutta.",
+  "cv-raman.interpretation.moment.3":
+    "Physics had to fit around a full-time job.",
   "cv-raman.achievement.1":
     "In 1928, Raman and K. S. Krishnan — a research associate who, according to several historical accounts, carried out much of the day-to-day experimental work — demonstrated that light changes wavelength when scattered by transparent matter, using apparatus that began with sunlight and a simple prism before a spectrograph of Raman's own design made precise measurement possible. The Nobel committee proposed only Raman's name for the 1930 Physics Prize; Krishnan was never nominated, a decision some historians of Indian science have since described as not fully reflecting his role in the discovery.",
   "cv-raman.achievement.2":
@@ -1827,6 +1851,10 @@ export const EDITORIAL_EN: Record<string, string> = {
     "From 1950 Turing turned to biology and asked how patterns form in living things. He was among the first to use an electronic computer for research like this, trying his ideas out in numbers.",
   "alan-turing.interpretation.moment.5":
     "The machine he had imagined in 1936 was now something he could try ideas on.",
+  "alan-turing.moment.6":
+    "In 1935 a lecture course in Cambridge left Turing with an open question: could a fixed method decide whether any mathematical statement can be proved? By the next year he had an answer. It was no.",
+  "alan-turing.interpretation.moment.6":
+    "To answer it he first had to say exactly what a method is.",
   "alan-turing.achievement.1":
     "In a 1936 paper on a problem in logic, Turing described an imaginary machine that could carry out any calculation a set of rules can spell out. A single such machine could do the work of all the others. No such machine had been built.",
   "alan-turing.achievement.2":
@@ -1918,6 +1946,10 @@ export const EDITORIAL_EN: Record<string, string> = {
     "In 1954 a leading virus researcher called Franklin's conclusions hasty. She replied respectfully, kept to her results and published them. He stopped sending her virus samples, so she learned to grow her own.",
   "rosalind-franklin.interpretation.moment.10":
     "Her results were later shown to be right. Holding to them cost her a supplier and gave her a new skill.",
+  "rosalind-franklin.moment.11":
+    "In 1957 Franklin applied for a three-year grant from the US National Institutes of Health and received it. It secured the future of her research group.",
+  "rosalind-franklin.interpretation.moment.11":
+    "The plan covered the people she worked with as well as the work.",
   "rosalind-franklin.achievement.1":
     "At King's College London between 1951 and 1953, Franklin used X-ray diffraction to capture the sharpest images yet made of DNA fibers, including the image later known as Photograph 51, and was the first to establish that DNA existed in two distinct structural forms depending on humidity and that its phosphate backbone sat on the outside of the molecule. Colleague Maurice Wilkins showed Photograph 51 to James Watson without Franklin's permission, and Watson and Crick's April 1953 Nature paper announcing the double-helix model credited being \"stimulated by a general knowledge of Franklin and Wilkins' unpublished contribution\" in a single footnote; her own paper, presenting independently derived supporting evidence, was published alongside theirs in the same issue.",
   "rosalind-franklin.achievement.2":
@@ -1955,6 +1987,10 @@ export const EDITORIAL_EN: Record<string, string> = {
     "Goodall said that a conference on chimpanzees in 1986 changed the direction of her work. After it she turned from field observation to conservation.",
   "jane-goodall.interpretation.moment.4":
     "She had more than twenty-five years of field research behind her when she changed course.",
+  "jane-goodall.moment.5":
+    "Goodall set up an institute in 1977 to protect chimpanzees and support the research at Gombe. In 1991 she started Roots & Shoots, a programme for young people that spread to many countries.",
+  "jane-goodall.interpretation.moment.5":
+    "The work was set up so that other people could carry it on.",
   "jane-goodall.achievement.1":
     "At Gombe in 1960, observed a chimpanzee stripping the leaves from a grass stalk and using it to fish termites out of a mound — direct evidence of both tool use and toolmaking in a non-human species. Her mentor Louis Leakey received the news by writing that scientists would now have to \"redefine man, redefine tool, or accept chimpanzees as human,\" since toolmaking had until then been treated as a defining line between humans and other animals.",
   "jane-goodall.achievement.2":
@@ -2107,6 +2143,10 @@ export const EDITORIAL_EN: Record<string, string> = {
     "In 1992 Maathai joined a hunger strike in Uhuru Park for the release of political prisoners. Police broke it up by force, and she was knocked unconscious.",
   "wangari-maathai.interpretation.moment.5":
     "The risk was not a figure of speech.",
+  "wangari-maathai.moment.6":
+    "In her Nobel lecture Maathai said that caring for the environment, democracy and peace cannot be separated. She listed what the trees had given: fuel, food, shelter and income to pay for children's education.",
+  "wangari-maathai.interpretation.moment.6":
+    "The large idea was explained through small and countable things.",
   "wangari-maathai.achievement.1":
     "Rural women in Kenya told Maathai what they lacked: firewood, clean water, balanced diets, shelter and income. In 1977 she started the Green Belt Movement, which answered all of these by planting trees.",
   "wangari-maathai.achievement.2":
@@ -2269,6 +2309,10 @@ export const EDITORIAL_EN: Record<string, string> = {
      where the article itself notes the source is his own account. */
   "ibn-khaldun.interpretation.achievement.1":
     "He looked past single rulers for a pattern that would explain many of them.",
+  "ibn-khaldun.moment.3":
+    "Respected historians had repeated that Moses led an army of 600,000. Ibn Khaldun asked whether so many soldiers could have been fed, marched or fitted on the ground, and said that the figure could not be right.",
+  "ibn-khaldun.interpretation.moment.3":
+    "A number everyone had copied was checked against what is possible.",
   "ibn-khaldun.achievement.1":
     "In the Muqaddimah of 1377, Ibn Khaldun set out to explain why dynasties rise and fall. His answer turned on asabiyyah, the solidarity that holds a group together and weakens over generations of rule.",
   "ibn-khaldun.achievement.2":
@@ -2948,6 +2992,10 @@ export const EDITORIAL_EN: Record<string, string> = {
     "This tracks the profile's high adaptability score: a documented, staged change in position driven by circumstances, recorded in his own words at each stage rather than reconstructed afterward.",
 
   /* ------------------------------------------------------- Roster 14: Theodore Roosevelt */
+  "theodore-roosevelt.moment.3":
+    "As president, Roosevelt placed about 230 million acres of land in the United States under public protection. That included 150 national forests and the first 51 bird reserves.",
+  "theodore-roosevelt.interpretation.moment.3":
+    "Most of the people it was meant for had not been born.",
   "theodore-roosevelt.achievement.1":
     "Rebuilt a severely asthmatic, frail childhood body through a self-directed exercise regimen his father set him on, then used the Presidency's \"bully pulpit\" to build public support for trust-busting and conservation, protecting over 230 million acres of land.",
   "theodore-roosevelt.achievement.2":
@@ -3026,6 +3074,10 @@ export const EDITORIAL_EN: Record<string, string> = {
     "In February 1559 the House of Commons pressed the new queen to marry. Elizabeth answered that it would be enough for her if a marble stone one day declared that a queen had lived and died a virgin.",
   "elizabeth-i.interpretation.moment.3":
     "It was early in her reign, and Parliament had just asked her for the opposite.",
+  "elizabeth-i.moment.4":
+    "In August 1588, with a Spanish invasion feared, Elizabeth went to Tilbury to speak to her soldiers. She told them that some had warned her not to trust herself to an armed crowd, and that she had come all the same.",
+  "elizabeth-i.interpretation.moment.4":
+    "She named the danger out loud and made it part of the speech.",
   "elizabeth-i.achievement.1":
     "Held the English throne for 44 years through a Protestant-Catholic settlement she designed as deliberately moderate, and personally addressed troops at Tilbury in 1588 as the Spanish Armada approached rather than withdrawing to safety.",
   "elizabeth-i.achievement.2":
@@ -3381,6 +3433,10 @@ export const EDITORIAL_EN: Record<string, string> = {
     "In the summer of 1909, while a student at Oxford, Lawrence spent 83 days in Ottoman Syria studying crusader castles. He covered more than 1,100 miles, mostly on foot, and visited close to 25 castles. He used what he saw in his thesis.",
   "t-e-lawrence.interpretation.moment.3":
     "The thesis rested on buildings he had walked to and looked at himself.",
+  "t-e-lawrence.moment.4":
+    "Around Christmas 1919 Lawrence lost most of the manuscript of Seven Pillars of Wisdom while changing trains at Reading. He wrote the book again.",
+  "t-e-lawrence.interpretation.moment.4":
+    "The version people read today exists because he started over.",
   "t-e-lawrence.achievement.1":
     "Personally planned and led the 1917 Aqaba raid via an overland desert crossing considered impassable, corroborated by both British and Arab accounts of the campaign.",
   "t-e-lawrence.achievement.2":
@@ -3402,6 +3458,10 @@ export const EDITORIAL_EN: Record<string, string> = {
     "She had first called for the vote more than forty years earlier, and was still making the case.",
   "elizabeth-cady-stanton.interpretation.achievement.2":
     "They were recording a cause that had not yet been won.",
+  "elizabeth-cady-stanton.moment.4":
+    "At the Seneca Falls convention of 1848 Stanton put forward a demand for women's right to vote. It was the most disputed point of the meeting. Her own husband did not support the idea.",
+  "elizabeth-cady-stanton.interpretation.moment.4":
+    "Within a few years it had become the centre of the movement.",
   "elizabeth-cady-stanton.achievement.1":
     "Personally drafted the Declaration of Sentiments (1848), a structurally precise legal and rhetorical argument historians credit with framing the emerging women's rights movement's core arguments for decades afterward.",
   "elizabeth-cady-stanton.achievement.2":
@@ -18361,6 +18421,14 @@ export const EDITORIAL_KO: Record<string, string> = {
   "ada-lovelace.life_arc.6": "사망했다.",
 
   /* ----------------------------------------------------------- Yi Sun-sin */
+  "yi-sun-sin.moment.2":
+    "1597년 수군이 크게 패하자 조정은 수군을 없애려는 뜻을 전했다. 이순신은 아직 전선이 열두 척 남아 있다고 답했다. 그해 가을 그는 명량 해협에서 훨씬 큰 규모의 일본 함대를 물리쳤다.",
+  "yi-sun-sin.interpretation.moment.2":
+    "잃은 것이 아니라 남은 것을 헤아렸다.",
+  "yi-sun-sin.moment.3":
+    "1592년부터 1598년까지 이어진 전쟁 동안 이순신은 진중에서 일기를 썼다. 날씨와 찾아온 사람, 명령, 전투, 자신의 생각이 적혀 있다. 빠진 날도 있지만 일곱 권이 전해진다.",
+  "yi-sun-sin.interpretation.moment.3":
+    "대부분은 평범한 날의 기록이다. 돋보이는 것은 쓰는 습관이다.",
   "yi-sun-sin.achievement.1":
     "1592년 일본의 조선 침략에 앞서, 조정 전체가 이 위협에 제대로 대비하지 못하고 있던 시기에 거북선 건조와 해안 방어 태세를 강력히 추진했다.",
   "yi-sun-sin.achievement.2":
@@ -18450,6 +18518,10 @@ export const EDITORIAL_KO: Record<string, string> = {
     "수십 년 뒤에 들려준 자신의 기억이며, 설명할 수 없었던 무언가에 관한 이야기다.",
   "albert-einstein.interpretation.achievement.1":
     "대학에 자리가 없던 한 사람이 한 해에 서로 다른 네 문제에 새로운 답을 내놓았다.",
+  "albert-einstein.moment.2":
+    "1955년 4월 세상을 떠나기 얼마 전, 아인슈타인은 버트런드 러셀이 쓴 선언문에 서명했다. 핵무기의 위험을 경고하고 과학자들이 모여 논의하자고 청하는 글이었다. 첫 회의는 1957년에 열렸다.",
+  "albert-einstein.interpretation.moment.2":
+    "그가 마지막으로 이름을 올린 글 가운데 하나는 다른 이들에게 행동을 청하는 글이었다.",
   "albert-einstein.achievement.1":
     "1905년 스위스 특허청에서 일하던 아인슈타인은 빛, 아주 작은 입자의 움직임, 특수 상대성 이론, 그리고 질량과 에너지의 관계를 다룬 논문들을 잇따라 발표했다.",
   "albert-einstein.achievement.2":
@@ -19774,6 +19846,10 @@ export const EDITORIAL_KO: Record<string, string> = {
     "고대의 기록은 아리스토텔레스가 158개 나라의 정치 체제를 다룬 글을 남겼다고 전한다. 많은 글은 제자들이 썼을 것으로 보인다. 아테네를 다룬 글은 19세기에 파피루스에서 발견되었다.",
   "aristotle.interpretation.moment.5":
     "동물에 관한 책에서처럼 많은 사례를 모은 뒤 비교하는 방식이다.",
+  "aristotle.moment.6":
+    "아리스토텔레스는 열일곱 살 무렵 플라톤의 아카데메이아에서 공부하려고 아테네로 갔다. 약 20년 뒤 플라톤이 세상을 떠났을 때에도 그는 여전히 그곳에 있었다.",
+  "aristotle.interpretation.moment.6":
+    "자신의 학교를 연 것은 남의 학교에서 그 긴 시간을 보낸 뒤였다.",
   "aristotle.achievement.1":
     "아리스토텔레스가 남긴 저작은 논리학, 자연학, 형이상학, 윤리학, 정치학, 수사학, 시학, 생물학에까지 이른다 — 스탠퍼드 철학 백과사전이 고대에 알려진 거의 모든 탐구 분야를 아우른다고 평가하는, 독창적이며 상호 참조된 방대한 저술이다.",
   "aristotle.achievement.2":
@@ -19797,6 +19873,10 @@ export const EDITORIAL_KO: Record<string, string> = {
     "알렉산드로스 사후 반마케도니아 정서가 고조되는 가운데 불경죄로 고발되었고, 아테네를 떠나 칼키스로 갔으며, 같은 해 그곳에서 사망했다.",
 
   /* ------------------------------------------------------- Batch 6: Simón Bolívar */
+  "simon-bolivar.moment.3":
+    "1819년 우기에 볼리바르는 군대를 이끌고 피스바 고개로 안데스산맥을 넘었다. 가장 험한 길이었고, 스페인 지휘관은 지나갈 수 없는 길로 여겼다. 그는 8월 보야카에서 승리했다.",
+  "simon-bolivar.interpretation.moment.3":
+    "험해서 고른 길이었다. 아무도 지키지 않았기 때문이다.",
   "simon-bolivar.achievement.1":
     "1813년부터 1825년 사이, 볼리바르는 군사 원정을 이끌어 오늘날의 베네수엘라, 콜롬비아, 에콰도르, 파나마, 페루, 그리고 그의 이름을 딴 볼리비아에 이르는 지역에서 에스파냐 식민 지배를 종식시켰으며, 단명한 연합체인 그란콜롬비아의 대통령을 지냈다.",
   "simon-bolivar.achievement.2":
@@ -19847,6 +19927,10 @@ export const EDITORIAL_KO: Record<string, string> = {
     "10년 동안 물리학은 퇴근 뒤의 일이었다. 그 뒤에는 수입이 줄더라도 온종일 할 수 있는 길을 택했다.",
   "cv-raman.interpretation.achievement.2":
     "노벨상을 받은 뒤 그는 다른 이들이 연구할 수 있는 터전을 만드는 데 오랜 시간을 들였다.",
+  "cv-raman.moment.3":
+    "10년 동안 라만은 인도 재무부 일로 대부분의 시간을 보냈다. 그러면서도 캘커타의 한 연구 협회에서 실험할 시간을 냈다.",
+  "cv-raman.interpretation.moment.3":
+    "물리학은 본업 사이의 빈 시간에 해야 했다.",
   "cv-raman.achievement.1":
     "1928년, 라만은 여러 역사적 기록에 따르면 실제 실험 작업의 상당 부분을 수행한 연구원이었던 K. S. 크리슈난과 함께, 처음에는 햇빛과 단순한 프리즘으로 관찰을 시작해 이후 라만 자신이 설계한 분광기로 정밀한 측정이 가능해진 방식을 통해, 빛이 투명한 물질에 의해 산란될 때 파장이 변한다는 사실을 입증했다 — 이 현상은 훗날 라만 효과로 불리게 되었다. 노벨위원회는 1930년 물리학상 후보로 라만의 이름만을 추천했고 크리슈난은 후보에도 오르지 못했는데, 일부 인도 과학사 연구자들은 이 결정이 발견 과정에서 그가 맡았던 역할을 온전히 반영하지 못했다고 평가해 왔다.",
   "cv-raman.achievement.2":
@@ -19948,6 +20032,10 @@ export const EDITORIAL_KO: Record<string, string> = {
     "1950년 무렵부터 튜링은 생물학으로 눈을 돌려 생물에 무늬가 어떻게 생기는지 물었다. 그는 이런 연구에 전자 컴퓨터를 쓴 최초의 인물 가운데 하나였고, 자신의 생각을 숫자로 시험해 보았다.",
   "alan-turing.interpretation.moment.5":
     "1936년에 상상했던 기계가 이제는 생각을 시험하는 도구가 되었다.",
+  "alan-turing.moment.6":
+    "1935년 케임브리지의 한 강의에서 튜링은 풀리지 않은 물음 하나를 얻었다. 어떤 수학 명제든 증명할 수 있는지를 정해진 방법으로 가려낼 수 있을까? 이듬해 그는 답을 내놓았다. 그럴 수 없다는 것이었다.",
+  "alan-turing.interpretation.moment.6":
+    "답하려면 먼저 '방법'이 무엇인지부터 정확히 말해야 했다.",
   "alan-turing.achievement.1":
     "1936년 논리학의 한 문제를 다룬 논문에서 튜링은 규칙으로 적을 수 있는 계산이라면 무엇이든 해내는 상상 속 기계를 설명했다. 이런 기계 한 대가 다른 모든 기계의 일을 대신할 수 있었다. 당시 그런 기계는 아직 만들어진 적이 없었다.",
   "alan-turing.achievement.2":
@@ -20039,6 +20127,10 @@ export const EDITORIAL_KO: Record<string, string> = {
     "1954년 한 저명한 바이러스 연구자는 프랭클린의 결론이 성급하다고 평했다. 그는 정중히 답하면서도 결과를 굽히지 않고 논문을 발표했다. 그 연구자가 바이러스 시료를 더 보내 주지 않자, 그는 직접 배양하는 법을 익혔다.",
   "rosalind-franklin.interpretation.moment.10":
     "결과는 훗날 옳은 것으로 확인되었다. 뜻을 지킨 대가로 공급처를 잃었지만 새로운 기술을 얻었다.",
+  "rosalind-franklin.moment.11":
+    "1957년 프랭클린은 미국 국립보건원에 3년짜리 연구비를 신청해 받았다. 이로써 연구팀은 앞날을 보장받았다.",
+  "rosalind-franklin.interpretation.moment.11":
+    "연구뿐 아니라 함께 일하는 사람들까지 생각한 계획이었다.",
   "rosalind-franklin.achievement.1":
     "1951년부터 1953년까지 킹스칼리지 런던에서 프랭클린은 X선 회절을 이용해 그때까지 나온 것 중 가장 선명한 DNA 섬유 이미지 — 훗날 '사진 51번'으로 알려지는 이미지를 포함해 — 를 촬영했고, DNA가 습도에 따라 두 가지 뚜렷한 구조 형태로 존재한다는 것과 인산기 골격이 분자 바깥쪽에 위치한다는 것을 처음으로 규명했다. 동료 모리스 윌킨스는 프랭클린의 동의 없이 사진 51번을 제임스 왓슨에게 보여주었고, 왓슨과 크릭이 1953년 4월 네이처에 발표해 이중나선 모델을 공개한 논문은 '프랭클린과 윌킨스의 미발표 기여에 대한 전반적인 인지에서 자극받았다'는 짧은 각주 하나로만 그 점을 밝혔다. 프랭클린 자신의 논문은 독자적으로 도출한 근거자료를 담아 같은 호에 나란히 게재되었다.",
   "rosalind-franklin.achievement.2":
@@ -20077,6 +20169,10 @@ export const EDITORIAL_KO: Record<string, string> = {
     "구달은 1986년에 열린 침팬지 학회가 자신의 방향을 바꾸었다고 말했다. 그 뒤로 그는 현장 관찰에서 보전 활동으로 일의 중심을 옮겼다.",
   "jane-goodall.interpretation.moment.4":
     "방향을 바꾸었을 때 그에게는 이미 25년이 넘는 현장 연구 경력이 있었다.",
+  "jane-goodall.moment.5":
+    "구달은 1977년 침팬지를 보호하고 곰베의 연구를 지원하는 연구소를 세웠다. 1991년에는 젊은이들을 위한 프로그램 '뿌리와 새싹'을 시작했고, 이 활동은 여러 나라로 퍼졌다.",
+  "jane-goodall.interpretation.moment.5":
+    "다른 사람들이 이어 갈 수 있도록 틀을 갖추어 놓았다.",
   "jane-goodall.achievement.1":
     "1960년 곰비에서, 침팬지가 나뭇가지의 잎을 훑어내고 그것을 흰개미집에 넣어 흰개미를 낚아 올리는 모습을 관찰했다 — 인간이 아닌 동물의 도구 사용과 도구 제작을 보여주는 직접적인 증거였다. 이 소식을 접한 스승 루이스 리키는 \"이제 우리는 인간을 다시 정의하거나, 도구를 다시 정의하거나, 아니면 침팬지를 인간으로 받아들여야 한다\"고 썼다 — 그때까지 도구 제작은 인간과 다른 동물을 가르는 결정적 경계로 여겨져 왔다.",
   "jane-goodall.achievement.2":
@@ -20221,6 +20317,10 @@ export const EDITORIAL_KO: Record<string, string> = {
     "1992년 마타이는 정치범 석방을 요구하며 우후루 공원에서 벌인 단식 농성에 참여했다. 경찰은 농성을 강제로 해산했고, 그는 의식을 잃고 쓰러졌다.",
   "wangari-maathai.interpretation.moment.5":
     "위험은 말뿐인 것이 아니었다.",
+  "wangari-maathai.moment.6":
+    "노벨상 강연에서 마타이는 환경을 돌보는 일과 민주주의, 평화는 떼어 놓을 수 없다고 말했다. 그리고 나무가 준 것들을 하나씩 꼽았다. 땔감과 음식, 살 곳, 아이들을 가르칠 수입이었다.",
+  "wangari-maathai.interpretation.moment.6":
+    "큰 생각을 작고 셀 수 있는 것들로 설명했다.",
   "wangari-maathai.achievement.1":
     "케냐 농촌의 여성들은 마타이에게 땔감과 깨끗한 물, 균형 잡힌 음식, 살 곳, 수입이 부족하다고 말했다. 마타이는 1977년 그린벨트 운동을 시작해, 나무 심기로 이 문제들에 함께 답하려 했다.",
   "wangari-maathai.achievement.2":
@@ -20361,6 +20461,10 @@ export const EDITORIAL_KO: Record<string, string> = {
   /* --- 이븐 할둔: 고대·중세 인물에 대한 엄격한 사료 구분 원칙을 적용 --- */
   "ibn-khaldun.interpretation.achievement.1":
     "그는 개별 통치자를 넘어 여러 왕조를 함께 설명할 규칙을 찾았다.",
+  "ibn-khaldun.moment.3":
+    "이름난 역사가들은 모세가 60만 군대를 이끌었다는 이야기를 되풀이해 왔다. 이븐 할둔은 그 많은 병사를 먹이고 행군시키고 그 땅에 세울 수 있었겠느냐고 물으며, 옳은 숫자일 수 없다고 했다.",
+  "ibn-khaldun.interpretation.moment.3":
+    "모두가 옮겨 적던 숫자를 실제로 가능한지 따져 보았다.",
   "ibn-khaldun.achievement.1":
     "1377년 《무깟디마》에서 이븐 할둔은 왕조가 왜 일어나고 무너지는지 설명하려 했다. 그가 찾은 답은 아사비야, 곧 집단을 묶어 주지만 통치가 여러 세대 이어지면 약해지는 연대감이었다.",
   "ibn-khaldun.achievement.2":
@@ -21022,6 +21126,10 @@ export const EDITORIAL_KO: Record<string, string> = {
     "이는 이 프로필의 높은 적응력 점수와 맞닿아 있다 — 사후에 재구성된 것이 아니라, 각 단계마다 본인의 말로 기록된, 상황에 따른 단계적 입장 변화다.",
 
   /* ------------------------------------------------------- Roster 14: Theodore Roosevelt */
+  "theodore-roosevelt.moment.3":
+    "대통령 시절 루스벨트는 미국 땅 약 93만 km²를 공공의 보호 아래 두었다. 국유림 150곳과 미국 최초의 조류 보호 구역 51곳이 여기에 들어 있었다.",
+  "theodore-roosevelt.interpretation.moment.3":
+    "그 혜택을 누릴 사람은 대부분 아직 태어나지도 않았다.",
   "theodore-roosevelt.achievement.1":
     "아버지가 마련해 준 운동 요법으로 심한 천식을 앓던 허약한 어린 시절의 몸을 스스로 단련해 극복했고, 대통령이 된 뒤에는 '불리 풀핏(연단의 힘)'을 활용해 트러스트 해체와 자연보전에 대한 여론을 형성하며 2억 3천만 에이커 이상의 땅을 보호했다.",
   "theodore-roosevelt.achievement.2":
@@ -21100,6 +21208,10 @@ export const EDITORIAL_KO: Record<string, string> = {
     "1559년 2월 하원은 새로 즉위한 여왕에게 결혼을 청했다. 엘리자베스는 훗날 대리석 비석에 한 여왕이 처녀로 살다 죽었다고 새겨진다면 그것으로 충분하다고 답했다.",
   "elizabeth-i.interpretation.moment.3":
     "즉위한 지 얼마 되지 않은 때였고, 의회는 방금 그 반대를 청한 참이었다.",
+  "elizabeth-i.moment.4":
+    "1588년 8월 스페인의 침공이 우려되던 때, 엘리자베스는 틸버리로 가서 병사들 앞에서 연설했다. 무장한 군중에게 자신을 맡기지 말라고 경고한 이들이 있었지만 그래도 왔다고 말했다.",
+  "elizabeth-i.interpretation.moment.4":
+    "위험을 숨기지 않고 말해, 연설의 일부로 삼았다.",
   "elizabeth-i.achievement.1":
     "의도적으로 온건하게 설계한 개신교-가톨릭 종교 정착안을 통해 44년간 잉글랜드 왕위를 지켰으며, 1588년 스페인 무적함대가 다가올 때 안전한 곳으로 피하는 대신 틸버리에서 직접 병사들 앞에 나서 연설했다.",
   "elizabeth-i.achievement.2":
@@ -21455,6 +21567,10 @@ export const EDITORIAL_KO: Record<string, string> = {
     "옥스퍼드 대학생이던 1909년 여름, 로런스는 십자군 성채를 연구하려고 83일 동안 오스만 제국령 시리아를 다녔다. 대부분 걸어서 1,700km가 넘는 길을 이동하며 성채를 스물다섯 곳 가까이 찾았고, 직접 본 것을 졸업 논문에 썼다.",
   "t-e-lawrence.interpretation.moment.3":
     "그의 논문은 직접 찾아가 눈으로 본 건축물에 바탕을 두었다.",
+  "t-e-lawrence.moment.4":
+    "1919년 크리스마스 무렵 로런스는 레딩역에서 기차를 갈아타다가 《지혜의 일곱 기둥》 원고 대부분을 잃어버렸다. 그는 책을 다시 썼다.",
+  "t-e-lawrence.interpretation.moment.4":
+    "오늘날 읽히는 책은 그가 처음부터 다시 시작했기에 남아 있다.",
   "t-e-lawrence.achievement.1":
     "통과가 불가능하다고 여겨지던 육로 사막 횡단을 통해 1917년 아카바 습격을 직접 계획하고 지휘했으며, 이는 영국 측과 아랍 측 기록 모두로 뒷받침된다.",
   "t-e-lawrence.achievement.2":
@@ -21476,6 +21592,10 @@ export const EDITORIAL_KO: Record<string, string> = {
     "처음 참정권을 요구한 지 40년이 넘었지만 그는 여전히 그 이유를 설득하고 있었다.",
   "elizabeth-cady-stanton.interpretation.achievement.2":
     "아직 이루지 못한 일을 기록으로 남기는 작업이었다.",
+  "elizabeth-cady-stanton.moment.4":
+    "1848년 세니커폴스 대회에서 스탠턴은 여성의 투표권을 요구하는 안을 내놓았다. 대회에서 가장 논란이 큰 안건이었고, 그의 남편도 이 생각을 지지하지 않았다.",
+  "elizabeth-cady-stanton.interpretation.moment.4":
+    "몇 해 지나지 않아 이 요구는 운동의 중심이 되었다.",
   "elizabeth-cady-stanton.achievement.1":
     "1848년 감정 선언문을 직접 작성했으며, 역사가들은 이 문서가 이후 수십 년간 신생 여성권리 운동의 핵심 논지를 구성하는 틀이 되었다고 평가한다.",
   "elizabeth-cady-stanton.achievement.2":

@@ -861,7 +861,11 @@ const seeds: PersonSeed[] = [
       licenseUrl: "https://commons.wikimedia.org/wiki/File:Bust_of_Yi_Sun-sin_01.jpg",
       attribution: "War Memorial of Korea (modern reconstruction — no contemporary depiction survives)",
     },
-    sources: [wiki("yisunsin", "Yi Sun-sin"), bio("yisunsin", "Nanjung Ilgi (War Diary of Yi Sun-sin)")],
+    sources: [
+      wiki("yisunsin", "Yi Sun-sin"), bio("yisunsin", "Nanjung Ilgi (War Diary of Yi Sun-sin)"),
+      { id: "src_yi_myeongnyang_wikipedia", kind: "wikipedia", title: "Battle of Myeongnyang", url: "https://en.wikipedia.org/wiki/Battle_of_Myeongnyang" },
+      { id: "src_yi_nanjung_ilgi_wikipedia", kind: "wikipedia", title: "Nanjung ilgi", url: "https://en.wikipedia.org/wiki/Nanjung_ilgi" },
+    ],
     rows: {
       curiosity: [68, 0.5, "i", "N"],
       analytical_rigor: [88, 0.82, "d", "A"],

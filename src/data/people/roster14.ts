@@ -211,6 +211,7 @@ const seeds: PersonSeed[] = [
     sources: [
       { id: "src_e1_starkey", kind: "biography", title: "David Starkey, Elizabeth: The Struggle for the Throne (2000)" }, { id: "src_e1_collected_works", kind: "archive", title: "Leah S. Marcus, Janel Mueller, Mary Beth Rose, eds., Elizabeth I: Collected Works — her own speeches, letters, and poems" }, { id: "src_e1_somerset", kind: "biography", title: "Anne Somerset, Elizabeth I (1991)" }, { id: "src_e1_wikipedia", kind: "wikipedia", title: "Elizabeth I", url: "https://en.wikipedia.org/wiki/Elizabeth_I" },
       { id: "src_elizabeth_hop_1559", kind: "institution", title: "The History of Parliament — Elizabeth I, the 'estate of marriage', and the 1559 Parliament", url: "https://historyofparliament.com/2021/03/23/elizabeth-i-the-estate-of-marriage-and-the-1559-parliament/" },
+      { id: "src_elizabeth_wikipedia", kind: "wikipedia", title: "Elizabeth I", url: "https://en.wikipedia.org/wiki/Elizabeth_I" },
     ],
     rows: {
       // Documented as fluent in multiple languages (Latin, French, Italian, some Greek) through a sustained humanist education continued by her own choice well past the point required of a monarch, corroborated by her tutor Roger Ascham's own surviving accounts of her study habits.
@@ -811,7 +812,10 @@ const seeds: PersonSeed[] = [
       attribution: "Pach Bros., New York — Library of Congress",
       
     },
-    sources: [{ id: "src_tr_morris_rise", kind: "biography", title: "Edmund Morris, The Rise of Theodore Roosevelt (1979)" }, { id: "src_tr_morris_tr", kind: "biography", title: "Edmund Morris, Theodore Rex (2001)" }, { id: "src_tr_autobiography", kind: "archive", title: "Theodore Roosevelt, An Autobiography (1913) — his own account, read critically alongside independent biography" }, { id: "src_tr_letters", kind: "archive", title: "Elting E. Morison, ed., The Letters of Theodore Roosevelt" }, { id: "src_tr_wikipedia", kind: "wikipedia", title: "Theodore Roosevelt", url: "https://en.wikipedia.org/wiki/Theodore_Roosevelt" }],
+    sources: [
+      { id: "src_tr_morris_rise", kind: "biography", title: "Edmund Morris, The Rise of Theodore Roosevelt (1979)" }, { id: "src_tr_morris_tr", kind: "biography", title: "Edmund Morris, Theodore Rex (2001)" }, { id: "src_tr_autobiography", kind: "archive", title: "Theodore Roosevelt, An Autobiography (1913) — his own account, read critically alongside independent biography" }, { id: "src_tr_letters", kind: "archive", title: "Elting E. Morison, ed., The Letters of Theodore Roosevelt" }, { id: "src_tr_wikipedia", kind: "wikipedia", title: "Theodore Roosevelt", url: "https://en.wikipedia.org/wiki/Theodore_Roosevelt" },
+      { id: "src_troosevelt_wikipedia", kind: "wikipedia", title: "Theodore Roosevelt", url: "https://en.wikipedia.org/wiki/Theodore_Roosevelt" },
+    ],
     rows: {
       // Kept detailed naturalist field journals from childhood through his final African and Amazon expeditions, personally collected and catalogued specimens for the Smithsonian, and authored serious ornithological notes alongside his political writing — a documented, lifelong pattern, not a single interest.
       curiosity: [85, 0.75, "d", "A"],
