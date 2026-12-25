@@ -128,7 +128,10 @@ const seeds: PersonSeed[] = [
       licenseUrl: "https://commons.wikimedia.org/wiki/File:Leonardo_self.jpg",
       attribution: "Leonardo da Vinci — Biblioteca Reale di Torino",
     },
-    sources: [wiki("davinci", "Leonardo da Vinci"), bio("davinci", "Walter Isaacson, Leonardo da Vinci (2017)")],
+    sources: [
+      wiki("davinci", "Leonardo da Vinci"), bio("davinci", "Walter Isaacson, Leonardo da Vinci (2017)"),
+      { id: "src_davinci_rct_water", kind: "institution", title: "Royal Collection Trust — Studies of water and a seated old man", url: "https://www.rct.uk/collection/exhibitions/leonardo-da-vinci-a-life-in-drawing/the-queens-gallery-palace-of/recto-studies-of-water-and-a-seated-old-man-verso-architectural-studies" },
+    ],
     doNotCopyKeys: ["dontcopy.davinci.unfinished_work"],
     rows: {
       curiosity: [97, 0.92, "d", "A"],
@@ -234,7 +237,11 @@ const seeds: PersonSeed[] = [
       licenseUrl: "https://commons.wikimedia.org/wiki/File:Marie_Curie,_portrait,_1900.jpg",
       attribution: "Collection Guy et Marie José Pallardy",
     },
-    sources: [wiki("curie", "Marie Curie"), bio("curie", "Susan Quinn, Marie Curie: A Life (1995)")],
+    sources: [
+      wiki("curie", "Marie Curie"), bio("curie", "Susan Quinn, Marie Curie: A Life (1995)"),
+      { id: "src_curie_aip_discover", kind: "institution", title: "American Institute of Physics — Marie Curie and the Science of Radioactivity", url: "https://history.aip.org/exhibits/curie/discover.htm" },
+      { id: "src_curie_1898_paper", kind: "archive", title: "Marie Curie, \"Rays emitted by compounds of uranium and of thorium\" (1898, translated)", url: "https://web.lemoyne.edu/giunta/EA/CURIEann.HTML" },
+    ],
     rows: {
       curiosity: [92, 0.85, "d", "A"],
       analytical_rigor: [94, 0.9, "d", "A"],
@@ -413,7 +420,11 @@ const seeds: PersonSeed[] = [
     impactDomains: ["scientific", "technological", "innovation"],
     tagIds: ["early_computing", "generalist", "self_taught"],
     archetypeIds: ["technical_innovator", "cross_disciplinary_generalist"],
-    sources: [wiki("lovelace", "Ada Lovelace"), bio("lovelace", "Betty Alexandra Toole, Ada, the Enchantress of Numbers (1992)")],
+    sources: [
+      wiki("lovelace", "Ada Lovelace"), bio("lovelace", "Betty Alexandra Toole, Ada, the Enchantress of Numbers (1992)"),
+      { id: "src_lovelace_letter_1843", kind: "archive", title: "Letter from Ada Lovelace to Charles Babbage, 10 July 1843 (TAPAS)", url: "https://tapas.neu.edu/node/3356" },
+      { id: "src_lovelace_note_g_wikipedia", kind: "wikipedia", title: "Note G", url: "https://en.wikipedia.org/wiki/Note_G" },
+    ],
     // Verified 2026-08 via a direct fetch of the Commons file page: Alfred
     // Edward Chalon's 1840 watercolor, held by the Science Museum, London
     // (accession 1995-0796). Public domain — faithful photographic
@@ -1123,6 +1134,8 @@ const seeds: PersonSeed[] = [
         title: "American Physical Society — \"January 23, 1952: Alan Turing's House Is Burglarized\"",
         url: "https://www.aps.org/apsnews/2014/01/alan-turing-house-burglarized",
       },
+      { id: "src_turing_copeland_codebreaker", kind: "archive", title: "AlanTuring.net — Alan Turing, Codebreaker (Copeland and Proudfoot)", url: "https://alanturing.net/turing_archive/pages/Reference%20Articles/codebreaker.html" },
+      { id: "src_turing_iwm_enigma", kind: "institution", title: "Imperial War Museums — How Alan Turing Cracked The Enigma Code", url: "https://www.iwm.org.uk/history/how-alan-turing-cracked-the-enigma-code" },
     ],
     // Verified 2026-08 via a direct fetch of the Commons file page: Elliott
     // & Fry studio photograph, dated 29 March 1951. Public domain (Creative

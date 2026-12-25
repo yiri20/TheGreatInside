@@ -166,7 +166,10 @@ const seeds: PersonSeed[] = [
       licenseUrl: "https://commons.wikimedia.org/wiki/File:Sir_CV_Raman.JPG",
       attribution: "Nobel Lectures, Physics 1922–1941, Elsevier Publishing Company, Amsterdam, 1965 — © The Nobel Foundation, 1930",
     },
-    sources: [{ id: "src_raman_wikipedia", kind: "wikipedia", title: "C. V. Raman", url: "https://en.wikipedia.org/wiki/C._V._Raman" }, { id: "src_raman_nobel", kind: "award_body", title: "The Nobel Prize — C.V. Raman, Physics 1930" }],
+    sources: [
+      { id: "src_raman_wikipedia", kind: "wikipedia", title: "C. V. Raman", url: "https://en.wikipedia.org/wiki/C._V._Raman" }, { id: "src_raman_nobel", kind: "award_body", title: "The Nobel Prize — C.V. Raman, Physics 1930" },
+      { id: "src_raman_aps", kind: "institution", title: "American Physical Society — This Month in Physics History: Raman scattering discovered", url: "https://www.aps.org/publications/apsnews/200902/physicshistory.cfm" },
+    ],
     rows: {
       // Documented to have pursued serious original physics research (on the physics of musical instruments) as a side interest while working full-time in the Indian Finance Department, before formally entering physics as a career — self-directed inquiry with no institutional requirement.
       curiosity: [84, 0.68, "d", "A"],
@@ -324,7 +327,10 @@ const seeds: PersonSeed[] = [
       licenseUrl: "https://commons.wikimedia.org/wiki/File:Katherine_Johnson_at_NASA,_in_1966.jpg",
       attribution: "NASA, 1966; restored by Adam Cuerden",
     },
-    sources: [{ id: "src_johnson_wikipedia", kind: "wikipedia", title: "Katherine Johnson", url: "https://en.wikipedia.org/wiki/Katherine_Johnson" }, { id: "src_johnson_nasa", kind: "institution", title: "NASA — Katherine Johnson biography and oral history" }, { id: "src_johnson_shetterly", kind: "biography", title: "Margot Lee Shetterly, Hidden Figures (2016)" }],
+    sources: [
+      { id: "src_johnson_wikipedia", kind: "wikipedia", title: "Katherine Johnson", url: "https://en.wikipedia.org/wiki/Katherine_Johnson" }, { id: "src_johnson_nasa", kind: "institution", title: "NASA — Katherine Johnson biography and oral history" }, { id: "src_johnson_shetterly", kind: "biography", title: "Margot Lee Shetterly, Hidden Figures (2016)" },
+      { id: "src_johnson_space_com", kind: "press", title: "Space.com — When Did John Glenn Ask for \"the Girl\" to Check the Numbers?", url: "https://www.space.com/35218-hidden-figures-when-did-john-glenn-ask-for-the-girl-to-check-the-numbers.html" },
+    ],
     rows: {
       // Hand-calculated the trajectory for Alan Shepard's 1961 flight and verified John Glenn's 1962 orbital trajectory by request of Glenn himself before he would fly — documented, specific, historically verified calculations with real mission consequences.
       analytical_rigor: [90, 0.75, "d", "A"],
@@ -405,7 +411,10 @@ const seeds: PersonSeed[] = [
       licenseUrl: "https://commons.wikimedia.org/wiki/File:Maimonides_crop1.jpg",
       attribution: "Modern statue (not a lifetime likeness)",
     },
-    sources: [{ id: "src_maimonides_wikipedia", kind: "wikipedia", title: "Maimonides", url: "https://en.wikipedia.org/wiki/Maimonides" }, { id: "src_maimonides_sep", kind: "institution", title: "Stanford Encyclopedia of Philosophy — Maimonides" }],
+    sources: [
+      { id: "src_maimonides_wikipedia", kind: "wikipedia", title: "Maimonides", url: "https://en.wikipedia.org/wiki/Maimonides" }, { id: "src_maimonides_sep", kind: "institution", title: "Stanford Encyclopedia of Philosophy — Maimonides" },
+      { id: "src_maimonides_stanford_text", kind: "institution", title: "Stanford University — Maimonides: life and works", url: "https://bartholomew.stanford.edu/authors/maimonidestext.html" },
+    ],
     rows: {
       // The Mishneh Torah systematically organizes the entire body of Jewish religious law into one coherent, topically structured code — a documented, unprecedented organizational undertaking directly observable in the surviving text.
       systems_abstraction: [88, 0.65, "d", "A"],

@@ -50,7 +50,10 @@ const seeds: PersonSeed[] = [
       licenseUrl: "https://commons.wikimedia.org/wiki/File:Aristotle_Altemps_Inv8575.jpg",
       attribution: "Roman marble bust (Palazzo Altemps), copy of a lost Greek bronze by Lysippos (c. 330 BCE); photograph by Jastrow, 2006",
     },
-    sources: [{ id: "src_aristotle_wikipedia", kind: "wikipedia", title: "Aristotle", url: "https://en.wikipedia.org/wiki/Aristotle" }, { id: "src_aristotle_sep", kind: "institution", title: "Stanford Encyclopedia of Philosophy — Aristotle" }, { id: "src_aristotle_corpus", kind: "archive", title: "The surviving Aristotelian corpus (Physics, Metaphysics, Nicomachean Ethics, Politics, Poetics, biological treatises)" }],
+    sources: [
+      { id: "src_aristotle_wikipedia", kind: "wikipedia", title: "Aristotle", url: "https://en.wikipedia.org/wiki/Aristotle" }, { id: "src_aristotle_sep", kind: "institution", title: "Stanford Encyclopedia of Philosophy — Aristotle" }, { id: "src_aristotle_corpus", kind: "archive", title: "The surviving Aristotelian corpus (Physics, Metaphysics, Nicomachean Ethics, Politics, Poetics, biological treatises)" },
+      { id: "src_aristotle_history_animals", kind: "archive", title: "Aristotle, History of Animals, Book VI (trans. D'Arcy Thompson)", url: "https://www.ellopos.net/elpenor/greek-texts/ancient-greece/aristotle/history-animals-b.asp?pg=47" },
+    ],
     rows: {
       // Developed comprehensive, internally cross-referenced systems spanning logic, physics, metaphysics, ethics, politics, and biology — a documented, unparalleled scope of systematic categorization directly observable in the surviving corpus itself.
       systems_abstraction: [92, 0.78, "d", "A"],

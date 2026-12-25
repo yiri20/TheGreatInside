@@ -1,13 +1,11 @@
-import { test, expect } from "@playwright/test";
+import { test, expect, type Page } from "@playwright/test";
 import {
   assertHeadingHierarchy,
   assertNoClippedElements,
   assertNoHorizontalOverflow,
   assertProseMeasureBounded,
-  assertSpotlightCardsConstrained,
   captureConsole,
   elementsAreSideBySide,
-  railIsSideBySide,
 } from "./utils/visualChecks";
 
 /**
@@ -96,13 +94,9 @@ const VIEWPORTS = [
 
 const LOCALES = ["en-US", "ko-KR"] as const;
 
-/** Spotlight-card selectors, by DOM position — Unexpected Match's PersonCard
- *  is always the first `.tgi-personcard` on the page (Closest Match uses
- *  `IdentityHero`, not `PersonCard`), Opposite Profile's is the second;
- *  Category/Top Matches' PersonCards come later and are NOT spotlight cards
- *  (multi-item grids, never hit the single-item-stretch bug). */
-const SPOTLIGHT_BASE_SELECTOR = ".tgi-personcard";
-const SPOTLIGHT_COUNT = 2;
+/** Everything folded away is closed: what a visitor sees before opening anything. */
+const openAll = (page: Page) =>
+  page.evaluate(() => document.querySelectorAll<HTMLDetailsElement>("main details").forEach((d) => (d.open = true)));
 
 for (const locale of LOCALES) {
   for (const viewport of VIEWPORTS) {
@@ -115,28 +109,20 @@ for (const locale of LOCALES) {
       });
       expect(response?.status(), "results page did not respond 200").toBe(200);
 
-      // Greatness identity/value present.
-      await expect(page.locator(".tgi-hero-score__value")).toBeVisible();
-      await expect(page.locator(".tgi-hero-score__value")).toHaveText(/\d+\s*\/\s*100/);
-
-      // Closest match present.
-      await expect(page.locator("h3.tgi-person-name").first()).toBeVisible();
+      // Closest match, and the Greatness Potential number further down.
+      await expect(page.locator("h2.tgi-person-name")).toBeVisible();
       await expect(page.locator(".tgi-personcard__match-value").first()).toBeVisible();
+      await expect(page.locator(".tgi-potential")).toHaveText(/\d+\s*\/\s*100/);
 
       await assertNoHorizontalOverflow(page);
       await assertProseMeasureBounded(page);
       const clipped = await assertNoClippedElements(page);
       expect(clipped, `clipped elements found: ${JSON.stringify(clipped)}`).toEqual([]);
-      await assertSpotlightCardsConstrained(page, SPOTLIGHT_BASE_SELECTOR, SPOTLIGHT_COUNT);
       await assertHeadingHierarchy(page);
 
-      // Wide composition only activates >=1280px; 1024 stays single-column.
-      const heroSideBySide = await railIsSideBySide(page, "section:has(.tgi-hero-score)");
-      if (viewport.width >= 1280) {
-        expect(heroSideBySide, `hero should be side-by-side at ${viewport.width}px`).toBe(true);
-      } else {
-        expect(heroSideBySide, `hero should be stacked at ${viewport.width}px`).toBe(false);
-      }
+      // The match and its reason share a row from 1024px and stack below it.
+      const matchSideBySide = await elementsAreSideBySide(page, ".tgi-match__who", ".tgi-match__why");
+      expect(matchSideBySide, `match layout at ${viewport.width}px`).toBe(viewport.width >= 1024);
 
       await page.screenshot({
         path: `test-artifacts/screenshots/results/${locale}/${viewport.name}.png`,
@@ -170,7 +156,7 @@ for (const locale of LOCALES) {
     await expect(placeholder).toBeVisible();
     await expect(placeholder).toHaveAttribute("aria-hidden", "true");
     await expect(placeholder).not.toHaveAttribute("aria-label");
-    await expect(page.locator("h3.tgi-person-name")).toBeVisible();
+    await expect(page.locator("h2.tgi-person-name")).toBeVisible();
 
     await assertNoHorizontalOverflow(page);
     expect(console_.errors).toEqual([]);
@@ -178,252 +164,117 @@ for (const locale of LOCALES) {
   });
 }
 
-test("SignInCta remains after Closest Match and before deeper sections (Phase 10C contract)", async ({ page }) => {
+test("saving is offered after everything about the match and before the rest (Phase 10C contract)", async ({ page }) => {
   await page.goto(`/en-US/results?r=${encodeURIComponent(FIXTURES.neutral)}`, { waitUntil: "networkidle" });
-  const positions = await page.evaluate(() => {
+  const at = await page.evaluate(() => {
     const body = document.body.innerText;
     return {
-      closestMatch: body.indexOf("Your Closest Great Match"),
-      signInOrSaved: Math.max(
-        body.indexOf("Sign in with Google"),
-        body.indexOf("Save your result"),
-        body.indexOf("Saved to your account"),
-      ),
-      unexpected: body.indexOf("Your Unexpected Match"),
+      match: body.indexOf("Your closest match"),
+      differ: body.indexOf("Where you part ways"),
+      save: Math.max(body.indexOf("Sign in with Google"), body.indexOf("Save your result"), body.indexOf("Saved to your account")),
+      pattern: body.indexOf("Your own pattern"),
     };
   });
-  expect(positions.closestMatch).toBeGreaterThan(0);
-  expect(positions.unexpected).toBeGreaterThan(0);
-  if (positions.signInOrSaved > 0) {
-    expect(positions.signInOrSaved, "SignInCta must appear after Closest Match").toBeGreaterThan(positions.closestMatch);
-    expect(positions.signInOrSaved, "SignInCta must appear before Unexpected Match").toBeLessThan(positions.unexpected);
+  expect(at.match).toBeGreaterThan(-1);
+  expect(at.differ).toBeGreaterThan(at.match);
+  expect(at.pattern).toBeGreaterThan(at.differ);
+  if (at.save > 0) {
+    expect(at.save).toBeGreaterThan(at.differ);
+    expect(at.save).toBeLessThan(at.pattern);
   }
 });
 
-test("#comparison anchor resolves and CTA/link integrity holds (en-US)", async ({ page }) => {
+test("links lead to the full comparison, the profile, a new quiz and all people (en-US)", async ({ page }) => {
   const console_ = captureConsole(page);
   await page.goto(`/en-US/results?r=${encodeURIComponent(FIXTURES.neutral)}`, { waitUntil: "networkidle" });
-
-  const comparisonLink = page.getByRole("link", { name: /full comparison/i });
-  await expect(comparisonLink).toHaveAttribute("href", "#comparison");
-  await comparisonLink.click();
   await expect(page.locator("#comparison")).toBeVisible();
 
   const viewProfile = page.getByRole("link", { name: /view profile/i }).first();
-  expect(await viewProfile.getAttribute("href")).toMatch(/^\/en-US\/people\//);
-
+  expect(await viewProfile.getAttribute("href")).toMatch(/^\/en-US\/people\/[^?]+\?why=match&trait=/);
   const retake = page.getByRole("link", { name: /retake/i });
   expect(await retake.getAttribute("href")).toBe("/en-US/quiz");
-
   const backToPeople = page.getByRole("link", { name: /all people|back to people/i });
   expect(await backToPeople.getAttribute("href")).toBe("/en-US/people");
 
+  await page.getByRole("link", { name: /full comparison/i }).click();
+  await page.waitForURL(/\/en-US\/compare\/[^?]+\?r=/);
+  await expect(page.getByRole("heading", { level: 1 })).toBeVisible();
   expect(console_.errors).toEqual([]);
   expect(console_.pageErrors).toEqual([]);
 });
 
-test("keyboard/DOM order: hero and comparison rails never reorder via CSS order (en-US, wide desktop)", async ({ page }) => {
-  await page.setViewportSize({ width: 1920, height: 1200 });
-  await page.goto(`/en-US/results?r=${encodeURIComponent(FIXTURES.advantagePresent)}`, { waitUntil: "networkidle" });
-
-  const rails = await page.locator(".tgi-rail").all();
-  expect(rails.length, "expected 2 Rail instances (hero, comparison You Both/Advantage)").toBe(2);
-
-  for (let i = 0; i < rails.length; i++) {
-    const order = await page.evaluate((idx) => {
-      const rail = document.querySelectorAll(".tgi-rail")[idx]!;
-      const all = Array.from(document.querySelectorAll("*"));
-      const primary = rail.querySelector(".tgi-rail__primary");
-      const secondary = rail.querySelector(".tgi-rail__secondary");
-      return { primary: primary ? all.indexOf(primary) : -1, secondary: secondary ? all.indexOf(secondary) : -1 };
-    }, i);
-    expect(order.primary).toBeGreaterThanOrEqual(0);
-    expect(order.secondary).toBeGreaterThanOrEqual(0);
-    expect(order.primary, `Rail #${i}: primary must precede secondary in DOM order`).toBeLessThan(order.secondary);
-  }
-});
-
 // -------------------------------------------------------- result-shape branches
-// Deliberately NOT the full 6x2 viewport/locale matrix per fixture — a
-// smaller, targeted set proves each branch without redundant coverage
-// already established by the neutral fixture's full matrix above.
-
-test("high-Greatness result renders correctly (en-US, 390 + 1920)", async ({ page }) => {
-  for (const width of [390, 1920]) {
-    await page.setViewportSize({ width, height: 1200 });
+for (const [name, token] of Object.entries({ ...FIXTURES, unexpectedAbsent: UNEXPECTED_ABSENT_TOKEN })) {
+  test(`story holds together for the "${name}" result`, async ({ page }) => {
     const console_ = captureConsole(page);
-    await page.goto(`/en-US/results?r=${encodeURIComponent(FIXTURES.high)}`, { waitUntil: "networkidle" });
-    await assertNoHorizontalOverflow(page);
-    await assertSpotlightCardsConstrained(page, SPOTLIGHT_BASE_SELECTOR, SPOTLIGHT_COUNT);
+    for (const [locale, width] of [["en-US", 390], ["ko-KR", 390], ["en-US", 1920]] as const) {
+      await page.setViewportSize({ width, height: 1200 });
+      await page.goto(`/${locale}/results?r=${encodeURIComponent(token)}`, { waitUntil: "networkidle" });
+      await assertNoHorizontalOverflow(page);
+      expect(await assertNoClippedElements(page)).toEqual([]);
+
+      // Chapters count up without gaps, and the total is the real one.
+      const chapters = await page.locator(".tgi-chapter__n").allTextContents();
+      const numbers = chapters.map((c) => c.match(/\d+/g)!.map(Number));
+      expect(numbers.map(([n]) => n)).toEqual(numbers.map((_, i) => i + 2));
+      expect(new Set(numbers.map(([, total]) => total))).toEqual(new Set([numbers.length + 1]));
+
+      // One trait is never shown as two discoveries. (Growth themes start from the difference on purpose.)
+      const labels = await page
+        .locator(".tgi-match [role=img][aria-label*=\". \"], .tgi-pair [role=img][aria-label*=\". \"], .tgi-pair [role=progressbar]")
+        .evaluateAll((els) => els.map((e) => e.getAttribute("aria-label")!.split(". ")[0]));
+      expect(labels.length).toBeGreaterThan(1);
+      expect(new Set(labels).size, JSON.stringify(labels)).toBe(labels.length);
+
+      // Every moment names its source.
+      for (const m of await page.locator(".tgi-moment").all()) await expect(m.locator(".tgi-moment__source").first()).not.toBeEmpty();
+      // No section heading stands over nothing.
+      for (const ch of await page.locator(".tgi-chapter").all()) expect((await ch.innerText()).length).toBeGreaterThan(60);
+    }
     expect(console_.errors).toEqual([]);
     expect(console_.pageErrors).toEqual([]);
-  }
-});
-
-test("no-dual-edged result: Signature renders alone, no empty second column (en-US, 1024/1280/1920)", async ({ page }) => {
-  for (const width of [1024, 1280, 1920]) {
-    await page.setViewportSize({ width, height: 1200 });
-    await page.goto(`/en-US/results?r=${encodeURIComponent(FIXTURES.lowNoDualEdged)}`, { waitUntil: "networkidle" });
-    await expect(page.getByRole("heading", { name: /Dual-Edged/i })).toHaveCount(0);
-    await expect(page.locator(".tgi-results-trait-pair")).toHaveCount(0);
-    await expect(page.getByRole("heading", { name: /Signature Trait/i })).toBeVisible();
-    await assertNoHorizontalOverflow(page);
-  }
-});
-
-test("mixed result: both Signature and Dual-Edged pair correctly at wide desktop (en-US, 1920)", async ({ page }) => {
-  await page.setViewportSize({ width: 1920, height: 1200 });
-  await page.goto(`/en-US/results?r=${encodeURIComponent(FIXTURES.mixed)}`, { waitUntil: "networkidle" });
-  const pairSideBySide = await elementsAreSideBySide(
-    page,
-    ".tgi-results-trait-pair > *:nth-child(1)",
-    ".tgi-results-trait-pair > *:nth-child(2)",
-  );
-  expect(pairSideBySide, "Signature and Dual-Edged should be side by side at 1920px").toBe(true);
-  await assertNoHorizontalOverflow(page);
-});
-
-test("mixed result: Signature/Dual-Edged stack below 1280px (en-US, 1024)", async ({ page }) => {
-  await page.setViewportSize({ width: 1024, height: 1200 });
-  await page.goto(`/en-US/results?r=${encodeURIComponent(FIXTURES.mixed)}`, { waitUntil: "networkidle" });
-  const pairSideBySide = await elementsAreSideBySide(
-    page,
-    ".tgi-results-trait-pair > *:nth-child(1)",
-    ".tgi-results-trait-pair > *:nth-child(2)",
-  );
-  expect(pairSideBySide, "Signature and Dual-Edged should be stacked below 1280px").toBe(false);
-});
-
-for (const locale of LOCALES) {
-  test(`advantage-present result: comparison rail activates and Unexpected-Match empty state renders (${locale}, 1920)`, async ({
-    page,
-  }) => {
-    await page.setViewportSize({ width: 1920, height: 1200 });
-    const console_ = captureConsole(page);
-    await page.goto(`/${locale}/results?r=${encodeURIComponent(FIXTURES.advantagePresent)}`, { waitUntil: "networkidle" });
-
-    const comparisonRailSideBySide = await railIsSideBySide(page, "#comparison");
-    expect(comparisonRailSideBySide, "You Both / Advantage should be side by side at 1920px").toBe(true);
-
-    await assertNoHorizontalOverflow(page);
-    await assertSpotlightCardsConstrained(page, SPOTLIGHT_BASE_SELECTOR, SPOTLIGHT_COUNT);
-    const clipped = await assertNoClippedElements(page);
-    expect(clipped).toEqual([]);
-    expect(console_.errors).toEqual([]);
-    expect(console_.pageErrors).toEqual([]);
-
-    await page.screenshot({
-      path: `test-artifacts/screenshots/results/${locale}/advantage-present-1920.png`,
-      fullPage: true,
-    });
   });
 }
 
-test("advantage-present result: comparison rail stacks below 1280px (en-US, 1024)", async ({ page }) => {
-  await page.setViewportSize({ width: 1024, height: 1200 });
-  await page.goto(`/en-US/results?r=${encodeURIComponent(FIXTURES.advantagePresent)}`, { waitUntil: "networkidle" });
-  const comparisonRailSideBySide = await railIsSideBySide(page, "#comparison");
-  expect(comparisonRailSideBySide, "You Both / Advantage should be stacked below 1280px").toBe(false);
-});
+for (const locale of LOCALES) {
+  test(`a phone visitor is not flooded: length, words and percentages (${locale})`, async ({ page }) => {
+    await page.setViewportSize({ width: 390, height: 844 });
+    for (const token of [FIXTURES.neutral, FIXTURES.advantagePresent, UNEXPECTED_ABSENT_TOKEN]) {
+      await page.goto(`/${locale}/results?r=${encodeURIComponent(token)}`, { waitUntil: "networkidle" });
+      const seen = await page.evaluate(() => {
+        const main = document.querySelector("main")!;
+        // Only someone opening a shared link sees this notice, not the person who took the quiz.
+        document.querySelector(".tgi-shared-notice")?.remove();
+        const text = main.innerText;
+        return { screens: main.getBoundingClientRect().height / 844, words: text.split(/\s+/).length, percentages: (text.match(/\d+%/g) ?? []).length };
+      });
+      expect(seen.screens, JSON.stringify(seen)).toBeLessThanOrEqual(7.5);
+      expect(seen.words, JSON.stringify(seen)).toBeLessThanOrEqual(450);
+      expect(seen.percentages, JSON.stringify(seen)).toBeLessThanOrEqual(5);
+    }
+  });
+}
 
-test("no-advantage result: no empty rail is created in the comparison section (en-US, 1920)", async ({ page }) => {
-  await page.setViewportSize({ width: 1920, height: 1200 });
+test("folded parts open with the keyboard and hold their content", async ({ page }) => {
   await page.goto(`/en-US/results?r=${encodeURIComponent(FIXTURES.neutral)}`, { waitUntil: "networkidle" });
-  await expect(page.getByRole("heading", { name: /Your Advantage|Bring Something Different/i })).toHaveCount(0);
-  // The comparison section's Rail should not exist at all when there's
-  // nothing to pair with You Both — only the hero Rail should be present.
-  const railCount = await page.locator(".tgi-rail").count();
-  expect(railCount, "only the hero Rail should exist when Advantage is absent").toBe(1);
+  const folds = page.locator("main details.tgi-fold");
+  expect(await folds.count()).toBeGreaterThanOrEqual(5);
+  for (const fold of await folds.all()) {
+    await expect(fold).not.toHaveAttribute("open");
+    await fold.locator("> summary").focus();
+    await page.keyboard.press("Enter");
+    await expect(fold).toHaveAttribute("open");
+    await expect(fold.locator("> .tgi-details-body")).toBeVisible();
+    expect((await fold.locator("> summary").boundingBox())!.height).toBeGreaterThanOrEqual(44);
+  }
+  // All 34 traits stay available.
+  await expect(folds.first().locator("[role=progressbar]")).toHaveCount(34);
 });
 
 test("invalid/missing token still renders the explicit invalid state, not a crash (en-US)", async ({ page }) => {
   const console_ = captureConsole(page);
   await page.goto("/en-US/results", { waitUntil: "networkidle" });
   await expect(page.getByRole("heading", { level: 1 })).toBeVisible();
-  expect(console_.errors).toEqual([]);
-  expect(console_.pageErrors).toEqual([]);
-});
-
-// ------------------------------------------- follow-up: spotlight pairing
-// Unexpected Match + Opposite Profile pair into one editorial row at
-// >=1280px when both are real matches; when Unexpected has no real match,
-// Opposite Profile must remain a standalone spotlight, never paired with
-// the empty-state message.
-
-for (const locale of LOCALES) {
-  test(`spotlight pair (both present) is side by side at >=1280px (${locale})`, async ({ page }) => {
-    const console_ = captureConsole(page);
-    await page.setViewportSize({ width: 1920, height: 1200 });
-    await page.goto(`/${locale}/results?r=${encodeURIComponent(FIXTURES.neutral)}`, { waitUntil: "networkidle" });
-
-    const sideBySide = await elementsAreSideBySide(
-      page,
-      ".tgi-results-spotlight-pair > *:nth-child(1)",
-      ".tgi-results-spotlight-pair > *:nth-child(2)",
-    );
-    expect(sideBySide, "Unexpected Match and Opposite Profile should be side by side at 1920px").toBe(true);
-
-    // Neither card is stretched — both stay at their capped ~24rem width,
-    // never filling a wider grid column (the defect this pairing must not
-    // reintroduce).
-    await assertSpotlightCardsConstrained(page, ".tgi-personcard", 2);
-    await assertNoHorizontalOverflow(page);
-    const clipped = await assertNoClippedElements(page);
-    expect(clipped).toEqual([]);
-
-    await page.screenshot({
-      path: `test-artifacts/screenshots/results/${locale}/spotlight-pair-1920.png`,
-      fullPage: true,
-    });
-
-    expect(console_.errors).toEqual([]);
-    expect(console_.pageErrors).toEqual([]);
-  });
-}
-
-test("spotlight pair stacks below 1280px, DOM order unchanged (en-US, 1024)", async ({ page }) => {
-  await page.setViewportSize({ width: 1024, height: 1200 });
-  await page.goto(`/en-US/results?r=${encodeURIComponent(FIXTURES.neutral)}`, { waitUntil: "networkidle" });
-
-  const sideBySide = await elementsAreSideBySide(
-    page,
-    ".tgi-results-spotlight-pair > *:nth-child(1)",
-    ".tgi-results-spotlight-pair > *:nth-child(2)",
-  );
-  expect(sideBySide, "should be stacked below 1280px").toBe(false);
-
-  // Unexpected Match's heading must still precede Opposite Profile's in
-  // both DOM order and visual (top-to-bottom) order — no CSS `order` trick.
-  const order = await page.evaluate(() => {
-    const all = Array.from(document.querySelectorAll("*"));
-    const headings = Array.from(document.querySelectorAll("h2")).filter(
-      (h) => h.textContent?.includes("Unexpected Match") || h.textContent?.includes("Opposite Profile"),
-    );
-    return headings.map((h) => ({ text: h.textContent, index: all.indexOf(h) }));
-  });
-  expect(order[0]?.text).toContain("Unexpected Match");
-  expect(order[1]?.text).toContain("Opposite Profile");
-  expect(order[0]!.index).toBeLessThan(order[1]!.index);
-});
-
-test("unexpected-absent: Opposite Profile remains a standalone spotlight, not paired (en-US, 1920)", async ({ page }) => {
-  const console_ = captureConsole(page);
-  await page.setViewportSize({ width: 1920, height: 1200 });
-  await page.goto(`/en-US/results?r=${encodeURIComponent(UNEXPECTED_ABSENT_TOKEN)}`, { waitUntil: "networkidle" });
-
-  const pairCount = await page.locator(".tgi-results-spotlight-pair").count();
-  expect(pairCount, "must not pair the empty-state Unexpected Match with Opposite Profile").toBe(0);
-
-  await expect(page.getByRole("heading", { name: /Unexpected Match/i })).toBeVisible();
-  await expect(page.getByRole("heading", { name: /Opposite Profile/i })).toBeVisible();
-  await assertSpotlightCardsConstrained(page, ".tgi-personcard", 1);
-  await assertNoHorizontalOverflow(page);
-
-  await page.screenshot({
-    path: "test-artifacts/screenshots/results/en-US/spotlight-unexpected-absent-1920.png",
-    fullPage: true,
-  });
-
   expect(console_.errors).toEqual([]);
   expect(console_.pageErrors).toEqual([]);
 });
@@ -440,6 +291,7 @@ for (const locale of LOCALES) {
     await page.setViewportSize({ width: 390, height: 1200 });
     await page.goto(`/${locale}/results?r=${encodeURIComponent(FIXTURES.neutral)}`, { waitUntil: "networkidle" });
 
+    await openAll(page);
     const grids = page.locator(".tgi-results-discovery-grid");
     await expect(grids).toHaveCount(2);
 
@@ -496,20 +348,10 @@ for (const locale of LOCALES) {
 test("discovery grids: 768px keeps the original auto-fit behavior (regression check)", async ({ page }) => {
   await page.setViewportSize({ width: 768, height: 1200 });
   await page.goto(`/en-US/results?r=${encodeURIComponent(FIXTURES.neutral)}`, { waitUntil: "networkidle" });
+  await openAll(page);
   const columns = await page
     .locator(".tgi-results-discovery-grid")
     .first()
     .evaluate((el) => getComputedStyle(el).gridTemplateColumns.trim().split(/\s+/).length);
   expect(columns, "768px should NOT use the 2-column mobile override").toBeGreaterThan(2);
-});
-
-test("mobile-390 page height materially improved for the neutral fixture (regression guard)", async ({ page }) => {
-  await page.setViewportSize({ width: 390, height: 1200 });
-  await page.goto(`/en-US/results?r=${encodeURIComponent(FIXTURES.neutral)}`, { waitUntil: "networkidle" });
-  const pageHeight = await page.evaluate(() => document.documentElement.scrollHeight);
-  // Measured baseline before this follow-up was 13242px; after was 8603px.
-  // A generous guard (not a pixel-exact pin, since content/fonts may shift
-  // slightly) that fails loudly if the compact grid regresses back toward
-  // the old single-column height.
-  expect(pageHeight, `page height ${pageHeight}px suggests the compact grid regressed`).toBeLessThan(10000);
 });

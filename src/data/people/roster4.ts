@@ -753,7 +753,10 @@ const seeds: PersonSeed[] = [
       licenseUrl: "https://commons.wikimedia.org/wiki/File:Niels_Bohr_-_LOC_-_ggbain_-_35303.jpg",
       attribution: "Bain News Service, c. 1910 — George Grantham Bain Collection, Library of Congress Prints and Photographs Division",
     },
-    sources: [{ id: "src_bohr_wikipedia", kind: "wikipedia", title: "Niels Bohr", url: "https://en.wikipedia.org/wiki/Niels_Bohr" }, { id: "src_bohr_nobel", kind: "award_body", title: "The Nobel Prize — Niels Bohr, Physics 1922" }, { id: "src_bohr_pais", kind: "biography", title: "Abraham Pais, Niels Bohr's Times (1991)" }],
+    sources: [
+      { id: "src_bohr_wikipedia", kind: "wikipedia", title: "Niels Bohr", url: "https://en.wikipedia.org/wiki/Niels_Bohr" }, { id: "src_bohr_nobel", kind: "award_body", title: "The Nobel Prize — Niels Bohr, Physics 1922" }, { id: "src_bohr_pais", kind: "biography", title: "Abraham Pais, Niels Bohr's Times (1991)" },
+      { id: "src_bohr_photon_box", kind: "archive", title: "H. Nikolic, \"EPR before EPR: a 1930 Einstein-Bohr thought experiment revisited\" (2012)", url: "https://arxiv.org/abs/1203.1139" },
+    ],
     rows: {
       // The Bohr model of the atom and the later Copenhagen interpretation of quantum mechanics required building a coherent conceptual framework that reconciled classical and quantum phenomena, documented via his Nobel-cited work and Pais's detailed intellectual biography.
       systems_abstraction: [88, 0.72, "d", "A"],

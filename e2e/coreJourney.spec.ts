@@ -37,7 +37,7 @@ async function finishQuiz(page: Page, locale: string): Promise<string> {
     );
     if (new URL(page.url()).pathname.endsWith("/results")) break;
   }
-  await expect(page.locator("#explore")).toBeVisible();
+  await expect(page.locator("main .tgi-match").first()).toBeVisible();
   return new URL(page.url()).searchParams.get("r")!;
 }
 
@@ -166,16 +166,8 @@ for (const locale of LOCALES) {
       return box.y + box.height + (await page.evaluate(() => window.scrollY));
     };
     const match = await bottom("main .tgi-personcard__match-value");
-    expect(await bottom("main h3.tgi-person-name")).toBeLessThan(match);
+    expect(await bottom("main h2.tgi-person-name")).toBeLessThan(match);
     expect(match).toBeLessThan(812);
-    expect(await bottom(".tgi-hero-score__value")).toBeGreaterThan(match);
+    expect(await bottom(".tgi-potential")).toBeGreaterThan(match);
   });
 }
-
-test("Greatness Potential lines up with the match above it on a tablet", async ({ page }) => {
-  await page.setViewportSize({ width: 1024, height: 1200 });
-  await page.goto(`/en-US/results?r=${MINE}`);
-  const title = (await page.getByRole("heading", { level: 1 }).boundingBox())!;
-  const score = (await page.getByRole("heading", { level: 2, name: "Greatness Potential" }).boundingBox())!;
-  expect(Math.abs(score.x - title.x)).toBeLessThan(2);
-});

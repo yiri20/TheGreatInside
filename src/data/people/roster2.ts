@@ -118,6 +118,7 @@ const seeds: PersonSeed[] = [
         title: "Symphony No. 41 (Mozart)",
         url: "https://en.wikipedia.org/wiki/Symphony_No._41_(Mozart)",
       },
+      { id: "src_mozart_linz_wikipedia", kind: "wikipedia", title: "Symphony No. 36 (Mozart)", url: "https://en.wikipedia.org/wiki/Symphony_No._36_(Mozart)" },
     ],
     rows: {
       curiosity: [78, 0.6, "s", "N"],
@@ -343,7 +344,11 @@ const seeds: PersonSeed[] = [
     impactDomains: ["historical", "social"],
     tagIds: ["leader", "reconciliation", "endured_imprisonment"],
     archetypeIds: ["organizational_leader", "social_influencer"],
-    sources: [wiki("mandela", "Nelson Mandela"), bio("mandela", "Nelson Mandela, Long Walk to Freedom (1994)")],
+    sources: [
+      wiki("mandela", "Nelson Mandela"), bio("mandela", "Nelson Mandela, Long Walk to Freedom (1994)"),
+      { id: "src_mandela_foundation_1985", kind: "institution", title: "Nelson Mandela Foundation — 25 years since Nelson Mandela rejected PW Botha's offer", url: "https://nelsonmandela.org/news/entry/foundation-marks-25-years-since-nelson-mandela-rejected-pw-bothas-offer-of-" },
+      { id: "src_mandela_rivonia_speech_wikipedia", kind: "wikipedia", title: "I Am Prepared to Die", url: "https://en.wikipedia.org/wiki/I_Am_Prepared_to_Die" },
+    ],
     // Verified 2026-08 via a direct fetch of the Commons file page:
     // originally sourced from Flickr (South Africa The Good News), dated
     // 13 May 2008, verified by a Commons administrator in 2010. Licensed
@@ -584,7 +589,10 @@ const seeds: PersonSeed[] = [
     //     legacy -- moved into this profile's Legacy synthesis, not kept
     //     as a Complexity item (a prior draft of this profile had
     //     mis-categorized it as one; corrected here).
-    sources: [wiki("confucius", "Confucius"), bio("confucius", "The Analects (compiled by disciples)")],
+    sources: [
+      wiki("confucius", "Confucius"), bio("confucius", "The Analects (compiled by disciples)"),
+      { id: "src_confucius_analects_legge", kind: "archive", title: "The Analects of Confucius, Book VII (trans. James Legge, Project Gutenberg)", url: "https://www.gutenberg.org/cache/epub/3330/pg3330.html" },
+    ],
     rows: {
       curiosity: [68, 0.6, "s", "N"],
       analytical_rigor: [62, 0.55, "s", "N"],
@@ -1185,7 +1193,12 @@ const seeds: PersonSeed[] = [
     impactDomains: ["scientific", "medical"],
     tagIds: ["specialist", "detail_oriented"],
     archetypeIds: ["scientific_explorer", "scholarly_specialist"],
-    sources: [wiki("rfranklin", "Rosalind Franklin"), bio("rfranklin", "Brenda Maddox, Rosalind Franklin: The Dark Lady of DNA (2002)")],
+    sources: [
+      wiki("rfranklin", "Rosalind Franklin"), bio("rfranklin", "Brenda Maddox, Rosalind Franklin: The Dark Lady of DNA (2002)"),
+      { id: "src_rfranklin_carbon_paper", kind: "archive", title: "National Library of Medicine — Franklin, \"Crystallite Growth in Graphitizing and Non-Graphitizing Carbons\" (1951)", url: "https://profiles.nlm.nih.gov/spotlight/kr/catalog/nlm:nlmuid-101584586X81-doc" },
+      { id: "src_rfranklin_nlm_viruses", kind: "archive", title: "National Library of Medicine — Envisioning Viruses: Birkbeck College, London, 1953-1958", url: "https://profiles.nlm.nih.gov/spotlight/kr/feature/viruses" },
+      { id: "src_rfranklin_nlm_dna", kind: "archive", title: "National Library of Medicine — The DNA Riddle: King's College, London, 1951-1953", url: "https://profiles.nlm.nih.gov/spotlight/kr/feature/dna" },
+    ],
     // Verified 2026-08 via a direct fetch of the Commons file page: MRC
     // Laboratory of Molecular Biology, from Jennifer Glynn's personal
     // collection, dated 1955. Licensed CC BY-SA 4.0 — reuse permitted with
@@ -1289,6 +1302,7 @@ const seeds: PersonSeed[] = [
         title: "Jane Goodall Institute — \"Dr. Jane Goodall's Passing\"",
         url: "https://janegoodall.org/remembering-jane/",
       },
+      { id: "src_goodall_gombe_review", kind: "archive", title: "Research at Gombe, 1960 onward — review article (PubMed Central)", url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC7743041/" },
     ],
     // Verified 2026-08 via a direct fetch of the Commons file page: a U.S.
     // Department of State photograph, dated 27 October 2015. Public domain
@@ -1671,7 +1685,10 @@ const seeds: PersonSeed[] = [
       licenseUrl: "https://commons.wikimedia.org/wiki/File:Wangari_Maathai,_2006_(cropped).jpg",
       attribution: "Antônio Cruz/Agência Brasil",
     },
-    sources: [wiki("maathai", "Wangari Maathai")],
+    sources: [
+      wiki("maathai", "Wangari Maathai"),
+      { id: "src_maathai_yes_magazine", kind: "press", title: "YES! Magazine — The Green Belt Movement: The Story of Wangari Maathai", url: "https://www.yesmagazine.org/issue/media/2005/03/26/the-green-belt-movement-the-story-of-wangari-maathai" },
+    ],
     rows: {
       curiosity: [70, 0.55, "s", "N"],
       analytical_rigor: [72, 0.55, "s", "N"],
@@ -2532,6 +2549,8 @@ const seeds: PersonSeed[] = [
       bio("bfranklin", "Walter Isaacson, Benjamin Franklin: An American Life (2003)"),
       wiki("bfranklin_kite", "Kite experiment"),
       wiki("bfranklin_treaty", "Treaty of Alliance (1778)"),
+      { id: "src_bfranklin_autobiography", kind: "archive", title: "Benjamin Franklin, Autobiography (Project Gutenberg)", url: "https://www.gutenberg.org/cache/epub/148/pg148-images.html" },
+      { id: "src_bfranklin_founders_1747", kind: "archive", title: "Founders Online — Benjamin Franklin to Peter Collinson, 28 July 1747", url: "https://founders.archives.gov/documents/Franklin/01-03-02-0072" },
     ],
     // Verified 2026-08 via a direct fetch of the Commons file page: Joseph-
     // Siffred Duplessis's c. 1785 oil portrait. Public domain (published

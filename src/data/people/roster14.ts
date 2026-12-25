@@ -51,7 +51,10 @@ const seeds: PersonSeed[] = [
       attribution: "Alexander Gardner (attributed), Library of Congress",
       
     },
-    sources: [{ id: "src_al_herndon", kind: "biography", title: "William H. Herndon & Jesse W. Weik, Herndon's Lincoln (1889) — Lincoln's own law partner's firsthand account of his temperament, self-education, and law practice" }, { id: "src_al_goodwin", kind: "biography", title: "Doris Kearns Goodwin, Team of Rivals: The Political Genius of Abraham Lincoln (2005) — cabinet formation and wartime decision-making, drawn from diaries/letters of Seward, Chase, Welles, Stanton" }, { id: "src_al_donald", kind: "biography", title: "David Herbert Donald, Lincoln (1995)" }, { id: "src_al_collected_works", kind: "archive", title: "Roy P. Basler, ed., The Collected Works of Abraham Lincoln — Lincoln's own letters, speeches, and public documents" }, { id: "src_al_wikipedia", kind: "wikipedia", title: "Abraham Lincoln", url: "https://en.wikipedia.org/wiki/Abraham_Lincoln" }],
+    sources: [
+      { id: "src_al_herndon", kind: "biography", title: "William H. Herndon & Jesse W. Weik, Herndon's Lincoln (1889) — Lincoln's own law partner's firsthand account of his temperament, self-education, and law practice" }, { id: "src_al_goodwin", kind: "biography", title: "Doris Kearns Goodwin, Team of Rivals: The Political Genius of Abraham Lincoln (2005) — cabinet formation and wartime decision-making, drawn from diaries/letters of Seward, Chase, Welles, Stanton" }, { id: "src_al_donald", kind: "biography", title: "David Herbert Donald, Lincoln (1995)" }, { id: "src_al_collected_works", kind: "archive", title: "Roy P. Basler, ed., The Collected Works of Abraham Lincoln — Lincoln's own letters, speeches, and public documents" }, { id: "src_al_wikipedia", kind: "wikipedia", title: "Abraham Lincoln", url: "https://en.wikipedia.org/wiki/Abraham_Lincoln" },
+      { id: "src_lincoln_1864_interview", kind: "archive", title: "Lincoln in conversation with Wisconsin politicians, August 1864 (Project MUSE excerpt)", url: "https://muse.jhu.edu/books/9780823248117/9780823248117-147.pdf" },
+    ],
     rows: {
       // Documented sustained self-education with almost no formal schooling — borrowed and re-read a small set of books (the Bible, Aesop, Weems's Washington, Shakespeare), and as an adult took up Euclid's geometry specifically to sharpen his own reasoning, per his own account and Herndon's firsthand record.
       curiosity: [78, 0.72, "d", "A"],
@@ -202,7 +205,10 @@ const seeds: PersonSeed[] = [
       kind: "historical_depiction",
       
     },
-    sources: [{ id: "src_e1_starkey", kind: "biography", title: "David Starkey, Elizabeth: The Struggle for the Throne (2000)" }, { id: "src_e1_collected_works", kind: "archive", title: "Leah S. Marcus, Janel Mueller, Mary Beth Rose, eds., Elizabeth I: Collected Works — her own speeches, letters, and poems" }, { id: "src_e1_somerset", kind: "biography", title: "Anne Somerset, Elizabeth I (1991)" }, { id: "src_e1_wikipedia", kind: "wikipedia", title: "Elizabeth I", url: "https://en.wikipedia.org/wiki/Elizabeth_I" }],
+    sources: [
+      { id: "src_e1_starkey", kind: "biography", title: "David Starkey, Elizabeth: The Struggle for the Throne (2000)" }, { id: "src_e1_collected_works", kind: "archive", title: "Leah S. Marcus, Janel Mueller, Mary Beth Rose, eds., Elizabeth I: Collected Works — her own speeches, letters, and poems" }, { id: "src_e1_somerset", kind: "biography", title: "Anne Somerset, Elizabeth I (1991)" }, { id: "src_e1_wikipedia", kind: "wikipedia", title: "Elizabeth I", url: "https://en.wikipedia.org/wiki/Elizabeth_I" },
+      { id: "src_elizabeth_hop_1559", kind: "institution", title: "The History of Parliament — Elizabeth I, the 'estate of marriage', and the 1559 Parliament", url: "https://historyofparliament.com/2021/03/23/elizabeth-i-the-estate-of-marriage-and-the-1559-parliament/" },
+    ],
     rows: {
       // Documented as fluent in multiple languages (Latin, French, Italian, some Greek) through a sustained humanist education continued by her own choice well past the point required of a monarch, corroborated by her tutor Roger Ascham's own surviving accounts of her study habits.
       curiosity: [68, 0.55, "s", "A"],

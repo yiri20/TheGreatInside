@@ -24,6 +24,16 @@ import type { Locale } from "../types.js";
 
 export const EDITORIAL_EN: Record<string, string> = {
   /* ---------------------------------------------------------- da Vinci */
+  "leonardo-da-vinci.moment.3":
+    "Around 1512, beside drawings of water swirling past obstacles, Leonardo noted that the moving surface of water behaves like hair: one motion follows the main flow, the other forms the curls.",
+  "leonardo-da-vinci.interpretation.moment.3":
+    "He was looking for one pattern beneath two things that seem to have nothing in common.",
+  "leonardo-da-vinci.interpretation.moment.2":
+    "Getting it right seems to have mattered more than handing it over, which is not what the buyer had paid for.",
+  "leonardo-da-vinci.interpretation.achievement.2":
+    "Working out a new way to soften an edge is consistent with someone who invents a method when the known ones fall short.",
+  "leonardo-da-vinci.interpretation.achievement.3":
+    "Where others relied on old books, he looked for himself and drew what he found.",
   "leonardo-da-vinci.achievement.1":
     "Left behind thousands of notebook pages combining anatomical dissection studies, engineering designs, and observations of water and flight — most never published or seen by anyone else in his lifetime.",
   "leonardo-da-vinci.achievement.2":
@@ -49,6 +59,12 @@ export const EDITORIAL_EN: Record<string, string> = {
   "leonardo-da-vinci.life_arc.6": "Died at Clos Lucé, near Amboise.",
 
   /* ----------------------------------------------------------- M. Curie */
+  "marie-curie.moment.3":
+    "In 1898 Curie found two uranium ores to be far more radioactive than uranium itself. To learn why, she made one of the minerals artificially. The pure version showed nothing unusual, which pointed to an unknown element in the natural ore.",
+  "marie-curie.interpretation.moment.3":
+    "One well-chosen test ruled out the simpler explanation before years of hard labour began.",
+  "marie-curie.interpretation.achievement.3":
+    "The equipment existed in hospitals; she found a way to bring it to where it was needed.",
   "marie-curie.achievement.1":
     "The first person to win Nobel Prizes in two different sciences — Physics in 1903 and Chemistry in 1911 — for work that named and established the field of radioactivity.",
   "marie-curie.achievement.2":
@@ -73,6 +89,10 @@ export const EDITORIAL_EN: Record<string, string> = {
   "marie-curie.life_arc.6": "Died.",
 
   /* ---------------------------------------------------------- A. Lovelace */
+  "ada-lovelace.moment.3":
+    "In July 1843, while finishing her Notes, Lovelace wrote to Babbage that she was working very hard for him, and proposed adding an example that used Bernoulli's numbers. She also found an error in his work on it.",
+  "ada-lovelace.interpretation.moment.3":
+    "The best-known part of the Notes was extra work she asked for herself.",
   "ada-lovelace.achievement.1":
     "Her 1843 \"Notes\" on Charles Babbage's proposed Analytical Engine include what is widely considered the first published algorithm written for a machine — a method for computing Bernoulli numbers.",
   "ada-lovelace.achievement.2":
@@ -137,6 +157,16 @@ export const EDITORIAL_EN: Record<string, string> = {
   "frida-kahlo.life_arc.5": "Died.",
 
   /* --------------------------------------------------------- N. Mandela */
+  "nelson-mandela.moment.3":
+    "In early 1985, after more than twenty years in prison, Mandela was offered release if he would reject violence as a political weapon. He refused, and on 10 February his daughter Zindzi read his answer to a crowd in Soweto.",
+  "nelson-mandela.interpretation.moment.3":
+    "The way out was open, on terms he would not accept; he stayed five more years.",
+  "nelson-mandela.moment.4":
+    "On trial in April 1964 and facing a possible death sentence, Mandela spoke from the dock for about three hours. His lawyers urged him to leave out the ending; he kept it, calling a free and equal society an ideal he was prepared to die for.",
+  "nelson-mandela.interpretation.moment.4":
+    "What the speech was for mattered more to him than what it might cost.",
+  "nelson-mandela.interpretation.achievement.2":
+    "Leading here meant holding a country to a slower and less popular path.",
   "nelson-mandela.achievement.1":
     "Led the anti-apartheid movement, was imprisoned for 27 years — most of it on Robben Island — and became South Africa's first Black president in 1994 following a negotiated end to apartheid.",
   "nelson-mandela.achievement.2":
@@ -160,6 +190,10 @@ export const EDITORIAL_EN: Record<string, string> = {
   "nelson-mandela.life_arc.6": "Died.",
 
   /* ---------------------------------------------------------- Einstein */
+  "albert-einstein.interpretation.moment.1":
+    "It is his own memory of childhood, told much later, and it is the question he chose to remember.",
+  "albert-einstein.interpretation.achievement.1":
+    "Four separate problems got new answers in one year, from someone outside the universities.",
   "albert-einstein.achievement.1":
     "In 1905 — his \"miracle year\" — published four separate groundbreaking papers (special relativity, the photoelectric effect, Brownian motion, and mass–energy equivalence) in his own time while working full-time as a Swiss patent clerk, outside any university position.",
   "albert-einstein.achievement.2":
@@ -304,6 +338,8 @@ export const EDITORIAL_EN: Record<string, string> = {
     "This helps explain the profile's need for autonomy score: choosing an unprecedented formal title over continuing to exercise the same real power through an existing, more conventional role.",
 
   /* ------------------------------------------------------------ Averroes */
+  "averroes.interpretation.achievement.2":
+    "He answered the critic's own argument instead of setting it aside.",
   "averroes.achievement.1":
     "Produced systematic short, middle, and long commentaries on nearly the entire surviving corpus of Aristotle over roughly three decades — a body of work that later shaped how Aristotle was read in medieval Europe as much as in the Islamic world.",
   "averroes.achievement.2":
@@ -368,6 +404,10 @@ export const EDITORIAL_EN: Record<string, string> = {
     "This tracks the profile's discipline score: a documented commitment to formal legal process even against a defeated adversary and even under pressure to act faster.",
 
   /* ------------------------------------------------------ E. Shackleton */
+  "ernest-shackleton.moment.3":
+    "On the open-boat journey to Elephant Island in 1916, Shackleton gave his mittens to the photographer Frank Hurley, who had lost his own. Shackleton's fingers were frostbitten as a result.",
+  "ernest-shackleton.interpretation.moment.3":
+    "A small act, but it says how he understood being in charge.",
   "ernest-shackleton.achievement.1":
     "Led the 1914–1917 Imperial Trans-Antarctic Expedition, keeping all 28 crew members alive for nearly two years after their ship, Endurance, was crushed by pack ice and sank — a sustained survival effort with zero fatalities, corroborated by multiple crew members' own diaries.",
   "ernest-shackleton.achievement.2":
@@ -440,6 +480,16 @@ export const EDITORIAL_EN: Record<string, string> = {
   "elizabeth-blackwell.life_arc.6": "Died.",
 
   /* -------------------------------------------------- Batch 2: Darwin */
+  "charles-darwin.moment.4":
+    "To measure how fast earthworms bury things, Darwin spread stones over a field and came back decades later to dig a trench and see how far they had sunk. His book on worms appeared in October 1881, six months before he died.",
+  "charles-darwin.interpretation.moment.4":
+    "By then his name was secure. The subject itself seems to have been reason enough.",
+  "charles-darwin.moment.5":
+    "Darwin exchanged letters with nearly 2,000 people, among them gardeners, pigeon breeders, diplomats and army officers, and asked them for observations he could not make himself.",
+  "charles-darwin.interpretation.moment.5":
+    "He worked mostly at home, but not alone: much of his evidence arrived by post.",
+  "charles-darwin.interpretation.achievement.2":
+    "Eight years on barnacles brought little fame, and he finished the job anyway.",
   "charles-darwin.achievement.1":
     "Darwin spent roughly twenty years gathering evidence — across selective breeding, the geographic distribution of species, and the fossil record — before publishing On the Origin of Species in 1859, building his case as an accumulation of independent lines of evidence rather than a single argument. He went on revising the book across six editions, incorporating direct responses to specific critics such as the naturalist St. George Mivart.",
   "charles-darwin.achievement.2":
@@ -508,6 +558,10 @@ export const EDITORIAL_EN: Record<string, string> = {
   "frederick-douglass.life_arc.6": "Died.",
 
   /* -------------------------------------------------- Batch 2: Ibn Sina */
+  "ibn-sina.moment.4":
+    "After Ibn Sina helped cure the Samanid ruler of an illness, his reward was permission to use the royal library.",
+  "ibn-sina.interpretation.moment.4":
+    "Of the things a young physician might be given by a ruler, it is the books that his life story remembers.",
   "ibn-sina.achievement.1":
     "His Canon of Medicine organized then-known medical knowledge — diseases, their causes, and their treatments — into a single, structured taxonomy rather than a loose compilation of case notes, and the resulting text was used as a standard medical reference in both the Islamic world and Europe for several centuries.",
   "ibn-sina.achievement.2":
@@ -678,6 +732,8 @@ export const EDITORIAL_EN: Record<string, string> = {
   "umm-kulthum.life_arc.6": "Died.",
 
   /* -------------------------------------------- Batch 2: Sor Juana */
+  "sor-juana-ines-de-la-cruz.interpretation.achievement.3":
+    "She was defending herself, and chose to argue for others at the same time.",
   "sor-juana-ines-de-la-cruz.achievement.1":
     "By her own account she taught herself to read as a small child, learned Latin in a small number of lessons, and went on to assemble one of the largest private libraries in colonial Spanish America — roughly 4,000 volumes.",
   "sor-juana-ines-de-la-cruz.achievement.2":
@@ -783,6 +839,8 @@ export const EDITORIAL_EN: Record<string, string> = {
     "Van Gogh died on 29 July 1890, two days after being shot in the chest in a wheat field near Auvers-sur-Oise; questioned by police, he said only, \"Do not accuse anybody, it is I that wished to commit suicide,\" and the Van Gogh Museum's own account of his death still describes it as self-inflicted. A 2011 biography by Steven Naifeh and Gregory White Smith, already cited elsewhere in this profile, argued instead that he was shot accidentally by two local teenagers and covered for them — a theory Van Gogh Museum researchers formally rebutted in 2013 and that has not been accepted by most scholars, but that means the manner of his death is not treated as fully settled across every account this profile draws on. His posthumous reputation diverged sharply from his lifetime obscurity: paintings that went almost entirely unsold while he lived are now among the most sought-after and expensive in the history of Western art.",
 
   /* -------------------------------------------------- Batch 3: T. Aquinas */
+  "thomas-aquinas.interpretation.achievement.1":
+    "Every question gets the same treatment, so thousands of pages can be read as one structure.",
   "thomas-aquinas.achievement.1":
     "The Summa Theologica organizes the whole of Christian theology and Aristotelian philosophy into one coherent structural framework, applying a consistent question-objection-response method across thousands of individual articles — directly observable in the surviving text's own organization.",
   "thomas-aquinas.achievement.2":
@@ -810,6 +868,16 @@ export const EDITORIAL_EN: Record<string, string> = {
   "thomas-aquinas.life_arc.6": "Died at Fossanova Abbey, three months later, leaving the Summa unfinished.",
 
   /* -------------------------------------------------- Batch 3: Maimonides */
+  "maimonides.moment.3":
+    "Maimonides began a commentary on the whole Mishnah at about 23 and finished it in 1168. For part of that time he was wandering in exile, without the books he needed.",
+  "maimonides.interpretation.moment.3":
+    "Moving from place to place slowed the work but did not end it.",
+  "maimonides.interpretation.achievement.1":
+    "Finding one order for a whole tradition is this trait at a very large scale.",
+  "maimonides.interpretation.achievement.3":
+    "He took on public duties that scholarship alone would not have asked of him.",
+  "maimonides.interpretation.achievement.2":
+    "Law, philosophy and medicine each held his attention long enough to produce serious work.",
   "maimonides.achievement.1":
     "The Mishneh Torah systematically organizes the entire body of Jewish religious law into one coherent, topically structured code across fourteen books — a documented, unprecedented organizational undertaking directly observable in the surviving text.",
   "maimonides.achievement.2":
@@ -905,6 +973,14 @@ export const EDITORIAL_EN: Record<string, string> = {
   "br-ambedkar.life_arc.6": "Converted to Buddhism in protest of caste discrimination; died weeks later.",
 
   /* -------------------------------------------------- Batch 3: K. Johnson */
+  "katherine-johnson.moment.4":
+    "Before John Glenn's 1962 orbital flight, Johnson was asked to run the computer's numbers again by hand on a desktop calculating machine. By Margot Lee Shetterly's account it took a day and a half, and the figures matched.",
+  "katherine-johnson.interpretation.moment.4":
+    "The work was long, exact and mostly invisible, and a person's safety rested on it.",
+  "katherine-johnson.interpretation.achievement.3":
+    "The mathematics existed; using it for this problem did not.",
+  "katherine-johnson.interpretation.achievement.1":
+    "An astronaut wanted her check before he would trust the machine's answer.",
   "katherine-johnson.achievement.1":
     "Hand-calculated the trajectory for Alan Shepard's 1961 flight, and personally verified John Glenn's 1962 orbital trajectory at Glenn's own request before he would fly — documented, specific calculations with real mission consequences.",
   "katherine-johnson.achievement.2":
@@ -1028,6 +1104,14 @@ export const EDITORIAL_EN: Record<string, string> = {
     "Leaving an established, secure position for one built on his own name is one specific documented instance behind the profile's need for autonomy and proactive agency scores.",
 
   /* -------------------------------------------------------- Batch 4: A. Morita */
+  "akio-morita.moment.4":
+    "In 1989 Morita co-wrote The Japan That Can Say No, a book that caused an uproar in the United States. He then distanced himself from it, and the authorized English edition of 1991 left out his essays.",
+  "akio-morita.interpretation.moment.4":
+    "Stepping back from a position is not proof of changing one's mind, one reason this score is held with limited confidence.",
+  "akio-morita.interpretation.moment.2":
+    "The harshest letter of complaint turned into the start of a long working relationship.",
+  "akio-morita.interpretation.achievement.1":
+    "He paid for a use of the transistor that most of the industry did not yet see.",
   "akio-morita.achievement.1":
     "In 1953 he committed his still-small company to a large, largely non-recoverable licensing fee for transistor technology from Western Electric, at a time when the wider electronics industry considered transistors suited mainly to hearing aids rather than the consumer electronics he intended to build.",
   "akio-morita.achievement.2":
@@ -1187,6 +1271,16 @@ export const EDITORIAL_EN: Record<string, string> = {
     "Assassinated, after continuing to speak publicly despite his home being firebombed and credible death threats.",
 
   /* --------------------------------------------------- Batch 5: Wilbur Wright */
+  "wilbur-wright.moment.4":
+    "While working out how a propeller should be shaped, the Wright brothers argued so long that, by their own account, each was often converted to the other's side, leaving them no closer to agreement than when they started.",
+  "wilbur-wright.interpretation.moment.4":
+    "Changing sides that easily suggests they were arguing about the propeller and not about who was right.",
+  "wilbur-wright.moment.5":
+    "On 5 October 1905, nearly two years after the first powered flights, Wilbur flew the brothers' third powered aircraft for 39 minutes over a field near Dayton, circling for about 24 miles.",
+  "wilbur-wright.interpretation.moment.5":
+    "The famous first flight was not where they stopped; they kept working until the machine was useful.",
+  "wilbur-wright.interpretation.achievement.1":
+    "The order is the point: measure, glide, and only then add an engine.",
   "wilbur-wright.achievement.1":
     "Between 1900 and 1903, Wilbur and his brother Orville ran a staged, systematic research program at Kitty Hawk — building their own wind tunnel once they found existing published lift data unreliable, then testing unpowered gliders across multiple seasons before ever attempting powered flight — culminating in the first sustained, controlled, powered flight in December 1903.",
   "wilbur-wright.achievement.2":
@@ -1244,6 +1338,16 @@ export const EDITORIAL_EN: Record<string, string> = {
     "That this pattern repeats across a career spanning decades, not just this one early episode, is consistent with the profile's proactive agency and need for autonomy scores.",
 
   /* --------------------------------------------------- Batch 5: Galileo Galilei */
+  "galileo-galilei.moment.3":
+    "Galileo's observations of Jupiter's moons ran until 2 March 1610. The book announcing them was published in Venice on 13 March, only 11 days later.",
+  "galileo-galilei.interpretation.moment.3":
+    "He was still adding observations while the pages were being printed.",
+  "galileo-galilei.moment.4":
+    "Under house arrest near Florence and barred from publishing, Galileo completed Two New Sciences. The manuscript was taken out of Italy and printed in Leiden in 1638, when he was over seventy and blind.",
+  "galileo-galilei.interpretation.moment.4":
+    "The trial ended his freedom, not his work, though this book kept to physics.",
+  "galileo-galilei.interpretation.achievement.1":
+    "Most buyers pointed the new instrument at ships; he wanted to know what else it could show.",
   "galileo-galilei.achievement.1":
     "On hearing secondhand reports of a Dutch spyglass in 1609, Galileo built and rapidly improved his own telescope within months, then turned it toward the sky rather than only the terrestrial and military uses it was marketed for — publishing Jupiter's moons and other findings in Sidereus Nuncius within about a year of his first observations.",
   "galileo-galilei.achievement.2":
@@ -1266,6 +1370,12 @@ export const EDITORIAL_EN: Record<string, string> = {
   "galileo-galilei.life_arc.6": "Died, still under house arrest.",
 
   /* ------------------------------------------------------- Batch 5: Niels Bohr */
+  "niels-bohr.moment.3":
+    "At the 1930 Solvay conference Einstein described a box that seemed to break a basic limit of quantum theory. Bohr was visibly unhappy that evening, but he found a reply, and it drew on Einstein's own theory of relativity.",
+  "niels-bohr.interpretation.moment.3":
+    "He took the objection seriously enough to be troubled by it. Physicists have since questioned parts of his answer.",
+  "niels-bohr.interpretation.achievement.1":
+    "He accepted an idea that did not fit the physics of his day because it matched what was observed.",
   "niels-bohr.achievement.1":
     "The Bohr model of the atom and the later Copenhagen interpretation of quantum mechanics built a coherent conceptual framework reconciling classical and quantum phenomena — a genuinely novel departure from classical physics at the time, documented via its 1922 Nobel Prize citation and Abraham Pais's detailed intellectual biography.",
   "niels-bohr.achievement.2":
@@ -1353,6 +1463,12 @@ export const EDITORIAL_EN: Record<string, string> = {
   "rabindranath-tagore.life_arc.6": "Died.",
 
   /* ------------------------------------------------------------ Batch 6: Aristotle */
+  "aristotle.moment.3":
+    "The History of Animals follows a hen's egg as it develops: the first sign of a chick after about three days, the heart as a beating speck of blood, every part visible by the tenth day, and a chick that chirps when touched around the twentieth.",
+  "aristotle.interpretation.moment.3":
+    "It is patient looking, written down stage by stage. How many of the eggs he opened himself is not recorded.",
+  "aristotle.interpretation.achievement.2":
+    "He asked what makes any argument valid, whatever it is about.",
   "aristotle.achievement.1":
     "Aristotle's surviving works span logic, physics, metaphysics, ethics, politics, rhetoric, poetics, and biology — a documented breadth of original, cross-referenced work that the Stanford Encyclopedia of Philosophy describes as touching nearly every field of inquiry known in antiquity.",
   "aristotle.achievement.2":
@@ -1424,6 +1540,14 @@ export const EDITORIAL_EN: Record<string, string> = {
   "grace-hopper.life_arc.6": "Died.",
 
   /* -------------------------------------------------------------- Batch 6: C. V. Raman */
+  "cv-raman.moment.2":
+    "In 1928 Raman and K. S. Krishnan focused sunlight with a telescope and examined about sixty common liquids. To some degree, the new kind of scattered light appeared in all of them.",
+  "cv-raman.interpretation.moment.2":
+    "One liquid would have been a curiosity; sixty made it a property of matter.",
+  "cv-raman.interpretation.moment.1":
+    "For ten years the physics brought neither salary nor position; he did it after work.",
+  "cv-raman.interpretation.achievement.2":
+    "After the prize he spent years building places where others could do research.",
   "cv-raman.achievement.1":
     "In 1928, Raman and K. S. Krishnan — a research associate who, according to several historical accounts, carried out much of the day-to-day experimental work — demonstrated that light changes wavelength when scattered by transparent matter, using apparatus that began with sunlight and a simple prism before a spectrograph of Raman's own design made precise measurement possible. The Nobel committee proposed only Raman's name for the 1930 Physics Prize; Krishnan was never nominated, a decision some historians of Indian science have since described as not fully reflecting his role in the discovery.",
   "cv-raman.achievement.2":
@@ -1515,6 +1639,14 @@ export const EDITORIAL_EN: Record<string, string> = {
 
   /* ------------------------------------------- Batch 7 (exposure-priority): Alan Turing */
   /* CLOSURE PASS: achievements 1-2 deleted (unsupported by this person's roster rationale). moment.1 corrected to match the rationale's own quoted phrase and dropped an invented colleague count. Profile V2 pilot (2026-08): restored genuine Achievements, added a second Life Scene, a Turning Point, Life Arc and Legacy -- all newly researched and verified directly against src_turing_wikipedia (live fetch, not memory), not this person's roster-file rationale. See docs/editorial-content.md's "general knowledge consistent with cited sources" exception -- the closure pass had read that exception more narrowly than the doc itself states; this pilot applies it as written, against a source already on this person's own record. */
+  "alan-turing.moment.3":
+    "In 1939 the German navy's Enigma was widely thought unbreakable. Turing took it on because, a colleague recalled him saying, no one else was doing anything about it and he could have it to himself. From 1941 the messages could be read.",
+  "alan-turing.interpretation.moment.3":
+    "He stayed with it for well over a year before it gave way, helped by captured material and by colleagues.",
+  "alan-turing.interpretation.achievement.1":
+    "He described every possible computation with one imagined machine.",
+  "alan-turing.interpretation.achievement.3":
+    "He swapped a question nobody could settle for one that could be tried.",
   "alan-turing.achievement.1":
     "In a 1936 paper, \"On Computable Numbers, with an Application to the Entscheidungsproblem,\" Turing introduced the concept of a universal computing machine capable of carrying out any computation expressible as an algorithm — a theoretical foundation later described as one of the most influential mathematics papers in history, and the conceptual basis of the modern computer, years before any such machine was physically built.",
   "alan-turing.achievement.2":
@@ -1570,6 +1702,26 @@ export const EDITORIAL_EN: Record<string, string> = {
 
   /* --------------------------------------- Batch 7 (exposure-priority): Rosalind Franklin */
   /* CLOSURE PASS: achievement.1 (Photograph 51) and turning_point.1 (Watson-Crick credit dispute) deleted — neither is in this person's own roster rationale. moment.1 narrowed to drop an invented "King's College / DNA fibers" return detail not in that rationale either. Profile V2 pilot (2026-08): the closure pass left this profile with a single item and no sense of what Franklin actually did as a scientist. Repaired by researching and verifying, directly against src_rfranklin_wikipedia (live fetch), her coal research, her DNA/X-ray crystallography work, and her later virus-structure research at Birkbeck. achievement.1 states what she demonstrably did and found without asserting a resolution to the Watson/Crick credit question either way -- it says her data was used without her knowledge, and that her own paper ran alongside theirs, both directly supported facts, and stops there. */
+  "rosalind-franklin.moment.3":
+    "In 1951 Franklin published a paper that sorted carbons into two sharply defined classes: those that turn into crystalline graphite when heated to around 3,000 °C, and those that never do, however hot they get.",
+  "rosalind-franklin.interpretation.moment.3":
+    "Many separate measurements ended up as one simple division that other chemists could use, which is what this score is about.",
+  "rosalind-franklin.moment.4":
+    "After surgery for cancer in 1956, Franklin was back in the laboratory by January 1957. Between treatments that year she kept up her plant-virus studies and planned a new project on poliovirus.",
+  "rosalind-franklin.interpretation.moment.4":
+    "She was not only finishing what was open; she was also starting something new.",
+  "rosalind-franklin.moment.5":
+    "In November 1951, shown Watson and Crick's first model of DNA, Franklin saw at once that it could not hold together. Her own rule was to gather the data first and build models from it afterwards.",
+  "rosalind-franklin.interpretation.moment.5":
+    "The same standard had a cost: while she waited for firmer evidence, others were willing to guess.",
+  "rosalind-franklin.interpretation.moment.2":
+    "Months spent on the instrument came before the picture; the sharpness was prepared, not lucky.",
+  "rosalind-franklin.interpretation.achievement.2":
+    "Already an expert on coal, she went to Paris and learned a second demanding technique from the ground up.",
+  "rosalind-franklin.moment.6":
+    "One form of DNA, called the A form, showed no clear helix. Through 1952 Franklin kept taking sharper photographs of it and working through the mathematics of the pattern.",
+  "rosalind-franklin.interpretation.moment.6":
+    "The evidence had not settled the question, so she went back to it.",
   "rosalind-franklin.achievement.1":
     "At King's College London between 1951 and 1953, Franklin used X-ray diffraction to capture the sharpest images yet made of DNA fibers, including the image later known as Photograph 51, and was the first to establish that DNA existed in two distinct structural forms depending on humidity and that its phosphate backbone sat on the outside of the molecule. Colleague Maurice Wilkins showed Photograph 51 to James Watson without Franklin's permission, and Watson and Crick's April 1953 Nature paper announcing the double-helix model credited being \"stimulated by a general knowledge of Franklin and Wilkins' unpublished contribution\" in a single footnote; her own paper, presenting independently derived supporting evidence, was published alongside theirs in the same issue.",
   "rosalind-franklin.achievement.2":
@@ -1595,6 +1747,10 @@ export const EDITORIAL_EN: Record<string, string> = {
 
   /* -------------------------------------------- Batch 7 (exposure-priority): Jane Goodall */
   /* CLOSURE PASS: moment.1 narrowed to drop an invented "no university degree" claim and an invented "most established researchers... unconventional" characterization not in this person's own roster rationale. turning_point.1 narrowed to drop an invented 1986/conference detail. CLOSURE PASS round 2: achievement.1 and moment.1 also had an invented "1960" date (not in the rationale) and achievement.1 an invented "first documented case... in a non-human animal" superlative; both dropped. */
+  "jane-goodall.moment.2":
+    "Goodall reached Gombe in 1960, where the chimpanzees at first ran from her. Only after months of patient searching and watching did she see them eat meat and make tools.",
+  "jane-goodall.interpretation.moment.2":
+    "The discovery everyone remembers came after a long stretch with little to show.",
   "jane-goodall.achievement.1":
     "At Gombe in 1960, observed a chimpanzee stripping the leaves from a grass stalk and using it to fish termites out of a mound — direct evidence of both tool use and toolmaking in a non-human species. Her mentor Louis Leakey received the news by writing that scientists would now have to \"redefine man, redefine tool, or accept chimpanzees as human,\" since toolmaking had until then been treated as a defining line between humans and other animals.",
   "jane-goodall.achievement.2":
@@ -1617,6 +1773,30 @@ export const EDITORIAL_EN: Record<string, string> = {
 
   /* ---------------------------------------- Batch 7 (exposure-priority): Benjamin Franklin */
   /* CLOSURE PASS: achievement.1 narrowed to drop an invented "single council" mechanism (round 2: also dropped an invented "more than twenty years" figure — the rationale says only "decades"). achievement.2 narrowed to use this person's own rationale's exact institution name rather than an added "first in the colonies" superlative. moment.1 narrowed to drop an invented age/indenture detail. turning_point.1 narrowed to drop invented "Privy Council" / "Hutchinson letters" specifics not in the rationale (the Cockpit-hearing claim itself is retained — it is directly named there). */
+  "benjamin-franklin.moment.2":
+    "When a new member of the Assembly opposed him, Franklin asked to borrow a rare book from the man's library, then returned it a week later with warm thanks. By Franklin's own account, the man was ready to help him ever after.",
+  "benjamin-franklin.interpretation.moment.2":
+    "He did not argue the man round; he gave him a reason to feel generous. The story is Franklin's own telling.",
+  "benjamin-franklin.moment.3":
+    "From 1747 Franklin described his electrical experiments in letters to a London friend, Peter Collinson, including one on how a glass bottle can be charged. In 1751 they were printed together as a pamphlet.",
+  "benjamin-franklin.interpretation.moment.3":
+    "The letters show a run of trials written up as he went, not one famous kite.",
+  "benjamin-franklin.moment.4":
+    "Franklin ruled a small notebook in red ink, with a page for each of thirteen virtues, and marked a black spot for every fault he found that day. He wrote that he had more faults than he had imagined.",
+  "benjamin-franklin.interpretation.moment.4":
+    "He checked himself daily instead of trusting a good intention.",
+  "benjamin-franklin.moment.5":
+    "As a boy Franklin took notes on essays from the Spectator, put them away for a few days, then rewrote the essays from his notes and compared the results to find and correct his faults.",
+  "benjamin-franklin.interpretation.moment.5":
+    "He had no teacher for this, so he made the original correct him.",
+  "benjamin-franklin.moment.6":
+    "Franklin drew up the plan for a subscription library in Philadelphia and went looking for members. With great effort he found about fifty people, mostly young tradesmen, willing to pay for the first books.",
+  "benjamin-franklin.interpretation.moment.6":
+    "He started with the few who said yes, and other towns later copied the idea.",
+  "benjamin-franklin.moment.7":
+    "After Franklin wrote a paper on how houses catch fire, thirty people formed a company to help one another put fires out. More companies followed, until most property owners in the city belonged to one.",
+  "benjamin-franklin.interpretation.moment.7":
+    "The paper led to something practical: neighbours who turned up with buckets.",
   "benjamin-franklin.achievement.1":
     "In 1754, proposed the Albany Plan of Union — a framework for unified colonial governance that read a structural need others hadn't yet judged urgent — decades before independence became a live political question. It was rejected at the time, but has since been seen historically as prescient.",
   "benjamin-franklin.achievement.2":
@@ -1681,6 +1861,12 @@ export const EDITORIAL_EN: Record<string, string> = {
 
   /* --------------------------------------- Batch 7 (exposure-priority): Wangari Maathai */
   /* CLOSURE PASS: moment.1 narrowed to drop an invented "tens of millions of trees" outcome. turning_point.1 narrowed to drop the 2004/Nobel Peace Prize claim entirely — this person's own roster rationale documents the government opposition/arrests but never mentions the Nobel Prize by name, date, or specific award rationale (only a bare `nobel_laureate` tag, which is not prose content this pipeline may narrate from). */
+  "wangari-maathai.moment.2":
+    "When foresters doubted that rural women without schooling could raise trees, Maathai's movement had the women grow the seedlings themselves and paid them a small sum for the work. Maathai called them foresters without diplomas.",
+  "wangari-maathai.interpretation.moment.2":
+    "The plan depended on trusting the people whom the experts had ruled out.",
+  "wangari-maathai.interpretation.achievement.1":
+    "She saw trees, water, firewood and women's working hours as one problem.",
   "wangari-maathai.achievement.1":
     "In 1977, founded the Green Belt Movement, connecting the deforestation and soil erosion she observed in Kenya directly to the daily burden rural women faced fetching water and firewood — linking environmental restoration and grassroots welfare in a way that was not the standard environmentalist framing of the time.",
   "wangari-maathai.achievement.2":
@@ -1704,6 +1890,14 @@ export const EDITORIAL_EN: Record<string, string> = {
 
   /* -------------------------------- Batch 7 (exposure-priority): Wolfgang Amadeus Mozart */
   /* CLOSURE PASS: achievement.1 (child-prodigy touring) deleted — not in this person's own roster rationale. turning_point.1 narrowed to drop an invented Archbishop's name and the invented "literal kick from a steward" anecdote; Vienna and the freelance-vs-fixed-position framing are retained since both are directly in that rationale. Profile V2 pilot (2026-08): the closure pass left this profile with a single turning point and nothing describing his actual musical output -- repaired with 2 Achievements, 2 Life Scenes (including the child-prodigy touring the closure pass had removed, restored here with real dates/venues rather than the earlier undated version), Life Arc, and Legacy, all researched and verified directly against src_mozart_wikipedia (live fetch, not memory). */
+  "wolfgang-amadeus-mozart.interpretation.moment.2":
+    "Three long works in six weeks leave little room for anything else, though how he spent each day is not known.",
+  "wolfgang-amadeus-mozart.interpretation.achievement.2":
+    "He worked inside a familiar form and changed what it could hold.",
+  "wolfgang-amadeus-mozart.moment.3":
+    "Mozart arrived in Linz in late October 1783 without a symphony for the concert he was to give there. He told his father he was writing a new one at breakneck speed, and it was performed on 4 November.",
+  "wolfgang-amadeus-mozart.interpretation.moment.3":
+    "The deadline was days away, and the piece is still in the repertoire.",
   "wolfgang-amadeus-mozart.achievement.1":
     "Across roughly three decades of composing, Mozart completed more than 800 works, catalogued by Köchel number from K. 1 (an early minuet from his childhood) to K. 626 (the unfinished Requiem) — an output spanning symphony (41 completed), concerto (27 for piano alone), opera, chamber music, and sacred music, each pursued as a sustained body of work rather than an occasional exercise.",
   "wolfgang-amadeus-mozart.achievement.2":
@@ -1829,6 +2023,8 @@ export const EDITORIAL_EN: Record<string, string> = {
      own autobiography (At-Ta'rif, as described in the Wikipedia article) or
      directly attested career record, not later legend — flagged inline
      where the article itself notes the source is his own account. */
+  "ibn-khaldun.interpretation.achievement.1":
+    "He looked past single rulers for a pattern that would explain many of them.",
   "ibn-khaldun.achievement.1":
     "Wrote the Muqaddimah (1377), the methodological introduction to a planned universal history, developing the concept of asabiyyah — group solidarity — as a driver of dynasties' rise and eventual decline. The work is widely credited as a founding text of historiography, sociology, and economic thought.",
   "ibn-khaldun.achievement.2":
@@ -1859,6 +2055,12 @@ export const EDITORIAL_EN: Record<string, string> = {
      documented before/after break in the well-attested record — his own
      political program went unadopted in his lifetime and gained influence
      only posthumously, which is a sustained pattern, not a discrete pivot. */
+  "confucius.moment.3":
+    "The Analects, compiled by followers after his death, say that Confucius heard the Shao music in the state of Qi and for three months did not notice the taste of meat.",
+  "confucius.interpretation.moment.3":
+    "It is a brief story told by admirers, but what they chose to remember is how completely something could hold him.",
+  "confucius.interpretation.moment.1":
+    "The accounts are late and shaped by admirers; what they agree on is that he went on teaching.",
   "confucius.achievement.1":
     "Pioneered a form of private teaching explicitly open beyond hereditary aristocratic status, organized around the traditional Six Arts, to students tradition puts in the thousands — a documented departure, in his own lifetime, from an ethos in which formal education had been reserved for the nobility.",
   "confucius.moment.1":
@@ -2460,6 +2662,12 @@ export const EDITORIAL_EN: Record<string, string> = {
     "This sits alongside the profile's need for autonomy and independent thinking scores: a documented instance of prioritizing a personal and political commitment over an institutional and commercial one, at a moment when the two were in direct conflict.",
 
   /* ------------------------------------------------------- Roster 12: Marcus Aurelius */
+  "marcus-aurelius.moment.3":
+    "To refill the treasury during his wars, Marcus Aurelius is said to have auctioned imperial luxuries in Trajan's Forum, including cups, dishes and jewels. The story comes from the Historia Augusta, a late and often unreliable source.",
+  "marcus-aurelius.interpretation.moment.3":
+    "If it happened, the state came before the palace. The weak source is a reason to hold this lightly.",
+  "marcus-aurelius.interpretation.achievement.1":
+    "An army camp is a hard place for quiet thought, and he kept returning to it there.",
   "marcus-aurelius.achievement.1":
     "Meditations, his private philosophical journal, was composed largely during years of active campaigning on the Danube frontier during the Marcomannic Wars — a sustained personal practice maintained under real military pressure, never intended for publication.",
   "marcus-aurelius.achievement.2":
@@ -2476,6 +2684,10 @@ export const EDITORIAL_EN: Record<string, string> = {
     "This sits alongside the profile's documented risk tolerance: a sustained choice to accept personal danger at the front rather than direct the war from a place of safety.",
 
   /* ------------------------------------------------------- Roster 14: Abraham Lincoln */
+  "abraham-lincoln.moment.3":
+    "In August 1864 some Northern politicians still hoped that giving up emancipation might shorten the war. Lincoln told visitors that he would deserve to be damned in time and eternity if he sent Black soldiers back to slavery.",
+  "abraham-lincoln.interpretation.moment.3":
+    "The words were written down by a visitor. Historians still debate how firm he was in other talks that summer.",
   "abraham-lincoln.achievement.1":
     "Taught himself law with no formal schooling while working as a store clerk and surveyor, reaching the bar in 1836 — then, as president, drafted the Gettysburg Address and Second Inaugural in his own hand, both still quoted for how they reframed the war's purpose.",
   "abraham-lincoln.achievement.2":
@@ -2508,6 +2720,8 @@ export const EDITORIAL_EN: Record<string, string> = {
     "This matches the profile's high independent thinking score: a costly, public break from his own party's establishment made on personal judgment rather than institutional loyalty.",
 
   /* ------------------------------------------------------- Roster 14: Alexander Hamilton */
+  "alexander-hamilton.interpretation.achievement.1":
+    "Funding, bank and mint each needed its own long report, and he kept delivering them.",
   "alexander-hamilton.achievement.1":
     "Designed the entire early US federal financial system — funding the national debt, the First Bank of the United States, the mint — as one interlocking, sequenced program laid out in his own written Treasury reports within roughly two years in office.",
   "alexander-hamilton.achievement.2":
@@ -2556,6 +2770,10 @@ export const EDITORIAL_EN: Record<string, string> = {
     "This is part of why the profile's ambiguity tolerance is low — it rests on the documented pattern of his final years, not on a claimed diagnosis.",
 
   /* ------------------------------------------------------- Roster 14: Elizabeth I */
+  "elizabeth-i.moment.3":
+    "In February 1559 the House of Commons pressed the new queen to marry. Elizabeth answered that it would be enough for her if a marble stone one day declared that a queen had lived and died a virgin.",
+  "elizabeth-i.interpretation.moment.3":
+    "It was early in her reign, and nearly everyone around her assumed the opposite.",
   "elizabeth-i.achievement.1":
     "Held the English throne for 44 years through a Protestant-Catholic settlement she designed as deliberately moderate, and personally addressed troops at Tilbury in 1588 as the Spanish Armada approached rather than withdrawing to safety.",
   "elizabeth-i.achievement.2":
@@ -2572,6 +2790,10 @@ export const EDITORIAL_EN: Record<string, string> = {
     "This aligns with the profile's high persistence and ambiguity tolerance: composure sustained through a genuinely uncertain, personally dangerous period rather than a single resolved incident.",
 
   /* ------------------------------------------------------- Roster 14: Otto von Bismarck */
+  "otto-von-bismarck.interpretation.achievement.1":
+    "Planning can be very exact and still serve a war; the score describes the method, not its results.",
+  "otto-von-bismarck.interpretation.achievement.2":
+    "Once he had the state he wanted, his aim shifted from gaining to keeping.",
   "otto-von-bismarck.achievement.1":
     "Engineered German unification through three separate wars — against Denmark, Austria, and France — each preceded by deliberate diplomatic isolation of the target state beforehand, a repeatable method rather than a single success.",
   "otto-von-bismarck.achievement.2":
@@ -2652,6 +2874,12 @@ export const EDITORIAL_EN: Record<string, string> = {
     "This matches the profile's high proactive agency and opportunity sensing: self-initiated action that positioned her as institutionally indispensable exactly when it mattered most, rather than a role assigned to her.",
 
   /* ------------------------------------------------------- Roster 15: Catherine the Great */
+  "catherine-the-great.moment.3":
+    "In October 1768 Catherine had an English doctor inoculate her against smallpox in great secrecy, with a yacht waiting to take him to safety if she died. She recovered, the news was spread widely, and more than 140 members of her court followed.",
+  "catherine-the-great.interpretation.moment.3":
+    "She tested the idea on herself before asking anyone else to accept it.",
+  "catherine-the-great.interpretation.achievement.2":
+    "She kept asking philosophers questions for decades, though ruling left her little free time.",
   "catherine-the-great.achievement.1":
     "Personally drafted the Nakaz (1767), a detailed legal-reform document synthesizing Montesquieu and Beccaria into a proposed code for Russia — a sustained intellectual project, not a delegated document.",
   "catherine-the-great.achievement.2":
@@ -2700,6 +2928,14 @@ export const EDITORIAL_EN: Record<string, string> = {
     "This matches the profile's high need for autonomy and risk tolerance: a deliberate choice to accept real legal and financial exposure rather than self-censor or stay within a safer, more conventional path.",
 
   /* ------------------------------------------------------- Roster 15: Marlene Dietrich */
+  "marlene-dietrich.moment.3":
+    "During the Second World War the US intelligence service OSS had Dietrich record American songs in German. They were broadcast to German soldiers to wear down their morale.",
+  "marlene-dietrich.interpretation.moment.3":
+    "A familiar voice was the message. How far it changed minds is hard to measure.",
+  "marlene-dietrich.interpretation.achievement.1":
+    "Each change meant winning over a different audience, not repeating the last success.",
+  "marlene-dietrich.interpretation.moment.2":
+    "When the film roles dried up, she found another stage instead of leaving it.",
   "marlene-dietrich.achievement.1":
     "Reinvented her career across genuinely distinct professional registers — 1920s German stage actress, Hollywood film star, WWII entertainer, then 1950s-70s cabaret headliner — each with real, attributable success rather than a single sustained path.",
   "marlene-dietrich.achievement.2":
@@ -2764,6 +3000,12 @@ export const EDITORIAL_EN: Record<string, string> = {
     "This matches the profile's high need for autonomy: leaving an established, remunerative industry position specifically to regain control over her own life and work.",
 
   /* ------------------------------------------------------- Roster 15: Ruth Bader Ginsburg */
+  "ruth-bader-ginsburg.moment.3":
+    "In 2007 Ginsburg took the rare step of reading her dissent aloud from the bench, in a pay-discrimination case, and said the matter was now up to Congress. Congress changed the law in January 2009.",
+  "ruth-bader-ginsburg.interpretation.moment.3":
+    "She had lost the vote, and used the dissent to speak to someone other than the majority.",
+  "ruth-bader-ginsburg.interpretation.achievement.2":
+    "Five wins before the same nine-member court suggest arguments built for the people hearing them.",
   "ruth-bader-ginsburg.achievement.1":
     "Designed and executed a deliberate, sequenced litigation strategy at the ACLU Women's Rights Project in the 1970s, choosing specific plaintiffs — including male plaintiffs — to build sex-discrimination precedent incrementally.",
   "ruth-bader-ginsburg.achievement.2":
@@ -2780,6 +3022,10 @@ export const EDITORIAL_EN: Record<string, string> = {
     "This tracks the profile's high analytical rigour and risk tolerance: a calculated strategic choice that ran against conventional legal advice at the time.",
 
   /* ------------------------------------------------------- roster 16 */
+  "duke-ellington.interpretation.achievement.1":
+    "He wrote for the players he had, and the players became part of the composition.",
+  "duke-ellington.interpretation.achievement.2":
+    "The market for big bands went away; the band did not.",
   "duke-ellington.achievement.1":
     "Documented by multiple independent jazz historians as the first composer to treat the big band itself as a compositional palette, writing individual parts for named musicians' specific tonal qualities rather than generic sections.",
   "duke-ellington.achievement.2":
@@ -2810,6 +3056,10 @@ export const EDITORIAL_EN: Record<string, string> = {
   "martha-graham.interpretation.turning_point.1":
     "This is part of the basis for the profile's moderate, dual-edged collaboration score — documented in more than one dancer's account.",
 
+  "bertrand-russell.moment.3":
+    "Russell travelled to Soviet Russia in 1920 as a supporter of communism and spoke with Lenin for an hour. In the book he published that year he wrote that meeting people with no doubts had multiplied his own.",
+  "bertrand-russell.interpretation.moment.3":
+    "He was precise about what had changed: not the ideal, he wrote, but his trust in any creed held that firmly.",
   "bertrand-russell.achievement.1":
     "Principia Mathematica (with Alfred North Whitehead, 1910-1913) is documented by mathematicians and logicians as a foundational, rigorously systematic attempt to derive mathematics from logical axioms, still cited in the field today.",
   "bertrand-russell.achievement.2":
@@ -2855,6 +3105,10 @@ export const EDITORIAL_EN: Record<string, string> = {
   "george-orwell.interpretation.turning_point.1":
     "This is part of the basis for the profile's high independent thinking score: a documented ideological break made against his own political milieu's prevailing view, at real and sustained cost.",
 
+  "t-e-lawrence.moment.3":
+    "In the summer of 1909, while a student at Oxford, Lawrence walked about 1,000 miles through Ottoman Syria in some three months to study crusader castles. He used what he saw for his thesis.",
+  "t-e-lawrence.interpretation.moment.3":
+    "Others had written about the castles; he wanted to look for himself.",
   "t-e-lawrence.achievement.1":
     "Personally planned and led the 1917 Aqaba raid via an overland desert crossing considered impassable, corroborated by both British and Arab accounts of the campaign.",
   "t-e-lawrence.achievement.2":
@@ -2870,6 +3124,12 @@ export const EDITORIAL_EN: Record<string, string> = {
   "t-e-lawrence.interpretation.turning_point.1":
     "This is part of the basis for the profile's moderate, dual-edged achievement drive and leadership drive — a documented ambivalence about fame and formal status rather than simple ambition.",
 
+  "elizabeth-cady-stanton.moment.3":
+    "On 18 January 1892, aged 76, Stanton told a committee of Congress that each person finally stands alone in life, and that women therefore need equal rights. The committee sent out 10,000 copies of the speech.",
+  "elizabeth-cady-stanton.interpretation.moment.3":
+    "More than forty years after her first call for the vote, she was still looking for a deeper reason for it.",
+  "elizabeth-cady-stanton.interpretation.achievement.2":
+    "Two decades is a long time to keep a record of a cause that had not yet been won.",
   "elizabeth-cady-stanton.achievement.1":
     "Personally drafted the Declaration of Sentiments (1848), a structurally precise legal and rhetorical argument historians credit with framing the emerging women's rights movement's core arguments for decades afterward.",
   "elizabeth-cady-stanton.achievement.2":
@@ -2960,6 +3220,12 @@ export const EDITORIAL_EN: Record<string, string> = {
     "Recovering specifically after a friend's letter, not merely \"over time,\" is why the profile treats his adaptability as dual-edged rather than a simple strength.",
 
   /* ------------------------------------------------------------- Roster25: Nellie Bly */
+  "nellie-bly.moment.4":
+    "After four months in New York without work, Bly was out of money. In 1887 she talked her way into the offices of the New York World and came away with an assignment.",
+  "nellie-bly.interpretation.moment.4":
+    "Being turned away for months seems to have made her bolder, not quieter.",
+  "nellie-bly.interpretation.moment.3":
+    "Running a factory was a different kind of charge from reporting, and she took it on directly.",
   "nellie-bly.achievement.1":
     "In 1887 Bly feigned insanity to gain admission to the Blackwell's Island women's asylum, spending ten days inside with no guaranteed way to prove her sanity and secure release. Her published exposé triggered a grand jury investigation and a subsequent $1 million increase in the city's asylum budget.",
   "nellie-bly.achievement.2":
@@ -2978,6 +3244,8 @@ export const EDITORIAL_EN: Record<string, string> = {
     "This sequence of genuinely different roles, each with real documented output, is consistent with the profile's cross-domain range score.",
 
   /* -------------------------------------------------------------- Roster25: Carl Jung */
+  "carl-jung.interpretation.moment.2":
+    "The safer course was to agree; he gave up the position instead.",
   "carl-jung.achievement.1":
     "Jung broke definitively from Freud over the libido theory's exclusively sexual basis, a rupture documented from both sides of their surviving correspondence, accepting the loss of his position as Freud's designated successor in the psychoanalytic movement.",
   "carl-jung.achievement.2":
@@ -17677,6 +17945,16 @@ export const EDITORIAL_EN: Record<string, string> = {
 
 export const EDITORIAL_KO: Record<string, string> = {
   /* ---------------------------------------------------------- da Vinci */
+  "leonardo-da-vinci.moment.3":
+    "1512년 무렵 레오나르도는 장애물에 부딪혀 소용돌이치는 물을 그린 그림 옆에, 물의 표면이 머리카락처럼 움직인다고 적었다. 한 움직임은 큰 흐름을 따르고, 다른 움직임은 곱슬한 결을 만든다는 것이다.",
+  "leonardo-da-vinci.interpretation.moment.3":
+    "아무 관계도 없어 보이는 두 대상 아래에서 하나의 규칙을 찾으려 한 기록이다.",
+  "leonardo-da-vinci.interpretation.moment.2":
+    "넘겨주는 일보다 제대로 그리는 일이 더 중요했던 것으로 보인다. 그림값을 치른 사람이 바란 바는 아니었다.",
+  "leonardo-da-vinci.interpretation.achievement.2":
+    "윤곽을 부드럽게 하는 새 기법을 고안한 것은, 기존 방법이 부족하면 직접 방법을 만들어 내는 성향과 일치한다.",
+  "leonardo-da-vinci.interpretation.achievement.3":
+    "다른 이들이 옛 책에 기댈 때 그는 직접 들여다보고 본 것을 그렸다.",
   "leonardo-da-vinci.achievement.1":
     "해부 연구, 공학 설계, 물과 비행에 대한 관찰을 한데 모은 수천 페이지의 노트를 남겼다 — 대부분은 생전에 출판되거나 다른 사람에게 보여진 적이 없었다.",
   "leonardo-da-vinci.achievement.2":
@@ -17701,6 +17979,12 @@ export const EDITORIAL_KO: Record<string, string> = {
   "leonardo-da-vinci.life_arc.6": "앙부아즈 인근 클로 뤼세에서 사망했다.",
 
   /* ----------------------------------------------------------- M. Curie */
+  "marie-curie.moment.3":
+    "1898년 퀴리는 우라늄 광석 두 가지가 우라늄 자체보다 방사능이 훨씬 강하다는 사실을 발견했다. 이유를 알아내려고 그중 한 광물을 인공으로 만들었는데, 순수한 광물에는 특별한 점이 없었다. 천연 광석 안에 미지의 원소가 있다는 단서였다.",
+  "marie-curie.interpretation.moment.3":
+    "몇 년에 걸친 고된 작업에 앞서, 잘 고른 실험 하나로 더 단순한 설명을 지워 냈다.",
+  "marie-curie.interpretation.achievement.3":
+    "장비는 병원에 있었고, 그는 그것을 필요한 곳까지 가져갈 방법을 찾아냈다.",
   "marie-curie.achievement.1":
     "1903년 물리학상과 1911년 화학상으로, 서로 다른 두 과학 분야에서 노벨상을 받은 최초의 인물이 되었다 — 방사능이라는 분야 자체를 명명하고 정립한 연구였다.",
   "marie-curie.achievement.2":
@@ -17725,6 +18009,10 @@ export const EDITORIAL_KO: Record<string, string> = {
   "marie-curie.life_arc.6": "사망했다.",
 
   /* ---------------------------------------------------------- A. Lovelace */
+  "ada-lovelace.moment.3":
+    "1843년 7월, 주석을 마무리하던 러브레이스는 배비지에게 그를 위해 아주 열심히 일하고 있다고 썼고, 베르누이 수를 이용한 예시를 넣자고 제안했다. 배비지가 맡은 부분에서 오류를 찾아내기도 했다.",
+  "ada-lovelace.interpretation.moment.3":
+    "주석에서 가장 널리 알려진 부분은 그가 스스로 청해서 더한 일이었다.",
   "ada-lovelace.achievement.1":
     "1843년에 쓴 '주석'에는 찰스 배비지가 구상한 해석기관을 위한, 기계를 위해 작성된 최초의 알고리즘으로 널리 인정받는 내용이 담겨 있다 — 베르누이 수를 계산하는 방법이었다.",
   "ada-lovelace.achievement.2":
@@ -17786,6 +18074,16 @@ export const EDITORIAL_KO: Record<string, string> = {
   "frida-kahlo.life_arc.5": "사망했다.",
 
   /* --------------------------------------------------------- N. Mandela */
+  "nelson-mandela.moment.3":
+    "1985년 초, 20년 넘게 수감 중이던 만델라는 정치적 수단으로서의 폭력을 포기하면 석방하겠다는 제안을 받았다. 그는 거절했고, 2월 10일 딸 진지가 소웨토의 군중 앞에서 그의 답을 읽었다.",
+  "nelson-mandela.interpretation.moment.3":
+    "나갈 길은 열려 있었지만 받아들일 수 없는 조건이었고, 그는 5년을 더 갇혀 지냈다.",
+  "nelson-mandela.moment.4":
+    "1964년 4월 사형 선고를 받을 수도 있는 재판에서 만델라는 피고석에 서서 약 세 시간 동안 말했다. 변호인들은 마지막 대목을 빼자고 했지만 그는 그대로 두었다. 자유롭고 평등한 사회는 자신이 목숨도 바칠 수 있는 이상이라는 말이었다.",
+  "nelson-mandela.interpretation.moment.4":
+    "그 말로 치를 대가보다 그 말이 향하는 목적이 그에게는 더 중요했던 것으로 보인다.",
+  "nelson-mandela.interpretation.achievement.2":
+    "여기서 이끈다는 것은 더 더디고 인기 없는 길로 나라를 이끄는 일이었다.",
   "nelson-mandela.achievement.1":
     "반아파르트헤이트 운동을 이끌었고, 27년간 — 대부분 로벤섬에서 — 수감되었으며, 협상을 통한 아파르트헤이트 종식 이후인 1994년 남아프리카공화국 최초의 흑인 대통령이 되었다.",
   "nelson-mandela.achievement.2":
@@ -17808,6 +18106,10 @@ export const EDITORIAL_KO: Record<string, string> = {
   "nelson-mandela.life_arc.6": "사망했다.",
 
   /* ---------------------------------------------------------- Einstein */
+  "albert-einstein.interpretation.moment.1":
+    "훨씬 뒤에 들려준 어린 시절의 기억이며, 그가 기억하기로 한 것은 하나의 물음이었다.",
+  "albert-einstein.interpretation.achievement.1":
+    "대학 밖에 있던 한 사람이 한 해에 서로 다른 네 문제에 새로운 답을 내놓았다.",
   "albert-einstein.achievement.1":
     "1905년 — 그의 '기적의 해' — 스위스 특허청에서 정규직으로 일하면서 남는 시간에 특수상대성이론, 광전효과, 브라운 운동, 질량-에너지 등가라는 네 편의 획기적인 논문을 대학 소속 없이 발표했다.",
   "albert-einstein.achievement.2":
@@ -17948,6 +18250,8 @@ export const EDITORIAL_KO: Record<string, string> = {
     "프로필의 자율성 욕구 점수를 이해하는 데 도움이 되는 대목이다 — 기존의 더 관습적인 지위를 통해서도 같은 실권을 계속 행사할 수 있었음에도, 전례 없는 공식 칭호를 선택한 것이다.",
 
   /* ------------------------------------------------------------ Averroes */
+  "averroes.interpretation.achievement.2":
+    "그는 비판을 제쳐 두지 않고 그 논증 자체에 답했다.",
   "averroes.achievement.1":
     "약 30년에 걸쳐, 현존하는 아리스토텔레스 저작 거의 전체에 대해 단편·중편·장편 주석을 체계적으로 작성했다 — 이 저작들은 이후 이슬람 세계뿐 아니라 중세 유럽에서 아리스토텔레스를 읽는 방식에도 큰 영향을 미쳤다.",
   "averroes.achievement.2":
@@ -18012,6 +18316,10 @@ export const EDITORIAL_KO: Record<string, string> = {
     "프로필의 자기 자기 규율 점수와 맞닿아 있는 대목이다 — 패배한 적을 상대로도, 더 빨리 처리하라는 압박 속에서도 정식 법적 절차를 고수한 것이 기록으로 남아 있다.",
 
   /* ------------------------------------------------------ E. Shackleton */
+  "ernest-shackleton.moment.3":
+    "1916년 갑판도 없는 보트로 엘리펀트섬을 향하던 중, 섀클턴은 장갑을 잃어버린 사진가 프랭크 헐리에게 자기 장갑을 주었다. 그 때문에 섀클턴은 손가락에 동상을 입었다.",
+  "ernest-shackleton.interpretation.moment.3":
+    "작은 행동이지만, 책임자라는 자리를 그가 어떻게 이해했는지 보여 준다.",
   "ernest-shackleton.achievement.1":
     "1914~1917년 제국 남극 횡단 탐험대를 이끌었다. 탐험선 인듀어런스호가 유빙에 부서져 침몰한 뒤에도 28명의 대원 전원을 거의 2년 가까이 생존시켰다 — 단 한 명의 사망자도 없이 이어간 생존 노력이며, 여러 대원의 개인 일기로도 뒷받침된다.",
   "ernest-shackleton.achievement.2":
@@ -18080,6 +18388,16 @@ export const EDITORIAL_KO: Record<string, string> = {
   "elizabeth-blackwell.life_arc.6": "사망했다.",
 
   /* -------------------------------------------------- Batch 2: Darwin */
+  "charles-darwin.moment.4":
+    "지렁이가 물건을 얼마나 빨리 묻는지 재려고 다윈은 밭에 돌을 뿌려 두었다. 수십 년 뒤 돌아와 도랑을 파고 돌이 얼마나 내려갔는지 살폈다. 지렁이에 관한 그의 책은 세상을 떠나기 여섯 달 전인 1881년 10월에 나왔다.",
+  "charles-darwin.interpretation.moment.4":
+    "그때 그의 명성은 이미 확고했다. 주제 자체가 충분한 이유였던 것으로 보인다.",
+  "charles-darwin.moment.5":
+    "다윈은 2,000명에 가까운 사람과 편지를 주고받았다. 정원사, 비둘기 사육가, 외교관, 군 장교도 있었고, 그는 직접 할 수 없는 관찰을 이들에게 부탁했다.",
+  "charles-darwin.interpretation.moment.5":
+    "그는 주로 집에서 일했지만 혼자 일한 것은 아니었다. 근거의 상당 부분이 우편으로 도착했다.",
+  "charles-darwin.interpretation.achievement.2":
+    "따개비에 바친 8년은 명성과 거리가 멀었지만 그는 끝까지 해냈다.",
   "charles-darwin.achievement.1":
     "다윈은 사육 품종, 종의 지리적 분포, 화석 기록 등 여러 독립적인 증거 계열을 축적하며 약 20년에 걸쳐 근거를 모은 끝에 1859년 『종의 기원』을 출간했다 — 하나의 논증이 아니라 여러 갈래의 증거가 쌓여 만들어진 논리였다. 이후에도 그는 세인트 조지 마이바트 등 구체적인 비판자들의 반론에 직접 대응하며 이 책을 여섯 판에 걸쳐 계속 수정했다.",
   "charles-darwin.achievement.2":
@@ -18140,6 +18458,10 @@ export const EDITORIAL_KO: Record<string, string> = {
   "frederick-douglass.life_arc.6": "사망했다.",
 
   /* -------------------------------------------------- Batch 2: Ibn Sina */
+  "ibn-sina.moment.4":
+    "이븐 시나는 사만 왕조 군주의 병을 고치는 데 힘을 보탠 뒤, 그 보상으로 왕실 도서관을 이용할 수 있게 되었다.",
+  "ibn-sina.interpretation.moment.4":
+    "젊은 의사가 군주에게서 받을 수 있는 많은 것 가운데 그의 생애 기록이 기억하는 것은 책이다.",
   "ibn-sina.achievement.1":
     "그의 『의학정전』(Canon of Medicine)은 당시까지 알려진 의학 지식 — 질병과 그 원인, 치료법 — 을 단편적인 임상 기록 모음이 아니라 하나의 체계적인 분류 구조로 정리했으며, 이 저작은 이슬람 세계와 유럽 모두에서 여러 세기 동안 표준 의학 참고서로 쓰였다.",
   "ibn-sina.achievement.2":
@@ -18297,6 +18619,8 @@ export const EDITORIAL_KO: Record<string, string> = {
   "umm-kulthum.life_arc.6": "사망했다.",
 
   /* -------------------------------------------- Batch 2: Sor Juana */
+  "sor-juana-ines-de-la-cruz.interpretation.achievement.3":
+    "그는 자신을 변호하면서 동시에 다른 여성들을 위해 논증하는 길을 택했다.",
   "sor-juana-ines-de-la-cruz.achievement.1":
     "그 자신의 기록에 따르면, 그는 어린 시절 스스로 글을 깨쳤고 몇 차례의 수업만으로 라틴어를 익혔으며, 이후 식민지 시대 스페인령 아메리카에서 손꼽히게 큰 개인 장서 — 약 4천 권 — 를 모았다.",
   "sor-juana-ines-de-la-cruz.achievement.2":
@@ -18399,6 +18723,8 @@ export const EDITORIAL_KO: Record<string, string> = {
     "반 고흐는 1890년 7월 29일, 오베르쉬르우아즈 근교 밀밭에서 가슴에 총상을 입은 지 이틀 만에 세상을 떠났다. 경찰의 심문에 그는 \"내 몸은 내 것이니 내가 원하는 대로 할 자유가 있다. 아무도 탓하지 마라, 자살하고 싶었던 것은 나 자신이다\"라고만 답했으며, 반 고흐 미술관 자체의 공식 설명 역시 지금도 이를 자해로 서술한다. 이 프로필의 다른 곳에서도 인용된 스티븐 네이페와 그레고리 화이트 스미스의 2011년 전기는 이와 달리 그가 인근의 십대 청소년 둘에게 우발적으로 총을 맞고 그들을 감싸주었다고 주장했다 — 반 고흐 미술관 연구진이 2013년 이 주장을 정식으로 반박했고 대다수 학자도 받아들이지 않고 있지만, 이는 이 프로필이 참고하는 모든 자료가 사망 경위에 대해 완전히 합의하지는 않는다는 뜻이기도 하다. 그의 사후 명성은 생전의 무명과는 뚜렷이 대조되었다 — 살아 있을 때는 거의 팔리지 않았던 그림들이 지금은 서양 미술사에서 가장 값비싸고 인기 있는 작품으로 손꼽힌다.",
 
   /* -------------------------------------------------- Batch 3: T. Aquinas */
+  "thomas-aquinas.interpretation.achievement.1":
+    "모든 물음을 같은 방식으로 다루기에 수천 쪽을 하나의 구조로 읽을 수 있다.",
   "thomas-aquinas.achievement.1":
     "『신학대전』은 그리스도교 신학과 아리스토텔레스 철학 전체를 하나의 정합적인 구조적 틀 안에 조직했으며, 수천 개에 이르는 개별 항목 전반에 걸쳐 질문-반론-답변이라는 일관된 방법을 적용했다 — 이는 현존하는 텍스트 자체의 구성에서 직접 확인할 수 있는 사실이다.",
   "thomas-aquinas.achievement.2":
@@ -18425,6 +18751,16 @@ export const EDITORIAL_KO: Record<string, string> = {
   "thomas-aquinas.life_arc.6": "석 달 뒤 포사노바 수도원에서 사망했다, 『신학대전』은 미완으로 남았다.",
 
   /* -------------------------------------------------- Batch 3: Maimonides */
+  "maimonides.moment.3":
+    "마이모니데스는 스물세 살 무렵 미슈나 전체에 대한 주해를 쓰기 시작해 1168년에 마쳤다. 그 기간의 일부는 필요한 책도 없이 떠도는 망명 생활이었다.",
+  "maimonides.interpretation.moment.3":
+    "거처를 옮겨 다니는 생활은 작업을 늦추었을 뿐 멈추게 하지는 못했다.",
+  "maimonides.interpretation.achievement.1":
+    "한 전통 전체를 하나의 질서로 엮은 일로, 이 특성이 아주 큰 규모로 드러난 경우다.",
+  "maimonides.interpretation.achievement.3":
+    "그는 학문만 했다면 맡지 않아도 되었을 공적인 책임을 짊어졌다.",
+  "maimonides.interpretation.achievement.2":
+    "율법과 철학, 의학 모두 그의 관심을 오래 붙들어 진지한 저작으로 이어졌다.",
   "maimonides.achievement.1":
     "『미슈네 토라』는 유대 종교법 전체를 열네 권에 걸쳐 하나의 정합적이고 주제별로 체계화된 법전으로 조직했다 — 이는 전례 없는 조직화 작업으로, 현존하는 텍스트에서 직접 확인할 수 있다.",
   "maimonides.achievement.2":
@@ -18517,6 +18853,14 @@ export const EDITORIAL_KO: Record<string, string> = {
   "br-ambedkar.life_arc.6": "카스트 차별에 항의해 불교로 개종했으며, 몇 주 뒤 세상을 떠났다.",
 
   /* -------------------------------------------------- Batch 3: K. Johnson */
+  "katherine-johnson.moment.4":
+    "1962년 존 글렌의 궤도 비행을 앞두고 존슨은 컴퓨터가 낸 수치를 탁상 계산기로 직접 다시 계산해 달라는 요청을 받았다. 마고 리 셰털리에 따르면 하루 반이 걸렸고, 결과는 일치했다.",
+  "katherine-johnson.interpretation.moment.4":
+    "길고 정확해야 했으며 거의 드러나지 않는 일이었지만, 한 사람의 안전이 거기에 달려 있었다.",
+  "katherine-johnson.interpretation.achievement.3":
+    "수학은 이미 있었지만, 그것을 이 문제에 쓰는 방법은 없었다.",
+  "katherine-johnson.interpretation.achievement.1":
+    "우주비행사는 기계가 낸 답을 믿기 전에 그의 확인을 원했다.",
   "katherine-johnson.achievement.1":
     "그는 앨런 셰퍼드의 1961년 비행 궤도를 수작업으로 계산했고, 존 글렌이 1962년 궤도 비행에 나서기 전 글렌 본인의 요청으로 그 궤도 계산을 직접 검증했다 — 실제 임무 결과와 직결된, 구체적으로 기록된 계산이다.",
   "katherine-johnson.achievement.2":
@@ -18638,6 +18982,14 @@ export const EDITORIAL_KO: Record<string, string> = {
     "안정적이고 자리 잡힌 위치를 떠나 자신의 이름으로 쌓아가는 경력을 선택한 것은 프로필의 자율성 욕구와 선제적 행동력 점수를 뒷받침하는 구체적인 기록 하나다.",
 
   /* -------------------------------------------------------- Batch 4: A. Morita */
+  "akio-morita.moment.4":
+    "1989년 모리타가 함께 쓴 책 《'No'라고 말할 수 있는 일본》은 미국에서 큰 논란을 불렀다. 그는 이후 책과 거리를 두었고, 1991년에 나온 정식 영어판에는 그의 글이 실리지 않았다.",
+  "akio-morita.interpretation.moment.4":
+    "입장에서 물러섰다고 해서 생각이 바뀌었다고 단정할 수는 없다. 이 점수의 확신도가 높지 않은 이유 중 하나다.",
+  "akio-morita.interpretation.moment.2":
+    "가장 매서운 항의 편지가 오랜 협력의 시작이 되었다.",
+  "akio-morita.interpretation.achievement.1":
+    "그는 업계 대부분이 아직 보지 못한 트랜지스터의 쓰임새에 돈을 걸었다.",
   "akio-morita.achievement.1":
     "1953년 그는 여전히 작은 규모였던 회사를 걸고 웨스턴 일렉트릭으로부터 트랜지스터 기술의 크고 사실상 회수 불가능한 라이선스 비용을 지불하기로 결정했다 — 당시 업계 전반은 트랜지스터가 그가 만들고자 했던 소비자 가전보다는 주로 보청기에나 어울린다고 여기던 시기였다.",
   "akio-morita.achievement.2":
@@ -18775,6 +19127,16 @@ export const EDITORIAL_KO: Record<string, string> = {
   "malcolm-x.life_arc.6": "자택이 화염병 공격을 받고 구체적인 살해 협박을 받은 뒤에도 공개 활동을 이어가다가, 암살당했다.",
 
   /* --------------------------------------------------- Batch 5: Wilbur Wright */
+  "wilbur-wright.moment.4":
+    "프로펠러의 모양을 정하는 과정에서 라이트 형제는 아주 오래 논쟁했다. 두 사람의 기록에 따르면 서로 상대의 주장으로 돌아서 버려, 처음과 똑같이 의견이 갈리는 일이 잦았다.",
+  "wilbur-wright.interpretation.moment.4":
+    "그렇게 쉽게 입장을 바꾸었다는 것은 누가 옳은지가 아니라 프로펠러를 두고 다투었다는 뜻으로 읽힌다.",
+  "wilbur-wright.moment.5":
+    "최초의 동력 비행으로부터 거의 2년이 지난 1905년 10월 5일, 윌버는 형제의 세 번째 동력 비행기로 데이턴 근처 들판 위를 39분 동안 돌며 약 39km를 날았다.",
+  "wilbur-wright.interpretation.moment.5":
+    "유명한 첫 비행에서 멈추지 않고 쓸 만한 기계가 될 때까지 작업을 이어 갔다.",
+  "wilbur-wright.interpretation.achievement.1":
+    "중요한 것은 순서다. 먼저 재고, 활공하고, 그다음에야 엔진을 달았다.",
   "wilbur-wright.achievement.1":
     "1900년부터 1903년까지 윌버와 동생 오빌은 키티호크에서 단계적이고 체계적인 연구 프로그램을 진행했다 — 기존에 발표된 양력 데이터가 신뢰할 수 없다는 것을 발견한 뒤 직접 풍동을 만들었고, 동력 비행을 시도하기 전 여러 시즌에 걸쳐 무동력 글라이더를 시험했으며, 1903년 12월 최초의 지속적이고 조종 가능한 동력 비행으로 이어졌다.",
   "wilbur-wright.achievement.2":
@@ -18832,6 +19194,16 @@ export const EDITORIAL_KO: Record<string, string> = {
     "이 패턴이 이 한 번의 초기 일화에 그치지 않고 수십 년에 걸친 경력 전반에서 반복된다는 점은 프로필의 선제적 행동력 및 자율성 욕구 점수와 부합한다.",
 
   /* --------------------------------------------------- Batch 5: Galileo Galilei */
+  "galileo-galilei.moment.3":
+    "갈릴레오는 1610년 3월 2일까지 목성의 위성을 관측했다. 이를 알리는 책은 불과 11일 뒤인 3월 13일 베네치아에서 출간되었다.",
+  "galileo-galilei.interpretation.moment.3":
+    "책이 인쇄되는 동안에도 그는 관측 결과를 더하고 있었다.",
+  "galileo-galilei.moment.4":
+    "피렌체 근교에 가택 연금되고 출판도 금지된 상태에서 갈릴레오는 《새로운 두 과학》을 완성했다. 원고는 이탈리아 밖으로 옮겨져 1638년 레이던에서 인쇄되었다. 그는 이미 일흔을 넘겼고 앞을 볼 수 없었다.",
+  "galileo-galilei.interpretation.moment.4":
+    "재판은 그의 자유를 빼앗았지만 연구를 끝내지는 못했다. 다만 이 책은 물리학에 머물렀다.",
+  "galileo-galilei.interpretation.achievement.1":
+    "대부분은 새 도구로 배를 보았지만, 그는 그것으로 또 무엇을 볼 수 있는지 궁금해했다.",
   "galileo-galilei.achievement.1":
     "1609년 네덜란드제 망원경에 대한 소문을 전해 듣자, 갈릴레오는 몇 달 만에 자신만의 망원경을 만들고 빠르게 개선했으며, 이를 판매 당시 강조되던 지상·군사적 용도가 아니라 하늘로 향하게 했다 — 첫 관측 이후 약 1년 만에 『별들의 소식』에서 목성의 위성 등의 발견을 발표했다.",
   "galileo-galilei.achievement.2":
@@ -18854,6 +19226,12 @@ export const EDITORIAL_KO: Record<string, string> = {
   "galileo-galilei.life_arc.6": "가택 연금 상태로 사망했다.",
 
   /* ------------------------------------------------------- Batch 5: Niels Bohr */
+  "niels-bohr.moment.3":
+    "1930년 솔베이 회의에서 아인슈타인은 양자론의 기본 한계를 깨는 듯한 상자를 제시했다. 보어는 그날 저녁 내내 괴로워했지만 결국 답을 찾았고, 그 답은 다름 아닌 아인슈타인의 상대성 이론에 기댄 것이었다.",
+  "niels-bohr.interpretation.moment.3":
+    "그는 반론에 괴로워할 만큼 그것을 진지하게 받아들였다. 그의 답 일부에는 이후 물리학자들이 의문을 제기하기도 했다.",
+  "niels-bohr.interpretation.achievement.1":
+    "당시 물리학과 맞지 않는 생각이었지만, 관측된 사실과 맞았기에 그는 받아들였다.",
   "niels-bohr.achievement.1":
     "원자의 보어 모형과 이후의 코펜하겐 해석은 고전 물리학과 양자 현상을 조화시키는 일관된 개념적 틀을 구축했다 — 당시 고전 물리학으로부터의 진정으로 새로운 이탈로, 1922년 노벨상 수상 이유와 에이브러햄 파이스의 상세한 지적 전기를 통해 기록되어 있다.",
   "niels-bohr.achievement.2":
@@ -18938,6 +19316,12 @@ export const EDITORIAL_KO: Record<string, string> = {
   "rabindranath-tagore.life_arc.6": "사망했다.",
 
   /* ------------------------------------------------------------ Batch 6: Aristotle */
+  "aristotle.moment.3":
+    "《동물지》는 달걀 속에서 병아리가 자라는 과정을 따라간다. 사흘쯤 지나면 첫 흔적이 보이고, 심장은 뛰는 핏방울처럼 나타나며, 열흘째에는 모든 부위가 보이고, 스무 날 무렵에는 건드리면 소리를 낸다고 적었다.",
+  "aristotle.interpretation.moment.3":
+    "단계마다 끈기 있게 보고 적은 기록이다. 그가 직접 연 알이 몇 개인지는 알려져 있지 않다.",
+  "aristotle.interpretation.achievement.2":
+    "그는 주제가 무엇이든 논증을 타당하게 만드는 것이 무엇인지 물었다.",
   "aristotle.achievement.1":
     "아리스토텔레스가 남긴 저작은 논리학, 자연학, 형이상학, 윤리학, 정치학, 수사학, 시학, 생물학에까지 이른다 — 스탠퍼드 철학 백과사전이 고대에 알려진 거의 모든 탐구 분야를 아우른다고 평가하는, 독창적이며 상호 참조된 방대한 저술이다.",
   "aristotle.achievement.2":
@@ -19003,6 +19387,14 @@ export const EDITORIAL_KO: Record<string, string> = {
   "grace-hopper.life_arc.6": "사망했다.",
 
   /* -------------------------------------------------------------- Batch 6: C. V. Raman */
+  "cv-raman.moment.2":
+    "1928년 라만과 K. S. 크리슈난은 망원경으로 햇빛을 모아 흔한 액체 약 60가지를 조사했다. 정도의 차이는 있었지만 모든 액체에서 새로운 산란광이 나타났다.",
+  "cv-raman.interpretation.moment.2":
+    "한 가지 액체였다면 신기한 현상에 그쳤겠지만, 예순 가지에서 확인되자 물질의 성질이 되었다.",
+  "cv-raman.interpretation.moment.1":
+    "10년 동안 물리학은 월급도 자리도 주지 않았지만, 그는 퇴근 뒤에 연구를 이어 갔다.",
+  "cv-raman.interpretation.achievement.2":
+    "노벨상을 받은 뒤 그는 다른 이들이 연구할 수 있는 터전을 만드는 데 오랜 시간을 들였다.",
   "cv-raman.achievement.1":
     "1928년, 라만은 여러 역사적 기록에 따르면 실제 실험 작업의 상당 부분을 수행한 연구원이었던 K. S. 크리슈난과 함께, 처음에는 햇빛과 단순한 프리즘으로 관찰을 시작해 이후 라만 자신이 설계한 분광기로 정밀한 측정이 가능해진 방식을 통해, 빛이 투명한 물질에 의해 산란될 때 파장이 변한다는 사실을 입증했다 — 이 현상은 훗날 라만 효과로 불리게 되었다. 노벨위원회는 1930년 물리학상 후보로 라만의 이름만을 추천했고 크리슈난은 후보에도 오르지 못했는데, 일부 인도 과학사 연구자들은 이 결정이 발견 과정에서 그가 맡았던 역할을 온전히 반영하지 못했다고 평가해 왔다.",
   "cv-raman.achievement.2":
@@ -19088,6 +19480,14 @@ export const EDITORIAL_KO: Record<string, string> = {
 
   /* ------------------------------------------- Batch 7 (exposure-priority): Alan Turing */
   /* CLOSURE PASS: achievements 1-2 deleted (unsupported by this person's roster rationale). moment.1 corrected to match the rationale's own quoted phrase and dropped an invented colleague count. Profile V2 pilot (2026-08): see the EN block's comment for what changed and why. */
+  "alan-turing.moment.3":
+    "1939년 독일 해군의 에니그마는 풀 수 없다는 생각이 널리 퍼져 있었다. 동료의 회고에 따르면 튜링은 아무도 손대지 않아 혼자 차지할 수 있다는 이유로 이 문제를 맡았다. 1941년부터는 그 암호문을 읽을 수 있었다.",
+  "alan-turing.interpretation.moment.3":
+    "문제가 풀리기까지 그는 1년 넘게 매달렸고, 노획한 자료와 동료들의 도움도 있었다.",
+  "alan-turing.interpretation.achievement.1":
+    "그는 상상 속 기계 하나로 가능한 모든 계산을 설명했다.",
+  "alan-turing.interpretation.achievement.3":
+    "그는 아무도 결론 낼 수 없는 질문을 직접 시험해 볼 수 있는 질문으로 바꾸었다.",
   "alan-turing.achievement.1":
     "1936년 논문 「계산 가능한 수에 관하여, 결정문제에의 응용과 함께」에서 튜링은 알고리즘으로 표현 가능한 모든 계산을 수행할 수 있는 '보편 계산 기계'라는 개념을 제시했다 — 훗날 수학사에서 가장 영향력 있는 논문 가운데 하나로 평가받는 이 이론적 토대는, 그런 기계가 실제로 만들어지기 수년 전에 나온 현대 컴퓨터 개념의 근간이다.",
   "alan-turing.achievement.2":
@@ -19143,6 +19543,26 @@ export const EDITORIAL_KO: Record<string, string> = {
 
   /* --------------------------------------- Batch 7 (exposure-priority): Rosalind Franklin */
   /* CLOSURE PASS: achievement.1 (Photograph 51) and turning_point.1 (Watson-Crick credit dispute) deleted — neither is in this person's own roster rationale. moment.1 narrowed to drop an invented "King's College / DNA fibers" return detail not in that rationale either. Profile V2 pilot (2026-08): see the EN block's comment for what changed and why. */
+  "rosalind-franklin.moment.3":
+    "1951년 프랭클린은 탄소를 두 부류로 뚜렷이 나눈 논문을 발표했다. 약 3,000°C로 가열하면 결정질 흑연으로 바뀌는 탄소와, 아무리 가열해도 바뀌지 않는 탄소다.",
+  "rosalind-franklin.interpretation.moment.3":
+    "수많은 측정 결과를 다른 화학자도 쓸 수 있는 단순한 구분 하나로 정리한 일로, 이 점수가 가리키는 바와 맞닿아 있다.",
+  "rosalind-franklin.moment.4":
+    "1956년 암 수술을 받은 프랭클린은 1957년 1월 연구실로 돌아왔다. 그해 치료를 받는 사이사이 식물 바이러스 연구를 이어 갔고, 소아마비 바이러스를 다룰 새 연구도 계획했다.",
+  "rosalind-franklin.interpretation.moment.4":
+    "벌여 둔 일을 마무리하는 데 그치지 않고 새로운 일까지 시작했다는 점이 눈에 띈다.",
+  "rosalind-franklin.moment.5":
+    "1951년 11월 왓슨과 크릭이 만든 첫 DNA 모형을 본 프랭클린은 그 구조가 유지될 수 없다는 점을 곧바로 알아차렸다. 자료를 먼저 모으고 모형은 그다음에 만든다는 것이 그의 원칙이었다.",
+  "rosalind-franklin.interpretation.moment.5":
+    "같은 기준에는 대가도 있었다. 그가 더 확실한 근거를 기다리는 동안 다른 이들은 추측을 마다하지 않았다.",
+  "rosalind-franklin.interpretation.moment.2":
+    "사진보다 기기를 다듬는 몇 달이 먼저였다. 그 선명함은 운이 아니라 준비의 결과였다.",
+  "rosalind-franklin.interpretation.achievement.2":
+    "이미 석탄 전문가였지만 그는 파리로 가서 까다로운 기술 하나를 처음부터 새로 익혔다.",
+  "rosalind-franklin.moment.6":
+    "DNA의 두 형태 가운데 A형에서는 나선이 뚜렷이 보이지 않았다. 프랭클린은 1952년 내내 A형을 더 선명하게 촬영하고 그 무늬를 수학으로 분석했다.",
+  "rosalind-franklin.interpretation.moment.6":
+    "증거만으로는 아직 답이 나오지 않았기에 그는 다시 그 문제로 돌아갔다.",
   "rosalind-franklin.achievement.1":
     "1951년부터 1953년까지 킹스칼리지 런던에서 프랭클린은 X선 회절을 이용해 그때까지 나온 것 중 가장 선명한 DNA 섬유 이미지 — 훗날 '사진 51번'으로 알려지는 이미지를 포함해 — 를 촬영했고, DNA가 습도에 따라 두 가지 뚜렷한 구조 형태로 존재한다는 것과 인산기 골격이 분자 바깥쪽에 위치한다는 것을 처음으로 규명했다. 동료 모리스 윌킨스는 프랭클린의 동의 없이 사진 51번을 제임스 왓슨에게 보여주었고, 왓슨과 크릭이 1953년 4월 네이처에 발표해 이중나선 모델을 공개한 논문은 '프랭클린과 윌킨스의 미발표 기여에 대한 전반적인 인지에서 자극받았다'는 짧은 각주 하나로만 그 점을 밝혔다. 프랭클린 자신의 논문은 독자적으로 도출한 근거자료를 담아 같은 호에 나란히 게재되었다.",
   "rosalind-franklin.achievement.2":
@@ -19169,6 +19589,10 @@ export const EDITORIAL_KO: Record<string, string> = {
 
   /* -------------------------------------------- Batch 7 (exposure-priority): Jane Goodall */
   /* CLOSURE PASS: moment.1 narrowed to drop an invented "no university degree" claim and an invented "most established researchers... unconventional" characterization not in this person's own roster rationale. turning_point.1 narrowed to drop an invented 1986/conference detail. */
+  "jane-goodall.moment.2":
+    "구달은 1960년 곰베에 도착했지만 침팬지들은 처음에 그를 보고 달아났다. 몇 달 동안 끈기 있게 찾아다니고 지켜본 끝에야 침팬지가 고기를 먹고 도구를 만드는 모습을 볼 수 있었다.",
+  "jane-goodall.interpretation.moment.2":
+    "모두가 기억하는 발견은 보여 줄 것이 거의 없던 긴 시간 뒤에 찾아왔다.",
   "jane-goodall.achievement.1":
     "1960년 곰비에서, 침팬지가 나뭇가지의 잎을 훑어내고 그것을 흰개미집에 넣어 흰개미를 낚아 올리는 모습을 관찰했다 — 인간이 아닌 동물의 도구 사용과 도구 제작을 보여주는 직접적인 증거였다. 이 소식을 접한 스승 루이스 리키는 \"이제 우리는 인간을 다시 정의하거나, 도구를 다시 정의하거나, 아니면 침팬지를 인간으로 받아들여야 한다\"고 썼다 — 그때까지 도구 제작은 인간과 다른 동물을 가르는 결정적 경계로 여겨져 왔다.",
   "jane-goodall.achievement.2":
@@ -19190,6 +19614,30 @@ export const EDITORIAL_KO: Record<string, string> = {
 
   /* ---------------------------------------- Batch 7 (exposure-priority): Benjamin Franklin */
   /* CLOSURE PASS: achievement.1 narrowed to drop an invented "single council" mechanism (round 2: also dropped an invented "more than twenty years" figure — the rationale says only "decades"). achievement.2 narrowed to use this person's own rationale's exact institution name rather than an added "first in the colonies" superlative. moment.1 narrowed to drop an invented age/indenture detail. turning_point.1 narrowed to drop invented "Privy Council" / "Hutchinson letters" specifics not in the rationale (the Cockpit-hearing claim itself is retained — it is directly named there). */
+  "benjamin-franklin.moment.2":
+    "의회의 새 의원이 자신에게 반대하고 나서자, 프랭클린은 그 의원의 서재에 있는 희귀한 책을 빌려 달라고 청했다. 일주일 뒤 깊은 감사의 글과 함께 책을 돌려주었고, 프랭클린의 기록에 따르면 그 의원은 이후 늘 그를 도우려 했다.",
+  "benjamin-franklin.interpretation.moment.2":
+    "논쟁으로 설득하기보다 상대가 호의를 베풀 이유를 만들어 준 셈이다. 다만 프랭클린 자신이 전한 이야기다.",
+  "benjamin-franklin.moment.3":
+    "1747년부터 프랭클린은 자신의 전기 실험을 런던의 친구 피터 콜린슨에게 편지로 알렸다. 유리병에 전기를 모으는 방법을 다룬 편지도 있었다. 이 편지들은 1751년 소책자로 묶여 나왔다.",
+  "benjamin-franklin.interpretation.moment.3":
+    "유명한 연 실험 한 번이 아니라, 거듭한 실험을 그때그때 적어 나간 기록이다.",
+  "benjamin-franklin.moment.4":
+    "프랭클린은 작은 공책에 붉은 잉크로 줄을 긋고 열세 가지 덕목마다 한 쪽씩 두어, 그날 찾은 잘못을 검은 점으로 표시했다. 그는 생각보다 잘못이 훨씬 많았다고 적었다.",
+  "benjamin-franklin.interpretation.moment.4":
+    "그는 좋은 다짐만 믿지 않고 날마다 스스로를 점검했다.",
+  "benjamin-franklin.moment.5":
+    "소년 시절 프랭클린은 《스펙테이터》에 실린 글의 요점을 적어 두고 며칠 뒤 그 메모만으로 글을 다시 써 보았다. 그런 다음 원문과 견주어 잘못된 곳을 찾아 고쳤다.",
+  "benjamin-franklin.interpretation.moment.5":
+    "가르쳐 줄 사람이 없었기에 그는 원문을 스승으로 삼았다.",
+  "benjamin-franklin.moment.6":
+    "프랭클린은 필라델피아에 회비로 운영하는 도서관을 세울 계획을 짜고 회원을 찾아 나섰다. 무척 애쓴 끝에 첫 책값을 낼 사람을 쉰 명쯤 모았는데, 대부분 젊은 상인과 장인이었다.",
+  "benjamin-franklin.interpretation.moment.6":
+    "그는 뜻을 같이한 몇 사람과 먼저 시작했고, 나중에는 다른 도시들도 이를 본떴다.",
+  "benjamin-franklin.moment.7":
+    "프랭클린이 집에 불이 나는 까닭을 다룬 글을 쓴 뒤, 서른 명이 모여 서로 불 끄는 일을 돕는 조직을 만들었다. 비슷한 조직이 잇따라 생겨 도시의 재산 소유자 대부분이 참여하게 되었다.",
+  "benjamin-franklin.interpretation.moment.7":
+    "글은 실제 행동으로 이어졌다. 이웃들이 양동이를 들고 불난 집으로 달려왔다.",
   "benjamin-franklin.achievement.1":
     "1754년, 독립이 현실적인 정치적 쟁점이 되기 수십 년 전에, 당시 다른 사람들은 아직 시급하다고 여기지 않았던 구조적 필요를 읽어낸 올버니 연합안 — 식민지들의 통합된 통치를 위한 틀 — 을 내놓았다. 당시에는 거부되었지만, 이후 역사적으로 선견지명이 있었다고 평가받아 왔다.",
   "benjamin-franklin.achievement.2":
@@ -19247,6 +19695,12 @@ export const EDITORIAL_KO: Record<string, string> = {
 
   /* --------------------------------------- Batch 7 (exposure-priority): Wangari Maathai */
   /* CLOSURE PASS: moment.1 narrowed to drop an invented "tens of millions of trees" outcome. turning_point.1 narrowed to drop the 2004/Nobel Peace Prize claim entirely — this person's own roster rationale documents the government opposition/arrests but never mentions the Nobel Prize by name, date, or specific award rationale (only a bare `nobel_laureate` tag, which is not prose content this pipeline may narrate from). */
+  "wangari-maathai.moment.2":
+    "산림 전문가들은 교육받지 못한 농촌 여성이 나무를 기를 수 있다고 믿지 않았다. 마타이의 운동은 여성들이 직접 묘목을 기르게 하고 적은 돈이나마 대가를 주었다. 마타이는 이들을 졸업장 없는 산림 전문가라고 불렀다.",
+  "wangari-maathai.interpretation.moment.2":
+    "전문가들이 제외한 바로 그 사람들을 믿는 데서 출발한 계획이었다.",
+  "wangari-maathai.interpretation.achievement.1":
+    "그는 나무와 물, 땔감, 여성의 노동 시간을 하나의 문제로 보았다.",
   "wangari-maathai.achievement.1":
     "1977년, 케냐에서 목격한 삼림 파괴와 토양 침식을 농촌 여성들이 물과 땔감을 구하러 다니며 짊어지는 일상적 부담과 직접 연결지어 그린벨트 운동을 창설했다 — 당시 환경운동의 통상적인 틀과는 다르게, 환경 복원과 풀뿌리 차원의 생활 개선을 하나로 엮은 접근이었다.",
   "wangari-maathai.achievement.2":
@@ -19267,6 +19721,14 @@ export const EDITORIAL_KO: Record<string, string> = {
   "wangari-maathai.life_arc.6": "사망했다.",
 
   /* CLOSURE PASS: achievement.1 (child-prodigy touring) deleted — not in this person's own roster rationale. turning_point.1 narrowed to drop an invented Archbishop's name and the invented "literal kick from a steward" anecdote; Vienna and the freelance-vs-fixed-position framing are retained since both are directly in that rationale. Profile V2 pilot (2026-08): see the EN block's comment for what changed and why. */
+  "wolfgang-amadeus-mozart.interpretation.moment.2":
+    "6주 동안 긴 작품 세 편을 썼다면 다른 일을 할 틈은 거의 없었을 것이다. 다만 하루하루를 어떻게 보냈는지는 알 수 없다.",
+  "wolfgang-amadeus-mozart.interpretation.achievement.2":
+    "익숙한 형식 안에서 작업하면서 그 형식이 담을 수 있는 것을 바꾸어 놓았다.",
+  "wolfgang-amadeus-mozart.moment.3":
+    "1783년 10월 말 린츠에 도착한 모차르트에게는 그곳에서 열 연주회에 쓸 교향곡이 없었다. 그는 새 곡을 숨 가쁘게 쓰고 있다고 아버지에게 알렸고, 그 곡은 11월 4일에 연주되었다.",
+  "wolfgang-amadeus-mozart.interpretation.moment.3":
+    "남은 시간은 며칠뿐이었지만, 그 곡은 지금도 꾸준히 연주된다.",
   "wolfgang-amadeus-mozart.achievement.1":
     "약 30년에 걸친 작곡 활동 동안 모차르트는 쾨헬 번호로 정리된 800곡이 넘는 작품을 남겼다 — 어린 시절에 쓴 초기 미뉴에트인 K.1부터 미완성으로 남은 레퀴엠 K.626까지다. 그의 작품은 교향곡(41곡), 협주곡(피아노협주곡만 27곡), 오페라, 실내악, 종교음악에 이르기까지 각 장르를 일회성이 아닌 지속적인 작업으로 다뤘다.",
   "wolfgang-amadeus-mozart.achievement.2":
@@ -19373,6 +19835,8 @@ export const EDITORIAL_KO: Record<string, string> = {
     "파인먼 다이어그램과 경로적분 정식화는 오늘날까지도 이론물리학 전반의 표준 도구로 쓰이며, 《파인먼의 물리학 강의》는 강의가 녹음된 지 수십 년이 지난 지금도 물리학도들 사이에서 참고서로 남아 있다. 챌린저호 참사의 원인을 밝혀낸 그의 공개적 역할은 오늘날까지도 회자되는 하나의 모범을 남겼다 — 현직 과학자가 기술적 발견을 일반 대중에게 직접, 눈에 보이는 방식으로 전달한 사례다.",
 
   /* --- 이븐 할둔: 고대·중세 인물에 대한 엄격한 사료 구분 원칙을 적용 --- */
+  "ibn-khaldun.interpretation.achievement.1":
+    "그는 개별 통치자를 넘어 여러 왕조를 함께 설명할 규칙을 찾았다.",
   "ibn-khaldun.achievement.1":
     "1377년 저술한 《무깟디마》는 그가 계획한 보편사(普遍史)의 방법론적 서론으로, 왕조의 흥망을 이끄는 원동력으로서 아사비야(집단적 결속력) 개념을 발전시켰다. 이 저작은 역사학·사회학·경제사상의 시조 격 문헌으로 널리 평가받는다.",
   "ibn-khaldun.achievement.2":
@@ -19395,6 +19859,12 @@ export const EDITORIAL_KO: Record<string, string> = {
     "《무깟디마》의 이론적 틀 — 집단적 결속력을 왕조 흥망의 원동력으로 보고, 정복 집단이 기존 문명을 흡수했다가 다시 새로운 세력에 밀려나는 순환을 설명하는 관점 — 은 오늘날 사회학·역사학·경제사상의 시조적 기여로 인정받으며, 그가 평생 대부분을 전업 학자가 아니라 현직 법학자·관료로 지냈음에도 불구하고 수 세기가 지난 지금까지도 사상사 연구자들 사이에서 연구되고 있다.",
 
   /* --- 공자: 고대 인물에 대한 엄격한 사료 구분 원칙을 적용 --- */
+  "confucius.moment.3":
+    "공자가 죽은 뒤 제자들이 엮은 《논어》에는, 그가 제나라에서 소(韶) 음악을 듣고 석 달 동안 고기 맛을 알지 못했다는 이야기가 실려 있다.",
+  "confucius.interpretation.moment.3":
+    "그를 따르던 이들이 전한 짧은 이야기지만, 그들이 기억하기로 한 것은 무언가에 온전히 사로잡힌 모습이었다.",
+  "confucius.interpretation.moment.1":
+    "후대에 존경하는 이들이 다듬은 이야기지만, 그가 가르침을 멈추지 않았다는 점은 한결같다.",
   "confucius.achievement.1":
     "육예(六藝)를 중심으로 한 사학(私學)을 열어, 세습 신분에 관계없이 배움의 문을 열었다 — 전통에 따르면 수천 명에 이르는 제자를 두었다고 하며, 이는 그가 살아있던 당대에 이미 귀족만이 정규 교육을 받을 수 있던 통념에서 벗어난, 기록으로 뒷받침되는 행보였다.",
   "confucius.moment.1":
@@ -19986,6 +20456,12 @@ export const EDITORIAL_KO: Record<string, string> = {
     "이는 이 프로필의 자율성 욕구 및 독립적 사고 점수와 함께 놓고 볼 수 있다 — 개인적·정치적 신념과 제도적·상업적 이해가 정면으로 충돌하는 순간, 전자를 우선시한 것으로 문서화된 사례다.",
 
   /* ------------------------------------------------------- Roster 12: Marcus Aurelius */
+  "marcus-aurelius.moment.3":
+    "전쟁으로 빈 국고를 채우려고 마르쿠스 아우렐리우스는 트라야누스 포룸에서 잔과 그릇, 보석 같은 황실의 사치품을 경매에 부쳤다고 전한다. 이 이야기는 후대에 쓰였고 믿기 어려운 대목도 많은 《히스토리아 아우구스타》에 나온다.",
+  "marcus-aurelius.interpretation.moment.3":
+    "사실이라면 황궁보다 나라를 앞세운 일이다. 다만 출처가 약하므로 가볍게 받아들이는 편이 좋다.",
+  "marcus-aurelius.interpretation.achievement.1":
+    "군영은 조용히 생각하기 어려운 곳이지만, 그는 그곳에서도 거듭 사색으로 돌아갔다.",
   "marcus-aurelius.achievement.1":
     "《명상록》은 그가 사적으로 남긴 철학적 성찰의 기록으로, 다뉴브강 전선에서 마르코만니 전쟁을 치르며 종군하던 시기에 상당 부분이 쓰였다 — 출판을 염두에 두지 않은 채 실제 군사적 압박 속에서도 유지된 지속적인 개인적 수행이었다.",
   "marcus-aurelius.achievement.2":
@@ -20002,6 +20478,10 @@ export const EDITORIAL_KO: Record<string, string> = {
     "이는 이 프로필에서 문서로 뒷받침되는 위험 감수성과 함께 놓고 볼 수 있다 — 안전한 곳에서 전쟁을 지휘하는 대신 전선에서 개인적 위험을 감수하기로 한 지속적인 선택이다.",
 
   /* ------------------------------------------------------- Roster 14: Abraham Lincoln */
+  "abraham-lincoln.moment.3":
+    "1864년 8월, 일부 북부 정치인은 여전히 노예 해방을 포기하면 전쟁이 짧아질 수 있다고 기대했다. 링컨은 방문객들에게 흑인 병사들을 다시 노예로 돌려보낸다면 자신은 현세에서도 영원히도 저주받아 마땅하다고 말했다.",
+  "abraham-lincoln.interpretation.moment.3":
+    "방문객이 받아 적은 말이다. 그해 여름의 다른 대화에서 그가 얼마나 단호했는지는 역사가들 사이에 논의가 있다.",
   "abraham-lincoln.achievement.1":
     "정규 교육 없이 상점 점원과 측량사로 일하며 독학으로 법을 공부해 1836년 변호사가 되었고, 대통령이 된 뒤에는 게티즈버그 연설과 두 번째 취임 연설을 직접 손으로 써 전쟁의 의미를 다시 규정했다 — 오늘날까지도 인용되는 글이다.",
   "abraham-lincoln.achievement.2":
@@ -20034,6 +20514,8 @@ export const EDITORIAL_KO: Record<string, string> = {
     "이는 이 프로필의 높은 독립적 사고 점수와 맞닿아 있다 — 조직에 대한 충성이 아니라 개인적 판단에 따라 자신이 속한 정당 기득권과 공개적으로, 값비싼 대가를 치르며 결별한 사례다.",
 
   /* ------------------------------------------------------- Roster 14: Alexander Hamilton */
+  "alexander-hamilton.interpretation.achievement.1":
+    "국채, 은행, 조폐국마다 긴 보고서가 필요했고 그는 하나하나 내놓았다.",
   "alexander-hamilton.achievement.1":
     "국가 부채 조달, 미국 제1은행 설립, 조폐국 창설을 하나로 엮은 초기 연방 재정 체계 전체를 설계했다 — 재임 약 2년 사이에 그가 직접 작성한 재무부 보고서들에 담긴, 순서까지 짜인 하나의 통합 프로그램이었다.",
   "alexander-hamilton.achievement.2":
@@ -20082,6 +20564,10 @@ export const EDITORIAL_KO: Record<string, string> = {
     "이 프로필에서 모호함 감내력이 낮게 평가된 근거는 진단을 내리는 것이 아니라, 말년에 기록된 행동 패턴 자체다.",
 
   /* ------------------------------------------------------- Roster 14: Elizabeth I */
+  "elizabeth-i.moment.3":
+    "1559년 2월 하원은 새로 즉위한 여왕에게 결혼을 청했다. 엘리자베스는 훗날 대리석 비석에 한 여왕이 처녀로 살다 죽었다고 새겨진다면 그것으로 충분하다고 답했다.",
+  "elizabeth-i.interpretation.moment.3":
+    "즉위한 지 얼마 되지 않은 때였고, 주변의 거의 모든 사람이 그 반대를 당연하게 여겼다.",
   "elizabeth-i.achievement.1":
     "의도적으로 온건하게 설계한 개신교-가톨릭 종교 정착안을 통해 44년간 잉글랜드 왕위를 지켰으며, 1588년 스페인 무적함대가 다가올 때 안전한 곳으로 피하는 대신 틸버리에서 직접 병사들 앞에 나서 연설했다.",
   "elizabeth-i.achievement.2":
@@ -20098,6 +20584,10 @@ export const EDITORIAL_KO: Record<string, string> = {
     "이는 이 프로필의 높은 인내력과 모호함 감내력과 부합한다 — 단발성으로 해소된 사건이 아니라, 실제로 불확실하고 신변이 위태로웠던 기간 내내 유지된 침착함이다.",
 
   /* ------------------------------------------------------- Roster 14: Otto von Bismarck */
+  "otto-von-bismarck.interpretation.achievement.1":
+    "아주 치밀한 계획이 전쟁에 쓰일 수도 있다. 이 점수는 방법을 가리킬 뿐 결과를 평가하지 않는다.",
+  "otto-von-bismarck.interpretation.achievement.2":
+    "원하던 국가를 세운 뒤 그의 목표는 얻는 것에서 지키는 것으로 옮겨 갔다.",
   "otto-von-bismarck.achievement.1":
     "덴마크, 오스트리아, 프랑스를 상대로 한 세 차례의 전쟁을 통해 독일 통일을 성사시켰으며, 각 전쟁 전에는 상대국을 외교적으로 고립시키는 작업을 의도적으로 선행했다 — 단발적 성공이 아니라 반복 가능한 방법이었다.",
   "otto-von-bismarck.achievement.2":
@@ -20178,6 +20668,12 @@ export const EDITORIAL_KO: Record<string, string> = {
     "이는 이 프로필의 높은 주도적 행위성과 기회 포착력과 맞닿아 있다 — 누군가 맡긴 역할이 아니라, 가장 필요한 순간에 스스로 나서 제도적으로 대체 불가능한 위치를 만들어낸 사례다.",
 
   /* ------------------------------------------------------- Roster 15: Catherine the Great */
+  "catherine-the-great.moment.3":
+    "1768년 10월 예카테리나는 영국인 의사에게 비밀리에 천연두 접종을 받았다. 자신이 죽을 경우 의사를 피신시킬 배까지 마련해 두었다. 그가 회복하자 소식이 널리 알려졌고, 궁정 사람 140여 명이 뒤따라 접종을 받았다.",
+  "catherine-the-great.interpretation.moment.3":
+    "다른 사람에게 받아들이라고 하기 전에 자신에게 먼저 시험해 보았다.",
+  "catherine-the-great.interpretation.achievement.2":
+    "통치로 여유가 거의 없었지만 그는 수십 년 동안 철학자들에게 물음을 이어 갔다.",
   "catherine-the-great.achievement.1":
     "몽테스키외와 베카리아의 사상을 종합해 러시아를 위한 법전 초안인 나카즈(1767)를 직접 작성했다 — 위임한 문서가 아니라 그녀가 직접 수행한 지속적인 지적 작업이었다.",
   "catherine-the-great.achievement.2":
@@ -20226,6 +20722,14 @@ export const EDITORIAL_KO: Record<string, string> = {
     "이는 이 프로필의 높은 자율성 욕구와 위험 감수성과 부합한다 — 더 안전하고 관습적인 길을 택하는 대신 실제 법적·재정적 위험을 의도적으로 감수한 선택이다.",
 
   /* ------------------------------------------------------- Roster 15: Marlene Dietrich */
+  "marlene-dietrich.moment.3":
+    "제2차 세계대전 중 미국 정보기관 OSS는 디트리히에게 미국 노래를 독일어로 녹음하게 했다. 이 노래들은 독일군의 사기를 떨어뜨리기 위해 방송되었다.",
+  "marlene-dietrich.interpretation.moment.3":
+    "귀에 익은 목소리 자체가 메시지였다. 실제로 마음을 얼마나 움직였는지는 재기 어렵다.",
+  "marlene-dietrich.interpretation.achievement.1":
+    "변신할 때마다 지난 성공을 되풀이하지 않고 새로운 관객의 마음을 얻어야 했다.",
+  "marlene-dietrich.interpretation.moment.2":
+    "영화 배역이 끊기자 그는 무대를 떠나는 대신 다른 무대를 찾았다.",
   "marlene-dietrich.achievement.1":
     "1920년대 독일 무대 배우, 할리우드 영화배우, 2차 세계대전 위문 공연자, 이후 1950~70년대 카바레 헤드라이너로 이어지는 뚜렷이 구분되는 경력 전환을 거듭했다 — 하나의 지속된 경로가 아니라 각 시기마다 실질적이고 입증 가능한 성공을 거두었다.",
   "marlene-dietrich.achievement.2":
@@ -20290,6 +20794,12 @@ export const EDITORIAL_KO: Record<string, string> = {
     "이는 이 프로필의 높은 자율성 욕구와 맞닿아 있다 — 자신의 삶과 활동에 대한 통제권을 되찾기 위해 안정적이고 수익성 있던 업계 내 위치를 스스로 떠난 선택이다.",
 
   /* ------------------------------------------------------- Roster 15: Ruth Bader Ginsburg */
+  "ruth-bader-ginsburg.moment.3":
+    "2007년 긴즈버그는 임금 차별 사건에서 반대 의견을 법정에서 직접 낭독하는 이례적인 선택을 했고, 이제 의회가 나설 차례라고 말했다. 의회는 2009년 1월 법을 바꾸었다.",
+  "ruth-bader-ginsburg.interpretation.moment.3":
+    "표결에서는 졌지만, 반대 의견을 통해 다수 의견이 아닌 다른 상대에게 말을 건넨 것이다.",
+  "ruth-bader-ginsburg.interpretation.achievement.2":
+    "아홉 명으로 이루어진 같은 법원에서 다섯 번 이겼다는 것은 듣는 이에게 맞춘 논증이었음을 짐작하게 한다.",
   "ruth-bader-ginsburg.achievement.1":
     "1970년대 미국시민자유연맹(ACLU) 여성권리프로젝트에서 의도적이고 순차적인 소송 전략을 설계하고 실행했으며, 남성 원고를 포함한 특정 원고들을 선택해 성차별 관련 판례를 단계적으로 쌓아 올렸다.",
   "ruth-bader-ginsburg.achievement.2":
@@ -20306,6 +20816,10 @@ export const EDITORIAL_KO: Record<string, string> = {
     "이는 이 프로필의 높은 분석적 엄밀성과 위험 감수성과 부합한다 — 당시의 통상적인 법률 자문에 반하는 계산된 전략적 선택이었다.",
 
   /* ------------------------------------------------------- roster 16 */
+  "duke-ellington.interpretation.achievement.1":
+    "그는 곁에 있는 연주자들을 위해 곡을 썼고, 연주자들은 작품의 일부가 되었다.",
+  "duke-ellington.interpretation.achievement.2":
+    "빅밴드 시장은 사라졌지만 그의 악단은 사라지지 않았다.",
   "duke-ellington.achievement.1":
     "여러 독립적인 재즈 역사가들에 따르면, 그는 빅밴드 자체를 작곡의 팔레트로 다룬 최초의 작곡가로 기록되어 있다 — 특정 연주자들의 개별적인 음색을 위해 일반적인 파트가 아닌 맞춤형 파트를 직접 써 주었다.",
   "duke-ellington.achievement.2":
@@ -20336,6 +20850,10 @@ export const EDITORIAL_KO: Record<string, string> = {
   "martha-graham.interpretation.turning_point.1":
     "이는 이 프로필의 협업 점수가 중간 수준이고 양면적인 이유 가운데 하나다 — 한 사람이 아닌 여러 무용수의 증언으로 뒷받침된다.",
 
+  "bertrand-russell.moment.3":
+    "1920년 러셀은 공산주의를 지지하는 마음으로 소비에트 러시아를 찾아 레닌과 한 시간 동안 이야기했다. 그해 펴낸 책에서 그는 의심이 전혀 없는 사람들을 만나고 나서 자신의 의심이 크게 늘었다고 썼다.",
+  "bertrand-russell.interpretation.moment.3":
+    "그는 무엇이 달라졌는지 분명히 했다. 이상 자체가 아니라, 어떤 신념을 그토록 굳게 붙드는 태도에 대한 믿음이 흔들렸다는 것이다.",
   "bertrand-russell.achievement.1":
     "화이트헤드와 함께 쓴 《수학 원리》(1910-1913)는 수학자와 논리학자들에 의해 논리적 공리로부터 수학을 도출하려는 근본적이고 엄밀하게 체계적인 시도로 기록되어 있으며, 오늘날에도 이 분야에서 계속 인용된다.",
   "bertrand-russell.achievement.2":
@@ -20381,6 +20899,10 @@ export const EDITORIAL_KO: Record<string, string> = {
   "george-orwell.interpretation.turning_point.1":
     "이는 이 프로필의 독립적 사고 점수가 높은 이유 가운데 하나다 — 실질적이고 지속적인 대가를 치르면서도 자신이 속한 정치적 진영의 지배적 견해에 맞선, 기록으로 남은 이념적 결별이다.",
 
+  "t-e-lawrence.moment.3":
+    "옥스퍼드 대학생이던 1909년 여름, 로런스는 십자군 성채를 연구하려고 약 석 달 동안 오스만 제국령 시리아를 1,600km가량 걸었다. 직접 본 것은 졸업 논문의 바탕이 되었다.",
+  "t-e-lawrence.interpretation.moment.3":
+    "성채에 관한 글은 이미 있었지만 그는 직접 보고 싶어 했다.",
   "t-e-lawrence.achievement.1":
     "통과가 불가능하다고 여겨지던 육로 사막 횡단을 통해 1917년 아카바 습격을 직접 계획하고 지휘했으며, 이는 영국 측과 아랍 측 기록 모두로 뒷받침된다.",
   "t-e-lawrence.achievement.2":
@@ -20396,6 +20918,12 @@ export const EDITORIAL_KO: Record<string, string> = {
   "t-e-lawrence.interpretation.turning_point.1":
     "이는 이 프로필의 성취 욕구와 리더십 욕구가 중간 수준이고 양면적인 이유 가운데 하나다 — 단순한 야망이 아니라, 명성과 공식적 지위에 대해 기록으로 남은 양가감정이다.",
 
+  "elizabeth-cady-stanton.moment.3":
+    "1892년 1월 18일, 일흔여섯의 스탠턴은 의회 위원회에서 사람은 결국 저마다 홀로 삶을 마주하므로 여성에게도 평등한 권리가 필요하다고 말했다. 위원회는 이 연설문 1만 부를 배포했다.",
+  "elizabeth-cady-stanton.interpretation.moment.3":
+    "처음 참정권을 요구한 지 40년이 넘은 때에도 그는 더 근본적인 이유를 찾고 있었다.",
+  "elizabeth-cady-stanton.interpretation.achievement.2":
+    "아직 이루지 못한 일을 20년 동안 기록한다는 것은 결코 짧은 노력이 아니다.",
   "elizabeth-cady-stanton.achievement.1":
     "1848년 감정 선언문을 직접 작성했으며, 역사가들은 이 문서가 이후 수십 년간 신생 여성권리 운동의 핵심 논지를 구성하는 틀이 되었다고 평가한다.",
   "elizabeth-cady-stanton.achievement.2":
@@ -20486,6 +21014,12 @@ export const EDITORIAL_KO: Record<string, string> = {
     "'시간이 지나서'가 아니라 친구의 편지를 받은 뒤에야 회복되었다는 기록은, 프로필의 적응력 점수가 단순한 강점이 아니라 양면적으로 평가된 근거임을 보여준다.",
 
   /* ------------------------------------------------------------- Roster25: Nellie Bly */
+  "nellie-bly.moment.4":
+    "뉴욕에서 넉 달 동안 일을 구하지 못한 블라이는 돈이 다 떨어졌다. 1887년 그는 《뉴욕 월드》 사무실까지 말로 밀고 들어가 취재 하나를 맡아 나왔다.",
+  "nellie-bly.interpretation.moment.4":
+    "몇 달 동안의 거절은 그를 움츠러들게 하기보다 더 대담하게 만든 것으로 보인다.",
+  "nellie-bly.interpretation.moment.3":
+    "공장을 운영하는 일은 취재와는 다른 책임이었고, 그는 직접 그 일을 맡았다.",
   "nellie-bly.achievement.1":
     "1887년, 블라이는 정신병자 행세를 하여 블랙웰스 아일랜드 여성 정신병원에 입원했다. 자신의 정신 상태를 증명하고 풀려날 확실한 방법도 없이 열흘을 그 안에서 보냈다. 그녀가 발표한 폭로 기사는 대배심 조사를 촉발했고, 뒤이어 뉴욕시 정신병원 예산이 100만 달러 증액되었다.",
   "nellie-bly.achievement.2":
@@ -20504,6 +21038,8 @@ export const EDITORIAL_KO: Record<string, string> = {
     "각기 실질적인 성과를 남긴, 서로 뚜렷이 다른 역할들의 이러한 연속은 프로필의 분야 횡단성 점수와 부합한다.",
 
   /* -------------------------------------------------------------- Roster25: Carl Jung */
+  "carl-jung.interpretation.moment.2":
+    "동의하는 편이 안전했지만, 그는 그 자리를 포기했다.",
   "carl-jung.achievement.1":
     "융은 리비도 이론이 전적으로 성적 기반에 있다는 점을 두고 프로이트와 결정적으로 결별했다. 이 결별은 양측이 주고받은 서신 기록으로 뒷받침되며, 그는 정신분석 운동 내 프로이트의 후계자 지위를 잃는 것을 감수했다.",
   "carl-jung.achievement.2":

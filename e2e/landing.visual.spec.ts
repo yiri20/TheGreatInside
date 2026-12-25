@@ -85,8 +85,8 @@ test("landing keyboard tab order follows DOM order (en-US, wide desktop)", async
   // the header brand link, then landing's own two CTAs, must appear in that
   // relative sequence somewhere in the first several tab stops.
   // Matches the entry-flow polish (2026-08) outcome-oriented primary CTA
-  // wording ("Find My Historical Match"), not the old "Take the Quiz" text.
-  const quizIdx = focusSequence.findIndex((s) => /historical match/i.test(s));
+  // wording ("Find my match"), not the old "Take the Quiz" text.
+  const quizIdx = focusSequence.findIndex((s) => /find my match/i.test(s));
   const peopleIdx = focusSequence.findIndex((s) => /explore|people/i.test(s));
   expect(quizIdx, `focus sequence: ${JSON.stringify(focusSequence)}`).toBeGreaterThanOrEqual(0);
   expect(peopleIdx, `focus sequence: ${JSON.stringify(focusSequence)}`).toBeGreaterThanOrEqual(0);
@@ -99,23 +99,21 @@ test("landing keyboard tab order follows DOM order (en-US, wide desktop)", async
  * text-link treatment is now unconditional — see the dedicated >=1280px
  * test below for what changed there) — computed-style assertions, not just
  * visual inspection, so the narrow/wide split is mechanically verified
- * rather than only screenshot-judged. `.tgi-landing-headline` and
- * `.tgi-landing-howitworks` are still narrow-viewport-only; the secondary
+ * rather than only screenshot-judged. `.tgi-landing-headline`'s size is
+ * still narrow-viewport-only; the secondary
  * CTA's transparent/no-border/arrow-visible look is no longer scoped to
  * this viewport, it's just also true here.
  */
 for (const locale of LOCALES) {
-  test(`landing mobile rhythm @ ${locale}: headline shrinks, secondary CTA is a quiet text link, How It Works loses card treatment (390px)`, async ({
+  test(`landing mobile rhythm @ ${locale}: headline shrinks, secondary CTA is a quiet text link (390px)`, async ({
     page,
   }) => {
     await page.setViewportSize({ width: 390, height: 900 });
     await page.goto(`/${locale}`, { waitUntil: "networkidle" });
 
     const headlineSize = await page.locator(".tgi-landing-headline").evaluate((el) => parseFloat(getComputedStyle(el).fontSize));
-    // 3.125rem @ 16px root = 50px — an 8-12% reduction from the shared
-    // 3.5rem/56px .tgi-display size other pages (Results, Saved Result)
-    // still use untouched.
-    expect(headlineSize, `headline font-size at 390px was ${headlineSize}px, expected ~50px`).toBeCloseTo(50, 0);
+    // 10vw between 36px and 50px, so the example starts on the first screen.
+    expect(headlineSize, `headline font-size at 390px was ${headlineSize}px, expected ~39px`).toBeCloseTo(39, 0);
 
     const secondaryCta = page.locator("a.tgi-landing-cta-secondary");
     const secondaryStyle = await secondaryCta.evaluate((el) => {
@@ -131,18 +129,6 @@ for (const locale of LOCALES) {
     const arrow = page.locator(".tgi-landing-cta-secondary__arrow");
     await expect(arrow).toBeVisible();
 
-    const howItWorks = page.locator(".tgi-landing-howitworks");
-    const cardStyle = await howItWorks.evaluate((el) => {
-      const s = getComputedStyle(el);
-      return { background: s.backgroundColor, borderTopWidth: parseFloat(s.borderTopWidth) };
-    });
-    expect(cardStyle.background, "How It Works should have no filled background at 390px").toMatch(
-      /transparent|rgba\(0, 0, 0, 0\)/,
-    );
-    expect(cardStyle.borderTopWidth, "How It Works should show a quiet top rule instead of a card at 390px").toBeGreaterThan(
-      0,
-    );
-
     // Accessible name must exclude the decorative arrow (aria-hidden).
     const accessibleName = await secondaryCta.evaluate((el) => el.textContent?.trim());
     expect(accessibleName, "link text content sanity check").toBeTruthy();
@@ -150,14 +136,12 @@ for (const locale of LOCALES) {
 }
 
 /**
- * CTA hierarchy polish (2026-08): the headline-size and How It Works
- * narrow-viewport rules are still exactly as before at >=1280px (this is
- * what "pixel-unchanged by the mobile-polish pass" originally asserted).
+ * CTA hierarchy polish (2026-08): the headline keeps its full size at >=1280px.
  * The secondary CTA is the one deliberate exception now — it keeps its
  * quiet text-link look at every width, including here, instead of
  * reverting to an outlined pill.
  */
-test("landing wide-desktop (>=1280px): headline and How It Works are pixel-unchanged; secondary CTA stays a quiet text link", async ({
+test("landing wide-desktop (>=1280px): headline is unchanged; secondary CTA stays a quiet text link", async ({
   page,
 }) => {
   await page.setViewportSize({ width: 1280, height: 900 });
@@ -178,11 +162,6 @@ test("landing wide-desktop (>=1280px): headline and How It Works are pixel-uncha
     /transparent|rgba\(0, 0, 0, 0\)/,
   );
   await expect(page.locator(".tgi-landing-cta-secondary__arrow"), "the arrow is no longer mobile-only").toBeVisible();
-
-  const howItWorksBg = await page.locator(".tgi-landing-howitworks").evaluate((el) => getComputedStyle(el).backgroundColor);
-  expect(howItWorksBg, "How It Works must keep its sunken-card background at >=1280px").not.toMatch(
-    /transparent|rgba\(0, 0, 0, 0\)/,
-  );
 });
 
 /**
@@ -281,3 +260,22 @@ test("landing navigates to quiz and people without console errors (en-US)", asyn
   expect(console_.errors).toEqual([]);
   expect(console_.pageErrors).toEqual([]);
 });
+
+for (const locale of LOCALES) {
+  test(`a phone's first screen holds the promise, the action and the start of the example (${locale})`, async ({ page }) => {
+    let pictureBytes = 0;
+    page.on("response", async (r) => {
+      if (r.request().resourceType() === "image") pictureBytes += (await r.body().catch(() => Buffer.alloc(0))).length;
+    });
+    await page.setViewportSize({ width: 390, height: 844 });
+    await page.goto(`/${locale}`, { waitUntil: "networkidle" });
+    for (const selector of [".tgi-landing-headline", "a.tgi-landing-cta-primary", "#landing-example"]) {
+      const box = (await page.locator(selector).boundingBox())!;
+      expect(box.y + box.height, selector).toBeLessThan(844);
+    }
+    expect(pictureBytes, "pictures loaded before any scrolling").toBeLessThanOrEqual(250_000);
+    // The example says that it is one, and cites its source.
+    await expect(page.locator(".tgi-landing-example .tgi-moment__source").first()).not.toBeEmpty();
+    await expect(page.locator(".tgi-landing-example")).toContainText(locale === "en-US" ? /made.up|example/i : /예시/);
+  });
+}

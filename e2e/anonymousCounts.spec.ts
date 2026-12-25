@@ -49,7 +49,7 @@ async function finishQuiz(page: Page): Promise<string> {
     );
     if (new URL(page.url()).pathname.endsWith("/results")) break;
   }
-  await expect(page.locator("#explore")).toBeVisible();
+  await expect(page.locator("main .tgi-match").first()).toBeVisible();
   return new URL(page.url()).searchParams.get("r")!;
 }
 
@@ -63,6 +63,7 @@ test("a whole visit sends only action, language and screen, each step once", asy
   await page.waitForURL("**/quiz");
   await page.waitForLoadState("load");
   const token = await finishQuiz(page);
+  await page.locator("details:has(#explore) > summary").click();
   await page.locator("#explore input[type=radio]").nth(2).check({ force: true });
   await page.locator("#explore input[type=radio]").nth(1).check({ force: true });
   await page.locator(".tgi-share button").first().click();

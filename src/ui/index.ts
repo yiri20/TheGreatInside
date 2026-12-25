@@ -29,6 +29,8 @@ export type { SelectOption } from "./components/primitives.js";
 
 export { IdentityHero, Rail } from "./components/layout.js";
 
+export { EvidenceMoment } from "./components/moment.js";
+
 export { PortraitCredit } from "./components/portraitCredit.js";
 
 export {

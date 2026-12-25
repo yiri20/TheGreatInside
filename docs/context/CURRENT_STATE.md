@@ -16,7 +16,10 @@ Last verified: **2026-12-24**, on `main` at `800d70a`.
   Before it: launch readiness (PR #105, `1c431ee`), anonymous daily counts (PR
   #104, `3a630ec`), UX Phase 1 and the match-first Results order (PRs #101,
   #103). Latest roster: Roster74 (PR #91, `139cbed`).
-- Beta: set up on 2026-12-24, no invitations sent yet (`docs/checkpoints/beta-round-1.md`).
+- Beta: set up on 2026-12-24, then paused by the owner until the enhancement
+  roadmap is done; no invitations sent (`docs/checkpoints/beta-round-1.md`).
+- Built, not released: the new Landing page and story-led Results, on
+  `docs/beta-round-1`, local only (`docs/checkpoints/landing-and-results-story.md`).
 - **Standing merge blocker: none.** (The former one, mobile quiz Likert
   wrapping, is fixed and guarded by `e2e/quizLikert.spec.ts`.)
 
@@ -65,8 +68,8 @@ Owner's decisions:
   (`docs/reference/anonymous-counts.md`). First reading after four weeks or 100
   quiz starts, whichever is later. Vercel Web Analytics (PRs #27, #48) was
   closed unmerged by owner decision.
-- Vercel Deployment Storage read 7.71 of 10 GB on 2026-12-23, before four later
-  builds of about 0.62 GB each. Read it again before the next push.
+- Vercel Deployment Storage read 10.16 of 10 GB on 2026-12-24. No push until it
+  is at most 8.5 GB; each build adds about 0.62 GB.
 
 Known debt and limits:
 

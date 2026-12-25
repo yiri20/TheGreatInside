@@ -55,7 +55,10 @@ const seeds: PersonSeed[] = [
       attributionUrl: "https://commons.wikimedia.org/wiki/File:Nobelprijswinnaar_Bertrand_Russell,_10-11-1950,_RP-F-F01636.jpg",
       
     },
-    sources: [{ id: "src_br_autobiography", kind: "archive", title: "Bertrand Russell, The Autobiography of Bertrand Russell (3 volumes, 1967-1969) — his own account, read critically alongside independent biography" }, { id: "src_br_monk", kind: "biography", title: "Ray Monk, Bertrand Russell: The Spirit of Solitude (1996) and Bertrand Russell: The Ghost of Madness (2000) — an independent, critical two-volume biography" }, { id: "src_br_wives", kind: "archive", title: "Correspondence and separately published accounts from more than one of Russell's four wives and long-term partners (including Dora Russell's own memoir The Tamarisk Tree, 1975), providing independent corroboration from multiple distinct relationships across different decades" }, { id: "src_br_wikipedia", kind: "wikipedia", title: "Bertrand Russell", url: "https://en.wikipedia.org/wiki/Bertrand_Russell" }],
+    sources: [
+      { id: "src_br_autobiography", kind: "archive", title: "Bertrand Russell, The Autobiography of Bertrand Russell (3 volumes, 1967-1969) — his own account, read critically alongside independent biography" }, { id: "src_br_monk", kind: "biography", title: "Ray Monk, Bertrand Russell: The Spirit of Solitude (1996) and Bertrand Russell: The Ghost of Madness (2000) — an independent, critical two-volume biography" }, { id: "src_br_wives", kind: "archive", title: "Correspondence and separately published accounts from more than one of Russell's four wives and long-term partners (including Dora Russell's own memoir The Tamarisk Tree, 1975), providing independent corroboration from multiple distinct relationships across different decades" }, { id: "src_br_wikipedia", kind: "wikipedia", title: "Bertrand Russell", url: "https://en.wikipedia.org/wiki/Bertrand_Russell" },
+      { id: "src_russell_bolshevism", kind: "archive", title: "Bertrand Russell, The Practice and Theory of Bolshevism (1920, Project Gutenberg)", url: "https://www.gutenberg.org/cache/epub/17350/pg17350-images.html" },
+    ],
     rows: {
       // Documented, sustained substantive published work across mathematical logic, epistemology, political theory, and popular science across a 70-year writing career, independently corroborated by the breadth of his own bibliography rather than reputation alone.
       curiosity: [82, 0.68, "d", "A"],
@@ -351,7 +354,10 @@ const seeds: PersonSeed[] = [
       attribution: "Library of Congress, photographic print",
       
     },
-    sources: [{ id: "src_ecs_letters", kind: "archive", title: "Elizabeth Cady Stanton, Susan B. Anthony: Correspondence, Writings, Speeches (ed. Ellen Carol DuBois) — her own extensive surviving correspondence, mostly with Susan B. Anthony over 50 years" }, { id: "src_ecs_griffith", kind: "biography", title: "Elisabeth Griffith, In Her Own Right: The Life of Elizabeth Cady Stanton (1984)" }, { id: "src_ecs_anthony_side", kind: "archive", title: "Susan B. Anthony's own separate correspondence and diaries documenting the 50-year working partnership from her own side, independent of Stanton's self-presentation" }, { id: "src_ecs_wikipedia", kind: "wikipedia", title: "Elizabeth Cady Stanton", url: "https://en.wikipedia.org/wiki/Elizabeth_Cady_Stanton" }],
+    sources: [
+      { id: "src_ecs_letters", kind: "archive", title: "Elizabeth Cady Stanton, Susan B. Anthony: Correspondence, Writings, Speeches (ed. Ellen Carol DuBois) — her own extensive surviving correspondence, mostly with Susan B. Anthony over 50 years" }, { id: "src_ecs_griffith", kind: "biography", title: "Elisabeth Griffith, In Her Own Right: The Life of Elizabeth Cady Stanton (1984)" }, { id: "src_ecs_anthony_side", kind: "archive", title: "Susan B. Anthony's own separate correspondence and diaries documenting the 50-year working partnership from her own side, independent of Stanton's self-presentation" }, { id: "src_ecs_wikipedia", kind: "wikipedia", title: "Elizabeth Cady Stanton", url: "https://en.wikipedia.org/wiki/Elizabeth_Cady_Stanton" },
+      { id: "src_ecs_solitude_vod", kind: "institution", title: "Voices of Democracy, University of Maryland — Stanton, \"The Solitude of Self\"", url: "https://voicesofdemocracy.umd.edu/elizabeth-cady-stanton-the-solitude-of-self-speech-to-the-house-judiciary-committee-18-february-1892/" },
+    ],
     rows: {
       // Documented as pursuing self-directed legal and theological study specifically to research the specific statutes she later campaigned against (married women's property law, biblical justifications for female subordination), inferred sustained intellectual engagement from this documented research pattern.
       curiosity: [62, 0.45, "i", "A"],
@@ -652,7 +658,10 @@ const seeds: PersonSeed[] = [
       attribution: "Harris & Ewing, 1919 (Paris Peace Conference portrait)",
       
     },
-    sources: [{ id: "src_tel_seven_pillars", kind: "archive", title: "T. E. Lawrence, Seven Pillars of Wisdom (1926) — his own account, read critically alongside independent corroboration" }, { id: "src_tel_wilson", kind: "biography", title: "Jeremy Wilson, Lawrence of Arabia: The Authorised Biography of T. E. Lawrence (1989) — an independent, extensively archive-sourced biography" }, { id: "src_tel_arab_commanders", kind: "archive", title: "Independent accounts from Arab Revolt commanders who served alongside him (documented in later Arab historical accounts of the Revolt, and corroborated by British military records of the same campaigns from officers other than Lawrence)" }, { id: "src_tel_wikipedia", kind: "wikipedia", title: "T. E. Lawrence", url: "https://en.wikipedia.org/wiki/T._E._Lawrence" }],
+    sources: [
+      { id: "src_tel_seven_pillars", kind: "archive", title: "T. E. Lawrence, Seven Pillars of Wisdom (1926) — his own account, read critically alongside independent corroboration" }, { id: "src_tel_wilson", kind: "biography", title: "Jeremy Wilson, Lawrence of Arabia: The Authorised Biography of T. E. Lawrence (1989) — an independent, extensively archive-sourced biography" }, { id: "src_tel_arab_commanders", kind: "archive", title: "Independent accounts from Arab Revolt commanders who served alongside him (documented in later Arab historical accounts of the Revolt, and corroborated by British military records of the same campaigns from officers other than Lawrence)" }, { id: "src_tel_wikipedia", kind: "wikipedia", title: "T. E. Lawrence", url: "https://en.wikipedia.org/wiki/T._E._Lawrence" },
+      { id: "src_tel_jesus_college", kind: "institution", title: "Jesus College, Oxford — T. E. Lawrence", url: "https://www.jesus.ox.ac.uk/?p=5585" },
+    ],
     rows: {
       // Documented, sustained pre-war archaeological fieldwork in Syria and self-directed study of Arabic language and Bedouin tribal custom over several years before the war, corroborated by Wilson's independent review of his archaeological correspondence and site reports.
       curiosity: [75, 0.58, "s", "A"],

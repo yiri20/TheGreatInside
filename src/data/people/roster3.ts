@@ -111,7 +111,11 @@ const seeds: PersonSeed[] = [
     tagIds: ["patient", "systematic_thinker", "cross_disciplinary"],
     archetypeIds: ["scientific_explorer", "scholarly_specialist"],
     externalIdentity: { wikidataId: "Q1035" },
-    sources: [{ id: "src_darwin_wikipedia", kind: "wikipedia", title: "Charles Darwin", url: "https://en.wikipedia.org/wiki/Charles_Darwin" }, { id: "src_darwin_correspondence", kind: "archive", title: "Darwin Correspondence Project" }, { id: "src_darwin_browne", kind: "biography", title: "Janet Browne, Charles Darwin: A Biography (1995-2002)" }],
+    sources: [
+      { id: "src_darwin_wikipedia", kind: "wikipedia", title: "Charles Darwin", url: "https://en.wikipedia.org/wiki/Charles_Darwin" }, { id: "src_darwin_correspondence", kind: "archive", title: "Darwin Correspondence Project" }, { id: "src_darwin_browne", kind: "biography", title: "Janet Browne, Charles Darwin: A Biography (1995-2002)" },
+      { id: "src_darwin_worms_cambridge", kind: "institution", title: "Christ's College, Cambridge — Darwin and worms", url: "https://darwin200.christs.cam.ac.uk/worms" },
+      { id: "src_darwin_letters_project", kind: "archive", title: "Darwin Correspondence Project — Darwin's scientific networks", url: "https://www.darwinproject.ac.uk/learning/universities/letters-primary-source/scientific-networks" },
+    ],
     // Verified 2026-08 via a direct fetch of the Commons file page:
     // photograph by Julia Margaret Cameron, 1869. Public domain (artist
     // died 1879).
@@ -387,7 +391,12 @@ const seeds: PersonSeed[] = [
       licenseUrl: "https://commons.wikimedia.org/wiki/File:Justus_Sustermans_-_Portrait_of_Galileo_Galilei,_1636.jpg",
       attribution: "Painted by Justus Sustermans, 1636, National Maritime Museum, Greenwich, Public Domain",
     },
-    sources: [{ id: "src_galileo_wikipedia", kind: "wikipedia", title: "Galileo Galilei", url: "https://en.wikipedia.org/wiki/Galileo_Galilei" }, { id: "src_galileo_drake", kind: "biography", title: "Stillman Drake, Galileo at Work: His Scientific Biography (1978)" }],
+    sources: [
+      { id: "src_galileo_wikipedia", kind: "wikipedia", title: "Galileo Galilei", url: "https://en.wikipedia.org/wiki/Galileo_Galilei" }, { id: "src_galileo_drake", kind: "biography", title: "Stillman Drake, Galileo at Work: His Scientific Biography (1978)" },
+      { id: "src_galileo_oxford_nuncius", kind: "institution", title: "University of Oxford, Cabinet — Sidereus Nuncius, 1610", url: "https://www.cabinet.ox.ac.uk/node/6002" },
+      { id: "src_galileo_sep", kind: "institution", title: "Stanford Encyclopedia of Philosophy — Galileo Galilei", url: "https://plato.stanford.edu/entries/galileo/" },
+      { id: "src_galileo_jhup_two_sciences", kind: "institution", title: "Johns Hopkins University Press — Reading Galileo: Scribal Technologies and the Two New Sciences", url: "https://www.press.jhu.edu/books/title/11633/reading-galileo" },
+    ],
     rows: {
       // On hearing secondhand reports of a Dutch spyglass, built and improved his own within months and immediately turned it skyward rather than only toward the terrestrial/military uses it was marketed for — documented, specific instance.
       curiosity: [88, 0.75, "d", "A"],
@@ -589,7 +598,10 @@ const seeds: PersonSeed[] = [
       licenseUrl: "https://commons.wikimedia.org/wiki/File:Avicenna_Bust,_left_profile_(cropped).jpg",
       attribution: "U.S. National Library of Medicine — painted profile portrait, colorized halftone reproduction dated 1952 (not a lifetime likeness)",
     },
-    sources: [{ id: "src_ibnsina_wikipedia", kind: "wikipedia", title: "Avicenna", url: "https://en.wikipedia.org/wiki/Avicenna" }, { id: "src_ibnsina_autobiography", kind: "archive", title: "Ibn Sina's autobiography (dictated to his student al-Juzjani)" }, { id: "src_ibnsina_sep", kind: "institution", title: "Stanford Encyclopedia of Philosophy — Ibn Sina" }],
+    sources: [
+      { id: "src_ibnsina_wikipedia", kind: "wikipedia", title: "Avicenna", url: "https://en.wikipedia.org/wiki/Avicenna" }, { id: "src_ibnsina_autobiography", kind: "archive", title: "Ibn Sina's autobiography (dictated to his student al-Juzjani)" }, { id: "src_ibnsina_sep", kind: "institution", title: "Stanford Encyclopedia of Philosophy — Ibn Sina" },
+      { id: "src_ibnsina_mactutor", kind: "institution", title: "MacTutor, University of St Andrews — Avicenna (Ibn Sina)", url: "https://mathshistory.st-andrews.ac.uk/Biographies/Avicenna/" },
+    ],
     rows: {
       // His own dictated autobiography describes mastering logic, physics, mathematics, and medicine in sequence as a teenager, unprompted, before beginning formal study of Aristotelian metaphysics — a self-reported but historically treated-as-reliable primary account; medieval sourcing caps confidence.
       curiosity: [82, 0.62, "s", "A"],
@@ -1328,7 +1340,11 @@ const seeds: PersonSeed[] = [
       licenseUrl: "https://commons.wikimedia.org/wiki/File:Wilbur_Wright-crop.jpg",
       attribution: "Library of Congress, Prints and Photographs Division, 1905, Public Domain",
     },
-    sources: [{ id: "src_wright_wikipedia", kind: "wikipedia", title: "Wilbur Wright", url: "https://en.wikipedia.org/wiki/Wilbur_Wright" }, { id: "src_wright_mccullough", kind: "biography", title: "David McCullough, The Wright Brothers (2015)" }],
+    sources: [
+      { id: "src_wright_wikipedia", kind: "wikipedia", title: "Wilbur Wright", url: "https://en.wikipedia.org/wiki/Wilbur_Wright" }, { id: "src_wright_mccullough", kind: "biography", title: "David McCullough, The Wright Brothers (2015)" },
+      { id: "src_wright_early_history", kind: "archive", title: "Orville and Wilbur Wright, The Early History of the Airplane (Project Gutenberg)", url: "https://gutenberg.org/cache/epub/25420/pg25420-images.html" },
+      { id: "src_wright_flyer3_wikipedia", kind: "wikipedia", title: "Wright Flyer III", url: "https://en.wikipedia.org/wiki/Wright_Flyer_III" },
+    ],
     rows: {
       // Identified specific, quantified errors in Otto Lilienthal's previously-published aerodynamic lift tables through their own systematic testing, and corrected them — documented via the brothers' own technical notes and correspondence.
       analytical_rigor: [84, 0.7, "d", "A"],
