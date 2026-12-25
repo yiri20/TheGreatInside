@@ -169,6 +169,7 @@ const seeds: PersonSeed[] = [
     sources: [
       { id: "src_raman_wikipedia", kind: "wikipedia", title: "C. V. Raman", url: "https://en.wikipedia.org/wiki/C._V._Raman" }, { id: "src_raman_nobel", kind: "award_body", title: "The Nobel Prize — C.V. Raman, Physics 1930" },
       { id: "src_raman_aps", kind: "institution", title: "American Physical Society — This Month in Physics History: Raman scattering discovered", url: "https://www.aps.org/publications/apsnews/200902/physicshistory.cfm" },
+      { id: "src_raman_nobel_bio", kind: "institution", title: "The Nobel Prize — Sir Chandrasekhara Venkata Raman, biographical", url: "https://www.nobelprize.org/prizes/physics/1930/raman/biographical/" },
     ],
     rows: {
       // Documented to have pursued serious original physics research (on the physics of musical instruments) as a side interest while working full-time in the Indian Finance Department, before formally entering physics as a career — self-directed inquiry with no institutional requirement.
@@ -330,6 +331,7 @@ const seeds: PersonSeed[] = [
     sources: [
       { id: "src_johnson_wikipedia", kind: "wikipedia", title: "Katherine Johnson", url: "https://en.wikipedia.org/wiki/Katherine_Johnson" }, { id: "src_johnson_nasa", kind: "institution", title: "NASA — Katherine Johnson biography and oral history" }, { id: "src_johnson_shetterly", kind: "biography", title: "Margot Lee Shetterly, Hidden Figures (2016)" },
       { id: "src_johnson_space_com", kind: "press", title: "Space.com — When Did John Glenn Ask for \"the Girl\" to Check the Numbers?", url: "https://www.space.com/35218-hidden-figures-when-did-john-glenn-ask-for-the-girl-to-check-the-numbers.html" },
+      { id: "src_johnson_nasa_bio", kind: "institution", title: "NASA — Katherine Johnson biography", url: "https://www.nasa.gov/centers-and-facilities/langley/katherine-johnson-biography/" },
     ],
     rows: {
       // Hand-calculated the trajectory for Alan Shepard's 1961 flight and verified John Glenn's 1962 orbital trajectory by request of Glenn himself before he would fly — documented, specific, historically verified calculations with real mission consequences.

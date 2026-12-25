@@ -115,6 +115,7 @@ const seeds: PersonSeed[] = [
       { id: "src_darwin_wikipedia", kind: "wikipedia", title: "Charles Darwin", url: "https://en.wikipedia.org/wiki/Charles_Darwin" }, { id: "src_darwin_correspondence", kind: "archive", title: "Darwin Correspondence Project" }, { id: "src_darwin_browne", kind: "biography", title: "Janet Browne, Charles Darwin: A Biography (1995-2002)" },
       { id: "src_darwin_worms_cambridge", kind: "institution", title: "Christ's College, Cambridge — Darwin and worms", url: "https://darwin200.christs.cam.ac.uk/worms" },
       { id: "src_darwin_letters_project", kind: "archive", title: "Darwin Correspondence Project — Darwin's scientific networks", url: "https://www.darwinproject.ac.uk/learning/universities/letters-primary-source/scientific-networks" },
+      { id: "src_darwin_vegetable_mould", kind: "archive", title: "Charles Darwin, The Formation of Vegetable Mould (1881, Project Gutenberg)", url: "https://www.gutenberg.org/cache/epub/2355/pg2355-images.html" },
     ],
     // Verified 2026-08 via a direct fetch of the Commons file page:
     // photograph by Julia Margaret Cameron, 1869. Public domain (artist
@@ -396,6 +397,7 @@ const seeds: PersonSeed[] = [
       { id: "src_galileo_oxford_nuncius", kind: "institution", title: "University of Oxford, Cabinet — Sidereus Nuncius, 1610", url: "https://www.cabinet.ox.ac.uk/node/6002" },
       { id: "src_galileo_sep", kind: "institution", title: "Stanford Encyclopedia of Philosophy — Galileo Galilei", url: "https://plato.stanford.edu/entries/galileo/" },
       { id: "src_galileo_jhup_two_sciences", kind: "institution", title: "Johns Hopkins University Press — Reading Galileo: Scribal Technologies and the Two New Sciences", url: "https://www.press.jhu.edu/books/title/11633/reading-galileo" },
+      { id: "src_galileo_sidereal_messenger", kind: "archive", title: "Galileo Galilei, The Sidereal Messenger (1610, trans. E. S. Carlos, Project Gutenberg)", url: "https://www.gutenberg.org/cache/epub/46036/pg46036-images.html" },
     ],
     rows: {
       // On hearing secondhand reports of a Dutch spyglass, built and improved his own within months and immediately turned it skyward rather than only toward the terrestrial/military uses it was marketed for — documented, specific instance.

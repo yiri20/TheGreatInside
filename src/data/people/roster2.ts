@@ -348,6 +348,7 @@ const seeds: PersonSeed[] = [
       wiki("mandela", "Nelson Mandela"), bio("mandela", "Nelson Mandela, Long Walk to Freedom (1994)"),
       { id: "src_mandela_foundation_1985", kind: "institution", title: "Nelson Mandela Foundation — 25 years since Nelson Mandela rejected PW Botha's offer", url: "https://nelsonmandela.org/news/entry/foundation-marks-25-years-since-nelson-mandela-rejected-pw-bothas-offer-of-" },
       { id: "src_mandela_rivonia_speech_wikipedia", kind: "wikipedia", title: "I Am Prepared to Die", url: "https://en.wikipedia.org/wiki/I_Am_Prepared_to_Die" },
+      { id: "src_mandela_foundation_dock", kind: "archive", title: "Nelson Mandela Foundation — I am prepared to die", url: "https://www.nelsonmandela.org/news/entry/i-am-prepared-to-die" },
     ],
     // Verified 2026-08 via a direct fetch of the Commons file page:
     // originally sourced from Flickr (South Africa The Good News), dated
@@ -1198,6 +1199,8 @@ const seeds: PersonSeed[] = [
       { id: "src_rfranklin_carbon_paper", kind: "archive", title: "National Library of Medicine — Franklin, \"Crystallite Growth in Graphitizing and Non-Graphitizing Carbons\" (1951)", url: "https://profiles.nlm.nih.gov/spotlight/kr/catalog/nlm:nlmuid-101584586X81-doc" },
       { id: "src_rfranklin_nlm_viruses", kind: "archive", title: "National Library of Medicine — Envisioning Viruses: Birkbeck College, London, 1953-1958", url: "https://profiles.nlm.nih.gov/spotlight/kr/feature/viruses" },
       { id: "src_rfranklin_nlm_dna", kind: "archive", title: "National Library of Medicine — The DNA Riddle: King's College, London, 1951-1953", url: "https://profiles.nlm.nih.gov/spotlight/kr/feature/dna" },
+      { id: "src_rfranklin_carbon_text", kind: "archive", title: "National Library of Medicine — full text of Franklin's 1951 carbon paper", url: "https://collections.nlm.nih.gov/ocr/nlm:nlmuid-101584586X81-doc" },
+      { id: "src_rfranklin_nlm_coal", kind: "archive", title: "National Library of Medicine — The Holes in Coal: Research at BCURA and in Paris, 1942-1951", url: "https://profiles.nlm.nih.gov/spotlight/kr/feature/coal" },
     ],
     // Verified 2026-08 via a direct fetch of the Commons file page: MRC
     // Laboratory of Molecular Biology, from Jennifer Glynn's personal
@@ -1688,6 +1691,7 @@ const seeds: PersonSeed[] = [
     sources: [
       wiki("maathai", "Wangari Maathai"),
       { id: "src_maathai_yes_magazine", kind: "press", title: "YES! Magazine — The Green Belt Movement: The Story of Wangari Maathai", url: "https://www.yesmagazine.org/issue/media/2005/03/26/the-green-belt-movement-the-story-of-wangari-maathai" },
+      { id: "src_maathai_nobel_lecture", kind: "archive", title: "The Nobel Prize — Wangari Maathai, Nobel Lecture (2004)", url: "https://www.nobelprize.org/prizes/peace/2004/maathai/lecture/" },
     ],
     rows: {
       curiosity: [70, 0.55, "s", "N"],

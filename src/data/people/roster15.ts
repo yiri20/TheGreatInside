@@ -581,6 +581,7 @@ const seeds: PersonSeed[] = [
     sources: [
       { id: "src_rbg_denotorious", kind: "biography", title: "Irin Carmon & Shana Knizhnik, Notorious RBG: The Life and Times of Ruth Bader Ginsburg (2015)" }, { id: "src_rbg_hirshman", kind: "biography", title: "Linda Hirshman, Sisters in Law: How Sandra Day O'Connor and Ruth Bader Ginsburg Went to the Supreme Court and Changed the World (2015)" }, { id: "src_rbg_own_writing", kind: "archive", title: "Ruth Bader Ginsburg, My Own Words (2016, co-edited essay/speech collection) — her own writing, read alongside independent biography" }, { id: "src_rbg_wikipedia", kind: "wikipedia", title: "Ruth Bader Ginsburg", url: "https://en.wikipedia.org/wiki/Ruth_Bader_Ginsburg" },
       { id: "src_rbg_ledbetter_wikipedia", kind: "wikipedia", title: "Ledbetter v. Goodyear Tire & Rubber Co.", url: "https://en.wikipedia.org/wiki/Ledbetter_v._Goodyear_Tire_%26_Rubber_Co." },
+      { id: "src_rbg_ledbetter_dissent", kind: "archive", title: "Ledbetter v. Goodyear — Ginsburg, J., dissenting (Cornell Legal Information Institute)", url: "https://www.law.cornell.edu/supct/html/05-1074.ZD.html" },
     ],
     rows: {
       // Designed and executed a deliberate, sequenced litigation strategy at the ACLU Women's Rights Project in the 1970s, choosing specific plaintiffs (including male plaintiffs, e.g. Moritz v. Commissioner) to build sex-discrimination precedent incrementally — a documented, systematic legal method, not case-by-case improvisation.

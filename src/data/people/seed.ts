@@ -131,6 +131,8 @@ const seeds: PersonSeed[] = [
     sources: [
       wiki("davinci", "Leonardo da Vinci"), bio("davinci", "Walter Isaacson, Leonardo da Vinci (2017)"),
       { id: "src_davinci_rct_water", kind: "institution", title: "Royal Collection Trust — Studies of water and a seated old man", url: "https://www.rct.uk/collection/exhibitions/leonardo-da-vinci-a-life-in-drawing/the-queens-gallery-palace-of/recto-studies-of-water-and-a-seated-old-man-verso-architectural-studies" },
+      { id: "src_davinci_notebooks_richter", kind: "archive", title: "The Notebooks of Leonardo da Vinci, §389 (trans. J. P. Richter, Project Gutenberg)", url: "https://www.gutenberg.org/cache/epub/5000/pg5000-images.html" },
+      { id: "src_davinci_mona_lisa_wikipedia", kind: "wikipedia", title: "Mona Lisa", url: "https://en.wikipedia.org/wiki/Mona_Lisa" },
     ],
     doNotCopyKeys: ["dontcopy.davinci.unfinished_work"],
     rows: {
@@ -241,6 +243,7 @@ const seeds: PersonSeed[] = [
       wiki("curie", "Marie Curie"), bio("curie", "Susan Quinn, Marie Curie: A Life (1995)"),
       { id: "src_curie_aip_discover", kind: "institution", title: "American Institute of Physics — Marie Curie and the Science of Radioactivity", url: "https://history.aip.org/exhibits/curie/discover.htm" },
       { id: "src_curie_1898_paper", kind: "archive", title: "Marie Curie, \"Rays emitted by compounds of uranium and of thorium\" (1898, translated)", url: "https://web.lemoyne.edu/giunta/EA/CURIEann.HTML" },
+      { id: "src_curie_aip_war", kind: "institution", title: "American Institute of Physics — Marie Curie: War Duty (1914–1919)", url: "https://history.aip.org/exhibits/curie/war1.htm" },
     ],
     rows: {
       curiosity: [92, 0.85, "d", "A"],
@@ -424,6 +427,7 @@ const seeds: PersonSeed[] = [
       wiki("lovelace", "Ada Lovelace"), bio("lovelace", "Betty Alexandra Toole, Ada, the Enchantress of Numbers (1992)"),
       { id: "src_lovelace_letter_1843", kind: "archive", title: "Letter from Ada Lovelace to Charles Babbage, 10 July 1843 (TAPAS)", url: "https://tapas.neu.edu/node/3356" },
       { id: "src_lovelace_note_g_wikipedia", kind: "wikipedia", title: "Note G", url: "https://en.wikipedia.org/wiki/Note_G" },
+      { id: "src_babbage_passages", kind: "archive", title: "Charles Babbage, Passages from the Life of a Philosopher (1864, Project Gutenberg)", url: "https://www.gutenberg.org/cache/epub/57532/pg57532-images.html" },
     ],
     // Verified 2026-08 via a direct fetch of the Commons file page: Alfred
     // Edward Chalon's 1840 watercolor, held by the Science Museum, London
@@ -1136,6 +1140,8 @@ const seeds: PersonSeed[] = [
       },
       { id: "src_turing_copeland_codebreaker", kind: "archive", title: "AlanTuring.net — Alan Turing, Codebreaker (Copeland and Proudfoot)", url: "https://alanturing.net/turing_archive/pages/Reference%20Articles/codebreaker.html" },
       { id: "src_turing_iwm_enigma", kind: "institution", title: "Imperial War Museums — How Alan Turing Cracked The Enigma Code", url: "https://www.iwm.org.uk/history/how-alan-turing-cracked-the-enigma-code" },
+      { id: "src_turing_dnb_hodges", kind: "biography", title: "Andrew Hodges — Alan Turing, short biography (turing.org.uk)", url: "https://www.turing.org.uk/publications/dnb.html" },
+      { id: "src_turing_enigma_wikipedia", kind: "wikipedia", title: "Cryptanalysis of the Enigma", url: "https://en.wikipedia.org/wiki/Cryptanalysis_of_the_Enigma" },
     ],
     // Verified 2026-08 via a direct fetch of the Commons file page: Elliott
     // & Fry studio photograph, dated 29 March 1951. Public domain (Creative

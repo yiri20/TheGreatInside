@@ -25,25 +25,25 @@ import type { Locale } from "../types.js";
 export const EDITORIAL_EN: Record<string, string> = {
   /* ---------------------------------------------------------- da Vinci */
   "leonardo-da-vinci.moment.3":
-    "Around 1512, beside drawings of water swirling past obstacles, Leonardo noted that the moving surface of water behaves like hair: one motion follows the main flow, the other forms the curls.",
+    "In his notes on moving water, Leonardo wrote that its surface resembles hair. One motion follows the weight of the strands and the other the direction of the curls; in water, one follows the main current and the other the eddies.",
   "leonardo-da-vinci.interpretation.moment.3":
-    "He was looking for one pattern beneath two things that seem to have nothing in common.",
+    "One description covers two things that seem to have little in common.",
   "leonardo-da-vinci.interpretation.moment.2":
-    "Getting it right seems to have mattered more than handing it over, which is not what the buyer had paid for.",
+    "The picture stayed with the painter. Why he kept it is not known.",
   "leonardo-da-vinci.interpretation.achievement.2":
-    "Working out a new way to soften an edge is consistent with someone who invents a method when the known ones fall short.",
+    "An outline was the usual way to mark an edge; he found another.",
   "leonardo-da-vinci.interpretation.achievement.3":
-    "Where others relied on old books, he looked for himself and drew what he found.",
+    "By his own account he looked, then looked again to see what had changed.",
   "leonardo-da-vinci.achievement.1":
     "Left behind thousands of notebook pages combining anatomical dissection studies, engineering designs, and observations of water and flight — most never published or seen by anyone else in his lifetime.",
   "leonardo-da-vinci.achievement.2":
-    "Painted the Mona Lisa and The Last Supper, developing sfumato — soft, smoke-like transitions between tones — as a technical solution to make painted faces read as alive rather than outlined.",
+    "In paintings such as the Mona Lisa, Leonardo built up thin layers so that light passes into shadow without a line. The technique is known as sfumato, from the Italian for smoke.",
   "leonardo-da-vinci.achievement.3":
-    "Performed his own human dissections to study anatomy for his art, producing drawings of muscles, organs, and the heart's structure that anticipated details published medical texts would not catch up to for centuries.",
+    "Leonardo wrote that he had dissected more than ten human bodies to understand the veins. No single body lasted long enough, so he worked through several, then repeated the whole study to see the differences.",
   "leonardo-da-vinci.moment.1":
     "In an undated letter seeking work from Ludovico Sforza, Duke of Milan, he introduced himself primarily as a military and civil engineer — bridges, armored vehicles, catapults — and mentioned painting only near the end of the letter.",
   "leonardo-da-vinci.moment.2":
-    "Carried the Mona Lisa with him for years after it was commissioned, continuing to adjust it rather than delivering a finished work to the person who had paid for it.",
+    "Leonardo began the Mona Lisa around 1503. It seems never to have been handed to the family who commissioned it, and he may still have been working on it more than ten years later.",
   "leonardo-da-vinci.turning_point.1":
     "Conducted dissections in secret, at hospitals at night, in an era when the practice was legally and religiously fraught — and revised his own earlier anatomical drawings more than once as later dissections contradicted what he had first assumed.",
   "leonardo-da-vinci.interpretation.moment.1":
@@ -62,7 +62,7 @@ export const EDITORIAL_EN: Record<string, string> = {
   "marie-curie.moment.3":
     "In 1898 Curie found two uranium ores to be far more radioactive than uranium itself. To learn why, she made one of the minerals artificially. The pure version showed nothing unusual, which pointed to an unknown element in the natural ore.",
   "marie-curie.interpretation.moment.3":
-    "One well-chosen test ruled out the simpler explanation before years of hard labour began.",
+    "One well-chosen test pointed past the simpler explanation before years of hard labour began.",
   "marie-curie.interpretation.achievement.3":
     "The equipment existed in hospitals; she found a way to bring it to where it was needed.",
   "marie-curie.achievement.1":
@@ -70,7 +70,7 @@ export const EDITORIAL_EN: Record<string, string> = {
   "marie-curie.achievement.2":
     "Discovered the elements polonium and radium, isolating them from tons of raw ore years before either could be produced any other way.",
   "marie-curie.achievement.3":
-    "During the First World War, developed mobile X-ray units nicknamed \"petites Curies\" and personally drove them to the front lines to help surgeons locate shrapnel and treat wounded soldiers.",
+    "When war came in 1914, Curie persuaded the French government to let her set up its first military radiology centres. She begged cars and equipment from people she knew and had them turned into travelling X-ray vans.",
   "marie-curie.moment.1":
     "Processed several tons of pitchblende ore by hand over roughly four years in a converted shed with a leaking glass roof and no proper ventilation, using improvised equipment, to isolate a fraction of a gram of pure radium.",
   "marie-curie.moment.2":
@@ -90,15 +90,15 @@ export const EDITORIAL_EN: Record<string, string> = {
 
   /* ---------------------------------------------------------- A. Lovelace */
   "ada-lovelace.moment.3":
-    "In July 1843, while finishing her Notes, Lovelace wrote to Babbage that she was working very hard for him, and proposed adding an example that used Bernoulli's numbers. She also found an error in his work on it.",
+    "While Lovelace was writing her Notes on the Analytical Engine, Babbage offered to do the algebra for one example to save her trouble. By his own later account, she sent it back, having found a serious mistake in his working.",
   "ada-lovelace.interpretation.moment.3":
-    "The best-known part of the Notes was extra work she asked for herself.",
+    "She checked the work of the machine's own inventor before putting it into print.",
   "ada-lovelace.achievement.1":
     "Her 1843 \"Notes\" on Charles Babbage's proposed Analytical Engine include what is widely considered the first published algorithm written for a machine — a method for computing Bernoulli numbers.",
   "ada-lovelace.achievement.2":
     "Recognized that the Analytical Engine could operate on more than numbers — she wrote that it could, in principle, compose music — a conceptual leap toward general-purpose computing that went beyond how Babbage himself described his own invention.",
   "ada-lovelace.moment.1":
-    "She was assigned to translate a French academic's article about the Analytical Engine into English; her own appended \"Notes\" ended up roughly three times longer than the original article, turning a translation task into original analysis.",
+    "Lovelace was asked to translate an article on Babbage's Analytical Engine from French. The notes she added were about three times as long as the article itself.",
   "ada-lovelace.moment.2":
     "As a teenager, she was steered toward rigorous study of mathematics and science by her mother, partly as a deliberate counterweight to the volatile temperament of her father, the poet Lord Byron, whom she never knew.",
   "ada-lovelace.turning_point.1":
@@ -162,15 +162,15 @@ export const EDITORIAL_EN: Record<string, string> = {
   "nelson-mandela.interpretation.moment.3":
     "The way out was open, on terms he would not accept; he stayed five more years.",
   "nelson-mandela.moment.4":
-    "On trial in April 1964 and facing a possible death sentence, Mandela spoke from the dock for about three hours. His lawyers urged him to leave out the ending; he kept it, calling a free and equal society an ideal he was prepared to die for.",
+    "On trial in April 1964 and facing a possible death sentence, Mandela spoke from the dock for several hours. He was warned that the last lines might count against him and kept them: a free and equal society was an ideal for which he was prepared to die.",
   "nelson-mandela.interpretation.moment.4":
-    "What the speech was for mattered more to him than what it might cost.",
+    "The lines he was advised to drop were the ones that said what the speech was for.",
   "nelson-mandela.interpretation.achievement.2":
-    "Leading here meant holding a country to a slower and less popular path.",
+    "The country was asked to look at what had happened, and many people disagreed about the price.",
   "nelson-mandela.achievement.1":
     "Led the anti-apartheid movement, was imprisoned for 27 years — most of it on Robben Island — and became South Africa's first Black president in 1994 following a negotiated end to apartheid.",
   "nelson-mandela.achievement.2":
-    "As president, established the Truth and Reconciliation Commission rather than pursuing retribution against the former apartheid government, choosing public accounting over prosecution as the country's primary transitional mechanism.",
+    "Under Mandela's presidency South Africa set up a Truth and Reconciliation Commission. It could grant amnesty to people who fully disclosed political crimes, and it heard victims in public.",
   "nelson-mandela.moment.1":
     "On Robben Island, organized informal prisoner education using smuggled books and improvised study groups, turning the prison itself into what other inmates later called \"the university.\"",
   "nelson-mandela.moment.2":
@@ -191,17 +191,17 @@ export const EDITORIAL_EN: Record<string, string> = {
 
   /* ---------------------------------------------------------- Einstein */
   "albert-einstein.interpretation.moment.1":
-    "It is his own memory of childhood, told much later, and it is the question he chose to remember.",
+    "It is his own memory, told decades later, and it is about something he could not explain.",
   "albert-einstein.interpretation.achievement.1":
-    "Four separate problems got new answers in one year, from someone outside the universities.",
+    "Four separate problems got new answers in one year, from someone who held no university post.",
   "albert-einstein.achievement.1":
-    "In 1905 — his \"miracle year\" — published four separate groundbreaking papers (special relativity, the photoelectric effect, Brownian motion, and mass–energy equivalence) in his own time while working full-time as a Swiss patent clerk, outside any university position.",
+    "In 1905, while working full-time at the Swiss patent office, Einstein published papers on light, on the motion of tiny particles, on special relativity, and on the link between mass and energy.",
   "albert-einstein.achievement.2":
     "Developed general relativity over roughly a decade of iterative work, including multiple approaches he tried and abandoned before reaching the final 1915 field equations.",
   "albert-einstein.achievement.3":
     "In 1939, without being asked by any government body, signed a letter — drafted with physicist Leó Szilárd and sent to President Roosevelt — warning of the military potential of nuclear fission, lending it his authority; historians credit the letter with directly contributing to the decision to launch the Manhattan Project.",
   "albert-einstein.moment.1":
-    "As a child, he was struck by the fact that a compass needle always pointed the same direction no matter how the compass was turned — an experience he himself repeatedly credited, later in life, as an early spark of his scientific curiosity.",
+    "Einstein recalled being shown a compass as a small child. However the case was turned, the needle kept its direction. He came back to the memory several times in later life.",
   "albert-einstein.turning_point.1":
     "Despite having helped found quantum theory himself — his 1905 light-quantum hypothesis and his 1924–25 work with Bose on quantum statistics were both foundational — he never accepted quantum mechanics' later probabilistic account of nature as complete, summarizing his objection as \"God does not play dice.\" He spent his last several decades pursuing an unsuccessful unified field theory, well after his reputation was already secure, while the mainstream of physics moved past the debate without him.",
   "albert-einstein.interpretation.turning_point.1":
@@ -343,7 +343,7 @@ export const EDITORIAL_EN: Record<string, string> = {
   "averroes.achievement.1":
     "Produced systematic short, middle, and long commentaries on nearly the entire surviving corpus of Aristotle over roughly three decades — a body of work that later shaped how Aristotle was read in medieval Europe as much as in the Islamic world.",
   "averroes.achievement.2":
-    "Wrote The Incoherence of the Incoherence, a direct, sustained rebuttal of the influential philosopher al-Ghazali's earlier critique of philosophy itself — engaging the leading contemporary challenge head-on rather than working around it.",
+    "Al-Ghazali had attacked the philosophers in a book called The Incoherence of the Philosophers. Averroes replied with The Incoherence of the Incoherence, which quotes the attack and answers it passage by passage.",
   "averroes.achievement.3":
     "Served simultaneously as a qadi — first in Seville, later chief qadi of Córdoba — and as a royal physician, while continuing his philosophical commentary project across a career combining serious professional practice in more than one demanding field.",
   "averroes.moment.1":
@@ -407,7 +407,7 @@ export const EDITORIAL_EN: Record<string, string> = {
   "ernest-shackleton.moment.3":
     "On the open-boat journey to Elephant Island in 1916, Shackleton gave his mittens to the photographer Frank Hurley, who had lost his own. Shackleton's fingers were frostbitten as a result.",
   "ernest-shackleton.interpretation.moment.3":
-    "A small act, but it says how he understood being in charge.",
+    "The cost of the shortage fell on the leader and not on the man who had lost his gloves.",
   "ernest-shackleton.achievement.1":
     "Led the 1914–1917 Imperial Trans-Antarctic Expedition, keeping all 28 crew members alive for nearly two years after their ship, Endurance, was crushed by pack ice and sank — a sustained survival effort with zero fatalities, corroborated by multiple crew members' own diaries.",
   "ernest-shackleton.achievement.2":
@@ -481,19 +481,19 @@ export const EDITORIAL_EN: Record<string, string> = {
 
   /* -------------------------------------------------- Batch 2: Darwin */
   "charles-darwin.moment.4":
-    "To measure how fast earthworms bury things, Darwin spread stones over a field and came back decades later to dig a trench and see how far they had sunk. His book on worms appeared in October 1881, six months before he died.",
+    "In December 1842 Darwin had broken chalk spread over a field near his house, to see how fast earthworms would bury it. Twenty-nine years later he had a trench dug and found the chalk as a line about seven inches (18 cm) down.",
   "charles-darwin.interpretation.moment.4":
-    "By then his name was secure. The subject itself seems to have been reason enough.",
+    "One question about worms stayed open for twenty-nine years, and he came back to measure the answer.",
   "charles-darwin.moment.5":
-    "Darwin exchanged letters with nearly 2,000 people, among them gardeners, pigeon breeders, diplomats and army officers, and asked them for observations he could not make himself.",
+    "Darwin gathered evidence by letter. He wrote to other scientists, and also to gardeners, pigeon fanciers and dog breeders who could tell him things he had no way to observe himself.",
   "charles-darwin.interpretation.moment.5":
     "He worked mostly at home, but not alone: much of his evidence arrived by post.",
   "charles-darwin.interpretation.achievement.2":
-    "Eight years on barnacles brought little fame, and he finished the job anyway.",
+    "Eight years went into a narrow subject, and he finished it before moving on.",
   "charles-darwin.achievement.1":
     "Darwin spent roughly twenty years gathering evidence — across selective breeding, the geographic distribution of species, and the fossil record — before publishing On the Origin of Species in 1859, building his case as an accumulation of independent lines of evidence rather than a single argument. He went on revising the book across six editions, incorporating direct responses to specific critics such as the naturalist St. George Mivart.",
   "charles-darwin.achievement.2":
-    "Between 1846 and 1854, he produced an eight-year, multi-volume monograph cataloguing every known species of barnacle — an unglamorous, narrow subject he nonetheless saw through to exhaustive completion before returning to the theoretical work that became Origin.",
+    "From 1846 to 1854 Darwin studied barnacles, living and fossil, and described every species then known in several volumes. Only then did he return to the work that became On the Origin of Species.",
   "charles-darwin.achievement.3":
     "His published work spanned geology (a theory of coral reef formation), zoology (the barnacle monograph), botany (studies of orchid pollination and climbing plants), and psychology (The Expression of the Emotions in Man and Animals) — each a completed, serious body of work rather than a passing interest.",
   "charles-darwin.moment.1":
@@ -739,7 +739,7 @@ export const EDITORIAL_EN: Record<string, string> = {
   "sor-juana-ines-de-la-cruz.achievement.2":
     "She produced a substantial body of poetry and theatrical drama that literary scholarship regards as among the most original writing of the Spanish Golden Age.",
   "sor-juana-ines-de-la-cruz.achievement.3":
-    "In La Respuesta a Sor Filotea de la Cruz, written directly to a bishop who had publicly criticized her, she built a systematic, point-by-point theological and philosophical argument defending women's right to intellectual life as a general principle, not only a defense of her own individual case.",
+    "When a bishop publicly told Sor Juana to turn from worldly study, she answered in 1691 with a long letter. It defended her own learning, and it named learned women of the past to argue that women in general should be able to study.",
   "sor-juana-ines-de-la-cruz.moment.1":
     "As a teenager, she was examined by a panel of scholars at the viceregal court and, by contemporary and later accounts, impressed them with the range of her knowledge — a specific, documented instance of direct public intellectual engagement before she entered convent life.",
   "sor-juana-ines-de-la-cruz.moment.2":
@@ -842,7 +842,7 @@ export const EDITORIAL_EN: Record<string, string> = {
   "thomas-aquinas.interpretation.achievement.1":
     "Every question gets the same treatment, so thousands of pages can be read as one structure.",
   "thomas-aquinas.achievement.1":
-    "The Summa Theologica organizes the whole of Christian theology and Aristotelian philosophy into one coherent structural framework, applying a consistent question-objection-response method across thousands of individual articles — directly observable in the surviving text's own organization.",
+    "The Summa Theologiae treats theology as a long series of questions. Each article gives the objections first, then Aquinas's answer, then a reply to every objection.",
   "thomas-aquinas.achievement.2":
     "Produced this extraordinary documented volume of work within a working life of roughly two decades, while also teaching and traveling, using a documented method of dictating to multiple secretaries on different works simultaneously.",
   "thomas-aquinas.achievement.3":
@@ -879,11 +879,11 @@ export const EDITORIAL_EN: Record<string, string> = {
   "maimonides.interpretation.achievement.2":
     "Law, philosophy and medicine each held his attention long enough to produce serious work.",
   "maimonides.achievement.1":
-    "The Mishneh Torah systematically organizes the entire body of Jewish religious law into one coherent, topically structured code across fourteen books — a documented, unprecedented organizational undertaking directly observable in the surviving text.",
+    "The Mishneh Torah arranges the whole of Jewish law by subject in fourteen books. The rulings had been spread across the Talmud and later writings.",
   "maimonides.achievement.2":
-    "Sustained genuine professional achievement across three distinct domains: religious law (the Mishneh Torah), philosophy (the Guide for the Perplexed, reconciling Aristotelian rationalism with Jewish theology), and medicine, where he served as a court physician and wrote several surviving treatises.",
+    "Maimonides wrote a code of Jewish law, a major work of philosophy, and a series of medical treatises while working as a physician.",
   "maimonides.achievement.3":
-    "Served as physician to Saladin's vizier al-Qadi al-Fadil and as Nagid — recognized leader — of the Fustat Jewish community, applying his scholarship directly to public medical and communal service.",
+    "In Egypt Maimonides worked as physician to al-Qadi al-Fadil, Saladin's chief secretary, and later served the ruling family. He was also a leader of the Jewish community of Fustat.",
   "maimonides.moment.1":
     "By his own surviving letters describing his schedule, he maintained a demanding daily medical practice at court while continuing major scholarly writing.",
   "maimonides.moment.2":
@@ -978,15 +978,15 @@ export const EDITORIAL_EN: Record<string, string> = {
   "katherine-johnson.interpretation.moment.4":
     "The work was long, exact and mostly invisible, and a person's safety rested on it.",
   "katherine-johnson.interpretation.achievement.3":
-    "The mathematics existed; using it for this problem did not.",
+    "No spacecraft had yet carried a person into orbit when the report set out how to choose where one would come down.",
   "katherine-johnson.interpretation.achievement.1":
     "An astronaut wanted her check before he would trust the machine's answer.",
   "katherine-johnson.achievement.1":
-    "Hand-calculated the trajectory for Alan Shepard's 1961 flight, and personally verified John Glenn's 1962 orbital trajectory at Glenn's own request before he would fly — documented, specific calculations with real mission consequences.",
+    "Johnson did the trajectory analysis for Alan Shepard's 1961 flight, the first American human spaceflight. In 1962 John Glenn asked for her to check the computer's figures by hand before he flew.",
   "katherine-johnson.achievement.2":
     "Sustained a 33-year career at NACA/NASA (1953–1986), navigating a segregated and then integrating workplace across the Mercury, Apollo, and Space Shuttle programs.",
   "katherine-johnson.achievement.3":
-    "Pioneered novel analytic geometry techniques for calculating orbital trajectories, adapting existing mathematical methods to a genuinely new spaceflight context.",
+    "In 1960 Johnson and the engineer Ted Skopinski published the equations for an orbital flight whose landing place is chosen in advance. She was the first woman in her division to be credited as an author of a research report.",
   "katherine-johnson.moment.1":
     "She proactively requested inclusion in previously male-only editorial meetings for the Flight Research Division, rather than waiting to be invited.",
   "katherine-johnson.moment.2":
@@ -1104,22 +1104,18 @@ export const EDITORIAL_EN: Record<string, string> = {
     "Leaving an established, secure position for one built on his own name is one specific documented instance behind the profile's need for autonomy and proactive agency scores.",
 
   /* -------------------------------------------------------- Batch 4: A. Morita */
-  "akio-morita.moment.4":
-    "In 1989 Morita co-wrote The Japan That Can Say No, a book that caused an uproar in the United States. He then distanced himself from it, and the authorized English edition of 1991 left out his essays.",
-  "akio-morita.interpretation.moment.4":
-    "Stepping back from a position is not proof of changing one's mind, one reason this score is held with limited confidence.",
   "akio-morita.interpretation.moment.2":
     "The harshest letter of complaint turned into the start of a long working relationship.",
   "akio-morita.interpretation.achievement.1":
     "He paid for a use of the transistor that most of the industry did not yet see.",
   "akio-morita.achievement.1":
-    "In 1953 he committed his still-small company to a large, largely non-recoverable licensing fee for transistor technology from Western Electric, at a time when the wider electronics industry considered transistors suited mainly to hearing aids rather than the consumer electronics he intended to build.",
+    "In 1953 Morita signed a licence for Western Electric's transistor patents on behalf of a company that was still small. At the time the main consumer use anyone expected for transistors was hearing aids.",
   "akio-morita.achievement.2":
     "He pushed the Walkman project forward in 1979 against near-unanimous internal opposition — market research predicted rejection, sales projected an unachievable volume target, marketing called the name embarrassing — and personally told Sony's board he would resign if it failed.",
   "akio-morita.moment.1":
     "When the new pocket transistor radio (1957) proved slightly too large for a standard shirt pocket, he had sales staff wear specially tailored shirts with enlarged pockets during demonstrations, so the product would visibly read as pocket-sized to buyers.",
   "akio-morita.moment.2":
-    "After a young musician, Norio Ohga, wrote a sharply critical letter comparing the company's poor tape-recorder sound quality to a dancer needing an accurate mirror, Morita brought Ohga on as a paid consultant rather than dismiss the criticism — Ohga later became Sony's own CEO and chairman.",
+    "In the early 1950s a music student, Norio Ohga, wrote to complain about the sound of the company's tape recorder. Morita kept in touch and brought him into the firm, which Ohga later led.",
   "akio-morita.moment.3":
     "After Japan's Ministry of International Trade and Industry delayed releasing the foreign currency needed to pay the transistor licensing fee for roughly six months, he later drew a blunt lesson from the episode: \"government often impedes innovative change and developments by excessive intervention.\"",
   "akio-morita.turning_point.1":
@@ -1274,7 +1270,7 @@ export const EDITORIAL_EN: Record<string, string> = {
   "wilbur-wright.moment.4":
     "While working out how a propeller should be shaped, the Wright brothers argued so long that, by their own account, each was often converted to the other's side, leaving them no closer to agreement than when they started.",
   "wilbur-wright.interpretation.moment.4":
-    "Changing sides that easily suggests they were arguing about the propeller and not about who was right.",
+    "By that account, either side could be argued by either brother, which kept both cases under test.",
   "wilbur-wright.moment.5":
     "On 5 October 1905, nearly two years after the first powered flights, Wilbur flew the brothers' third powered aircraft for 39 minutes over a field near Dayton, circling for about 24 miles.",
   "wilbur-wright.interpretation.moment.5":
@@ -1282,7 +1278,7 @@ export const EDITORIAL_EN: Record<string, string> = {
   "wilbur-wright.interpretation.achievement.1":
     "The order is the point: measure, glide, and only then add an engine.",
   "wilbur-wright.achievement.1":
-    "Between 1900 and 1903, Wilbur and his brother Orville ran a staged, systematic research program at Kitty Hawk — building their own wind tunnel once they found existing published lift data unreliable, then testing unpowered gliders across multiple seasons before ever attempting powered flight — culminating in the first sustained, controlled, powered flight in December 1903.",
+    "When their gliders lifted less than published tables predicted, Wilbur and his brother Orville built a wind tunnel and measured for themselves. After three seasons of gliding they added an engine, and flew under power in December 1903.",
   "wilbur-wright.achievement.2":
     "Their three-axis control system — wing-warping for roll paired with a movable rudder for yaw, alongside pitch control — was a genuinely original engineering solution to the flight-control problem that other aviation inventors of the era had not solved, documented via the patent record and subsequent aviation-history assessment.",
   "wilbur-wright.moment.1":
@@ -1347,9 +1343,9 @@ export const EDITORIAL_EN: Record<string, string> = {
   "galileo-galilei.interpretation.moment.4":
     "The trial ended his freedom, not his work, though this book kept to physics.",
   "galileo-galilei.interpretation.achievement.1":
-    "Most buyers pointed the new instrument at ships; he wanted to know what else it could show.",
+    "A second-hand report was enough to send him looking, first into how it worked and then at the sky.",
   "galileo-galilei.achievement.1":
-    "On hearing secondhand reports of a Dutch spyglass in 1609, Galileo built and rapidly improved his own telescope within months, then turned it toward the sky rather than only the terrestrial and military uses it was marketed for — publishing Jupiter's moons and other findings in Sidereus Nuncius within about a year of his first observations.",
+    "In 1609 Galileo heard a report of a Dutch instrument that made distant things look near. He worked out how to build one, kept improving it, and turned it on the sky. In January 1610 he saw moons circling Jupiter, and his book announcing them came out that March.",
   "galileo-galilei.achievement.2":
     "His inclined-plane and pendulum experiments produced quantitative, repeatable measurements of falling-body motion — a documented, distinctly quantitative methodology apart from the qualitative physics that dominated the period, reconstructed in detail from his own notebooks by historian Stillman Drake.",
   "galileo-galilei.moment.1":
@@ -1371,13 +1367,13 @@ export const EDITORIAL_EN: Record<string, string> = {
 
   /* ------------------------------------------------------- Batch 5: Niels Bohr */
   "niels-bohr.moment.3":
-    "At the 1930 Solvay conference Einstein described a box that seemed to break a basic limit of quantum theory. Bohr was visibly unhappy that evening, but he found a reply, and it drew on Einstein's own theory of relativity.",
+    "At the 1930 Solvay conference Einstein described a box that seemed to break a basic limit of quantum theory. Bohr called it a serious challenge. The reply he worked out used an effect from Einstein's own theory of relativity.",
   "niels-bohr.interpretation.moment.3":
-    "He took the objection seriously enough to be troubled by it. Physicists have since questioned parts of his answer.",
+    "The strongest objection got the closest reading. Physicists have since questioned parts of his answer.",
   "niels-bohr.interpretation.achievement.1":
-    "He accepted an idea that did not fit the physics of his day because it matched what was observed.",
+    "The idea broke a rule of the physics he had been taught, and it fitted what was observed.",
   "niels-bohr.achievement.1":
-    "The Bohr model of the atom and the later Copenhagen interpretation of quantum mechanics built a coherent conceptual framework reconciling classical and quantum phenomena — a genuinely novel departure from classical physics at the time, documented via its 1922 Nobel Prize citation and Abraham Pais's detailed intellectual biography.",
+    "In 1913 Bohr proposed that electrons in an atom can move only in certain orbits, and that light is given off when one jumps between them. Classical physics did not allow this, but it matched the colours of light that hydrogen gives off.",
   "niels-bohr.achievement.2":
     "He founded and led the Institute for Theoretical Physics in Copenhagen, now the Niels Bohr Institute, which became an international hub drawing physicists including Werner Heisenberg, Wolfgang Pauli, and Paul Dirac for extended, genuinely collaborative visits, documented via the Institute's own well-recorded history.",
   "niels-bohr.moment.1":
@@ -1472,7 +1468,7 @@ export const EDITORIAL_EN: Record<string, string> = {
   "aristotle.achievement.1":
     "Aristotle's surviving works span logic, physics, metaphysics, ethics, politics, rhetoric, poetics, and biology — a documented breadth of original, cross-referenced work that the Stanford Encyclopedia of Philosophy describes as touching nearly every field of inquiry known in antiquity.",
   "aristotle.achievement.2":
-    "In the Prior Analytics, Aristotle set out the first formal system of deductive reasoning, the syllogism — a structured account of valid inference that remained the standard framework for logic in the Western and Islamic philosophical traditions for roughly two thousand years.",
+    "In the Prior Analytics Aristotle set out the first known formal system of deduction. It uses letters in place of particular subjects, so that an argument's form can be checked apart from its topic. It shaped the teaching of logic for some two thousand years.",
   "aristotle.moment.1":
     "His biological treatises, particularly the History of Animals, record detailed anatomical observations of marine animals — including, by his own account, direct dissection — built from firsthand fieldwork around the island of Lesbos rather than secondhand report.",
   "aristotle.moment.2":
@@ -1545,15 +1541,15 @@ export const EDITORIAL_EN: Record<string, string> = {
   "cv-raman.interpretation.moment.2":
     "One liquid would have been a curiosity; sixty made it a property of matter.",
   "cv-raman.interpretation.moment.1":
-    "For ten years the physics brought neither salary nor position; he did it after work.",
+    "For ten years physics was what he did after work; then he took a pay cut to do it all day.",
   "cv-raman.interpretation.achievement.2":
     "After the prize he spent years building places where others could do research.",
   "cv-raman.achievement.1":
     "In 1928, Raman and K. S. Krishnan — a research associate who, according to several historical accounts, carried out much of the day-to-day experimental work — demonstrated that light changes wavelength when scattered by transparent matter, using apparatus that began with sunlight and a simple prism before a spectrograph of Raman's own design made precise measurement possible. The Nobel committee proposed only Raman's name for the 1930 Physics Prize; Krishnan was never nominated, a decision some historians of Indian science have since described as not fully reflecting his role in the discovery.",
   "cv-raman.achievement.2":
-    "Beyond the discovery itself, Raman went on to found and direct the Raman Research Institute in Bangalore and served as director of the Indian Institute of Science, sustaining a decades-long project of building Indian scientific institutions and training a generation of Indian physicists.",
+    "Raman became director of the Indian Institute of Science in Bangalore in 1933. After retiring in 1948 he set up the Raman Research Institute there and directed it.",
   "cv-raman.moment.1":
-    "Raman spent over a decade pursuing serious physics research — beginning with the physics of Indian musical instruments — as a side interest while working full-time in the Indian Finance Department, before leaving that stable, well-paid civil-service position in 1917 to take an academic physics chair at Calcutta University at considerably lower pay.",
+    "Raman worked in the Indian Finance Department from 1907 and did his physics in a Calcutta laboratory in his spare time. In 1917 he gave up the government post for a university chair that paid less.",
   "cv-raman.turning_point.1":
     "In September 1921, during a voyage home to India from England aboard the S.S. Narkunda, Raman studied the deep blue colour of the Mediterranean Sea with a pocket spectroscope, and published his findings in Nature that November, directly challenging Lord Rayleigh's prevailing 1910 explanation that the sea's colour simply reflected the sky. That line of research into light scattering in transparent media culminated seven years later in the discovery of the effect that bears his name.",
   "cv-raman.interpretation.turning_point.1":
@@ -1640,19 +1636,19 @@ export const EDITORIAL_EN: Record<string, string> = {
   /* ------------------------------------------- Batch 7 (exposure-priority): Alan Turing */
   /* CLOSURE PASS: achievements 1-2 deleted (unsupported by this person's roster rationale). moment.1 corrected to match the rationale's own quoted phrase and dropped an invented colleague count. Profile V2 pilot (2026-08): restored genuine Achievements, added a second Life Scene, a Turning Point, Life Arc and Legacy -- all newly researched and verified directly against src_turing_wikipedia (live fetch, not memory), not this person's roster-file rationale. See docs/editorial-content.md's "general knowledge consistent with cited sources" exception -- the closure pass had read that exception more narrowly than the doc itself states; this pilot applies it as written, against a source already on this person's own record. */
   "alan-turing.moment.3":
-    "In 1939 the German navy's Enigma was widely thought unbreakable. Turing took it on because, a colleague recalled him saying, no one else was doing anything about it and he could have it to himself. From 1941 the messages could be read.",
+    "Turing took on the German navy's Enigma at Bletchley Park because, he later said, no one else was doing anything about it and he could have it to himself. From 1941, helped by captured material, his section could read the messages.",
   "alan-turing.interpretation.moment.3":
-    "He stayed with it for well over a year before it gave way, helped by captured material and by colleagues.",
+    "The problem took more than a year to give way, and in the end it took colleagues and captured papers too.",
   "alan-turing.interpretation.achievement.1":
     "He described every possible computation with one imagined machine.",
   "alan-turing.interpretation.achievement.3":
     "He swapped a question nobody could settle for one that could be tried.",
   "alan-turing.achievement.1":
-    "In a 1936 paper, \"On Computable Numbers, with an Application to the Entscheidungsproblem,\" Turing introduced the concept of a universal computing machine capable of carrying out any computation expressible as an algorithm — a theoretical foundation later described as one of the most influential mathematics papers in history, and the conceptual basis of the modern computer, years before any such machine was physically built.",
+    "In a 1936 paper on a problem in logic, Turing described an imaginary machine that could carry out any calculation a set of rules can spell out. A single such machine could do the work of all the others. No such machine had been built.",
   "alan-turing.achievement.2":
     "At Bletchley Park from 1939, Turing was the central figure behind the Bombe, an electromechanical machine that automated the search for the German military's Enigma cipher settings — sharing credit for its design with mathematician Gordon Welchman, whose \"diagonal board\" enhancement was critical to its success, and engineer Harold Keen. Official war historian Harry Hinsley later estimated that the codebreaking work this enabled shortened the war in Europe by more than two years.",
   "alan-turing.achievement.3":
-    "In a 1950 paper, \"Computing Machinery and Intelligence,\" Turing proposed what became known as the Turing test — judging whether a machine could be considered to \"think\" by whether its conversation was indistinguishable from a human's — a framing that still structures debates about artificial intelligence more than seventy years later.",
+    "In a 1950 paper Turing set aside the question of whether machines can think. In its place he proposed a game: could a machine's written answers be told apart from a person's?",
   "alan-turing.moment.1":
     "In 1941, with the Bletchley Park codebreaking effort short on staff and equipment despite official channels not acting with urgency, Turing wrote directly to Winston Churchill with colleagues, bypassing the normal chain of command. Churchill's \"Action this day\" response, ordering that they be given what they needed, is documented.",
   "alan-turing.interpretation.moment.1":
@@ -1715,9 +1711,9 @@ export const EDITORIAL_EN: Record<string, string> = {
   "rosalind-franklin.interpretation.moment.5":
     "The same standard had a cost: while she waited for firmer evidence, others were willing to guess.",
   "rosalind-franklin.interpretation.moment.2":
-    "Months spent on the instrument came before the picture; the sharpness was prepared, not lucky.",
+    "The famous picture came after the less famous work of controlling one condition at a time.",
   "rosalind-franklin.interpretation.achievement.2":
-    "Already an expert on coal, she went to Paris and learned a second demanding technique from the ground up.",
+    "Already an expert on coal, she started again as a learner in a demanding technique.",
   "rosalind-franklin.moment.6":
     "One form of DNA, called the A form, showed no clear helix. Through 1952 Franklin kept taking sharper photographs of it and working through the mathematics of the pattern.",
   "rosalind-franklin.interpretation.moment.6":
@@ -1725,7 +1721,7 @@ export const EDITORIAL_EN: Record<string, string> = {
   "rosalind-franklin.achievement.1":
     "At King's College London between 1951 and 1953, Franklin used X-ray diffraction to capture the sharpest images yet made of DNA fibers, including the image later known as Photograph 51, and was the first to establish that DNA existed in two distinct structural forms depending on humidity and that its phosphate backbone sat on the outside of the molecule. Colleague Maurice Wilkins showed Photograph 51 to James Watson without Franklin's permission, and Watson and Crick's April 1953 Nature paper announcing the double-helix model credited being \"stimulated by a general knowledge of Franklin and Wilkins' unpublished contribution\" in a single footnote; her own paper, presenting independently derived supporting evidence, was published alongside theirs in the same issue.",
   "rosalind-franklin.achievement.2":
-    "Her PhD research on the physical chemistry of coal at the British Coal Utilisation Research Association (1942–1945) established relationships between coal's microstructure and its density and permeability that became part of the standard science of coal and carbon materials; her subsequent postdoctoral work in Paris (1947–1950) under Jacques Mering made her an accomplished X-ray crystallographer and produced the terms \"graphitizing\" and \"non-graphitizing\" carbon still used in the field today.",
+    "From 1942 Franklin studied how gases pass into coal, and took her doctorate on it. In 1947 she moved to a Paris laboratory and learned X-ray diffraction, a technique that was new to her.",
   "rosalind-franklin.achievement.3":
     "At Birkbeck College from 1953 until her death in 1958, Franklin led X-ray studies of virus structure, establishing in 1955 that all tobacco mosaic virus particles were a uniform length — contradicting the prevailing view among virologists at the time — and secured the largest research grant Birkbeck had received to that point to study the structure of poliovirus, work left unfinished at her death.",
   "rosalind-franklin.moment.1":
@@ -1733,7 +1729,7 @@ export const EDITORIAL_EN: Record<string, string> = {
   "rosalind-franklin.interpretation.moment.1":
     "Read against the profile's proactive agency score, this is a case of going abroad to acquire a specific technical capability, rather than working only with the tools already close at hand.",
   "rosalind-franklin.moment.2":
-    "At King's College, Franklin built and refined a specialized camera to precisely control the humidity of her DNA samples during X-ray exposure, reasoning that the fiber's structure changed measurably with moisture — a months-long technical refinement, not a single fortunate exposure, and what let her capture the unusually sharp Photograph 51.",
+    "At King's College London, Franklin controlled the humidity around her DNA fibres by bubbling hydrogen through salt solutions. That showed two distinct forms of DNA. In May 1952 she and her student Raymond Gosling took the photograph now known as Photo 51.",
   "rosalind-franklin.turning_point.1":
     "In early 1953, after months of a difficult working relationship with colleague Maurice Wilkins at King's College — the two had been given conflicting understandings of her role, he expecting a supporting collaborator and she an independent researcher leading her own project — Franklin left DNA research and moved to Birkbeck College to lead an entirely new research program on virus structure.",
   "rosalind-franklin.life_arc.1": "Born in London.",
@@ -1866,9 +1862,9 @@ export const EDITORIAL_EN: Record<string, string> = {
   "wangari-maathai.interpretation.moment.2":
     "The plan depended on trusting the people whom the experts had ruled out.",
   "wangari-maathai.interpretation.achievement.1":
-    "She saw trees, water, firewood and women's working hours as one problem.",
+    "Five needs that sounded separate were treated as one problem.",
   "wangari-maathai.achievement.1":
-    "In 1977, founded the Green Belt Movement, connecting the deforestation and soil erosion she observed in Kenya directly to the daily burden rural women faced fetching water and firewood — linking environmental restoration and grassroots welfare in a way that was not the standard environmentalist framing of the time.",
+    "Rural women in Kenya told Maathai what they lacked: firewood, clean water, balanced diets, shelter and income. In 1977 she started the Green Belt Movement, which answered all of these by planting trees.",
   "wangari-maathai.achievement.2":
     "In 2004, Maathai was awarded the Nobel Peace Prize \"for her contribution to sustainable development, democracy and peace\" — becoming the first African woman, and the first environmentalist, to receive the award. In 2006 she went on to spearhead the United Nations' Billion Tree Campaign, extending the reforestation and civic-education model she had built through the Green Belt Movement to a global initiative.",
   "wangari-maathai.moment.1":
@@ -1891,21 +1887,21 @@ export const EDITORIAL_EN: Record<string, string> = {
   /* -------------------------------- Batch 7 (exposure-priority): Wolfgang Amadeus Mozart */
   /* CLOSURE PASS: achievement.1 (child-prodigy touring) deleted — not in this person's own roster rationale. turning_point.1 narrowed to drop an invented Archbishop's name and the invented "literal kick from a steward" anecdote; Vienna and the freelance-vs-fixed-position framing are retained since both are directly in that rationale. Profile V2 pilot (2026-08): the closure pass left this profile with a single turning point and nothing describing his actual musical output -- repaired with 2 Achievements, 2 Life Scenes (including the child-prodigy touring the closure pass had removed, restored here with real dates/venues rather than the earlier undated version), Life Arc, and Legacy, all researched and verified directly against src_mozart_wikipedia (live fetch, not memory). */
   "wolfgang-amadeus-mozart.interpretation.moment.2":
-    "Three long works in six weeks leave little room for anything else, though how he spent each day is not known.",
+    "The dates come from his own catalogue. How he spent each day is not recorded.",
   "wolfgang-amadeus-mozart.interpretation.achievement.2":
     "He worked inside a familiar form and changed what it could hold.",
   "wolfgang-amadeus-mozart.moment.3":
-    "Mozart arrived in Linz in late October 1783 without a symphony for the concert he was to give there. He told his father he was writing a new one at breakneck speed, and it was performed on 4 November.",
+    "Mozart reached Linz at the end of October 1783 to find that a concert had been announced for him. He had no symphony with him, so he wrote a new one in about four days. It was performed on 4 November.",
   "wolfgang-amadeus-mozart.interpretation.moment.3":
     "The deadline was days away, and the piece is still in the repertoire.",
   "wolfgang-amadeus-mozart.achievement.1":
     "Across roughly three decades of composing, Mozart completed more than 800 works, catalogued by Köchel number from K. 1 (an early minuet from his childhood) to K. 626 (the unfinished Requiem) — an output spanning symphony (41 completed), concerto (27 for piano alone), opera, chamber music, and sacred music, each pursued as a sustained body of work rather than an occasional exercise.",
   "wolfgang-amadeus-mozart.achievement.2":
-    "His mature operas with librettist Lorenzo Da Ponte — The Marriage of Figaro (1786) and Don Giovanni (1787) — combined comic and serious material in ways that departed from the conventions of opera buffa at the time, and remain core repertoire for opera companies today alongside his final opera, The Magic Flute (1791).",
+    "The Marriage of Figaro and Don Giovanni, written with the librettist Lorenzo Da Ponte, mix comedy with serious feeling inside the form of Italian comic opera.",
   "wolfgang-amadeus-mozart.moment.1":
     "Beginning with a 1762 visit to the Imperial Court in Vienna, where he and his sister performed for Empress Maria Theresa, Mozart's father took the two children on a continuous tour of European courts from 1763 to 1766 — including a two-week stay at Versailles in December 1763 and an April 1764 performance before King George III and Queen Charlotte in London — years of public performance before his professional composing career had properly begun.",
   "wolfgang-amadeus-mozart.moment.2":
-    "In the summer of 1788, Mozart completed his last three symphonies — No. 39 (26 June), No. 40 (25 July), and No. 41 (\"Jupiter,\" 10 August) — within about six weeks, one of the most concentrated productive stretches documented in his output; what specific occasion, if any, prompted the three works is not established.",
+    "In the summer of 1788 Mozart finished his last three symphonies in about six weeks: No. 39 on 26 June, No. 40 on 25 July and No. 41 on 10 August. Why he wrote them is not known.",
   "wolfgang-amadeus-mozart.turning_point.1":
     "In 1781, broke from his employment as a court musician to the Archbishop of Salzburg, actively pursuing an independent freelance career as a composer and performer in Vienna rather than continuing in an assigned court position — an unusual arrangement for a composer of his time.",
   "wolfgang-amadeus-mozart.interpretation.turning_point.1":
@@ -2026,7 +2022,7 @@ export const EDITORIAL_EN: Record<string, string> = {
   "ibn-khaldun.interpretation.achievement.1":
     "He looked past single rulers for a pattern that would explain many of them.",
   "ibn-khaldun.achievement.1":
-    "Wrote the Muqaddimah (1377), the methodological introduction to a planned universal history, developing the concept of asabiyyah — group solidarity — as a driver of dynasties' rise and eventual decline. The work is widely credited as a founding text of historiography, sociology, and economic thought.",
+    "In the Muqaddimah of 1377, Ibn Khaldun set out to explain why dynasties rise and fall. His answer turned on asabiyyah, the solidarity that holds a group together and weakens over generations of rule.",
   "ibn-khaldun.achievement.2":
     "Across a second career as a jurist in Cairo, was appointed Grand Qadi (chief judge) of the Maliki legal school six separate times between 1384 and his death in 1406 — repeatedly dismissed, and repeatedly reappointed, reflecting the Mamluk court's continued reliance on him as a legal authority even as his own attempts at judicial reform repeatedly put him at odds with the same court.",
   "ibn-khaldun.moment.1":
@@ -2058,13 +2054,13 @@ export const EDITORIAL_EN: Record<string, string> = {
   "confucius.moment.3":
     "The Analects, compiled by followers after his death, say that Confucius heard the Shao music in the state of Qi and for three months did not notice the taste of meat.",
   "confucius.interpretation.moment.3":
-    "It is a brief story told by admirers, but what they chose to remember is how completely something could hold him.",
+    "The story is brief and was told by his followers. What it records is attention held for months by one thing.",
   "confucius.interpretation.moment.1":
-    "The accounts are late and shaped by admirers; what they agree on is that he went on teaching.",
+    "The accounts are late and shaped by admirers. What they chose to keep is that he did not stop.",
   "confucius.achievement.1":
     "Pioneered a form of private teaching explicitly open beyond hereditary aristocratic status, organized around the traditional Six Arts, to students tradition puts in the thousands — a documented departure, in his own lifetime, from an ethos in which formal education had been reserved for the nobility.",
   "confucius.moment.1":
-    "During a decade or more spent traveling among neighboring states after leaving Lu, tradition holds that he and his followers were once cut off from food between the states of Chen and Cai; later accounts describe Confucius treating the episode as a test of a follower's constancy rather than grounds to abandon his teaching, though the story is known mainly through retellings compiled well after his death rather than a contemporary record.",
+    "Confucius spent years travelling between states in search of a ruler who would use his ideas. Later accounts say he and his followers once ran out of food between Chen and Cai, and that he went on teaching. The story was written down well after his death.",
   "confucius.moment.2":
     "According to the Analects — compiled by his disciples after his death, not during his lifetime — Confucius described his own role as \"a transmitter, not a maker,\" positioning himself as preserving inherited wisdom rather than originating new doctrine.",
   "confucius.life_arc.1": "Born c. 551 BCE in the state of Lu (present-day Qufu, Shandong); his father died when he was three, and he was raised in modest circumstances by his mother.",
@@ -2663,13 +2659,13 @@ export const EDITORIAL_EN: Record<string, string> = {
 
   /* ------------------------------------------------------- Roster 12: Marcus Aurelius */
   "marcus-aurelius.moment.3":
-    "To refill the treasury during his wars, Marcus Aurelius is said to have auctioned imperial luxuries in Trajan's Forum, including cups, dishes and jewels. The story comes from the Historia Augusta, a late and often unreliable source.",
+    "Book Five of the Meditations opens with Marcus arguing with himself about getting out of bed. His answer to the wish to stay warm is that he is rising to do the work a human being was made for.",
   "marcus-aurelius.interpretation.moment.3":
-    "If it happened, the state came before the palace. The weak source is a reason to hold this lightly.",
+    "The note was written for himself. The reason he gives is the work and not the reward.",
   "marcus-aurelius.interpretation.achievement.1":
     "An army camp is a hard place for quiet thought, and he kept returning to it there.",
   "marcus-aurelius.achievement.1":
-    "Meditations, his private philosophical journal, was composed largely during years of active campaigning on the Danube frontier during the Marcomannic Wars — a sustained personal practice maintained under real military pressure, never intended for publication.",
+    "Marcus Aurelius wrote at least part of the Meditations while on campaign along the Danube. The notes are addressed to himself, and nothing suggests that he meant them to be published.",
   "marcus-aurelius.achievement.2":
     "Rather than ruling alone, he made the unprecedented choice to share the imperial throne with his adoptive brother Lucius Verus as co-emperor, an institutional arrangement Rome had not used before.",
   "marcus-aurelius.moment.1":
@@ -2721,9 +2717,9 @@ export const EDITORIAL_EN: Record<string, string> = {
 
   /* ------------------------------------------------------- Roster 14: Alexander Hamilton */
   "alexander-hamilton.interpretation.achievement.1":
-    "Funding, bank and mint each needed its own long report, and he kept delivering them.",
+    "Debt, bank and mint each needed its own long report, and he kept delivering them.",
   "alexander-hamilton.achievement.1":
-    "Designed the entire early US federal financial system — funding the national debt, the First Bank of the United States, the mint — as one interlocking, sequenced program laid out in his own written Treasury reports within roughly two years in office.",
+    "As first Secretary of the Treasury, Hamilton sent Congress long reports on the public debt, a national bank and a mint within about sixteen months of taking office.",
   "alexander-hamilton.achievement.2":
     "Co-wrote 51 of the 85 Federalist essays with Madison and Jay in under a year, a body of political argument historians still credit with directly influencing several state ratification votes for the US Constitution.",
   "alexander-hamilton.moment.1":
@@ -2773,7 +2769,7 @@ export const EDITORIAL_EN: Record<string, string> = {
   "elizabeth-i.moment.3":
     "In February 1559 the House of Commons pressed the new queen to marry. Elizabeth answered that it would be enough for her if a marble stone one day declared that a queen had lived and died a virgin.",
   "elizabeth-i.interpretation.moment.3":
-    "It was early in her reign, and nearly everyone around her assumed the opposite.",
+    "It was early in her reign, and Parliament had just asked her for the opposite.",
   "elizabeth-i.achievement.1":
     "Held the English throne for 44 years through a Protestant-Catholic settlement she designed as deliberately moderate, and personally addressed troops at Tilbury in 1588 as the Spanish Armada approached rather than withdrawing to safety.",
   "elizabeth-i.achievement.2":
@@ -2793,11 +2789,11 @@ export const EDITORIAL_EN: Record<string, string> = {
   "otto-von-bismarck.interpretation.achievement.1":
     "Planning can be very exact and still serve a war; the score describes the method, not its results.",
   "otto-von-bismarck.interpretation.achievement.2":
-    "Once he had the state he wanted, his aim shifted from gaining to keeping.",
+    "With the state he wanted in place, the work turned from gaining to keeping.",
   "otto-von-bismarck.achievement.1":
-    "Engineered German unification through three separate wars — against Denmark, Austria, and France — each preceded by deliberate diplomatic isolation of the target state beforehand, a repeatable method rather than a single success.",
+    "Prussia fought Denmark in 1864, Austria in 1866 and France in 1870–71 while Bismarck was its minister-president. Before each war he worked to keep the other powers from joining in.",
   "otto-von-bismarck.achievement.2":
-    "Built the post-1871 \"honest broker\" alliance system specifically to preserve the new German Empire's peace once created, a documented shift from the confrontational diplomacy of the unification years to sustained stabilization.",
+    "After 1871 Bismarck built alliances meant to avoid a general war: with Austria-Hungary in 1879, with Austria and Russia in 1881, and with Italy added in 1882.",
   "otto-von-bismarck.moment.1":
     "Edited the Ems Dispatch on the day he received it in 1870, sharpening its wording specifically to provoke France into declaring war — a same-day, dated act he later described plainly in his own account of the episode.",
   "otto-von-bismarck.moment.2":
@@ -2877,13 +2873,13 @@ export const EDITORIAL_EN: Record<string, string> = {
   "catherine-the-great.moment.3":
     "In October 1768 Catherine had an English doctor inoculate her against smallpox in great secrecy, with a yacht waiting to take him to safety if she died. She recovered, the news was spread widely, and more than 140 members of her court followed.",
   "catherine-the-great.interpretation.moment.3":
-    "She tested the idea on herself before asking anyone else to accept it.",
+    "She took the risk herself before the wider court did.",
   "catherine-the-great.interpretation.achievement.2":
-    "She kept asking philosophers questions for decades, though ruling left her little free time.",
+    "She went on exchanging letters with a philosopher while she ruled an empire.",
   "catherine-the-great.achievement.1":
     "Personally drafted the Nakaz (1767), a detailed legal-reform document synthesizing Montesquieu and Beccaria into a proposed code for Russia — a sustained intellectual project, not a delegated document.",
   "catherine-the-great.achievement.2":
-    "Built the founding Hermitage art collection over decades through her own direct correspondence with agents and artists, and sustained a 40-plus-year correspondence with Voltaire and Diderot on Enlightenment philosophy.",
+    "Catherine wrote to Voltaire for about fifteen years, until he died in 1778. She invited Diderot to Russia, and she built up the art collection that became the Hermitage.",
   "catherine-the-great.moment.1":
     "Personally organized and led the 1762 coup that deposed her own husband, Emperor Peter III, then ruled in her own right for 34 years rather than as a regent for their son.",
   "catherine-the-great.moment.2":
@@ -2933,17 +2929,17 @@ export const EDITORIAL_EN: Record<string, string> = {
   "marlene-dietrich.interpretation.moment.3":
     "A familiar voice was the message. How far it changed minds is hard to measure.",
   "marlene-dietrich.interpretation.achievement.1":
-    "Each change meant winning over a different audience, not repeating the last success.",
+    "Each change meant winning over a different audience.",
   "marlene-dietrich.interpretation.moment.2":
-    "When the film roles dried up, she found another stage instead of leaving it.",
+    "More than twenty years of stage work followed a film career that most people would call complete.",
   "marlene-dietrich.achievement.1":
-    "Reinvented her career across genuinely distinct professional registers — 1920s German stage actress, Hollywood film star, WWII entertainer, then 1950s-70s cabaret headliner — each with real, attributable success rather than a single sustained path.",
+    "Dietrich worked on the German stage and screen in the 1920s, became a Hollywood star in the 1930s, entertained Allied troops in the war, and from the 1950s toured as a solo stage act.",
   "marlene-dietrich.achievement.2":
     "Documented as personally directing lighting and camera-angle adjustments for her own film scenes across her career with Josef von Sternberg and later collaborators, a specific technical craft control unusual for a performer of her era.",
   "marlene-dietrich.moment.1":
     "Publicly rejected offers from the Nazi government to return to Germany as a star performer, instead becoming a US citizen in 1939 and touring over 500 shows for Allied troops near the front, at a time when this made her a specific target of Nazi propaganda condemning her as a traitor.",
   "marlene-dietrich.moment.2":
-    "Rebuilt a second career as a cabaret and concert performer beginning in her fifties after her film career declined, touring successfully into her mid-seventies rather than retiring.",
+    "In 1953, in her early fifties, Dietrich took a live act to the Sahara in Las Vegas. She went on performing it around the world until the mid-1970s.",
   "marlene-dietrich.turning_point.1":
     "Chose US citizenship and frontline USO touring over the security of returning to Germany, accepting a Nazi-propagated \"traitor\" label and lasting estrangement from parts of German public opinion that persisted for decades after the war.",
   "marlene-dietrich.interpretation.moment.1":
@@ -3001,15 +2997,15 @@ export const EDITORIAL_EN: Record<string, string> = {
 
   /* ------------------------------------------------------- Roster 15: Ruth Bader Ginsburg */
   "ruth-bader-ginsburg.moment.3":
-    "In 2007 Ginsburg took the rare step of reading her dissent aloud from the bench, in a pay-discrimination case, and said the matter was now up to Congress. Congress changed the law in January 2009.",
+    "In 2007 Ginsburg took the rare step of reading her dissent aloud from the bench in a pay-discrimination case. It ended by saying that the ball was in Congress's court. Congress changed the law in January 2009.",
   "ruth-bader-ginsburg.interpretation.moment.3":
     "She had lost the vote, and used the dissent to speak to someone other than the majority.",
   "ruth-bader-ginsburg.interpretation.achievement.2":
-    "Five wins before the same nine-member court suggest arguments built for the people hearing them.",
+    "Every one of those wins had to persuade a bench made up only of men.",
   "ruth-bader-ginsburg.achievement.1":
     "Designed and executed a deliberate, sequenced litigation strategy at the ACLU Women's Rights Project in the 1970s, choosing specific plaintiffs — including male plaintiffs — to build sex-discrimination precedent incrementally.",
   "ruth-bader-ginsburg.achievement.2":
-    "Argued six gender-discrimination cases before the Supreme Court in the 1970s and won five, a directly attributable persuasive record before that specific audience.",
+    "Between 1973 and 1976 Ginsburg argued six sex-discrimination cases before the Supreme Court and won five of them.",
   "ruth-bader-ginsburg.moment.1":
     "Graduated tied for first in her Columbia Law class yet was unable to secure a law firm position or clerkship on the basis of her sex in the late 1950s, before building the academic and litigation career that eventually reached the Supreme Court.",
   "ruth-bader-ginsburg.moment.2":
@@ -3027,9 +3023,9 @@ export const EDITORIAL_EN: Record<string, string> = {
   "duke-ellington.interpretation.achievement.2":
     "The market for big bands went away; the band did not.",
   "duke-ellington.achievement.1":
-    "Documented by multiple independent jazz historians as the first composer to treat the big band itself as a compositional palette, writing individual parts for named musicians' specific tonal qualities rather than generic sections.",
+    "Ellington wrote for particular players and not only for sections of the band. A part could be shaped around the sound of one named musician.",
   "duke-ellington.achievement.2":
-    "Sustained one continuously operating big band for roughly 50 years through the format's commercial collapse in the 1950s, when nearly every peer's orchestra disbanded.",
+    "Ellington led his orchestra for about fifty years. He kept it going through the 1950s, when most of the other big bands had broken up.",
   "duke-ellington.moment.1":
     "At the 1956 Newport Jazz Festival, let Paul Gonsalves's solo run far beyond its planned length as the crowd's response built, using the moment to relaunch his commercial standing.",
   "duke-ellington.moment.2":
@@ -3106,9 +3102,9 @@ export const EDITORIAL_EN: Record<string, string> = {
     "This is part of the basis for the profile's high independent thinking score: a documented ideological break made against his own political milieu's prevailing view, at real and sustained cost.",
 
   "t-e-lawrence.moment.3":
-    "In the summer of 1909, while a student at Oxford, Lawrence walked about 1,000 miles through Ottoman Syria in some three months to study crusader castles. He used what he saw for his thesis.",
+    "In the summer of 1909, while a student at Oxford, Lawrence spent 83 days in Ottoman Syria studying crusader castles. He covered more than 1,100 miles, mostly on foot, and visited close to 25 castles. He used what he saw in his thesis.",
   "t-e-lawrence.interpretation.moment.3":
-    "Others had written about the castles; he wanted to look for himself.",
+    "The thesis rested on buildings he had walked to and looked at himself.",
   "t-e-lawrence.achievement.1":
     "Personally planned and led the 1917 Aqaba raid via an overland desert crossing considered impassable, corroborated by both British and Arab accounts of the campaign.",
   "t-e-lawrence.achievement.2":
@@ -3125,15 +3121,15 @@ export const EDITORIAL_EN: Record<string, string> = {
     "This is part of the basis for the profile's moderate, dual-edged achievement drive and leadership drive — a documented ambivalence about fame and formal status rather than simple ambition.",
 
   "elizabeth-cady-stanton.moment.3":
-    "On 18 January 1892, aged 76, Stanton told a committee of Congress that each person finally stands alone in life, and that women therefore need equal rights. The committee sent out 10,000 copies of the speech.",
+    "On 18 January 1892, aged 76, Stanton told a committee of Congress that every person finally stands alone in life, and that women therefore need the same rights and preparation as men. Congress had 10,000 copies of the speech printed.",
   "elizabeth-cady-stanton.interpretation.moment.3":
-    "More than forty years after her first call for the vote, she was still looking for a deeper reason for it.",
+    "She had first called for the vote more than forty years earlier, and was still making the case.",
   "elizabeth-cady-stanton.interpretation.achievement.2":
-    "Two decades is a long time to keep a record of a cause that had not yet been won.",
+    "They were recording a cause that had not yet been won.",
   "elizabeth-cady-stanton.achievement.1":
     "Personally drafted the Declaration of Sentiments (1848), a structurally precise legal and rhetorical argument historians credit with framing the emerging women's rights movement's core arguments for decades afterward.",
   "elizabeth-cady-stanton.achievement.2":
-    "Co-authored the multi-volume History of Woman Suffrage across two decades while raising seven children.",
+    "With Susan B. Anthony and Matilda Joslyn Gage, Stanton compiled the first three volumes of the History of Woman Suffrage, published in 1881, 1882 and 1886. American women won the vote nationwide only in 1920.",
   "elizabeth-cady-stanton.moment.1":
     "Insisted on including a demand for women's suffrage in the 1848 Declaration of Sentiments against the explicit objection of co-organizers, including Lucretia Mott, who considered it too radical for the moment.",
   "elizabeth-cady-stanton.moment.2":
@@ -3223,7 +3219,7 @@ export const EDITORIAL_EN: Record<string, string> = {
   "nellie-bly.moment.4":
     "After four months in New York without work, Bly was out of money. In 1887 she talked her way into the offices of the New York World and came away with an assignment.",
   "nellie-bly.interpretation.moment.4":
-    "Being turned away for months seems to have made her bolder, not quieter.",
+    "Months of being turned away did not end the search.",
   "nellie-bly.interpretation.moment.3":
     "Running a factory was a different kind of charge from reporting, and she took it on directly.",
   "nellie-bly.achievement.1":
@@ -3235,7 +3231,7 @@ export const EDITORIAL_EN: Record<string, string> = {
   "nellie-bly.moment.2":
     "She persuaded a skeptical editor to fund the expensive, unproven round-the-world assignment for a young female reporter over more established male reporters who had also sought it.",
   "nellie-bly.moment.3":
-    "After her husband's death, Bly personally ran his Iron Clad Manufacturing Company, holding patents in her own name and implementing employee welfare programs including gyms and libraries.",
+    "After her husband died in 1904, Bly ran his Iron Clad Manufacturing Company herself. She provided health benefits and recreation rooms for the workers. The company later went bankrupt.",
   "nellie-bly.turning_point.1":
     "Over her career Bly moved from investigative stunt journalism to war correspondent covering the Eastern Front in WWI to industrialist running a manufacturing company — three genuinely distinct roles in sequence, not a single sustained career.",
   "nellie-bly.interpretation.achievement.1":
@@ -3245,7 +3241,7 @@ export const EDITORIAL_EN: Record<string, string> = {
 
   /* -------------------------------------------------------------- Roster25: Carl Jung */
   "carl-jung.interpretation.moment.2":
-    "The safer course was to agree; he gave up the position instead.",
+    "The break was not his alone to choose, but he had put the disagreement in print.",
   "carl-jung.achievement.1":
     "Jung broke definitively from Freud over the libido theory's exclusively sexual basis, a rupture documented from both sides of their surviving correspondence, accepting the loss of his position as Freud's designated successor in the psychoanalytic movement.",
   "carl-jung.achievement.2":
@@ -3253,7 +3249,7 @@ export const EDITORIAL_EN: Record<string, string> = {
   "carl-jung.moment.1":
     "From 1913 to 1930 Jung kept a private record of his own inner experiences, the Red Book, illustrating it throughout with elaborate illuminations he created entirely himself — a sustained practice with no external audience or professional requirement.",
   "carl-jung.moment.2":
-    "Jung deliberately declined the secure, prestigious position as Freud's designated successor in order to pursue his own independent theoretical direction.",
+    "Freud had spoken of Jung as his successor. Jung nevertheless published ideas that departed from Freud's, and in January 1913 Freud ended their personal relationship.",
   "carl-jung.turning_point.1":
     "Following the Freud break, Jung continued his self-directed psychological exploration through what biographers describe as a severe personal crisis (roughly 1913–1919), resuming publication of new theoretical work only once that period had passed.",
   "carl-jung.turning_point.2":
@@ -17946,25 +17942,25 @@ export const EDITORIAL_EN: Record<string, string> = {
 export const EDITORIAL_KO: Record<string, string> = {
   /* ---------------------------------------------------------- da Vinci */
   "leonardo-da-vinci.moment.3":
-    "1512년 무렵 레오나르도는 장애물에 부딪혀 소용돌이치는 물을 그린 그림 옆에, 물의 표면이 머리카락처럼 움직인다고 적었다. 한 움직임은 큰 흐름을 따르고, 다른 움직임은 곱슬한 결을 만든다는 것이다.",
+    "레오나르도는 물의 움직임을 적은 글에서 수면이 머리카락과 닮았다고 썼다. 머리카락에는 무게를 따르는 움직임과 곱슬한 결을 따르는 움직임이 있고, 물에는 큰 흐름을 따르는 움직임과 소용돌이를 이루는 움직임이 있다는 것이다.",
   "leonardo-da-vinci.interpretation.moment.3":
-    "아무 관계도 없어 보이는 두 대상 아래에서 하나의 규칙을 찾으려 한 기록이다.",
+    "공통점이 없어 보이는 두 대상을 하나의 설명으로 묶은 기록이다.",
   "leonardo-da-vinci.interpretation.moment.2":
-    "넘겨주는 일보다 제대로 그리는 일이 더 중요했던 것으로 보인다. 그림값을 치른 사람이 바란 바는 아니었다.",
+    "그림은 화가의 곁에 남았다. 왜 간직했는지는 알려져 있지 않다.",
   "leonardo-da-vinci.interpretation.achievement.2":
-    "윤곽을 부드럽게 하는 새 기법을 고안한 것은, 기존 방법이 부족하면 직접 방법을 만들어 내는 성향과 일치한다.",
+    "윤곽은 선으로 그리는 것이 보통이었지만, 그는 다른 방법을 찾았다.",
   "leonardo-da-vinci.interpretation.achievement.3":
-    "다른 이들이 옛 책에 기댈 때 그는 직접 들여다보고 본 것을 그렸다.",
+    "그의 기록에 따르면, 한 번 보고 나서 무엇이 다른지 알기 위해 다시 보았다.",
   "leonardo-da-vinci.achievement.1":
     "해부 연구, 공학 설계, 물과 비행에 대한 관찰을 한데 모은 수천 페이지의 노트를 남겼다 — 대부분은 생전에 출판되거나 다른 사람에게 보여진 적이 없었다.",
   "leonardo-da-vinci.achievement.2":
-    "모나리자와 최후의 만찬을 그렸으며, 색조 사이를 연기처럼 부드럽게 이어주는 스푸마토 기법을 개발해 그려진 얼굴이 윤곽선이 아니라 살아있는 것처럼 보이게 만들었다.",
+    "〈모나리자〉 같은 그림에서 레오나르도는 물감을 얇게 겹쳐 발라, 밝은 곳이 선 없이 그늘로 이어지게 했다. 이 기법은 연기를 뜻하는 이탈리아어에서 온 스푸마토라는 이름으로 불린다.",
   "leonardo-da-vinci.achievement.3":
-    "그림의 정확성을 위해 직접 인체를 해부하여 근육, 장기, 심장 구조에 대한 드로잉을 남겼는데, 이는 이후 수 세기 동안 출판된 의학 서적조차 따라가지 못한 수준이었다.",
+    "레오나르도는 혈관을 이해하려고 인체를 열 구 넘게 해부했다고 적었다. 한 구로는 오래 볼 수 없어 여러 구를 차례로 살폈고, 차이를 알아보려고 전체 과정을 두 번 되풀이했다.",
   "leonardo-da-vinci.moment.1":
     "밀라노 공작 루도비코 스포르차에게 일자리를 구하며 보낸 편지에서, 그는 자신을 먼저 군사·토목 기술자(다리, 장갑 전차, 투석기 설계자)로 소개했고, 그림 이야기는 편지 끝부분에서야 짧게 언급했다.",
   "leonardo-da-vinci.moment.2":
-    "의뢰받은 모나리자를 몇 년이나 곁에 두고 계속 손을 보았을 뿐, 값을 치른 의뢰인에게 완성작으로 넘기지 않았다.",
+    "레오나르도는 1503년 무렵 〈모나리자〉를 그리기 시작했다. 그림은 의뢰한 집안에 끝내 전해지지 않은 것으로 보이며, 그는 10년이 더 지난 뒤에도 계속 손보고 있었을 수 있다.",
   "leonardo-da-vinci.turning_point.1":
     "해부가 법적·종교적으로 민감했던 시대에 병원에서 밤에 몰래 해부를 진행했고, 이후 관찰 결과가 처음의 가정과 어긋나자 자신이 이전에 그린 해부도를 여러 차례 수정했다.",
   "leonardo-da-vinci.interpretation.moment.1":
@@ -17982,7 +17978,7 @@ export const EDITORIAL_KO: Record<string, string> = {
   "marie-curie.moment.3":
     "1898년 퀴리는 우라늄 광석 두 가지가 우라늄 자체보다 방사능이 훨씬 강하다는 사실을 발견했다. 이유를 알아내려고 그중 한 광물을 인공으로 만들었는데, 순수한 광물에는 특별한 점이 없었다. 천연 광석 안에 미지의 원소가 있다는 단서였다.",
   "marie-curie.interpretation.moment.3":
-    "몇 년에 걸친 고된 작업에 앞서, 잘 고른 실험 하나로 더 단순한 설명을 지워 냈다.",
+    "몇 년에 걸친 고된 작업에 앞서, 잘 고른 실험 하나가 더 단순한 설명 너머를 가리켰다.",
   "marie-curie.interpretation.achievement.3":
     "장비는 병원에 있었고, 그는 그것을 필요한 곳까지 가져갈 방법을 찾아냈다.",
   "marie-curie.achievement.1":
@@ -17990,7 +17986,7 @@ export const EDITORIAL_KO: Record<string, string> = {
   "marie-curie.achievement.2":
     "폴로늄과 라듐이라는 원소를 발견했으며, 다른 어떤 방법으로도 얻을 수 없던 시절 수 톤의 원광에서 이를 직접 분리해냈다.",
   "marie-curie.achievement.3":
-    "제1차 세계대전 중에는 '작은 퀴리'라는 별명이 붙은 이동식 X선 장비를 개발해 직접 전선까지 몰고 가, 외과의들이 파편의 위치를 찾아 부상병을 치료하도록 도왔다.",
+    "1914년 전쟁이 일어나자 퀴리는 프랑스 정부를 설득해 최초의 군 방사선 진료소를 세웠다. 아는 사람들에게 자동차와 장비를 얻어 이동식 X선 차량으로 개조하게 했다.",
   "marie-curie.moment.1":
     "유리 지붕이 새고 제대로 된 환기 시설도 없던 개조된 헛간에서, 순수한 라듐 1그램도 채 안 되는 양을 분리해내기 위해 약 4년에 걸쳐 수 톤의 피치블렌드 원광을 손수 처리했다.",
   "marie-curie.moment.2":
@@ -18010,15 +18006,15 @@ export const EDITORIAL_KO: Record<string, string> = {
 
   /* ---------------------------------------------------------- A. Lovelace */
   "ada-lovelace.moment.3":
-    "1843년 7월, 주석을 마무리하던 러브레이스는 배비지에게 그를 위해 아주 열심히 일하고 있다고 썼고, 베르누이 수를 이용한 예시를 넣자고 제안했다. 배비지가 맡은 부분에서 오류를 찾아내기도 했다.",
+    "러브레이스가 해석기관에 관한 주석을 쓰는 동안, 배비지는 수고를 덜어 주려고 한 예시의 수식을 대신 풀어 주겠다고 했다. 훗날 배비지가 남긴 기록에 따르면, 그는 풀이에서 중대한 실수를 찾아내 돌려보냈다.",
   "ada-lovelace.interpretation.moment.3":
-    "주석에서 가장 널리 알려진 부분은 그가 스스로 청해서 더한 일이었다.",
+    "기계를 고안한 당사자의 계산도 그대로 싣지 않고 먼저 확인했다.",
   "ada-lovelace.achievement.1":
     "1843년에 쓴 '주석'에는 찰스 배비지가 구상한 해석기관을 위한, 기계를 위해 작성된 최초의 알고리즘으로 널리 인정받는 내용이 담겨 있다 — 베르누이 수를 계산하는 방법이었다.",
   "ada-lovelace.achievement.2":
     "해석기관이 숫자 이상의 것을 다룰 수 있다는 점을 알아챘다 — 그는 이 기계가 원리적으로 음악도 작곡할 수 있다고 썼는데, 이는 배비지 자신이 자기 발명품을 설명한 방식을 넘어서는, 범용 컴퓨팅을 향한 개념적 도약이었다.",
   "ada-lovelace.moment.1":
-    "해석기관에 관한 프랑스 학자의 글을 영어로 번역하는 임무를 맡았는데, 정작 본인이 덧붙인 '주석'은 원문보다 세 배가량 길어져 번역 작업이 독자적인 분석으로 바뀌었다.",
+    "러브레이스는 배비지의 해석기관을 다룬 프랑스어 글을 번역해 달라는 부탁을 받았다. 그가 덧붙인 주석은 원문의 세 배쯤 되는 길이였다.",
   "ada-lovelace.moment.2":
     "십 대 시절, 어머니의 뜻에 따라 수학과 과학을 엄격히 공부하게 되었는데, 이는 한 번도 만난 적 없는 아버지인 시인 바이런 경의 변덕스러운 기질에 대한 일종의 견제이기도 했다.",
   "ada-lovelace.turning_point.1":
@@ -18079,15 +18075,15 @@ export const EDITORIAL_KO: Record<string, string> = {
   "nelson-mandela.interpretation.moment.3":
     "나갈 길은 열려 있었지만 받아들일 수 없는 조건이었고, 그는 5년을 더 갇혀 지냈다.",
   "nelson-mandela.moment.4":
-    "1964년 4월 사형 선고를 받을 수도 있는 재판에서 만델라는 피고석에 서서 약 세 시간 동안 말했다. 변호인들은 마지막 대목을 빼자고 했지만 그는 그대로 두었다. 자유롭고 평등한 사회는 자신이 목숨도 바칠 수 있는 이상이라는 말이었다.",
+    "1964년 4월 사형 선고를 받을 수도 있는 재판에서 만델라는 피고석에 서서 몇 시간 동안 말했다. 마지막 대목이 불리하게 작용할 수 있다는 충고를 받았지만 그대로 두었다. 자유롭고 평등한 사회는 자신이 목숨도 바칠 준비가 된 이상이라는 말이었다.",
   "nelson-mandela.interpretation.moment.4":
-    "그 말로 치를 대가보다 그 말이 향하는 목적이 그에게는 더 중요했던 것으로 보인다.",
+    "빼라는 충고를 받은 바로 그 대목이 연설의 목적을 말하고 있었다.",
   "nelson-mandela.interpretation.achievement.2":
-    "여기서 이끈다는 것은 더 더디고 인기 없는 길로 나라를 이끄는 일이었다.",
+    "나라 전체가 지난 일을 마주하게 되었고, 그 대가를 두고는 의견이 크게 갈렸다.",
   "nelson-mandela.achievement.1":
     "반아파르트헤이트 운동을 이끌었고, 27년간 — 대부분 로벤섬에서 — 수감되었으며, 협상을 통한 아파르트헤이트 종식 이후인 1994년 남아프리카공화국 최초의 흑인 대통령이 되었다.",
   "nelson-mandela.achievement.2":
-    "대통령으로서 옛 아파르트헤이트 정부에 대한 보복 대신 진실화해위원회를 설립해, 처벌이 아닌 공개적인 규명을 이행기 전환의 중심 수단으로 선택했다.",
+    "만델라가 대통령으로 있던 남아프리카 공화국은 진실화해위원회를 세웠다. 위원회는 정치적 범죄를 모두 밝힌 사람에게 사면을 줄 수 있었고, 피해자들의 증언을 공개적으로 들었다.",
   "nelson-mandela.moment.1":
     "로벤섬에서 밀반입한 책과 즉석에서 꾸린 학습 모임으로 재소자 교육을 조직했고, 다른 수감자들은 훗날 이 감옥을 '대학'이라고 불렀다.",
   "nelson-mandela.moment.2":
@@ -18107,17 +18103,17 @@ export const EDITORIAL_KO: Record<string, string> = {
 
   /* ---------------------------------------------------------- Einstein */
   "albert-einstein.interpretation.moment.1":
-    "훨씬 뒤에 들려준 어린 시절의 기억이며, 그가 기억하기로 한 것은 하나의 물음이었다.",
+    "수십 년 뒤에 들려준 자신의 기억이며, 설명할 수 없었던 무언가에 관한 이야기다.",
   "albert-einstein.interpretation.achievement.1":
-    "대학 밖에 있던 한 사람이 한 해에 서로 다른 네 문제에 새로운 답을 내놓았다.",
+    "대학에 자리가 없던 한 사람이 한 해에 서로 다른 네 문제에 새로운 답을 내놓았다.",
   "albert-einstein.achievement.1":
-    "1905년 — 그의 '기적의 해' — 스위스 특허청에서 정규직으로 일하면서 남는 시간에 특수상대성이론, 광전효과, 브라운 운동, 질량-에너지 등가라는 네 편의 획기적인 논문을 대학 소속 없이 발표했다.",
+    "1905년 스위스 특허청에서 일하던 아인슈타인은 빛, 아주 작은 입자의 움직임, 특수 상대성 이론, 그리고 질량과 에너지의 관계를 다룬 논문들을 잇따라 발표했다.",
   "albert-einstein.achievement.2":
     "일반상대성이론은 약 10년에 걸친 반복적인 연구 끝에 완성되었으며, 그 과정에는 시도했다가 포기한 여러 접근법이 있었고 마침내 1915년 최종 장방정식에 도달했다.",
   "albert-einstein.achievement.3":
     "1939년, 어느 정부 기관의 요청도 없이 물리학자 레오 실라르드와 함께 작성되어 루스벨트 대통령에게 보낸 편지에 서명함으로써 자신의 권위를 실어 핵분열의 군사적 잠재력을 경고했다 — 역사가들은 이 편지가 맨해튼 프로젝트 착수 결정에 직접적으로 기여했다고 본다.",
   "albert-einstein.moment.1":
-    "어린 시절, 나침반을 아무리 돌려도 바늘이 항상 같은 방향을 가리킨다는 사실에 깊은 인상을 받았다 — 그는 훗날 이 경험을 자신의 과학적 호기심이 처음 싹튼 순간으로 여러 차례 언급했다.",
+    "아인슈타인은 어린 시절 나침반을 처음 보았던 일을 회상했다. 통을 아무리 돌려도 바늘은 같은 방향을 가리켰다. 그는 훗날 이 기억을 여러 차례 이야기했다.",
   "albert-einstein.turning_point.1":
     "그 자신이 양자론의 토대를 놓은 사람 중 하나였음에도 — 1905년의 광양자 가설과 1924~25년 보스와 함께한 양자 통계 연구 모두 그 토대의 일부였다 — 그는 훗날 양자역학이 제시한 확률적 자연관을 끝내 완전한 것으로 받아들이지 않았고, 이 반대 입장을 '신은 주사위 놀이를 하지 않는다'는 말로 요약했다. 이미 명성이 확고해진 뒤에도 남은 생애의 수십 년을 성과 없는 통일장 이론 연구에 쏟았으며, 그 사이 물리학계의 논의는 그를 남겨둔 채 앞으로 나아갔다.",
   "albert-einstein.interpretation.turning_point.1":
@@ -18255,7 +18251,7 @@ export const EDITORIAL_KO: Record<string, string> = {
   "averroes.achievement.1":
     "약 30년에 걸쳐, 현존하는 아리스토텔레스 저작 거의 전체에 대해 단편·중편·장편 주석을 체계적으로 작성했다 — 이 저작들은 이후 이슬람 세계뿐 아니라 중세 유럽에서 아리스토텔레스를 읽는 방식에도 큰 영향을 미쳤다.",
   "averroes.achievement.2":
-    "『모순의 모순』을 저술해, 철학 자체를 비판했던 당대의 영향력 있는 철학자 알가잘리에게 직접적이고 지속적인 반박을 가했다 — 당대 최대의 도전을 피해가지 않고 정면으로 마주한 것이다.",
+    "알가잘리는 《철학자들의 모순》이라는 책으로 철학자들을 비판했다. 이븐 루시드는 《모순의 모순》을 써서, 그 비판을 인용하며 한 대목씩 답했다.",
   "averroes.achievement.3":
     "세비야에서, 이후에는 코르도바의 수석 카디(재판관)로 재직하는 동시에 왕실 의사로도 활동하며 철학 주석 작업을 이어갔다 — 하나 이상의 까다로운 전문 분야에서 진지한 실무를 병행한 경력이었다.",
   "averroes.moment.1":
@@ -18317,9 +18313,9 @@ export const EDITORIAL_KO: Record<string, string> = {
 
   /* ------------------------------------------------------ E. Shackleton */
   "ernest-shackleton.moment.3":
-    "1916년 갑판도 없는 보트로 엘리펀트섬을 향하던 중, 섀클턴은 장갑을 잃어버린 사진가 프랭크 헐리에게 자기 장갑을 주었다. 그 때문에 섀클턴은 손가락에 동상을 입었다.",
+    "1916년 갑판 없는 보트로 엘리펀트섬을 향하던 중, 섀클턴은 장갑을 잃어버린 사진가 프랭크 헐리에게 자기 장갑을 주었다. 그 때문에 섀클턴은 손가락에 동상을 입었다.",
   "ernest-shackleton.interpretation.moment.3":
-    "작은 행동이지만, 책임자라는 자리를 그가 어떻게 이해했는지 보여 준다.",
+    "장갑이 모자란 대가는 장갑을 잃은 사람이 아니라 대장이 치렀다.",
   "ernest-shackleton.achievement.1":
     "1914~1917년 제국 남극 횡단 탐험대를 이끌었다. 탐험선 인듀어런스호가 유빙에 부서져 침몰한 뒤에도 28명의 대원 전원을 거의 2년 가까이 생존시켰다 — 단 한 명의 사망자도 없이 이어간 생존 노력이며, 여러 대원의 개인 일기로도 뒷받침된다.",
   "ernest-shackleton.achievement.2":
@@ -18389,19 +18385,19 @@ export const EDITORIAL_KO: Record<string, string> = {
 
   /* -------------------------------------------------- Batch 2: Darwin */
   "charles-darwin.moment.4":
-    "지렁이가 물건을 얼마나 빨리 묻는지 재려고 다윈은 밭에 돌을 뿌려 두었다. 수십 년 뒤 돌아와 도랑을 파고 돌이 얼마나 내려갔는지 살폈다. 지렁이에 관한 그의 책은 세상을 떠나기 여섯 달 전인 1881년 10월에 나왔다.",
+    "1842년 12월 다윈은 지렁이가 물건을 얼마나 빨리 묻는지 보려고 집 근처 밭에 잘게 부순 백악을 뿌리게 했다. 29년 뒤 도랑을 파 보니 백악은 약 18cm 깊이에 한 줄로 묻혀 있었다.",
   "charles-darwin.interpretation.moment.4":
-    "그때 그의 명성은 이미 확고했다. 주제 자체가 충분한 이유였던 것으로 보인다.",
+    "지렁이에 관한 물음 하나를 29년 동안 품고 있다가 돌아와 답을 쟀다.",
   "charles-darwin.moment.5":
-    "다윈은 2,000명에 가까운 사람과 편지를 주고받았다. 정원사, 비둘기 사육가, 외교관, 군 장교도 있었고, 그는 직접 할 수 없는 관찰을 이들에게 부탁했다.",
+    "다윈은 편지로 자료를 모았다. 과학자뿐 아니라 정원사, 비둘기 애호가, 개 사육가에게도 편지를 보내, 직접 관찰할 수 없는 사실들을 알아냈다.",
   "charles-darwin.interpretation.moment.5":
     "그는 주로 집에서 일했지만 혼자 일한 것은 아니었다. 근거의 상당 부분이 우편으로 도착했다.",
   "charles-darwin.interpretation.achievement.2":
-    "따개비에 바친 8년은 명성과 거리가 멀었지만 그는 끝까지 해냈다.",
+    "좁은 주제 하나에 8년을 들였고, 끝을 본 뒤에야 다음으로 넘어갔다.",
   "charles-darwin.achievement.1":
     "다윈은 사육 품종, 종의 지리적 분포, 화석 기록 등 여러 독립적인 증거 계열을 축적하며 약 20년에 걸쳐 근거를 모은 끝에 1859년 『종의 기원』을 출간했다 — 하나의 논증이 아니라 여러 갈래의 증거가 쌓여 만들어진 논리였다. 이후에도 그는 세인트 조지 마이바트 등 구체적인 비판자들의 반론에 직접 대응하며 이 책을 여섯 판에 걸쳐 계속 수정했다.",
   "charles-darwin.achievement.2":
-    "1846년부터 1854년까지 8년에 걸쳐, 그는 당시 알려진 모든 따개비 종을 다룬 여러 권 분량의 방대한 분류학 저작을 완성했다 — 화려할 것 없는 좁은 주제였지만, 이후 『종의 기원』이 된 이론적 작업으로 돌아가기 전에 끝까지 철저하게 완수한 작업이었다.",
+    "1846년부터 1854년까지 다윈은 살아 있는 것과 화석을 가리지 않고 따개비를 연구해, 당시 알려진 모든 종을 여러 권의 책에 기록했다. 훗날 《종의 기원》이 된 연구로 돌아간 것은 그다음이었다.",
   "charles-darwin.achievement.3":
     "그의 출판된 연구는 지질학(산호초 형성 이론), 동물학(따개비 분류 연구), 식물학(난초 수분과 덩굴 식물 연구), 심리학(『인간과 동물의 감정 표현』)에 이르기까지 폭넓게 걸쳐 있었다 — 어느 하나도 스쳐 지나가는 관심이 아니라 완결된 저작으로 남았다.",
   "charles-darwin.moment.1":
@@ -18626,7 +18622,7 @@ export const EDITORIAL_KO: Record<string, string> = {
   "sor-juana-ines-de-la-cruz.achievement.2":
     "그는 방대한 분량의 시와 희곡을 남겼는데, 문학 연구자들은 이를 스페인 황금세기 문학 가운데 가장 독창적인 작품군의 하나로 평가한다.",
   "sor-juana-ines-de-la-cruz.achievement.3":
-    "자신을 공개적으로 비판한 한 주교에게 직접 보낸 『소르 필로테아에게 보내는 답신』에서, 그는 여성의 지적 삶에 대한 권리를 자신 한 사람의 경우에 그치지 않고 하나의 일반 원칙으로 옹호하는, 조목조목 짜인 신학적·철학적 논증을 펼쳤다.",
+    "한 주교가 세속의 학문에서 돌아서라고 공개적으로 권하자, 소르 후아나는 1691년 긴 편지로 답했다. 자신의 공부를 변호하는 한편, 학식 있던 옛 여성들을 들어 여성도 공부할 수 있어야 한다고 논증했다.",
   "sor-juana-ines-de-la-cruz.moment.1":
     "십 대 시절 그는 부왕청 궁정에서 학자들로 구성된 심사단 앞에서 시험을 치렀는데, 당대와 후대의 기록에 따르면 그 지식의 폭으로 심사단을 감탄시켰다고 한다 — 수녀원에 들어가기 전, 공개적인 지적 역량을 직접 드러낸 구체적이고 기록으로 남은 사례다.",
   "sor-juana-ines-de-la-cruz.moment.2":
@@ -18726,7 +18722,7 @@ export const EDITORIAL_KO: Record<string, string> = {
   "thomas-aquinas.interpretation.achievement.1":
     "모든 물음을 같은 방식으로 다루기에 수천 쪽을 하나의 구조로 읽을 수 있다.",
   "thomas-aquinas.achievement.1":
-    "『신학대전』은 그리스도교 신학과 아리스토텔레스 철학 전체를 하나의 정합적인 구조적 틀 안에 조직했으며, 수천 개에 이르는 개별 항목 전반에 걸쳐 질문-반론-답변이라는 일관된 방법을 적용했다 — 이는 현존하는 텍스트 자체의 구성에서 직접 확인할 수 있는 사실이다.",
+    "《신학대전》은 신학을 긴 물음의 연속으로 다룬다. 항목마다 반론을 먼저 싣고, 이어서 아퀴나스의 답을, 끝으로 각 반론에 대한 답변을 싣는다.",
   "thomas-aquinas.achievement.2":
     "그는 가르치고 여행하는 와중에도 약 20년의 재직 기간 안에 이 방대한 분량의 저작을 완성했는데, 여러 명의 필경사에게 서로 다른 저작을 동시에 구술하는 방법을 사용했다는 기록이 남아 있다.",
   "thomas-aquinas.achievement.3":
@@ -18762,11 +18758,11 @@ export const EDITORIAL_KO: Record<string, string> = {
   "maimonides.interpretation.achievement.2":
     "율법과 철학, 의학 모두 그의 관심을 오래 붙들어 진지한 저작으로 이어졌다.",
   "maimonides.achievement.1":
-    "『미슈네 토라』는 유대 종교법 전체를 열네 권에 걸쳐 하나의 정합적이고 주제별로 체계화된 법전으로 조직했다 — 이는 전례 없는 조직화 작업으로, 현존하는 텍스트에서 직접 확인할 수 있다.",
+    "《미슈네 토라》는 유대 율법 전체를 주제별로 나누어 열네 권으로 정리한 책이다. 그전까지 율법의 판단은 탈무드와 후대의 여러 글에 흩어져 있었다.",
   "maimonides.achievement.2":
-    "그는 종교법(『미슈네 토라』), 철학(아리스토텔레스적 합리주의와 유대 신학을 조화시킨 『방황하는 자들을 위한 안내서』), 그리고 궁정 의사로 활동하며 여러 의학 논고를 남긴 의학이라는 세 개의 서로 다른 영역에서 실질적인 성취를 지속했다.",
+    "마이모니데스는 의사로 일하면서 유대 율법을 집대성한 법전과 중요한 철학서, 여러 편의 의학 논고를 썼다.",
   "maimonides.achievement.3":
-    "그는 살라딘의 재상 알카디 알파딜의 주치의이자 푸스타트 유대인 공동체의 지도자(나기드)로 활동하며, 자신의 학문을 공적인 의료와 공동체 봉사에 직접 적용했다.",
+    "이집트에서 마이모니데스는 살라딘의 수석 비서관 알카디 알파딜의 의사로 일했고, 나중에는 왕가의 의사가 되었다. 푸스타트 유대인 공동체의 지도자이기도 했다.",
   "maimonides.moment.1":
     "그 자신이 남긴, 자신의 일과를 묘사한 편지에 따르면, 그는 궁정에서 벅찬 일상 진료를 계속하는 동시에 주요 학문 저술도 이어갔다.",
   "maimonides.moment.2":
@@ -18858,15 +18854,15 @@ export const EDITORIAL_KO: Record<string, string> = {
   "katherine-johnson.interpretation.moment.4":
     "길고 정확해야 했으며 거의 드러나지 않는 일이었지만, 한 사람의 안전이 거기에 달려 있었다.",
   "katherine-johnson.interpretation.achievement.3":
-    "수학은 이미 있었지만, 그것을 이 문제에 쓰는 방법은 없었다.",
+    "아직 사람을 태운 우주선이 궤도에 오르기도 전에, 어디로 내려올지 정하는 방법을 계산해 놓은 것이다.",
   "katherine-johnson.interpretation.achievement.1":
     "우주비행사는 기계가 낸 답을 믿기 전에 그의 확인을 원했다.",
   "katherine-johnson.achievement.1":
-    "그는 앨런 셰퍼드의 1961년 비행 궤도를 수작업으로 계산했고, 존 글렌이 1962년 궤도 비행에 나서기 전 글렌 본인의 요청으로 그 궤도 계산을 직접 검증했다 — 실제 임무 결과와 직결된, 구체적으로 기록된 계산이다.",
+    "존슨은 미국 최초의 유인 우주 비행인 1961년 앨런 셰퍼드 비행의 궤도를 분석했다. 1962년 존 글렌은 비행에 앞서 컴퓨터가 낸 수치를 그가 직접 계산해 확인해 달라고 요청했다.",
   "katherine-johnson.achievement.2":
     "그는 미국항공자문위원회(NACA)와 NASA에서 1953년부터 1986년까지 33년에 걸친 경력을 이어가며, 인종 분리가 이루어지다가 점차 통합되어 간 직장 환경 속에서 머큐리, 아폴로, 스페이스 셔틀 계획을 모두 거쳤다.",
   "katherine-johnson.achievement.3":
-    "그는 궤도 궤적을 계산하기 위한 새로운 해석 기하학 기법을 개척하여, 기존의 수학적 방법을 완전히 새로운 우주비행이라는 맥락에 맞게 응용했다.",
+    "1960년 존슨은 공학자 테드 스코핀스키와 함께, 착륙 지점을 미리 정해 둔 궤도 비행의 방정식을 발표했다. 그는 소속 부서에서 연구 보고서의 저자로 이름을 올린 첫 여성이었다.",
   "katherine-johnson.moment.1":
     "그는 초대받기를 기다리는 대신, 그동안 남성으로만 구성되었던 비행연구부의 편집 회의에 자신을 포함시켜 달라고 먼저 요청했다.",
   "katherine-johnson.moment.2":
@@ -18982,22 +18978,18 @@ export const EDITORIAL_KO: Record<string, string> = {
     "안정적이고 자리 잡힌 위치를 떠나 자신의 이름으로 쌓아가는 경력을 선택한 것은 프로필의 자율성 욕구와 선제적 행동력 점수를 뒷받침하는 구체적인 기록 하나다.",
 
   /* -------------------------------------------------------- Batch 4: A. Morita */
-  "akio-morita.moment.4":
-    "1989년 모리타가 함께 쓴 책 《'No'라고 말할 수 있는 일본》은 미국에서 큰 논란을 불렀다. 그는 이후 책과 거리를 두었고, 1991년에 나온 정식 영어판에는 그의 글이 실리지 않았다.",
-  "akio-morita.interpretation.moment.4":
-    "입장에서 물러섰다고 해서 생각이 바뀌었다고 단정할 수는 없다. 이 점수의 확신도가 높지 않은 이유 중 하나다.",
   "akio-morita.interpretation.moment.2":
     "가장 매서운 항의 편지가 오랜 협력의 시작이 되었다.",
   "akio-morita.interpretation.achievement.1":
     "그는 업계 대부분이 아직 보지 못한 트랜지스터의 쓰임새에 돈을 걸었다.",
   "akio-morita.achievement.1":
-    "1953년 그는 여전히 작은 규모였던 회사를 걸고 웨스턴 일렉트릭으로부터 트랜지스터 기술의 크고 사실상 회수 불가능한 라이선스 비용을 지불하기로 결정했다 — 당시 업계 전반은 트랜지스터가 그가 만들고자 했던 소비자 가전보다는 주로 보청기에나 어울린다고 여기던 시기였다.",
+    "1953년 모리타는 아직 작은 회사를 대표해 웨스턴 일렉트릭의 트랜지스터 특허 사용 계약을 맺었다. 당시 트랜지스터를 쓸 만한 소비자 제품으로는 주로 보청기가 꼽혔다.",
   "akio-morita.achievement.2":
     "1979년 그는 사내 거의 만장일치의 반대를 무릅쓰고 워크맨 프로젝트를 밀어붙였다 — 시장 조사는 실패를 예측했고, 영업 부서는 달성 불가능한 판매 목표를 제시했으며, 마케팅 부서는 제품명이 민망하다고 했다 — 그리고 그는 소니 이사회에 이 제품이 실패하면 사임하겠다고 직접 말했다.",
   "akio-morita.moment.1":
     "새로 나온 포켓형 트랜지스터 라디오(1957년)가 일반 셔츠 주머니에 넣기에는 조금 컸을 때, 그는 영업 직원들에게 시연 시 주머니를 크게 만든 특별 맞춤 셔츠를 입게 했다 — 그렇게 하면 구매자들 눈에 제품이 실제로 주머니에 들어가는 크기로 보이도록 하기 위해서였다.",
   "akio-morita.moment.2":
-    "젊은 음악가 오가 노리오가 회사 녹음기의 형편없는 음질을 정확한 거울이 필요한 무용수에 빗대어 신랄하게 비판하는 편지를 보내오자, 모리타는 그 비판을 무시하는 대신 오가를 유급 컨설턴트로 영입했다 — 오가는 훗날 소니의 CEO이자 회장이 되었다.",
+    "1950년대 초 음악도 오가 노리오는 회사가 만든 녹음기의 음질을 비판하는 편지를 보냈다. 모리타는 그와 인연을 이어 가다 회사로 영입했고, 오가는 훗날 회사를 이끌었다.",
   "akio-morita.moment.3":
     "일본 통상산업성이 트랜지스터 라이선스 비용 지불에 필요한 외화 반출 승인을 약 6개월간 지연시키자, 그는 훗날 이 일에서 분명한 교훈을 끌어냈다 — '정부는 과도한 개입으로 혁신적인 변화와 발전을 가로막는 경우가 많다.'",
   "akio-morita.turning_point.1":
@@ -19130,7 +19122,7 @@ export const EDITORIAL_KO: Record<string, string> = {
   "wilbur-wright.moment.4":
     "프로펠러의 모양을 정하는 과정에서 라이트 형제는 아주 오래 논쟁했다. 두 사람의 기록에 따르면 서로 상대의 주장으로 돌아서 버려, 처음과 똑같이 의견이 갈리는 일이 잦았다.",
   "wilbur-wright.interpretation.moment.4":
-    "그렇게 쉽게 입장을 바꾸었다는 것은 누가 옳은지가 아니라 프로펠러를 두고 다투었다는 뜻으로 읽힌다.",
+    "그 기록대로라면 어느 쪽 주장이든 두 사람 모두 펼칠 수 있었고, 덕분에 두 주장은 계속 검증을 받았다.",
   "wilbur-wright.moment.5":
     "최초의 동력 비행으로부터 거의 2년이 지난 1905년 10월 5일, 윌버는 형제의 세 번째 동력 비행기로 데이턴 근처 들판 위를 39분 동안 돌며 약 39km를 날았다.",
   "wilbur-wright.interpretation.moment.5":
@@ -19138,7 +19130,7 @@ export const EDITORIAL_KO: Record<string, string> = {
   "wilbur-wright.interpretation.achievement.1":
     "중요한 것은 순서다. 먼저 재고, 활공하고, 그다음에야 엔진을 달았다.",
   "wilbur-wright.achievement.1":
-    "1900년부터 1903년까지 윌버와 동생 오빌은 키티호크에서 단계적이고 체계적인 연구 프로그램을 진행했다 — 기존에 발표된 양력 데이터가 신뢰할 수 없다는 것을 발견한 뒤 직접 풍동을 만들었고, 동력 비행을 시도하기 전 여러 시즌에 걸쳐 무동력 글라이더를 시험했으며, 1903년 12월 최초의 지속적이고 조종 가능한 동력 비행으로 이어졌다.",
+    "글라이더가 기존 자료의 예측만큼 뜨지 않자, 윌버와 동생 오빌은 풍동을 만들어 직접 측정했다. 세 시즌에 걸친 활공 시험을 마친 뒤에야 엔진을 달았고, 1903년 12월 동력 비행에 성공했다.",
   "wilbur-wright.achievement.2":
     "피치, 롤, 요를 아우르는 삼축 조종 시스템 — 롤을 위한 날개 뒤틀림과 요를 위한 가동식 방향타를 결합한 방식 — 은 당대 다른 항공 발명가들이 풀지 못했던 비행 제어 문제에 대한 진정으로 독창적인 공학적 해법이었으며, 특허 기록과 이후 항공사 연구를 통해 뒷받침된다.",
   "wilbur-wright.moment.1":
@@ -19203,9 +19195,9 @@ export const EDITORIAL_KO: Record<string, string> = {
   "galileo-galilei.interpretation.moment.4":
     "재판은 그의 자유를 빼앗았지만 연구를 끝내지는 못했다. 다만 이 책은 물리학에 머물렀다.",
   "galileo-galilei.interpretation.achievement.1":
-    "대부분은 새 도구로 배를 보았지만, 그는 그것으로 또 무엇을 볼 수 있는지 궁금해했다.",
+    "전해 들은 소식 하나에서 출발해, 먼저 원리를 파고들고 이어서 하늘을 들여다보았다.",
   "galileo-galilei.achievement.1":
-    "1609년 네덜란드제 망원경에 대한 소문을 전해 듣자, 갈릴레오는 몇 달 만에 자신만의 망원경을 만들고 빠르게 개선했으며, 이를 판매 당시 강조되던 지상·군사적 용도가 아니라 하늘로 향하게 했다 — 첫 관측 이후 약 1년 만에 『별들의 소식』에서 목성의 위성 등의 발견을 발표했다.",
+    "1609년 갈릴레오는 먼 것을 가까이 보이게 하는 네덜란드의 기구에 관한 소식을 들었다. 그는 원리를 연구해 직접 만들고 거듭 개량한 뒤 하늘로 향했다. 1610년 1월 목성 둘레를 도는 위성을 보았고, 이를 알리는 책은 그해 3월에 나왔다.",
   "galileo-galilei.achievement.2":
     "그의 경사면 및 진자 실험은 낙하 운동에 대한 정량적이고 반복 가능한 측정 결과를 만들어냈다 — 당대를 지배하던 정성적 물리학과는 뚜렷이 구별되는 정량적 방법론으로, 역사학자 스틸먼 드레이크가 그의 노트를 바탕으로 상세히 재구성했다.",
   "galileo-galilei.moment.1":
@@ -19227,13 +19219,13 @@ export const EDITORIAL_KO: Record<string, string> = {
 
   /* ------------------------------------------------------- Batch 5: Niels Bohr */
   "niels-bohr.moment.3":
-    "1930년 솔베이 회의에서 아인슈타인은 양자론의 기본 한계를 깨는 듯한 상자를 제시했다. 보어는 그날 저녁 내내 괴로워했지만 결국 답을 찾았고, 그 답은 다름 아닌 아인슈타인의 상대성 이론에 기댄 것이었다.",
+    "1930년 솔베이 회의에서 아인슈타인은 양자론의 기본 한계를 깨는 듯한 상자를 제시했다. 보어는 이를 심각한 도전으로 받아들였고, 그가 찾아낸 답에는 아인슈타인 자신의 상대성 이론에 나오는 효과가 쓰였다.",
   "niels-bohr.interpretation.moment.3":
-    "그는 반론에 괴로워할 만큼 그것을 진지하게 받아들였다. 그의 답 일부에는 이후 물리학자들이 의문을 제기하기도 했다.",
+    "가장 강한 반론을 가장 꼼꼼히 검토했다. 그의 답 일부에는 이후 물리학자들이 의문을 제기하기도 했다.",
   "niels-bohr.interpretation.achievement.1":
-    "당시 물리학과 맞지 않는 생각이었지만, 관측된 사실과 맞았기에 그는 받아들였다.",
+    "그가 배운 물리학의 규칙은 어겼지만, 관측된 사실과는 맞는 생각이었다.",
   "niels-bohr.achievement.1":
-    "원자의 보어 모형과 이후의 코펜하겐 해석은 고전 물리학과 양자 현상을 조화시키는 일관된 개념적 틀을 구축했다 — 당시 고전 물리학으로부터의 진정으로 새로운 이탈로, 1922년 노벨상 수상 이유와 에이브러햄 파이스의 상세한 지적 전기를 통해 기록되어 있다.",
+    "1913년 보어는 원자 속 전자가 정해진 궤도에서만 움직이며, 궤도를 건너뛸 때 빛이 나온다고 제안했다. 고전 물리학으로는 허용되지 않는 생각이었지만, 수소가 내는 빛의 색깔과 들어맞았다.",
   "niels-bohr.achievement.2":
     "그는 코펜하겐에 이론물리학연구소(현재의 닐스 보어 연구소)를 설립하고 이끌었으며, 이 연구소는 베르너 하이젠베르크, 볼프강 파울리, 폴 디랙 등의 물리학자들을 오래 머물며 실질적으로 협업하도록 이끈 국제적 허브가 되었다 — 연구소 자체의 잘 기록된 역사를 통해 확인된다.",
   "niels-bohr.moment.1":
@@ -19325,7 +19317,7 @@ export const EDITORIAL_KO: Record<string, string> = {
   "aristotle.achievement.1":
     "아리스토텔레스가 남긴 저작은 논리학, 자연학, 형이상학, 윤리학, 정치학, 수사학, 시학, 생물학에까지 이른다 — 스탠퍼드 철학 백과사전이 고대에 알려진 거의 모든 탐구 분야를 아우른다고 평가하는, 독창적이며 상호 참조된 방대한 저술이다.",
   "aristotle.achievement.2":
-    "『분석론 전서』에서 아리스토텔레스는 최초의 형식적 연역 추론 체계인 삼단논법을 제시했다 — 타당한 추론에 대한 이 체계적인 설명은 이후 약 2천 년 동안 서양과 이슬람 철학 전통에서 논리학의 표준 틀로 자리 잡았다.",
+    "아리스토텔레스는 《분석론 전서》에서 지금까지 알려진 최초의 형식적 연역 체계를 제시했다. 구체적인 대상 대신 문자를 써서, 주제와 상관없이 논증의 형식만 따로 검토할 수 있게 했다. 이 체계는 약 2천 년 동안 논리학 교육의 바탕이 되었다.",
   "aristotle.moment.1":
     "특히 『동물지』를 비롯한 그의 생물학 저작들은 해양 동물에 대한 상세한 해부학적 관찰을 기록하고 있으며, 본인의 서술에 따르면 직접 해부까지 수행했다 — 이는 전해 들은 이야기가 아니라 레스보스 섬 주변에서 직접 행한 현장 조사에 근거한다.",
   "aristotle.moment.2":
@@ -19392,15 +19384,15 @@ export const EDITORIAL_KO: Record<string, string> = {
   "cv-raman.interpretation.moment.2":
     "한 가지 액체였다면 신기한 현상에 그쳤겠지만, 예순 가지에서 확인되자 물질의 성질이 되었다.",
   "cv-raman.interpretation.moment.1":
-    "10년 동안 물리학은 월급도 자리도 주지 않았지만, 그는 퇴근 뒤에 연구를 이어 갔다.",
+    "10년 동안 물리학은 퇴근 뒤의 일이었다. 그 뒤에는 수입이 줄더라도 온종일 할 수 있는 길을 택했다.",
   "cv-raman.interpretation.achievement.2":
     "노벨상을 받은 뒤 그는 다른 이들이 연구할 수 있는 터전을 만드는 데 오랜 시간을 들였다.",
   "cv-raman.achievement.1":
     "1928년, 라만은 여러 역사적 기록에 따르면 실제 실험 작업의 상당 부분을 수행한 연구원이었던 K. S. 크리슈난과 함께, 처음에는 햇빛과 단순한 프리즘으로 관찰을 시작해 이후 라만 자신이 설계한 분광기로 정밀한 측정이 가능해진 방식을 통해, 빛이 투명한 물질에 의해 산란될 때 파장이 변한다는 사실을 입증했다 — 이 현상은 훗날 라만 효과로 불리게 되었다. 노벨위원회는 1930년 물리학상 후보로 라만의 이름만을 추천했고 크리슈난은 후보에도 오르지 못했는데, 일부 인도 과학사 연구자들은 이 결정이 발견 과정에서 그가 맡았던 역할을 온전히 반영하지 못했다고 평가해 왔다.",
   "cv-raman.achievement.2":
-    "발견 자체를 넘어, 라만은 방갈로르에 라만 연구소를 설립해 이끌었고 인도과학원(IISc) 원장을 지내며 수십 년에 걸쳐 인도 과학 기관을 세우고 인도 물리학자 세대를 길러내는 작업을 이어갔다.",
+    "라만은 1933년 방갈로르에 있는 인도과학원의 원장이 되었다. 1948년 은퇴한 뒤에는 같은 도시에 라만 연구소를 세워 이끌었다.",
   "cv-raman.moment.1":
-    "라만은 인도 재무부에서 전임으로 근무하는 동안, 인도 전통 악기의 물리학 연구를 시작으로 십여 년 넘게 부업 삼아 진지한 물리학 연구를 이어갔으며, 1917년에는 안정적이고 보수가 좋은 그 공직을 떠나 상당히 낮은 급여를 받으며 캘커타 대학교의 물리학 교수직을 맡았다.",
+    "라만은 1907년부터 인도 재무부에서 일하면서 남는 시간에 캘커타의 한 연구소에서 물리학을 연구했다. 1917년에는 공직을 그만두고 보수가 더 적은 대학 교수직을 택했다.",
   "cv-raman.turning_point.1":
     "1921년 9월, 영국에서 인도로 돌아오는 S.S. 나르쿤다호 항해 중, 라만은 휴대용 분광경으로 지중해의 짙은 푸른빛을 살펴보았고, 그해 11월 『네이처』에 그 관찰 결과를 발표해 바다의 색이 단순히 하늘을 반사하는 것이라는 로드 레일리의 1910년 통설에 정면으로 이의를 제기했다. 투명한 매질에서의 빛 산란에 대한 이 연구의 흐름은 7년 뒤 그의 이름을 딴 효과의 발견으로 이어졌다.",
   "cv-raman.interpretation.turning_point.1":
@@ -19481,19 +19473,19 @@ export const EDITORIAL_KO: Record<string, string> = {
   /* ------------------------------------------- Batch 7 (exposure-priority): Alan Turing */
   /* CLOSURE PASS: achievements 1-2 deleted (unsupported by this person's roster rationale). moment.1 corrected to match the rationale's own quoted phrase and dropped an invented colleague count. Profile V2 pilot (2026-08): see the EN block's comment for what changed and why. */
   "alan-turing.moment.3":
-    "1939년 독일 해군의 에니그마는 풀 수 없다는 생각이 널리 퍼져 있었다. 동료의 회고에 따르면 튜링은 아무도 손대지 않아 혼자 차지할 수 있다는 이유로 이 문제를 맡았다. 1941년부터는 그 암호문을 읽을 수 있었다.",
+    "블레츨리 파크에서 튜링이 독일 해군의 에니그마를 맡은 것은, 훗날 그가 한 말에 따르면 아무도 손대지 않고 있어 혼자 차지할 수 있었기 때문이다. 1941년부터는 노획한 자료의 도움까지 받아 그의 부서가 암호문을 읽을 수 있게 되었다.",
   "alan-turing.interpretation.moment.3":
-    "문제가 풀리기까지 그는 1년 넘게 매달렸고, 노획한 자료와 동료들의 도움도 있었다.",
+    "문제가 풀리기까지 1년이 넘게 걸렸고, 마지막에는 동료들과 노획한 문서의 도움도 필요했다.",
   "alan-turing.interpretation.achievement.1":
     "그는 상상 속 기계 하나로 가능한 모든 계산을 설명했다.",
   "alan-turing.interpretation.achievement.3":
     "그는 아무도 결론 낼 수 없는 질문을 직접 시험해 볼 수 있는 질문으로 바꾸었다.",
   "alan-turing.achievement.1":
-    "1936년 논문 「계산 가능한 수에 관하여, 결정문제에의 응용과 함께」에서 튜링은 알고리즘으로 표현 가능한 모든 계산을 수행할 수 있는 '보편 계산 기계'라는 개념을 제시했다 — 훗날 수학사에서 가장 영향력 있는 논문 가운데 하나로 평가받는 이 이론적 토대는, 그런 기계가 실제로 만들어지기 수년 전에 나온 현대 컴퓨터 개념의 근간이다.",
+    "1936년 논리학의 한 문제를 다룬 논문에서 튜링은 규칙으로 적을 수 있는 계산이라면 무엇이든 해내는 상상 속 기계를 설명했다. 이런 기계 한 대가 다른 모든 기계의 일을 대신할 수 있었다. 당시 그런 기계는 아직 만들어진 적이 없었다.",
   "alan-turing.achievement.2":
     "1939년부터 블레츨리 파크에서 튜링은 독일군의 에니그마 암호 설정을 자동으로 찾아내는 전기기계식 장치 '봄브'의 중심 개발자였다 — 결정적인 개선을 더한 '대각판'을 고안한 수학자 고든 웰치먼, 그리고 엔지니어 해럴드 킨과 설계 공로를 나누었다. 전쟁사 공식 역사가 해리 힌슬리는 이 작업이 가능하게 한 암호 해독이 유럽 전선의 전쟁을 2년 이상 단축시켰다고 추산했다.",
   "alan-turing.achievement.3":
-    "1950년 논문 「계산 기계와 지능」에서 튜링은 훗날 '튜링 테스트'로 알려지게 될 개념을 제안했다 — 기계와의 대화가 인간과 구별되지 않는지를 기준으로 그 기계가 '생각한다'고 볼 수 있는지를 판단하는 방법이며, 이 틀은 70여 년이 지난 지금도 인공지능 논쟁의 기본 구도로 쓰인다.",
+    "1950년 논문에서 튜링은 기계가 생각할 수 있는가라는 물음을 잠시 접어 두었다. 대신 한 가지 놀이를 제안했다. 글로 주고받는 답만 보고 기계와 사람을 가려낼 수 있을까?",
   "alan-turing.moment.1":
     "1941년, 공식 채널이 시급하게 움직이지 않는 가운데 블레츨리 파크의 암호 해독 작업이 인력과 장비 부족에 놓이자, 튜링은 동료들과 함께 자신들의 지휘 계통을 건너뛰어 윈스턴 처칠에게 직접 편지를 보냈다. 필요한 것을 지원하라는 처칠의 \"오늘 안에 조치할 것\" 답신은 기록으로 남아 있다.",
   "alan-turing.interpretation.moment.1":
@@ -19556,9 +19548,9 @@ export const EDITORIAL_KO: Record<string, string> = {
   "rosalind-franklin.interpretation.moment.5":
     "같은 기준에는 대가도 있었다. 그가 더 확실한 근거를 기다리는 동안 다른 이들은 추측을 마다하지 않았다.",
   "rosalind-franklin.interpretation.moment.2":
-    "사진보다 기기를 다듬는 몇 달이 먼저였다. 그 선명함은 운이 아니라 준비의 결과였다.",
+    "유명한 사진에 앞서, 조건을 하나씩 통제하는 눈에 띄지 않는 작업이 있었다.",
   "rosalind-franklin.interpretation.achievement.2":
-    "이미 석탄 전문가였지만 그는 파리로 가서 까다로운 기술 하나를 처음부터 새로 익혔다.",
+    "이미 석탄 전문가였지만, 까다로운 새 기술을 배우는 자리로 돌아갔다.",
   "rosalind-franklin.moment.6":
     "DNA의 두 형태 가운데 A형에서는 나선이 뚜렷이 보이지 않았다. 프랭클린은 1952년 내내 A형을 더 선명하게 촬영하고 그 무늬를 수학으로 분석했다.",
   "rosalind-franklin.interpretation.moment.6":
@@ -19566,13 +19558,13 @@ export const EDITORIAL_KO: Record<string, string> = {
   "rosalind-franklin.achievement.1":
     "1951년부터 1953년까지 킹스칼리지 런던에서 프랭클린은 X선 회절을 이용해 그때까지 나온 것 중 가장 선명한 DNA 섬유 이미지 — 훗날 '사진 51번'으로 알려지는 이미지를 포함해 — 를 촬영했고, DNA가 습도에 따라 두 가지 뚜렷한 구조 형태로 존재한다는 것과 인산기 골격이 분자 바깥쪽에 위치한다는 것을 처음으로 규명했다. 동료 모리스 윌킨스는 프랭클린의 동의 없이 사진 51번을 제임스 왓슨에게 보여주었고, 왓슨과 크릭이 1953년 4월 네이처에 발표해 이중나선 모델을 공개한 논문은 '프랭클린과 윌킨스의 미발표 기여에 대한 전반적인 인지에서 자극받았다'는 짧은 각주 하나로만 그 점을 밝혔다. 프랭클린 자신의 논문은 독자적으로 도출한 근거자료를 담아 같은 호에 나란히 게재되었다.",
   "rosalind-franklin.achievement.2":
-    "영국석탄이용연구협회(1942~1945)에서 진행한 석탄의 물리화학에 관한 박사 연구에서 그는 석탄의 미세구조와 다공성·투과성 사이의 관계를 규명했으며, 이는 이후 석탄·탄소 연구의 표준적인 지식이 되었다. 이어 파리에서 자크 메링 아래 진행한 박사후 연구(1947~1950)를 통해 뛰어난 X선 결정학자로 성장했고, 오늘날에도 이 분야에서 쓰이는 '흑연화 탄소'와 '비흑연화 탄소'라는 용어를 만들어냈다.",
+    "1942년부터 프랭클린은 석탄 속으로 기체가 드나드는 방식을 연구해 박사 학위를 받았다. 1947년에는 파리의 연구소로 옮겨, 처음 접하는 기술인 X선 회절을 익혔다.",
   "rosalind-franklin.achievement.3":
     "1953년부터 1958년 사망할 때까지 버크벡 칼리지에서 프랭클린은 바이러스 구조에 관한 X선 연구를 이끌었다. 1955년에는 당시 바이러스학자들의 통념과 달리 담배모자이크바이러스 입자가 모두 균일한 길이를 갖는다는 것을 밝혀냈고, 버크벡이 그때까지 받은 것 중 가장 큰 규모의 연구비를 확보해 폴리오바이러스 구조 연구에 나섰으나 이 연구는 그의 사망으로 마무리되지 못했다.",
   "rosalind-franklin.moment.1":
     "제2차 세계대전 이후, 당시 영국에서는 쉽게 접할 수 없었던 X선 회절 결정학 기법을 배우기 위해 몇 년간 파리로 건너갔다 — 전적으로 스스로 결정한 기술 습득이었다.",
   "rosalind-franklin.moment.2":
-    "킹스칼리지에서 프랭클린은 X선 촬영 중 DNA 시료의 습도를 정밀하게 조절할 수 있는 전용 카메라를 직접 제작하고 개선했다 — 습도에 따라 섬유의 구조가 측정 가능한 수준으로 달라진다는 판단에서였다. 이는 한 번의 우연한 촬영이 아니라 몇 달에 걸친 기술적 개선의 결과였으며, 바로 이 작업 덕분에 유난히 선명한 사진 51번을 얻을 수 있었다.",
+    "런던 킹스칼리지에서 프랭클린은 소금 용액에 통과시킨 수소로 DNA 섬유 주위의 습도를 조절했다. 그러자 DNA의 두 가지 형태가 뚜렷이 드러났다. 1952년 5월 그는 학생 레이먼드 고슬링과 함께, 오늘날 51번 사진으로 알려진 사진을 찍었다.",
   "rosalind-franklin.turning_point.1":
     "1953년 초, 킹스칼리지의 동료 모리스 윌킨스와 몇 달째 이어진 껄끄러운 관계 끝에 — 두 사람은 그의 역할을 서로 다르게 이해하고 있었는데, 윌킨스는 그를 자신을 보조하는 협력자로 여겼고 그는 스스로를 자신의 프로젝트를 이끄는 독립 연구자로 여겼다 — 프랭클린은 DNA 연구를 완전히 떠나 버크벡 칼리지로 옮겨 이전에 다뤄본 적 없는 바이러스 구조 연구를 새로 이끌게 되었다.",
   "rosalind-franklin.life_arc.1": "런던에서 태어났다.",
@@ -19700,9 +19692,9 @@ export const EDITORIAL_KO: Record<string, string> = {
   "wangari-maathai.interpretation.moment.2":
     "전문가들이 제외한 바로 그 사람들을 믿는 데서 출발한 계획이었다.",
   "wangari-maathai.interpretation.achievement.1":
-    "그는 나무와 물, 땔감, 여성의 노동 시간을 하나의 문제로 보았다.",
+    "서로 다른 듯한 다섯 가지 필요를 하나의 문제로 다루었다.",
   "wangari-maathai.achievement.1":
-    "1977년, 케냐에서 목격한 삼림 파괴와 토양 침식을 농촌 여성들이 물과 땔감을 구하러 다니며 짊어지는 일상적 부담과 직접 연결지어 그린벨트 운동을 창설했다 — 당시 환경운동의 통상적인 틀과는 다르게, 환경 복원과 풀뿌리 차원의 생활 개선을 하나로 엮은 접근이었다.",
+    "케냐 농촌의 여성들은 마타이에게 땔감과 깨끗한 물, 균형 잡힌 음식, 살 곳, 수입이 부족하다고 말했다. 마타이는 1977년 그린벨트 운동을 시작해, 나무 심기로 이 문제들에 함께 답하려 했다.",
   "wangari-maathai.achievement.2":
     "2004년 마타이는 '지속가능한 발전과 민주주의, 평화에 기여한 공로'로 노벨 평화상을 수상했다 — 아프리카 여성으로서는 최초, 환경운동가로서도 최초의 수상이었다. 2006년에는 그린벨트 운동을 통해 구축한 조림과 시민 교육 모델을 전 지구적 차원으로 확장한 유엔의 '10억 그루 나무 심기 캠페인'을 주도했다.",
   "wangari-maathai.moment.1":
@@ -19722,21 +19714,21 @@ export const EDITORIAL_KO: Record<string, string> = {
 
   /* CLOSURE PASS: achievement.1 (child-prodigy touring) deleted — not in this person's own roster rationale. turning_point.1 narrowed to drop an invented Archbishop's name and the invented "literal kick from a steward" anecdote; Vienna and the freelance-vs-fixed-position framing are retained since both are directly in that rationale. Profile V2 pilot (2026-08): see the EN block's comment for what changed and why. */
   "wolfgang-amadeus-mozart.interpretation.moment.2":
-    "6주 동안 긴 작품 세 편을 썼다면 다른 일을 할 틈은 거의 없었을 것이다. 다만 하루하루를 어떻게 보냈는지는 알 수 없다.",
+    "날짜는 그가 직접 적은 작품 목록에 나온다. 하루하루를 어떻게 보냈는지는 기록이 없다.",
   "wolfgang-amadeus-mozart.interpretation.achievement.2":
     "익숙한 형식 안에서 작업하면서 그 형식이 담을 수 있는 것을 바꾸어 놓았다.",
   "wolfgang-amadeus-mozart.moment.3":
-    "1783년 10월 말 린츠에 도착한 모차르트에게는 그곳에서 열 연주회에 쓸 교향곡이 없었다. 그는 새 곡을 숨 가쁘게 쓰고 있다고 아버지에게 알렸고, 그 곡은 11월 4일에 연주되었다.",
+    "1783년 10월 말 린츠에 도착한 모차르트는 자신의 연주회가 이미 예고되어 있다는 사실을 알게 되었다. 가져온 교향곡이 없었던 그는 나흘 남짓 만에 새 곡을 썼고, 그 곡은 11월 4일에 연주되었다.",
   "wolfgang-amadeus-mozart.interpretation.moment.3":
     "남은 시간은 며칠뿐이었지만, 그 곡은 지금도 꾸준히 연주된다.",
   "wolfgang-amadeus-mozart.achievement.1":
     "약 30년에 걸친 작곡 활동 동안 모차르트는 쾨헬 번호로 정리된 800곡이 넘는 작품을 남겼다 — 어린 시절에 쓴 초기 미뉴에트인 K.1부터 미완성으로 남은 레퀴엠 K.626까지다. 그의 작품은 교향곡(41곡), 협주곡(피아노협주곡만 27곡), 오페라, 실내악, 종교음악에 이르기까지 각 장르를 일회성이 아닌 지속적인 작업으로 다뤘다.",
   "wolfgang-amadeus-mozart.achievement.2":
-    "대본가 로렌초 다 폰테와 함께 작업한 원숙기 오페라 「피가로의 결혼」(1786)과 「돈 조반니」(1787)은 당대 오페라 부파의 관습에서 벗어나 희극적 요소와 진지한 요소를 결합했으며, 마지막 오페라 「마술피리」(1791)와 함께 오늘날에도 오페라 극장의 핵심 레퍼토리로 남아 있다.",
+    "대본가 로렌초 다 폰테와 함께 만든 〈피가로의 결혼〉과 〈돈 조반니〉는 이탈리아 희극 오페라의 형식 안에 웃음과 진지한 감정을 함께 담았다.",
   "wolfgang-amadeus-mozart.moment.1":
     "1762년 빈 궁정을 방문해 누나와 함께 마리아 테레지아 여제 앞에서 연주한 것을 시작으로, 모차르트의 아버지는 1763년부터 1766년까지 두 남매를 데리고 유럽 궁정들을 도는 순회공연에 나섰다 — 1763년 12월에는 베르사유에서 2주간 머물렀고, 1764년 4월에는 런던에서 조지 3세와 샬럿 왕비 앞에서 연주했다. 이는 그의 전문 작곡가 경력이 본격적으로 시작되기 훨씬 전, 대중 앞에서 연주로 다져진 시간이었다.",
   "wolfgang-amadeus-mozart.moment.2":
-    "1788년 여름, 모차르트는 마지막 세 교향곡 — 39번(6월 26일), 40번(7월 25일), 41번('주피터', 8월 10일) — 을 약 6주 만에 완성했다. 그의 작품 활동 전체에서 가장 집중적인 생산성을 보인 시기 중 하나로 기록되지만, 이 세 곡을 촉발한 특정 계기가 있었는지는 확인되지 않는다.",
+    "1788년 여름 모차르트는 약 6주 사이에 마지막 교향곡 세 편을 완성했다. 39번은 6월 26일, 40번은 7월 25일, 41번은 8월 10일이었다. 왜 이 곡들을 썼는지는 알려져 있지 않다.",
   "wolfgang-amadeus-mozart.turning_point.1":
     "1781년, 잘츠부르크 대주교 밑에서 궁정 음악가로 일하던 자리를 그만두고, 고정된 궁정 자리 대신 빈에서 프리랜서 작곡가 겸 연주자로서 독립적인 경력을 적극적으로 추구했다 — 당대 작곡가로서는 이례적인 방식이었다.",
   "wolfgang-amadeus-mozart.interpretation.turning_point.1":
@@ -19838,7 +19830,7 @@ export const EDITORIAL_KO: Record<string, string> = {
   "ibn-khaldun.interpretation.achievement.1":
     "그는 개별 통치자를 넘어 여러 왕조를 함께 설명할 규칙을 찾았다.",
   "ibn-khaldun.achievement.1":
-    "1377년 저술한 《무깟디마》는 그가 계획한 보편사(普遍史)의 방법론적 서론으로, 왕조의 흥망을 이끄는 원동력으로서 아사비야(집단적 결속력) 개념을 발전시켰다. 이 저작은 역사학·사회학·경제사상의 시조 격 문헌으로 널리 평가받는다.",
+    "1377년 《무깟디마》에서 이븐 할둔은 왕조가 왜 일어나고 무너지는지 설명하려 했다. 그가 찾은 답은 아사비야, 곧 집단을 묶어 주지만 통치가 여러 세대 이어지면 약해지는 연대감이었다.",
   "ibn-khaldun.achievement.2":
     "카이로에서 법학자로서 쌓은 또 다른 경력에서, 1384년부터 1406년 사망할 때까지 말리키 법학파의 대카디(수석 판관)에 여섯 차례나 임명되었다 — 거듭 해임되고도 거듭 재임명되었다는 사실은, 그의 사법 개혁 시도가 번번이 조정과 마찰을 빚었음에도 맘루크 조정이 그를 법률 권위자로 계속 필요로 했음을 보여준다.",
   "ibn-khaldun.moment.1":
@@ -19862,13 +19854,13 @@ export const EDITORIAL_KO: Record<string, string> = {
   "confucius.moment.3":
     "공자가 죽은 뒤 제자들이 엮은 《논어》에는, 그가 제나라에서 소(韶) 음악을 듣고 석 달 동안 고기 맛을 알지 못했다는 이야기가 실려 있다.",
   "confucius.interpretation.moment.3":
-    "그를 따르던 이들이 전한 짧은 이야기지만, 그들이 기억하기로 한 것은 무언가에 온전히 사로잡힌 모습이었다.",
+    "그를 따르던 이들이 전한 짧은 이야기다. 한 가지에 몇 달 동안 마음을 빼앗긴 모습이 담겨 있다.",
   "confucius.interpretation.moment.1":
-    "후대에 존경하는 이들이 다듬은 이야기지만, 그가 가르침을 멈추지 않았다는 점은 한결같다.",
+    "존경하는 이들이 후대에 다듬은 이야기지만, 그들이 남기기로 한 것은 그가 멈추지 않았다는 사실이다.",
   "confucius.achievement.1":
     "육예(六藝)를 중심으로 한 사학(私學)을 열어, 세습 신분에 관계없이 배움의 문을 열었다 — 전통에 따르면 수천 명에 이르는 제자를 두었다고 하며, 이는 그가 살아있던 당대에 이미 귀족만이 정규 교육을 받을 수 있던 통념에서 벗어난, 기록으로 뒷받침되는 행보였다.",
   "confucius.moment.1":
-    "노나라를 떠나 여러 나라를 떠돌던 10여 년 사이, 진(陳)과 채(蔡) 사이에서 그와 제자들이 식량이 끊겨 곤경에 처했다는 이야기가 전해진다. 후대의 기록들은 이때 공자가 이를 가르침을 포기할 이유가 아니라 제자의 지조를 시험하는 계기로 삼았다고 전하지만, 이 일화는 그의 사후 한참 뒤에 정리된 전승을 통해 주로 알려진 것이며 동시대의 기록은 아니다.",
+    "공자는 자신의 뜻을 써 줄 군주를 찾아 여러 해 동안 나라들을 떠돌았다. 후대의 기록은 그와 제자들이 진(陳)과 채(蔡) 사이에서 식량이 떨어졌을 때에도 그가 가르침을 이어 갔다고 전한다. 그가 죽고 한참 뒤에 적힌 이야기다.",
   "confucius.moment.2":
     "그의 사후 제자들이 정리한 《논어》에 따르면, 공자는 스스로를 \"짓는 자가 아니라 전하는 자(述而不作)\"라 표현했다고 한다 — 새로운 학설을 만들어내기보다 이어받은 지혜를 전하는 사람으로 자신을 자리매김한 것이다.",
   "confucius.life_arc.1": "기원전 551년 무렵 노나라(오늘날의 산둥성 취푸)에서 태어났다. 세 살 때 아버지를 여의고 어머니 밑에서 넉넉지 않게 자랐다.",
@@ -20457,13 +20449,13 @@ export const EDITORIAL_KO: Record<string, string> = {
 
   /* ------------------------------------------------------- Roster 12: Marcus Aurelius */
   "marcus-aurelius.moment.3":
-    "전쟁으로 빈 국고를 채우려고 마르쿠스 아우렐리우스는 트라야누스 포룸에서 잔과 그릇, 보석 같은 황실의 사치품을 경매에 부쳤다고 전한다. 이 이야기는 후대에 쓰였고 믿기 어려운 대목도 많은 《히스토리아 아우구스타》에 나온다.",
+    "《명상록》 제5권은 잠자리에서 일어나기 싫은 자신을 마르쿠스가 타이르는 대목으로 시작한다. 더 누워 있고 싶은 마음에 그가 내놓은 답은, 사람으로서 해야 할 일을 하러 일어난다는 것이다.",
   "marcus-aurelius.interpretation.moment.3":
-    "사실이라면 황궁보다 나라를 앞세운 일이다. 다만 출처가 약하므로 가볍게 받아들이는 편이 좋다.",
+    "자신에게 쓴 글이다. 그가 든 이유는 보상이 아니라 해야 할 일이었다.",
   "marcus-aurelius.interpretation.achievement.1":
     "군영은 조용히 생각하기 어려운 곳이지만, 그는 그곳에서도 거듭 사색으로 돌아갔다.",
   "marcus-aurelius.achievement.1":
-    "《명상록》은 그가 사적으로 남긴 철학적 성찰의 기록으로, 다뉴브강 전선에서 마르코만니 전쟁을 치르며 종군하던 시기에 상당 부분이 쓰였다 — 출판을 염두에 두지 않은 채 실제 군사적 압박 속에서도 유지된 지속적인 개인적 수행이었다.",
+    "마르쿠스 아우렐리우스는 《명상록》의 적어도 일부를 다뉴브강 전선에서 원정 중에 썼다. 자신에게 건네는 글이며, 출판하려 했다는 흔적은 없다.",
   "marcus-aurelius.achievement.2":
     "그는 홀로 통치하는 대신, 양자로 삼은 동생 루키우스 베루스와 황위를 공동으로 나누는 전례 없는 선택을 했다 — 로마에서 그 이전에는 쓰인 적 없는 제도적 장치였다.",
   "marcus-aurelius.moment.1":
@@ -20515,9 +20507,9 @@ export const EDITORIAL_KO: Record<string, string> = {
 
   /* ------------------------------------------------------- Roster 14: Alexander Hamilton */
   "alexander-hamilton.interpretation.achievement.1":
-    "국채, 은행, 조폐국마다 긴 보고서가 필요했고 그는 하나하나 내놓았다.",
+    "부채, 은행, 조폐국마다 긴 보고서가 필요했고 그는 하나하나 내놓았다.",
   "alexander-hamilton.achievement.1":
-    "국가 부채 조달, 미국 제1은행 설립, 조폐국 창설을 하나로 엮은 초기 연방 재정 체계 전체를 설계했다 — 재임 약 2년 사이에 그가 직접 작성한 재무부 보고서들에 담긴, 순서까지 짜인 하나의 통합 프로그램이었다.",
+    "초대 재무장관이 된 해밀턴은 취임한 뒤 약 1년 4개월 사이에 국가 부채, 국립 은행, 조폐국에 관한 긴 보고서를 잇따라 의회에 제출했다.",
   "alexander-hamilton.achievement.2":
     "매디슨, 제이와 함께 1년도 안 되는 기간에 85편의 페더럴리스트 논집 중 51편을 집필했으며, 역사가들은 이 정치적 논변이 미국 헌법 비준을 위한 여러 주의 표결에 실제로 영향을 미쳤다고 평가한다.",
   "alexander-hamilton.moment.1":
@@ -20567,7 +20559,7 @@ export const EDITORIAL_KO: Record<string, string> = {
   "elizabeth-i.moment.3":
     "1559년 2월 하원은 새로 즉위한 여왕에게 결혼을 청했다. 엘리자베스는 훗날 대리석 비석에 한 여왕이 처녀로 살다 죽었다고 새겨진다면 그것으로 충분하다고 답했다.",
   "elizabeth-i.interpretation.moment.3":
-    "즉위한 지 얼마 되지 않은 때였고, 주변의 거의 모든 사람이 그 반대를 당연하게 여겼다.",
+    "즉위한 지 얼마 되지 않은 때였고, 의회는 방금 그 반대를 청한 참이었다.",
   "elizabeth-i.achievement.1":
     "의도적으로 온건하게 설계한 개신교-가톨릭 종교 정착안을 통해 44년간 잉글랜드 왕위를 지켰으며, 1588년 스페인 무적함대가 다가올 때 안전한 곳으로 피하는 대신 틸버리에서 직접 병사들 앞에 나서 연설했다.",
   "elizabeth-i.achievement.2":
@@ -20587,11 +20579,11 @@ export const EDITORIAL_KO: Record<string, string> = {
   "otto-von-bismarck.interpretation.achievement.1":
     "아주 치밀한 계획이 전쟁에 쓰일 수도 있다. 이 점수는 방법을 가리킬 뿐 결과를 평가하지 않는다.",
   "otto-von-bismarck.interpretation.achievement.2":
-    "원하던 국가를 세운 뒤 그의 목표는 얻는 것에서 지키는 것으로 옮겨 갔다.",
+    "원하던 국가를 세운 뒤, 그의 일은 얻는 것에서 지키는 것으로 옮겨 갔다.",
   "otto-von-bismarck.achievement.1":
-    "덴마크, 오스트리아, 프랑스를 상대로 한 세 차례의 전쟁을 통해 독일 통일을 성사시켰으며, 각 전쟁 전에는 상대국을 외교적으로 고립시키는 작업을 의도적으로 선행했다 — 단발적 성공이 아니라 반복 가능한 방법이었다.",
+    "비스마르크가 총리로 있는 동안 프로이센은 1864년 덴마크, 1866년 오스트리아, 1870~71년 프랑스와 전쟁을 벌였다. 그는 전쟁마다 다른 강대국이 끼어들지 못하도록 먼저 손을 썼다.",
   "otto-von-bismarck.achievement.2":
-    "1871년 이후에는 새로 세운 독일제국의 평화를 지키기 위한 '정직한 중개자' 동맹 체제를 구축했다 — 통일 시기의 대결적 외교에서 지속적인 안정화로의 문서화된 전환이었다.",
+    "1871년 이후 비스마르크는 큰 전쟁을 피하기 위한 동맹을 쌓아 갔다. 1879년에는 오스트리아·헝가리와, 1881년에는 오스트리아와 러시아와, 1882년에는 이탈리아까지 더해 동맹을 맺었다.",
   "otto-von-bismarck.moment.1":
     "1870년 엠스 급전을 받은 당일 그 문구를 손질해 프랑스가 전쟁을 선포하도록 의도적으로 자극했다 — 훗날 자신의 회고에서도 담담히 밝힌, 날짜까지 특정되는 당일의 조치였다.",
   "otto-von-bismarck.moment.2":
@@ -20671,13 +20663,13 @@ export const EDITORIAL_KO: Record<string, string> = {
   "catherine-the-great.moment.3":
     "1768년 10월 예카테리나는 영국인 의사에게 비밀리에 천연두 접종을 받았다. 자신이 죽을 경우 의사를 피신시킬 배까지 마련해 두었다. 그가 회복하자 소식이 널리 알려졌고, 궁정 사람 140여 명이 뒤따라 접종을 받았다.",
   "catherine-the-great.interpretation.moment.3":
-    "다른 사람에게 받아들이라고 하기 전에 자신에게 먼저 시험해 보았다.",
+    "궁정 사람들보다 먼저 자신이 위험을 감수했다.",
   "catherine-the-great.interpretation.achievement.2":
-    "통치로 여유가 거의 없었지만 그는 수십 년 동안 철학자들에게 물음을 이어 갔다.",
+    "제국을 다스리는 동안에도 한 철학자와 편지를 계속 주고받았다.",
   "catherine-the-great.achievement.1":
     "몽테스키외와 베카리아의 사상을 종합해 러시아를 위한 법전 초안인 나카즈(1767)를 직접 작성했다 — 위임한 문서가 아니라 그녀가 직접 수행한 지속적인 지적 작업이었다.",
   "catherine-the-great.achievement.2":
-    "수십 년에 걸쳐 대리인과 예술가들과 직접 서신을 주고받으며 예르미타시 박물관의 기초 소장품을 구축했고, 볼테르, 디드로와 40년 넘게 계몽주의 철학에 관한 서신을 주고받았다.",
+    "예카테리나는 볼테르가 1778년 세상을 떠날 때까지 약 15년 동안 그와 편지를 주고받았다. 디드로를 러시아로 초청했고, 훗날 예르미타시 미술관이 된 소장품을 모았다.",
   "catherine-the-great.moment.1":
     "1762년 쿠데타를 직접 조직하고 이끌어 자신의 남편인 표트르 3세 황제를 폐위시킨 뒤, 아들 파벨을 위한 섭정이 아니라 34년간 스스로 통치했다.",
   "catherine-the-great.moment.2":
@@ -20727,17 +20719,17 @@ export const EDITORIAL_KO: Record<string, string> = {
   "marlene-dietrich.interpretation.moment.3":
     "귀에 익은 목소리 자체가 메시지였다. 실제로 마음을 얼마나 움직였는지는 재기 어렵다.",
   "marlene-dietrich.interpretation.achievement.1":
-    "변신할 때마다 지난 성공을 되풀이하지 않고 새로운 관객의 마음을 얻어야 했다.",
+    "변신할 때마다 새로운 관객의 마음을 얻어야 했다.",
   "marlene-dietrich.interpretation.moment.2":
-    "영화 배역이 끊기자 그는 무대를 떠나는 대신 다른 무대를 찾았다.",
+    "많은 이가 이미 다 이루었다고 할 만한 영화 경력 뒤에 20년이 넘는 무대 생활이 이어졌다.",
   "marlene-dietrich.achievement.1":
-    "1920년대 독일 무대 배우, 할리우드 영화배우, 2차 세계대전 위문 공연자, 이후 1950~70년대 카바레 헤드라이너로 이어지는 뚜렷이 구분되는 경력 전환을 거듭했다 — 하나의 지속된 경로가 아니라 각 시기마다 실질적이고 입증 가능한 성공을 거두었다.",
+    "디트리히는 1920년대에 독일의 무대와 영화에서 일했고, 1930년대에 할리우드 스타가 되었으며, 전쟁 중에는 연합군을 위문했다. 1950년대부터는 단독 무대로 순회공연을 했다.",
   "marlene-dietrich.achievement.2":
     "요제프 폰 슈테른베르크를 비롯한 협력자들과 작업한 영화 경력 내내 자신이 등장하는 장면의 조명과 카메라 앵글을 직접 조정했다는 기록이 있다 — 당대 배우로서는 이례적인 구체적 기술적 통제였다.",
   "marlene-dietrich.moment.1":
     "나치 정부가 스타 배우로 독일에 복귀하라고 제안한 것을 공개적으로 거절하고 대신 1939년 미국 시민권을 취득했으며, 전선 인근에서 500회가 넘는 연합군 위문 공연을 펼쳤다 — 이 때문에 나치 선전에서 그녀를 배신자로 규탄하는 구체적인 표적이 되었다.",
   "marlene-dietrich.moment.2":
-    "영화 경력이 쇠퇴한 뒤 50대에 카바레·콘서트 공연자로서 제2의 경력을 다시 쌓았으며, 은퇴하는 대신 70대 중반까지 성공적으로 순회공연을 이어갔다.",
+    "1953년, 50대 초반의 디트리히는 라스베이거스의 사하라 호텔 무대에 섰다. 이후 1970년대 중반까지 세계를 돌며 공연을 이어 갔다.",
   "marlene-dietrich.turning_point.1":
     "독일로 돌아가는 안전한 선택 대신 미국 시민권과 최전선 위문 공연을 선택했고, 나치가 씌운 '배신자'라는 낙인과 전후 수십 년간 이어진 독일 여론 일부의 지속적인 소외를 받아들였다.",
   "marlene-dietrich.interpretation.moment.1":
@@ -20795,15 +20787,15 @@ export const EDITORIAL_KO: Record<string, string> = {
 
   /* ------------------------------------------------------- Roster 15: Ruth Bader Ginsburg */
   "ruth-bader-ginsburg.moment.3":
-    "2007년 긴즈버그는 임금 차별 사건에서 반대 의견을 법정에서 직접 낭독하는 이례적인 선택을 했고, 이제 의회가 나설 차례라고 말했다. 의회는 2009년 1월 법을 바꾸었다.",
+    "2007년 긴즈버그는 임금 차별 사건에서 반대 의견을 법정에서 직접 낭독하는 이례적인 선택을 했다. 그 의견은 이제 공이 의회로 넘어갔다는 말로 끝났고, 의회는 2009년 1월 법을 바꾸었다.",
   "ruth-bader-ginsburg.interpretation.moment.3":
     "표결에서는 졌지만, 반대 의견을 통해 다수 의견이 아닌 다른 상대에게 말을 건넨 것이다.",
   "ruth-bader-ginsburg.interpretation.achievement.2":
-    "아홉 명으로 이루어진 같은 법원에서 다섯 번 이겼다는 것은 듣는 이에게 맞춘 논증이었음을 짐작하게 한다.",
+    "그때마다 남성으로만 이루어진 재판부를 설득해야 했다.",
   "ruth-bader-ginsburg.achievement.1":
     "1970년대 미국시민자유연맹(ACLU) 여성권리프로젝트에서 의도적이고 순차적인 소송 전략을 설계하고 실행했으며, 남성 원고를 포함한 특정 원고들을 선택해 성차별 관련 판례를 단계적으로 쌓아 올렸다.",
   "ruth-bader-ginsburg.achievement.2":
-    "1970년대에 대법원에서 성차별 관련 사건 6건을 변론해 5건에서 승소했다 — 해당 특정 청중 앞에서 직접적으로 입증 가능한 설득 기록이다.",
+    "1973년부터 1976년까지 긴즈버그는 연방 대법원에서 성차별 사건 여섯 건을 변론해 다섯 건에서 이겼다.",
   "ruth-bader-ginsburg.moment.1":
     "컬럼비아 로스쿨을 공동 수석으로 졸업했음에도 1950년대 후반 성별을 이유로 로펌 취업이나 재판연구원 자리를 구하지 못했으며, 이후 결국 대법원에까지 이르게 되는 학계 및 소송 경력을 쌓았다.",
   "ruth-bader-ginsburg.moment.2":
@@ -20821,9 +20813,9 @@ export const EDITORIAL_KO: Record<string, string> = {
   "duke-ellington.interpretation.achievement.2":
     "빅밴드 시장은 사라졌지만 그의 악단은 사라지지 않았다.",
   "duke-ellington.achievement.1":
-    "여러 독립적인 재즈 역사가들에 따르면, 그는 빅밴드 자체를 작곡의 팔레트로 다룬 최초의 작곡가로 기록되어 있다 — 특정 연주자들의 개별적인 음색을 위해 일반적인 파트가 아닌 맞춤형 파트를 직접 써 주었다.",
+    "엘링턴은 악단의 파트별로만 곡을 쓰지 않고 특정 연주자를 염두에 두고 썼다. 한 연주자의 고유한 소리에 맞추어 파트를 만들기도 했다.",
   "duke-ellington.achievement.2":
-    "1950년대에 빅밴드 형식이 상업적으로 붕괴하여 거의 모든 동시대 오케스트라가 해체될 때에도, 약 50년간 하나의 밴드를 계속 운영했다.",
+    "엘링턴은 약 50년 동안 자신의 악단을 이끌었다. 다른 빅밴드 대부분이 해체된 1950년대에도 악단을 유지했다.",
   "duke-ellington.moment.1":
     "1956년 뉴포트 재즈 페스티벌에서 관객의 반응이 고조되자 폴 곤살베스의 솔로를 예정보다 훨씬 길게 이어가도록 두었고, 이 순간을 이용해 자신의 상업적 입지를 되살렸다.",
   "duke-ellington.moment.2":
@@ -20900,9 +20892,9 @@ export const EDITORIAL_KO: Record<string, string> = {
     "이는 이 프로필의 독립적 사고 점수가 높은 이유 가운데 하나다 — 실질적이고 지속적인 대가를 치르면서도 자신이 속한 정치적 진영의 지배적 견해에 맞선, 기록으로 남은 이념적 결별이다.",
 
   "t-e-lawrence.moment.3":
-    "옥스퍼드 대학생이던 1909년 여름, 로런스는 십자군 성채를 연구하려고 약 석 달 동안 오스만 제국령 시리아를 1,600km가량 걸었다. 직접 본 것은 졸업 논문의 바탕이 되었다.",
+    "옥스퍼드 대학생이던 1909년 여름, 로런스는 십자군 성채를 연구하려고 83일 동안 오스만 제국령 시리아를 다녔다. 대부분 걸어서 1,700km가 넘는 길을 이동하며 성채를 스물다섯 곳 가까이 찾았고, 직접 본 것을 졸업 논문에 썼다.",
   "t-e-lawrence.interpretation.moment.3":
-    "성채에 관한 글은 이미 있었지만 그는 직접 보고 싶어 했다.",
+    "그의 논문은 직접 찾아가 눈으로 본 건축물에 바탕을 두었다.",
   "t-e-lawrence.achievement.1":
     "통과가 불가능하다고 여겨지던 육로 사막 횡단을 통해 1917년 아카바 습격을 직접 계획하고 지휘했으며, 이는 영국 측과 아랍 측 기록 모두로 뒷받침된다.",
   "t-e-lawrence.achievement.2":
@@ -20919,15 +20911,15 @@ export const EDITORIAL_KO: Record<string, string> = {
     "이는 이 프로필의 성취 욕구와 리더십 욕구가 중간 수준이고 양면적인 이유 가운데 하나다 — 단순한 야망이 아니라, 명성과 공식적 지위에 대해 기록으로 남은 양가감정이다.",
 
   "elizabeth-cady-stanton.moment.3":
-    "1892년 1월 18일, 일흔여섯의 스탠턴은 의회 위원회에서 사람은 결국 저마다 홀로 삶을 마주하므로 여성에게도 평등한 권리가 필요하다고 말했다. 위원회는 이 연설문 1만 부를 배포했다.",
+    "1892년 1월 18일, 일흔여섯의 스탠턴은 의회 위원회에서 사람은 결국 저마다 홀로 삶을 마주하므로 여성에게도 남성과 똑같은 권리와 준비가 필요하다고 말했다. 의회는 이 연설문을 1만 부 인쇄했다.",
   "elizabeth-cady-stanton.interpretation.moment.3":
-    "처음 참정권을 요구한 지 40년이 넘은 때에도 그는 더 근본적인 이유를 찾고 있었다.",
+    "처음 참정권을 요구한 지 40년이 넘었지만 그는 여전히 그 이유를 설득하고 있었다.",
   "elizabeth-cady-stanton.interpretation.achievement.2":
-    "아직 이루지 못한 일을 20년 동안 기록한다는 것은 결코 짧은 노력이 아니다.",
+    "아직 이루지 못한 일을 기록으로 남기는 작업이었다.",
   "elizabeth-cady-stanton.achievement.1":
     "1848년 감정 선언문을 직접 작성했으며, 역사가들은 이 문서가 이후 수십 년간 신생 여성권리 운동의 핵심 논지를 구성하는 틀이 되었다고 평가한다.",
   "elizabeth-cady-stanton.achievement.2":
-    "일곱 자녀를 키우면서도 20년에 걸쳐 여러 권으로 이루어진 《여성 참정권의 역사》를 공동 집필했다.",
+    "스탠턴은 수전 B. 앤서니, 마틸다 조슬린 게이지와 함께 《여성 참정권의 역사》 첫 세 권을 엮어 1881년, 1882년, 1886년에 펴냈다. 미국 전역에서 여성이 투표권을 얻은 것은 1920년에 이르러서였다.",
   "elizabeth-cady-stanton.moment.1":
     "1848년 감정 선언문에 여성 참정권 요구를 포함시킬 것을 주장했으며, 이는 너무 급진적이라고 여긴 루크레시아 모트를 포함한 공동 주최자들의 명시적인 반대를 무릅쓴 것이었다.",
   "elizabeth-cady-stanton.moment.2":
@@ -21017,7 +21009,7 @@ export const EDITORIAL_KO: Record<string, string> = {
   "nellie-bly.moment.4":
     "뉴욕에서 넉 달 동안 일을 구하지 못한 블라이는 돈이 다 떨어졌다. 1887년 그는 《뉴욕 월드》 사무실까지 말로 밀고 들어가 취재 하나를 맡아 나왔다.",
   "nellie-bly.interpretation.moment.4":
-    "몇 달 동안의 거절은 그를 움츠러들게 하기보다 더 대담하게 만든 것으로 보인다.",
+    "몇 달 동안 거절당하고도 일자리 찾기를 그만두지 않았다.",
   "nellie-bly.interpretation.moment.3":
     "공장을 운영하는 일은 취재와는 다른 책임이었고, 그는 직접 그 일을 맡았다.",
   "nellie-bly.achievement.1":
@@ -21029,7 +21021,7 @@ export const EDITORIAL_KO: Record<string, string> = {
   "nellie-bly.moment.2":
     "그녀는 회의적이던 편집장을 설득해, 세계일주라는 비싸고 검증되지 않은 취재를 이미 지원했던 더 경력 많은 남성 기자들 대신 젊은 여성 기자인 자신에게 맡기도록 했다.",
   "nellie-bly.moment.3":
-    "남편이 세상을 떠난 뒤, 블라이는 직접 남편의 아이언클래드 제조회사를 경영하며 자신의 이름으로 특허를 보유했고, 체육관과 도서관 등 직원 복지 프로그램을 도입했다.",
+    "1904년 남편이 세상을 떠난 뒤 블라이는 남편의 아이언클래드 제조회사를 직접 경영했다. 직원들에게 의료 혜택과 여가 시설을 제공했다. 회사는 나중에 파산했다.",
   "nellie-bly.turning_point.1":
     "블라이는 경력 내내 잠입 취재 저널리즘에서 제1차 세계대전 동부 전선을 취재하는 종군기자로, 다시 제조회사를 경영하는 기업인으로 옮겨갔다 — 하나로 이어진 경력이 아니라 실질적으로 서로 다른 세 개의 역할이었다.",
   "nellie-bly.interpretation.achievement.1":
@@ -21039,7 +21031,7 @@ export const EDITORIAL_KO: Record<string, string> = {
 
   /* -------------------------------------------------------------- Roster25: Carl Jung */
   "carl-jung.interpretation.moment.2":
-    "동의하는 편이 안전했지만, 그는 그 자리를 포기했다.",
+    "결별은 그 혼자 정한 일이 아니었지만, 다른 생각을 글로 드러낸 것은 그의 선택이었다.",
   "carl-jung.achievement.1":
     "융은 리비도 이론이 전적으로 성적 기반에 있다는 점을 두고 프로이트와 결정적으로 결별했다. 이 결별은 양측이 주고받은 서신 기록으로 뒷받침되며, 그는 정신분석 운동 내 프로이트의 후계자 지위를 잃는 것을 감수했다.",
   "carl-jung.achievement.2":
@@ -21047,7 +21039,7 @@ export const EDITORIAL_KO: Record<string, string> = {
   "carl-jung.moment.1":
     "1913년부터 1930년까지 융은 자신의 내면 경험을 담은 개인 기록인 『레드 북』을 남겼다. 외부 독자나 직업적 요구 없이, 전적으로 자신이 직접 그린 정교한 삽화로 채운 지속적인 작업이었다.",
   "carl-jung.moment.2":
-    "융은 프로이트의 후계자라는 안정적이고 명예로운 지위를 스스로 포기하고, 자신만의 독립적인 이론적 방향을 추구했다.",
+    "프로이트는 융을 자신의 후계자로 여겼다. 그러나 융은 프로이트와 다른 생각을 책으로 펴냈고, 1913년 1월 프로이트는 개인적인 관계를 끝냈다.",
   "carl-jung.turning_point.1":
     "프로이트와 결별한 뒤, 융은 전기 작가들이 심각한 개인적 위기로 묘사하는 시기(대략 1913~1919년)를 거치는 동안에도 자기 주도적인 심리학적 탐구를 이어갔고, 그 시기가 지나서야 새로운 이론적 저작을 다시 발표하기 시작했다.",
   "carl-jung.turning_point.2":
