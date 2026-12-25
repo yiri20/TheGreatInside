@@ -70,7 +70,8 @@ for (const locale of LOCALES) {
   }
 }
 
-test("landing keyboard tab order follows DOM order (en-US, wide desktop)", async ({ page }) => {
+test("landing keyboard tab order follows DOM order (en-US, wide desktop)", async ({ page, browserName }) => {
+  test.skip(browserName === "webkit", "Safari leaves links out of the Tab order unless the reader turns that on");
   await page.setViewportSize({ width: 1280, height: 900 });
   await page.goto("/en-US", { waitUntil: "networkidle" });
 

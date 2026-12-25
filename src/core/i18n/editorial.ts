@@ -1378,13 +1378,13 @@ export const EDITORIAL_EN: Record<string, string> = {
   "michelangelo.achievement.2":
     "In his seventies, decades into an established reputation as a painter and sculptor, he took on the role of chief architect for St. Peter's Basilica and fundamentally redesigned its structural plan, including the dome — a late-career shift into a substantially different discipline rather than remaining within his already-mastered domains.",
   "michelangelo.moment.1":
-    "Giorgio Vasari's biography — written and revised while Michelangelo was alive, with his direct knowledge — documents that during intensive periods of work, including the Sistine ceiling commission, he sometimes slept in his clothes and boots for extended periods without undressing, so as not to interrupt the work.",
+    "Giorgio Vasari, who knew him, records Michelangelo saying that in his youth he often slept in his clothes: worn out by work, he saw no point in taking them off only to put them on again.",
   "michelangelo.moment.2":
-    "Vasari's biography also documents Michelangelo repeatedly abandoning and restarting major commissions — including more than one Pietà and tomb sculpture — reworking them to standards only he judged sufficient, rather than delivering a version he considered less than complete.",
+    "Late in life Michelangelo broke up a marble Pietà he had been carving. Vasari offers two reasons: the stone was hard and flawed, or the artist was never satisfied with his own work. When he found an error in a block, Vasari adds, he would set it aside and begin another.",
   "michelangelo.turning_point.1":
     "In 1506, after a dispute with Pope Julius II over payment for the pope's own tomb commission, Michelangelo fled Rome without permission — an extraordinarily risky act for the era against the most powerful patron in it — and returned only after direct negotiation restored the relationship.",
   "michelangelo.interpretation.moment.2":
-    "This is the specific, named documented pattern behind the profile's perfectionism score, not a general reputation inferred after the fact.",
+    "Vasari leaves both explanations open. The habit of starting again is what this profile's perfectionism score draws on.",
   "michelangelo.interpretation.turning_point.1":
     "Confronting the era's most powerful patron directly, rather than accepting the dispute quietly, is consistent with the profile's risk tolerance and need for autonomy scores.",
 
@@ -19580,13 +19580,13 @@ export const EDITORIAL_KO: Record<string, string> = {
   "michelangelo.achievement.2":
     "화가이자 조각가로서의 명성이 확고히 자리 잡은 지 수십 년이 지난 70대에, 그는 성 베드로 대성당의 수석 건축가 역할을 맡아 돔을 포함한 구조 설계를 근본적으로 다시 그렸다 — 이미 숙달한 분야에 머무르지 않고 만년에 상당히 다른 분야로 옮겨 간 사례다.",
   "michelangelo.moment.1":
-    "미켈란젤로가 살아 있을 때 그의 직접적인 검토를 거쳐 집필되고 개정된 조르조 바사리의 전기에 따르면, 시스티나 천장화 작업을 포함한 집중적인 작업 기간 동안 그는 작업을 중단하지 않으려고 옷과 장화를 신은 채로 오랫동안 잠들곤 했다.",
+    "그를 잘 알았던 조르조 바사리는 미켈란젤로에게 직접 들은 이야기를 이렇게 전한다. 젊은 시절 그는 일에 지친 데다 벗었다가 다시 입기도 번거로워, 옷을 입은 채 잠드는 일이 잦았다.",
   "michelangelo.moment.2":
-    "바사리의 전기는 또한 미켈란젤로가 주요 의뢰작 — 두 점 이상의 피에타와 무덤 조각을 포함해 — 을 거듭 중단하고 다시 시작하며, 자신이 판단하기에 미흡하다고 여긴 결과물을 내놓기보다 오직 스스로 납득할 수 있는 수준에 이를 때까지 다시 손보았다는 사실을 기록하고 있다.",
+    "만년의 미켈란젤로는 직접 깎아 오던 대리석 피에타를 부수어 버렸다. 바사리는 두 가지 이유를 든다. 돌이 단단하고 흠이 많았거나, 그가 자기 작품에 결코 만족하지 못했기 때문이라는 것이다. 바사리는 그가 돌에서 작은 잘못이라도 발견하면 그것을 밀어 두고 다른 돌로 새로 시작했다고도 적었다.",
   "michelangelo.turning_point.1":
     "1506년, 교황 율리우스 2세의 무덤 조성 의뢰에 대한 대금 지급을 둘러싼 분쟁 끝에 미켈란젤로는 허락 없이 로마를 떠났다 — 그 시대 최고 권력자를 상대로 한 극도로 위험한 행동이었다 — 그리고 직접적인 협상을 거친 뒤에야 관계를 회복하고 돌아왔다.",
   "michelangelo.interpretation.moment.2":
-    "이는 프로필의 완벽주의 점수를 뒷받침하는, 사후에 추정된 일반적 평판이 아니라 구체적으로 이름 붙여진 기록된 패턴이다.",
+    "바사리는 두 설명을 모두 열어 둔다. 이 프로필의 완벽주의 점수가 근거로 삼는 것은 다시 시작하는 그 습관이다.",
   "michelangelo.interpretation.turning_point.1":
     "분쟁을 조용히 받아들이는 대신 그 시대 최고 권력자와 직접 맞선 것은 프로필의 위험 감수 및 자율성 욕구 점수와 부합한다.",
 

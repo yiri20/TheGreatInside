@@ -163,6 +163,7 @@ export const en = {
     "Profile Match represents similarity across the traits measured by The Great Inside. It is not a psychological diagnosis or a prediction of future success.",
   "result.greatness.explainer":
     "Greatness Potential is an entertainment-oriented profile score based on patterns found across the people in The Great Inside. It is not a prediction of future success.",
+  "result.greatness.short": "For fun and reflection. It does not predict success.",
   "result.greatness.how":
     "This score measures how your trait pattern aligns with multiple achievement patterns found among the people in The Great Inside.",
   "result.match.how":
@@ -1905,7 +1906,10 @@ export const en = {
   "results.others.explore": "Explore all {count} matches",
   "results.growth.heading": "Take one thing with you",
   "results.growth.intro": "Pick a theme to try. A score is a place on a scale, not a fault to fix.",
-  "results.deep_sample": "Read a longer sample report",
+  "results.deep_sample": "Read a sample report",
+  "results.deep.heading": "Read further",
+  "results.deep.body": "Ten chapters on your pattern, the lives near yours and your opposite. Free during our beta.",
+  "results.deep.open": "Open my Deep Inside report",
   "results.growth.try": "Try this for two weeks:",
   /* growth themes and historical mentors */
   "growth.eyebrow": "Growth theme",

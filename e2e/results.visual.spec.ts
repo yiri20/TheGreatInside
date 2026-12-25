@@ -268,7 +268,7 @@ test("folded parts open with the keyboard and hold their content", async ({ page
     expect((await fold.locator("> summary").boundingBox())!.height).toBeGreaterThanOrEqual(44);
   }
   // All 34 traits stay available.
-  await expect(folds.first().locator("[role=progressbar]")).toHaveCount(34);
+  await expect(folds.filter({ hasText: "All Traits" }).first().locator("[role=progressbar]")).toHaveCount(34);
 });
 
 test("invalid/missing token still renders the explicit invalid state, not a crash (en-US)", async ({ page }) => {

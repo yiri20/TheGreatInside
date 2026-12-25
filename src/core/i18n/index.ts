@@ -21,10 +21,29 @@ const BUNDLES: Record<Locale, Partial<Record<MessageKey, string>>> = {
 export type Interpolations = Record<string, string | number>;
 
 export function t(locale: Locale, key: MessageKey, vars: Interpolations = {}): string {
-  const raw = BUNDLES[locale]?.[key] ?? en[key];
-  return raw.replace(/\{(\w+)\}/g, (match, name: string) =>
-    Object.prototype.hasOwnProperty.call(vars, name) ? String(vars[name]) : match,
+  return fill(BUNDLES[locale]?.[key] ?? en[key], vars);
+}
+
+function fill(raw: string, vars: Interpolations): string {
+  return koreanParticles(
+    raw.replace(/\{(\w+)\}/g, (match, name: string) =>
+      Object.prototype.hasOwnProperty.call(vars, name) ? String(vars[name]) : match,
+    ),
   );
+}
+
+/**
+ * Korean templates write both forms of a particle after a name ("{person}이(가)")
+ * because the right one depends on the name's last sound. Once the name is in
+ * place and ends in Hangul, the right form is known. After any other script the
+ * reading is not, so both forms stay.
+ */
+export function koreanParticles(text: string): string {
+  return text.replace(/([가-힣])(이\(가\)|은\(는\)|을\(를\)|와\(과\))/g, (_, last: string, both: string) => {
+    const endsInConsonant = (last.charCodeAt(0) - 0xac00) % 28 !== 0;
+    // "와(과)" lists the form after a vowel first; the other three do not.
+    return last + (endsInConsonant === (both[0] !== "와") ? both[0] : both[2]);
+  });
 }
 
 /**
@@ -43,10 +62,7 @@ export function tOptional(
   vars: Interpolations = {},
 ): string | undefined {
   const raw = BUNDLES[locale]?.[key as MessageKey] ?? en[key as MessageKey];
-  if (raw === undefined) return undefined;
-  return raw.replace(/\{(\w+)\}/g, (match, name: string) =>
-    Object.prototype.hasOwnProperty.call(vars, name) ? String(vars[name]) : match,
-  );
+  return raw === undefined ? undefined : fill(raw, vars);
 }
 
 /** Keys a locale still falls back to English for. Surfaced in the admin UI. */

@@ -924,7 +924,8 @@ fieldset.tgi-likert {
 @media (max-width: 640px) {
   .tgi-likert__options { gap: var(--tgi-space-1); }
   .tgi-likert__label { width: 2.25rem; height: 2.25rem; }
-  .tgi-likert__input { inset: -0.125rem; width: auto; height: auto; }
+  /* A stated size: Safari keeps a radio at 12px when width is `auto`. */
+  .tgi-likert__input { inset: -0.125rem; width: calc(100% + 0.25rem); height: calc(100% + 0.25rem); appearance: none; }
 }
 
 .tgi-quiz-progress { display: flex; flex-direction: column; gap: var(--tgi-space-2); }
@@ -993,6 +994,18 @@ details > summary > .tgi-text {
 .tgi-shared-notice {
   margin-bottom: var(--tgi-space-6);
 }
+.tgi-shared-notice[hidden] {
+  display: none;
+}
+.tgi-shared-notice__row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--tgi-space-3) var(--tgi-space-5);
+}
+.tgi-shared-notice__row > .tgi-text { flex: 0 1 38rem; }
+.tgi-shared-notice__row > .tgi-button { flex: none; }
 
 /* Their Stack would stretch the button and centre its label. */
 .tgi-directory-result-link,
@@ -1590,7 +1603,8 @@ details > summary > .tgi-text {
    sized by content, and min-width:0 is what lets the name/heading wrap
    properly instead of forcing the row wider than its container. */
 .tgi-identity-hero__info {
-  flex: 1 1 16rem;
+  /* Small enough for a name beside an 8rem portrait on a phone. */
+  flex: 1 1 11rem;
   min-width: 0;
 }
 
@@ -1910,6 +1924,34 @@ details > summary > .tgi-text {
   line-height: var(--tgi-leading-snug);
   max-width: 28em;
 }
+/* The person comes first: a portrait large enough to meet someone in. One crop
+   for every picture keeps the page still while it loads. */
+.tgi-match .tgi-identity-hero { gap: var(--tgi-space-4); align-items: end; }
+.tgi-match .tgi-identity-hero__portrait { width: 9rem; }
+.tgi-match .tgi-identity-hero__info { flex-basis: 9.5rem; }
+.tgi-match .tgi-identity-hero__info .tgi-person-name { overflow-wrap: anywhere; }
+.tgi-match .tgi-identity-hero__img {
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+  object-position: 50% 15%;
+  box-shadow: var(--tgi-shadow-raised);
+}
+@media (min-width: 768px) {
+  .tgi-match .tgi-identity-hero { gap: var(--tgi-space-5); }
+  .tgi-match .tgi-identity-hero__portrait { width: 13rem; }
+}
+@media (min-width: 1280px) {
+  .tgi-match .tgi-identity-hero__portrait { width: 15rem; }
+}
+.tgi-deep-cta {
+  padding: var(--tgi-space-5) var(--tgi-space-4);
+  background: var(--tgi-accent-soft);
+  border-radius: var(--tgi-radius-lg);
+}
+@media (min-width: 768px) {
+  .tgi-deep-cta { padding: var(--tgi-space-6); }
+}
+:lang(ko) .tgi-deep-cta .tgi-text { word-break: keep-all; }
 :lang(ko) .tgi-match__reason { word-break: keep-all; line-height: 1.5; }
 :lang(ko) .tgi-moment__text { word-break: keep-all; }
 @media (min-width: 1024px) {
@@ -2065,6 +2107,33 @@ details > summary > .tgi-text {
   border: var(--tgi-border-width) solid var(--tgi-rule);
   border-radius: var(--tgi-radius-md);
 }
+.tgi-report__faces {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: var(--tgi-space-3);
+  max-width: 30rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  font-family: var(--tgi-font-display);
+  font-size: var(--tgi-text-sm);
+  line-height: var(--tgi-leading-snug);
+}
+.tgi-report__faces img, .tgi-report__faces span {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  aspect-ratio: 4 / 5;
+  margin-bottom: var(--tgi-space-2);
+  object-fit: cover;
+  object-position: 50% 15%;
+  border-radius: var(--tgi-radius-md);
+  background: var(--tgi-surface-sunken);
+  color: var(--tgi-ink-muted);
+  font-size: var(--tgi-text-xl);
+}
+:lang(ko) .tgi-report__faces { word-break: keep-all; }
 .tgi-report__contents ol { margin: var(--tgi-space-3) 0 0; padding-inline-start: var(--tgi-space-5); }
 .tgi-report__contents a { display: inline-block; padding-block: var(--tgi-space-2); }
 .tgi-report__tables { display: grid; gap: var(--tgi-space-5); }
@@ -2086,6 +2155,9 @@ details > summary > .tgi-text {
 
 @media print {
   @page { margin: 18mm 16mm; }
+  /* Page numbers, in browsers that can print them. */
+  @page report { @bottom-center { content: counter(page); font-size: 9pt; } }
+  .tgi-report { page: report; }
   .tgi-root { background: none; }
   .tgi-root:has(.tgi-report) > :not(main) { display: none; }
   .tgi-report__screen { display: none; }
@@ -2096,6 +2168,7 @@ details > summary > .tgi-text {
   .tgi-report__body { margin-top: var(--tgi-space-4); }
   .tgi-report__body > * { margin-block: 0 var(--tgi-space-4); }
   .tgi-report__body > .tgi-report__heading { margin-top: var(--tgi-space-5); }
+  .tgi-report__faces { max-width: 9cm; }
   .tgi-report__tables { grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: var(--tgi-space-6); }
   .tgi-report a { color: inherit; text-decoration: none; }
   .tgi-report__sources a[href^="http"]::after { content: " (" attr(href) ")"; }

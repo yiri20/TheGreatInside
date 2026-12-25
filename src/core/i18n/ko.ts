@@ -186,10 +186,11 @@ export const ko: Partial<Record<MessageKey, string>> & Partial<Record<PersonName
     "프로필 일치도는 The Great Inside가 측정하는 특성들에서의 유사도를 나타냅니다. 심리 진단이나 미래의 성공에 대한 예측이 아닙니다.",
   "result.greatness.explainer":
     "Greatness Potential은 The Great Inside의 인물 데이터에서 나타난 패턴을 바탕으로 만든 참고용 프로필 점수입니다. 미래의 성공 가능성을 예측하는 지표는 아닙니다.",
+  "result.greatness.short": "재미와 자기 성찰을 위한 점수이며, 성공을 예측하지 않습니다.",
   "result.greatness.how":
     "이 점수는 당신의 특성 패턴이 이곳의 인물들에게서 나타나는 여러 성취 패턴들과 얼마나 가깝게 정렬되는지를 나타냅니다.",
   "result.match.how":
-    "설문으로 산출된 당신의 특성 프로필을, 데이터베이스의 각 인물에게 동일한 기준으로 부여된 특성과 비교합니다. 근거가 더 확실한 특성일수록 비중이 커집니다.",
+    "퀴즈로 산출된 당신의 특성 프로필을, 데이터베이스의 각 인물에게 동일한 기준으로 부여된 특성과 비교합니다. 근거가 더 확실한 특성일수록 비중이 커집니다.",
   "result.confidence.explainer":
     "이 프로필은 기록된 전기적 근거와 구조화된 해석을 바탕으로 작성되었으며, 본인이 직접 수행한 심리 검사 결과가 아닙니다.",
   "result.opposite.framing":
@@ -308,8 +309,8 @@ export const ko: Partial<Record<MessageKey, string>> & Partial<Record<PersonName
 
   "results.invalid.title": "결과를 불러올 수 없습니다",
   "results.invalid.body":
-    "링크가 불완전하거나, 이전 버전의 설문으로 생성된 결과일 수 있습니다. 최신 결과를 보려면 설문을 다시 진행해 주세요.",
-  "results.invalid.cta": "설문 시작하기",
+    "링크가 불완전하거나, 이전 버전의 퀴즈로 생성된 결과일 수 있습니다. 최신 결과를 보려면 퀴즈를 다시 풀어 주세요.",
+  "results.invalid.cta": "퀴즈 시작하기",
 
   "results.section.trait_profile": "특성 프로필",
   "results.section.trait_profile.intro":
@@ -338,7 +339,7 @@ export const ko: Partial<Record<MessageKey, string>> & Partial<Record<PersonName
   "results.section.comparison": "{person}와(과)의 비교",
 
   "results.comparison.user_higher": "당신이 더 높은 지점",
-  "results.comparison.person_higher": "{person}이(가) 더 높은 지점",
+  "results.comparison.person_higher": "{person}이(가) 더 높은 점",
 
   "results.unexpected.none.title": "이번엔 의외의 인물이 없습니다",
   // PHASE 8K fix: same "기능의 누락이 아니라" QA-language issue as
@@ -360,7 +361,7 @@ export const ko: Partial<Record<MessageKey, string>> & Partial<Record<PersonName
 
   "results.cta.view_profile": "프로필 보기",
   "results.cta.full_comparison": "전체 비교 보기",
-  "results.cta.retake": "설문 다시 하기",
+  "results.cta.retake": "퀴즈 다시 하기",
 
   /* ---------------------------------- Phase 10C: save-to-account + history */
   "results.save_cta.title": "결과를 저장해두세요",
@@ -369,15 +370,15 @@ export const ko: Partial<Record<MessageKey, string>> & Partial<Record<PersonName
   "results.save_cta.saved": "계정에 저장되었습니다.",
   "results.return_link": "마지막으로 본 결과로 돌아가기",
   "results.shared_notice.body":
-    "링크로 열어 본 결과입니다. 본인의 결과가 아니라면, 이 페이지의 '나'와 '당신'은 설문에 답한 사람을 뜻합니다.",
-  "results.shared_notice.cta": "나도 설문 해보기",
+    "링크로 열어 본 결과입니다. 본인의 결과가 아니라면, 이 페이지의 '나'와 '당신'은 퀴즈에 답한 사람을 뜻합니다.",
+  "results.shared_notice.cta": "나도 퀴즈 풀어 보기",
 
   "account.title": "저장된 결과",
   "account.signed_out.title": "로그인하면 저장된 결과를 볼 수 있어요",
   "account.signed_out.body": "로그인하면 저장해 둔 결과가 이곳에 나타납니다.",
   "account.signed_out.action": "Google로 로그인하기",
   "account.empty.title": "아직 저장된 결과가 없어요",
-  "account.empty.body": "설문을 완료하고 로그인하면 첫 결과가 이곳에 저장됩니다.",
+  "account.empty.body": "퀴즈를 완료하고 로그인하면 첫 결과가 이곳에 저장됩니다.",
   "account.list.completed_at": "{date} 완료",
   "account.list.view": "보기",
   "account.list.unavailable": "초기 결과라 다시 볼 수 없어요",
@@ -393,8 +394,8 @@ export const ko: Partial<Record<MessageKey, string>> & Partial<Record<PersonName
   "account.results.not_found.body": "다른 계정의 결과이거나, 링크가 올바르지 않을 수 있습니다.",
   "account.results.unavailable.title": "이 저장된 결과는 볼 수 없어요",
   "account.results.unavailable.body":
-    "이 결과는 전체 스냅샷을 저장하기 전에 저장되어 원래 그대로 다시 볼 수 없습니다. 최신 결과를 보려면 설문을 다시 진행해 주세요.",
-  "account.results.cta.retake": "설문 다시 하기",
+    "이 결과는 전체 스냅샷을 저장하기 전에 저장되어 원래 그대로 다시 볼 수 없습니다. 최신 결과를 보려면 퀴즈를 다시 진행해 주세요.",
+  "account.results.cta.retake": "퀴즈 다시 하기",
 
   // Phase 10C 프로덕션 E2E에서 발견/수정: 로그아웃 직후 등 로그인하지 않은
   // 상태에서는 이 문구를 보여줘야 함 — account.results.not_found.*는
@@ -409,7 +410,7 @@ export const ko: Partial<Record<MessageKey, string>> & Partial<Record<PersonName
     "이 결과는 지금의 저장 방식이 도입되기 전에 완료된 것이라, 그때와 완전히 동일하게 재현된다고 보장할 수 없습니다. 다만 결과가 덮어써지거나 삭제되지는 않았습니다.",
 
   "compare.cta.has_result": "이 인물과 나 비교하기",
-  "compare.cta.no_result": "설문하고 비교하기",
+  "compare.cta.no_result": "퀴즈 풀고 비교하기",
   "compare.cta.from_results": "{person}와(과) 비교하기",
 
   "compare.hero.eyebrow": "나 × {person}",
@@ -485,9 +486,9 @@ export const ko: Partial<Record<MessageKey, string>> & Partial<Record<PersonName
   "compare.switch.placeholder": "비교할 다른 인물 검색",
   "compare.switch.empty": "검색 결과와 일치하는 인물이 없습니다.",
 
-  "compare.invalid.title": "{person}와(과) 나를 비교하려면 설문을 진행하세요",
-  "compare.invalid.body": "먼저 결과가 필요합니다 — 설문은 약 10–15분 걸립니다.",
-  "compare.invalid.cta": "설문 시작하기",
+  "compare.invalid.title": "{person}와(과) 나를 비교하려면 먼저 퀴즈를 풀어 주세요",
+  "compare.invalid.body": "먼저 결과가 필요합니다 — 퀴즈는 약 10–15분 걸립니다.",
+  "compare.invalid.cta": "퀴즈 시작하기",
 
   "error.not_found.title": "페이지를 찾을 수 없습니다",
   "error.not_found.body": "주소가 잘못 입력되었거나 페이지가 이동했을 수 있습니다.",
@@ -517,7 +518,7 @@ export const ko: Partial<Record<MessageKey, string>> & Partial<Record<PersonName
   "quiz.intro.title": "솔직한 답변이면 충분합니다",
   "quiz.intro.body":
     "생각하는 방식, 만드는 방식, 일하는 방식, 좌절에 대처하는 방식, 사람을 대하는 방식, 주변 세상의 변화를 감지하고 행동하는 방식, 그리고 무엇이 당신을 움직이는지에 대한 질문입니다. 처음 떠오르는 대로 답해주세요 — 정답은 없으며, 어떤 선택도 좋고 나쁨으로 평가되지 않습니다.",
-  "quiz.intro.privacy": "설문을 하는 동안 답변은 이 브라우저에만 저장됩니다. 결과 링크에는 답변이 담겨 있어, 링크를 가진 사람은 누구나 결과를 볼 수 있습니다. 로그인한 상태라면 결과가 계정에도 저장됩니다.",
+  "quiz.intro.privacy": "퀴즈를 푸는 동안 답변은 이 브라우저에만 저장됩니다. 결과 링크에는 답변이 담겨 있어, 링크를 가진 사람은 누구나 결과를 볼 수 있습니다. 로그인한 상태라면 결과가 계정에도 저장됩니다.",
   "quiz.intro.start": "시작하기",
   "quiz.intro.meta": "{count}문항 · 약 10–15분 · 로그인 필요 없음",
   // Interest-area viewing preference (optional, defaults to "all") — never
@@ -527,7 +528,7 @@ export const ko: Partial<Record<MessageKey, string>> & Partial<Record<PersonName
     "관심 분야를 선택하면 그 분야에서 가장 닮은 인물을 먼저 보여드려요. 전체 결과도 함께 볼 수 있어요.",
   "quiz.intro.interest_all": "전체에서 찾기",
 
-  "quiz.progress.label": "설문 진행률",
+  "quiz.progress.label": "퀴즈 진행률",
   "quiz.progress": "{total}문항 중 {current}번째",
   "quiz.progress.range": "{total}문항 중 {from}–{to}번째",
   "quiz.progress.section": "{sectionTotal}개 섹션 중 {index}번째 · {name}",
@@ -544,9 +545,9 @@ export const ko: Partial<Record<MessageKey, string>> & Partial<Record<PersonName
   "quiz.resume.continue": "이어서 하기",
   "quiz.resume.restart": "처음부터 다시",
 
-  "quiz.stale.title": "지난 방문 이후 설문이 변경되었습니다",
+  "quiz.stale.title": "지난 방문 이후 퀴즈가 변경되었습니다",
   "quiz.stale.body": "정확한 결과를 위해 다시 시작해 주세요 — 몇 분이면 충분합니다.",
-  "quiz.stale.restart": "최신 설문 시작하기",
+  "quiz.stale.restart": "최신 퀴즈 시작하기",
 
   "quiz.section.s1_thinking": "생각하는 방식",
   "quiz.section.s2_ideas": "아이디어와 만들기",
@@ -724,7 +725,7 @@ export const ko: Partial<Record<MessageKey, string>> & Partial<Record<PersonName
   "people.directory.title": "역사 속 인물 찾아보기",
   "people.directory.intro": "시대와 지역, 직업 분야, 성격 특성별로 살펴볼 수 있어요.",
   "people.directory.matching_note":
-    "설문 매칭은 이 가운데 기록된 근거가 충분한 인물만을 대상으로 해요. 다른 인물의 프로필도 모두 살펴볼 수 있어요.",
+    "퀴즈 매칭은 이 가운데 기록된 근거가 충분한 인물만을 대상으로 해요. 다른 인물의 프로필도 모두 살펴볼 수 있어요.",
   "people.directory.search_placeholder": "이름 또는 직업으로 검색",
   "people.directory.era_label": "시대",
   "people.directory.region_label": "지역",
@@ -2788,7 +2789,7 @@ export const ko: Partial<Record<MessageKey, string>> & Partial<Record<PersonName
   "share.card.heading": "나와 가장 닮은 인물",
   "share.card.heading_area": "{category}에서 나와 가장 닮은 인물",
   "share.card.both": "두 사람 모두 {phrase}.",
-  "share.card.ordinary": "크게 닮은 한 가지보다, 조금씩 닮은 여러 가지.",
+  "share.card.ordinary": "한 가지가 아니라 여러 가지가 조금씩 닮았습니다.",
   "share.card.match": "프로필 일치도 {match}",
   "share.card.portrait_credit": "초상: 퍼블릭 도메인, {source}",
   "share.card.size": "크기",
@@ -2819,20 +2820,23 @@ export const ko: Partial<Record<MessageKey, string>> & Partial<Record<PersonName
   "story.both": "두 사람 모두 {phrase}.",
   "story.you": "당신은 {phrase}.",
   "story.lead.moment": "당신의 프로필에서 눈에 띄는 특성입니다.",
-  "story.lead.none": "당신의 프로필에서 눈에 띄는 특성입니다. 아직 이 특성과 연결된 {person}의 순간은 출처와 함께 정리되지 않았습니다.",
+  "story.lead.none": "당신의 프로필에서 눈에 띄는 특성입니다. 이 특성을 보여 주는 {person}의 이야기는 아직 출처와 함께 정리되지 않았습니다.",
   "story.lead.ordinary": "한 가지 특성만으로 설명되는 결과는 아닙니다. 작은 공통점이 여럿 모였고, 그중 {trait} 점수가 가장 가깝습니다.",
-  "story.no_moment": "아직 이 특성과 연결된 순간이 정리되지 않았습니다.",
+  "story.no_moment": "이 특성을 보여 주는 이야기는 아직 정리되지 않았습니다.",
   "story.near_tie": "똑같이 가까운 인물:",
   "results.share.heading": "나와 {person}의 닮은 점",
   "results.share.intro": "당신의 프로필에서 눈에 띄고, 두 사람의 점수도 가까운 특성입니다.",
   "results.differ.heading": "서로 다른 점",
-  "results.differ.opposite": "여기에서 당신과 가장 다른 인물은 {person}입니다.",
+  "results.differ.opposite": "비교한 인물 가운데 당신과 가장 다른 사람은 {person}입니다.",
   "results.pattern.heading": "나의 성향",
   "results.others.heading": "가까운 다른 인물",
   "results.others.explore": "{count}명 모두 살펴보기",
   "results.growth.heading": "하나만 골라 해 보기",
   "results.growth.intro": "해 보고 싶은 주제를 하나 골라 보세요. 점수는 척도에서의 위치일 뿐, 고쳐야 할 결점이 아닙니다.",
-  "results.deep_sample": "긴 견본 보고서 읽어 보기",
+  "results.deep_sample": "예시 보고서 읽어 보기",
+  "results.deep.heading": "더 자세히 읽어 보기",
+  "results.deep.body": "나의 성향과 나와 가까운 삶, 나와 가장 다른 사람까지 열 개의 장으로 읽어 봅니다. 베타 기간 동안 무료입니다.",
+  "results.deep.open": "내 Deep Inside 보고서 열기",
   "results.growth.try": "2주 동안 해 보세요:",
   /* growth themes and historical mentors */
   "growth.eyebrow": "성장 주제",

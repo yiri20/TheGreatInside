@@ -445,6 +445,7 @@ export function buildDeepReport(
   const short: Block[] = [
     ...(meetsDepth ? [] : [{ type: "text", tone: "notice", text: say("depth.short") } as Block]),
     { type: "text", tone: "lead", text: say("short.closest", { person: nameOf(closest.person), match: percent(closest) }) },
+    ...(results.ranked[0]!.person.isLiving ? [{ type: "text", tone: "muted", text: say("short.living") } as Block] : []),
     { type: "text", text: lead ? say("short.shared", { phrase: phrase(lead.attributeId) }) : say("short.shared_none") },
     { type: "text", text: say("short.stands_out", { first: phrase(first!), second: phrase(second!) }) },
     { type: "text", text: tension ? say("short.tension", { first: phrase(tension.a), second: phrase(tension.b) }) : say("short.no_tension") },

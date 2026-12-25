@@ -193,6 +193,7 @@ test.describe("Results: category-first display, global always honest", () => {
 test.describe("Results: scope switcher (no quiz retake)", () => {
   test("switching category preserves the exact r token and changes only scope (en-US)", async ({ page }) => {
     await page.goto(resultsUrl("en-US"), { waitUntil: "networkidle" });
+    await page.locator("summary", { hasText: "Explore by area" }).click();
     await page.getByRole("link", { name: "Leadership & Society" }).click();
     await page.waitForURL(/scope=leadership_society/);
     expect(page.url()).toContain(`r=${encodeURIComponent(SYNTHETIC_TOKEN)}`);

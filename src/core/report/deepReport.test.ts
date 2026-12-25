@@ -5,6 +5,7 @@ import { deepTraitText } from "../i18n/deepInsideTraits.js";
 import { QUIZ } from "../quiz/bank.js";
 import { scoreQuiz } from "../quiz/scoring.js";
 import { decodeResultToken } from "../quiz/serialize.js";
+import { computeResultView } from "../results/resultView.js";
 import { portraitMayBeShared } from "../sharing/shareCard.js";
 import { DEEP_INSIDE_SAMPLE_ANSWERS } from "../../data/deepInsideSample.js";
 import { GROWTH_THEMES } from "../../data/mentors.js";
@@ -58,6 +59,16 @@ describe("Deep Inside: what the report promises", () => {
 
   it("writes about no living person", () => {
     for (const r of reports) expect(r.people.filter((p) => p.isLiving)).toEqual([]);
+  });
+
+  it("says so when the closest match of all is a living person it leaves out", () => {
+    let seen = 0;
+    SEEDS.forEach((seed, i) => {
+      const living = computeResultView(simulateQuizProfile(seed), SEED_PEOPLE).results.ranked[0]!.person.isLiving;
+      expect(ofType(reports[i]!, "text").some((b) => b.text === DEEP_TEXT["en-US"]["short.living"]), String(seed)).toBe(living);
+      if (living) seen++;
+    });
+    expect(seen).toBeGreaterThan(0);
   });
 
   it("offers three mentors with three different plans", () => {

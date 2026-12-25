@@ -3,8 +3,8 @@ import { DEEP_INSIDE_SAMPLE_ANSWERS } from "../src/data/deepInsideSample";
 import { assertNoHorizontalOverflow, captureConsole } from "./utils/visualChecks";
 
 const T = {
-  "en-US": { sample: "This is a sample", sale: "Nothing on this page is for sale", link: "Read a longer sample report" },
-  "ko-KR": { sample: "이 보고서는 견본입니다", sale: "이 페이지에서 파는 것은 없고", link: "긴 견본 보고서 읽어 보기" },
+  "en-US": { sample: "This is a sample", sale: "Nothing on this page is for sale", link: "Read a sample report" },
+  "ko-KR": { sample: "이 보고서는 예시입니다", sale: "이 페이지에서 파는 것은 없고", link: "예시 보고서 읽어 보기" },
 } as const;
 
 for (const locale of ["en-US", "ko-KR"] as const) {
@@ -69,7 +69,7 @@ for (const locale of ["en-US", "ko-KR"] as const) {
   test(`prints the report without the website around it (${locale})`, async ({ page }) => {
     await page.addInitScript(() => (window.print = () => ((window as unknown as { __printed: boolean }).__printed = true)));
     await page.goto(url);
-    await page.locator(".tgi-report__screen button").first().click();
+    await page.locator("main button").click();
     await expect.poll(() => page.evaluate(() => (window as unknown as { __printed?: boolean }).__printed)).toBe(true);
     // Portraits far down the page are fetched before the print window opens.
     expect(await page.locator("main img").evaluateAll((is) => is.every((i) => (i as HTMLImageElement).naturalWidth > 0))).toBe(true);

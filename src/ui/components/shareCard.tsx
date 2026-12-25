@@ -167,6 +167,9 @@ export function ShareCardButton({
         onClick={() => {
           setFeedback("");
           setOpen(true);
+          // Safari does not focus a button when it is pressed, so closing would
+          // have nowhere to return to.
+          (dialog.current?.previousElementSibling as HTMLElement | null | undefined)?.focus();
           dialog.current?.showModal();
         }}
       >

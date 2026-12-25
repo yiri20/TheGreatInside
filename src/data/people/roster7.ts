@@ -577,7 +577,7 @@ const seeds: PersonSeed[] = [
       licenseUrl: "https://commons.wikimedia.org/wiki/File:Michelangelo-Buonarroti1.jpg",
       attribution: "Jacopino del Conte, c.1535, Casa Buonarroti, Florence — painted from life",
     },
-    sources: [{ id: "src_michelangelo_wikipedia", kind: "wikipedia", title: "Michelangelo", url: "https://en.wikipedia.org/wiki/Michelangelo" }, { id: "src_michelangelo_vasari", kind: "biography", title: "Giorgio Vasari, Lives of the Most Excellent Painters, Sculptors, and Architects (1550/1568) -- the only artist Vasari included while still alive, the longest biography in the collection" }],
+    sources: [{ id: "src_michelangelo_wikipedia", kind: "wikipedia", title: "Michelangelo", url: "https://en.wikipedia.org/wiki/Michelangelo" }, { id: "src_michelangelo_vasari", kind: "biography", title: "Giorgio Vasari, Lives of the Most Excellent Painters, Sculptors, and Architects (1550/1568) -- the only artist Vasari included while still alive, the longest biography in the collection", url: "https://www.gutenberg.org/ebooks/32362" }],
     rows: {
       // Vasari's biography (written and revised while Michelangelo was alive, with his direct knowledge) documents repeated, extensive reworking of major commissions -- e.g. abandoning and restarting multiple Pieta and tomb sculptures -- to standards he alone judged sufficient.
       perfectionism: [92, 0.7, "d", "A"],

@@ -42,7 +42,7 @@ const CONTACT_EMAIL = "thegreatinside.web@gmail.com";
 export const PRIVACY_POLICY: Record<"en-US" | "ko-KR", LegalDocument> = {
   "en-US": {
     title: "Privacy Policy",
-    lastUpdated: "Last updated: December 24, 2026",
+    lastUpdated: "Last updated: December 25, 2026",
     intro: [
       `The Great Inside ("the site," "we," "us") is a small, independent project that lets you take a quiz and compare your answers to historical and contemporary people using a deterministic algorithm — no AI generates your results. This page explains, in plain language, what information the site actually collects, stores, and shares, based on how the product works today.`,
       `Questions about this policy, or a request about your data: ${CONTACT_EMAIL}`,
@@ -89,7 +89,7 @@ export const PRIVACY_POLICY: Record<"en-US" | "ko-KR", LegalDocument> = {
         paragraphs: [
           "The Great Inside uses a small number of cookies and browser-storage entries, none for advertising or cross-site tracking:",
           "A cookie remembering your language preference (English or Korean), kept for about a year. A short-lived cookie (a few minutes) used only during the Google sign-in process, holding the address of the page you were on so you can return to it afterward. If you sign in, Supabase sets its own session cookies to keep you signed in between visits, governed by Supabase's standard authentication behavior.",
-          "A few browser-storage entries (not cookies) hold your in-progress quiz answers, the token of the last result you viewed, and a short list of results you've completed in this browser, which are saved to your account if you sign in afterward. Unfinished answers stay on your device. A result token leaves your device when you open a results or comparison page, because it is part of the page address, or when the result is saved to your account.",
+          "A few browser-storage entries (not cookies) hold your in-progress quiz answers, the token of the last result you viewed, and a short list of results you've completed in this browser, which are saved to your account if you sign in afterward. Unfinished answers stay on your device. A result token leaves your device when you open a results or comparison page, because it is part of the page address; when you open your own Deep Inside report, which our server builds from it and does not store; or when the result is saved to your account.",
         ],
       },
       {
@@ -125,7 +125,7 @@ export const PRIVACY_POLICY: Record<"en-US" | "ko-KR", LegalDocument> = {
   },
   "ko-KR": {
     title: "개인정보처리방침",
-    lastUpdated: "최종 업데이트: 2026년 12월 24일",
+    lastUpdated: "최종 업데이트: 2026년 12월 25일",
     intro: [
       `The Great Inside("이 사이트", "저희")는 설문에 답하면 결정론적 알고리즘으로 여러분의 답변을 역사 속 인물 및 동시대 인물들과 비교해 주는 작은 독립 프로젝트입니다. 결과를 만드는 과정에는 AI가 사용되지 않습니다. 이 페이지는 현재 서비스가 실제로 어떤 정보를 수집·저장·공유하는지 쉬운 말로 설명합니다.`,
       `이 방침에 대한 문의나 개인정보 관련 요청: ${CONTACT_EMAIL}`,
@@ -172,7 +172,7 @@ export const PRIVACY_POLICY: Record<"en-US" | "ko-KR", LegalDocument> = {
         paragraphs: [
           "The Great Inside는 소수의 쿠키와 브라우저 저장 항목을 사용하며, 광고나 사이트 간 추적 목적은 전혀 없습니다:",
           "언어 설정(한국어/영어)을 약 1년간 기억하는 쿠키. Google 로그인 과정에서만 사용되는 짧은 수명(몇 분)의 쿠키로, 로그인 후 원래 페이지로 돌아갈 수 있도록 보고 있던 페이지의 주소를 담습니다. 로그인하면 Supabase가 자체 세션 쿠키를 설정해 방문 사이에 로그인 상태를 유지합니다 — 이는 Supabase의 표준 인증 방식을 따릅니다.",
-          "몇 가지 브라우저 저장 항목(쿠키 아님)은 진행 중인 설문 답변, 마지막으로 본 결과의 토큰, 이 브라우저에서 완료한 결과의 짧은 목록(이후 로그인하면 계정에 저장됨)을 담고 있습니다. 완료하지 않은 답변은 기기에만 남아 있습니다. 결과 토큰은 결과 페이지나 비교 페이지를 열 때(페이지 주소에 포함되어 있으므로), 또는 결과가 계정에 저장될 때 기기 밖으로 전송됩니다.",
+          "몇 가지 브라우저 저장 항목(쿠키 아님)은 진행 중인 설문 답변, 마지막으로 본 결과의 토큰, 이 브라우저에서 완료한 결과의 짧은 목록(이후 로그인하면 계정에 저장됨)을 담고 있습니다. 완료하지 않은 답변은 기기에만 남아 있습니다. 결과 토큰은 결과 페이지나 비교 페이지를 열 때(페이지 주소에 포함되어 있으므로), 내 Deep Inside 보고서를 열 때(저희 서버가 토큰으로 보고서를 만들며 저장하지 않습니다), 또는 결과가 계정에 저장될 때 기기 밖으로 전송됩니다.",
         ],
       },
       {

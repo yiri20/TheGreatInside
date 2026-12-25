@@ -32,6 +32,16 @@ const nextConfig = {
     },
   },
 
+  // The address of these two pages contains the visitor's answers. Without this,
+  // the browser repeats that address in the Referer header of every request the
+  // page makes to this site. The site's name alone is enough.
+  async headers() {
+    return ["/:locale/results", "/:locale/compare/:slug"].map((source) => ({
+      source,
+      headers: [{ key: "Referrer-Policy", value: "strict-origin" }],
+    }));
+  },
+
   // Stage B: `src/lib/og/font.ts` reads the OG-only Noto Serif KR subset via
   // `readFile(join(process.cwd(), "assets/og/..."))` — a runtime-constructed
   // path, not a static `import`/`require`, so Next's build-time file tracer

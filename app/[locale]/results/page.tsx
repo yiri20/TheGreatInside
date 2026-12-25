@@ -124,6 +124,18 @@ function Moment({ locale, person, story }: { locale: Locale; person: Person; sto
   );
 }
 
+/** A moment waiting a tap away. The first screen has already told one in full. */
+function FoldedMoment({ locale, person, story }: { locale: Locale; person: Person; story: TraitStory }) {
+  return (
+    <details className="tgi-fold">
+      <summary>{t(locale, "story.evidence_label", { person: personDisplayName(locale, person) })}</summary>
+      <div className="tgi-details-body">
+        <Moment locale={locale} person={person} story={story} />
+      </div>
+    </details>
+  );
+}
+
 function StoryBar({ locale, story, name }: { locale: Locale; story: TraitStory; name: string }) {
   return (
     <ComparisonBar
@@ -414,19 +426,11 @@ export default async function ResultsPage({
           <Stack gap={4}>
             <Text tone="secondary">{t(locale, "results.share.intro", { person: closestName })}</Text>
             <div className="tgi-pair">
-              {/* The first page has already told one moment, so this one waits a tap away. */}
               {story.shared.map((s, i) => (
                 <Stack gap={3} key={s.comparison.attributeId}>
                   <StoryBar locale={locale} story={s} name={closestName} />
                   <Text tone="secondary">{storyLine(locale, s)}</Text>
-                  {i === 0 && s.moment ? (
-                    <details className="tgi-fold">
-                      <summary>{t(locale, "story.evidence_label", { person: closestName })}</summary>
-                      <div className="tgi-details-body">
-                        <Moment locale={locale} person={closest.person} story={s} />
-                      </div>
-                    </details>
-                  ) : null}
+                  {i === 0 && s.moment ? <FoldedMoment locale={locale} person={closest.person} story={s} /> : null}
                 </Stack>
               ))}
             </div>
@@ -444,7 +448,11 @@ export default async function ResultsPage({
               <Stack gap={3}>
                 <Heading level={3}>{t(locale, "results.comparison.person_higher", { person: closestName })}</Heading>
                 <StoryBar locale={locale} story={story.personFurther} name={closestName} />
-                <Moment locale={locale} person={closest.person} story={story.personFurther} />
+                {story.personFurther.moment ? (
+                  <FoldedMoment locale={locale} person={closest.person} story={story.personFurther} />
+                ) : (
+                  <Moment locale={locale} person={closest.person} story={story.personFurther} />
+                )}
               </Stack>
             ) : null}
             {story.userFurther ? (
@@ -456,16 +464,16 @@ export default async function ResultsPage({
             ) : null}
           </div>
           {dontCopy ? (
-            <Stack gap={1}>
-              <Heading level={3}>{t(locale, "compare.section.dont_copy")}</Heading>
-              <Text tone="secondary">
+            <details className="tgi-fold">
+              <summary>{t(locale, "compare.section.dont_copy")}</summary>
+              <Text tone="secondary" className="tgi-details-body">
                 {t(locale, (dontCopy.tradeoffKey ?? dontCopy.key) as MessageKey, {
                   trait: dontCopy.attributeId ? attributeName(locale, dontCopy.attributeId) : "",
                   person: closestName,
                   score: Math.round(dontCopy.score ?? 0),
                 })}
               </Text>
-            </Stack>
+            </details>
           ) : null}
           {results.opposite ? (
             <Text tone="muted">
@@ -499,7 +507,7 @@ export default async function ResultsPage({
           <Heading level={3}>{t(locale, "label.greatness_potential")}</Heading>
           <p className="tgi-potential tgi-numeric">{formatPotential(greatness.score)}</p>
           <Text tone="secondary">{t(locale, `greatness.band.${greatness.bandId}` as MessageKey)}</Text>
-          <Text tone="muted">{t(locale, "result.greatness.explainer")}</Text>
+          <Text tone="muted">{t(locale, "result.greatness.short")}</Text>
         </Stack>
         <details className="tgi-fold">
           <summary>{t(locale, "results.trait_profile.all")}</summary>
@@ -547,8 +555,13 @@ export default async function ResultsPage({
               <PersonRow key={match.personId} locale={locale} r={r!} match={match} {...(label ? { label } : {})} />
             ))}
           </div>
-          <InterestScopeSwitcher locale={locale} r={r!} current={interestScope} />
           <div>
+            <details className="tgi-fold" open={interestScope !== "all"}>
+              <summary>{t(locale, "results.interest_switcher_label")}</summary>
+              <div className="tgi-details-body">
+                <InterestScopeSwitcher locale={locale} r={r!} current={interestScope} />
+              </div>
+            </details>
             <details className="tgi-fold">
               <summary>{t(locale, "results.section.category_matches")}</summary>
               <Stack gap={4} className="tgi-details-body">
@@ -703,6 +716,23 @@ export default async function ResultsPage({
           </Fragment>
         ))}
 
+        {/* The links carry no result: the report page reads it from this browser. */}
+        <section className="tgi-deep-cta" aria-labelledby="deep-inside">
+          <Stack gap={3}>
+            <Eyebrow>Deep Inside</Eyebrow>
+            <Heading level={2} id="deep-inside">
+              {t(locale, "results.deep.heading")}
+            </Heading>
+            <Text tone="secondary">{t(locale, "results.deep.body")}</Text>
+            <Cluster gap={3}>
+              <Button href={`/${locale}/deep-inside/mine`}>{t(locale, "results.deep.open")}</Button>
+              <Button variant="quiet" href={`/${locale}/deep-inside`}>
+                {t(locale, "results.deep_sample")}
+              </Button>
+            </Cluster>
+          </Stack>
+        </section>
+
         <details className="tgi-fold">
           <summary>{t(locale, "results.method.toggle")}</summary>
           <Stack gap={3} className="tgi-details-body tgi-measure-stack">
@@ -714,6 +744,9 @@ export default async function ResultsPage({
                 </li>
               ))}
             </Stack>
+            <Text tone="secondary">
+              {t(locale, "result.greatness.explainer")} {t(locale, "result.greatness.how")}
+            </Text>
           </Stack>
         </details>
 
@@ -725,7 +758,6 @@ export default async function ResultsPage({
             {t(locale, "person.back_to_people")}
           </Button>
         </Cluster>
-        <a href={`/${locale}/deep-inside`}>{t(locale, "results.deep_sample")}</a>
       </Stack>
     </main>
   );
