@@ -26,7 +26,9 @@ import { parseInterestScope, selectInterestMatch, type InterestScope } from "@co
 import type { RankedMatch } from "@core/matching/similarity";
 import { toMatchExplorerEntries } from "@core/matching/matchExplorer";
 import { NOINDEX_FOLLOW } from "@lib/seo";
+import { buildShareCard } from "@core/sharing/shareCard";
 import { siteUrl } from "@lib/env";
+import { CANONICAL_HOST } from "@lib/canonicalHost";
 import { readResultToken } from "@lib/results/readResultToken";
 import {
   Button,
@@ -45,6 +47,7 @@ import {
   PersonCard,
   ScoreBar,
   ShareButton,
+  ShareCardButton,
   Stack,
   Text,
   TraitChip,
@@ -143,6 +146,7 @@ function FeaturedMatch({
   match,
   story,
   heading,
+  cardHeading,
   first,
   ties,
   note,
@@ -153,6 +157,8 @@ function FeaturedMatch({
   match: RankedMatch;
   story: MatchStory;
   heading: string;
+  /** The same heading as the visitor would say it, for the picture they can save. */
+  cardHeading: string;
   /** The page's own heading and its Share action belong to the first match only. */
   first: boolean;
   ties: readonly RankedMatch[];
@@ -211,16 +217,40 @@ function FeaturedMatch({
             >
               {t(locale, "results.cta.view_profile")}
             </Button>
-            {first ? (
-              <ShareButton
-                locale={locale}
-                label={t(locale, "share.results.label")}
-                shareTitle={t(locale, "meta.results.title")}
-                url={`${siteUrl()}${resultsUrl(locale, r, scope)}`}
-              />
-            ) : null}
           </Cluster>
-          {first ? <Text tone="muted">{t(locale, "share.disclosure.results")}</Text> : null}
+          {/* Two ways to share, the private one first. The picture's props are
+              the finished card and the public page: never the result token. */}
+          {first ? (
+            <>
+              <div>
+                <ShareCardButton
+                  locale={locale}
+                  content={buildShareCard({
+                    locale,
+                    person,
+                    story,
+                    heading: cardHeading,
+                    occupation: occupationLabel(locale, person.occupationIds[0]),
+                    lifespan: formatLifespan(person.birthYear, person.deathYear, person.isLiving),
+                    match: formatMatch(match.overallMatch),
+                  })}
+                  profileUrl={`${siteUrl()}/${locale}/people/${person.slug}`}
+                  siteHost={CANONICAL_HOST}
+                />
+              </div>
+              <Stack gap={1}>
+                <Text tone="muted">{t(locale, "share.disclosure.results")}</Text>
+                <div>
+                  <ShareButton
+                    locale={locale}
+                    label={t(locale, "share.results.label")}
+                    shareTitle={t(locale, "meta.results.title")}
+                    url={`${siteUrl()}${resultsUrl(locale, r, scope)}`}
+                  />
+                </div>
+              </Stack>
+            </>
+          ) : null}
           {ties.length > 0 ? (
             <Text tone="secondary">
               {t(locale, "story.near_tie")}{" "}
@@ -603,6 +633,7 @@ export default async function ResultsPage({
                 match={areaMatch}
                 story={selectMatchStory(user, areaMatch.person)}
                 heading={t(locale, "results.interest_heading", { category: t(locale, interestCategory.labelKey) })}
+                cardHeading={t(locale, "share.card.heading_area", { category: t(locale, interestCategory.labelKey) })}
                 first
                 ties={[]}
               />
@@ -620,6 +651,7 @@ export default async function ResultsPage({
                     ? t(locale, "results.interest_heading", { category: t(locale, interestCategory.labelKey) })
                     : t(locale, "results.story.heading")
               }
+              cardHeading={t(locale, "share.card.heading")}
               first={!areaMatch}
               ties={nearTies(results.ranked).slice(0, 3)}
               {...(interestIsGlobalClosest ? { note: t(locale, "results.interest_duplicate_note") } : {})}

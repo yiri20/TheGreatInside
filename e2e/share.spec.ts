@@ -83,11 +83,11 @@ const feedback = (page: Page) => page.locator(".tgi-share__feedback");
 test.describe("Results Share", () => {
   for (const locale of ["en-US", "ko-KR"] as const) {
     const url = `/${locale}/results?r=${encodeURIComponent(SYNTHETIC_TOKEN)}`;
-    const label = locale === "en-US" ? "Share result" : "결과 공유";
+    const label = locale === "en-US" ? "Share my full result" : "내 전체 결과 공유";
     const disclosure =
       locale === "en-US"
-        ? "Anyone with this link can view this result."
-        : "이 링크를 가진 사람은 누구나 이 결과를 볼 수 있어요.";
+        ? "This link opens your whole result and contains your quiz answers. Anyone who has it can see them."
+        : "이 링크를 열면 전체 결과가 보이고, 링크 안에는 퀴즈 답변도 들어 있어요. 링크를 가진 사람은 누구나 볼 수 있어요.";
 
     test(`Share control + disclosure present (${locale})`, async ({ page }) => {
       await page.goto(url);
@@ -157,8 +157,8 @@ test.describe("Compare Share", () => {
     const label = locale === "en-US" ? "Share comparison" : "비교 공유";
     const disclosure =
       locale === "en-US"
-        ? "Anyone with this link can view this comparison."
-        : "이 링크를 가진 사람은 누구나 이 비교 결과를 볼 수 있어요.";
+        ? "This link opens the comparison and contains your quiz answers. Anyone who has it can see them."
+        : "이 링크를 열면 비교 결과가 보이고, 링크 안에는 퀴즈 답변도 들어 있어요. 링크를 가진 사람은 누구나 볼 수 있어요.";
 
     test(`correct label + disclosure (${locale})`, async ({ page }) => {
       await page.goto(url);
@@ -193,7 +193,7 @@ test.describe("Person Share", () => {
     test(`Share control present, no privacy disclosure (${locale})`, async ({ page }) => {
       await page.goto(url);
       await expect(shareButton(page)).toHaveText(label);
-      await expect(page.getByText("Anyone with this link")).toHaveCount(0);
+      await expect(page.getByText("contains your quiz answers")).toHaveCount(0);
       await expect(page.getByText("링크를 가진 사람은")).toHaveCount(0);
     });
 

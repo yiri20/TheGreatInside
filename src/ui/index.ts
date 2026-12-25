@@ -50,6 +50,7 @@ export { ChoiceGroup, LikertScale, QuizProgress, quizProgressLabel } from "./com
 export type { ChoiceOptionView } from "./components/quiz.js";
 
 export { ShareButton } from "./components/share.js";
+export { ShareCardButton } from "./components/shareCard.js";
 
 export {
   ALL_IMPACTS,
