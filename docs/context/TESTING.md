@@ -7,6 +7,7 @@ corepack pnpm@10 exec tsc --noEmit                       # typecheck
 corepack pnpm@10 exec vitest run                          # unit/integration tests
 corepack pnpm@10 exec next build --webpack                # production build (must use --webpack, see reference/architecture.md)
 corepack pnpm@10 exec playwright test                     # browser E2E — needs a build/dev server, see e2e/ configs
+corepack pnpm@10 exec playwright test -c playwright.browsers.config.ts  # visitor journeys in Firefox and WebKit
 corepack pnpm@10 exec tsx src/dev/simulate.ts 10000 quiz   # matching/greatness distribution + #1-domination check
 corepack pnpm@10 exec tsx src/dev/diagnose.ts              # quiz bank coverage diagnostics
 corepack pnpm@10 exec tsx src/dev/i18n-audit.ts            # Korean translation coverage report

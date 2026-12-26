@@ -20,7 +20,7 @@ Last verified: **2026-12-25**, on `docs/beta-round-1` (local). `main` is at `800
   roadmap is done; no invitations sent (`docs/checkpoints/beta-round-1.md`).
 - Built, not released, local only on `docs/beta-round-1`: the new Landing page and
   story-led Results (`docs/checkpoints/landing-and-results-story.md`), then
-  sharing cards, growth themes and the Deep Inside sample
+  sharing cards, growth themes and Deep Inside, sample and own report
   (`docs/checkpoints/sharing-mentors-deep-inside.md`).
 - **Standing merge blocker: none.** (The former one, mobile quiz Likert
   wrapping, is fixed and guarded by `e2e/quizLikert.spec.ts`.)
@@ -130,10 +130,10 @@ its scores are in production.
 
 2026-12-25, on `docs/beta-round-1` (local, unreleased):
 
-- `tsc --noEmit` clean; Vitest **11,675 / 11,675** (119 files).
-- `next build --webpack` clean, 2,093 static pages.
-- Playwright **1,156 / 1,156** in three shards of 3 workers. The default 11 workers
-  time out in `interestAreaMatching.spec.ts` on this machine, on `main` too.
+- `tsc --noEmit` clean; Vitest **11,678 / 11,678** (120 files).
+- `next build --webpack` clean, 2,095 static pages.
+- Playwright, Chromium, three shards of 3 workers: 1,171 tests; 6 failed under load
+  and passed alone. Firefox 223 / 223, WebKit 222 / 222 (`playwright.browsers.config.ts`).
 
 What to run for which change: [`TESTING.md`](TESTING.md).
 

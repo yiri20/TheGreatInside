@@ -1,4 +1,4 @@
-# Sharing cards, growth themes and Deep Inside (Phases 4D, 4E and 4F)
+# Sharing cards, growth themes and Deep Inside (Phases 4D to 4G)
 
 Built 2026-12-25 on `docs/beta-round-1`. **Local only: not pushed, not merged, not live.**
 Follows [Landing and story-led Results](landing-and-results-story.md).
@@ -13,7 +13,10 @@ Follows [Landing and story-led Results](landing-and-results-story.md).
   experiment and a caution. The pages know nothing about the visitor.
 - **Deep Inside (4F)**: `/deep-inside` is one complete, free, ten-chapter sample
   built from made-up answers. `src/core/report/deepReport.ts` is pure and can
-  take any finished profile. No visitor's own report is offered yet.
+  take any finished profile.
+- **A visitor's own report (4G)**: `/deep-inside/mine` reads the last result from
+  the browser and sends it in a request body to `actions.tsx`, which returns the
+  finished report. Nothing is stored. The token is in no address or header.
 
 ## Rules added
 
@@ -26,7 +29,15 @@ Follows [Landing and story-led Results](landing-and-results-story.md).
   needs five people from three fields, two eras and three regions.
 - The report numbers a source for every moment, tells no moment twice, says where
   one is missing, and says on its first page when its depth is below three.
-- Results shows at most two moments unfolded; the shared one is a tap away.
+- Results shows one moment unfolded. More moments, the area switcher and "What Not
+  to Copy" are a tap away.
+- Results and Compare hold the answers in their address, so `next.config.mjs` sends
+  `Referrer-Policy: strict-origin` for both (`e2e/resultAddress.spec.ts`).
+- `SharedResultNotice` is part of the first paint. A script hides it before that
+  when the result was finished in this browser. Do not show it from an effect.
+- Korean templates write both particle forms ("이(가)"); `t()` picks one after a
+  Hangul name.
+- A moment without a stronger source than Wikipedia is `profileOnly`.
 - Long report wording lives in `src/core/i18n/deepInside.ts` and
   `deepInsideTraits.ts`. Never import them into a client component: every
   visitor would download them.
@@ -36,22 +47,24 @@ Follows [Landing and story-led Results](landing-and-results-story.md).
 | Check | Target | Result |
 |---|---|---|
 | Visitors offered three themes (2,000 simulated) | 99% | 100% |
-| Reports with three or more sourced shared traits | 90% | 92.8-95.4% in five runs of 500-700 |
+| Reports with three or more sourced shared traits | 90% | 92.3-94.0% in two runs of 400 |
 | Report text not on the free result (30 simulated, each language) | 70% | 84% at the lowest |
-| Lead reason has a moment (2,000 simulated) | 72% | 77.0% |
-| "Goes further" trait has a moment | 65% | 65.2% |
+| Lead reason has a moment (2,000 simulated) | 72% | 76.3% |
+| "Goes further" trait has a moment | 65% | 65.0% |
 | Scoring baseline (2,000 answer sets) | identical | identical |
-| Results at most 450 words on a phone | test results | met; 44 of 60 simulated visitors, median 431, most 528 |
+| Results at most 450 words on a phone | test results | all 60 simulated visitors, both languages; most 440 |
+| Page movement when a shared link opens | 0.1 | 0.002 (was 0.21) |
+| Usable moments resting on Wikipedia alone | none | 0 (were 81) |
 
 Simulated visitors measure coverage only. They say nothing about whether people
 like the pages.
 
 ## Still open
 
-- Whether visitors get a Deep Inside report from their own answers, and on what terms.
+- Two proposals wait for the owner: [five counts](../reference/anonymous-counts-proposal.md)
+  and [a new name for Greatness Potential](../reference/greatness-potential-name.md).
 - A native Korean reader has not read the Korean text. The review of moments was
   done by AI against the sources.
 - Moments about living people (Warren Buffett is the largest gap).
-- No real phone, screen reader, Safari or Firefox has been used.
-- Opening someone else's result link shifts the page when `SharedResultNotice`
-  appears (layout shift 0.21 on a phone). This is on the live site too.
+- Firefox and Playwright's WebKit pass (`playwright.browsers.config.ts`). No Apple
+  device, real phone, screen reader or paper printer has been used.

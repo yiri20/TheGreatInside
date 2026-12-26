@@ -191,7 +191,7 @@ test.describe("Person Share", () => {
     const label = locale === "en-US" ? "Share" : "공유";
 
     test(`Share control present, no privacy disclosure (${locale})`, async ({ page }) => {
-      await page.goto(url);
+      await page.goto(url, { waitUntil: "networkidle" });
       await expect(shareButton(page)).toHaveText(label);
       await expect(page.getByText("contains your quiz answers")).toHaveCount(0);
       await expect(page.getByText("링크를 가진 사람은")).toHaveCount(0);
@@ -199,7 +199,7 @@ test.describe("Person Share", () => {
 
     test(`exact localized Person URL, no user-derived query data (${locale})`, async ({ page }) => {
       await stubClipboardSuccess(page);
-      await page.goto(url);
+      await page.goto(url, { waitUntil: "networkidle" });
       await shareButton(page).click();
       const calls = await page.evaluate(() => (window as unknown as { __clipboardCalls: string[] }).__clipboardCalls);
       expect(calls[0]).toContain(`/${locale}/people/leonardo-da-vinci`);
@@ -208,7 +208,7 @@ test.describe("Person Share", () => {
 
     test(`native share path works (${locale})`, async ({ page }) => {
       await stubShareSuccess(page);
-      await page.goto(url);
+      await page.goto(url, { waitUntil: "networkidle" });
       await shareButton(page).click();
       const calls = await page.evaluate(() => (window as unknown as { __shareCalls: { url: string }[] }).__shareCalls);
       expect(calls).toHaveLength(1);
