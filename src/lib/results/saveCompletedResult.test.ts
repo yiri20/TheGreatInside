@@ -1,4 +1,4 @@
-import { describe, expect, it } from "vitest";
+import { describe, expect, it, vi } from "vitest";
 import { QUIZ } from "@core/quiz/bank";
 import { encodeResultToken } from "@core/quiz/serialize";
 import type { QuizResponse } from "@core/quiz/types";
@@ -289,6 +289,39 @@ describe("saveCompletedResult", () => {
     expect(store.size).toBe(1);
     const stored = store.get(`user-1:${token}`)!;
     expect(stored.completed_at).toBe("2026-08-01T00:00:00.000Z");
+  });
+
+  it("logs a failed save without the answers or the account", async () => {
+    const log = vi.spyOn(console, "error").mockImplementation(() => undefined);
+    const input = validInput();
+    const deps: SaveCompletedResultDeps = {
+      auth: {
+        async getUser() {
+          return { data: { user: { id: "user-1" } }, error: null };
+        },
+      },
+      from() {
+        return {
+          async upsert() {
+            // What Postgres says when a row breaks a rule: the whole row.
+            return {
+              error: {
+                code: "23514",
+                message: `new row violates check constraint "completed_results_check" (user-1, ${input.resultToken})`,
+                details: `Failing row contains (user-1, ${input.resultToken}).`,
+              },
+            };
+          },
+        };
+      },
+    };
+    await saveCompletedResult(deps, input, TEST_PEOPLE);
+    const logged = JSON.stringify(log.mock.calls);
+    log.mockRestore();
+    expect(logged).toContain("23514");
+    expect(logged).toContain("completed_results_check");
+    expect(logged).not.toContain(input.resultToken.slice(8, 14));
+    expect(logged).not.toContain("user-1");
   });
 
   it("surfaces a DB error without throwing", async () => {

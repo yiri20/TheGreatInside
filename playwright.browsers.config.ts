@@ -13,7 +13,7 @@ import base from "./playwright.config";
  */
 export default {
   ...base,
-  testMatch: /(coreJourney|resultAddress|shareCard|share|grow|deepInside|ownReport|results\.visual|landing\.visual|compare\.visual|quizLikert|legal)\.spec\.ts$/,
+  testMatch: /(coreJourney|wholeVisit|resultAddress|shareCard|share|grow|deepInside|ownReport|results\.visual|landing\.visual|compare\.visual|quizLikert|legal)\.spec\.ts$/,
   projects: [
     { name: "firefox", use: { browserName: "firefox" as const } },
     { name: "webkit", use: { browserName: "webkit" as const } },

@@ -163,13 +163,13 @@ export async function processPendingResults(
       // debugging instrumentation): without this, an unexpected throw here
       // (e.g. the Server Action call itself failing) becomes a silent
       // unhandled promise rejection — no trace, no queue mutation, nothing
-      // visible unless devtools happens to be open. Sanitized: a short
-      // token fingerprint (prefix + length) and the error message only —
-      // never the full token, cookies, or credentials. The entry stays
+      // visible unless devtools happens to be open. Sanitized: the
+      // error message only — no part of the token, whose every character
+      // after the version is an answer. The entry stays
       // queued (never cleared) on an unexpected throw, same as any other
       // non-permanent outcome.
       console.error(
-        `[processPendingResults] unexpected error saving ${entry.resultToken.slice(0, 12)}…(${entry.resultToken.length} chars):`,
+        "[processPendingResults] unexpected error saving a result:",
         err instanceof Error ? err.message : String(err),
       );
     }
