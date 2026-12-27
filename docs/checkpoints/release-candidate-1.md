@@ -27,7 +27,7 @@ records. For 2,000 made-up answer sets the output is identical to `main`.
   explained. The calculation and ids did not change ([why](../reference/greatness-potential-name.md)).
 - **Five more anonymous counts** and the matching privacy text ([meanings](../reference/anonymous-counts.md)).
 - **Historical evidence**: 97 usable moments rested on books alone. The 60 most visible were checked against
-  public sources: 49 were reworded or qualified, 53 gained a source that can be opened, and 8 now show only on
+  public sources: 49 were reworded or qualified, 49 gained a source that can be opened, and 7 now show only on
   the person's own page. 44 still rest on books alone, 37 of them not rechecked; each is rare on Results.
 - **Growth themes "sometimes not opening"** (found in 4G) was a fault in the test script, which pressed again
   while the quiz turned into Results. `e2e/wholeVisit.spec.ts` now makes the whole visit in one browser.
@@ -89,7 +89,21 @@ that cannot be finished, or text that is false or insulting. Other points can wa
 
 ## Tests
 
-TESTS_PENDING
+The app was built once, at `f8dc1ef`. `d17b6cf` changes two test files, and the commit after it only documents.
+
+| Check | Result |
+|---|---|
+| `tsc --noEmit`; `next build --webpack` | Clean; 2,095 static pages |
+| Unit tests | 11,682 of 11,682 |
+| Chromium, first full run | 1,176 of 1,178. Two tests looked for Korean wording that the evidence review had corrected |
+| Chromium, second full run, those two tests updated | 1,178 of 1,178, no retries |
+| Firefox; WebKit (not Safari) | 229 of 229; 228 of 228, one skipped by design |
+| Whole visit, on an earlier build of the same day | 9 of 9 in Chromium, 6 of 6 in Firefox and WebKit |
+| Scoring baseline, 2,000 answer sets | Identical to `main`; pool 114 |
+| Results on a phone, 30 made-up visitors in each language | At most 440 words; page movement 0.002 |
+| Results with a moment for the lead reason; for "goes further"; report depth met (two runs of 600) | 74.0% and 77.2%; 65.7%; 93.0% and 93.7% |
+| Contrast, names, headings, focus, overflow on 9 pages, two widths, two languages | No problem found |
+| Server log after all browser tests | No answers in it |
 
 ## Pull request text
 

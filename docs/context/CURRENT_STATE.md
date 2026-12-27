@@ -132,19 +132,16 @@ its scores are in production.
 
 ## Test baseline
 
-2026-12-25, on `docs/beta-round-1` (local, unreleased):
+2026-12-26, RC1 on `docs/beta-round-1` (local, unreleased):
 
-- `tsc --noEmit` clean; Vitest **11,678 / 11,678** (120 files).
-- `next build --webpack` clean, 2,095 static pages.
-- Playwright, Chromium, three shards of 3 workers: 1,171 tests; 6 failed under load
-  and passed alone. Firefox 223 / 223, WebKit 222 / 222 (`playwright.browsers.config.ts`).
+- `tsc --noEmit` clean; Vitest **11,682 / 11,682** (120 files); build clean, 2,095 pages.
+- Playwright, Chromium, three shards of 3 workers: 1,178 / 1,178. Firefox 229 / 229,
+  WebKit 228 / 228 (`playwright.browsers.config.ts`).
 
 What to run for which change: [`TESTING.md`](TESTING.md).
 
-## Next checkpoint
-
-The portrait-rights points above remain, before any monetization. No further
-expansion is scheduled. Owner's decisions from UX Phase 1: `docs/checkpoints/ux-phase-1.md`.
+The portrait-rights points above remain, before any monetization. No further expansion is
+scheduled. Owner's decisions from UX Phase 1: `docs/checkpoints/ux-phase-1.md`.
 
 ## History
 
