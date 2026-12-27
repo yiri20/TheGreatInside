@@ -1,0 +1,104 @@
+# Release Candidate 1
+
+Prepared 2026-12-26 on `docs/beta-round-1`, from `main` at `800d70a`. **Local only: not pushed, not merged,
+not live, and migration 0006 has not run.** Beta invitations stay paused.
+
+## What it contains
+
+| Phase | For visitors | Record |
+|---|---|---|
+| 4B, 4C | New Landing page; Results led by one reason and one sourced moment | [Landing and Results](landing-and-results-story.md) |
+| 4D | Pictures to save or share, made in the browser | [Sharing, themes, Deep Inside](sharing-mentors-deep-inside.md) |
+| 4E | 21 growth themes with five sourced lives each | same |
+| 4F, 4G | Deep Inside sample, and each visitor's own report, free during the beta | same |
+| RC1 | The fixes and owner decisions below | this file |
+
+Unchanged: quiz, scoring, matching, eligibility, the 114-person pool, rankings, saved results and research
+records. For 2,000 made-up answer sets the output is identical to `main`.
+
+## What RC1 changed
+
+- **Answers could reach another site through the referrer.** A browser keeps the rule of the page it loaded
+  first, so a visitor who went from the quiz to Results was not covered by a rule set only for Results. Every
+  page now sends `Referrer-Policy: strict-origin`.
+- **Two log lines could hold answers**: a failed save printed the database's message, which can quote the row,
+  and a skipped result printed its token. Both now print only a code or a reason.
+- **Name**: Greatness Potential is now Profile Pattern Index / 성향 패턴 지표, with its four parts and limits
+  explained. The calculation and ids did not change ([why](../reference/greatness-potential-name.md)).
+- **Five more anonymous counts** and the matching privacy text ([meanings](../reference/anonymous-counts.md)).
+- **Historical evidence**: 97 usable moments rested on books alone. The 60 most visible were checked against
+  public sources: 49 were reworded or qualified, 53 gained a source that can be opened, and 8 now show only on
+  the person's own page. 44 still rest on books alone, 37 of them not rechecked; each is rare on Results.
+- **Growth themes "sometimes not opening"** (found in 4G) was a fault in the test script, which pressed again
+  while the quiz turned into Results. `e2e/wholeVisit.spec.ts` now makes the whole visit in one browser.
+
+What cannot be avoided: the address of Results and Compare holds the answers, so the host's own request logs see
+it. The privacy policy says that the address is sent.
+
+## Release order
+
+Each step needs the owner's go-ahead.
+
+1. In the Supabase SQL editor run `db/checks/0006_rehearsal.sql`. It must end with "REHEARSAL PASSED". It has not
+   been run anywhere yet.
+2. Run `db/migrations/0006_daily_counts_five_more.sql`.
+3. Push the branch once and open one pull request. Check the preview and CI.
+4. Merge. Vercel publishes `main`.
+5. Check the live site: both languages, one full quiz, Results, a picture, a theme, the own report, the
+   `Referrer-Policy` header, the privacy date, sign-in, and that the new counts arrive.
+6. Note the release time. Landing and Results change, so daily counts before and after are not one series.
+
+Storage: 2.44 of 10 GB on 2026-12-26. A push and a merge add about 1.24 GB.
+
+**Going back**: promote the previous deployment (`800d70a`) in Vercel, or revert the merge. Leave migration 0006 in
+place: the old app works with it. Saved results are not affected in either direction.
+
+## For the owner to check by hand
+
+About 40 minutes on the preview, once it exists. Use a test account, not your own saved results.
+
+**iPhone (Safari) and an Android phone (Chrome)**
+- [ ] Take the quiz in Korean, leave halfway, come back, and finish.
+- [ ] Results: read to the end. Open one growth theme, go back, and open your own report.
+- [ ] Turn the phone sideways and set large system text. Nothing is cut off.
+
+**Sharing**
+- [ ] Save a 4:5 and a 9:16 picture. Both arrive in Photos and look sharp.
+- [ ] Share a picture to one chat app. The link goes to the person's page, not to your result.
+- [ ] Share your result link and open it on another phone. It says that the result may not be yours.
+
+**Sign-in**
+- [ ] Sign in from Results with Google. You return to the same result, and it is saved once.
+- [ ] Open the saved result, sign out, sign in again, then use "Delete all saved results" on the test account.
+
+**Printing**
+- [ ] Save your own report as a PDF from the iPhone and from a computer. Every picture and page is there.
+- [ ] Print two pages on paper. The text and source numbers are readable.
+
+**Accessibility**
+- [ ] VoiceOver or TalkBack: answer three questions, then hear your match and its reason on Results.
+- [ ] On a computer without a mouse: quiz, picture window, Escape, one theme.
+
+**Korean, read by a native speaker**
+- [ ] Landing, Results, one theme, your own report, Privacy. Mark anything that sounds translated.
+- [ ] Is "성향 패턴 지표" clear, and does a low number feel like a judgement?
+- [ ] Buttons and sharing texts use 해요, most pages use 합니다. Privacy says 설문 where the site says 퀴즈. Keep or change?
+
+Release blockers: answers in a shared picture or link you did not choose, a lost or doubled saved result, a quiz
+that cannot be finished, or text that is false or insulting. Other points can wait.
+
+## Tests
+
+TESTS_PENDING
+
+## Pull request text
+
+> **Story-led Results, sharing pictures, growth themes and Deep Inside (RC1)**
+>
+> New Landing and Results, pictures to share, 21 growth themes, a free Deep Inside sample and each visitor's own
+> report, in English and Korean. Keeps quiz answers out of referrers and logs, renames Greatness Potential to
+> Profile Pattern Index and adds five anonymous counts with the privacy text.
+>
+> Quiz, scoring, matching, the 114-person pool and saved results are unchanged.
+>
+> Before merging: run the rehearsal, then migration 0006. Details: `docs/checkpoints/release-candidate-1.md`.

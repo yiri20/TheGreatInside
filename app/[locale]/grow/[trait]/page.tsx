@@ -94,7 +94,7 @@ export default async function GrowthThemePage({ params }: { params: Promise<Page
   };
 
   return (
-    <main className="tgi-container tgi-results">
+    <main className="tgi-container tgi-results tgi-theme">
       <Stack gap={7}>
         <Stack gap={3}>
           <Eyebrow>{t(locale, "growth.eyebrow")}</Eyebrow>

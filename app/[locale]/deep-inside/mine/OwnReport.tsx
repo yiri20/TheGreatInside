@@ -6,6 +6,7 @@
  */
 import { useEffect, useState, type ReactNode } from "react";
 import type { Locale } from "@core/types";
+import { countOpened } from "@lib/counts/count";
 import { LAST_RESULT_KEY } from "@lib/results/lastResult";
 import { readPendingOwnResults } from "@lib/results/pendingOwnResults";
 import { Button, Cluster, Heading, Stack, Text } from "@ui/index";
@@ -58,6 +59,7 @@ export function OwnReport({ locale, words }: { locale: Locale; words: OwnReportW
           setState({ step: "invalid" });
           return;
         }
+        countOpened("deep_report_opened");
         setState({
           step: "ready",
           report,

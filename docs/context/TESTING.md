@@ -39,6 +39,11 @@ minimal action/evidence is needed back.
 
 ## Known durable flakes / gotchas
 
+- **Whole-visit scripts must wait for each quiz screen to change.** A forced click sent while the quiz turns into
+  Results lands on whatever is there and can close a growth theme. Copy `answerQuiz` in `e2e/wholeVisit.spec.ts`.
+- **The full browser suite** runs best as three shards of 3 workers against one production server on port 3177. More
+  at once causes time-limit failures that are not defects.
+
 - Playwright specs using a hardcoded `encodeResultToken(...)` fixture can
   break after a roster change, since the token's *branch outcome* (e.g.
   "Unexpected Match absent") depends on the live roster's shape. Not a

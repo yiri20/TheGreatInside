@@ -164,6 +164,7 @@ export function ShareCardButton({
     <>
       <Button
         variant="secondary"
+        className="tgi-card-open"
         onClick={() => {
           setFeedback("");
           setOpen(true);
@@ -228,10 +229,10 @@ export function ShareCardButton({
               </label>
               <Text tone="secondary">{text("share.card.privacy", { person: content.name })}</Text>
               <Cluster gap={3}>
-                {canShareFiles && picture ? <Button onClick={share}>{text("share.card.share")}</Button> : null}
+                {canShareFiles && picture ? <Button className="tgi-card-keep" onClick={share}>{text("share.card.share")}</Button> : null}
                 {picture ? (
                   <a
-                    className={`tgi-button tgi-button--${canShareFiles ? "secondary" : "primary"}`}
+                    className={`tgi-card-keep tgi-button tgi-button--${canShareFiles ? "secondary" : "primary"}`}
                     href={picture.url}
                     download={picture.file.name}
                     onClick={() => setFeedback("share.card.saved")}

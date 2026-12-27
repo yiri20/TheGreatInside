@@ -14,7 +14,7 @@ async function printReport() {
 /** Opens the browser's own print window. No file is made or sent anywhere. */
 export function PrintButton({ label }: { label: string }) {
   return (
-    <Button variant="secondary" onClick={() => void printReport()}>
+    <Button variant="secondary" className="tgi-report-print" onClick={() => void printReport()}>
       {label}
     </Button>
   );

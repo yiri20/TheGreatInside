@@ -32,7 +32,8 @@ Follows [Landing and story-led Results](landing-and-results-story.md).
 - Results shows one moment unfolded. More moments, the area switcher and "What Not
   to Copy" are a tap away.
 - Results and Compare hold the answers in their address, so `next.config.mjs` sends
-  `Referrer-Policy: strict-origin` for both (`e2e/resultAddress.spec.ts`).
+  `Referrer-Policy: strict-origin` for every page. A rule for those two alone misses a
+  visitor who arrives from the quiz without a new document (`e2e/resultAddress.spec.ts`).
 - `SharedResultNotice` is part of the first paint. A script hides it before that
   when the result was finished in this browser. Do not show it from an effect.
 - Korean templates write both particle forms ("이(가)"); `t()` picks one after a
@@ -61,10 +62,10 @@ like the pages.
 
 ## Still open
 
-- Two proposals wait for the owner: [five counts](../reference/anonymous-counts-proposal.md)
+- Decided on 2026-12-26 and built in [RC1](release-candidate-1.md): [five more counts](../reference/anonymous-counts.md)
   and [a new name for Greatness Potential](../reference/greatness-potential-name.md).
 - A native Korean reader has not read the Korean text. The review of moments was
   done by AI against the sources.
-- Moments about living people (Warren Buffett is the largest gap).
+- Moments about living people stay deferred by owner decision (Warren Buffett is the largest gap).
 - Firefox and Playwright's WebKit pass (`playwright.browsers.config.ts`). No Apple
   device, real phone, screen reader or paper printer has been used.

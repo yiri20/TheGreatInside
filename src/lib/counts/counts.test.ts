@@ -3,7 +3,7 @@ import { dirname, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 import { describe, expect, it, vi } from "vitest";
 import { mayCount } from "./count";
-import { COUNT_EVENTS, parseCount, resultLinkEvent, visitEvents, type Count } from "./events";
+import { COUNT_EVENTS, isRepeatView, parseCount, resultLinkEvent, visitEvents, type Count } from "./events";
 import { handleCount } from "./handleCount";
 
 const root = resolve(dirname(fileURLToPath(import.meta.url)), "../../..");
@@ -11,15 +11,20 @@ const TOKEN = "quiz_v2.b243a33b346b7c411734b73347b14cc77a4542b1713b1a6467a235573
 const VALID = { event: "quiz_started", locale: "ko-KR", screen: "phone" };
 
 describe("the list of counts", () => {
-  it("is the 22 approved names", () => {
-    expect(COUNT_EVENTS).toHaveLength(22);
-    expect(new Set(COUNT_EVENTS).size).toBe(22);
+  it("is the 27 approved names", () => {
+    expect(COUNT_EVENTS).toHaveLength(27);
+    expect(new Set(COUNT_EVENTS).size).toBe(27);
   });
 
-  it.each(["db/migrations/0005_daily_counts.sql", "db/schema.sql"])("matches the check constraint in %s", (file) => {
+  it.each([
+    ["db/migrations/0005_daily_counts.sql", 22],
+    ["db/migrations/0006_daily_counts_five_more.sql", 27],
+    ["db/checks/0006_rehearsal.sql", 27],
+    ["db/schema.sql", 27],
+  ])("matches the last check constraint in %s", (file, names) => {
     const sql = readFileSync(resolve(root, file), "utf8");
-    const list = /check \(event in \(([\s\S]*?)\)\)/.exec(sql)![1]!;
-    expect([...list.matchAll(/'([^']+)'/g)].map((m) => m[1])).toEqual([...COUNT_EVENTS]);
+    const list = [...sql.matchAll(/check \(event in \(([\s\S]*?)\)\)/g)].at(-1)![1]!;
+    expect([...list.matchAll(/'([^']+)'/g)].map((m) => m[1])).toEqual(COUNT_EVENTS.slice(0, names));
   });
 });
 
@@ -27,10 +32,15 @@ describe("the database change", () => {
   const read = (file: string) => readFileSync(resolve(root, file), "utf8").replace(/\r\n/g, "\n");
   const migration = read("db/migrations/0005_daily_counts.sql");
   const body = migration.slice(migration.indexOf("create table public.daily_counts")).trimEnd();
+  const fiveMore = read("db/migrations/0006_daily_counts_five_more.sql");
+  const fiveMoreBody = fiveMore.slice(fiveMore.indexOf("-- One statement")).trimEnd();
 
   it("is what the rehearsal runs, and what a fresh project gets", () => {
     expect(read("db/checks/0005_rehearsal.sql")).toContain(`-- >>> migration\n${body}\n-- <<< migration`);
-    expect(read("db/schema.sql").trimEnd().endsWith(body)).toBe(true);
+    expect(read("db/checks/0006_rehearsal.sql")).toContain(`-- >>> migration\n${fiveMoreBody}\n-- <<< migration`);
+    const schema = read("db/schema.sql").trimEnd();
+    expect(schema).toContain(body);
+    expect(schema.endsWith(fiveMoreBody)).toBe(true);
   });
 
   it("stores no column that could describe a visitor", () => {
@@ -152,6 +162,10 @@ describe("visitEvents", () => {
     expect(visitEvents({ ...page, navigationType: "reload" })).toEqual([]);
     expect(visitEvents({ ...page, navigationType: "back_forward" })).toEqual([]);
   });
+});
+
+it("does not count a page that is only loaded again", () => {
+  expect(["navigate", "reload", "back_forward", undefined].map(isRepeatView)).toEqual([false, true, true, false]);
 });
 
 describe("resultLinkEvent", () => {

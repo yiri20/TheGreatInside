@@ -23,7 +23,7 @@ src/core     framework-agnostic domain logic — no React, no Next.js, no I/O,
   attributes   canonical taxonomy (34 attributes / 7 facets, taxonomy_v1.1)
   quiz         question bank, scoring engine
   matching     similarity, calibration, dispersion, result selectors
-  greatness    archetypes, Greatness Potential
+  greatness    archetypes, Profile Pattern Index
   interpretation  rule templates, distinctiveness, development guides
   people       explorer (search/filter/sort), editorial validation
   i18n         message bundles (en.ts/ko.ts), editorial.ts, fallback resolution
@@ -53,7 +53,7 @@ light/dark themes are first-class. Hard invariants (tested):
 - Color never carries meaning alone — every impact ships a text label +
   glyph.
 - Scores never render with "%" — a score is a location on a dimension,
-  not a percentage. Only Profile Match uses "%"; only Greatness Potential
+  not a percentage. Only Profile Match uses "%"; only the Profile Pattern Index
   uses "N / 100".
 - Confidence renders as three coarse pip bands, never a raw decimal.
 

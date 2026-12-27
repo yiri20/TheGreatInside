@@ -5,7 +5,7 @@ figures here. Re-run the tool if a task depends on an exact number. Overwrite
 values in this file; do not append session notes (history goes to
 `docs/archive/` or `docs/checkpoints/`).
 
-Last verified: **2026-12-25**, on `docs/beta-round-1` (local). `main` is at `800d70a`.
+Last verified: **2026-12-26**, on `docs/beta-round-1` (local). `main` is at `800d70a`.
 
 ## Production
 
@@ -21,7 +21,8 @@ Last verified: **2026-12-25**, on `docs/beta-round-1` (local). `main` is at `800
 - Built, not released, local only on `docs/beta-round-1`: the new Landing page and
   story-led Results (`docs/checkpoints/landing-and-results-story.md`), then
   sharing cards, growth themes and Deep Inside, sample and own report
-  (`docs/checkpoints/sharing-mentors-deep-inside.md`).
+  (`docs/checkpoints/sharing-mentors-deep-inside.md`). Packaged with fixes as **Release
+  Candidate 1**; release steps and manual checks: `docs/checkpoints/release-candidate-1.md`.
 - **Standing merge blocker: none.** (The former one, mobile quiz Likert
   wrapping, is fixed and guarded by `e2e/quizLikert.spec.ts`.)
 
@@ -67,11 +68,14 @@ Owner's decisions:
 - Held candidates and unpublished complexity notes are listed in each
   `docs/checkpoints/rosterNN.md`.
 - **Measurement**: the site keeps anonymous daily totals
-  (`docs/reference/anonymous-counts.md`). First reading after four weeks or 100
+  (`docs/reference/anonymous-counts.md`): 22 actions live, 27 in RC1 once migration
+  0006 has run. First reading after four weeks or 100
   quiz starts, whichever is later. Vercel Web Analytics (PRs #27, #48) was
   closed unmerged by owner decision.
-- Vercel Deployment Storage read 10.16 of 10 GB on 2026-12-24. No push until it
-  is at most 8.5 GB; each build adds about 0.62 GB.
+- **Decided 2026-12-26**: Deep Inside stays free during the beta; no new moments about
+  living people; Greatness Potential is shown as Profile Pattern Index / 성향 패턴 지표.
+- Vercel Deployment Storage read 2.44 of 10 GB on 2026-12-26. Each build adds about
+  0.62 GB; do not push above 8.5 GB.
 
 Known debt and limits:
 

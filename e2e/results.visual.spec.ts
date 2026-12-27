@@ -109,7 +109,7 @@ for (const locale of LOCALES) {
       });
       expect(response?.status(), "results page did not respond 200").toBe(200);
 
-      // Closest match, and the Greatness Potential number further down.
+      // Closest match, and the Profile Pattern Index further down.
       await expect(page.locator("h2.tgi-person-name")).toBeVisible();
       await expect(page.locator(".tgi-personcard__match-value").first()).toBeVisible();
       await expect(page.locator(".tgi-potential")).toHaveText(/\d+\s*\/\s*100/);

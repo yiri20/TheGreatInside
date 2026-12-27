@@ -185,10 +185,10 @@ export const ko: Partial<Record<MessageKey, string>> & Partial<Record<PersonName
   "result.profile_match.explainer":
     "프로필 일치도는 The Great Inside가 측정하는 특성들에서의 유사도를 나타냅니다. 심리 진단이나 미래의 성공에 대한 예측이 아닙니다.",
   "result.greatness.explainer":
-    "Greatness Potential은 The Great Inside의 인물 데이터에서 나타난 패턴을 바탕으로 만든 참고용 프로필 점수입니다. 미래의 성공 가능성을 예측하는 지표는 아닙니다.",
-  "result.greatness.short": "재미와 자기 성찰을 위한 점수이며, 성공을 예측하지 않습니다.",
+    "성향 패턴 지표는 당신의 답변이 이루는 모양, 즉 The Great Inside의 인물들에게서도 보이는 패턴이 얼마나 뚜렷한지를 나타냅니다. 재능이나 가치를 재는 점수가 아니며, 성공을 예측하지도 않습니다.",
+  "result.greatness.short": "답변에 나타난 패턴일 뿐, 재능이나 미래를 뜻하지 않습니다.",
   "result.greatness.how":
-    "이 점수는 당신의 특성 패턴이 이곳의 인물들에게서 나타나는 여러 성취 패턴들과 얼마나 가깝게 정렬되는지를 나타냅니다.",
+    "네 부분으로 이루어집니다. 절반은 당신의 특성이 열 가지 성취 패턴 중 가장 가까운 두 가지와 얼마나 맞는지입니다. 22%는 높든 낮든 가장 두드러진 다섯 가지 특성이 얼마나 뚜렷한지입니다. 15%는 거의 모든 패턴을 뒷받침하는 다섯 가지 특성(끈기, 호기심, 자기 규율, 숙련 지향, 적응력)입니다. 13%는 서로 반대되는 성향을 동시에 아주 강하다고 답했는지이며, 그런 경우 점수가 낮아집니다. 합계는 모의 답변을 기준으로 0~100 사이에 놓입니다. 한계도 있습니다. 이곳의 인물은 모두 널리 알려진 사람이라 비교할 일반인 집단이 없습니다. 숫자가 낮은 것은 답변이 고르거나 이 열 가지 패턴과 거리가 있다는 뜻이지, 더 나쁜 결과라는 뜻이 아닙니다. 매칭 결과에는 영향을 주지 않습니다.",
   "result.match.how":
     "퀴즈로 산출된 당신의 특성 프로필을, 데이터베이스의 각 인물에게 동일한 기준으로 부여된 특성과 비교합니다. 근거가 더 확실한 특성일수록 비중이 커집니다.",
   "result.confidence.explainer":
@@ -200,7 +200,7 @@ export const ko: Partial<Record<MessageKey, string>> & Partial<Record<PersonName
   "result.unexpected.framing":
     "완전히 다른 분야에 있지만, 아래 특성들에서 두 프로필은 강하게 겹칩니다.",
 
-  "label.greatness_potential": "Greatness Potential",
+  "label.greatness_potential": "성향 패턴 지표",
   "label.closest_match": "가장 가까운 인물",
   // Interest-area viewing preference on Results — surfaces the same honest
   // ranked list, just chooses which entry to show first. See
@@ -245,11 +245,11 @@ export const ko: Partial<Record<MessageKey, string>> & Partial<Record<PersonName
   "confidence.moderate": "근거 보통",
   "confidence.high": "근거 충분",
 
-  "greatness.band.uncommon_alignment": "흔치 않은 정렬",
+  "greatness.band.uncommon_alignment": "흔치 않은 패턴",
   "greatness.band.emerging_pattern": "형성 중인 패턴",
   "greatness.band.strong_pattern": "뚜렷한 패턴",
-  "greatness.band.high_alignment": "높은 정렬",
-  "greatness.band.exceptional_alignment": "매우 높은 패턴 정렬",
+  "greatness.band.high_alignment": "매우 뚜렷한 패턴",
+  "greatness.band.exceptional_alignment": "유난히 뚜렷한 패턴",
 
   "archetype.creative_creator": "창작자형",
   "archetype.scientific_explorer": "탐구자형",

@@ -724,8 +724,9 @@ create policy saved_people_own on saved_people
   with check (user_id = auth.uid());
 
 -- ================================================== anonymous daily counts ==
--- Same as db/migrations/0005_daily_counts.sql, which explains it. Keep last:
--- the closing block turns on row level security for every table above.
+-- Same as db/migrations/0005_daily_counts.sql, which explains it. Create
+-- no table below: its closing block turns on row level security for every
+-- table above.
 
 create table public.daily_counts (
   day     date   not null,
@@ -784,3 +785,16 @@ begin
   end loop;
 end
 $$;
+
+-- Same as db/migrations/0006_daily_counts_five_more.sql.
+-- One statement, so the table is never without the rule.
+alter table public.daily_counts
+  drop constraint daily_counts_event_check,
+  add constraint daily_counts_event_check check (event in (
+    'visit_home', 'visit_shared_result', 'visit_profile', 'visit_other', 'visit_returning',
+    'quiz_opened', 'quiz_started', 'quiz_section_2', 'quiz_section_3', 'quiz_section_4',
+    'quiz_section_5', 'quiz_section_6', 'quiz_finished', 'quiz_resumed',
+    'result_area_used', 'result_explorer_used', 'result_profile_opened', 'result_compare_opened',
+    'share_result', 'share_comparison', 'share_profile', 'shared_quiz_opened',
+    'card_opened', 'card_saved', 'growth_theme_opened', 'deep_report_opened', 'deep_report_printed'
+  ));

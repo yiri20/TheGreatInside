@@ -102,7 +102,7 @@ describe("display helpers", () => {
     expect(formatMatch(84)).toBe("84%");
   });
 
-  it("renders Greatness Potential as N / 100, never a percentage", () => {
+  it("renders the Profile Pattern Index as N / 100, never a percentage", () => {
     expect(formatPotential(82)).toBe("82 / 100");
     expect(formatPotential(82)).not.toContain("%");
   });

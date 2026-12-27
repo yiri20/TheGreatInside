@@ -3,7 +3,7 @@
  * retries, or reports an error to the visitor.
  */
 import { CANONICAL_HOST } from "@lib/canonicalHost";
-import type { CountEvent, CountScreen } from "./events";
+import { isRepeatView, type CountEvent, type CountScreen } from "./events";
 
 /** Matches the width below which the site uses its phone layout. */
 const PHONE_QUERY = "(max-width: 640px)";
@@ -22,6 +22,12 @@ export function mayCount(browser: {
     browser.doNotTrack !== "1" &&
     browser.webdriver !== true
   );
+}
+
+/** Counts a page that was opened, unless it is only being loaded again. */
+export function countOpened(event: CountEvent): void {
+  const [navigation] = performance.getEntriesByType("navigation") as PerformanceNavigationTiming[];
+  if (!isRepeatView(navigation?.type)) count(event);
 }
 
 export function count(event: CountEvent): void {

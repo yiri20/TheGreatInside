@@ -2,7 +2,7 @@
  * Canonical English message bundle.
  *
  * Every user-visible string is a key. Nothing in this file is ever an input to
- * scoring, matching, or Greatness Potential — swapping bundles changes
+ * scoring, matching, or the Profile Pattern Index — swapping bundles changes
  * presentation only, and that invariant is asserted in tests.
  */
 export const en = {
@@ -162,10 +162,10 @@ export const en = {
   "result.profile_match.explainer":
     "Profile Match represents similarity across the traits measured by The Great Inside. It is not a psychological diagnosis or a prediction of future success.",
   "result.greatness.explainer":
-    "Greatness Potential is an entertainment-oriented profile score based on patterns found across the people in The Great Inside. It is not a prediction of future success.",
-  "result.greatness.short": "For fun and reflection. It does not predict success.",
+    "The Profile Pattern Index describes the shape of your answers: how clearly they form a pattern that also appears among the people in The Great Inside. It does not measure talent or worth, and it does not predict success.",
+  "result.greatness.short": "The pattern in your answers, not your talent or your future.",
   "result.greatness.how":
-    "This score measures how your trait pattern aligns with multiple achievement patterns found among the people in The Great Inside.",
+    "It has four parts. Half is how well your traits fit the two closest of ten achievement patterns. 22% is how far your five most pronounced traits, high or low, stand out. 15% is five traits that support nearly every pattern: persistence, curiosity, discipline, mastery orientation and adaptability. 13% is whether you claim opposite tendencies at full strength at once, which lowers it. The total is placed on a 0 to 100 scale using simulated answers. There are limits: everyone here is notable, so there is no ordinary group to compare you with. A lower number means more even answers, or a pattern further from these ten, not a worse result. It does not affect your matches.",
   "result.match.how":
     "We compare your questionnaire-derived trait profile with the same set of measured traits assigned to each person in our database. Traits with stronger supporting evidence carry more weight.",
   "result.confidence.explainer":
@@ -178,7 +178,7 @@ export const en = {
     "You work in completely different worlds, but your profiles align strongly across the traits below.",
 
   /* -------------------------------------------------------- result labels */
-  "label.greatness_potential": "Greatness Potential",
+  "label.greatness_potential": "Profile Pattern Index",
   "label.closest_match": "Your Closest Great Match",
   // Interest-area viewing preference on Results — surfaces the same honest
   // ranked list, just chooses which entry to show first. See
@@ -250,7 +250,7 @@ export const en = {
 
   /* --------------------------------------------------- Phase 6: results UI */
   "site.name": "The Great Inside",
-  "results.hero.title": "Your Greatness Profile",
+  "results.hero.title": "Your Profile",
 
   /* ---------------------- Broader Public Launch Finish Line: footer/legal */
   "footer.legal_nav_label": "Legal",
@@ -1188,7 +1188,7 @@ export const en = {
      All 30 canonical attributes, three score bands each. Written as
      experiments to try, never as fixes for a deficiency; every "high"
      entry deliberately avoids "get even more of this" (see CLAUDE.md
-     "Greatness Potential" — higher is not automatically better) and
+     "Profile Pattern Index" — higher is not automatically better) and
      every "low" entry states the legitimate case for staying there
      rather than framing it as a gap to close. English-first: full
      Korean editorial coverage of 270 entries is deferred rather than
@@ -1831,7 +1831,7 @@ export const en = {
   "meta.person.description": "{name}'s trait profile on The Great Inside — see how your own profile compares.",
   "meta.results.title": "Your Results — The Great Inside",
   "meta.results.description":
-    "Your Greatness Profile: closest historical match, signature trait, and full trait comparison.",
+    "Your profile: closest historical match, signature trait, and full trait comparison.",
   "meta.compare.title": "You × {name} — The Great Inside",
   "meta.compare.title.generic": "Compare — The Great Inside",
   "meta.compare.description":

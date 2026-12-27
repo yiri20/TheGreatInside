@@ -1,7 +1,8 @@
-# Should "Greatness Potential" keep its name?
+# Why "Greatness Potential" became "Profile Pattern Index"
 
-**Status: evaluated 2026-12-25. No rename made; the owner decides.** The calculation is described in
-[matching.md](matching.md) and stays as it is under every option.
+**Status: decided by the owner on 2026-12-26: Profile Pattern Index / 성향 패턴 지표.** Only text changed. The
+calculation in [matching.md](matching.md), the ids (`greatness_potential`), the versions and saved results did
+not. The evaluation below, from 2026-12-25, is kept as the reason.
 
 ## What the number is
 
@@ -46,9 +47,6 @@ seen among the people here." It is the plainest name that a low score does not t
 This is a judgement from reading, not from visitors. Show both names to a few people, including Korean
 readers, and ask what a score of 40 would tell them.
 
-If approved, the change is text only: `label.greatness_potential`, the `result.greatness.*` lines, the
-Terms in `legal.ts`, and the band names, where Korean "정렬" is also a literal translation ("뚜렷한 패턴"
-and "형성 중인 패턴" already read well). The ids, versions, saved results and number do not change.
-
-Until then, Results shows one short line under the number, and the full explanation is in "How this was
-calculated".
+The owner chose a name close to these: "pattern" as recommended, and "index" to say that it is a number built
+from parts. Results shows one short line under it, and "How this was calculated" gives the four parts, their
+weights and the limits.
