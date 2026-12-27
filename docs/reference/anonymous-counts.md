@@ -49,8 +49,8 @@ These are actions, not people. A reload is not a new visit, but opening the site
 Left out on purpose: which theme, mentor, match or card style; how long a report was read; and how strong
 its evidence was. Small numbers for one person or theme could point to one visitor.
 
-**Migration 0006 is not active until the owner runs it.** Run the rehearsal, then the migration, then release
-the app. In the other order nothing breaks, but the new counts are refused and lost.
+Migration 0006 ran on production on 2026-12-26, before the app that sends the five newer names. For later
+additions keep that order: rehearsal, migration, app. Otherwise the new counts are refused and lost.
 
 ## Reading the totals
 

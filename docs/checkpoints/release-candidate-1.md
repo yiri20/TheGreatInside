@@ -1,7 +1,8 @@
 # Release Candidate 1
 
-Prepared 2026-12-26 on `docs/beta-round-1`, from `main` at `800d70a`. **Local only: not pushed, not merged,
-not live, and migration 0006 has not run.** Beta invitations stay paused.
+Prepared 2026-12-26 on `docs/beta-round-1`, from `main` at `800d70a`. The owner started the release the same
+day: migration 0006 has run and the branch is up for review. **Not merged, not live.** Beta invitations stay
+paused.
 
 ## What it contains
 
@@ -18,7 +19,7 @@ records. For 2,000 made-up answer sets the output is identical to `main`.
 
 ## What RC1 changed
 
-- **Answers could reach another site through the referrer.** A browser keeps the rule of the page it loaded
+- **The referrer repeated the answers to our own site.** Other sites never got them. A browser keeps the rule of the page it loaded
   first, so a visitor who went from the quiz to Results was not covered by a rule set only for Results. Every
   page now sends `Referrer-Policy: strict-origin`.
 - **Two log lines could hold answers**: a failed save printed the database's message, which can quote the row,
@@ -39,9 +40,9 @@ it. The privacy policy says that the address is sent.
 
 Each step needs the owner's go-ahead.
 
-1. In the Supabase SQL editor run `db/checks/0006_rehearsal.sql`. It must end with "REHEARSAL PASSED". It has not
-   been run anywhere yet.
-2. Run `db/migrations/0006_daily_counts_five_more.sql`.
+1. Done 2026-12-26: `db/checks/0006_rehearsal.sql` in the Supabase SQL editor, "REHEARSAL PASSED".
+2. Done 2026-12-26: `db/migrations/0006_daily_counts_five_more.sql`. The rule holds 27 names, the 22 stored rows
+   did not change, and the public role still cannot read the table.
 3. Push the branch once and open one pull request. Check the preview and CI.
 4. Merge. Vercel publishes `main`.
 5. Check the live site: both languages, one full quiz, Results, a picture, a theme, the own report, the
@@ -115,4 +116,4 @@ The app was built once, at `f8dc1ef`. `d17b6cf` changes two test files, and the 
 >
 > Quiz, scoring, matching, the 114-person pool and saved results are unchanged.
 >
-> Before merging: run the rehearsal, then migration 0006. Details: `docs/checkpoints/release-candidate-1.md`.
+> Migration 0006 has already run. Details: `docs/checkpoints/release-candidate-1.md`.

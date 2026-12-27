@@ -18,7 +18,7 @@ Last verified: **2026-12-26**, on `docs/beta-round-1` (local). `main` is at `800
   #103). Latest roster: Roster74 (PR #91, `139cbed`).
 - Beta: set up on 2026-12-24, then paused by the owner until the enhancement
   roadmap is done; no invitations sent (`docs/checkpoints/beta-round-1.md`).
-- Built, not released, local only on `docs/beta-round-1`: the new Landing page and
+- Built, not released, on `docs/beta-round-1`: the new Landing page and
   story-led Results (`docs/checkpoints/landing-and-results-story.md`), then
   sharing cards, growth themes and Deep Inside, sample and own report
   (`docs/checkpoints/sharing-mentors-deep-inside.md`). Packaged with fixes as **Release
@@ -68,8 +68,8 @@ Owner's decisions:
 - Held candidates and unpublished complexity notes are listed in each
   `docs/checkpoints/rosterNN.md`.
 - **Measurement**: the site keeps anonymous daily totals
-  (`docs/reference/anonymous-counts.md`): 22 actions live, 27 in RC1 once migration
-  0006 has run. First reading after four weeks or 100
+  (`docs/reference/anonymous-counts.md`): 22 actions live, 27 with RC1 (migration
+  0006 ran 2026-12-26). First reading after four weeks or 100
   quiz starts, whichever is later. Vercel Web Analytics (PRs #27, #48) was
   closed unmerged by owner decision.
 - **Decided 2026-12-26**: Deep Inside stays free during the beta; no new moments about
