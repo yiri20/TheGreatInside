@@ -54,6 +54,7 @@ const seeds: PersonSeed[] = [
     sources: [
       { id: "src_al_herndon", kind: "biography", title: "William H. Herndon & Jesse W. Weik, Herndon's Lincoln (1889) — Lincoln's own law partner's firsthand account of his temperament, self-education, and law practice" }, { id: "src_al_goodwin", kind: "biography", title: "Doris Kearns Goodwin, Team of Rivals: The Political Genius of Abraham Lincoln (2005) — cabinet formation and wartime decision-making, drawn from diaries/letters of Seward, Chase, Welles, Stanton" }, { id: "src_al_donald", kind: "biography", title: "David Herbert Donald, Lincoln (1995)" }, { id: "src_al_collected_works", kind: "archive", title: "Roy P. Basler, ed., The Collected Works of Abraham Lincoln — Lincoln's own letters, speeches, and public documents" }, { id: "src_al_wikipedia", kind: "wikipedia", title: "Abraham Lincoln", url: "https://en.wikipedia.org/wiki/Abraham_Lincoln" },
       { id: "src_lincoln_1864_interview", kind: "archive", title: "Lincoln in conversation with Wisconsin politicians, August 1864 (Project MUSE excerpt)", url: "https://muse.jhu.edu/books/9780823248117/9780823248117-147.pdf" },
+      { id: "src_al_greeley_1862", kind: "archive", title: "Lincoln to Horace Greeley, August 22, 1862 (Abraham Lincoln Online)", url: "https://www.abrahamlincolnonline.org/lincoln/speeches/greeley.htm" },
     ],
     rows: {
       // Documented sustained self-education with almost no formal schooling — borrowed and re-read a small set of books (the Bible, Aesop, Weems's Washington, Shakespeare), and as an adult took up Euclid's geometry specifically to sharpen his own reasoning, per his own account and Herndon's firsthand record.
@@ -215,6 +216,7 @@ const seeds: PersonSeed[] = [
       { id: "src_elizabeth_hop_1559", kind: "institution", title: "The History of Parliament — Elizabeth I, the 'estate of marriage', and the 1559 Parliament", url: "https://historyofparliament.com/2021/03/23/elizabeth-i-the-estate-of-marriage-and-the-1559-parliament/" },
       { id: "src_elizabeth_wikipedia", kind: "wikipedia", title: "Elizabeth I", url: "https://en.wikipedia.org/wiki/Elizabeth_I" },
       { id: "src_e1_tilbury_text", kind: "archive", title: "Elizabeth I, speech at Tilbury, 1588 (Internet Modern History Sourcebook, Fordham University)", url: "https://sourcebooks.fordham.edu/mod/1588elizabeth.asp" },
+      { id: "src_e1_tide_letter", kind: "archive", title: "Letter from Elizabeth to Queen Mary, 1554 (The National Archives, UK)", url: "https://www.nationalarchives.gov.uk/education/resources/elizabeth-monarchy/letter-from-elizabeth-to-queen-mary/" },
     ],
     rows: {
       // Documented as fluent in multiple languages (Latin, French, Italian, some Greek) through a sustained humanist education continued by her own choice well past the point required of a monarch, corroborated by her tutor Roger Ascham's own surviving accounts of her study habits.
@@ -594,6 +596,7 @@ const seeds: PersonSeed[] = [
       { id: "src_ob_kissingen_wikipedia", kind: "wikipedia", title: "Kissingen Dictation", url: "https://en.wikipedia.org/wiki/Kissingen_Dictation" },
       { id: "src_ob_bpb_1878", kind: "institution", title: "Federal Agency for Civic Education (bpb) — The Berlin Congress of 1878 (in German)", url: "https://www.bpb.de/shop/zeitschriften/apuz/archiv/531010/der-berliner-kongress-1878-sicherheit-und-zusammenarbeit-in-europa-vor-100-jahren/" },
       { id: "src_ob_ghdi_indemnity", kind: "archive", title: "German History in Documents and Images — Bismarck's speech on the Indemnity Bill (1866)", url: "https://germanhistorydocs.org/en/forging-an-empire-bismarckian-germany-1866-1890/bismarck-s-speech-on-the-prussian-indemnity-bill-september-1-1866-text-of-the-prussian-indemnity-law-september-14-1866" },
+      { id: "src_ob_resignation_1890", kind: "archive", title: "Bismarck's Letter of Resignation, March 18, 1890 (German History in Documents and Images)", url: "https://germanhistorydocs.org/en/forging-an-empire-bismarckian-germany-1866-1890/bismarck-s-letter-of-resignation-march-18-1890" },
     ],
     rows: {
       // The three wars of unification (against Denmark, Austria, France) are documented by independent diplomatic historians as each engineered through specific, deliberately sequenced diplomatic isolation of the target state beforehand — a repeatable analytical method attested across three separate campaigns, not a single success.
@@ -670,7 +673,7 @@ const seeds: PersonSeed[] = [
       attribution: "Ricard Canals, 1904, Paris",
       
     },
-    sources: [{ id: "src_pp_richardson", kind: "biography", title: "John Richardson, A Life of Picasso (4 volumes, 1991-2021)" }, { id: "src_pp_gilot", kind: "biography", title: "Françoise Gilot & Carlton Lake, Life with Picasso (1964) — a former partner's own firsthand account" }, { id: "src_pp_stein", kind: "archive", title: "Gertrude Stein, correspondence and memoir accounts of Picasso during the early Cubist period" }, { id: "src_pp_wikipedia", kind: "wikipedia", title: "Pablo Picasso", url: "https://en.wikipedia.org/wiki/Pablo_Picasso" }],
+    sources: [{ id: "src_pp_richardson", kind: "biography", title: "John Richardson, A Life of Picasso (4 volumes, 1991-2021)" }, { id: "src_pp_gilot", kind: "biography", title: "Françoise Gilot & Carlton Lake, Life with Picasso (1964) — a former partner's own firsthand account" }, { id: "src_pp_stein", kind: "archive", title: "Gertrude Stein, correspondence and memoir accounts of Picasso during the early Cubist period" }, { id: "src_pp_wikipedia", kind: "wikipedia", title: "Pablo Picasso", url: "https://en.wikipedia.org/wiki/Pablo_Picasso" }, { id: "src_pp_pbs_demoiselles", kind: "archive", title: "Culture Shock: Les Demoiselles d'Avignon (PBS)", url: "https://www.pbs.org/wgbh/cultureshock/flashpoints/visualarts/picasso.html" }],
     rows: {
       // Documented sustained engagement with African and Iberian sculpture, printmaking, ceramics, and stage design across his career (not only painting), each a genuinely new technical domain he took up seriously and produced substantial work in, per Richardson's documented catalogue of his output.
       curiosity: [72, 0.58, "s", "A"],
@@ -824,6 +827,8 @@ const seeds: PersonSeed[] = [
       { id: "src_tr_morris_rise", kind: "biography", title: "Edmund Morris, The Rise of Theodore Roosevelt (1979)" }, { id: "src_tr_morris_tr", kind: "biography", title: "Edmund Morris, Theodore Rex (2001)" }, { id: "src_tr_autobiography", kind: "archive", title: "Theodore Roosevelt, An Autobiography (1913) — his own account, read critically alongside independent biography" }, { id: "src_tr_letters", kind: "archive", title: "Elting E. Morison, ed., The Letters of Theodore Roosevelt" }, { id: "src_tr_wikipedia", kind: "wikipedia", title: "Theodore Roosevelt", url: "https://en.wikipedia.org/wiki/Theodore_Roosevelt" },
       { id: "src_troosevelt_wikipedia", kind: "wikipedia", title: "Theodore Roosevelt", url: "https://en.wikipedia.org/wiki/Theodore_Roosevelt" },
       { id: "src_troosevelt_nps_conservation", kind: "institution", title: "US National Park Service — Theodore Roosevelt and Conservation", url: "https://www.nps.gov/thro/learn/historyculture/theodore-roosevelt-and-conservation.htm" },
+      { id: "src_tr_rough_riders_text", kind: "archive", title: "Theodore Roosevelt, The Rough Riders (Project Gutenberg)", url: "https://www.gutenberg.org/cache/epub/13000/pg13000-images.html" },
+      { id: "src_tr_whha", kind: "archive", title: "Theodore Roosevelt (White House Historical Association)", url: "https://www.whitehousehistory.org/bios/theodore-roosevelt" },
     ],
     rows: {
       // Kept detailed naturalist field journals from childhood through his final African and Amazon expeditions, personally collected and catalogued specimens for the Smithsonian, and authored serious ornithological notes alongside his political writing — a documented, lifelong pattern, not a single interest.

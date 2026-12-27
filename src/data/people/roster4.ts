@@ -764,6 +764,7 @@ const seeds: PersonSeed[] = [
       { id: "src_bohr_photon_box", kind: "archive", title: "H. Nikolic, \"EPR before EPR: a 1930 Einstein-Bohr thought experiment revisited\" (2012)", url: "https://arxiv.org/abs/1203.1139" },
       { id: "src_bohr_discussion_einstein", kind: "archive", title: "Niels Bohr, Discussions with Einstein on Epistemological Problems in Atomic Physics (1949)", url: "https://www.marxists.org/reference/subject/philosophy/works/dk/bohr.htm" },
       { id: "src_bohr_nobel_bio", kind: "institution", title: "The Nobel Prize — Niels Bohr, biographical", url: "https://www.nobelprize.org/prizes/physics/1922/bohr/biographical/" },
+      { id: "src_bohr_memo_1944", kind: "archive", title: "Niels Bohr's Memorandum to President Roosevelt, July 1944 (atomicarchive.com)", url: "https://www.atomicarchive.com/resources/documents/manhattan-project/bohr-memo.html" },
     ],
     rows: {
       // The Bohr model of the atom and the later Copenhagen interpretation of quantum mechanics required building a coherent conceptual framework that reconciled classical and quantum phenomena, documented via his Nobel-cited work and Pais's detailed intellectual biography.
@@ -1101,7 +1102,7 @@ const seeds: PersonSeed[] = [
       attribution: "Miguel Cabrera, c.1750, Museo Nacional de Historia, Castillo de Chapultepec, Mexico City — a posthumous portrait painted approximately 55 years after Sor Juana's death, not a lifetime likeness",
       kind: "historical_depiction",
     },
-    sources: [{ id: "src_sorjuana_wikipedia", kind: "wikipedia", title: "Sor Juana Inés de la Cruz", url: "https://en.wikipedia.org/wiki/Sor_Juana_In%C3%A9s_de_la_Cruz" }, { id: "src_sorjuana_respuesta", kind: "archive", title: "La Respuesta a Sor Filotea de la Cruz (1691)" }, { id: "src_sorjuana_paz", kind: "biography", title: "Octavio Paz, Sor Juana, or, The Traps of Faith (1988)" }],
+    sources: [{ id: "src_sorjuana_wikipedia", kind: "wikipedia", title: "Sor Juana Inés de la Cruz", url: "https://en.wikipedia.org/wiki/Sor_Juana_In%C3%A9s_de_la_Cruz" }, { id: "src_sorjuana_respuesta", kind: "archive", title: "La Respuesta a Sor Filotea de la Cruz (1691)" }, { id: "src_sorjuana_paz", kind: "biography", title: "Octavio Paz, Sor Juana, or, The Traps of Faith (1988)" }, { id: "src_sorjuana_poets", kind: "archive", title: "Sor Juana Inés de la Cruz (Academy of American Poets)", url: "https://poets.org/poet/sor-juana-ines-de-la-cruz" }, { id: "src_sorjuana_reply_enc", kind: "institution", title: "Reply to Sor Philotea (Encyclopedia.com)", url: "https://www.encyclopedia.com/arts/culture-magazines/reply-sor-philotea" }],
     rows: {
       // Documented (including in her own account) to have taught herself to read as a small child, learned Latin in a small number of lessons, and assembled one of the largest private libraries in colonial Spanish America (~4,000 volumes).
       curiosity: [92, 0.75, "d", "A"],

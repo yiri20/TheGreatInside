@@ -963,6 +963,7 @@ const seeds: PersonSeed[] = [
         title: "Frida: A Biography of Frida Kahlo (book article — 2002 film adaptation)",
         url: "https://en.wikipedia.org/wiki/Frida:_A_Biography_of_Frida_Kahlo",
       },
+      { id: "src_kahlo_nmwa", kind: "archive", title: "Frida Kahlo (National Museum of Women in the Arts)", url: "https://www.nmwa.org/art/artists/frida-kahlo/" },
     ],
     // Verified 2026-08 via a direct fetch of the Commons file page: a
     // gelatin silver print by her father, Guillermo Kahlo, dated 16 October

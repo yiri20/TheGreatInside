@@ -358,6 +358,7 @@ const seeds: PersonSeed[] = [
       { id: "src_mandela_foundation_1985", kind: "institution", title: "Nelson Mandela Foundation — 25 years since Nelson Mandela rejected PW Botha's offer", url: "https://nelsonmandela.org/news/entry/foundation-marks-25-years-since-nelson-mandela-rejected-pw-bothas-offer-of-" },
       { id: "src_mandela_rivonia_speech_wikipedia", kind: "wikipedia", title: "I Am Prepared to Die", url: "https://en.wikipedia.org/wiki/I_Am_Prepared_to_Die" },
       { id: "src_mandela_foundation_dock", kind: "archive", title: "Nelson Mandela Foundation — I am prepared to die", url: "https://www.nelsonmandela.org/news/entry/i-am-prepared-to-die" },
+      { id: "src_mandela_coetsee_pbs", kind: "press", title: "Interview with Kobie Coetsee (PBS Frontline)", url: "https://www.pbs.org/wgbh/pages/frontline/shows/mandela/interviews/coetsee.html" },
     ],
     // Verified 2026-08 via a direct fetch of the Commons file page:
     // originally sourced from Flickr (South Africa The Good News), dated
@@ -823,6 +824,7 @@ const seeds: PersonSeed[] = [
         title: "Berkshire Hathaway 1996 Annual Report (Chairman's Letter)",
         url: "https://www.berkshirehathaway.com/1996ar/1996.html",
       },
+      { id: "src_buffett_1989_letter", kind: "archive", title: "Berkshire Hathaway: Chairman's Letter, 1989", url: "https://www.berkshirehathaway.com/letters/1989.html" },
     ],
     rows: {
       curiosity: [65, 0.55, "s", "N"],
@@ -1215,6 +1217,7 @@ const seeds: PersonSeed[] = [
       { id: "src_rfranklin_nlm_dna", kind: "archive", title: "National Library of Medicine — The DNA Riddle: King's College, London, 1951-1953", url: "https://profiles.nlm.nih.gov/spotlight/kr/feature/dna" },
       { id: "src_rfranklin_carbon_text", kind: "archive", title: "National Library of Medicine — full text of Franklin's 1951 carbon paper", url: "https://collections.nlm.nih.gov/ocr/nlm:nlmuid-101584586X81-doc" },
       { id: "src_rfranklin_nlm_coal", kind: "archive", title: "National Library of Medicine — The Holes in Coal: Research at BCURA and in Paris, 1942-1951", url: "https://profiles.nlm.nih.gov/spotlight/kr/feature/coal" },
+      { id: "src_rfranklin_nlm_overview", kind: "archive", title: "The Rosalind Franklin Papers: Biographical Overview (US National Library of Medicine)", url: "https://profiles.nlm.nih.gov/spotlight/kr/feature/biographical" },
     ],
     // Verified 2026-08 via a direct fetch of the Commons file page: MRC
     // Laboratory of Molecular Biology, from Jennifer Glynn's personal

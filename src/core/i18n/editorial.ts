@@ -49,15 +49,15 @@ export const EDITORIAL_EN: Record<string, string> = {
   "leonardo-da-vinci.achievement.3":
     "Leonardo wrote that he had dissected more than ten human bodies to understand the veins. No single body lasted long enough, so he worked through several, then repeated the whole study to see the differences.",
   "leonardo-da-vinci.moment.1":
-    "In an undated letter seeking work from Ludovico Sforza, Duke of Milan, he introduced himself primarily as a military and civil engineer — bridges, armored vehicles, catapults — and mentioned painting only near the end of the letter.",
+    "In a draft letter seeking work from Ludovico Sforza, the ruler of Milan, Leonardo listed bridges, guns and other engines of war first. Only near the end did he mention sculpture and painting.",
   "leonardo-da-vinci.moment.2":
     "Leonardo began the Mona Lisa around 1503. It seems never to have been handed to the family who commissioned it, and he may still have been working on it more than ten years later.",
   "leonardo-da-vinci.turning_point.1":
-    "Conducted dissections in secret, at hospitals at night, in an era when the practice was legally and religiously fraught — and revised his own earlier anatomical drawings more than once as later dissections contradicted what he had first assumed.",
+    "Leonardo wrote that he had dissected more than ten human bodies to understand the veins. His drawings of the body span many years, and historians see some of his earlier ideas corrected in later ones.",
   "leonardo-da-vinci.interpretation.moment.1":
-    "This is consistent with the profile's high opportunity sensing score: the letter reads the patron's actual priorities rather than leading with the work he is remembered for today — a specific-situation read, not a general claim about what he valued most.",
+    "He led with what a ruler at war was likely to need, not with what he is famous for now.",
   "leonardo-da-vinci.interpretation.turning_point.1":
-    "This helps explain the profile's moderate belief updating score: a willingness to revise an established drawing once observation contradicted it, though the surviving evidence for this is closer to a documented pattern of practice than an explicit written reversal.",
+    "The drawings suggest that looking changed his mind, though he rarely said so in words.",
   "leonardo-da-vinci.life_arc.1": "Born in Vinci, near Florence.",
   "leonardo-da-vinci.life_arc.2": "Apprenticed under the painter Andrea del Verrocchio in Florence.",
   "leonardo-da-vinci.life_arc.3":
@@ -112,13 +112,13 @@ export const EDITORIAL_EN: Record<string, string> = {
   "marie-curie.achievement.3":
     "When war came in 1914, Curie persuaded the French government to let her set up its first military radiology centres. She begged cars and equipment from people she knew and had them turned into travelling X-ray vans.",
   "marie-curie.moment.1":
-    "Processed several tons of pitchblende ore by hand over roughly four years in a converted shed with a leaking glass roof and no proper ventilation, using improvised equipment, to isolate a fraction of a gram of pure radium.",
+    "Over about four years Marie Curie worked through tons of pitchblende residue in a shed in Paris to separate a small amount of radium. In 1902 she had about a tenth of a gram.",
   "marie-curie.moment.2":
     "Continued working directly with radioactive material for years without protective measures that were not yet understood to be necessary — her notebooks are still radioactive enough today that they are stored in lead-lined boxes.",
   "marie-curie.turning_point.1":
     "After her husband and research partner Pierre was killed in a street accident in 1906, she took over his professorship at the Sorbonne — becoming its first female professor — and continued the research programme alone rather than stepping back from it.",
   "marie-curie.interpretation.moment.1":
-    "This is consistent with the profile's very high discipline and persistence scores — years of unglamorous, physically demanding labor with no guarantee the ore would yield anything at all.",
+    "The work was slow and heavy, and the amount at the end was tiny.",
   "marie-curie.interpretation.turning_point.1":
     "This helps explain the profile's high need for autonomy score: choosing to carry a shared research program forward alone, in public, rather than let it end with her collaborator.",
   "marie-curie.life_arc.1": "Born.",
@@ -144,7 +144,7 @@ export const EDITORIAL_EN: Record<string, string> = {
   "ada-lovelace.achievement.1":
     "Her 1843 \"Notes\" on Charles Babbage's proposed Analytical Engine include what is widely considered the first published algorithm written for a machine — a method for computing Bernoulli numbers.",
   "ada-lovelace.achievement.2":
-    "Recognized that the Analytical Engine could operate on more than numbers — she wrote that it could, in principle, compose music — a conceptual leap toward general-purpose computing that went beyond how Babbage himself described his own invention.",
+    "In her 1843 notes Lovelace wrote that the Analytical Engine could act on things other than numbers. If the relations between musical sounds could be expressed in the right way, she suggested, it might compose music.",
   "ada-lovelace.moment.1":
     "Lovelace was asked to translate an article on Babbage's Analytical Engine from French. The notes she added were about three times as long as the article itself.",
   "ada-lovelace.moment.2":
@@ -152,7 +152,7 @@ export const EDITORIAL_EN: Record<string, string> = {
   "ada-lovelace.turning_point.1":
     "Meeting Charles Babbage as a seventeen-year-old and seeing his prototype Difference Engine set the direction of the mathematical work she pursued for the rest of her short life — work she returned to a decade later, when a routine translation assignment about Babbage's newer Analytical Engine became the occasion for her own extensive, original \"Notes.\"",
   "ada-lovelace.interpretation.achievement.2":
-    "This shows the profile's high opportunity sensing score in practice: noticing an implication of someone else's machine that its own inventor had not emphasized.",
+    "She looked past what the machine was designed for to what it might be used for.",
   "ada-lovelace.life_arc.1": "Born.",
   "ada-lovelace.life_arc.2": "Steered toward the study of mathematics and science by her mother.",
   "ada-lovelace.life_arc.3": "Met Charles Babbage as a teenager and saw his prototype Difference Engine.",
@@ -196,7 +196,7 @@ export const EDITORIAL_EN: Record<string, string> = {
   "frida-kahlo.achievement.1":
     "Developed a distinctive painting style blending Mexican folk-art traditions with symbolic, often unflinching self-portraiture exploring pain, identity, and the body — work that only reached wide international recognition well after her death.",
   "frida-kahlo.moment.1":
-    "After a near-fatal bus accident in 1925 left her bedridden for months, she began painting lying on her back using a specially mounted mirror and an easel her mother had arranged over the bed.",
+    "In 1925 Kahlo was badly hurt in a bus accident and spent a long time in bed. During her recovery she began to paint, with an easel she could use lying down and a mirror so that she could be her own model.",
   "frida-kahlo.moment.2":
     "Biographical accounts describe her, as an unknown young artist, approaching the already-famous muralist Diego Rivera directly and unprompted to ask for his honest opinion of her paintings.",
   "frida-kahlo.turning_point.1":
@@ -204,7 +204,7 @@ export const EDITORIAL_EN: Record<string, string> = {
   "frida-kahlo.legacy":
     "Kahlo's international reputation was largely posthumous. Her work reached a wide audience beyond Mexico only after a 1982 retrospective at London's Whitechapel Gallery — the first exhibition of her work outside Mexico — and Hayden Herrera's 1983 biography Frida, which introduced her life and work to a broad English-language readership and was later adapted into the 2002 film Frida starring Salma Hayek. She is now widely read as a symbol of Mexican national identity and of the feminist art movements that took shape mostly after her death — a later reception distinct from her own paintings' declared subject matter of pain, identity, and the body. In November 2025, her 1940 painting El Sueño (La Cama) sold at auction for $54.7 million, the highest price ever paid at auction for a work by a female artist.",
   "frida-kahlo.interpretation.moment.1":
-    "This is a clear instance of the profile's high resourcefulness score: continuing creative work under a severe physical constraint by improvising the equipment that made it possible, rather than waiting for the constraint to lift.",
+    "She worked with what was within reach, including herself.",
   "frida-kahlo.life_arc.1": "Born.",
   "frida-kahlo.life_arc.2":
     "A near-fatal bus accident ended her plan to study medicine; she began painting during recovery.",
@@ -242,11 +242,11 @@ export const EDITORIAL_EN: Record<string, string> = {
   "nelson-mandela.moment.1":
     "On Robben Island, organized informal prisoner education using smuggled books and improvised study groups, turning the prison itself into what other inmates later called \"the university.\"",
   "nelson-mandela.moment.2":
-    "Initiated secret negotiations with the apartheid government from within prison, at first without his own movement's full knowledge or authorization.",
+    "In the mid-1980s Mandela began private talks with the government from prison. In his autobiography he wrote that he did this before telling his colleagues, because he expected them to object.",
   "nelson-mandela.turning_point.1":
     "After his release in 1990, chose to pursue negotiation over continued armed struggle — a controversial position within parts of his own movement at the time, and the path that led to the 1994 election.",
   "nelson-mandela.interpretation.moment.2":
-    "This sits alongside the profile's dual-edged proactive agency score: the same self-initiated act that later helped end apartheid carried real risk of being disowned by his own movement if it had gone differently.",
+    "He took the first step himself, and accepted that his own side might disown it.",
   "nelson-mandela.interpretation.moment.1":
     "This reflects the profile's high resourcefulness score: building a functioning institution out of almost nothing, inside conditions designed to prevent exactly that.",
   "nelson-mandela.life_arc.1": "Born.",
@@ -402,13 +402,13 @@ export const EDITORIAL_EN: Record<string, string> = {
   "wu-zetian.achievement.3":
     "In the years before her formal accession in 690, sponsored a reinterpreted Buddhist text prophesying a female ruler as a bodhisattva's incarnation, and had temples built empire-wide to spread the narrative — a sustained campaign of political legitimation with no precedent in Chinese imperial history to draw on.",
   "wu-zetian.moment.1":
-    "She appointed Shangguan Wan'er — whose family Wu Zetian had previously had destroyed — to chief drafter of imperial edicts, one of the most sensitive positions at court.",
+    "Wu Zetian made Shangguan Wan'er a secretary who drafted imperial edicts, although Wan'er's grandfather had been executed after opposing Wu.",
   "wu-zetian.moment.2":
     "She restructured mourning-ritual and ancestor-worship codes to require female ancestors be honored alongside male ones, and mourning periods for mothers to match those for fathers — changing the ritual and legal treatment of gender within the imperial system, not only exercising power within it unchanged.",
   "wu-zetian.turning_point.1":
     "Rather than continuing to rule only as regent for a male heir — the path traditionally available to a powerful court widow or mother — she formally founded her own dynasty and took the title of emperor herself in 690, a departure with no precedent to follow in Chinese history.",
   "wu-zetian.interpretation.moment.1":
-    "This reflects the profile's adaptability score: a specific, pragmatic personnel decision that prioritized present political usefulness over past personal enmity, not a general claim about how she treated rivals.",
+    "She gave a trusted post to someone from a family she had ruined.",
   "wu-zetian.interpretation.turning_point.1":
     "This helps explain the profile's need for autonomy score: choosing an unprecedented formal title over continuing to exercise the same real power through an existing, more conventional role.",
 
@@ -500,11 +500,11 @@ export const EDITORIAL_EN: Record<string, string> = {
   "ernest-shackleton.moment.2":
     "Alfred Lansing's account of the ice-camp period describes Shackleton deliberately keeping a crew member who was reportedly more openly critical of him in closer physical proximity — managing potential dissent directly rather than avoiding the tension.",
   "ernest-shackleton.turning_point.1":
-    "The expedition's original goal — an overland crossing of Antarctica — became entirely impossible once Endurance was crushed and sank. What followed was an improvised, nearly two-year survival operation built and adjusted in response to changing conditions as they occurred, with no advance plan for any of it.",
+    "Shackleton set out in 1914 to cross Antarctica. After pack ice trapped and crushed his ship Endurance in 1915, the aim became getting everyone home. Camps on the ice, an open-boat voyage and several rescue attempts followed, until the last men from the ship were picked up in August 1916.",
   "ernest-shackleton.interpretation.moment.1":
     "He could take great risks. He gave up the prize when it would have cost the men their lives.",
   "ernest-shackleton.interpretation.turning_point.1":
-    "Both the profile's high adaptability score and its more moderate planning orientation score fit this moment: the plan that mattered here was not the original one, but the sequence of adjustments made after it failed.",
+    "When the goal became impossible he set a new one, and changed the plan as the ice and the sea changed.",
   "ernest-shackleton.life_arc.1": "Born.",
   "ernest-shackleton.life_arc.2": "Served on Scott's Discovery Expedition, his first Antarctic voyage.",
   "ernest-shackleton.life_arc.3":
@@ -600,15 +600,15 @@ export const EDITORIAL_EN: Record<string, string> = {
   "charles-darwin.achievement.3":
     "His published work spanned geology (a theory of coral reef formation), zoology (the barnacle monograph), botany (studies of orchid pollination and climbing plants), and psychology (The Expression of the Emotions in Man and Animals) — each a completed, serious body of work rather than a passing interest.",
   "charles-darwin.moment.1":
-    "At the widely publicized 1860 Oxford debate over his theory, Darwin did not attend or speak in his own defense, leaving Thomas Huxley to argue publicly on his behalf.",
+    "Darwin was not at Oxford in June 1860 when his theory was debated there. He was at a clinic near London being treated for a stomach illness, and Thomas Huxley and Joseph Hooker spoke for the theory.",
   "charles-darwin.moment.2":
     "Working from home at Down House rather than any institutional laboratory, he tested his ideas about seed dispersal by soaking seeds in seawater for weeks to see which still germinated, and ran controlled pollination experiments on orchids using ordinary garden equipment.",
   "charles-darwin.moment.3":
     "When the naturalist Alfred Russel Wallace independently arrived at a strikingly similar theory in 1858, Darwin's colleagues arranged a joint presentation to the Linnean Society crediting both men, rather than Darwin moving to assert sole priority over the idea.",
   "charles-darwin.turning_point.1":
-    "Darwin held his theory of natural selection privately for roughly two decades, by his own account out of anxiety over its reception — in one letter comparing the prospect of publishing to 'confessing a murder.' He only moved to publish in 1858, after Wallace's letter describing an equivalent theory arrived and made further delay untenable.",
+    "Darwin worked out natural selection by the late 1830s but did not publish it for about twenty years. In 1844 he told a friend that saying species change was \"like confessing a murder.\" He went public in 1858, after Alfred Russel Wallace sent him an essay with the same idea.",
   "charles-darwin.interpretation.moment.1":
-    "Set beside the broader pattern his correspondence and biographers describe — routing confrontation over the theory through allies rather than engaging it directly — this reads as one instance of a general operating mode, not an isolated act of nerves.",
+    "Illness kept him away, so this says little about how he faced conflict. He usually argued by letter and left public debate to his friends.",
   /* Profile V2 pilot (2026-08), control case: existing achievements/moments/
      turning point are already strong and deliberately left unrewritten --
      only Life Arc and Legacy added, both basic uncontested chronology
@@ -627,7 +627,7 @@ export const EDITORIAL_EN: Record<string, string> = {
   "charles-darwin.legacy":
     "Darwin's theory of evolution by natural selection became the unifying framework of modern biology, and On the Origin of Species remains one of the most consequential books in the history of science. His extensive notebooks and correspondence, preserved and studied for more than a century after his death, continue to shape how historians of science understand the development of his ideas.",
   "charles-darwin.interpretation.turning_point.1":
-    "The profile's low risk-tolerance score is one plausible reading of that two-decade wait; professional caution or sheer thoroughness would explain some of the same delay, but Darwin's own description of the decision makes a temperamental reading hard to set aside entirely.",
+    "Caution may explain part of the wait. So may his wish to gather more evidence, and a study of barnacles that took eight years.",
 
   /* --------------------------------------------- Batch 2: Douglass */
   "frederick-douglass.achievement.1":
@@ -637,7 +637,7 @@ export const EDITORIAL_EN: Record<string, string> = {
   "frederick-douglass.achievement.3":
     "He founded and edited the abolitionist newspaper The North Star, and later held two federal appointments — Recorder of Deeds for the District of Columbia and Minister Resident to Haiti — sustained institutional leadership across markedly different roles.",
   "frederick-douglass.moment.1":
-    "Douglass met directly with President Lincoln on two documented occasions to advocate for equal pay and equal treatment for Black Union soldiers, having already recruited soldiers for the Union Army himself, including his own sons.",
+    "In August 1863 Douglass went to see Abraham Lincoln to protest that Black soldiers were paid and treated worse than white soldiers. He had helped to recruit them, and two of his sons were among them.",
   "frederick-douglass.moment.2":
     "His 1838 escape from slavery was carefully prepared rather than impulsive: he secured a borrowed sailor's protection papers in advance and timed the journey around a specific train and boat schedule, carrying legal and physical risks that were severe and well understood if he were recaptured.",
   "frederick-douglass.turning_point.1":
@@ -645,7 +645,7 @@ export const EDITORIAL_EN: Record<string, string> = {
   "frederick-douglass.turning_point.2":
     "Douglass once shared William Lloyd Garrison's view that the US Constitution protected slavery. He came to read it as a text that could be used against slavery, said so publicly by 1851, and the split between the two men became one of the abolitionist movement's best-known divisions.",
   "frederick-douglass.interpretation.moment.1":
-    "Read against the profile's proactive agency score, this is the same pattern in a different arena: rather than waiting to see how Black soldiers' treatment would be decided, he sought out the country's most powerful office directly.",
+    "He took the complaint straight to the president.",
   "frederick-douglass.interpretation.turning_point.1":
     "The profile's high need for autonomy score sits close to this account: Douglass frames the change not as a shift in legal status, which did not change that day, but as a shift in his own sense of who actually controlled him.",
   "frederick-douglass.interpretation.turning_point.2":
@@ -684,17 +684,17 @@ export const EDITORIAL_EN: Record<string, string> = {
   "ibn-sina.achievement.3":
     "A surviving bibliography attributes him with more than 240 works across medicine, philosophy, logic, astronomy, and poetry — sustained written output he produced alongside a separate, demanding career as a court physician and, later, as vizier to a ruling court.",
   "ibn-sina.moment.1":
-    "By his own account, he successfully treated the Samanid ruler Nuh ibn Mansur as a young physician still in his teens, and used the resulting favor specifically to gain access to the ruler's extensive royal library — a named, dated episode rather than a general claim about early ambition.",
+    "By his own account, Ibn Sina was still in his teens when he helped to treat the Samanid ruler Nuh ibn Mansur. He then asked to use the ruler's library, and was let in.",
   "ibn-sina.moment.2":
     "Historical accounts describe him escaping a period of imprisonment in disguise during one of the political upheavals of his career — a single vivid episode, not part of a broader documented pattern of similar escapes.",
   "ibn-sina.moment.3":
     "For an extended period, he worked closely with his student and secretary al-Juzjani, who assisted with his later writing and personally preserved the autobiography Ibn Sina dictated — nearly everything known about his early life comes down to us through this one working relationship.",
   "ibn-sina.turning_point.1":
-    "By his own account, he reread Aristotle's Metaphysics roughly forty times as a young man without fully grasping it, until a short commentary by al-Farabi, encountered almost by chance, gave him the key to understanding it. Only after that breakthrough did he move on to writing his own original philosophical work, rather than remaining stalled on someone else's text.",
+    "Ibn Sina wrote that he had read Aristotle's Metaphysics forty times without understanding its purpose. Then he bought a short work by al-Farabi that a bookseller pressed on him, and the book became clear.",
   "ibn-sina.interpretation.moment.1":
-    "The sequence is the interesting part for the profile's opportunity sensing score: the medical success came first, and by his own account the library access was something he deliberately pursued using the goodwill it created, not a passive perk that simply followed from being a talented young physician.",
+    "He turned one success into access to the books he wanted.",
   "ibn-sina.interpretation.turning_point.1":
-    "Worth reading as more than a simple persistence anecdote: forty readings show real staying power, but what actually broke the impasse was someone else's short commentary, not further repetition of his own approach — a reminder that a high persistence score describes effort sustained, not necessarily the method that finally works.",
+    "The rereading shows persistence. What solved the problem was another person's explanation.",
   "ibn-sina.life_arc.1": "Born.",
   "ibn-sina.life_arc.2": "By his own account, treated the Samanid ruler Nuh ibn Mansur and gained access to the royal library.",
   "ibn-sina.life_arc.3": "By his own account, a commentary by al-Farabi gave him the key to understanding Aristotle's Metaphysics.",
@@ -713,13 +713,13 @@ export const EDITORIAL_EN: Record<string, string> = {
   "martin-luther-king-jr.moment.2":
     "Written during his 1963 Birmingham jailing, 'Letter from Birmingham Jail' directly and systematically rebuts specific published criticisms from a group of fellow clergy point by point, addressing their argument that his campaign's timing was premature — a structured written rebuttal, not only a rhetorical appeal.",
   "martin-luther-king-jr.moment.3":
-    "Before building the strategic framework he used in the American civil rights movement, he pursued formal theological doctoral study and specifically studied Gandhian nonviolent method in depth, adapting it rather than simply invoking it.",
+    "King wrote that he first met Gandhi's ideas while studying theology, and that they gave him a method for social reform. He learned to use it during the Montgomery bus boycott, with advice from experienced organizers such as Bayard Rustin.",
   "martin-luther-king-jr.turning_point.1":
     "In his final years, King broadened his public focus from segregation specifically to economic justice — organizing the Poor People's Campaign — and, in his 1967 Riverside Church address, to public opposition to the Vietnam War. Both moves drew significant criticism, including from some longtime allies who saw them as a costly dilution of the civil rights message.",
   "martin-luther-king-jr.interpretation.moment.1":
     "The choice reads less like tolerating a conflict that happened to arise and more like locating, in advance, exactly where a confrontation would do the most strategic work — a pattern the profile's opportunity sensing score also picks up on.",
   "martin-luther-king-jr.interpretation.moment.3":
-    "Studying and adapting an existing method, rather than applying raw talent, is closer to what the profile's mastery orientation score is picking up here: the approach he became known for was deliberately developed, not simply improvised.",
+    "He studied the method, then learned more of it by using it, with help.",
   "martin-luther-king-jr.interpretation.turning_point.1":
     "The profile's belief updating score is easy to test against this specific record: this was a costly, publicly criticized expansion of position rather than a comfortable pivot, which is exactly the kind of evidence that should carry more weight than a change made under no real pressure at all.",
   "martin-luther-king-jr.life_arc.1": "Born.",
@@ -768,7 +768,7 @@ export const EDITORIAL_EN: Record<string, string> = {
   "hildegard-of-bingen.achievement.3":
     "She founded and led two monastic communities over her life, Rupertsberg and later Eibingen — sustained institutional leadership documented in the monastic records of the period.",
   "hildegard-of-bingen.moment.1":
-    "Surviving letters show her sending unsolicited moral admonishment directly to Pope Eugenius III and to Emperor Frederick Barbarossa — she had also received a rare Church-sanctioned exception permitting her to preach publicly as a woman in the 12th century.",
+    "Hildegard wrote to popes, kings and the emperor Frederick Barbarossa, and some of her letters rebuke them. She also preached in public, which was rare for a woman in the twelfth century.",
   "hildegard-of-bingen.moment.2":
     "Hildegard told her abbot that she had been called to leave Disibodenberg with all its nuns and build a new house at Rupertsberg. He was unwilling to let them go. After several difficult months, in which she lay ill, he gave way.",
   "hildegard-of-bingen.moment.3":
@@ -776,7 +776,7 @@ export const EDITORIAL_EN: Record<string, string> = {
   "hildegard-of-bingen.turning_point.1":
     "Late in her life, Hildegard's monastery was placed under a severe ecclesiastical penalty, an interdict, after she refused a church authority's demand to exhume and remove the body of a man buried in the community's cemetery whom the authority considered excommunicated. She refused to comply and directly petitioned church officials until the interdict — which barred her community from performing the liturgy and music central to its life — was lifted only shortly before her death.",
   "hildegard-of-bingen.interpretation.moment.1":
-    "What matches the profile's independent thinking score here is something more specific than general confidence: these were letters she initiated herself, addressed unprompted to the two most powerful offices of her world, not responses solicited from her.",
+    "She told powerful men what she thought they were doing wrong.",
   "hildegard-of-bingen.interpretation.moment.2":
     "The person in her way was her own superior, and she did not drop the plan.",
   "hildegard-of-bingen.interpretation.turning_point.1":
@@ -798,13 +798,13 @@ export const EDITORIAL_EN: Record<string, string> = {
   "florence-nightingale.achievement.3":
     "Her statistical presentations directly persuaded British military and government officials to act, prompting a Royal Commission and a series of sanitary reforms that followed from her reports.",
   "florence-nightingale.moment.1":
-    "In 1854, rather than waiting to be officially deployed, she organized her own party of nurses and traveled with them to the Crimean War front to manage field hospital conditions directly, at real personal risk from disease in the war zone.",
+    "In 1854 Nightingale offered to go to the Crimean War just as the minister Sidney Herbert was writing to ask her. Officially appointed, she led a party of 38 nurses to the military hospital at Scutari.",
   "florence-nightingale.moment.2":
     "She rejected her family's expectation of a conventional upper-class marriage in order to pursue nursing, a profession considered disreputable for a woman of her social class at the time.",
   "florence-nightingale.turning_point.1":
     "After the Crimean War, Nightingale's health declined into a chronic illness that left her largely confined to her bed for most of the remaining five decades of her life. Rather than stepping back from reform work, she continued it entirely through statistical writing and correspondence — moving from British Army medical reform to public health in India — conducted almost entirely from her sickroom.",
   "florence-nightingale.interpretation.moment.1":
-    "This is the profile's proactive agency score in a fairly literal form: the party of nurses existed because she assembled it herself, not because a role was created and offered to her.",
+    "She had already made up her mind to go before the request arrived.",
   "florence-nightingale.interpretation.moment.2":
     "The profile's independent thinking score isn't just about privately holding an unconventional view here — she gave up a specific, expected path in order to act on it, which is a stronger form of the same evidence.",
   "florence-nightingale.interpretation.turning_point.1":
@@ -858,13 +858,13 @@ export const EDITORIAL_EN: Record<string, string> = {
   "sor-juana-ines-de-la-cruz.moment.1":
     "As a teenager, she was examined by a panel of scholars at the viceregal court and, by contemporary and later accounts, impressed them with the range of her knowledge — a specific, documented instance of direct public intellectual engagement before she entered convent life.",
   "sor-juana-ines-de-la-cruz.moment.2":
-    "She entered convent life as a deliberate, strategic choice rather than a purely religious calling: by her own documented account, it secured the time and personal autonomy for sustained study that marriage would not have allowed a woman in her era.",
+    "Sor Juana wrote that she had little wish to marry and wanted to live alone with her books, so the convent seemed the most fitting choice open to her.",
   "sor-juana-ines-de-la-cruz.turning_point.1":
     "Late in her life, after years of sustained disagreement with Church authorities over her intellectual pursuits, Sor Juana was pressured into giving up both her library and her writing. The scholarly and literary output that had continued for decades effectively ended there, not long before her death.",
   "sor-juana-ines-de-la-cruz.interpretation.moment.1":
     "This episode is worth separating from her later, more solitary convent scholarship: it shows the same intellectual range on direct public display, in a setting she did not control, rather than developed privately on her own terms.",
   "sor-juana-ines-de-la-cruz.interpretation.moment.2":
-    "This reads less as resignation to circumstance and more as the profile's resourcefulness score in a specific, well-documented form: locating an unconventional route to a goal — sustained scholarly life — that had no direct path open to her.",
+    "She found a respectable place in which she could go on studying.",
   "sor-juana-ines-de-la-cruz.interpretation.turning_point.1":
     "Worth stating plainly rather than smoothing over: the profile's high persistence and conflict tolerance scores describe how long she sustained her position, not that she prevailed in the end — the record includes a real defeat, not only a long resistance.",
   "sor-juana-ines-de-la-cruz.life_arc.1": "Born.",
@@ -914,13 +914,13 @@ export const EDITORIAL_EN: Record<string, string> = {
   "franz-kafka.moment.1":
     "Kafka instructed his friend Max Brod to burn his unpublished manuscripts, including the novels The Trial, The Castle, and Amerika, after his death. Brod did not comply, and all three were published posthumously.",
   "franz-kafka.moment.2":
-    "His letters to Felice Bauer document a sustained, explicit conflict between wanting a conventional domestic life and needing solitary time to write — a conflict that ultimately ended both of his engagements to her.",
+    "Kafka's letters to Felice Bauer return again and again to a conflict between marriage and the solitude he needed for writing. They were engaged twice and never married.",
   "franz-kafka.moment.3":
     "His own letters and diaries, corroborated by contemporaries including Max Brod, consistently describe him as socially anxious and self-doubting in his personal relationships — a documented pattern, not an inference from his literary reputation.",
   "franz-kafka.interpretation.moment.1":
     "A milder pattern of ordinary revision doesn't quite cover this — wanting nearly all of it erased is closer to what the profile's dual-edged perfectionism score is describing.",
   "franz-kafka.interpretation.moment.2":
-    "Read against the profile's need for autonomy score, this isn't cold feet about marriage in general — his own letters name the specific thing marriage would have cost him.",
+    "His letters name what he feared marriage would cost him. The illness diagnosed in 1917 also played a part in the end.",
 
   /* -------------------------------------------------- Batch 3: V. van Gogh */
   "vincent-van-gogh.achievement.1":
@@ -934,13 +934,13 @@ export const EDITORIAL_EN: Record<string, string> = {
   "vincent-van-gogh.moment.2":
     "He studied and collected Japanese ukiyo-e prints extensively, directly incorporating their flattened perspective and bold outlines into his own compositions — a documented interest that reached beyond his immediate painting practice.",
   "vincent-van-gogh.moment.3":
-    "He moved to Arles specifically to secure his own independent studio space, which his letters describe as a deliberate choice for creative independence rather than a matter of circumstance.",
+    "In 1888 Van Gogh moved to Arles in the south of France. He rented the Yellow House there and wrote to his brother about making it a \"Studio of the South,\" where several painters would work together.",
   "vincent-van-gogh.turning_point.1":
     "In 1880, aged 27, Van Gogh took up art in earnest at his brother Theo's suggestion. He had already worked as an art dealer, a teacher and a lay preacher. Theo supported him financially in the years that followed.",
   "vincent-van-gogh.interpretation.moment.1":
     "The profile's collaboration score is drawn narrowly from this one arrangement's documented outcome, not from a broader claim about how he got along with people.",
   "vincent-van-gogh.interpretation.moment.3":
-    "Worth noting for the profile's need for autonomy score: the studio wasn't where he happened to end up, but a space his own letters describe seeking out deliberately.",
+    "He wanted a place of his own, but not to be alone in it.",
   "vincent-van-gogh.interpretation.turning_point.1":
     "He began again without proof that it would work, and with someone who backed him.",
   "vincent-van-gogh.life_arc.1": "Born.",
@@ -1128,13 +1128,13 @@ export const EDITORIAL_EN: Record<string, string> = {
   "katherine-johnson.achievement.3":
     "In 1960 Johnson and the engineer Ted Skopinski published the equations for an orbital flight whose landing place is chosen in advance. She was the first woman in her division to be credited as an author of a research report.",
   "katherine-johnson.moment.1":
-    "She proactively requested inclusion in previously male-only editorial meetings for the Flight Research Division, rather than waiting to be invited.",
+    "At the Langley laboratory in the 1950s, Johnson asked to be let into the editorial meetings where the engineers discussed their research. No woman had attended them before.",
   "katherine-johnson.moment.2":
     "She completed high school by 14 and college by 18, advancing rapidly through West Virginia's segregated school system on the strength of sustained early mathematical interest.",
   "katherine-johnson.moment.3":
     "She is documented primarily as an individual technical contributor across her NASA career rather than in a formal team-leadership role — a picture drawn from that record rather than from her wider public renown.",
   "katherine-johnson.interpretation.moment.1":
-    "The profile's proactive agency score is a fairly literal match here: she wasn't invited into that room, she asked to be.",
+    "She was not invited. She asked.",
 
   /* -------------------------------------------------- Batch 3: Muhammad Ali */
   "muhammad-ali.achievement.1":
@@ -1346,11 +1346,11 @@ export const EDITORIAL_EN: Record<string, string> = {
   "ludwig-wittgenstein.moment.2":
     "Students and colleagues, including Bertrand Russell, documented him for intense, sustained concentration during philosophical work, including reportedly pacing for hours while working through a single problem.",
   "ludwig-wittgenstein.turning_point.1":
-    "During the First World War's aftermath he sustained six years of demanding work as a rural Austrian primary-school teacher — a role, and social position, far outside his prior academic standing and family wealth — part of what his biography describes as a deliberate, sustained pursuit of what he called \"the duty of full self-expression\" across a series of exacting roles: soldier, schoolteacher, architect, wartime hospital orderly, and returning philosopher.",
+    "After the First World War Wittgenstein left philosophy for some years and taught in village schools in Austria from 1920 to 1926. He returned to Cambridge and to philosophy in 1929.",
   "ludwig-wittgenstein.interpretation.achievement.2":
     "This is one of the more direct, self-documented instances of belief updating among the people profiled here: not a private reconsideration, but a public statement naming his own earlier work's errors.",
   "ludwig-wittgenstein.interpretation.turning_point.1":
-    "This sequence — each role taken up with total commitment and completed rather than abandoned partway — is the central documented thesis of his biography, and is consistent with the profile's persistence score.",
+    "He left a career that was open to him, and later came back to it.",
 
   /* -------------------------------------------------------- Batch 4: T. Edison */
   "thomas-edison.achievement.1":
@@ -1442,7 +1442,7 @@ export const EDITORIAL_EN: Record<string, string> = {
   "wilbur-wright.achievement.2":
     "Their three-axis control system — wing-warping for roll paired with a movable rudder for yaw, alongside pitch control — was a genuinely original engineering solution to the flight-control problem that other aviation inventors of the era had not solved, documented via the patent record and subsequent aviation-history assessment.",
   "wilbur-wright.moment.1":
-    "When their own glider tests failed to match Otto Lilienthal's previously published aerodynamic lift tables, the Wrights concluded the published data itself was wrong rather than assuming their own testing was flawed, and built their own wind tunnel to generate more reliable figures.",
+    "When their gliders lifted less than the published tables predicted, the Wright brothers began to doubt the tables. They built a small wind tunnel, measured wing shapes for themselves, and relied on those figures instead.",
   "wilbur-wright.moment.2":
     "For several years after their first successful flights, Wilbur and Orville deliberately avoided public demonstrations and press coverage, prioritizing patent protection for their still-unpatented invention over public recognition — a documented, sustained choice, not a brief period of caution.",
   "wilbur-wright.moment.3":
@@ -1450,7 +1450,7 @@ export const EDITORIAL_EN: Record<string, string> = {
   "wilbur-wright.turning_point.1":
     "The Wrights had kept their work private, and many people in Europe doubted that they had flown. On 8 August 1908 Wilbur flew in public near Le Mans. The flight lasted 1 minute 45 seconds, and the doubts ended with the flights that followed.",
   "wilbur-wright.interpretation.moment.1":
-    "Trusting first-hand test results over an established authority's published figures, and then building the tool needed to confirm it, is consistent with the profile's independent thinking and resourcefulness scores.",
+    "By their own account they had started with full faith in the printed data. The tests changed their minds.",
   "wilbur-wright.interpretation.turning_point.1":
     "He answered doubt with something people could see for themselves.",
   "wilbur-wright.life_arc.1": "Born.",
@@ -1556,11 +1556,11 @@ export const EDITORIAL_EN: Record<string, string> = {
   "niels-bohr.moment.2":
     "Warned of imminent arrest as Nazi occupation authorities moved against Danish Jews in 1943 — his mother was Jewish — Bohr fled Denmark for Sweden and eventually Britain and the United States, where he went on to work on the Manhattan Project.",
   "niels-bohr.turning_point.1":
-    "After his wartime work on the Manhattan Project, Bohr shifted his public efforts toward restraint: in 1944 he sent a direct memorandum to both Winston Churchill and Franklin Roosevelt warning of the dangers of an unrestrained postwar nuclear arms race and arguing for international openness around nuclear science, advocacy he continued for the rest of his life.",
+    "In July 1944, while the atomic bomb was still being built, Bohr wrote to Franklin Roosevelt that a future arms race could be avoided only through agreement and openness between nations. He had also met Winston Churchill, who was not persuaded. In 1950 he repeated the call in an open letter to the United Nations.",
   "niels-bohr.interpretation.moment.1":
     "This is a distinctive form of persuasive influence in the profile — not direct instruction or public rhetoric, but guiding others toward conclusions they arrive at themselves, consistent with the profile's persuasiveness score.",
   "niels-bohr.interpretation.turning_point.1":
-    "This shift, from wartime contributor to postwar advocate for openness, is consistent with the profile's impact motivation score, and echoes the same willingness to argue an unpopular position directly to power already visible in his decades-long public debates with Einstein over quantum theory.",
+    "He took a scientist's warning to the people who could act on it, and repeated it after they had not.",
   "niels-bohr.life_arc.1": "Born.",
   "niels-bohr.life_arc.2": "Proposed the Bohr model of the atom, later recognized with the 1922 Nobel Prize in Physics.",
   "niels-bohr.life_arc.3":
@@ -1587,11 +1587,11 @@ export const EDITORIAL_EN: Record<string, string> = {
   "immanuel-kant.moment.1":
     "Kant maintained such a precise, unvarying daily routine — including his afternoon walk — that residents of Königsberg reportedly set their clocks by it, a pattern corroborated across multiple contemporary and biographical accounts (Kuehn), not a single repeated anecdote.",
   "immanuel-kant.moment.2":
-    "After early academic promise, Kant published comparatively little through his forties and early fifties while privately developing his mature philosophical system, releasing the Critique of Pure Reason only at 57 — a deliberate, extended period of private revision, according to Kuehn's biography, rather than a lack of activity.",
+    "Kant published almost nothing of importance between 1770 and 1781 while he worked on the Critique of Pure Reason. The book appeared when he was 57.",
   "immanuel-kant.turning_point.1":
     "Kant's later work on religion, Religion within the Bounds of Bare Reason, drew formal censure from Prussian royal censors, who directed him not to write further on religious subjects — a real institutional consequence of a published position, in a career that Kuehn's biography otherwise describes as marked by institutional caution and an unusually careful, routine-bound public life.",
   "immanuel-kant.interpretation.moment.2":
-    "The length of this private revision period, not merely its existence, is what grounds the profile's dual-edged perfectionism score — the same standard that produced a famously rigorous system also delayed it for over a decade.",
+    "He gave about ten years to one book instead of publishing parts of it along the way.",
   "immanuel-kant.interpretation.turning_point.1":
     "This stands out precisely because it departs from the otherwise cautious pattern the rest of the profile describes — a considered risk taken within a careful life, not evidence of a broader pattern of confrontation.",
   "immanuel-kant.life_arc.1": "Born in Königsberg.",
@@ -1665,13 +1665,13 @@ export const EDITORIAL_EN: Record<string, string> = {
   "aristotle.achievement.2":
     "In the Prior Analytics Aristotle set out the first known formal system of deduction. It uses letters in place of particular subjects, so that an argument's form can be checked apart from its topic. It shaped the teaching of logic for some two thousand years.",
   "aristotle.moment.1":
-    "His biological treatises, particularly the History of Animals, record detailed anatomical observations of marine animals — including, by his own account, direct dissection — built from firsthand fieldwork around the island of Lesbos rather than secondhand report.",
+    "Aristotle's works on animals describe the outside and the inside of many sea creatures. He spent time on the island of Lesbos, consulted fishermen and beekeepers, and refers to dissections.",
   "aristotle.moment.2":
     "Ancient biographical tradition — most fully preserved in Diogenes Laertius's and Plutarch's accounts, both written several centuries after Aristotle's death but corroborating one another — holds that Philip II of Macedon invited him to tutor his son, the future Alexander the Great, at the royal court at Mieza around 343 BCE.",
   "aristotle.turning_point.1":
     "After Alexander died in 323 BCE, feeling in Athens turned against people with ties to Macedon. Aristotle, fearing for his safety, left for Chalcis. A story often repeated has him say that he would not let Athens sin twice against philosophy, meaning the death of Socrates. He died the following year.",
   "aristotle.interpretation.moment.1":
-    "Fieldwork like this is a distinct form of curiosity from purely theoretical inquiry — evidence gathered by going and looking, not only by reasoning from first principles.",
+    "He went to the animals, and to the people who knew them, as well as reasoning about them.",
   "aristotle.interpretation.turning_point.1": "Socrates had stayed. Aristotle weighed the danger and left.",
   "aristotle.life_arc.1": "Born.",
   "aristotle.life_arc.2": "Joined Plato's Academy in Athens, remaining for about twenty years.",
@@ -1862,9 +1862,9 @@ export const EDITORIAL_EN: Record<string, string> = {
   "alan-turing.achievement.3":
     "In a 1950 paper Turing set aside the question of whether machines can think. In its place he proposed a game: could a machine's written answers be told apart from a person's?",
   "alan-turing.moment.1":
-    "In 1941, with the Bletchley Park codebreaking effort short on staff and equipment despite official channels not acting with urgency, Turing wrote directly to Winston Churchill with colleagues, bypassing the normal chain of command. Churchill's \"Action this day\" response, ordering that they be given what they needed, is documented.",
+    "In October 1941 Turing and three colleagues at Bletchley Park wrote directly to Winston Churchill, because a shortage of staff was holding up their codebreaking. Churchill told his chief military adviser to give them all they wanted, \"on extreme priority.\"",
   "alan-turing.interpretation.moment.1":
-    "This is consistent with the profile's high proactive agency score: rather than escalate a resourcing problem through the ordinary channels available to him, he wrote directly to the one person positioned to act on it immediately.",
+    "Months of asking through the usual channels had not worked, so they wrote to the one person who could settle it.",
   "alan-turing.moment.2":
     "Turing's wartime codebreaking work was covered by the Official Secrets Act and remained classified for decades — he was never fully recognized for it during his own lifetime, when his public reputation rested almost entirely on his mathematical and computing work rather than on Bletchley Park.",
   "alan-turing.turning_point.1":
@@ -1957,9 +1957,9 @@ export const EDITORIAL_EN: Record<string, string> = {
   "rosalind-franklin.achievement.3":
     "At Birkbeck College from 1953 until her death in 1958, Franklin led X-ray studies of virus structure, establishing in 1955 that all tobacco mosaic virus particles were a uniform length — contradicting the prevailing view among virologists at the time — and secured the largest research grant Birkbeck had received to that point to study the structure of poliovirus, work left unfinished at her death.",
   "rosalind-franklin.moment.1":
-    "After WWII, moved to Paris for several years specifically to learn X-ray diffraction crystallography, a technique not readily available to her in England at the time — an entirely self-directed piece of skill acquisition.",
+    "After the war Franklin took a post at a government laboratory in Paris. There she learned to study carbons with X-ray diffraction and became highly skilled at it, before returning to England in 1951.",
   "rosalind-franklin.interpretation.moment.1":
-    "Read against the profile's proactive agency score, this is a case of going abroad to acquire a specific technical capability, rather than working only with the tools already close at hand.",
+    "She moved to another country for the work, and came back with the method she used from then on.",
   "rosalind-franklin.moment.2":
     "At King's College London, Franklin controlled the humidity around her DNA fibres by bubbling hydrogen through salt solutions. That showed two distinct forms of DNA. In May 1952 she and her student Raymond Gosling took the photograph now known as Photo 51.",
   "rosalind-franklin.turning_point.1":
@@ -2069,9 +2069,9 @@ export const EDITORIAL_EN: Record<string, string> = {
   "benjamin-franklin.achievement.4":
     "From 1776, Franklin represented the United States in France, where his diplomatic efforts helped secure the February 1778 Treaty of Alliance — French recognition of American independence and a formal military partnership that brought French troops, ships, and financing into the war. He went on to serve as United States Minister to France (1779–1785) and was among the American negotiators of the 1783 Treaty of Paris that ended the war; he remains the only person to have signed the Declaration of Independence, the Treaty of Paris, and the Constitution.",
   "benjamin-franklin.moment.1":
-    "Arrived in Philadelphia essentially penniless after leaving his Boston apprenticeship, and built his own printing business from that starting position — an episode he recounts in his own Autobiography.",
+    "Franklin arrived in Philadelphia at seventeen with, as he later wrote, a Dutch dollar and about a shilling in copper. He found work with a printer, and a few years later opened a printing house with a partner whose father put up the money.",
   "benjamin-franklin.interpretation.moment.1":
-    "This offers one example of the profile's resourcefulness score: a documented account, in his own words, of building a functioning business from close to nothing.",
+    "He had almost nothing to start with, so he offered his skill and found someone who could pay for the press.",
   "benjamin-franklin.turning_point.1":
     "For years sought reconciliation between the colonies and Britain as a loyal subject of the Crown, but shifted decisively toward supporting independence after the 1774 \"Cockpit\" hearing humiliation — one of several failed reconciliation efforts that preceded the change in his position.",
   "benjamin-franklin.interpretation.turning_point.1":
@@ -2966,13 +2966,13 @@ export const EDITORIAL_EN: Record<string, string> = {
   "marcus-aurelius.achievement.2":
     "Rather than ruling alone, he made the unprecedented choice to share the imperial throne with his adoptive brother Lucius Verus as co-emperor, an institutional arrangement Rome had not used before.",
   "marcus-aurelius.moment.1":
-    "When his own general Avidius Cassius declared himself emperor, Marcus Aurelius marched east to confront the revolt directly — and, according to Cassius Dio and Historia Augusta, said he wished to spare Cassius's life and offer clemency rather than pursue vengeance once the revolt collapsed.",
+    "In 175 the general Avidius Cassius declared himself emperor. Marcus Aurelius prepared to march against him, but the revolt collapsed within about three months, before the two met. Cassius Dio wrote that Marcus treated the provinces that had joined it leniently.",
   "marcus-aurelius.moment.2":
     "Book 1 of Meditations is a structured, specific catalog crediting named teachers — Junius Rusticus, Sextus, and others — for particular lessons learned, an unusually detailed self-authored record of his own intellectual formation.",
   "marcus-aurelius.turning_point.1":
     "Rather than direct the Marcomannic Wars from Rome, as many emperors of the era would have, he chose to personally command from the dangerous Danube frontier for years — a choice that likely contributed to his death near the front.",
   "marcus-aurelius.interpretation.moment.1":
-    "This is consistent with the profile's documented pattern of engaging conflict directly while avoiding escalation once a threat had passed — decisive but not vindictive.",
+    "He answered the revolt firmly, and did not seek revenge once it was over.",
   "marcus-aurelius.interpretation.turning_point.1":
     "This sits alongside the profile's documented risk tolerance: a sustained choice to accept personal danger at the front rather than direct the war from a place of safety.",
 
@@ -2990,11 +2990,11 @@ export const EDITORIAL_EN: Record<string, string> = {
   "abraham-lincoln.moment.2":
     "Cabinet members and aides independently recorded him defusing tense meetings with a folksy story or joke — a specific, repeated social technique, not a general reputation for humor.",
   "abraham-lincoln.turning_point.1":
-    "His own recorded position on slavery moved in three documented stages as the war's meaning changed: preserving the Union without touching it (his 1861 letter to Horace Greeley), the Emancipation Proclamation as a wartime measure (1863), then actively pushing the Thirteenth Amendment to end slavery outright (1865).",
+    "Lincoln's public position on slavery changed during the war. In August 1862 he wrote that his main aim was to save the Union, whatever that meant for slavery. In 1863 he issued the Emancipation Proclamation, and in 1865 he pressed Congress to end slavery by constitutional amendment.",
   "abraham-lincoln.interpretation.moment.1":
     "This is consistent with the profile's high conflict tolerance and dual-edged decisiveness: sustained tolerance for friction before a final, complete break, rather than either avoiding conflict or reacting to it immediately.",
   "abraham-lincoln.interpretation.turning_point.1":
-    "This tracks the profile's high adaptability score: a documented, staged change in position driven by circumstances, recorded in his own words at each stage rather than reconstructed afterward.",
+    "His stated aim widened as the war went on, and he put each step in writing.",
 
   /* ------------------------------------------------------- Roster 14: Theodore Roosevelt */
   "theodore-roosevelt.moment.3":
@@ -3006,15 +3006,15 @@ export const EDITORIAL_EN: Record<string, string> = {
   "theodore-roosevelt.achievement.2":
     "Wrote a naval history at 23 still cited by historians for its use of primary sources, then personally led the charge up Kettle Hill in Cuba under fire — two genuinely distinct forms of achievement, scholarly and physical, in the same decade of his life.",
   "theodore-roosevelt.moment.1":
-    "Resigned a safe post as Assistant Secretary of the Navy within days of the 1898 war declaration specifically to raise and personally lead a volunteer cavalry regiment, rather than direct the war effort from Washington.",
+    "When war with Spain began in 1898, Roosevelt resigned as Assistant Secretary of the Navy and joined a volunteer cavalry regiment. Offered the command of one, he asked instead to serve under Leonard Wood, who knew more about soldiering.",
   "theodore-roosevelt.moment.2":
     "Undertook the near-fatal 1913-14 Amazon \"River of Doubt\" expedition against the Royal Geographical Society's own warning that it was reckless at his age, and continued it after losing supplies and boats to rapids and contracting a near-fatal infection.",
   "theodore-roosevelt.turning_point.1":
-    "Broke from the Republican party he had led for two terms to mount a third-party 1912 \"Bull Moose\" campaign against his own hand-picked successor, William Howard Taft, splitting the vote and costing them both the election.",
+    "In 1912 Roosevelt left the Republican Party he had led as president and ran against William Howard Taft, the successor he had chosen. The Republican vote split between them, and Woodrow Wilson won.",
   "theodore-roosevelt.interpretation.moment.1":
-    "This is consistent with the profile's high risk tolerance and proactive agency: a specific, self-initiated choice to seek personal danger rather than direct events from safety, evidenced more than once across his life.",
+    "He left a desk in Washington for the front.",
   "theodore-roosevelt.interpretation.turning_point.1":
-    "This matches the profile's high independent thinking score: a costly, public break from his own party's establishment made on personal judgment rather than institutional loyalty.",
+    "He broke with his own party in public once he disagreed with where it was going.",
 
   /* ------------------------------------------------------- Roster 14: Alexander Hamilton */
   "alexander-hamilton.interpretation.achievement.1":
@@ -3088,15 +3088,15 @@ export const EDITORIAL_EN: Record<string, string> = {
   "elizabeth-i.achievement.2":
     "Sustained one of the most stable governments of the era around a single long-serving chief advisor, William Cecil, who served her for four decades — an unusually durable working partnership for the period.",
   "elizabeth-i.moment.1":
-    "Refused sustained, decades-long pressure from her own Privy Council and Parliament to marry and name a successor, holding to that specific position against near-universal advice for the whole of her reign.",
+    "Parliament and her councillors repeatedly pressed Elizabeth I to marry and to name an heir. In 1559 she told Parliament that she would be content to live and die unmarried. She never married, and never publicly named a successor.",
   "elizabeth-i.moment.2":
     "Ordered the 1587 execution of her own cousin, Mary Queen of Scots, after years of treating the question with visible, deliberate delay before finally acting.",
   "elizabeth-i.turning_point.1":
-    "Survived imprisonment in the Tower of London under her sister Mary I on suspicion of treason, maintaining her claim and composure throughout — an early, formative test years before she took the throne.",
+    "In 1554 Mary I had her half-sister Elizabeth held in the Tower of London on suspicion of joining a rebellion. Before she was taken there, Elizabeth wrote to Mary, denying it and asking to be heard. She was never tried, and became queen four years later.",
   "elizabeth-i.interpretation.moment.1":
-    "This is consistent with the profile's high, sustained need for autonomy: refusing marriage specifically to retain sole authority, held to for the whole of a 44-year reign rather than a single early refusal.",
+    "She kept the decision in her own hands for 44 years.",
   "elizabeth-i.interpretation.turning_point.1":
-    "This aligns with the profile's high persistence and ambiguity tolerance: composure sustained through a genuinely uncertain, personally dangerous period rather than a single resolved incident.",
+    "She kept to one answer through months in which her life was at risk.",
 
   /* ------------------------------------------------------- Roster 14: Otto von Bismarck */
   "otto-von-bismarck.interpretation.achievement.1":
@@ -3120,11 +3120,11 @@ export const EDITORIAL_EN: Record<string, string> = {
   "otto-von-bismarck.moment.2":
     "Sustained direct institutional conflict with the Catholic Church (the Kulturkampf) and later the socialist movement for years despite significant domestic opposition, rather than moderating course after early resistance.",
   "otto-von-bismarck.turning_point.1":
-    "Resisted the young Kaiser Wilhelm II's demand to share foreign-policy authority in the late 1880s, a conflict that ended in his forced 1890 dismissal after 28 years running Prussian and then German policy.",
+    "In March 1890 Kaiser Wilhelm II ordered Bismarck to revoke a rule of 1852 that gave the head of the Prussian government authority over the other ministers. Bismarck refused, wrote that he could not do the job without it, and had to resign after almost 28 years in power.",
   "otto-von-bismarck.interpretation.moment.1":
     "This is consistent with the profile's high decisiveness and risk tolerance: a specific, dated act that deliberately manufactured a high-stakes confrontation once he judged the odds favored Prussia.",
   "otto-von-bismarck.interpretation.turning_point.1":
-    "This matches the profile's high, sustained need for autonomy: a documented refusal to share authority even as the political ground shifted against him, ending his career rather than being resolved through compromise.",
+    "He would not stay on terms that left him the title without the control.",
 
   /* ------------------------------------------------------- Roster 14: Leo Tolstoy */
   "leo-tolstoy.achievement.1":
@@ -3132,13 +3132,13 @@ export const EDITORIAL_EN: Record<string, string> = {
   "leo-tolstoy.achievement.2":
     "Founded and personally ran a school for peasant children on his own estate and organized famine relief efforts in the 1890s, self-initiated projects entirely outside his literary career.",
   "leo-tolstoy.moment.1":
-    "Underwent a documented, radical mid-life conversion described in his own Confession (1882) — from celebrated novelist to ascetic Christian anarchist — explicitly renouncing his earlier work and lifestyle.",
+    "Around 1880, already famous for his novels, Tolstoy wrote A Confession, about losing his sense of why he lived and his search for faith. Afterwards he judged his earlier novels harshly and turned to religious and moral writing.",
   "leo-tolstoy.moment.2":
     "His and his wife Sophia's own diaries — a rare case of corroborating accounts from both sides of the same marriage — document an escalating, decades-long inability to reconcile his ascetic ideals with their shared family life.",
   "leo-tolstoy.turning_point.1":
     "Fled his own home at 82, days before his death, after years of unresolved conflict with his family over giving away his property and copyrights, having been unable to resolve the question any other way.",
   "leo-tolstoy.interpretation.moment.1":
-    "This is consistent with the profile's high belief updating score: a rare, self-authored account of large-scale personal and philosophical revision, not inferred from behavior alone.",
+    "He set down in his own words how his beliefs had changed.",
   "leo-tolstoy.interpretation.turning_point.1":
     "This is consistent with low decisiveness on this specific question, despite his generally high persistence — years of documented agonizing before an action taken only at the very end of his life.",
 
@@ -3164,13 +3164,13 @@ export const EDITORIAL_EN: Record<string, string> = {
   "pablo-picasso.achievement.2":
     "Sustained a documented, catalogued output of roughly 50,000 works across painting, sculpture, printmaking, and ceramics over more than 75 years, reinventing his own style roughly once per decade rather than repeating an early breakthrough.",
   "pablo-picasso.moment.1":
-    "Les Demoiselles d'Avignon (1907) shocked and alienated even his own close circle — Braque's and Matisse's initial reactions are recorded as hostile — before Cubism gained any acceptance at all.",
+    "When Picasso showed Les Demoiselles d'Avignon to painters and friends in his studio in 1907, most were shocked, and Matisse was angry. He kept working in that direction, which helped lead to Cubism.",
   "pablo-picasso.moment.2":
     "Painted Guernica in 1937 as a deliberate response to the bombing of the Basque town, a specific documented instance of political statement in a career otherwise largely apolitical in subject matter.",
   "pablo-picasso.turning_point.1":
     "Documented lifelong rivalry with Henri Matisse, referenced directly by both artists in relation to each other's work across decades — a sustained competitive dynamic both men treated as genuinely productive rather than purely hostile.",
   "pablo-picasso.interpretation.moment.1":
-    "This is consistent with the profile's high risk tolerance and creative originality: pursuing a direction against the immediate judgment of his own closest peers, before any external validation existed.",
+    "The people closest to his work did not like it, and he went on.",
   "pablo-picasso.interpretation.turning_point.1":
     "This matches the profile's high, dual-edged competitiveness score: a rivalry both artists treated as a genuine spur to their own work, not simply personal animosity.",
 
@@ -3180,13 +3180,13 @@ export const EDITORIAL_EN: Record<string, string> = {
   "gertrude-bell.achievement.2":
     "Founded Iraq's Department of Antiquities and the Baghdad Archaeological Museum specifically to keep excavated artifacts in the country rather than exported abroad, a deliberate institution-building choice she wrote about directly.",
   "gertrude-bell.moment.1":
-    "Was detained by a hostile emir during her solo 1913-14 desert expedition to Ha'il, and documented negotiating her own release through personal diplomacy rather than waiting for external rescue.",
+    "On her desert journey of 1913 and 1914 Bell reached Ha'il, where the ruling household kept her from leaving for days. She argued her case herself and was allowed to go.",
   "gertrude-bell.moment.2":
     "Was the only woman with independent standing among the British delegation at the 1921 Cairo Conference, personally advocating for Faisal's selection as king of the new Iraqi state to both British officials and Arab tribal and urban leaders.",
   "gertrude-bell.turning_point.1":
     "Volunteered her unmatched personal knowledge of Mesopotamian tribal politics — built over a decade of pre-war travel most Europeans had never attempted — to British intelligence at the outbreak of WWI, without waiting to be asked.",
   "gertrude-bell.interpretation.moment.1":
-    "This is consistent with the profile's high resourcefulness and risk tolerance: a specific, corroborated instance of managing a genuinely dangerous situation herself rather than depending on outside help.",
+    "No help was near, so she dealt with it herself.",
   "gertrude-bell.interpretation.turning_point.1":
     "This matches the profile's high proactive agency and opportunity sensing: self-initiated action that positioned her as institutionally indispensable exactly when it mattered most, rather than a role assigned to her.",
 
@@ -3266,15 +3266,15 @@ export const EDITORIAL_EN: Record<string, string> = {
   "marlene-dietrich.achievement.2":
     "Documented as personally directing lighting and camera-angle adjustments for her own film scenes across her career with Josef von Sternberg and later collaborators, a specific technical craft control unusual for a performer of her era.",
   "marlene-dietrich.moment.1":
-    "Publicly rejected offers from the Nazi government to return to Germany as a star performer, instead becoming a US citizen in 1939 and touring over 500 shows for Allied troops near the front, at a time when this made her a specific target of Nazi propaganda condemning her as a traitor.",
+    "By her own account, Nazi representatives asked Dietrich to come back to Germany, and she refused. She became an American citizen in 1939 and sang for Allied troops near the front during the war.",
   "marlene-dietrich.moment.2":
     "In 1953, in her early fifties, Dietrich took a live act to the Sahara in Las Vegas. She went on performing it around the world until the mid-1970s.",
   "marlene-dietrich.turning_point.1":
-    "Chose US citizenship and frontline USO touring over the security of returning to Germany, accepting a Nazi-propagated \"traitor\" label and lasting estrangement from parts of German public opinion that persisted for decades after the war.",
+    "Dietrich refused to return to Nazi Germany, became an American citizen and entertained Allied troops. Some Germans held this against her for years. When she came back on tour in 1960 she was admired, but also rejected as a traitor.",
   "marlene-dietrich.interpretation.moment.1":
-    "This is consistent with the profile's exceptionally high risk tolerance: a deliberate, sustained choice accepting severe personal and reputational risk rather than the safer, more comfortable option available to her.",
+    "She turned down her home country's government, and later performed close to the fighting.",
   "marlene-dietrich.interpretation.turning_point.1":
-    "This tracks the profile's high need for autonomy: a self-directed stance held for years against her country of origin's official position, sustained regardless of personal cost.",
+    "She kept to her choice although it cost her part of her audience at home.",
 
   /* ------------------------------------------------------- Roster 15: Maya Angelou */
   "maya-angelou.achievement.1":
@@ -3314,13 +3314,13 @@ export const EDITORIAL_EN: Record<string, string> = {
   "nina-simone.achievement.2":
     "Released \"Mississippi Goddam\" in 1964 as a direct response to the Birmingham church bombing and Medgar Evers's assassination — later adopted by the civil rights movement as an anthem — documented as costing her bookings and radio play in parts of the US South.",
   "nina-simone.moment.1":
-    "Rejected by the Curtis Institute of Music in 1951 despite her preparation, a decision she and biographers attribute partly to racial discrimination — she continued a professional music career rather than abandoning performance.",
+    "In 1951 the Curtis Institute of Music turned Simone down. She believed that racism was the reason. She went on to earn her living as a performer in clubs, and became famous for other kinds of music.",
   "nina-simone.moment.2":
     "Documented as willing to publicly criticize the pace of the mainstream civil rights movement and to advocate more confrontational positions than some contemporaries, sustained across interviews through the 1960s.",
   "nina-simone.turning_point.1":
     "Left the mainstream US music industry for Barbados, Liberia, and later Europe across the 1970s-80s on her own terms, a sustained period of self-directed relocation rather than a label- or management-driven career move.",
   "nina-simone.interpretation.moment.1":
-    "This is consistent with the profile's high risk tolerance: a specific, documented instance of accepting real professional cost for a political statement, not made lightly or without consequence.",
+    "One refusal closed the career she had trained for, and she built a different one.",
   "nina-simone.interpretation.turning_point.1":
     "This matches the profile's high need for autonomy: leaving an established, remunerative industry position specifically to regain control over her own life and work.",
 
@@ -3344,15 +3344,15 @@ export const EDITORIAL_EN: Record<string, string> = {
   "ruth-bader-ginsburg.achievement.2":
     "Between 1973 and 1976 Ginsburg argued six sex-discrimination cases before the Supreme Court and won five of them.",
   "ruth-bader-ginsburg.moment.1":
-    "Graduated tied for first in her Columbia Law class yet was unable to secure a law firm position or clerkship on the basis of her sex in the late 1950s, before building the academic and litigation career that eventually reached the Supreme Court.",
+    "Ginsburg graduated tied for first in her class at Columbia Law School in 1959, yet none of the twelve law firms that interviewed her offered her a job. She then clerked for a federal judge, taught law and argued sex-discrimination cases, and joined the Supreme Court in 1993.",
   "ruth-bader-ginsburg.moment.2":
     "Continued working through five separate cancer diagnoses and treatments across two decades on the Court, maintaining her full opinion-writing and argument schedule during treatment.",
   "ruth-bader-ginsburg.turning_point.1":
-    "Chose deliberately unconventional plaintiffs — men denied benefits available only to women — for her 1970s sex-discrimination cases specifically to make the doctrinal point starker to an all-male bench, a calculated departure from the more straightforward case selection colleagues initially proposed.",
+    "In the 1970s Ginsburg brought several of her sex-discrimination cases on behalf of men. In Weinberger v. Wiesenfeld (1975) she represented a widower who was refused a benefit that widows with children received, and the Supreme Court ruled in his favor.",
   "ruth-bader-ginsburg.interpretation.moment.1":
-    "This is consistent with the profile's high persistence: building a defining legal career from a starting point of explicit, documented professional exclusion.",
+    "The firms' refusals did not end her career in law. She went on by another route.",
   "ruth-bader-ginsburg.interpretation.turning_point.1":
-    "This tracks the profile's high analytical rigour and risk tolerance: a calculated strategic choice that ran against conventional legal advice at the time.",
+    "She argued that fixed ideas about the sexes hurt everyone, and chose cases that made this plain to an all-male Court.",
 
   /* ------------------------------------------------------- roster 16 */
   "duke-ellington.interpretation.achievement.1":
@@ -3475,13 +3475,13 @@ export const EDITORIAL_EN: Record<string, string> = {
   "elizabeth-cady-stanton.achievement.2":
     "With Susan B. Anthony and Matilda Joslyn Gage, Stanton compiled the first three volumes of the History of Woman Suffrage, published in 1881, 1882 and 1886. American women won the vote nationwide only in 1920.",
   "elizabeth-cady-stanton.moment.1":
-    "Insisted on including a demand for women's suffrage in the 1848 Declaration of Sentiments against the explicit objection of co-organizers, including Lucretia Mott, who considered it too radical for the moment.",
+    "Stanton put a demand for the vote into the resolutions of the 1848 Seneca Falls convention. It was the only resolution that met opposition, and it passed after a long discussion.",
   "elizabeth-cady-stanton.moment.2":
     "Published The Woman's Bible (1895) despite a formal censure from her own suffrage organization, the National American Woman Suffrage Association.",
   "elizabeth-cady-stanton.turning_point.1":
     "Opposed ratification of the 15th Amendment without simultaneous women's suffrage, a position that split the women's rights movement and estranged some of her former allies.",
   "elizabeth-cady-stanton.interpretation.moment.1":
-    "This is consistent with the profile's high independent thinking: a specific, dated instance of holding a minority position within her own movement.",
+    "She kept the demand in when some of her allies thought it went too far.",
   "elizabeth-cady-stanton.interpretation.turning_point.1":
     "This is part of the basis for the profile's dual-edged conflict tolerance score — a documented split within her own movement.",
 
@@ -3513,15 +3513,15 @@ export const EDITORIAL_EN: Record<string, string> = {
   "bette-davis.achievement.2":
     "Personally sought out and championed What Ever Happened to Baby Jane? (1962) when no studio was proposing it, reviving her career in her fifties.",
   "bette-davis.moment.1":
-    "Became the first woman elected president of the Academy of Motion Picture Arts and Sciences in 1941, though she resigned within two months over disagreements with the board.",
+    "In 1941 Davis became the first woman elected president of the Academy of Motion Picture Arts and Sciences. She resigned within two months after disagreeing with its board about how it should be run.",
   "bette-davis.moment.2":
     "Accepted a reduced salary against a percentage of profits to get Baby Jane made when studio financing was reluctant.",
   "bette-davis.turning_point.1":
-    "Sustained a mutually corroborated professional rivalry with Joan Crawford across more than three decades, attested from both sides, including documented antagonistic behavior between the two on the set of Baby Jane itself, corroborated independently by crew accounts from that production.",
+    "Bette Davis and Joan Crawford were described as rivals for decades, and each spoke sharply of the other. How much of the quarrel was real, and how much was publicity for What Ever Happened to Baby Jane? (1962), is disputed.",
   "bette-davis.interpretation.moment.1":
-    "This is consistent with the profile's high need for autonomy and proactive agency: the only major contracted star of her era to sue her own studio over creative control.",
+    "She gave up the title instead of staying on the board's terms.",
   "bette-davis.interpretation.turning_point.1":
-    "This is part of the basis for the profile's low collaboration score — documented from both sides of the rivalry.",
+    "This is part of her public image. On its own it says little about how she worked with others.",
 
   /* ---------------------------------------------------- Roster24: Giuseppe Garibaldi */
   "giuseppe-garibaldi.achievement.1":
@@ -3575,7 +3575,7 @@ export const EDITORIAL_EN: Record<string, string> = {
   "nellie-bly.interpretation.moment.3":
     "Running a factory was a different kind of charge from reporting, and she took it on directly.",
   "nellie-bly.achievement.1":
-    "In 1887 Bly feigned insanity to gain admission to the Blackwell's Island women's asylum, spending ten days inside with no guaranteed way to prove her sanity and secure release. Her published exposé triggered a grand jury investigation and a subsequent $1 million increase in the city's asylum budget.",
+    "In 1887 Bly pretended to be insane so that she could report from inside the Blackwell's Island asylum in New York. She had only her editor's promise that he would get her out, and stayed ten days. She later testified to a grand jury, and the city gave more money to the care of the insane.",
   "nellie-bly.achievement.2":
     "In 1889–90 Bly traveled around the world alone in 72 days, deliberately beating the fictional 80-day benchmark from Around the World in Eighty Days, filing telegraph dispatches on a strict daily schedule throughout the trip.",
   "nellie-bly.moment.1":
@@ -3587,7 +3587,7 @@ export const EDITORIAL_EN: Record<string, string> = {
   "nellie-bly.turning_point.1":
     "Over her career Bly moved from investigative stunt journalism to war correspondent covering the Eastern Front in WWI to industrialist running a manufacturing company — three genuinely distinct roles in sequence, not a single sustained career.",
   "nellie-bly.interpretation.achievement.1":
-    "A specific, severe risk with no guaranteed exit, independently corroborated by the grand jury investigation it triggered, is the central documented instance behind the profile's high risk tolerance score.",
+    "She went in without knowing how she would get out.",
   "nellie-bly.interpretation.turning_point.1":
     "This sequence of genuinely different roles, each with real documented output, is consistent with the profile's cross-domain range score.",
 
@@ -3599,17 +3599,17 @@ export const EDITORIAL_EN: Record<string, string> = {
   "carl-jung.achievement.2":
     "After the break, Jung founded his own analytical psychology movement and training institute (the C. G. Jung Institute, Zurich), retaining doctrinal authority over its direction for decades.",
   "carl-jung.moment.1":
-    "From 1913 to 1930 Jung kept a private record of his own inner experiences, the Red Book, illustrating it throughout with elaborate illuminations he created entirely himself — a sustained practice with no external audience or professional requirement.",
+    "From 1913 Jung wrote down his own fantasies and visions. He later copied them by hand into a large red book with his own paintings, and worked on it for about sixteen years. It was published only in 2009.",
   "carl-jung.moment.2":
     "Freud had spoken of Jung as his successor. Jung nevertheless published ideas that departed from Freud's, and in January 1913 Freud ended their personal relationship.",
   "carl-jung.turning_point.1":
-    "Following the Freud break, Jung continued his self-directed psychological exploration through what biographers describe as a severe personal crisis (roughly 1913–1919), resuming publication of new theoretical work only once that period had passed.",
+    "After his break with Freud around 1913 Jung went through several years of inner turmoil. He kept his practice going, wrote down his visions, and published Psychological Types in 1921.",
   "carl-jung.turning_point.2":
     "Jung substantially revised his own earlier acceptance of Freudian libido theory after his personal crisis and independent research, publicly departing from a foundational commitment rather than defending it indefinitely.",
   "carl-jung.interpretation.moment.1":
-    "A sustained, dated, self-directed practice with no external audience is the central documented instance behind the profile's high discipline and proactive agency scores.",
+    "He kept at it for years beside his practice, and did not publish it.",
   "carl-jung.interpretation.turning_point.1":
-    "Continuing self-directed work through an extended, unresolved personal crisis rather than resolving it quickly is consistent with the profile's ambiguity tolerance score.",
+    "He went on working without knowing where it would lead.",
 
   /* ------------------------------------------------------------- Roster25: Vera Rubin */
   "vera-rubin.achievement.1":
@@ -18318,15 +18318,15 @@ export const EDITORIAL_KO: Record<string, string> = {
   "leonardo-da-vinci.achievement.3":
     "레오나르도는 혈관을 이해하려고 인체를 열 구 넘게 해부했다고 적었다. 한 구로는 오래 볼 수 없어 여러 구를 차례로 살폈고, 차이를 알아보려고 전체 과정을 두 번 되풀이했다.",
   "leonardo-da-vinci.moment.1":
-    "밀라노 공작 루도비코 스포르차에게 일자리를 구하며 보낸 편지에서, 그는 자신을 먼저 군사·토목 기술자(다리, 장갑 전차, 투석기 설계자)로 소개했고, 그림 이야기는 편지 끝부분에서야 짧게 언급했다.",
+    "밀라노의 통치자 루도비코 스포르차에게 일자리를 구하는 편지 초안에서 레오나르도는 다리와 대포 같은 전쟁 장비를 먼저 늘어놓았다. 조각과 그림은 끝부분에 가서야 언급했다.",
   "leonardo-da-vinci.moment.2":
     "레오나르도는 1503년 무렵 〈모나리자〉를 그리기 시작했다. 그림은 의뢰한 집안에 끝내 전해지지 않은 것으로 보이며, 그는 10년이 더 지난 뒤에도 계속 손보고 있었을 수 있다.",
   "leonardo-da-vinci.turning_point.1":
-    "해부가 법적·종교적으로 민감했던 시대에 병원에서 밤에 몰래 해부를 진행했고, 이후 관찰 결과가 처음의 가정과 어긋나자 자신이 이전에 그린 해부도를 여러 차례 수정했다.",
+    "레오나르도는 혈관을 이해하려고 인체를 열 구 넘게 해부했다고 적었다. 인체를 그린 그림은 여러 해에 걸쳐 있으며, 역사가들은 초기의 생각 일부가 뒤의 그림에서 바로잡혔다고 본다.",
   "leonardo-da-vinci.interpretation.moment.1":
-    "프로필의 높은 기회 감지 점수와 일치하는 대목이다 — 이 편지는 오늘날 그가 기억되는 모습이 아니라 후원자가 그 순간 실제로 필요로 하는 것을 먼저 읽어낸다. 그가 무엇을 가장 중요하게 여겼는지에 대한 일반적인 주장이 아니라, 그 특정 상황을 읽어낸 사례다.",
+    "지금 그를 유명하게 만든 일이 아니라, 전쟁을 치르는 통치자에게 필요할 만한 일을 앞세웠다.",
   "leonardo-da-vinci.interpretation.turning_point.1":
-    "프로필의 중간 수준 입장 수정 성향 점수를 이해하는 데 도움이 된다 — 관찰이 이전 가정과 어긋나자 이미 완성해둔 그림조차 다시 손본 태도지만, 남아있는 근거는 명시적인 기록이라기보다 반복된 실천 패턴에 가깝다.",
+    "직접 말로 밝힌 적은 드물지만, 그림은 관찰이 그의 생각을 바꾸었음을 보여 주는 듯하다.",
   "leonardo-da-vinci.life_arc.1": "피렌체 인근 빈치에서 태어났다.",
   "leonardo-da-vinci.life_arc.2": "피렌체에서 화가 안드레아 델 베로키오 밑에서 도제 생활을 했다.",
   "leonardo-da-vinci.life_arc.3": "루도비코 스포르차 밑에서 일하기 위해 밀라노로 이주했으며, 해부학·공학·비행 연구를 담은 노트를 남겼다.",
@@ -18380,13 +18380,13 @@ export const EDITORIAL_KO: Record<string, string> = {
   "marie-curie.achievement.3":
     "1914년 전쟁이 일어나자 퀴리는 프랑스 정부를 설득해 최초의 군 방사선 진료소를 세웠다. 아는 사람들에게 자동차와 장비를 얻어 이동식 X선 차량으로 개조하게 했다.",
   "marie-curie.moment.1":
-    "유리 지붕이 새고 제대로 된 환기 시설도 없던 개조된 헛간에서, 순수한 라듐 1그램도 채 안 되는 양을 분리해내기 위해 약 4년에 걸쳐 수 톤의 피치블렌드 원광을 손수 처리했다.",
+    "마리 퀴리는 약 4년 동안 파리의 헛간에서 피치블렌드 찌꺼기 수 톤을 처리해 적은 양의 라듐을 분리했다. 1902년에 얻은 양은 약 0.1그램이었다.",
   "marie-curie.moment.2":
     "당시엔 아직 그 위험성이 알려지지 않았던 방사성 물질을 아무런 보호 장비 없이 여러 해 동안 계속 다루었다 — 그의 실험 노트는 오늘날에도 방사능이 남아 있어 납으로 된 상자에 보관되고 있다.",
   "marie-curie.turning_point.1":
     "1906년 남편이자 공동 연구자였던 피에르가 거리 사고로 세상을 떠난 뒤, 그의 소르본 교수직을 이어받아 최초의 여성 교수가 되었고, 연구를 중단하는 대신 혼자서 계속 이어갔다.",
   "marie-curie.interpretation.moment.1":
-    "프로필의 매우 높은 자기 규율과 끈기 점수와 일치하는 대목이다 — 원광에서 무언가 얻어낼 수 있다는 보장도 없이, 몇 년에 걸친 고되고 화려할 것 없는 노동을 감수한 것이다.",
+    "일은 더디고 고되었으며, 마지막에 얻은 양은 아주 적었다.",
   "marie-curie.interpretation.turning_point.1":
     "프로필의 높은 자율성 욕구 점수를 이해하는 데 도움이 된다 — 함께 시작한 연구를 동료의 죽음과 함께 끝내는 대신, 홀로, 그것도 공개적으로 이어가기로 한 선택이다.",
   "marie-curie.life_arc.1": "태어났다.",
@@ -18412,7 +18412,7 @@ export const EDITORIAL_KO: Record<string, string> = {
   "ada-lovelace.achievement.1":
     "1843년에 쓴 '주석'에는 찰스 배비지가 구상한 해석기관을 위한, 기계를 위해 작성된 최초의 알고리즘으로 널리 인정받는 내용이 담겨 있다 — 베르누이 수를 계산하는 방법이었다.",
   "ada-lovelace.achievement.2":
-    "해석기관이 숫자 이상의 것을 다룰 수 있다는 점을 알아챘다 — 그는 이 기계가 원리적으로 음악도 작곡할 수 있다고 썼는데, 이는 배비지 자신이 자기 발명품을 설명한 방식을 넘어서는, 범용 컴퓨팅을 향한 개념적 도약이었다.",
+    "러브레이스는 1843년의 주석에서 해석기관이 수가 아닌 것도 다룰 수 있다고 썼다. 음 사이의 관계를 알맞게 표현할 수 있다면 기계가 음악을 작곡할 수도 있다고 했다.",
   "ada-lovelace.moment.1":
     "러브레이스는 배비지의 해석기관을 다룬 프랑스어 글을 번역해 달라는 부탁을 받았다. 그가 덧붙인 주석은 원문의 세 배쯤 되는 길이였다.",
   "ada-lovelace.moment.2":
@@ -18420,7 +18420,7 @@ export const EDITORIAL_KO: Record<string, string> = {
   "ada-lovelace.turning_point.1":
     "열일곱 살에 찰스 배비지를 만나 그의 차분기관 시제품을 본 일이, 그가 짧은 생애 내내 이어갈 수학 작업의 방향을 정했다 — 그는 십 년 뒤, 배비지의 새로운 해석기관에 관한 평범한 번역 의뢰를 계기로 그 작업으로 돌아왔고, 이 번역은 그 자신의 방대하고 독창적인 '주석'으로 이어졌다.",
   "ada-lovelace.interpretation.achievement.2":
-    "프로필의 높은 기회 감지 점수가 실제로 드러나는 대목이다 — 다른 사람이 만든 기계에서, 그 발명가조차 강조하지 않았던 함의를 알아챈 것이다.",
+    "기계의 원래 용도를 넘어 무엇에 쓰일 수 있을지를 보았다.",
   "ada-lovelace.life_arc.1": "태어났다.",
   "ada-lovelace.life_arc.2": "어머니의 권유로 십 대 시절부터 수학과 과학을 공부했다.",
   "ada-lovelace.life_arc.3": "십 대 시절 찰스 배비지를 만나 그의 시제품 차분기관을 보았다.",
@@ -18461,7 +18461,7 @@ export const EDITORIAL_KO: Record<string, string> = {
   "frida-kahlo.achievement.1":
     "멕시코 민속 예술의 전통과 고통·정체성·신체를 탐구하는 상징적이고 거침없는 자화상을 결합한 독자적인 화풍을 만들어냈다 — 국제적으로 폭넓게 인정받은 것은 사후 한참이 지난 뒤였다.",
   "frida-kahlo.moment.1":
-    "1925년 거의 목숨을 잃을 뻔한 버스 사고로 몇 달간 몸져누운 뒤, 어머니가 침대 위에 마련해준 특수 거울과 이젤을 이용해 누운 채로 그림을 그리기 시작했다.",
+    "1925년 칼로는 버스 사고로 크게 다쳐 오랫동안 침대에서 지냈다. 회복하는 동안 누워서 쓸 수 있는 이젤로 그림을 그리기 시작했고, 거울을 달아 자신을 모델로 삼았다.",
   "frida-kahlo.moment.2":
     "전기적 기록에 따르면, 무명 화가였던 시절 이미 유명했던 벽화가 디에고 리베라를 직접 찾아가 자신의 그림에 대한 솔직한 평가를 청했다고 한다.",
   "frida-kahlo.turning_point.1":
@@ -18469,7 +18469,7 @@ export const EDITORIAL_KO: Record<string, string> = {
   "frida-kahlo.legacy":
     "칼로의 국제적 명성은 대부분 사후에 형성되었다. 그의 작품이 멕시코를 넘어 폭넓은 대중에게 알려진 것은 1982년 런던 화이트채플 갤러리에서 열린 회고전 — 멕시코 밖에서 열린 첫 전시 — 과, 그의 삶과 작품을 영어권 독자에게 널리 소개하고 훗날 살마 헤이엑 주연의 2002년 영화 《프리다》로 각색된 헤이든 헤레라의 1983년 전기 『프리다』가 나온 뒤였다. 오늘날 그는 멕시코 민족 정체성의 상징이자, 대부분 그의 사후에 형성된 여성주의 미술 운동의 상징으로 널리 읽히는데, 이는 고통·정체성·몸을 다룬 그 자신의 회화가 내세운 주제와는 구별되는, 나중에 덧붙여진 해석이다. 2025년 11월, 그의 1940년작 《꿈(침대)》(El Sueño (La Cama))은 경매에서 5470만 달러에 낙찰되어 여성 작가의 작품으로는 역대 최고가를 기록했다.",
   "frida-kahlo.interpretation.moment.1":
-    "프로필의 높은 자원 활용 성향 점수를 뚜렷이 보여주는 사례다 — 제약이 사라지길 기다리는 대신, 창작을 가능하게 할 도구를 즉석에서 만들어내며 심각한 신체적 제약 속에서도 작업을 이어간 것이다.",
+    "자기 자신을 포함해 손 닿는 곳에 있는 것으로 작업했다.",
   "frida-kahlo.life_arc.1": "태어났다.",
   "frida-kahlo.life_arc.2": "치명적일 뻔한 버스 사고로 의학 공부의 꿈을 접었으며, 회복 기간 중 그림을 그리기 시작했다.",
   "frida-kahlo.life_arc.3": "자청해서 벽화가 디에고 리베라를 찾아가 자신의 그림에 대한 평가를 구했다.",
@@ -18506,11 +18506,11 @@ export const EDITORIAL_KO: Record<string, string> = {
   "nelson-mandela.moment.1":
     "로벤섬에서 밀반입한 책과 즉석에서 꾸린 학습 모임으로 재소자 교육을 조직했고, 다른 수감자들은 훗날 이 감옥을 '대학'이라고 불렀다.",
   "nelson-mandela.moment.2":
-    "옥중에서 자신이 속한 조직의 완전한 동의나 승인 없이, 아파르트헤이트 정부와의 비밀 협상을 스스로 시작했다.",
+    "1980년대 중반 만델라는 수감된 상태에서 정부와 비공개 대화를 시작했다. 자서전에서 그는 동료들이 반대할 것으로 여겨, 알리기 전에 먼저 움직였다고 적었다.",
   "nelson-mandela.turning_point.1":
     "1990년 석방된 이후, 무장투쟁을 이어가는 대신 협상의 길을 선택했다 — 당시 자신이 속한 운동 내부에서도 논란이 되었던 노선이었고, 이는 1994년 선거로 이어진 길이었다.",
   "nelson-mandela.interpretation.moment.2":
-    "프로필의 양면적인 선제적 행동력 점수와 나란히 놓고 볼 대목이다 — 훗날 아파르트헤이트 종식에 기여한 바로 그 자발적 행동은, 만약 상황이 달랐다면 자신이 속한 운동으로부터 부인당할 실제 위험을 안고 있었다.",
+    "첫걸음을 스스로 내디뎠고, 자기 편이 이를 인정하지 않을 수도 있다는 점을 받아들였다.",
   "nelson-mandela.interpretation.moment.1":
     "프로필의 높은 자원 활용 성향 점수를 반영하는 대목이다 — 바로 그것을 막기 위해 설계된 환경 안에서, 거의 아무것도 없는 상태로부터 실제로 작동하는 하나의 제도를 만들어낸 것이다.",
   "nelson-mandela.life_arc.1": "태어났다.",
@@ -18661,13 +18661,13 @@ export const EDITORIAL_KO: Record<string, string> = {
   "wu-zetian.achievement.3":
     "690년 공식 즉위 이전 수년에 걸쳐, 여성 통치자를 보살의 화신으로 예언하는 불경을 새롭게 해석해 보급했고, 이 서사를 퍼뜨리기 위해 제국 전역에 사찰을 세우게 했다 — 중국 황실 역사상 참고할 전례가 전혀 없는, 지속적인 정치적 정당화 작업이었다.",
   "wu-zetian.moment.1":
-    "그는 이전에 자신이 일족을 몰락시킨 상관완아를, 조정에서 가장 민감한 자리 가운데 하나인 조서 작성 총책임자로 임명했다.",
+    "측천무후는 상관완아에게 황제의 조서를 쓰는 일을 맡겼다. 상관완아의 할아버지는 측천무후에게 맞섰다가 처형된 사람이었다.",
   "wu-zetian.moment.2":
     "그는 상례와 조상 제사에 관한 규범을 고쳐 여성 조상도 남성 조상과 함께 모시도록 했고, 어머니를 위한 상기(喪期)도 아버지와 같도록 맞췄다 — 기존 제국 체제 안에서 권력만 행사한 것이 아니라, 그 체제 안에서 성별을 다루는 방식 자체를 의례와 법 차원에서 바꾼 것이다.",
   "wu-zetian.turning_point.1":
     "권세 있는 황실의 과부나 태후에게 전통적으로 허용되던 길, 즉 남성 후계자의 섭정으로만 남는 대신, 그는 690년 스스로 새 왕조를 세우고 황제라는 칭호를 직접 취했다 — 중국 역사상 따를 선례가 전혀 없는 파격이었다.",
   "wu-zetian.interpretation.moment.1":
-    "프로필의 적응력 점수를 반영하는 대목이다 — 이는 그가 정적을 대체로 어떻게 대했는지에 대한 일반적 서술이 아니라, 과거의 개인적 원한보다 현재의 정치적 쓸모를 앞세운 구체적이고 실용적인 인사 결정이었다는 뜻이다.",
+    "자신이 무너뜨린 집안의 사람에게 믿고 맡기는 자리를 주었다.",
   "wu-zetian.interpretation.turning_point.1":
     "프로필의 자율성 욕구 점수를 이해하는 데 도움이 되는 대목이다 — 기존의 더 관습적인 지위를 통해서도 같은 실권을 계속 행사할 수 있었음에도, 전례 없는 공식 칭호를 선택한 것이다.",
 
@@ -18759,10 +18759,10 @@ export const EDITORIAL_KO: Record<string, string> = {
   "ernest-shackleton.moment.2":
     "앨프리드 랜싱의 기록에 따르면, 빙상 야영 기간 동안 섀클턴은 자신에게 더 공공연히 비판적이었다고 전해지는 대원을 의도적으로 가까이 두었다고 한다 — 갈등을 피하기보다 잠재적인 불만을 직접 관리하려 한 것이다.",
   "ernest-shackleton.turning_point.1":
-    "탐험의 원래 목표였던 남극 대륙 횡단은 인듀어런스호가 부서져 침몰한 순간 완전히 불가능해졌다. 그 뒤로 이어진 것은 사전 계획이 전혀 없던, 거의 2년에 걸쳐 상황이 변할 때마다 즉흥적으로 만들고 조정해나간 생존 작전이었다.",
+    "섀클턴은 1914년 남극 대륙 횡단을 목표로 떠났다. 1915년 배 인듀어런스호가 얼음에 갇혀 부서지자 목표는 모두를 살려 돌아가는 것으로 바뀌었다. 얼음 위의 야영, 작은 배로 건넌 바다, 여러 차례의 구조 시도 끝에 1916년 8월 배의 마지막 대원들이 구조되었다.",
   "ernest-shackleton.interpretation.moment.1": "큰 위험도 감수하는 사람이었지만, 대원들의 목숨이 걸리자 목표를 포기했다.",
   "ernest-shackleton.interpretation.turning_point.1":
-    "프로필의 높은 적응력 점수와, 상대적으로 중간 수준에 머무는 계획 지향 점수 모두 이 순간과 맞아떨어진다 — 여기서 중요했던 계획은 원래의 계획이 아니라, 그것이 실패한 뒤 이어진 일련의 조정들이었다.",
+    "목표가 불가능해지자 새 목표를 세웠고, 얼음과 바다의 상황에 맞추어 계획을 바꾸었다.",
   "ernest-shackleton.life_arc.1": "태어났다.",
   "ernest-shackleton.life_arc.2": "스콧의 디스커버리 탐험대에 참가하며 첫 남극 항해를 경험했다.",
   "ernest-shackleton.life_arc.3": "자신의 탐험에서 남극점을 불과 97마일 앞두고 발길을 돌렸다, 위험이 너무 크다고 판단해서였다.",
@@ -18854,15 +18854,15 @@ export const EDITORIAL_KO: Record<string, string> = {
   "charles-darwin.achievement.3":
     "그의 출판된 연구는 지질학(산호초 형성 이론), 동물학(따개비 분류 연구), 식물학(난초 수분과 덩굴 식물 연구), 심리학(『인간과 동물의 감정 표현』)에 이르기까지 폭넓게 걸쳐 있었다 — 어느 하나도 스쳐 지나가는 관심이 아니라 완결된 저작으로 남았다.",
   "charles-darwin.moment.1":
-    "1860년 그의 이론을 둘러싸고 널리 알려진 옥스퍼드 논쟁이 벌어졌을 때, 다윈은 그 자리에 참석하지도 직접 나서서 이론을 변호하지도 않았다 — 대신 토머스 헉슬리가 공개적으로 그를 대변했다.",
+    "1860년 6월 옥스퍼드에서 자신의 이론을 두고 논쟁이 벌어졌을 때 다윈은 그 자리에 없었다. 런던 근교의 요양 시설에서 위장병 치료를 받고 있었고, 토머스 헉슬리와 조지프 후커가 이론을 옹호했다.",
   "charles-darwin.moment.2":
     "그는 대학 실험실이 아니라 다운 하우스의 자택에서, 씨앗을 몇 주간 바닷물에 담가 두어 어떤 것이 발아하는지 확인하며 종자 확산에 관한 자신의 가설을 검증했고, 평범한 정원 도구만으로 난초의 통제된 수분 실험을 진행했다.",
   "charles-darwin.moment.3":
     "박물학자 알프레드 러셀 월리스가 1858년 독자적으로 매우 유사한 이론에 도달하자, 다윈의 동료들은 그가 단독 우선권을 주장하도록 두는 대신 린네 학회에서 두 사람 모두를 인정하는 공동 발표를 마련했다.",
   "charles-darwin.turning_point.1":
-    "다윈은 자연선택 이론을 약 20년 동안 개인적으로만 간직했는데, 스스로 밝힌 바에 따르면 그 반응에 대한 불안 때문이었다 — 한 편지에서는 이론을 발표하는 일을 '살인을 자백하는 것 같다'고 표현하기도 했다. 그는 월리스가 동등한 이론을 설명한 편지를 보내와 더 이상 미룰 수 없게 된 1858년에야 비로소 발표에 나섰다.",
+    "다윈은 1830년대 말에 자연선택의 골자를 세웠지만 약 20년 동안 발표하지 않았다. 1844년 한 친구에게 종이 변한다고 말하는 것은 \"살인을 고백하는 것 같다\"고 적었다. 그가 이론을 공개한 것은 1858년, 앨프리드 러셀 월리스가 같은 생각을 담은 글을 보내온 뒤였다.",
   "charles-darwin.interpretation.moment.1":
-    "그의 서신과 전기 작가들이 기록한 더 넓은 패턴 — 이론에 대한 반박을 직접 맞서기보다 동료를 통해 처리하는 방식 — 과 나란히 놓고 보면, 이는 한 번의 예외적인 회피라기보다 그가 일반적으로 취한 대응 방식 중 하나로 읽힌다.",
+    "병 때문에 가지 못했으므로 갈등을 대하는 태도를 보여 주는 근거로는 약하다. 그는 대체로 편지로 논쟁했고 공개 토론은 친구들에게 맡겼다.",
   /* Profile V2 pilot (2026-08), control case: see the EN block's comment for
      what changed and why -- only Life Arc and Legacy added. */
   "charles-darwin.life_arc.1": "잉글랜드 슈루즈베리에서 태어났다.",
@@ -18875,7 +18875,7 @@ export const EDITORIAL_KO: Record<string, string> = {
   "charles-darwin.legacy":
     "다윈의 자연선택에 의한 진화론은 현대 생물학을 하나로 묶는 틀이 되었으며, 「종의 기원」은 과학사에서 가장 중대한 저작 가운데 하나로 남아 있다. 그의 방대한 노트와 서신은 사후 한 세기가 넘도록 보존되고 연구되며, 오늘날까지도 과학사가들이 그의 사상이 발전한 과정을 이해하는 데 계속 활용되고 있다.",
   "charles-darwin.interpretation.turning_point.1":
-    "프로필의 낮은 위험 감수 점수는 그 20년의 유예를 설명하는 하나의 타당한 해석이다 — 직업적 신중함이나 순전한 철저함으로도 그 지연의 일부는 설명될 수 있겠지만, 다윈 스스로 그 결정을 묘사한 방식은 성향적 해석을 완전히 배제하기 어렵게 만든다.",
+    "오래 기다린 데에는 조심스러움도 있었을 것이다. 증거를 더 모으려는 마음과 8년이 걸린 따개비 연구도 한몫했을 수 있다.",
 
   /* --------------------------------------------- Batch 2: Douglass */
   "frederick-douglass.achievement.1":
@@ -18885,7 +18885,7 @@ export const EDITORIAL_KO: Record<string, string> = {
   "frederick-douglass.achievement.3":
     "그는 노예제 폐지 신문 『노스 스타』를 창간해 편집을 맡았고, 이후 워싱턴 D.C. 증서 등기관과 아이티 주재 공사라는 두 개의 연방 공직을 잇달아 역임했다 — 서로 성격이 전혀 다른 역할들에 걸쳐 지속된 조직적 리더십이었다.",
   "frederick-douglass.moment.1":
-    "더글러스는 흑인 연방군 병사들의 동등한 급여와 처우를 요구하며 링컨 대통령을 두 차례 직접 만났다 — 그 전에 이미 자신의 아들들을 포함해 연방군에 흑인 병사를 직접 모집한 뒤였다.",
+    "1863년 8월 더글러스는 에이브러햄 링컨을 찾아가, 흑인 병사들이 백인 병사보다 적은 급여와 나쁜 대우를 받는다고 항의했다. 그는 병사 모집을 도왔고, 그 가운데에는 두 아들도 있었다.",
   "frederick-douglass.moment.2":
     "1838년 노예 신분에서 벗어난 그의 탈출은 충동적인 도주가 아니라 치밀하게 준비된 것이었다 — 그는 미리 빌린 선원 신분증명서를 확보하고 구체적인 기차와 배편 일정에 맞춰 여정을 계획했으며, 붙잡힐 경우 법적으로나 신체적으로나 심각한 위험을 감수해야 했다.",
   "frederick-douglass.turning_point.1":
@@ -18893,7 +18893,7 @@ export const EDITORIAL_KO: Record<string, string> = {
   "frederick-douglass.turning_point.2":
     "더글러스는 한때 미국 헌법이 노예제를 보호한다는 윌리엄 로이드 개리슨의 견해를 함께했다. 그러나 헌법을 노예제에 맞서는 데 쓸 수 있는 문서로 읽게 되었고, 1851년에는 이를 공개적으로 밝혔다. 두 사람의 결별은 노예제 폐지 운동에서 가장 널리 알려진 분열 가운데 하나가 되었다.",
   "frederick-douglass.interpretation.moment.1":
-    "프로필의 선제적 행동력 점수에 비추어 보면, 이는 다른 무대에서 나타난 같은 패턴이다 — 흑인 병사들의 처우가 어떻게 결정될지 지켜보는 대신, 나라에서 가장 강력한 자리를 직접 찾아간 것이다.",
+    "대통령에게 직접 문제를 제기했다.",
   "frederick-douglass.interpretation.turning_point.1":
     "프로필의 높은 자율성 욕구 점수는 이 서술과 가깝게 맞닿아 있다 — 더글러스는 이 변화를, 그날 바뀌지 않은 법적 신분의 변화가 아니라 자신을 실제로 통제하는 존재가 누구인가에 대한 스스로의 인식 변화로 그리고 있다.",
   "frederick-douglass.interpretation.turning_point.2":
@@ -18930,17 +18930,17 @@ export const EDITORIAL_KO: Record<string, string> = {
   "ibn-sina.achievement.3":
     "현존하는 저작 목록에 따르면 그는 의학, 철학, 논리학, 천문학, 시에 걸쳐 240편이 넘는 저작을 남긴 것으로 알려져 있다 — 궁정 의사로, 후에는 재상으로 일하는 별도의 고된 직무를 병행하면서도 이어간 지속적인 저술 활동이었다.",
   "ibn-sina.moment.1":
-    "그의 자서전에 따르면, 그는 아직 십 대이던 젊은 의사 시절 사만 왕조의 군주 누흐 이븐 만수르를 치료하는 데 성공했고, 그 호의를 발판 삼아 군주의 방대한 왕실 서고에 접근할 수 있게 되었다 — 막연한 야망에 대한 일반적 서술이 아니라, 인물과 시점이 특정된 일화다.",
+    "스스로 남긴 기록에 따르면, 이븐 시나는 십대에 사만 왕조의 통치자 누흐 이븐 만수르를 치료하는 데 참여했다. 그 뒤 통치자의 서고를 이용하게 해 달라고 청해 허락을 받았다.",
   "ibn-sina.moment.2":
     "역사 기록에 따르면 그는 생애 중 한 차례의 정치적 격변기에 변장을 하고 투옥에서 벗어났다고 한다 — 여러 차례 반복된 탈출의 일부라기보다, 하나의 생생한 개별 일화다.",
   "ibn-sina.moment.3":
     "그는 오랜 기간 제자이자 서기였던 알 주즈자니와 긴밀하게 협력했는데, 알 주즈자니는 그의 후기 저술을 도왔을 뿐 아니라 이븐 시나가 구술한 자서전을 직접 기록해 남겼다 — 그의 초년기에 관해 알려진 사실 대부분이 바로 이 한 관계를 통해 오늘날까지 전해진다.",
   "ibn-sina.turning_point.1":
-    "그의 자서전에 따르면, 그는 젊은 시절 아리스토텔레스의 『형이상학』을 완전히 이해하지 못한 채로 무려 마흔 번 가까이 다시 읽었는데, 우연히 접한 알 파라비의 짧은 주석서가 마침내 그 이해의 열쇠가 되어 주었다. 그 돌파구를 얻고 나서야 그는 남의 텍스트에 계속 머무르는 대신 자신만의 독창적인 철학 저작을 써 나가기 시작했다.",
+    "이븐 시나는 아리스토텔레스의 《형이상학》을 마흔 번 읽고도 그 목적을 이해하지 못했다고 적었다. 그러다 책장수가 권한 알파라비의 짧은 글을 사서 읽고 나서야 내용이 분명해졌다.",
   "ibn-sina.interpretation.moment.1":
-    "프로필의 기회 감지 점수와 관련해 흥미로운 대목은 순서다 — 치료의 성공이 먼저였고, 그의 자서전에 따르면 서고 접근은 그로 인해 생긴 호의를 이용해 그가 의도적으로 추구한 것이지, 뛰어난 젊은 의사라는 지위에 그저 뒤따라온 부수적 혜택이 아니었다.",
+    "한 번의 성공을, 원하던 책에 다가가는 기회로 바꾸었다.",
   "ibn-sina.interpretation.turning_point.1":
-    "단순한 끈기의 일화 이상으로 읽을 가치가 있다 — 마흔 번의 반복은 실제로 버텨낸 지속력을 보여주지만, 실제로 난관을 뚫어낸 것은 자신의 방식을 더 반복하는 것이 아니라 타인의 짧은 주석서였다 — 높은 끈기 점수는 쏟아부은 노력을 설명할 뿐, 결국 통한 방법까지 설명해 주지는 않는다는 점을 보여준다.",
+    "거듭 읽은 데서 끈기가 보인다. 문제를 푼 것은 다른 사람의 설명이었다.",
   "ibn-sina.life_arc.1": "태어났다.",
   "ibn-sina.life_arc.2": "본인의 기록에 따르면, 사만 왕조의 통치자 누흐 이븐 만수르를 치료하고 왕실 도서관 이용 권한을 얻었다.",
   "ibn-sina.life_arc.3": "본인의 기록에 따르면, 알파라비의 주석서를 통해 아리스토텔레스의 『형이상학』을 이해하는 실마리를 얻었다.",
@@ -18959,13 +18959,13 @@ export const EDITORIAL_KO: Record<string, string> = {
   "martin-luther-king-jr.moment.2":
     "1963년 버밍햄 수감 중에 쓰인 '버밍햄 감옥에서 온 편지'는 캠페인의 시기가 너무 이르다고 주장한 일부 성직자 동료들의 구체적인 비판을 조목조목 체계적으로 반박한다 — 단순한 수사적 호소가 아니라 짜임새를 갖춘 반론이었다.",
   "martin-luther-king-jr.moment.3":
-    "미국 시민권 운동에 사용할 전략 틀을 세우기 전, 그는 정식으로 신학 박사 과정을 밟았고 간디식 비폭력 방법을 깊이 연구했으며, 이를 그대로 가져다 쓰기보다 직접 변형해 적용했다.",
+    "킹은 신학을 공부하던 시절 간디의 사상을 처음 접했고, 거기서 사회를 바꾸는 방법을 얻었다고 적었다. 그 방법을 실제로 쓰는 법은 몽고메리 버스 보이콧에서 베이어드 러스틴 같은 경험 많은 활동가들의 조언을 받으며 익혔다.",
   "martin-luther-king-jr.turning_point.1":
     "말년에 킹은 자신의 공개적 초점을 인종 분리 문제에서 경제 정의(빈민 캠페인 조직)로, 그리고 1967년 리버사이드 교회 연설에서는 베트남 전쟁에 대한 공개적 반대로 넓혀 갔다. 두 움직임 모두 상당한 비판을 불러왔고, 오랜 동맹 중 일부는 이를 시민권 메시지를 희석시키는 값비싼 선택으로 여겼다.",
   "martin-luther-king-jr.interpretation.moment.1":
     "이 선택은 우연히 발생한 갈등을 감내한 것이라기보다, 어디서 대립이 벌어져야 가장 전략적인 효과를 낼지 미리 찾아낸 것에 더 가깝게 읽힌다 — 프로필의 기회 감지 점수도 같은 패턴을 짚어낸다.",
   "martin-luther-king-jr.interpretation.moment.3":
-    "타고난 재능을 발휘했다기보다 기존 방법을 연구하고 변형했다는 점이, 여기서 프로필의 숙련 지향 점수가 짚어내는 바에 더 가깝다 — 그가 훗날 대표하게 된 접근법은 즉흥이 아니라 의도적으로 다듬어진 것이었다.",
+    "방법을 공부한 뒤, 도움을 받아 직접 써 보며 더 배웠다.",
   "martin-luther-king-jr.interpretation.turning_point.1":
     "프로필의 입장 수정 성향 점수는 이 구체적인 기록에 비추어 검증하기 쉬운 편이다 — 이것은 편안한 방향 전환이 아니라, 대가를 치르고 공개적으로 비판받은 입장 확장이었으며, 이는 아무런 실제 압박 없이 이뤄진 변화보다 더 무게 있게 다뤄야 할 증거다.",
   "martin-luther-king-jr.life_arc.1": "태어났다.",
@@ -19009,7 +19009,7 @@ export const EDITORIAL_KO: Record<string, string> = {
   "hildegard-of-bingen.achievement.3":
     "그는 평생 동안 루퍼츠베르크와 이후 아이빙엔, 두 곳의 수도 공동체를 세우고 이끌었다 — 당대의 수도원 기록에 남아 있는, 오랜 시간 지속된 조직적 지도력이었다.",
   "hildegard-of-bingen.moment.1":
-    "현존하는 서신들은 그가 교황 에우제니오 3세와 신성로마제국 황제 프리드리히 바르바로사에게 직접 요청받지 않은 도덕적 훈계의 편지를 보냈음을 보여준다 — 그는 또한 12세기의 여성으로서 공개적으로 설교할 수 있는, 교회가 허락한 드문 예외를 받은 인물이기도 했다.",
+    "힐데가르트는 교황과 왕들, 황제 프리드리히 바르바로사에게 편지를 썼고, 그 가운데에는 그들을 꾸짖는 편지도 있다. 12세기 여성으로서는 드물게 사람들 앞에서 설교도 했다.",
   "hildegard-of-bingen.moment.2":
     "힐데가르트는 수녀들을 모두 데리고 디지보덴베르크를 떠나 루퍼츠베르크에 새 수도원을 세우라는 부름을 받았다고 수도원장에게 말했다. 수도원장은 보내고 싶어 하지 않았다. 힐데가르트가 앓아누운 힘든 몇 달이 지난 뒤에야 그는 뜻을 굽혔다.",
   "hildegard-of-bingen.moment.3":
@@ -19017,7 +19017,7 @@ export const EDITORIAL_KO: Record<string, string> = {
   "hildegard-of-bingen.turning_point.1":
     "말년에 힐데가르트의 수도원은 교회 성무 금지령이라는 중대한 징계를 받았는데, 이는 그가 공동체의 묘지에 묻힌 한 남성 — 교회 당국이 파문된 것으로 간주한 인물 — 의 유해를 파내어 옮기라는 요구를 거부했기 때문이었다. 그는 요구에 응하지 않고 교회 당국에 직접 청원을 이어 갔고, 공동체의 삶에서 핵심이었던 전례와 음악 활동을 금지했던 그 금지령은 그가 세상을 떠나기 얼마 전에야 비로소 풀렸다.",
   "hildegard-of-bingen.interpretation.moment.1":
-    "여기서 프로필의 독립적 사고 점수와 잘 들어맞는 것은 막연한 자신감이 아니라 더 구체적인 사실이다 — 이 편지들은 요청받아 응답한 것이 아니라, 그 자신이 먼저 나서서 당대 가장 강력한 두 자리에 보낸 것이었다.",
+    "힘 있는 사람들에게 무엇이 잘못되었다고 생각하는지 말했다.",
   "hildegard-of-bingen.interpretation.moment.2": "그를 가로막은 사람은 바로 위의 상급자였지만, 계획을 접지 않았다.",
   "hildegard-of-bingen.interpretation.turning_point.1":
     "프로필의 갈등 감내와 위험 감수 점수 모두 이 한 사건 안에서 확인되는데, 둘을 구분해 볼 필요가 있다 — 물러서지 않고 갈등을 이어간 것과, 발효 중인 금지령에 맞서는 실제 제도적 위험을 감수한 것은 서로 연관되지만 별개의 문제다.",
@@ -19036,13 +19036,13 @@ export const EDITORIAL_KO: Record<string, string> = {
   "florence-nightingale.achievement.3":
     "그의 통계 자료 제시는 영국 군과 정부 관료들을 직접 설득해 행동에 나서게 했으며, 그의 보고서에 따라 왕립위원회 구성과 일련의 위생 개혁으로 이어졌다.",
   "florence-nightingale.moment.1":
-    "1854년, 그는 공식 파견을 기다리는 대신 자신이 직접 간호사 무리를 조직해 함께 크림 전쟁 전선으로 향해 야전병원 상황을 직접 관리했으며, 전쟁터의 질병으로 인한 실제 개인적 위험을 감수했다.",
+    "1854년 나이팅게일은 크림 전쟁에 가겠다고 나섰고, 같은 때 정부 각료 시드니 허버트도 가 달라고 부탁하는 편지를 쓰고 있었다. 정식으로 임명된 그는 간호사 38명을 이끌고 스쿠타리의 군 병원으로 갔다.",
   "florence-nightingale.moment.2":
     "그는 당시 자신의 사회 계급 여성에게 평판이 나쁜 직업으로 여겨지던 간호 일을 하기 위해, 관습적인 상류층 결혼을 기대하던 가족의 뜻을 거부했다.",
   "florence-nightingale.turning_point.1":
     "크림 전쟁이 끝난 뒤 나이팅게일의 건강은 만성 질환으로 악화되어, 남은 생애 50여 년의 대부분을 침상에 매인 채 지내야 했다. 그러나 그는 개혁 활동에서 물러나는 대신, 영국 육군 의료 개혁에서 인도의 공중보건에 이르기까지 그 활동을 전적으로 통계 저술과 서신을 통해 — 거의 전부 병상에서 — 이어 나갔다.",
   "florence-nightingale.interpretation.moment.1":
-    "이는 프로필의 선제적 행동력 점수가 비교적 문자 그대로 드러난 사례다 — 그 간호사 무리가 존재했던 것은 누군가 마련해 준 자리를 받아들여서가 아니라, 그 자신이 직접 조직했기 때문이다.",
+    "부탁이 도착하기 전에 이미 가기로 마음먹고 있었다.",
   "florence-nightingale.interpretation.moment.2":
     "여기서 프로필의 독립적 사고 점수는 단지 남모르게 관습에서 벗어난 생각을 품었다는 데 그치지 않는다 — 그는 기대되던 구체적인 삶의 경로를 실제로 포기하고 그 생각에 따라 행동했다는 점에서, 같은 증거의 더 강한 형태를 보여준다.",
   "florence-nightingale.interpretation.turning_point.1":
@@ -19089,13 +19089,13 @@ export const EDITORIAL_KO: Record<string, string> = {
   "sor-juana-ines-de-la-cruz.moment.1":
     "십 대 시절 그는 부왕청 궁정에서 학자들로 구성된 심사단 앞에서 시험을 치렀는데, 당대와 후대의 기록에 따르면 그 지식의 폭으로 심사단을 감탄시켰다고 한다 — 수녀원에 들어가기 전, 공개적인 지적 역량을 직접 드러낸 구체적이고 기록으로 남은 사례다.",
   "sor-juana-ines-de-la-cruz.moment.2":
-    "그가 수녀원에 들어간 것은 순전히 종교적 소명이라기보다 신중하고 전략적인 선택이었다 — 그 자신의 기록에 따르면, 이는 당시 여성에게 결혼으로는 허락되지 않았을 학문에 몰두할 시간과 개인적 자율성을 확보하기 위한 것이었다.",
+    "소르 후아나는 결혼할 마음이 거의 없었고 혼자 책과 지내고 싶었기에, 자신에게 열린 길 가운데 수녀원이 가장 알맞아 보였다고 적었다.",
   "sor-juana-ines-de-la-cruz.turning_point.1":
     "말년에, 지적 활동을 둘러싸고 교회 권위와 오랜 세월 이어온 갈등 끝에 소르 후아나는 결국 자신의 장서와 저술 활동을 모두 포기하도록 압박받았다. 수십 년간 이어졌던 학문적·문학적 성과는 사실상 그 지점에서 끝났고, 그리 오래지 않아 그는 세상을 떠났다.",
   "sor-juana-ines-de-la-cruz.interpretation.moment.1":
     "이 일화는 이후 더 개인적이었던 수녀원 학문 활동과 구분해 볼 가치가 있다 — 여기서는 같은 지적 폭이 스스로 통제할 수 없는 자리에서, 사적으로 자신의 방식대로 길러진 것이 아니라 공개적으로 직접 드러난 것이다.",
   "sor-juana-ines-de-la-cruz.interpretation.moment.2":
-    "이는 상황에 대한 체념이라기보다 프로필의 자원 활용 성향 점수가 구체적이고 잘 기록된 형태로 드러난 사례에 더 가깝게 읽힌다 — 직접 열려 있지 않았던 목표, 곧 지속적인 학문적 삶에 이르는 우회로를 스스로 찾아낸 것이다.",
+    "계속 공부할 수 있으면서 사회가 받아들이는 자리를 찾아냈다.",
   "sor-juana-ines-de-la-cruz.interpretation.turning_point.1":
     "이 부분은 얼버무리기보다 있는 그대로 말할 가치가 있다 — 프로필의 높은 끈기와 갈등 감내 점수는 그가 자신의 입장을 얼마나 오래 지켜냈는지를 보여줄 뿐, 결국 뜻을 관철했다는 것을 보여주지는 않는다 — 이 기록에는 오랜 저항뿐 아니라 실제 패배도 함께 담겨 있다.",
   "sor-juana-ines-de-la-cruz.life_arc.1": "태어났다.",
@@ -19142,13 +19142,13 @@ export const EDITORIAL_KO: Record<string, string> = {
   "franz-kafka.moment.1":
     "카프카는 친구 막스 브로트에게 자신이 세상을 떠난 뒤 미완성으로 남긴 원고들 — 소설 『소송』, 『성』, 『아메리카』를 포함해 — 을 태워달라고 부탁했다. 브로트는 이를 따르지 않았고, 세 작품 모두 사후에 출간되었다.",
   "franz-kafka.moment.2":
-    "펠리체 바우어에게 보낸 편지들은 평범한 가정생활에 대한 바람과 홀로 글을 쓸 시간에 대한 필요 사이의 지속적이고 명시적인 갈등을 담고 있다 — 이 갈등은 결국 그녀와의 두 차례 약혼을 모두 파혼으로 이끌었다.",
+    "카프카가 펠리체 바우어에게 보낸 편지에는 결혼과 글쓰기에 필요한 고독 사이의 갈등이 거듭 나온다. 두 사람은 두 번 약혼했지만 결혼하지 않았다.",
   "franz-kafka.moment.3":
     "그 자신의 편지와 일기, 그리고 막스 브로트를 비롯한 동시대인들의 증언은 한결같이 그를 사적인 관계에서 사회적으로 불안하고 자신에 대한 확신이 부족한 인물로 그린다 — 이는 그의 문학적 명성에서 유추한 것이 아니라 기록으로 확인되는 모습이다.",
   "franz-kafka.interpretation.moment.1":
     "단순한 통상적 퇴고로는 이 상황을 다 설명하지 못한다 — 거의 모든 것을 없애고 싶어 했다는 사실은 프로필의 양면적인 완벽주의 점수가 가리키는 바에 더 가깝다.",
   "franz-kafka.interpretation.moment.2":
-    "프로필의 자율성 욕구 점수에 비추어 보면, 이는 결혼 자체에 대한 막연한 망설임이 아니다 — 그 자신의 편지는 결혼이 앗아갈 구체적인 대가를 스스로 명시하고 있다.",
+    "편지에서 그는 결혼으로 잃을까 두려워한 것을 직접 적었다. 1917년에 진단받은 병도 관계가 끝나는 데 영향을 주었다.",
 
   /* -------------------------------------------------- Batch 3: V. van Gogh */
   "vincent-van-gogh.achievement.1":
@@ -19162,13 +19162,13 @@ export const EDITORIAL_KO: Record<string, string> = {
   "vincent-van-gogh.moment.2":
     "그는 일본 우키요에 판화를 폭넓게 수집하고 연구했으며, 그 평면적인 원근법과 대담한 윤곽선을 자신의 구도에 직접 반영했다 — 이는 그의 그림 작업을 넘어서는, 기록으로 남은 관심사였다.",
   "vincent-van-gogh.moment.3":
-    "그는 자신만의 독립된 작업 공간을 확보하기 위해 특별히 아를로 이주했으며, 그의 편지는 이를 상황에 떠밀린 것이 아니라 창작의 독립을 위한 의도적인 선택으로 묘사한다.",
+    "1888년 반 고흐는 프랑스 남부의 아를로 옮겨 갔다. 그곳에서 노란 집을 빌렸고, 여러 화가가 함께 작업하는 '남쪽의 화실'로 만들겠다는 계획을 동생에게 편지로 전했다.",
   "vincent-van-gogh.turning_point.1":
     "1880년, 스물일곱 살의 반 고흐는 동생 테오의 권유로 본격적으로 미술을 시작했다. 그전에는 미술상 직원, 교사, 평신도 설교자로 일했다. 이후 여러 해 동안 테오가 그를 재정적으로 도왔다.",
   "vincent-van-gogh.interpretation.moment.1":
     "프로필의 협업 성향 점수는 이 한 차례 작업실 공유 시도의 기록된 결과만을 좁게 반영한 것이지, 그가 사람들과 전반적으로 어떻게 지냈는지에 대한 폭넓은 판단은 아니다.",
   "vincent-van-gogh.interpretation.moment.3":
-    "프로필의 자율성 욕구 점수와 관련해 주목할 점은, 그 작업실이 우연히 머물게 된 곳이 아니라 그의 편지가 직접 밝히듯 스스로 찾아 나선 공간이었다는 사실이다.",
+    "자신의 공간을 원했지만, 그곳에 혼자 있기를 바란 것은 아니었다.",
   "vincent-van-gogh.interpretation.turning_point.1":
     "잘되리라는 보장 없이, 그러나 뒷받침해 주는 사람이 있는 상태에서 다시 시작했다.",
   "vincent-van-gogh.life_arc.1": "태어났다.",
@@ -19351,13 +19351,13 @@ export const EDITORIAL_KO: Record<string, string> = {
   "katherine-johnson.achievement.3":
     "1960년 존슨은 공학자 테드 스코핀스키와 함께, 착륙 지점을 미리 정해 둔 궤도 비행의 방정식을 발표했다. 그는 소속 부서에서 연구 보고서의 저자로 이름을 올린 첫 여성이었다.",
   "katherine-johnson.moment.1":
-    "그는 초대받기를 기다리는 대신, 그동안 남성으로만 구성되었던 비행연구부의 편집 회의에 자신을 포함시켜 달라고 먼저 요청했다.",
+    "1950년대 랭글리 연구소에서 존슨은 엔지니어들이 연구를 논의하는 편집 회의에 들어가게 해 달라고 요청했다. 그때까지 그 회의에 참석한 여성은 없었다.",
   "katherine-johnson.moment.2":
     "그는 웨스트버지니아주의 인종 분리 학교 제도 속에서도 어릴 때부터 이어진 수학에 대한 관심을 바탕으로 빠르게 나아가, 14세에 고등학교를, 18세에 대학을 마쳤다.",
   "katherine-johnson.moment.3":
     "그는 NASA 경력 전반에 걸쳐 공식적인 팀 지도자 역할보다는 개인 기술 기여자로서의 활동이 주로 기록되어 있다 — 이는 그의 폭넓은 대중적 명성에서 짐작한 것이 아니라 실제 기록에 근거한 모습이다.",
   "katherine-johnson.interpretation.moment.1":
-    "프로필의 선제적 행동력 점수는 이 사례에서 거의 문자 그대로 들어맞는다 — 그는 그 자리에 초대받은 것이 아니라, 스스로 요청해 들어간 것이다.",
+    "초대를 기다리지 않고 먼저 물었다.",
 
   /* -------------------------------------------------- Batch 3: Muhammad Ali */
   "muhammad-ali.achievement.1":
@@ -19548,11 +19548,11 @@ export const EDITORIAL_KO: Record<string, string> = {
   "ludwig-wittgenstein.moment.2":
     "버트런드 러셀을 포함한 학생과 동료들은 그가 철학적 작업을 할 때 강렬하고 지속적으로 집중했다고 기록했으며, 하나의 문제를 풀어내는 동안 몇 시간이고 서성거렸다고 전해진다.",
   "ludwig-wittgenstein.turning_point.1":
-    "제1차 세계대전 직후 그는 오스트리아 시골 초등학교 교사로서 6년간의 고된 근무를 이어갔다 — 이전의 학문적 지위와 가문의 부와는 거리가 먼 역할이자 사회적 위치였다 — 그의 전기는 이를 군인, 초등학교 교사, 건축가, 전시 병원 잡역부, 그리고 다시 돌아온 철학자에 이르기까지 그가 스스로 '온전한 자기 표현의 의무'라 부른 것을 여러 힘든 역할을 통해 꾸준히 추구한 과정의 일부로 설명한다.",
+    "제1차 세계대전 뒤 비트겐슈타인은 몇 년 동안 철학을 떠나 1920년부터 1926년까지 오스트리아의 시골 학교에서 아이들을 가르쳤다. 1929년 케임브리지와 철학으로 돌아왔다.",
   "ludwig-wittgenstein.interpretation.achievement.2":
     "이는 여기서 소개하는 인물들 가운데서도 손꼽히게 직접적이고 스스로 기록한 입장 수정 성향의 사례다 — 사적인 재고가 아니라, 자신의 이전 저작의 오류를 공개적으로 명시한 선언이었다.",
   "ludwig-wittgenstein.interpretation.turning_point.1":
-    "각 역할을 온전히 헌신해 완수하고 중도에 그만두지 않았다는 이 흐름은 그의 전기가 다루는 핵심 논지이며, 프로필의 끈기 점수와 부합한다.",
+    "자신에게 열려 있던 길을 떠났다가 나중에 다시 돌아왔다.",
 
   /* -------------------------------------------------------- Batch 4: T. Edison */
   "thomas-edison.achievement.1":
@@ -19641,7 +19641,7 @@ export const EDITORIAL_KO: Record<string, string> = {
   "wilbur-wright.achievement.2":
     "피치, 롤, 요를 아우르는 삼축 조종 시스템 — 롤을 위한 날개 뒤틀림과 요를 위한 가동식 방향타를 결합한 방식 — 은 당대 다른 항공 발명가들이 풀지 못했던 비행 제어 문제에 대한 진정으로 독창적인 공학적 해법이었으며, 특허 기록과 이후 항공사 연구를 통해 뒷받침된다.",
   "wilbur-wright.moment.1":
-    "자신들의 글라이더 시험 결과가 오토 릴리엔탈이 이전에 발표한 공기역학 양력 표와 맞지 않자, 라이트 형제는 자신들의 시험이 잘못되었다고 가정하는 대신 발표된 데이터 자체가 틀렸다고 결론지었고, 더 신뢰할 수 있는 수치를 얻기 위해 직접 풍동을 제작했다.",
+    "글라이더의 양력이 발표된 표의 예측보다 작게 나오자 라이트 형제는 표 자체를 의심하기 시작했다. 작은 풍동을 만들어 날개 모양을 직접 측정했고, 그 결과를 따랐다.",
   "wilbur-wright.moment.2":
     "첫 성공적인 비행 이후 몇 년 동안 윌버와 오빌은 의도적으로 공개 시연이나 언론 노출을 피했으며, 아직 특허를 받지 못한 발명품의 보호를 대중적 인정보다 우선시했다 — 짧은 기간의 조심스러움이 아니라, 기록으로 확인되는 지속적인 선택이었다.",
   "wilbur-wright.moment.3":
@@ -19649,7 +19649,7 @@ export const EDITORIAL_KO: Record<string, string> = {
   "wilbur-wright.turning_point.1":
     "라이트 형제는 작업을 외부에 거의 알리지 않았고, 유럽에서는 그들이 정말 날았는지 의심하는 사람이 많았다. 1908년 8월 8일 윌버는 르망 근처에서 공개 비행을 했다. 비행은 1분 45초였고, 이어진 비행들로 의심은 사라졌다.",
   "wilbur-wright.interpretation.moment.1":
-    "확립된 권위자가 발표한 수치보다 직접 얻은 시험 결과를 신뢰하고, 이를 확인할 도구를 직접 만든 것은 프로필의 독립적 사고 및 자원 활용 성향 점수와 부합한다.",
+    "스스로 적었듯이 처음에는 기존 자료를 온전히 믿었지만, 시험 결과를 보고 판단을 바꾸었다.",
   "wilbur-wright.interpretation.turning_point.1":
     "의심에 말 대신 직접 볼 수 있는 것으로 답했다.",
   "wilbur-wright.life_arc.1": "태어났다.",
@@ -19752,11 +19752,11 @@ export const EDITORIAL_KO: Record<string, string> = {
   "niels-bohr.moment.2":
     "1943년 나치 점령 당국이 덴마크 유대인들을 상대로 조치를 취하기 시작하자 — 그의 어머니가 유대인이었다 — 곧 체포될 것이라는 경고를 받은 보어는 덴마크를 떠나 스웨덴으로, 이어서 영국과 미국으로 망명했으며, 이후 맨해튼 프로젝트에 참여했다.",
   "niels-bohr.turning_point.1":
-    "맨해튼 프로젝트에서의 전시 활동 이후, 보어는 공적 활동의 방향을 자제 쪽으로 전환했다 — 1944년 그는 윈스턴 처칠과 프랭클린 루스벨트 양쪽에 직접 각서를 보내 억제되지 않은 전후 핵무기 경쟁의 위험을 경고하고 핵과학에 대한 국제적 개방을 주장했으며, 이러한 활동을 여생 동안 이어갔다.",
+    "원자폭탄이 아직 개발 중이던 1944년 7월, 보어는 프랭클린 루스벨트에게 보낸 각서에서 나라들 사이의 합의와 개방이 있어야만 앞으로의 군비 경쟁을 피할 수 있다고 썼다. 그에 앞서 윈스턴 처칠도 만났지만 설득하지 못했다. 1950년에는 유엔에 보내는 공개서한으로 같은 호소를 되풀이했다.",
   "niels-bohr.interpretation.moment.1":
     "이는 프로필에서 독특한 형태의 설득력이다 — 직접적인 지시나 공개적인 수사가 아니라, 상대가 스스로 결론에 이르도록 이끄는 방식으로, 프로필의 설득력 점수와 부합한다.",
   "niels-bohr.interpretation.turning_point.1":
-    "전시의 참여자에서 전후 개방을 주장하는 옹호자로의 이러한 전환은 프로필의 영향 창출 동기 점수와 부합하며, 아인슈타인과 수십 년간 이어간 양자론에 관한 공개 논쟁에서 이미 드러난, 권력을 향해 인기 없는 입장을 직접 주장하는 동일한 태도를 반영한다.",
+    "과학자로서 본 위험을 결정권을 가진 사람들에게 직접 알렸고, 받아들여지지 않은 뒤에도 다시 알렸다.",
   "niels-bohr.life_arc.1": "태어났다.",
   "niels-bohr.life_arc.2": "원자의 보어 모형을 제시했으며, 이는 훗날 1922년 노벨 물리학상으로 인정받았다.",
   "niels-bohr.life_arc.3":
@@ -19781,11 +19781,11 @@ export const EDITORIAL_KO: Record<string, string> = {
   "immanuel-kant.moment.1":
     "칸트는 오후 산책을 포함해 어찌나 정확하고 변함없는 일과를 유지했던지, 쾨니히스베르크 주민들이 그것을 보고 시계를 맞췄다고 전해질 정도였다 — 이는 하나의 일화가 아니라 여러 당대 및 전기적 기록(쿠엔)에 걸쳐 뒷받침되는 패턴이다.",
   "immanuel-kant.moment.2":
-    "젊은 시절의 학문적 촉망을 받은 뒤, 칸트는 40대와 50대 초반 동안 상대적으로 적은 저작만을 발표하며 자신의 원숙한 철학 체계를 사적으로 발전시켰고, 57세가 되어서야 『순수이성비판』을 출간했다 — 쿠엔의 전기에 따르면 이는 활동의 부재가 아니라 의도적이고 장기간에 걸친 사적 수정의 시기였다.",
+    "칸트는 《순수이성비판》을 쓰던 1770년부터 1781년까지 중요한 글을 거의 발표하지 않았다. 책은 그가 57세 때 나왔다.",
   "immanuel-kant.turning_point.1":
     "칸트의 후기 종교 저작인 『이성의 한계 안에서의 종교』는 프로이센 왕실 검열관들의 공식적인 견책을 받았고, 이후 종교 주제로 더는 저술하지 말라는 지시를 받았다 — 발표된 입장이 불러온 실제 제도적 결과였으며, 쿠엔의 전기가 그 외에는 대체로 제도적으로 신중하고 이례적으로 조심스러운 일과 중심의 공적 삶으로 묘사하는 경력 안에서 벌어진 일이다.",
   "immanuel-kant.interpretation.moment.2":
-    "이 사적 수정 기간이 존재했다는 사실 자체보다 그 길이가 프로필의 양면적인 완벽주의 점수를 뒷받침한다 — 유명할 만큼 엄밀한 체계를 만들어낸 바로 그 기준이 그것을 십 년 넘게 지연시키기도 했다.",
+    "중간 결과를 내놓는 대신 한 권의 책에 약 10년을 들였다.",
   "immanuel-kant.interpretation.turning_point.1":
     "이 일화가 두드러지는 것은 바로 프로필의 나머지 부분이 묘사하는 대체로 신중한 패턴에서 벗어나기 때문이다 — 폭넓은 대립 성향의 증거가 아니라, 조심스러운 삶 안에서 감수한 하나의 신중한 위험이다.",
   "immanuel-kant.life_arc.1": "쾨니히스베르크에서 태어났다.",
@@ -19858,13 +19858,13 @@ export const EDITORIAL_KO: Record<string, string> = {
   "aristotle.achievement.2":
     "아리스토텔레스는 《분석론 전서》에서 지금까지 알려진 최초의 형식적 연역 체계를 제시했다. 구체적인 대상 대신 문자를 써서, 주제와 상관없이 논증의 형식만 따로 검토할 수 있게 했다. 이 체계는 약 2천 년 동안 논리학 교육의 바탕이 되었다.",
   "aristotle.moment.1":
-    "특히 『동물지』를 비롯한 그의 생물학 저작들은 해양 동물에 대한 상세한 해부학적 관찰을 기록하고 있으며, 본인의 서술에 따르면 직접 해부까지 수행했다 — 이는 전해 들은 이야기가 아니라 레스보스 섬 주변에서 직접 행한 현장 조사에 근거한다.",
+    "아리스토텔레스의 동물 저작은 여러 바다 생물의 겉모습과 속을 자세히 적고 있다. 그는 레스보스섬에 머물렀고, 어부와 양봉가의 말을 들었으며, 해부한 내용을 언급한다.",
   "aristotle.moment.2":
     "고대 전기 전통 — 아리스토텔레스가 세상을 떠난 지 수백 년 뒤에 쓰였지만 서로를 뒷받침하는 디오게네스 라에르티오스와 플루타르코스의 기록에 가장 온전히 남아 있다 — 에 따르면, 마케도니아의 필리포스 2세는 기원전 343년 무렵 아리스토텔레스를 미에자의 왕궁으로 초빙해 자신의 아들, 훗날의 알렉산드로스 대왕을 가르치게 했다.",
   "aristotle.turning_point.1":
     "기원전 323년 알렉산드로스가 죽자 아테네에서는 마케도니아와 인연이 있는 사람들을 향한 반감이 커졌다. 신변의 위험을 느낀 아리스토텔레스는 칼키스로 떠났다. 소크라테스의 죽음을 떠올리며 아테네가 철학에 두 번 죄짓게 하지 않겠다고 말했다는 이야기가 널리 전해진다. 그는 이듬해 세상을 떠났다.",
   "aristotle.interpretation.moment.1":
-    "이런 종류의 현장 조사는 순전히 이론적인 탐구와는 다른 형태의 호기심이다 — 첫 원리로부터의 추론만이 아니라, 직접 가서 관찰함으로써 얻은 증거다.",
+    "추론에만 기대지 않고, 동물과 동물을 잘 아는 사람들에게서 직접 답을 찾았다.",
   "aristotle.interpretation.turning_point.1": "소크라테스는 남았다. 아리스토텔레스는 위험을 따져 보고 떠났다.",
   "aristotle.life_arc.1": "태어났다.",
   "aristotle.life_arc.2": "아테네의 플라톤 아카데미에 들어가 약 20년간 머물렀다.",
@@ -20042,9 +20042,9 @@ export const EDITORIAL_KO: Record<string, string> = {
   "alan-turing.achievement.3":
     "1950년 논문에서 튜링은 기계가 생각할 수 있는가라는 물음을 잠시 접어 두었다. 대신 한 가지 놀이를 제안했다. 글로 주고받는 답만 보고 기계와 사람을 가려낼 수 있을까?",
   "alan-turing.moment.1":
-    "1941년, 공식 채널이 시급하게 움직이지 않는 가운데 블레츨리 파크의 암호 해독 작업이 인력과 장비 부족에 놓이자, 튜링은 동료들과 함께 자신들의 지휘 계통을 건너뛰어 윈스턴 처칠에게 직접 편지를 보냈다. 필요한 것을 지원하라는 처칠의 \"오늘 안에 조치할 것\" 답신은 기록으로 남아 있다.",
+    "1941년 10월 튜링과 블레츨리 파크의 동료 세 사람은 인력 부족으로 암호 해독이 늦어지자 윈스턴 처칠에게 직접 편지를 썼다. 처칠은 수석 군사 보좌관에게 필요한 것을 최우선으로 모두 내주라고 지시했다.",
   "alan-turing.interpretation.moment.1":
-    "프로필의 높은 선제적 행동력 점수와 일치하는 대목이다 — 자원 부족 문제를 정해진 통상적 절차를 통해 제기하는 대신, 즉시 조치를 취할 수 있는 바로 그 사람에게 직접 편지를 보낸 것이다.",
+    "몇 달 동안 정해진 경로로 요청해도 풀리지 않자, 문제를 해결할 수 있는 사람에게 바로 썼다.",
   "alan-turing.moment.2":
     "튜링의 전시 암호 해독 작업은 공식비밀법의 적용을 받아 수십 년간 기밀로 남아 있었다 — 그는 생전에 이 공로를 온전히 인정받지 못했으며, 그의 생전 평판은 블레츨리 파크에서의 활동이 아니라 거의 전적으로 수학과 컴퓨팅 분야의 업적에 근거했다.",
   "alan-turing.turning_point.1":
@@ -20137,7 +20137,7 @@ export const EDITORIAL_KO: Record<string, string> = {
   "rosalind-franklin.achievement.3":
     "1953년부터 1958년 사망할 때까지 버크벡 칼리지에서 프랭클린은 바이러스 구조에 관한 X선 연구를 이끌었다. 1955년에는 당시 바이러스학자들의 통념과 달리 담배모자이크바이러스 입자가 모두 균일한 길이를 갖는다는 것을 밝혀냈고, 버크벡이 그때까지 받은 것 중 가장 큰 규모의 연구비를 확보해 폴리오바이러스 구조 연구에 나섰으나 이 연구는 그의 사망으로 마무리되지 못했다.",
   "rosalind-franklin.moment.1":
-    "제2차 세계대전 이후, 당시 영국에서는 쉽게 접할 수 없었던 X선 회절 결정학 기법을 배우기 위해 몇 년간 파리로 건너갔다 — 전적으로 스스로 결정한 기술 습득이었다.",
+    "전쟁이 끝난 뒤 프랭클린은 파리의 정부 연구소에 자리를 얻었다. 그곳에서 X선 회절로 탄소를 연구하는 법을 익혀 매우 능숙해졌고, 1951년 영국으로 돌아왔다.",
   "rosalind-franklin.moment.2":
     "런던 킹스칼리지에서 프랭클린은 소금 용액에 통과시킨 수소로 DNA 섬유 주위의 습도를 조절했다. 그러자 DNA의 두 가지 형태가 뚜렷이 드러났다. 1952년 5월 그는 학생 레이먼드 고슬링과 함께, 오늘날 51번 사진으로 알려진 사진을 찍었다.",
   "rosalind-franklin.turning_point.1":
@@ -20152,7 +20152,7 @@ export const EDITORIAL_KO: Record<string, string> = {
   "rosalind-franklin.legacy":
     "프랭클린의 X선 자료는 DNA 구조를 규명하는 데 결정적인 근거였으며, 이후 그의 바이러스 구조 연구는 구조바이러스학의 토대로 평가받는다. 그는 왓슨·크릭·윌킨스가 DNA 발견으로 노벨상을 받은 1962년보다 4년 앞서 사망했는데, 노벨상은 통상 사후에 수여되지 않는다. 그의 기여는 이후 폭넓게 재조명되고 인정받았다 — 2003년 제정된 왕립학회의 로절린드 프랭클린상은 여성의 과학기술 공헌을 기리며, 유럽우주국의 화성 탐사 로버 역시 그의 이름을 따 명명되었다.",
   "rosalind-franklin.interpretation.moment.1":
-    "프로필의 선제적 행동력 점수에 비추어 보면, 이는 가까이 있는 도구만으로 버티는 대신 특정 기술을 직접 배우러 외국으로 떠난 사례다.",
+    "일을 위해 다른 나라로 옮겼고, 그 뒤로 줄곧 쓰게 될 방법을 익혀 돌아왔다.",
 
   /* -------------------------------------------- Batch 7 (exposure-priority): Jane Goodall */
   /* CLOSURE PASS: moment.1 narrowed to drop an invented "no university degree" claim and an invented "most established researchers... unconventional" characterization not in this person's own roster rationale. turning_point.1 narrowed to drop an invented 1986/conference detail. */
@@ -20248,9 +20248,9 @@ export const EDITORIAL_KO: Record<string, string> = {
   "benjamin-franklin.achievement.4":
     "1776년부터 프랭클린은 프랑스 주재 미국 대표로 활동했으며, 그의 외교적 노력은 1778년 2월 프랑스-미국 동맹 조약 체결에 결정적으로 기여했다 — 프랑스가 미국의 독립을 인정하고 프랑스군과 함대, 자금 지원을 전쟁에 끌어들인 공식적인 군사 동맹이었다. 이후 그는 주프랑스 미국 공사(1779~1785)를 지냈고, 전쟁을 끝맺은 1783년 파리 조약의 미국 측 협상 대표 중 한 명이었다 — 그는 독립선언서와 파리 조약, 헌법 모두에 서명한 유일한 인물로 남아 있다.",
   "benjamin-franklin.moment.1":
-    "보스턴에서의 도제 생활을 떠나, 거의 무일푼으로 필라델피아에 도착했다. 그는 그 처지에서부터 자신의 인쇄업을 일으켰는데, 이는 그가 직접 자서전에서 들려주는 이야기다.",
+    "프랭클린은 열일곱 살에 필라델피아에 도착했다. 훗날 그는 당시 가진 돈이 네덜란드 달러 하나와 1실링쯤 되는 동전이 전부였다고 적었다. 인쇄소에서 일자리를 얻었고, 몇 년 뒤 동업자의 아버지가 댄 돈으로 함께 인쇄소를 열었다.",
   "benjamin-franklin.interpretation.moment.1":
-    "프로필의 자원 활용 성향 점수를 보여주는 한 사례다 — 거의 아무것도 없는 상태에서 실제로 돌아가는 사업을 일으켰다는, 본인의 말로 남은 기록이다.",
+    "가진 것이 거의 없었지만 자신의 기술을 내놓았고, 인쇄기 값을 댈 사람을 찾았다.",
   "benjamin-franklin.turning_point.1":
     "오랫동안 국왕에게 충성하는 신민으로서 식민지와 영국 사이의 화해를 모색했지만, 1774년의 '콕핏' 청문회에서 공개적으로 굴욕을 당한 이후 독립 지지 쪽으로 확실히 돌아섰다. 이는 그 전에 거듭 실패한 여러 화해 시도 가운데 하나였다.",
   "benjamin-franklin.interpretation.turning_point.1":
@@ -21092,13 +21092,13 @@ export const EDITORIAL_KO: Record<string, string> = {
   "marcus-aurelius.achievement.2":
     "그는 홀로 통치하는 대신, 양자로 삼은 동생 루키우스 베루스와 황위를 공동으로 나누는 전례 없는 선택을 했다 — 로마에서 그 이전에는 쓰인 적 없는 제도적 장치였다.",
   "marcus-aurelius.moment.1":
-    "그의 부하 장군 아비디우스 카시우스가 스스로 황제를 자처하자, 마르쿠스 아우렐리우스는 반란을 직접 진압하기 위해 동쪽으로 진군했다. 카시우스 디오와 《히스토리아 아우구스타》에 따르면, 반란이 무너진 뒤 그는 복수보다는 카시우스의 목숨을 살리고 관용을 베풀고자 했다고 전해진다.",
+    "175년 장군 아비디우스 카시우스가 스스로 황제라고 선언했다. 마르쿠스 아우렐리우스는 맞서 진군할 준비를 했지만, 두 사람이 맞붙기 전에 반란은 석 달 남짓 만에 무너졌다. 카시우스 디오에 따르면 마르쿠스는 반란에 가담한 속주들을 관대하게 대했다.",
   "marcus-aurelius.moment.2":
     "《명상록》 1권은 유니우스 루스티쿠스, 섹스투스 등 이름을 구체적으로 밝힌 스승들에게서 배운 가르침들을 조목조목 정리한 기록으로, 자신의 지적 형성 과정을 이례적으로 상세히 스스로 남긴 자료다.",
   "marcus-aurelius.turning_point.1":
     "당대의 많은 황제들처럼 로마에서 마르코만니 전쟁을 지휘할 수도 있었지만, 그는 수년간 직접 다뉴브강의 위험한 전선에서 지휘하는 쪽을 택했다 — 이 선택은 그가 전선 인근에서 사망하는 데 영향을 미쳤을 가능성이 크다.",
   "marcus-aurelius.interpretation.moment.1":
-    "이는 이 프로필에서 문서로 뒷받침되는 패턴, 즉 위협에는 직접 맞서면서도 위협이 사라진 뒤에는 확전을 피하는 경향과 부합한다 — 결단력은 있으나 보복적이지 않은 모습이다.",
+    "반란에는 단호히 대응했지만, 끝난 뒤에는 보복하지 않았다.",
   "marcus-aurelius.interpretation.turning_point.1":
     "이는 이 프로필에서 문서로 뒷받침되는 위험 감수성과 함께 놓고 볼 수 있다 — 안전한 곳에서 전쟁을 지휘하는 대신 전선에서 개인적 위험을 감수하기로 한 지속적인 선택이다.",
 
@@ -21116,11 +21116,11 @@ export const EDITORIAL_KO: Record<string, string> = {
   "abraham-lincoln.moment.2":
     "내각 각료들과 보좌관들은 그가 긴장된 회의 자리를 소박한 일화나 농담으로 풀어내는 모습을 각자 독립적으로 기록했다 — 막연한 유머 감각 평판이 아니라 구체적이고 반복된 사회적 기술이었다.",
   "abraham-lincoln.turning_point.1":
-    "노예제에 대한 그의 입장은 본인이 남긴 기록에 따라 전쟁의 의미가 바뀌어 가며 세 단계로 변화했다 — 노예제를 건드리지 않고 연방을 지키겠다던 1861년(호레이스 그릴리에게 보낸 편지), 전시 조치로서의 노예해방 선언(1863년), 그리고 노예제 자체를 폐지하기 위한 수정헌법 제13조 추진(1865년)이다.",
+    "노예제에 대한 링컨의 공개적인 입장은 전쟁 중에 달라졌다. 1862년 8월에는 노예제가 어떻게 되든 연방을 지키는 것이 가장 큰 목표라고 썼다. 1863년에는 노예 해방 선언을 발표했고, 1865년에는 헌법을 고쳐 노예제를 없애도록 의회를 설득했다.",
   "abraham-lincoln.interpretation.moment.1":
     "이는 이 프로필의 높은 갈등 감내력과 양면적 결단력 점수와 부합한다 — 갈등을 피하거나 즉각 반응하기보다, 마찰을 오래 견디다 마지막에 완전히 결별하는 패턴이다.",
   "abraham-lincoln.interpretation.turning_point.1":
-    "이는 이 프로필의 높은 적응력 점수와 맞닿아 있다 — 사후에 재구성된 것이 아니라, 각 단계마다 본인의 말로 기록된, 상황에 따른 단계적 입장 변화다.",
+    "전쟁이 이어지면서 목표가 넓어졌고, 단계마다 글로 남겼다.",
 
   /* ------------------------------------------------------- Roster 14: Theodore Roosevelt */
   "theodore-roosevelt.moment.3":
@@ -21132,15 +21132,15 @@ export const EDITORIAL_KO: Record<string, string> = {
   "theodore-roosevelt.achievement.2":
     "23세에 쓴 해군사(海軍史)는 오늘날까지 사료 활용 방식으로 역사가들의 인용을 받고 있으며, 같은 10년 사이에 쿠바 케틀힐 전투에서는 직접 총탄 속에서 돌격을 지휘했다 — 학문적 성취와 육체적 성취가 뚜렷이 다른 형태로 공존한 사례다.",
   "theodore-roosevelt.moment.1":
-    "1898년 전쟁 선포 직후 며칠 만에 해군 차관보라는 안정된 자리를 내려놓고, 워싱턴에서 전쟁을 지휘하는 대신 직접 의용 기병연대를 조직해 이끌었다.",
+    "1898년 스페인과 전쟁이 시작되자 루스벨트는 해군 차관보에서 물러나 의용 기병 연대에 들어갔다. 연대장 자리를 제안받았지만, 군 경험이 더 많은 레너드 우드 밑에서 복무하겠다고 했다.",
   "theodore-roosevelt.moment.2":
     "왕립지리학회가 그의 나이에 무모하다고 경고했음에도 1913~14년 아마존 '의혹의 강' 탐험을 강행했고, 급류에 보급품과 보트를 잃고 거의 치명적인 감염까지 겪은 뒤에도 탐험을 끝까지 이어갔다.",
   "theodore-roosevelt.turning_point.1":
-    "두 임기 동안 이끌었던 공화당을 떠나 1912년 자신이 직접 후계자로 지명했던 윌리엄 하워드 태프트에 맞서 제3당 '불 무스' 후보로 출마했고, 그 결과 표가 갈려 둘 다 선거에서 패했다.",
+    "1912년 루스벨트는 대통령으로서 이끌었던 공화당을 떠나, 자신이 후계자로 골랐던 윌리엄 하워드 태프트에 맞서 출마했다. 공화당 표가 둘로 갈렸고 우드로 윌슨이 당선되었다.",
   "theodore-roosevelt.interpretation.moment.1":
-    "이는 이 프로필의 높은 위험 감수성과 주도적 행위성 점수와 부합한다 — 안전한 곳에서 상황을 지켜보는 대신 스스로 위험을 자처한 구체적 선택으로, 그의 삶에서 한 번이 아니라 여러 차례 확인된다.",
+    "워싱턴의 책상을 떠나 전선으로 갔다.",
   "theodore-roosevelt.interpretation.turning_point.1":
-    "이는 이 프로필의 높은 독립적 사고 점수와 맞닿아 있다 — 조직에 대한 충성이 아니라 개인적 판단에 따라 자신이 속한 정당 기득권과 공개적으로, 값비싼 대가를 치르며 결별한 사례다.",
+    "당이 가는 방향에 동의하지 않게 되자 공개적으로 결별했다.",
 
   /* ------------------------------------------------------- Roster 14: Alexander Hamilton */
   "alexander-hamilton.interpretation.achievement.1":
@@ -21214,15 +21214,15 @@ export const EDITORIAL_KO: Record<string, string> = {
   "elizabeth-i.achievement.2":
     "40년간 재임한 단 한 명의 수석 자문관 윌리엄 세실을 중심으로 당대 가장 안정적인 정부 중 하나를 유지했다 — 그 시대치고는 이례적으로 오래 지속된 협력 관계였다.",
   "elizabeth-i.moment.1":
-    "자신의 추밀원과 의회로부터 수십 년에 걸쳐 결혼하고 후계자를 정하라는 압력을 받았지만, 재위 기간 내내 거의 모든 조언에 맞서 그 입장을 고수했다.",
+    "의회와 대신들은 엘리자베스 1세에게 결혼하고 후계자를 정하라고 거듭 압박했다. 1559년 그는 결혼하지 않고 살다 죽어도 만족하겠다고 의회에 말했다. 끝내 결혼하지 않았고, 후계자를 공개적으로 지명하지도 않았다.",
   "elizabeth-i.moment.2":
     "사촌인 스코틀랜드 여왕 메리의 처형을 1587년에 명령했는데, 그 이전까지 수년간 의도적으로 결정을 미룬 뒤에야 내린 조치였다.",
   "elizabeth-i.turning_point.1":
-    "왕위에 오르기 여러 해 전, 반역 혐의로 언니 메리 1세에 의해 런던탑에 갇혔을 때도 자신의 정당성 주장과 침착함을 끝까지 유지했다 — 즉위 훨씬 이전의 초기 시련이었다.",
+    "1554년 메리 1세는 반란에 가담했다는 의심으로 이복 자매 엘리자베스를 런던탑에 가두었다. 끌려가기 전 엘리자베스는 메리에게 편지를 써 혐의를 부인하고 직접 해명할 기회를 청했다. 재판은 열리지 않았고, 4년 뒤 여왕이 되었다.",
   "elizabeth-i.interpretation.moment.1":
-    "이는 이 프로필의 높고 지속적인 자율성 욕구와 부합한다 — 단독 권력을 유지하기 위해 결혼을 거부했고, 이는 재위 초기 한 차례의 거절이 아니라 44년 재위 내내 지켜낸 입장이었다.",
+    "44년 동안 결정권을 자신이 쥐고 있었다.",
   "elizabeth-i.interpretation.turning_point.1":
-    "이는 이 프로필의 높은 인내력과 모호함 감내력과 부합한다 — 단발성으로 해소된 사건이 아니라, 실제로 불확실하고 신변이 위태로웠던 기간 내내 유지된 침착함이다.",
+    "목숨이 위태로운 몇 달 동안 한 가지 대답을 지켰다.",
 
   /* ------------------------------------------------------- Roster 14: Otto von Bismarck */
   "otto-von-bismarck.interpretation.achievement.1":
@@ -21246,11 +21246,11 @@ export const EDITORIAL_KO: Record<string, string> = {
   "otto-von-bismarck.moment.2":
     "상당한 국내 반발에도 불구하고 가톨릭교회(문화투쟁)와 이후 사회주의 운동과의 직접적인 제도적 대립을 초기 저항 이후에도 노선을 바꾸지 않고 수년간 이어갔다.",
   "otto-von-bismarck.turning_point.1":
-    "1880년대 후반 젊은 카이저 빌헬름 2세가 외교 정책 권한을 나누자고 요구한 것에 맞섰고, 이 갈등은 프로이센과 이후 독일 정책을 28년간 이끈 끝에 1890년 강제 사임으로 마무리되었다.",
+    "1890년 3월 황제 빌헬름 2세는 프로이센 정부 수반에게 다른 각료들에 대한 권한을 준 1852년의 규정을 없애라고 비스마르크에게 명령했다. 비스마르크는 그 규정 없이는 직무를 수행할 수 없다며 따르지 않았고, 거의 28년 동안 지킨 권력에서 물러나야 했다.",
   "otto-von-bismarck.interpretation.moment.1":
     "이는 이 프로필의 높은 결단력과 위험 감수성과 부합한다 — 승산이 프로이센에 있다고 판단했을 때 고위험 대결을 의도적으로 만들어낸, 날짜까지 특정되는 구체적 행동이다.",
   "otto-von-bismarck.interpretation.turning_point.1":
-    "이는 이 프로필의 높고 지속적인 자율성 욕구와 부합한다 — 정치적 상황이 자신에게 불리하게 바뀌어도 권한을 나누기를 거부한 사례로, 타협이 아니라 경력의 종결로 이어졌다.",
+    "실권 없이 직함만 남는 조건은 받아들이지 않았다.",
 
   /* ------------------------------------------------------- Roster 14: Leo Tolstoy */
   "leo-tolstoy.achievement.1":
@@ -21258,13 +21258,13 @@ export const EDITORIAL_KO: Record<string, string> = {
   "leo-tolstoy.achievement.2":
     "자신의 영지에 농민 자녀를 위한 학교를 세우고 직접 운영했으며, 1890년대에는 기근 구호 활동을 조직했다 — 문학 활동과는 완전히 별개로 스스로 시작한 사업들이었다.",
   "leo-tolstoy.moment.1":
-    "자신의 저서 《고백록》(1882)에 기록된 급진적인 중년의 전향을 겪었다 — 명성 높은 소설가에서 금욕적인 기독교 아나키스트로, 이전의 작품과 생활방식을 명시적으로 부정했다.",
+    "이미 소설로 이름을 떨친 톨스토이는 1880년 무렵 《고백록》에서 살아갈 이유를 잃었던 일과 신앙을 찾은 과정을 썼다. 이후 자신의 이전 소설들을 혹독하게 평가했고, 종교와 도덕에 관한 글로 방향을 돌렸다.",
   "leo-tolstoy.moment.2":
     "그와 아내 소피아 각자가 남긴 일기는 같은 결혼 생활을 양쪽 모두의 시점에서 뒷받침하는 드문 사례로, 그의 금욕적 이상과 가족 공동생활을 조화시키지 못한 채 수십 년간 심화된 갈등을 보여준다.",
   "leo-tolstoy.turning_point.1":
     "재산과 저작권을 포기하는 문제를 두고 가족과 수년간 풀리지 않은 갈등을 겪은 끝에, 사망 며칠 전인 82세에 다른 방법으로는 해결할 수 없었던 그 문제 때문에 집을 떠났다.",
   "leo-tolstoy.interpretation.moment.1":
-    "이는 이 프로필의 높은 신념 갱신 점수와 부합한다 — 행동만으로 추정한 것이 아니라, 대규모의 개인적·철학적 전환을 스스로 기록한 드문 사례다.",
+    "믿음이 어떻게 달라졌는지를 자신의 말로 남겼다.",
   "leo-tolstoy.interpretation.turning_point.1":
     "전반적으로 높은 인내력에도 불구하고 이 특정 사안에 대해서는 낮은 결단력으로 평가된다 — 생애 맨 마지막에 이르러서야 행동에 옮기기까지, 수년간 문서로 확인되는 고뇌가 있었다.",
 
@@ -21290,13 +21290,13 @@ export const EDITORIAL_KO: Record<string, string> = {
   "pablo-picasso.achievement.2":
     "75년 넘는 활동 기간 동안 회화, 조각, 판화, 도자기를 아울러 약 5만 점에 이르는 방대한 작품을 남겼으며, 초기의 성공에 안주하지 않고 10년마다 한 번꼴로 자신의 화풍을 새롭게 바꾸었다.",
   "pablo-picasso.moment.1":
-    "1907년 작 《아비뇽의 처녀들》은 입체주의가 아직 어떤 인정도 받기 전, 브라크와 마티스 같은 가까운 동료들조차 충격을 받고 거부감을 드러냈던 작품이었다.",
+    "1907년 피카소가 작업실에서 화가와 친구들에게 《아비뇽의 처녀들》을 보여 주자 대부분 충격을 받았고 마티스는 화를 냈다. 피카소는 그 방향으로 계속 나아갔고, 이는 입체주의로 이어지는 바탕이 되었다.",
   "pablo-picasso.moment.2":
     "1937년 바스크 지역 도시에 대한 폭격에 대한 의도적인 대응으로 《게르니카》를 그렸다 — 대체로 비정치적인 소재를 다뤄 온 그의 경력에서 구체적으로 확인되는 정치적 발언의 사례다.",
   "pablo-picasso.turning_point.1":
     "앙리 마티스와 평생에 걸친 경쟁 관계를 이어갔으며, 두 화가 모두 수십 년간 서로의 작품을 직접 언급했다 — 순전한 적대감이 아니라 둘 다 진정으로 생산적이라 여긴 지속적인 경쟁 구도였다.",
   "pablo-picasso.interpretation.moment.1":
-    "이는 이 프로필의 높은 위험 감수성과 창의적 독창성과 부합한다 — 어떤 외부적 인정도 존재하지 않던 시점에, 가장 가까운 동료들의 즉각적인 판단에 맞서 자신의 방향을 밀어붙인 사례다.",
+    "그의 작업을 가장 가까이에서 보던 사람들이 좋아하지 않았지만 멈추지 않았다.",
   "pablo-picasso.interpretation.turning_point.1":
     "이는 이 프로필의 높고 양면적인 경쟁심 점수와 부합한다 — 두 화가 모두 단순한 개인적 적대감이 아니라 서로에게 진정한 자극이 되는 경쟁으로 받아들였다.",
 
@@ -21306,13 +21306,13 @@ export const EDITORIAL_KO: Record<string, string> = {
   "gertrude-bell.achievement.2":
     "발굴된 유물이 해외로 반출되지 않고 이라크 내에 남도록 하기 위해 이라크 고대유물국과 바그다드 고고학박물관을 직접 설립했다 — 스스로 글로 밝힌, 의도적인 제도 구축 사례다.",
   "gertrude-bell.moment.1":
-    "1913~14년 단독으로 하일까지 이어진 사막 탐험 중 적대적인 에미르에게 억류되었으나, 외부의 구조를 기다리는 대신 직접 협상해 스스로 풀려났다고 기록되어 있다.",
+    "1913년과 1914년에 걸친 사막 여행에서 벨은 하일에 도착했지만, 그곳을 다스리던 집안이 며칠 동안 떠나지 못하게 했다. 그는 직접 항의했고 떠나도 좋다는 허락을 받았다.",
   "gertrude-bell.moment.2":
     "1921년 카이로 회의에 참석한 영국 대표단 중 독자적인 지위를 가진 유일한 여성으로서, 새로 세워질 이라크의 왕으로 파이살을 세우자고 영국 관리들과 아랍 부족·도시 지도자들 양쪽 모두에게 직접 설득했다.",
   "gertrude-bell.turning_point.1":
     "1차 세계대전이 발발하자 요청받기도 전에 먼저 나서서, 전쟁 이전 10년간의 여행으로 쌓은 — 당시 유럽인 대부분은 시도조차 하지 못했던 — 메소포타미아 부족 정치에 대한 독보적인 지식을 영국 정보기관에 제공했다.",
   "gertrude-bell.interpretation.moment.1":
-    "이는 이 프로필의 높은 자원 활용력과 위험 감수성과 부합한다 — 외부 도움에 기대지 않고 실제로 위험한 상황을 스스로 수습한, 구체적으로 뒷받침되는 사례다.",
+    "도움을 청할 곳이 없어 스스로 해결했다.",
   "gertrude-bell.interpretation.turning_point.1":
     "이는 이 프로필의 높은 주도적 행위성과 기회 포착력과 맞닿아 있다 — 누군가 맡긴 역할이 아니라, 가장 필요한 순간에 스스로 나서 제도적으로 대체 불가능한 위치를 만들어낸 사례다.",
 
@@ -21392,15 +21392,15 @@ export const EDITORIAL_KO: Record<string, string> = {
   "marlene-dietrich.achievement.2":
     "요제프 폰 슈테른베르크를 비롯한 협력자들과 작업한 영화 경력 내내 자신이 등장하는 장면의 조명과 카메라 앵글을 직접 조정했다는 기록이 있다 — 당대 배우로서는 이례적인 구체적 기술적 통제였다.",
   "marlene-dietrich.moment.1":
-    "나치 정부가 스타 배우로 독일에 복귀하라고 제안한 것을 공개적으로 거절하고 대신 1939년 미국 시민권을 취득했으며, 전선 인근에서 500회가 넘는 연합군 위문 공연을 펼쳤다 — 이 때문에 나치 선전에서 그녀를 배신자로 규탄하는 구체적인 표적이 되었다.",
+    "디트리히 본인의 말에 따르면 나치 측에서 독일로 돌아오라고 제안했지만 그는 거절했다. 1939년 미국 시민이 되었고, 전쟁 중에는 전선 가까이에서 연합군 병사들을 위해 노래했다.",
   "marlene-dietrich.moment.2":
     "1953년, 50대 초반의 디트리히는 라스베이거스의 사하라 호텔 무대에 섰다. 이후 1970년대 중반까지 세계를 돌며 공연을 이어 갔다.",
   "marlene-dietrich.turning_point.1":
-    "독일로 돌아가는 안전한 선택 대신 미국 시민권과 최전선 위문 공연을 선택했고, 나치가 씌운 '배신자'라는 낙인과 전후 수십 년간 이어진 독일 여론 일부의 지속적인 소외를 받아들였다.",
+    "디트리히는 나치 독일로 돌아가기를 거부하고 미국 시민이 되어 연합군 병사들을 위해 공연했다. 일부 독일인은 오랫동안 이를 못마땅해했다. 1960년 순회공연으로 돌아왔을 때 그는 찬사를 받았지만, 배신자라는 비난도 받았다.",
   "marlene-dietrich.interpretation.moment.1":
-    "이는 이 프로필의 유난히 높은 위험 감수성과 부합한다 — 자신에게 있던 더 안전하고 편안한 선택지 대신 심각한 개인적·평판적 위험을 감수하기로 한 지속적이고 의도적인 선택이다.",
+    "고국 정권의 제안을 물리쳤고, 나중에는 전투 지역 가까이에서 무대에 섰다.",
   "marlene-dietrich.interpretation.turning_point.1":
-    "이는 이 프로필의 높은 자율성 욕구와 맞닿아 있다 — 개인적 대가와 무관하게 여러 해에 걸쳐 자신의 출신국 공식 입장에 맞서 유지한 자기 주도적 태도다.",
+    "고국의 관객 일부를 잃으면서도 자신의 선택을 지켰다.",
 
   /* ------------------------------------------------------- Roster 15: Maya Angelou */
   "maya-angelou.achievement.1":
@@ -21440,13 +21440,13 @@ export const EDITORIAL_KO: Record<string, string> = {
   "nina-simone.achievement.2":
     "1964년 버밍엄 교회 폭탄 테러와 메드거 에버스 암살에 대한 직접적인 대응으로 '미시시피 갓댐'을 발표했다 — 이후 민권 운동의 상징적인 노래로 채택되었으며, 미국 남부 일부 지역에서 공연 일정과 라디오 방영이 취소되는 대가를 치렀다고 기록되어 있다.",
   "nina-simone.moment.1":
-    "충분히 준비했음에도 1951년 커티스 음악원에서 불합격했으며, 본인과 전기 작가들은 이를 부분적으로 인종차별 때문이라고 본다 — 그녀는 공연을 포기하지 않고 전문 음악 경력을 이어갔다.",
+    "1951년 커티스 음악원은 시몬을 받아 주지 않았다. 그는 인종차별 때문이라고 생각했다. 이후 클럽에서 공연하며 생계를 꾸렸고, 다른 음악으로 이름을 알렸다.",
   "nina-simone.moment.2":
     "주류 민권 운동의 속도에 대해 공개적으로 비판하고 일부 동시대 인물들보다 더 대립적인 입장을 옹호할 의지를 보였으며, 이는 1960년대 내내 인터뷰를 통해 지속적으로 확인된다.",
   "nina-simone.turning_point.1":
     "1970~80년대에 걸쳐 바베이도스, 라이베리아, 이후 유럽으로 스스로의 뜻에 따라 이주하며 미국 주류 음악 산업을 떠났다 — 소속사나 매니지먼트의 결정이 아니라 지속적이고 자기 주도적인 이주 시기였다.",
   "nina-simone.interpretation.moment.1":
-    "이는 이 프로필의 높은 위험 감수성과 부합한다 — 가볍게 내린 결정이 아니라, 정치적 발언을 위해 실제 직업적 대가를 감수한 구체적이고 기록된 사례다.",
+    "한 번의 거절로 준비해 온 길이 막혔고, 다른 길을 만들어 갔다.",
   "nina-simone.interpretation.turning_point.1":
     "이는 이 프로필의 높은 자율성 욕구와 맞닿아 있다 — 자신의 삶과 활동에 대한 통제권을 되찾기 위해 안정적이고 수익성 있던 업계 내 위치를 스스로 떠난 선택이다.",
 
@@ -21470,15 +21470,15 @@ export const EDITORIAL_KO: Record<string, string> = {
   "ruth-bader-ginsburg.achievement.2":
     "1973년부터 1976년까지 긴즈버그는 연방 대법원에서 성차별 사건 여섯 건을 변론해 다섯 건에서 이겼다.",
   "ruth-bader-ginsburg.moment.1":
-    "컬럼비아 로스쿨을 공동 수석으로 졸업했음에도 1950년대 후반 성별을 이유로 로펌 취업이나 재판연구원 자리를 구하지 못했으며, 이후 결국 대법원에까지 이르게 되는 학계 및 소송 경력을 쌓았다.",
+    "긴즈버그는 1959년 컬럼비아 로스쿨을 공동 수석으로 졸업했지만, 면접을 본 로펌 열두 곳 가운데 어느 곳도 일자리를 주지 않았다. 이후 연방 판사의 재판연구원을 거쳐 법학을 가르치고 성차별 사건을 변론했으며, 1993년 연방대법관이 되었다.",
   "ruth-bader-ginsburg.moment.2":
     "대법원 재임 20년 동안 다섯 차례에 걸친 별개의 암 진단과 치료를 받으면서도 계속 일했으며, 치료 기간에도 의견서 작성과 변론 일정을 온전히 소화했다.",
   "ruth-bader-ginsburg.turning_point.1":
-    "1970년대 성차별 소송에서 여성에게만 주어지는 혜택을 거부당한 남성처럼 의도적으로 이례적인 원고들을 선택해 전원 남성으로 구성된 대법원 앞에서 법리적 쟁점을 더욱 선명하게 드러내고자 했다 — 동료들이 처음 제안했던 더 평이한 사건 선택에서 벗어난 계산된 선택이었다.",
+    "1970년대에 긴즈버그는 성차별 소송 가운데 여러 건을 남성 원고를 대리해 제기했다. 와인버거 대 위즌펠드 사건(1975)에서는 남편을 잃은 어머니에게는 지급하면서 아내를 잃은 아버지에게는 지급하지 않던 급여를 다투었고, 연방대법원은 원고의 손을 들어 주었다.",
   "ruth-bader-ginsburg.interpretation.moment.1":
-    "이는 이 프로필의 높은 인내력과 부합한다 — 명백하고 기록으로 남은 직업적 배제라는 출발점에서 대표적인 법조 경력을 쌓아 올린 사례다.",
+    "로펌들의 거절로 법조 경력이 끝나지 않았다. 다른 길로 계속 나아갔다.",
   "ruth-bader-ginsburg.interpretation.turning_point.1":
-    "이는 이 프로필의 높은 분석적 엄밀성과 위험 감수성과 부합한다 — 당시의 통상적인 법률 자문에 반하는 계산된 전략적 선택이었다.",
+    "성별에 대한 고정관념은 모두에게 해롭다고 주장했고, 전원 남성이던 대법원에 이를 분명히 보여 줄 사건을 골랐다.",
 
   /* ------------------------------------------------------- roster 16 */
   "duke-ellington.interpretation.achievement.1":
@@ -21601,13 +21601,13 @@ export const EDITORIAL_KO: Record<string, string> = {
   "elizabeth-cady-stanton.achievement.2":
     "스탠턴은 수전 B. 앤서니, 마틸다 조슬린 게이지와 함께 《여성 참정권의 역사》 첫 세 권을 엮어 1881년, 1882년, 1886년에 펴냈다. 미국 전역에서 여성이 투표권을 얻은 것은 1920년에 이르러서였다.",
   "elizabeth-cady-stanton.moment.1":
-    "1848년 감정 선언문에 여성 참정권 요구를 포함시킬 것을 주장했으며, 이는 너무 급진적이라고 여긴 루크레시아 모트를 포함한 공동 주최자들의 명시적인 반대를 무릅쓴 것이었다.",
+    "스탠턴은 1848년 세니커폴스 대회의 결의안에 여성 참정권 요구를 넣었다. 반대에 부딪힌 결의는 이것뿐이었고, 긴 토론 끝에 통과되었다.",
   "elizabeth-cady-stanton.moment.2":
     "자신이 속한 전미여성참정권협회로부터 공식적인 비판을 받았음에도 《여성의 성경》(1895)을 출판했다.",
   "elizabeth-cady-stanton.turning_point.1":
     "여성 참정권과 동시에 이루어지지 않는 수정헌법 15조 비준에 반대했으며, 이 입장은 여성권리 운동을 분열시키고 일부 이전 동료들과의 관계를 소원하게 만들었다.",
   "elizabeth-cady-stanton.interpretation.moment.1":
-    "이는 이 프로필의 높은 독립적 사고와 부합한다 — 자신이 속한 운동 내에서 소수 입장을 고수한 구체적이고 시기가 특정된 사례다.",
+    "함께한 사람들 일부가 지나치다고 여긴 요구를 빼지 않았다.",
   "elizabeth-cady-stanton.interpretation.turning_point.1":
     "이는 이 프로필의 갈등 감내 점수가 양면적인 이유 가운데 하나다 — 자신이 속한 운동 내부의 분열로 기록되어 있다.",
 
@@ -21639,15 +21639,15 @@ export const EDITORIAL_KO: Record<string, string> = {
   "bette-davis.achievement.2":
     "어떤 스튜디오도 제안하지 않던 《베이비 제인에게 무슨 일이 있었나?》(1962)를 직접 발굴하고 추진해 50대에 자신의 경력을 되살렸다.",
   "bette-davis.moment.1":
-    "1941년 미국영화예술과학아카데미의 첫 여성 회장으로 선출되었으나, 이사회와의 의견 차이로 두 달 만에 사임했다.",
+    "1941년 데이비스는 영화예술과학아카데미의 첫 여성 회장으로 선출되었다. 운영 방식을 두고 이사회와 의견이 갈리자 두 달도 되지 않아 사임했다.",
   "bette-davis.moment.2":
     "스튜디오의 자금 지원이 미온적이었을 때, 《베이비 제인》을 제작하기 위해 삭감된 급여 대신 수익 배분을 받아들였다.",
   "bette-davis.turning_point.1":
-    "조앤 크로퍼드와 30년이 넘는 세월 동안 양쪽 모두에게서 뒷받침되는 경쟁 관계를 이어갔으며, 이는 《베이비 제인》 촬영 현장에서 둘 사이에 있었던 적대적인 행동까지 포함해 그 작품의 제작진의 독립적인 증언으로도 뒷받침된다.",
+    "베티 데이비스와 조앤 크로퍼드는 수십 년 동안 경쟁자로 불렸고, 서로를 날카롭게 평했다. 그 다툼이 어디까지 진짜였고 어디까지 1962년 영화 《제인의 말로》의 홍보였는지는 의견이 갈린다.",
   "bette-davis.interpretation.moment.1":
-    "이는 이 프로필의 높은 자율성 욕구와 주도적 행위성과 부합한다 — 창작 통제권을 두고 자신의 스튜디오를 상대로 소송을 제기한 그 시대의 유일한 주요 전속 스타였다.",
+    "이사회의 조건에 맞추어 자리를 지키는 대신 직함을 내려놓았다.",
   "bette-davis.interpretation.turning_point.1":
-    "이는 이 프로필의 협업 점수가 낮은 이유 가운데 하나다 — 경쟁 관계에 있던 양쪽 모두의 기록이 뒷받침한다.",
+    "대중에게 알려진 모습의 일부이며, 이것만으로는 다른 사람들과 어떻게 일했는지 알기 어렵다.",
 
   /* ---------------------------------------------------- Roster24: Giuseppe Garibaldi */
   "giuseppe-garibaldi.achievement.1":
@@ -21701,7 +21701,7 @@ export const EDITORIAL_KO: Record<string, string> = {
   "nellie-bly.interpretation.moment.3":
     "공장을 운영하는 일은 취재와는 다른 책임이었고, 그는 직접 그 일을 맡았다.",
   "nellie-bly.achievement.1":
-    "1887년, 블라이는 정신병자 행세를 하여 블랙웰스 아일랜드 여성 정신병원에 입원했다. 자신의 정신 상태를 증명하고 풀려날 확실한 방법도 없이 열흘을 그 안에서 보냈다. 그녀가 발표한 폭로 기사는 대배심 조사를 촉발했고, 뒤이어 뉴욕시 정신병원 예산이 100만 달러 증액되었다.",
+    "1887년 블라이는 취재를 위해 정신 질환이 있는 척하고 뉴욕 블랙웰스섬의 정신병원에 들어갔다. 꺼내 주겠다는 편집장의 약속만 믿고 열흘을 지냈다. 이후 대배심에서 증언했고, 시는 정신 질환자를 돌보는 예산을 늘렸다.",
   "nellie-bly.achievement.2":
     "1889~90년, 블라이는 홀로 72일 만에 세계를 일주했다. 소설 『80일간의 세계일주』속 가상의 80일 기록을 의도적으로 경신하는 것이 목표였으며, 여정 내내 엄격한 일정에 맞춰 매일 전보 기사를 송고했다.",
   "nellie-bly.moment.1":
@@ -21713,7 +21713,7 @@ export const EDITORIAL_KO: Record<string, string> = {
   "nellie-bly.turning_point.1":
     "블라이는 경력 내내 잠입 취재 저널리즘에서 제1차 세계대전 동부 전선을 취재하는 종군기자로, 다시 제조회사를 경영하는 기업인으로 옮겨갔다 — 하나로 이어진 경력이 아니라 실질적으로 서로 다른 세 개의 역할이었다.",
   "nellie-bly.interpretation.achievement.1":
-    "확실한 탈출구가 없는 구체적이고 심각한 위험을 감수했으며, 그것이 촉발한 대배심 조사로 독립적으로 뒷받침되는 이 사례는 프로필의 높은 위험 감수 점수를 뒷받침하는 핵심 근거다.",
+    "어떻게 나올지 모르는 채로 들어갔다.",
   "nellie-bly.interpretation.turning_point.1":
     "각기 실질적인 성과를 남긴, 서로 뚜렷이 다른 역할들의 이러한 연속은 프로필의 분야 횡단성 점수와 부합한다.",
 
@@ -21725,17 +21725,17 @@ export const EDITORIAL_KO: Record<string, string> = {
   "carl-jung.achievement.2":
     "결별 이후 융은 자신의 분석심리학 운동과 훈련 기관(취리히 융 연구소)을 설립했고, 이후 수십 년간 그 방향에 대한 이론적 권위를 유지했다.",
   "carl-jung.moment.1":
-    "1913년부터 1930년까지 융은 자신의 내면 경험을 담은 개인 기록인 『레드 북』을 남겼다. 외부 독자나 직업적 요구 없이, 전적으로 자신이 직접 그린 정교한 삽화로 채운 지속적인 작업이었다.",
+    "1913년부터 융은 자신의 환상과 심상을 기록했다. 이후 이를 붉은 책에 손으로 옮겨 적고 직접 그림을 그려 넣으며 약 16년 동안 작업했다. 책은 2009년에야 출간되었다.",
   "carl-jung.moment.2":
     "프로이트는 융을 자신의 후계자로 여겼다. 그러나 융은 프로이트와 다른 생각을 책으로 펴냈고, 1913년 1월 프로이트는 개인적인 관계를 끝냈다.",
   "carl-jung.turning_point.1":
-    "프로이트와 결별한 뒤, 융은 전기 작가들이 심각한 개인적 위기로 묘사하는 시기(대략 1913~1919년)를 거치는 동안에도 자기 주도적인 심리학적 탐구를 이어갔고, 그 시기가 지나서야 새로운 이론적 저작을 다시 발표하기 시작했다.",
+    "1913년 무렵 프로이트와 결별한 뒤 융은 몇 년 동안 내면의 혼란을 겪었다. 그동안에도 진료를 계속하며 자신의 환상을 기록했고, 1921년 《심리 유형》을 출간했다.",
   "carl-jung.turning_point.2":
     "개인적 위기와 독자적인 연구를 거친 뒤, 융은 이전에 받아들였던 프로이트식 리비도 이론을 상당 부분 수정했다. 기존의 핵심 입장을 끝까지 고수하는 대신 공개적으로 결별한 구체적인 사례다.",
   "carl-jung.interpretation.moment.1":
-    "외부 독자도, 직업적 요구도 없는 지속적이고 날짜가 확인되는 이 작업은 프로필의 높은 자기 자기 규율 및 선제적 행동력 점수를 뒷받침하는 핵심 근거다.",
+    "진료와 병행하며 여러 해 동안 이어 갔고, 출판하지는 않았다.",
   "carl-jung.interpretation.turning_point.1":
-    "길게 이어진, 해결되지 않은 개인적 위기 속에서도 서둘러 매듭짓지 않고 자기 주도적 작업을 이어간 것은 프로필의 모호함 수용 점수와 부합한다.",
+    "어디로 이어질지 모르는 채로 일을 계속했다.",
 
   /* ------------------------------------------------------------- Roster25: Vera Rubin */
   "vera-rubin.achievement.1":

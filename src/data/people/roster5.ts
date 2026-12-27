@@ -57,6 +57,8 @@ const seeds: PersonSeed[] = [
       { id: "src_aristotle_sep_web", kind: "institution", title: "Stanford Encyclopedia of Philosophy — Aristotle (online entry)", url: "https://plato.stanford.edu/entries/aristotle/" },
       { id: "src_aristotle_constitutions_wikipedia", kind: "wikipedia", title: "Constitution of the Athenians (Aristotle)", url: "https://en.wikipedia.org/wiki/Constitution_of_the_Athenians_(Aristotle)" },
       { id: "src_aristotle_bl_papyrus", kind: "archive", title: "British Library — Papyrus 131, Aristotle's Constitution of the Athenians", url: "https://searcharchives.bl.uk/catalog/040-002104511" },
+      { id: "src_aristotle_sep_logic", kind: "institution", title: "Aristotle's Logic (Stanford Encyclopedia of Philosophy)", url: "https://plato.stanford.edu/entries/aristotle-logic/" },
+      { id: "src_aristotle_sep_biology", kind: "institution", title: "Aristotle's Biology (Stanford Encyclopedia of Philosophy)", url: "https://plato.stanford.edu/entries/aristotle-biology/" },
     ],
     rows: {
       // Developed comprehensive, internally cross-referenced systems spanning logic, physics, metaphysics, ethics, politics, and biology — a documented, unparalleled scope of systematic categorization directly observable in the surviving corpus itself.

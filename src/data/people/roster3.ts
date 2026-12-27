@@ -38,6 +38,8 @@ const seeds: PersonSeed[] = [
       { id: "src_einstein_russell_manifesto_wikipedia", kind: "wikipedia", title: "Russell–Einstein Manifesto", url: "https://en.wikipedia.org/wiki/Russell%E2%80%93Einstein_Manifesto" },
       { id: "src_einstein_pugwash_manifesto", kind: "archive", title: "Pugwash Conferences — The Russell-Einstein Manifesto (9 July 1955)", url: "https://pugwash.org/1955/07/09/statement-manifesto/" },
       { id: "src_einstein_pugwash_about", kind: "institution", title: "Pugwash Conferences — About Pugwash", url: "https://pugwash.org/about/" },
+      { id: "src_einstein_aip_1905", kind: "archive", title: "Einstein: The Great Works, 1905 (American Institute of Physics)", url: "https://history.aip.org/exhibits/einstein/great1.htm" },
+      { id: "src_einstein_aip_early", kind: "archive", title: "Einstein: Formative Years (American Institute of Physics)", url: "https://history.aip.org/exhibits/einstein/early1.htm" },
     ],
     // Verified 2026-08 via a direct fetch of the Commons file page: Underwood
     // & Underwood, New York, April 1921. Public domain (published before
@@ -123,6 +125,8 @@ const seeds: PersonSeed[] = [
       { id: "src_darwin_vegetable_mould", kind: "archive", title: "Charles Darwin, The Formation of Vegetable Mould (1881, Project Gutenberg)", url: "https://www.gutenberg.org/cache/epub/2355/pg2355-images.html" },
       { id: "src_darwin_autobiography", kind: "archive", title: "Charles Darwin, The Autobiography (Project Gutenberg)", url: "https://www.gutenberg.org/cache/epub/2010/pg2010-images.html" },
       { id: "src_darwin_origin_text", kind: "archive", title: "Charles Darwin, On the Origin of Species (Project Gutenberg)", url: "https://www.gutenberg.org/cache/epub/1228/pg1228-images.html" },
+      { id: "src_darwin_letter_729", kind: "archive", title: "Darwin to J. D. Hooker, 11 January 1844 (Darwin Correspondence Project, letter 729)", url: "https://www.darwinproject.ac.uk/letter/DCP-LETT-729.xml" },
+      { id: "src_darwin_oxford_1860", kind: "archive", title: "British Association meeting 1860 (Darwin Correspondence Project)", url: "https://www.darwinproject.ac.uk/british-association-meeting-1860" },
     ],
     // Verified 2026-08 via a direct fetch of the Commons file page:
     // photograph by Julia Margaret Cameron, 1869. Public domain (artist
@@ -321,7 +325,7 @@ const seeds: PersonSeed[] = [
       attribution: "George Kendall Warren, circa 1879, US National Archives (NAID 558770), Public Domain",
     },
     sources: [{ id: "src_douglass_wikipedia", kind: "wikipedia", title: "Frederick Douglass", url: "https://en.wikipedia.org/wiki/Frederick_Douglass" },
-      { id: "src_douglass_bondage", kind: "archive", title: "Frederick Douglass, My Bondage and My Freedom (1855, Project Gutenberg)", url: "https://www.gutenberg.org/cache/epub/202/pg202-images.html" }, { id: "src_douglass_narrative", kind: "archive", title: "Frederick Douglass, Narrative of the Life of Frederick Douglass, an American Slave (1845)" }, { id: "src_douglass_blight", kind: "biography", title: "David Blight, Frederick Douglass: Prophet of Freedom (2018)" }],
+      { id: "src_douglass_bondage", kind: "archive", title: "Frederick Douglass, My Bondage and My Freedom (1855, Project Gutenberg)", url: "https://www.gutenberg.org/cache/epub/202/pg202-images.html" }, { id: "src_douglass_narrative", kind: "archive", title: "Frederick Douglass, Narrative of the Life of Frederick Douglass, an American Slave (1845)" }, { id: "src_douglass_blight", kind: "biography", title: "David Blight, Frederick Douglass: Prophet of Freedom (2018)" }, { id: "src_douglass_nps_bio", kind: "archive", title: "Frederick Douglass (US National Park Service)", url: "https://www.nps.gov/frdo/learn/historyculture/frederickdouglass.htm" }],
     rows: {
       // Documented in his own narrative: taught himself to read as an enslaved child by trading bread for reading lessons from poor white children and by studying discarded newspapers, in direct defiance of laws prohibiting it.
       curiosity: [88, 0.78, "d", "A"],
@@ -619,6 +623,7 @@ const seeds: PersonSeed[] = [
       { id: "src_ibnsina_wikipedia", kind: "wikipedia", title: "Avicenna", url: "https://en.wikipedia.org/wiki/Avicenna" }, { id: "src_ibnsina_autobiography", kind: "archive", title: "Ibn Sina's autobiography (dictated to his student al-Juzjani)" }, { id: "src_ibnsina_sep", kind: "institution", title: "Stanford Encyclopedia of Philosophy — Ibn Sina" },
       { id: "src_ibnsina_mactutor", kind: "institution", title: "MacTutor, University of St Andrews — Avicenna (Ibn Sina)", url: "https://mathshistory.st-andrews.ac.uk/Biographies/Avicenna/" },
       { id: "src_ibnsina_sep_web", kind: "institution", title: "Stanford Encyclopedia of Philosophy — Ibn Sina (online entry)", url: "https://plato.stanford.edu/entries/ibn-sina/" },
+      { id: "src_ibnsina_iep", kind: "institution", title: "Avicenna (Internet Encyclopedia of Philosophy)", url: "https://iep.utm.edu/avicenna" },
     ],
     rows: {
       // His own dictated autobiography describes mastering logic, physics, mathematics, and medicine in sequence as a teenager, unprompted, before beginning formal study of Aristotelian metaphysics — a self-reported but historically treated-as-reliable primary account; medieval sourcing caps confidence.
@@ -868,7 +873,7 @@ const seeds: PersonSeed[] = [
       licenseUrl: "https://commons.wikimedia.org/wiki/File:Martin_Luther_King_Jr_NYWTS.jpg",
       attribution: "Dick DeMarsico, 1964 — Library of Congress, New York World-Telegram & Sun Collection",
     },
-    sources: [{ id: "src_mlk_wikipedia", kind: "wikipedia", title: "Martin Luther King Jr.", url: "https://en.wikipedia.org/wiki/Martin_Luther_King_Jr." }, { id: "src_mlk_institute", kind: "institution", title: "The Martin Luther King, Jr. Research and Education Institute, Stanford University" }, { id: "src_mlk_branch", kind: "biography", title: "Taylor Branch, Parting the Waters: America in the King Years 1954-63 (1988)" }],
+    sources: [{ id: "src_mlk_wikipedia", kind: "wikipedia", title: "Martin Luther King Jr.", url: "https://en.wikipedia.org/wiki/Martin_Luther_King_Jr." }, { id: "src_mlk_institute", kind: "institution", title: "The Martin Luther King, Jr. Research and Education Institute, Stanford University" }, { id: "src_mlk_branch", kind: "biography", title: "Taylor Branch, Parting the Waters: America in the King Years 1954-63 (1988)" }, { id: "src_mlk_stanford_nonviolence", kind: "institution", title: "Nonviolence (Martin Luther King, Jr. Research and Education Institute, Stanford)", url: "https://kinginstitute.stanford.edu/encyclopedia/nonviolence" }],
     rows: {
       // The 1963 'I Have a Dream' address and sustained public oratory across a 13-year public career are among the most extensively documented rhetorical achievements of the 20th century, corroborated across independent archives.
       persuasiveness: [94, 0.82, "d", "A"],
@@ -1284,7 +1289,7 @@ const seeds: PersonSeed[] = [
     },
     sources: [{ id: "src_vangogh_wikipedia", kind: "wikipedia", title: "Vincent van Gogh", url: "https://en.wikipedia.org/wiki/Vincent_van_Gogh" },
       { id: "src_vangogh_museum_search", kind: "institution", title: "Van Gogh Museum — Vincent van Gogh's Search for His Purpose in Life: 1873–1881", url: "https://www.vangoghmuseum.nl/en/art-and-stories/vincents-life-1853-1890/looking-for-a-direction" },
-      { id: "src_vangogh_museum_first_steps", kind: "institution", title: "Van Gogh Museum — First Steps as an Artist", url: "https://www.vangoghmuseum.nl/en/art-and-stories/vincents-life-1853-1890/first-steps-as-an-artist" }, { id: "src_vangogh_letters", kind: "archive", title: "Van Gogh Museum — Vincent van Gogh: The Letters (complete surviving correspondence)" }, { id: "src_vangogh_naifeh", kind: "biography", title: "Steven Naifeh and Gregory White Smith, Van Gogh: The Life (2011)" }, { id: "src_vangogh_museum_death", kind: "institution", title: "Van Gogh Museum — Vincent's Death", url: "https://www.vangoghmuseum.nl/en/art-and-stories/stories/all-stories/vincents-death" }, { id: "src_vangogh_death_wiki", kind: "wikipedia", title: "Death of Vincent van Gogh", url: "https://en.wikipedia.org/wiki/Death_of_Vincent_van_Gogh" }],
+      { id: "src_vangogh_museum_first_steps", kind: "institution", title: "Van Gogh Museum — First Steps as an Artist", url: "https://www.vangoghmuseum.nl/en/art-and-stories/vincents-life-1853-1890/first-steps-as-an-artist" }, { id: "src_vangogh_letters", kind: "archive", title: "Van Gogh Museum — Vincent van Gogh: The Letters (complete surviving correspondence)" }, { id: "src_vangogh_naifeh", kind: "biography", title: "Steven Naifeh and Gregory White Smith, Van Gogh: The Life (2011)" }, { id: "src_vangogh_museum_death", kind: "institution", title: "Van Gogh Museum — Vincent's Death", url: "https://www.vangoghmuseum.nl/en/art-and-stories/stories/all-stories/vincents-death" }, { id: "src_vangogh_death_wiki", kind: "wikipedia", title: "Death of Vincent van Gogh", url: "https://en.wikipedia.org/wiki/Death_of_Vincent_van_Gogh" }, { id: "src_vangogh_museum_south", kind: "archive", title: "South of France, 1888-1889 (Van Gogh Museum)", url: "https://www.vangoghmuseum.nl/en/art-and-stories/vincents-life-1853-1890/south-of-france" }],
     rows: {
       // Nearly 900 surviving letters, mostly to his brother Theo, directly document his deliberate reasoning about color relationships, composition, and technique alongside a body of over 2,000 surviving works — an unusually direct, first-person documentary record.
       aesthetic_sensitivity: [94, 0.85, "d", "A"],

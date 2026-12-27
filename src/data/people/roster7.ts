@@ -72,7 +72,7 @@ const seeds: PersonSeed[] = [
       attribution: "Andrea di Bonaiuto, fresco, 1366 — photograph by Sailko (CC BY 3.0); locally hosted image is a cropped derivative of the photograph isolating Averroes; later traditional depiction, not a lifetime likeness",
       kind: "historical_depiction",
     },
-    sources: [{ id: "src_averroes_wikipedia", kind: "wikipedia", title: "Averroes", url: "https://en.wikipedia.org/wiki/Averroes" }, { id: "src_averroes_sep", kind: "institution", title: "Stanford Encyclopedia of Philosophy — Ibn Rushd [Averroes]" }],
+    sources: [{ id: "src_averroes_wikipedia", kind: "wikipedia", title: "Averroes", url: "https://en.wikipedia.org/wiki/Averroes" }, { id: "src_averroes_sep", kind: "institution", title: "Stanford Encyclopedia of Philosophy — Ibn Rushd [Averroes]" }, { id: "src_averroes_tahafut_text", kind: "archive", title: "Averroes, The Incoherence of the Incoherence, trans. Simon van den Bergh (muslimphilosophy.com)", url: "https://www.muslimphilosophy.com/ir/tt/index.html" }, { id: "src_averroes_sep_web", kind: "institution", title: "Ibn Rushd [Averroes] (Stanford Encyclopedia of Philosophy)", url: "https://plato.stanford.edu/entries/ibn-rushd/" }],
     rows: {
       // Produced systematic long, middle, and short commentaries on nearly the entire Aristotelian corpus, a documented, multi-tiered analytical methodology directly observable in the surviving texts.
       analytical_rigor: [84, 0.62, "d", "A"],
@@ -335,6 +335,7 @@ const seeds: PersonSeed[] = [
       { id: "src_johnson_mactutor", kind: "institution", title: "MacTutor, University of St Andrews — Katherine Johnson", url: "https://mathshistory.st-andrews.ac.uk/Biographies/Johnson_Katherine/" }, { id: "src_johnson_nasa", kind: "institution", title: "NASA — Katherine Johnson biography and oral history" }, { id: "src_johnson_shetterly", kind: "biography", title: "Margot Lee Shetterly, Hidden Figures (2016)" },
       { id: "src_johnson_space_com", kind: "press", title: "Space.com — When Did John Glenn Ask for \"the Girl\" to Check the Numbers?", url: "https://www.space.com/35218-hidden-figures-when-did-john-glenn-ask-for-the-girl-to-check-the-numbers.html" },
       { id: "src_johnson_nasa_bio", kind: "institution", title: "NASA — Katherine Johnson biography", url: "https://www.nasa.gov/centers-and-facilities/langley/katherine-johnson-biography/" },
+      { id: "src_johnson_nasa_people", kind: "archive", title: "Katherine G. Johnson (NASA)", url: "https://www.nasa.gov/people-of-nasa/katherine-g-johnson" },
     ],
     rows: {
       // Hand-calculated the trajectory for Alan Shepard's 1961 flight and verified John Glenn's 1962 orbital trajectory by request of Glenn himself before he would fly — documented, specific, historically verified calculations with real mission consequences.
