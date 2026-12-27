@@ -58,19 +58,19 @@ async function completeQuiz(page: Page, locale: string): Promise<void> {
 }
 
 test.describe("Landing: roster count removed", () => {
-  test("en-US: new subtitle, no person-count interpolation", async ({ page }) => {
+  test("en-US: the subtitle says what happens, without a person count", async ({ page }) => {
     await page.goto("/en-US", { waitUntil: "networkidle" });
     await expect(
-      page.getByText("Discover which extraordinary people from history think and work most like you."),
+      page.getByText("Answer 64 questions. Meet the person whose documented life comes closest to the way you think and work, and read the moments that show why."),
     ).toBeVisible();
     const bodyText = (await page.locator("main").textContent())!;
     expect(bodyText).not.toMatch(/\d+\s+extraordinary/i);
   });
 
-  test("ko-KR: new subtitle, no person-count interpolation", async ({ page }) => {
+  test("ko-KR: the subtitle says what happens, without a person count", async ({ page }) => {
     await page.goto("/ko-KR", { waitUntil: "networkidle" });
     await expect(
-      page.getByText("당신의 사고방식과 행동 패턴을 바탕으로, 역사 속 비범한 인물 중 누구와 가장 닮았는지 찾아보세요."),
+      page.getByText("64개 질문에 답하고, 기록으로 남은 삶 가운데 당신의 생각과 일하는 방식에 가장 가까운 사람을 만나 보세요. 왜 닮았는지 보여 주는 실제 순간도 함께 읽을 수 있습니다."),
     ).toBeVisible();
     const bodyText = (await page.locator("main").textContent())!;
     expect(bodyText).not.toMatch(/\d+명의/);
@@ -149,7 +149,7 @@ test.describe("Quiz draft: interest scope persists through refresh, backward-com
 test.describe("Results: category-first display, global always honest", () => {
   test("scope=all preserves the original single-card experience (en-US)", async ({ page }) => {
     await page.goto(resultsUrl("en-US"), { waitUntil: "networkidle" });
-    await expect(page.getByRole("heading", { name: "Your Closest Great Match" })).toBeVisible();
+    await expect(page.getByRole("heading", { name: "Your closest match", exact: true })).toBeVisible();
     await expect(page.getByRole("heading", { name: /Your closest match (in|overall)/ })).toHaveCount(0);
   });
 
@@ -180,7 +180,7 @@ test.describe("Results: category-first display, global always honest", () => {
   test("an invalid scope value safely falls back to All, no error, no 404 (en-US)", async ({ page }) => {
     const response = await page.goto(resultsUrl("en-US", "totally_bogus"), { waitUntil: "networkidle" });
     expect(response?.status()).toBe(200);
-    await expect(page.getByRole("heading", { name: "Your Closest Great Match" })).toBeVisible();
+    await expect(page.getByRole("heading", { name: "Your closest match", exact: true })).toBeVisible();
   });
 
   test("KO renders the category-first headings using the existing category labels", async ({ page }) => {
@@ -193,6 +193,7 @@ test.describe("Results: category-first display, global always honest", () => {
 test.describe("Results: scope switcher (no quiz retake)", () => {
   test("switching category preserves the exact r token and changes only scope (en-US)", async ({ page }) => {
     await page.goto(resultsUrl("en-US"), { waitUntil: "networkidle" });
+    await page.locator("summary", { hasText: "Explore by area" }).click();
     await page.getByRole("link", { name: "Leadership & Society" }).click();
     await page.waitForURL(/scope=leadership_society/);
     expect(page.url()).toContain(`r=${encodeURIComponent(SYNTHETIC_TOKEN)}`);

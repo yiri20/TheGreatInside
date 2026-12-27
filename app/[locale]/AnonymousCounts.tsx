@@ -8,7 +8,7 @@
  */
 import { usePathname } from "next/navigation";
 import { useEffect } from "react";
-import { count } from "@lib/counts/count";
+import { count, countOpened } from "@lib/counts/count";
 import { resultLinkEvent, visitEvents, type CountEvent } from "@lib/counts/events";
 import { LAST_RESULT_KEY } from "@lib/results/lastResult";
 import { readPendingOwnResults } from "@lib/results/pendingOwnResults";
@@ -57,11 +57,19 @@ export function AnonymousCounts() {
       count(event);
     };
 
+    // The theme itself is not sent. The class keeps a mistyped address out.
+    if (section === "grow" && document.querySelector(".tgi-theme")) countOpened("growth_theme_opened");
+
     function onClick(e: MouseEvent) {
       if (!(e.target instanceof Element)) return;
       if (e.target.closest(".tgi-share button")) once(SHARE_EVENTS[section]);
       if (e.target.closest(".tgi-shared-notice a")) once("shared_quiz_opened");
+      if (section === "deep-inside" && pathname?.endsWith("/mine") && e.target.closest(".tgi-report-print")) {
+        once("deep_report_printed");
+      }
       if (section !== "results") return;
+      if (e.target.closest(".tgi-card-open")) once("card_opened");
+      if (e.target.closest(".tgi-card-keep")) once("card_saved");
       if (e.target.closest(".tgi-explorer__more")) once("result_explorer_used");
       const link = e.target.closest("a[href]");
       if (link) once(resultLinkEvent(link.getAttribute("href")!, new URL(window.location.href)));

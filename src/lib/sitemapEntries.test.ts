@@ -1,5 +1,6 @@
 import { describe, expect, it, beforeEach, afterEach } from "vitest";
 import { LAUNCH_LOCALES } from "@core/types";
+import { GROWTH_THEMES } from "@data/mentors";
 import { SEED_PEOPLE } from "@data/people/seed";
 import { buildSitemapEntries } from "./sitemapEntries";
 
@@ -14,12 +15,12 @@ describe("buildSitemapEntries", () => {
     process.env = { ...ORIGINAL_ENV };
   });
 
-  it("produces exactly 10 fixed URLs (2 Landing + 2 People + 2 Quiz + 2 Privacy + 2 Terms) plus 2 per person", () => {
+  it("produces exactly 14 fixed URLs (Landing, People, Quiz, Privacy, Terms, Growth, Deep Inside in 2 languages) plus 2 per theme and person", () => {
     // ROSTER-1000: computed from the live SEED_PEOPLE count rather than a
     // hardcoded number, so a future roster batch can't silently desync this
     // guard the way a fixed "80" would have after roster3.ts's 16 additions.
     const entries = buildSitemapEntries();
-    expect(entries).toHaveLength(10 + SEED_PEOPLE.length * 2);
+    expect(entries).toHaveLength(14 + GROWTH_THEMES.length * 2 + SEED_PEOPLE.length * 2);
   });
 
   it("includes both launch locales for Landing", () => {

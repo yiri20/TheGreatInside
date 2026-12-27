@@ -29,7 +29,9 @@ export type { SelectOption } from "./components/primitives.js";
 
 export { IdentityHero, Rail } from "./components/layout.js";
 
-export { PortraitCredit } from "./components/portraitCredit.js";
+export { EvidenceMoment } from "./components/moment.js";
+
+export { PortraitCredit, shortLicense } from "./components/portraitCredit.js";
 
 export {
   ComparisonBar,
@@ -48,6 +50,7 @@ export { ChoiceGroup, LikertScale, QuizProgress, quizProgressLabel } from "./com
 export type { ChoiceOptionView } from "./components/quiz.js";
 
 export { ShareButton } from "./components/share.js";
+export { ShareCardButton } from "./components/shareCard.js";
 
 export {
   ALL_IMPACTS,
@@ -67,3 +70,4 @@ export {
 } from "./lib/display.js";
 
 export type { ConfidenceLevel, ImpactPresentation } from "./lib/display.js";
+export { GrowthPlanCard, GrowthPlanPicker } from "./components/growthPlan.js";

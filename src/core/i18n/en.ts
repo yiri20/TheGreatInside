@@ -2,7 +2,7 @@
  * Canonical English message bundle.
  *
  * Every user-visible string is a key. Nothing in this file is ever an input to
- * scoring, matching, or Greatness Potential — swapping bundles changes
+ * scoring, matching, or the Profile Pattern Index — swapping bundles changes
  * presentation only, and that invariant is asserted in tests.
  */
 export const en = {
@@ -162,9 +162,10 @@ export const en = {
   "result.profile_match.explainer":
     "Profile Match represents similarity across the traits measured by The Great Inside. It is not a psychological diagnosis or a prediction of future success.",
   "result.greatness.explainer":
-    "Greatness Potential is an entertainment-oriented profile score based on patterns found across the people in The Great Inside. It is not a prediction of future success.",
+    "The Profile Pattern Index describes the shape of your answers: how clearly they form a pattern that also appears among the people in The Great Inside. It does not measure talent or worth, and it does not predict success.",
+  "result.greatness.short": "The pattern in your answers, not your talent or your future.",
   "result.greatness.how":
-    "This score measures how your trait pattern aligns with multiple achievement patterns found among the people in The Great Inside.",
+    "It has four parts. Half is how well your traits fit the two closest of ten achievement patterns. 22% is how far your five most pronounced traits, high or low, stand out. 15% is five traits that support nearly every pattern: persistence, curiosity, discipline, mastery orientation and adaptability. 13% is whether you claim opposite tendencies at full strength at once, which lowers it. The total is placed on a 0 to 100 scale using simulated answers. There are limits: everyone here is notable, so there is no ordinary group to compare you with. A lower number means more even answers, or a pattern further from these ten, not a worse result. It does not affect your matches.",
   "result.match.how":
     "We compare your questionnaire-derived trait profile with the same set of measured traits assigned to each person in our database. Traits with stronger supporting evidence carry more weight.",
   "result.confidence.explainer":
@@ -177,7 +178,7 @@ export const en = {
     "You work in completely different worlds, but your profiles align strongly across the traits below.",
 
   /* -------------------------------------------------------- result labels */
-  "label.greatness_potential": "Greatness Potential",
+  "label.greatness_potential": "Profile Pattern Index",
   "label.closest_match": "Your Closest Great Match",
   // Interest-area viewing preference on Results — surfaces the same honest
   // ranked list, just chooses which entry to show first. See
@@ -249,7 +250,7 @@ export const en = {
 
   /* --------------------------------------------------- Phase 6: results UI */
   "site.name": "The Great Inside",
-  "results.hero.title": "Your Greatness Profile",
+  "results.hero.title": "Your Profile",
 
   /* ---------------------- Broader Public Launch Finish Line: footer/legal */
   "footer.legal_nav_label": "Legal",
@@ -413,6 +414,7 @@ export const en = {
   "compare.section.facets": "Facet Similarity",
   "compare.section.detailed": "Detailed Trait Comparison",
   "compare.gap": "Gap {gap}",
+  "compare.barSpoken": "{label}. {you} {youScore}, {person} {personScore}, out of 100.",
 
   "compare.facets.intro":
     "How closely your profile aligns with {person} within each category — not a measure of your ability or quality in that area.",
@@ -475,9 +477,10 @@ export const en = {
   /* -------------------------------------------------------- Phase 6: quiz UI */
   "landing.eyebrow": "The Great Inside",
   "landing.title": "Who in history thinks like you?",
-  "landing.subtitle": "Discover which extraordinary people from history think and work most like you.",
-  "landing.cta_primary": "Find My Historical Match",
-  "landing.cta_secondary": "Explore People First",
+  "landing.subtitle":
+    "Answer {count} questions. Meet the person whose documented life comes closest to the way you think and work, and read the moments that show why.",
+  "landing.cta_primary": "Find my match",
+  "landing.cta_secondary": "Browse the people",
   "landing.ai_disclaimer":
     "Every result is calculated deterministically from your answers — no generative AI is involved in scoring or matching.",
   // Phase 10D-1: label for the wide-desktop rail's secondary region — same
@@ -1186,7 +1189,7 @@ export const en = {
      All 30 canonical attributes, three score bands each. Written as
      experiments to try, never as fixes for a deficiency; every "high"
      entry deliberately avoids "get even more of this" (see CLAUDE.md
-     "Greatness Potential" — higher is not automatically better) and
+     "Profile Pattern Index" — higher is not automatically better) and
      every "low" entry states the legitimate case for staying there
      rather than framing it as a gap to close. English-first: full
      Korean editorial coverage of 270 entries is deferred rather than
@@ -1829,7 +1832,7 @@ export const en = {
   "meta.person.description": "{name}'s trait profile on The Great Inside — see how your own profile compares.",
   "meta.results.title": "Your Results — The Great Inside",
   "meta.results.description":
-    "Your Greatness Profile: closest historical match, signature trait, and full trait comparison.",
+    "Your profile: closest historical match, signature trait, and full trait comparison.",
   "meta.compare.title": "You × {name} — The Great Inside",
   "meta.compare.title.generic": "Compare — The Great Inside",
   "meta.compare.description":
@@ -1844,14 +1847,184 @@ export const en = {
      first with a clipboard-copy fallback — see `ShareButton`
      (`src/ui/components/share.tsx`).
      ------------------------------------------------------------------- */
-  "share.results.label": "Share result",
+  "share.results.label": "Share my full result",
   "share.compare.label": "Share comparison",
   "share.person.label": "Share",
-  "share.disclosure.results": "Anyone with this link can view this result.",
-  "share.disclosure.compare": "Anyone with this link can view this comparison.",
+  "share.disclosure.results": "This link opens your whole result and contains your quiz answers. Anyone who has it can see them.",
+  "share.disclosure.compare": "This link opens the comparison and contains your quiz answers. Anyone who has it can see them.",
   "share.feedback.copied": "Copied!",
   "share.feedback.copy_failed": "Couldn't copy — try again",
   "share.feedback.share_failed": "Couldn't share — try again",
+  /* Share cards (share_card_v1): the picture speaks for the visitor. */
+  "share.card.open": "Save as an image",
+  "share.card.title": "A picture to keep or share",
+  "share.card.heading": "My closest match",
+  "share.card.heading_area": "My closest match in {category}",
+  "share.card.both": "We both {phrase}.",
+  "share.card.ordinary": "Not one big likeness, but many small ones.",
+  "share.card.match": "{match} profile match",
+  "share.card.portrait_credit": "Portrait: public domain, {source}",
+  "share.card.size": "Size",
+  "share.card.size.post": "Post (4:5)",
+  "share.card.size.story": "Story (9:16)",
+  "share.card.colour": "Colour",
+  "share.card.colour.light": "Light",
+  "share.card.colour.violet": "Violet",
+  "share.card.style": "Style",
+  "share.card.style.portrait": "With portrait",
+  "share.card.style.words": "Words only",
+  "share.card.show_match": "Show the match percentage",
+  "share.card.privacy": "The picture holds only what you see here. It is made on your device, and the link that goes with it opens {person}'s public page, not your result.",
+  "share.card.share": "Share the image",
+  "share.card.save": "Save the image",
+  "share.card.saved": "Saved. If nothing happened, press and hold the picture to save it.",
+  "share.card.copy_link": "Copy link to the public page",
+  "share.card.close": "Close",
+  "share.card.drawing": "Drawing the picture…",
+  "share.card.failed": "This browser could not draw the picture. You can still copy the link.",
+  /* ------------------------------------------------- result stories (story_v1)
+     One verb phrase per trait and side. It completes both "You both ..." and
+     "You ...", so write phrases that fit after either. */
+  "results.story.heading": "Your closest match",
+  "results.chapter": "{n} of {total}",
+  "story.evidence_label": "From the record: {person}",
+  "story.source": "Source: {source}",
+  "story.both": "You both {phrase}.",
+  "story.you": "You {phrase}.",
+  "story.lead.moment": "This stands out in your profile.",
+  "story.lead.none":
+    "This stands out in your profile. No sourced moment from {person}'s life is linked to it yet.",
+  "story.lead.ordinary":
+    "No single trait explains this match. It rests on many small similarities, and the closest is {trait}.",
+  "story.no_moment": "No sourced moment is linked to this trait yet.",
+  "story.near_tie": "Just as close:",
+  "results.share.heading": "What you share with {person}",
+  "results.share.intro": "Close scores that stand out in your profile.",
+  "results.differ.heading": "Where you part ways",
+  "results.differ.opposite": "The person least like you here is {person}.",
+  "results.pattern.heading": "Your own pattern",
+  "results.others.heading": "Others close to you",
+  "results.others.explore": "Explore all {count} matches",
+  "results.growth.heading": "Take one thing with you",
+  "results.growth.intro": "Pick a theme to try. A score is a place on a scale, not a fault to fix.",
+  "results.deep_sample": "Read a sample report",
+  "results.deep.heading": "Read further",
+  "results.deep.body": "Ten chapters on your pattern, the lives near yours and your opposite. Free during our beta.",
+  "results.deep.open": "Open my Deep Inside report",
+  "results.growth.try": "Try this for two weeks:",
+  /* growth themes and historical mentors */
+  "growth.eyebrow": "Growth theme",
+  "growth.index.heading": "Growth themes",
+  "growth.index.intro": "Pick something you would like to try. Each theme pairs a small two-week experiment with people whose record shows it. None of them is a fault to fix.",
+  "growth.person.heading": "Someone who did this",
+  "growth.others.heading": "Others who did this",
+  "growth.else": "Someone else who did this:",
+  "growth.plan.heading": "Try it for two weeks",
+  "growth.plan.start": "Where are you starting from?",
+  "growth.plan.start.low": "This is new to me",
+  "growth.plan.start.medium": "I do this sometimes",
+  "growth.plan.start.high": "I already do this a lot",
+  "growth.plan.week_one": "First week",
+  "growth.plan.week_two": "Second week",
+  "growth.plan.end": "At the end",
+  "growth.plan.end_text": "Write down what you noticed. Then keep it, change it or drop it.",
+  "growth.plan.copy": "Copy my plan",
+  "growth.plan.copied": "Plan copied. It is not saved here.",
+  "growth.plan.copy_failed": "Copying did not work. You can select the text instead.",
+  "growth.plan.copy_title": "{theme}: a two-week experiment",
+  "growth.limits.heading": "What an example can and cannot do",
+  "growth.limits.text": "One life is an example, not proof. What a person did in their own time may not work for you. These ideas are for reflection. They are not medical, psychological, financial or career advice.",
+  "growth.more": "More people for this theme",
+  "growth.profile": "About {person}",
+  "growth.all": "All growth themes",
+  "growth.quiz": "Take the quiz",
+  "growth.person_page": "Growth themes with a moment from this life",
+  "meta.growth.title": "Growth themes from real lives — The Great Inside",
+  "meta.growth.description": "Small two-week experiments, each beside a sourced moment from a historical life. For reflection, not advice.",
+  "meta.growth_theme.title": "{theme}: a two-week experiment — The Great Inside",
+  "meta.growth_theme.description": "{theme}: a small experiment to try, with sourced moments from {people} and others.",
+  "landing.meta": "About 10–15 minutes · No sign-in needed · Your answers are never sold or used for ads",
+  "landing.example.label": "Example result",
+  "landing.example.note": "An example, worked out from made-up answers.",
+  "landing.back.heading": "What you get back",
+  "landing.back.reason.title": "A reason, not just a name.",
+  "landing.back.reason.body": "Where you and your match are alike, where you part ways, and what not to copy.",
+  "landing.back.source.title": "A source for every story.",
+  "landing.back.source.body":
+    "Each moment names the book, archive or article it comes from. Where nothing is linked yet, we say so.",
+  "landing.back.same.title": "The same answers, the same result.",
+  "landing.back.same.body": "Fixed rules work it out. No generative AI is involved in scoring or matching.",
+  "landing.people.heading": "Some of the {count} people you could match",
+  "landing.people.note":
+    "{count} more profiles are there to read. Their records do not yet cover enough traits for a fair match.",
+  "story.phrase.curiosity.high": "follow questions well past the point where you could stop",
+  "story.phrase.curiosity.low": "prefer to go deeper into ground you already know",
+  "story.phrase.analytical_rigor.high": "want to check the reasoning before you accept a conclusion",
+  "story.phrase.analytical_rigor.low": "trust experience and a quick read over step-by-step analysis",
+  "story.phrase.intuitive_synthesis.high": "often sense how things fit together before you can explain it",
+  "story.phrase.intuitive_synthesis.low": "would rather reason a thing through than go on a hunch",
+  "story.phrase.systems_abstraction.high": "look for the structure behind separate facts",
+  "story.phrase.systems_abstraction.low": "stay with the concrete case in front of you rather than the general theory",
+  "story.phrase.independent_thinking.high": "reach your own conclusions even when most people disagree",
+  "story.phrase.independent_thinking.low": "give real weight to shared judgement and established views",
+  "story.phrase.belief_updating.high": "change your position when the evidence changes",
+  "story.phrase.belief_updating.low": "hold to a position once you have settled it",
+  "story.phrase.creative_originality.high": "would rather find a new way than improve the usual one",
+  "story.phrase.creative_originality.low": "choose proven approaches over novelty for its own sake",
+  "story.phrase.experimentation.high": "try things out to see what happens instead of settling them in theory",
+  "story.phrase.experimentation.low": "like to know an approach works before you commit to it",
+  "story.phrase.cross_domain_range.high": "carry ideas from one field into another",
+  "story.phrase.cross_domain_range.low": "put your effort into one field rather than many",
+  "story.phrase.aesthetic_sensitivity.high": "notice how things look and feel, and care that they are right",
+  "story.phrase.aesthetic_sensitivity.low": "care more about whether a thing works than how it looks",
+  "story.phrase.discipline.high": "keep to a routine whether or not you feel like it",
+  "story.phrase.discipline.low": "work in bursts rather than by a fixed routine",
+  "story.phrase.deep_focus.high": "stay with one problem for long stretches",
+  "story.phrase.deep_focus.low": "move between tasks more easily than you settle into one",
+  "story.phrase.detail_orientation.high": "catch small things that others pass over",
+  "story.phrase.detail_orientation.low": "keep your eye on the overall shape and let small details go",
+  "story.phrase.perfectionism.high": "find it hard to call a piece of work finished",
+  "story.phrase.perfectionism.low": "know when good enough is enough, and move on",
+  "story.phrase.execution_speed.high": "move from idea to action quickly",
+  "story.phrase.execution_speed.low": "take the time a thing needs before you act",
+  "story.phrase.planning_orientation.high": "like to set out the steps before you begin",
+  "story.phrase.planning_orientation.low": "start first and work out the route as you go",
+  "story.phrase.persistence.high": "keep going long after the easy progress stops",
+  "story.phrase.persistence.low": "drop what is not working and put the effort elsewhere",
+  "story.phrase.adaptability.high": "adjust quickly when circumstances change",
+  "story.phrase.adaptability.low": "do your best work when conditions stay steady",
+  "story.phrase.risk_tolerance.high": "accept real risk for something that matters to you",
+  "story.phrase.risk_tolerance.low": "protect what you have before you reach for more",
+  "story.phrase.ambiguity_tolerance.high": "work comfortably without knowing how things will turn out",
+  "story.phrase.ambiguity_tolerance.low": "want things settled and clear before you go on",
+  "story.phrase.decisiveness.high": "decide without much delay, then move on",
+  "story.phrase.decisiveness.low": "keep the options open until you have thought them through",
+  "story.phrase.social_assertiveness.high": "speak up readily, even among people you do not know",
+  "story.phrase.social_assertiveness.low": "hold back in company and let others speak first",
+  "story.phrase.collaboration.high": "do better work alongside other people",
+  "story.phrase.collaboration.low": "do your best work alone",
+  "story.phrase.leadership_drive.high": "step forward when a group needs direction",
+  "story.phrase.leadership_drive.low": "contribute without needing to be in charge",
+  "story.phrase.persuasiveness.high": "know how to bring people round to a view",
+  "story.phrase.persuasiveness.low": "would rather do a thing than talk others into it",
+  "story.phrase.conflict_tolerance.high": "stand your ground in open disagreement",
+  "story.phrase.conflict_tolerance.low": "look for a way to keep the peace",
+  "story.phrase.mastery_orientation.high": "care about getting better at the work itself",
+  "story.phrase.mastery_orientation.low": "learn a skill far enough to use it, then move on",
+  "story.phrase.achievement_drive.high": "set high goals and measure yourself against them",
+  "story.phrase.achievement_drive.low": "work without needing a prize at the end",
+  "story.phrase.competitiveness.high": "work harder when there is someone to beat",
+  "story.phrase.competitiveness.low": "judge work by its own standard, not against rivals",
+  "story.phrase.autonomy_need.high": "guard your independence and want to decide for yourself",
+  "story.phrase.autonomy_need.low": "work well within a structure that others have set",
+  "story.phrase.impact_motivation.high": "want your work to change something for other people",
+  "story.phrase.impact_motivation.low": "value the work itself, whether or not it reaches many people",
+  "story.phrase.opportunity_sensing.high": "notice an opening early, before it is obvious",
+  "story.phrase.opportunity_sensing.low": "wait for a pattern to become clear before you act on it",
+  "story.phrase.resourcefulness.high": "find a way through with whatever is at hand",
+  "story.phrase.resourcefulness.low": "prefer to have the right tools and support in place first",
+  "story.phrase.proactive_agency.high": "act on a problem without waiting to be asked",
+  "story.phrase.proactive_agency.low": "leave a matter to the people responsible unless you are asked",
 } as const;
 
 export type MessageKey = keyof typeof en;

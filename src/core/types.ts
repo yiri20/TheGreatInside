@@ -138,6 +138,11 @@ export interface PersonEditorialItem {
    *  claim must trace back to a source already on the person record, never
    *  a new, dangling reference. */
   sourceIds?: string[];
+  /** Set when the passage is about violence, enslavement, illness,
+   *  bereavement, addiction or a private family matter. It stays on the
+   *  person's own page and is never shown beside a visitor's score. Also set
+   *  when the best available source for the passage is weak. */
+  profileOnly?: true;
 }
 
 /**

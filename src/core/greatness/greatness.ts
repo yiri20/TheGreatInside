@@ -1,5 +1,6 @@
 /**
- * GREATNESS POTENTIAL — greatness_v1
+ * PROFILE PATTERN INDEX — greatness_v1
+ * (shown as "Greatness Potential" until 2026-12; the ids kept that name)
  *
  * WHAT IT IS: an entertainment-oriented profile metric describing how strongly a
  * user's measured trait pattern aligns with the range of achievement patterns

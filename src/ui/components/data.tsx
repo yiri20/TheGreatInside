@@ -168,7 +168,13 @@ export function ComparisonBar({
       <div
         className="tgi-compare__track"
         role="img"
-        aria-label={`${label}. ${youLabel} ${formatScore(you)}, ${personName} ${formatScore(them)}, out of 100.`}
+        aria-label={t(locale, "compare.barSpoken", {
+          label,
+          you: youLabel,
+          youScore: formatScore(you),
+          person: personName,
+          personScore: formatScore(them),
+        })}
       >
         <div className="tgi-compare__gap" style={{ left: gap.left, width: gap.width }} />
         <div className="tgi-compare__marker tgi-compare__marker--you" style={{ left: `${you}%` }} />

@@ -102,7 +102,7 @@ describe("display helpers", () => {
     expect(formatMatch(84)).toBe("84%");
   });
 
-  it("renders Greatness Potential as N / 100, never a percentage", () => {
+  it("renders the Profile Pattern Index as N / 100, never a percentage", () => {
     expect(formatPotential(82)).toBe("82 / 100");
     expect(formatPotential(82)).not.toContain("%");
   });
@@ -181,6 +181,18 @@ describe("accessible data display", () => {
     expect(html).toContain("Collaboration. You 82, Steve Jobs 48, out of 100.");
     // Legend duplicates the same information visually, so it is hidden from AT.
     expect(html).toContain('class="tgi-compare__legend" aria-hidden="true"');
+  });
+
+  it("speaks the comparison in Korean on Korean pages", () => {
+    const html = render(ComparisonBar, {
+      label: "협업",
+      userScore: 82,
+      personScore: 48,
+      personName: "스티브 잡스",
+      locale: "ko-KR",
+    });
+    expect(html).toContain('aria-label="협업. 나 82점, 스티브 잡스 48점, 100점 만점."');
+    expect(html).not.toContain("out of 100");
   });
 
   it("gives the confidence pips a text alternative", () => {

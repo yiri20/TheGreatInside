@@ -53,7 +53,11 @@ const seeds: PersonSeed[] = [
       attribution: "Marie-Lan Nguyen, 2011 — Musée du Louvre, MR 561 (Ma 1166), CC BY 2.5",
       kind: "likeness",
     },
-    sources: [{ id: "src_ma_meditations", kind: "archive", title: "Marcus Aurelius, Meditations (Ta eis heauton) — a private philosophical journal, not written for publication, composed largely during his Danube frontier campaigns" }, { id: "src_ma_cassius_dio", kind: "archive", title: "Cassius Dio, Roman History, Book 71/72 — near-contemporary Roman senator's account of Marcus Aurelius's reign" }, { id: "src_ma_historia_augusta", kind: "archive", title: "Historia Augusta, \"Life of Marcus Aurelius\" — later (c. 4th century) imperial biography of variable reliability; used here only for specific episodes corroborated or plausible alongside Cassius Dio" }, { id: "src_ma_wikipedia", kind: "wikipedia", title: "Marcus Aurelius", url: "https://en.wikipedia.org/wiki/Marcus_Aurelius" }],
+    sources: [
+      { id: "src_ma_meditations", kind: "archive", title: "Marcus Aurelius, Meditations (Ta eis heauton) — a private philosophical journal, not written for publication, composed largely during his Danube frontier campaigns" }, { id: "src_ma_cassius_dio", kind: "archive", title: "Cassius Dio, Roman History, Book 71/72 — near-contemporary Roman senator's account of Marcus Aurelius's reign" }, { id: "src_ma_historia_augusta", kind: "archive", title: "Historia Augusta, \"Life of Marcus Aurelius\" — later (c. 4th century) imperial biography of variable reliability; used here only for specific episodes corroborated or plausible alongside Cassius Dio" }, { id: "src_ma_wikipedia", kind: "wikipedia", title: "Marcus Aurelius", url: "https://en.wikipedia.org/wiki/Marcus_Aurelius" },
+      { id: "src_ma_meditations_casaubon", kind: "archive", title: "Marcus Aurelius, Meditations, Book V (trans. Meric Casaubon, Project Gutenberg)", url: "https://www.gutenberg.org/cache/epub/2680/pg2680-images.html" },
+      { id: "src_ma_cassius_dio_text", kind: "archive", title: "Cassius Dio, Roman History, Epitome of Book 72 (LacusCurtius)", url: "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Cassius_Dio/72*.html" },
+    ],
     rows: {
       // Across all twelve books of Meditations he sustains a running, self-directed examination of his own reactions, judgments, and philosophical positions rather than restating fixed doctrine — a well-supported pattern of active self-questioning across the whole surviving text, not one isolated remark.
       curiosity: [65, 0.62, "s", "A"],

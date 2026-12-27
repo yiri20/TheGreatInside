@@ -108,7 +108,10 @@ eligibility actually depend on.
    `attributeId` (must be a real `AttributeId`) if there's an
    interpretation, and `sourceIds` — a real subset of that person's own
    `Person.sources` ids (check the person's roster file for what those
-   are; never invent a new source id here).
+   are; never invent a new source id here). Results and Compare may show an
+   item with an `attributeId` beside a visitor's score. Add `profileOnly: true`
+   when it is about violence, enslavement, illness, bereavement, addiction or a
+   private family matter: it then appears on the person's page only.
 
 5. **Validate.** Either:
    ```bash
@@ -275,6 +278,9 @@ elegance is not evidence.
 - Explicitly interpretive, calibrated ("is consistent with", "helps
   explain", "illustrates", "offers one example of", "sits alongside") —
   never "proves", "shows he was", or any diagnostic phrasing.
+- Or a plain observation that makes no claim about character ("One rule was made
+  to cover a falling body and the Moon."). Never a motive or a feeling that no
+  source records. Used for the story moments since 2026-12.
 - No unsupported causality. Before writing "the same X that helped Y
   also caused Z," check: is X actually evidenced in BOTH episodes, or is
   this stitching two only-loosely-related life events into a

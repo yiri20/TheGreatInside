@@ -128,7 +128,13 @@ const seeds: PersonSeed[] = [
       licenseUrl: "https://commons.wikimedia.org/wiki/File:Leonardo_self.jpg",
       attribution: "Leonardo da Vinci — Biblioteca Reale di Torino",
     },
-    sources: [wiki("davinci", "Leonardo da Vinci"), bio("davinci", "Walter Isaacson, Leonardo da Vinci (2017)")],
+    sources: [
+      wiki("davinci", "Leonardo da Vinci"),
+      { id: "src_davinci_ng_sfumato", kind: "institution", title: "National Gallery, London — Sfumato (glossary)", url: "https://www.nationalgallery.org.uk/paintings/glossary/sfumato" }, bio("davinci", "Walter Isaacson, Leonardo da Vinci (2017)"),
+      { id: "src_davinci_rct_water", kind: "institution", title: "Royal Collection Trust — Studies of water and a seated old man", url: "https://www.rct.uk/collection/exhibitions/leonardo-da-vinci-a-life-in-drawing/the-queens-gallery-palace-of/recto-studies-of-water-and-a-seated-old-man-verso-architectural-studies" },
+      { id: "src_davinci_notebooks_richter", kind: "archive", title: "The Notebooks of Leonardo da Vinci, §389 (trans. J. P. Richter, Project Gutenberg)", url: "https://www.gutenberg.org/cache/epub/5000/pg5000-images.html" },
+      { id: "src_davinci_mona_lisa_wikipedia", kind: "wikipedia", title: "Mona Lisa", url: "https://en.wikipedia.org/wiki/Mona_Lisa" },
+    ],
     doNotCopyKeys: ["dontcopy.davinci.unfinished_work"],
     rows: {
       curiosity: [97, 0.92, "d", "A"],
@@ -234,7 +240,20 @@ const seeds: PersonSeed[] = [
       licenseUrl: "https://commons.wikimedia.org/wiki/File:Marie_Curie,_portrait,_1900.jpg",
       attribution: "Collection Guy et Marie José Pallardy",
     },
-    sources: [wiki("curie", "Marie Curie"), bio("curie", "Susan Quinn, Marie Curie: A Life (1995)")],
+    sources: [
+      wiki("curie", "Marie Curie"), bio("curie", "Susan Quinn, Marie Curie: A Life (1995)"),
+      { id: "src_curie_aip_discover", kind: "institution", title: "American Institute of Physics — Marie Curie and the Science of Radioactivity", url: "https://history.aip.org/exhibits/curie/discover.htm" },
+      { id: "src_curie_1898_paper", kind: "archive", title: "Marie Curie, \"Rays emitted by compounds of uranium and of thorium\" (1898, translated)", url: "https://web.lemoyne.edu/giunta/EA/CURIEann.HTML" },
+      { id: "src_curie_aip_war", kind: "institution", title: "American Institute of Physics — Marie Curie: War Duty (1914–1919)", url: "https://history.aip.org/exhibits/curie/war1.htm" },
+      { id: "src_curie_aip_governess", kind: "institution", title: "American Institute of Physics — Marie Curie: Polish Girlhood", url: "https://history.aip.org/exhibits/curie/polgirl2.htm" },
+      { id: "src_curie_aip_radioactivity", kind: "institution", title: "American Institute of Physics — Marie Curie: Research Breakthroughs", url: "https://history.aip.org/exhibits/curie/resbr1.htm" },
+      { id: "src_curie_aip_1906", kind: "institution", title: "American Institute of Physics — Marie Curie: Tragedy and Adjustment", url: "https://history.aip.org/exhibits/curie/trag1.htm" },
+      { id: "src_curie_aip_radium", kind: "institution", title: "American Institute of Physics — Marie Curie: The Discovery of Polonium and Radium", url: "https://history.aip.org/exhibits/curie/resbr2.htm" },
+      { id: "src_curie_wikipedia", kind: "wikipedia", title: "Marie Curie", url: "https://en.wikipedia.org/wiki/Marie_Curie" },
+      { id: "src_curie_nobel_discovery", kind: "archive", title: "The Nobel Prize — Marie and Pierre Curie and the Discovery of Polonium and Radium", url: "https://www.nobelprize.org/prizes/themes/marie-and-pierre-curie-and-the-discovery-of-polonium-and-radium/" },
+      { id: "src_curie_nobel_1911", kind: "archive", title: "The Nobel Prize — Marie Curie, Nobel Lecture (1911)", url: "https://www.nobelprize.org/prizes/chemistry/1911/marie-curie/lecture/" },
+      { id: "src_curie_aip_student", kind: "institution", title: "American Institute of Physics — Marie Curie: A Student in Paris", url: "https://history.aip.org/exhibits/curie/stud1.htm" },
+    ],
     rows: {
       curiosity: [92, 0.85, "d", "A"],
       analytical_rigor: [94, 0.9, "d", "A"],
@@ -413,7 +432,13 @@ const seeds: PersonSeed[] = [
     impactDomains: ["scientific", "technological", "innovation"],
     tagIds: ["early_computing", "generalist", "self_taught"],
     archetypeIds: ["technical_innovator", "cross_disciplinary_generalist"],
-    sources: [wiki("lovelace", "Ada Lovelace"), bio("lovelace", "Betty Alexandra Toole, Ada, the Enchantress of Numbers (1992)")],
+    sources: [
+      wiki("lovelace", "Ada Lovelace"), bio("lovelace", "Betty Alexandra Toole, Ada, the Enchantress of Numbers (1992)"),
+      { id: "src_lovelace_letter_1843", kind: "archive", title: "Letter from Ada Lovelace to Charles Babbage, 10 July 1843 (TAPAS)", url: "https://tapas.neu.edu/node/3356" },
+      { id: "src_lovelace_note_g_wikipedia", kind: "wikipedia", title: "Note G", url: "https://en.wikipedia.org/wiki/Note_G" },
+      { id: "src_babbage_passages", kind: "archive", title: "Charles Babbage, Passages from the Life of a Philosopher (1864, Project Gutenberg)", url: "https://www.gutenberg.org/cache/epub/57532/pg57532-images.html" },
+      { id: "src_lovelace_notes_text", kind: "archive", title: "Sketch of the Analytical Engine, with Notes by the Translator (1843)", url: "https://www.fourmilab.ch/babbage/sketch.html" },
+    ],
     // Verified 2026-08 via a direct fetch of the Commons file page: Alfred
     // Edward Chalon's 1840 watercolor, held by the Science Museum, London
     // (accession 1995-0796). Public domain — faithful photographic
@@ -838,7 +863,13 @@ const seeds: PersonSeed[] = [
       licenseUrl: "https://commons.wikimedia.org/wiki/File:Bust_of_Yi_Sun-sin_01.jpg",
       attribution: "War Memorial of Korea (modern reconstruction — no contemporary depiction survives)",
     },
-    sources: [wiki("yisunsin", "Yi Sun-sin"), bio("yisunsin", "Nanjung Ilgi (War Diary of Yi Sun-sin)")],
+    sources: [
+      wiki("yisunsin", "Yi Sun-sin"),
+      { id: "src_yi_history_go_kr", kind: "institution", title: "National Institute of Korean History, 우리역사넷 — Myeongnyang (in Korean)", url: "https://contents.history.go.kr/mobile/kc/view.do?levelId=kc_i302300&code=kc_age_30" },
+      { id: "src_yi_unesco_nanjung", kind: "institution", title: "UNESCO Memory of the World — Nanjung Ilgi: War Diary of Admiral Yi Sun-sin", url: "https://www.unesco.org/en/memory-world/nanjung-ilgi-war-diary-admiral-yi-sun-sin" }, bio("yisunsin", "Nanjung Ilgi (War Diary of Yi Sun-sin)"),
+      { id: "src_yi_myeongnyang_wikipedia", kind: "wikipedia", title: "Battle of Myeongnyang", url: "https://en.wikipedia.org/wiki/Battle_of_Myeongnyang" },
+      { id: "src_yi_nanjung_ilgi_wikipedia", kind: "wikipedia", title: "Nanjung ilgi", url: "https://en.wikipedia.org/wiki/Nanjung_ilgi" },
+    ],
     rows: {
       curiosity: [68, 0.5, "i", "N"],
       analytical_rigor: [88, 0.82, "d", "A"],
@@ -932,6 +963,7 @@ const seeds: PersonSeed[] = [
         title: "Frida: A Biography of Frida Kahlo (book article — 2002 film adaptation)",
         url: "https://en.wikipedia.org/wiki/Frida:_A_Biography_of_Frida_Kahlo",
       },
+      { id: "src_kahlo_nmwa", kind: "archive", title: "Frida Kahlo (National Museum of Women in the Arts)", url: "https://www.nmwa.org/art/artists/frida-kahlo/" },
     ],
     // Verified 2026-08 via a direct fetch of the Commons file page: a
     // gelatin silver print by her father, Guillermo Kahlo, dated 16 October
@@ -1116,6 +1148,9 @@ const seeds: PersonSeed[] = [
     // Turing came to police attention, only that he was prosecuted.
     sources: [
       wiki("turing", "Alan Turing"),
+      { id: "src_turing_sep_machines", kind: "institution", title: "Stanford Encyclopedia of Philosophy — Turing Machines", url: "https://plato.stanford.edu/entries/turing-machine/" },
+      { id: "src_turing_sep_test", kind: "institution", title: "Stanford Encyclopedia of Philosophy — The Turing Test", url: "https://plato.stanford.edu/entries/turing-test/" },
+      { id: "src_turing_national_archives", kind: "archive", title: "The National Archives (UK) — A dramatic plea for Churchill's help from Bletchley Park (HW 1/155, 1941)", url: "https://www.nationalarchives.gov.uk/explore-the-collection/stories/a-dramatic-plea-for-churchills-help/" },
       bio("turing", "Andrew Hodges, Alan Turing: The Enigma (1983)"),
       {
         id: "src_turing_aps_burglary",
@@ -1123,6 +1158,10 @@ const seeds: PersonSeed[] = [
         title: "American Physical Society — \"January 23, 1952: Alan Turing's House Is Burglarized\"",
         url: "https://www.aps.org/apsnews/2014/01/alan-turing-house-burglarized",
       },
+      { id: "src_turing_copeland_codebreaker", kind: "archive", title: "AlanTuring.net — Alan Turing, Codebreaker (Copeland and Proudfoot)", url: "https://alanturing.net/turing_archive/pages/Reference%20Articles/codebreaker.html" },
+      { id: "src_turing_iwm_enigma", kind: "institution", title: "Imperial War Museums — How Alan Turing Cracked The Enigma Code", url: "https://www.iwm.org.uk/history/how-alan-turing-cracked-the-enigma-code" },
+      { id: "src_turing_dnb_hodges", kind: "biography", title: "Andrew Hodges — Alan Turing, short biography (turing.org.uk)", url: "https://www.turing.org.uk/publications/dnb.html" },
+      { id: "src_turing_enigma_wikipedia", kind: "wikipedia", title: "Cryptanalysis of the Enigma", url: "https://en.wikipedia.org/wiki/Cryptanalysis_of_the_Enigma" },
     ],
     // Verified 2026-08 via a direct fetch of the Commons file page: Elliott
     // & Fry studio photograph, dated 29 March 1951. Public domain (Creative

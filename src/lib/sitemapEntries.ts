@@ -1,5 +1,6 @@
 import type { MetadataRoute } from "next";
 import { LAUNCH_LOCALES } from "@core/types";
+import { GROWTH_THEMES } from "@data/mentors";
 import { SEED_PEOPLE } from "@data/people/seed";
 import { siteUrl } from "./env";
 
@@ -24,6 +25,10 @@ import { siteUrl } from "./env";
  * regulator might specifically want to find), same locale/canonical/
  * hreflang treatment as every other indexed page.
  *
+ * Growth themes (4E) are public reading pages that know nothing about a
+ * visitor, so the list and every theme are included. So is the sample of the
+ * long report (4F), which is built from made-up answers.
+ *
  * Deliberately excluded, per the approved Stage A policy: bare `/` (no
  * content of its own, only a locale-negotiation redirect — see
  * `src/lib/seo.ts`'s x-default reasoning), Results/Compare/Account/Saved
@@ -45,6 +50,9 @@ export function buildSitemapEntries(): MetadataRoute.Sitemap {
     entries.push({ url: `${base}/${locale}/quiz` });
     entries.push({ url: `${base}/${locale}/privacy` });
     entries.push({ url: `${base}/${locale}/terms` });
+    entries.push({ url: `${base}/${locale}/grow` });
+    entries.push({ url: `${base}/${locale}/deep-inside` });
+    for (const { attributeId } of GROWTH_THEMES) entries.push({ url: `${base}/${locale}/grow/${attributeId}` });
   }
 
   for (const locale of LAUNCH_LOCALES) {

@@ -15,6 +15,12 @@ const explorer = (page: Page) => page.locator("#explore");
 const cards = (page: Page) => explorer(page).locator(".tgi-personcard");
 const names = (page: Page) => explorer(page).locator(".tgi-personcard__name").allTextContents();
 const status = (page: Page) => explorer(page).getByRole("status");
+/** The explorer is folded until asked for; opening it is the visitor's first step. */
+const openExplorer = async (page: Page, url: string) => {
+  await page.goto(url, { waitUntil: "networkidle" });
+  const fold = page.locator("details:has(#explore)");
+  if ((await fold.getAttribute("open")) === null) await fold.locator("> summary").click();
+};
 const count = async (page: Page) => (await status(page).textContent())!.match(/\d+/g)!.map(Number);
 
 async function showAll(page: Page) {
@@ -29,7 +35,7 @@ const COPY = {
 
 for (const locale of ["en-US", "ko-KR"] as const) {
   test(`lists the whole eligible ranking, best first (${locale})`, async ({ page }) => {
-    await page.goto(resultsUrl(locale), { waitUntil: "networkidle" });
+    await openExplorer(page, resultsUrl(locale));
     await expect(explorer(page).getByRole("heading", { name: COPY[locale].heading })).toBeVisible();
     await expect(cards(page)).toHaveCount(6);
     const [total] = await count(page);
@@ -53,7 +59,7 @@ for (const locale of ["en-US", "ko-KR"] as const) {
 
   test(`filters, searches, empties and resets (${locale})`, async ({ page }) => {
     const console_ = captureConsole(page);
-    await page.goto(resultsUrl(locale), { waitUntil: "networkidle" });
+    await openExplorer(page, resultsUrl(locale));
     const [total] = await count(page);
     const firstPage = await names(page);
     const url = page.url();
@@ -87,7 +93,7 @@ for (const locale of ["en-US", "ko-KR"] as const) {
 
   test(`fits a 375px phone (${locale})`, async ({ page }) => {
     await page.setViewportSize({ width: 375, height: 800 });
-    await page.goto(resultsUrl(locale, "science_knowledge"), { waitUntil: "networkidle" });
+    await openExplorer(page, resultsUrl(locale, "science_knowledge"));
     await assertNoHorizontalOverflow(page);
     await showAll(page);
     await assertNoHorizontalOverflow(page);
@@ -101,7 +107,7 @@ for (const locale of ["en-US", "ko-KR"] as const) {
 }
 
 test("searches Korean names, precomposed and decomposed", async ({ page }) => {
-  await page.goto(resultsUrl("ko-KR"), { waitUntil: "networkidle" });
+  await openExplorer(page, resultsUrl("ko-KR"));
   const name = (await names(page))[3]!;
   const search = explorer(page).locator("input[type=search]");
   for (const query of [name, name.normalize("NFD")]) {
@@ -111,14 +117,14 @@ test("searches Korean names, precomposed and decomposed", async ({ page }) => {
 });
 
 test("starts from the page's interest scope", async ({ page }) => {
-  await page.goto(resultsUrl("en-US", "building_discovery"), { waitUntil: "networkidle" });
+  await openExplorer(page, resultsUrl("en-US", "building_discovery"));
   await expect(explorer(page).locator('input[value="building_discovery"]')).toBeChecked();
   const spotlight = await page.locator(".tgi-person-name").first().textContent();
   await expect(cards(page).first().locator(".tgi-personcard__name")).toHaveText(spotlight!);
 });
 
 test("Compare opens with the exact result token", async ({ page }) => {
-  await page.goto(resultsUrl("en-US"), { waitUntil: "networkidle" });
+  await openExplorer(page, resultsUrl("en-US"));
   const card = cards(page).nth(2);
   const name = (await card.locator(".tgi-personcard__name").textContent())!;
   const link = card.getByRole("link", { name: `Compare With ${name}` });
@@ -132,7 +138,7 @@ test("Compare opens with the exact result token", async ({ page }) => {
 });
 
 test("works from the keyboard", async ({ page }) => {
-  await page.goto(resultsUrl("en-US"), { waitUntil: "networkidle" });
+  await openExplorer(page, resultsUrl("en-US"));
   const all = explorer(page).locator('input[value="all"]');
   await all.focus();
   await page.keyboard.press("ArrowRight");
@@ -168,7 +174,7 @@ test("works from the keyboard", async ({ page }) => {
 for (const [width, columns] of [[768, 3], [1280, 6]] as const) {
   test(`fills whole rows at ${width}px`, async ({ page }) => {
     await page.setViewportSize({ width, height: 900 });
-    await page.goto(resultsUrl("en-US"), { waitUntil: "networkidle" });
+    await openExplorer(page, resultsUrl("en-US"));
     const tops = await cards(page).evaluateAll((els) => els.map((el) => Math.round(el.getBoundingClientRect().top)));
     for (let i = 0; i < tops.length; i += columns) expect(new Set(tops.slice(i, i + columns)).size).toBe(1);
     expect(new Set(tops).size).toBe(tops.length / columns);

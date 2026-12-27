@@ -29,6 +29,11 @@ export const COUNT_EVENTS = [
   "share_comparison",
   "share_profile",
   "shared_quiz_opened",
+  "card_opened",
+  "card_saved",
+  "growth_theme_opened",
+  "deep_report_opened",
+  "deep_report_printed",
 ] as const;
 export type CountEvent = (typeof COUNT_EVENTS)[number];
 
@@ -64,7 +69,7 @@ export function visitEvents(page: {
   /** Results this browser completed or had already opened before this page. */
   knownTokens: readonly string[];
 }): CountEvent[] {
-  if (page.navigationType === "reload" || page.navigationType === "back_forward") return [];
+  if (isRepeatView(page.navigationType)) return [];
   if (page.referrer !== "") {
     let from: URL;
     try {
@@ -90,6 +95,11 @@ export function visitEvents(page: {
   else events.push("visit_other");
   if (page.knownTokens.length > 0) events.push("visit_returning");
   return events;
+}
+
+/** Going back to a page, or loading it again, is not opening it once more. */
+export function isRepeatView(navigationType: string | undefined): boolean {
+  return navigationType === "reload" || navigationType === "back_forward";
 }
 
 /** What following a link on Results counts as, if anything. */

@@ -79,6 +79,7 @@ export function IdentityHero({
    *  has this data on `Person.portrait`; results/compare pass neither. */
   portraitImgWidth,
   portraitImgHeight,
+  lazy = false,
   portraitCaption,
   align = "center",
   children,
@@ -96,6 +97,8 @@ export function IdentityHero({
   portraitWidthLg?: string;
   portraitImgWidth?: number;
   portraitImgHeight?: number;
+  /** For a portrait far down a long page: fetched only when it comes near. */
+  lazy?: boolean;
   /** Licence/attribution text shown under the portrait (person page only). */
   portraitCaption?: ReactNode;
   /** "start" when a caption makes the portrait column taller than a single text line (person page); "center" otherwise. */
@@ -108,6 +111,7 @@ export function IdentityHero({
       className="tgi-identity-hero__img"
       src={portraitUrl}
       alt=""
+      {...(lazy ? { loading: "lazy" as const } : {})}
       {...(portraitImgWidth ? { width: portraitImgWidth } : {})}
       {...(portraitImgHeight ? { height: portraitImgHeight } : {})}
     />

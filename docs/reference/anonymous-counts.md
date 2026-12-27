@@ -2,7 +2,8 @@
 
 The site keeps its own daily totals to show where visitors get stuck. Each count adds one to a row
 holding a day (UTC), an action, a language and a screen size. Nothing about the visitor is sent or
-stored: no answers, result link, person, id, address or time. Approved by the owner on 2026-12-23;
+stored: no answers, result link, person, id, address or time. Approved by the owner on 2026-12-23, with
+five more actions on 2026-12-26;
 the privacy policy section "Anonymous usage counts" describes it to visitors. **Adding an action, a split or
 any other field needs the owner's approval and a policy change in the same release.**
 
@@ -10,10 +11,10 @@ any other field needs the owner's approval and a policy change in the same relea
 
 | Part | File |
 |---|---|
-| The 22 names, and the rules for visits and links | `src/lib/counts/events.ts` |
-| Browser: when to count, and sending | `app/[locale]/AnonymousCounts.tsx`, `QuizClient.tsx`, `src/lib/counts/count.ts` |
+| The 27 names, and the rules for visits and links | `src/lib/counts/events.ts` |
+| Browser: when to count, and sending | `app/[locale]/AnonymousCounts.tsx`, `QuizClient.tsx`, `deep-inside/mine/OwnReport.tsx`, `src/lib/counts/count.ts` |
 | Endpoint `/api/count` | `app/api/count/route.ts`, `src/lib/counts/handleCount.ts` |
-| Table and function | `db/migrations/0005_daily_counts.sql`; rehearsal that changes nothing: `db/checks/0005_rehearsal.sql` |
+| Table and function | `db/migrations/0005_daily_counts.sql`; five more names: `db/migrations/0006_daily_counts_five_more.sql`. Rehearsals that change nothing: `db/checks/` |
 
 ## Rules the tests hold
 
@@ -37,8 +38,19 @@ any other field needs the owner's approval and a policy change in the same relea
 | `result_area_used`, `result_explorer_used`, `result_profile_opened`, `result_compare_opened` | On Results, once per page |
 | `share_result`, `share_comparison`, `share_profile` | Share pressed; not proof that anything was sent |
 | `shared_quiz_opened` | "Take the Quiz Yourself" pressed |
+| `card_opened` | "Save as an image" pressed on Results, once per page |
+| `card_saved` | "Save the image" or "Share the image" pressed, once per page |
+| `growth_theme_opened` | A theme page is shown. Which theme is not counted |
+| `deep_report_opened` | The visitor's own report has loaded. The sample does not count |
+| `deep_report_printed` | "Print or save as PDF" pressed on the visitor's own report, once per page |
 
 These are actions, not people. A reload is not a new visit, but opening the site twice is.
+
+Left out on purpose: which theme, mentor, match or card style; how long a report was read; and how strong
+its evidence was. Small numbers for one person or theme could point to one visitor.
+
+Migration 0006 ran on production on 2026-12-26, before the app that sends the five newer names. For later
+additions keep that order: rehearsal, migration, app. Otherwise the new counts are refused and lost.
 
 ## Reading the totals
 
@@ -63,7 +75,8 @@ group by event
 order by total desc;
 ```
 
-With 100 quizzes started, a measured 50% means 40% to 60%; with 400, 45% to 55%.
+With 100 quizzes started, a measured 50% means 40% to 60%; with 400, 45% to 55%. Read the newer actions in
+pairs in the same way: saved out of opened, printed out of opened, reports opened out of `quiz_finished`.
 
 ## Stopping it
 

@@ -849,7 +849,10 @@ const seeds: PersonSeed[] = [
       
     },
     directoryVisible: true,
-    sources: [{ id: "src_usg_memoirs", kind: "archive", title: "Ulysses S. Grant, Personal Memoirs of U.S. Grant (dictated 1884-85 while dying of throat cancer, published 1885-86) — his own account, widely regarded by historians as unusually candid" }, { id: "src_usg_chernow", kind: "biography", title: "Ron Chernow, Grant (2017)" }, { id: "src_usg_white", kind: "biography", title: "Ronald C. White, American Ulysses: A Life of Ulysses S. Grant (2016)" }, { id: "src_usg_wikipedia", kind: "wikipedia", title: "Ulysses S. Grant", url: "https://en.wikipedia.org/wiki/Ulysses_S._Grant" }],
+    sources: [
+      { id: "src_usg_memoirs", kind: "archive", title: "Ulysses S. Grant, Personal Memoirs of U.S. Grant (dictated 1884-85 while dying of throat cancer, published 1885-86) — his own account, widely regarded by historians as unusually candid" }, { id: "src_usg_chernow", kind: "biography", title: "Ron Chernow, Grant (2017)" }, { id: "src_usg_white", kind: "biography", title: "Ronald C. White, American Ulysses: A Life of Ulysses S. Grant (2016)" }, { id: "src_usg_wikipedia", kind: "wikipedia", title: "Ulysses S. Grant", url: "https://en.wikipedia.org/wiki/Ulysses_S._Grant" },
+      { id: "src_usg_nps_shiloh", kind: "institution", title: "National Park Service, Shiloh: battle history", url: "https://www.nps.gov/shil/learn/historyculture/shiloh-history.htm" },
+    ],
     rows: {
       // His Personal Memoirs are documented by military historians as unusually clear, logically structured campaign accounts, and his wartime dispatches are noted for their precise, unambiguous orders — a specific, attested clarity of reasoning under pressure, not general reputation.
       analytical_rigor: [72, 0.55, "s", "A"],

@@ -22,6 +22,7 @@ import {
   Card,
   Cluster,
   ComparisonBar,
+  EvidenceMoment,
   Divider,
   Eyebrow,
   formatLifespan,
@@ -37,6 +38,10 @@ import {
 import { readResultToken } from "@lib/results/readResultToken";
 import { SharedResultNotice } from "../../results/SharedResultNotice";
 import { TargetSwitcher } from "./TargetSwitcher";
+
+import type { AttributeId } from "@core/attributes/attributes";
+import { editorialText } from "@core/i18n/editorial";
+import { momentSources, selectMatchStory, traitMoment } from "@core/results/storySelection";
 
 interface PageParams {
   locale: string;
@@ -203,6 +208,25 @@ export default async function ComparePage({
   // framed as something to celebrate. Keeps this section's semantics
   // identical to the results page's use of the same heading.
   const yourEdge = advantageTraits(result.largestDifferences, 3);
+  // The traits Results led with come first, so "See Full Comparison" continues
+  // the same story; the rest are the closest scores as before.
+  const story = selectMatchStory(user, target);
+  const sharedTraits = [
+    ...[story.lead, ...story.shared].flatMap((s) => (s && !story.leadIsOrdinary ? [s.comparison] : [])),
+    ...result.closestTraits,
+  ].filter((c, i, all) => all.findIndex((o) => o.attributeId === c.attributeId) === i);
+  const momentFor = (attributeId: AttributeId) => {
+    const item = traitMoment(target, attributeId);
+    return item ? (
+      <EvidenceMoment
+        locale={locale}
+        person={personDisplayName(locale, target)}
+        text={editorialText(locale, item.textKey)!}
+        note={editorialText(locale, item.interpretationKey!)}
+        sources={momentSources(target, item)}
+      />
+    ) : null;
+  };
   const switchTargets = SEED_PEOPLE.filter((p) => p.isMatchEligible && p.slug !== target.slug).map(toSearchablePerson);
 
   return (
@@ -260,19 +284,21 @@ export default async function ComparePage({
             column. */}
         {(() => {
           const shareBlock =
-            result.closestTraits.length > 0 ? (
+            sharedTraits.length > 0 ? (
               <Stack gap={4} className="tgi-measure-stack" as="section">
                 <Heading level={2}>{t(locale, "compare.section.share")}</Heading>
                 <Stack gap={4}>
-                  {result.closestTraits.slice(0, 4).map((c) => (
-                    <ComparisonBar
-                      key={c.attributeId}
-                      label={attributeName(locale, c.attributeId)}
-                      userScore={c.userScore}
-                      personScore={c.personScore}
-                      personName={targetName}
-                      locale={locale}
-                    />
+                  {sharedTraits.slice(0, 4).map((c) => (
+                    <Stack gap={3} key={c.attributeId}>
+                      <ComparisonBar
+                        label={attributeName(locale, c.attributeId)}
+                        userScore={c.userScore}
+                        personScore={c.personScore}
+                        personName={targetName}
+                        locale={locale}
+                      />
+                      {momentFor(c.attributeId)}
+                    </Stack>
                   ))}
                 </Stack>
               </Stack>
@@ -342,6 +368,7 @@ export default async function ComparePage({
                       personName={targetName}
                       locale={locale}
                     />
+                    {momentFor(s.attributeId)}
                     <Stack gap={1}>
                       <Text tone="secondary">{t(locale, "compare.learn.try")}</Text>
                       <Stack gap={1} as="ul">

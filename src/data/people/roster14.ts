@@ -51,7 +51,11 @@ const seeds: PersonSeed[] = [
       attribution: "Alexander Gardner (attributed), Library of Congress",
       
     },
-    sources: [{ id: "src_al_herndon", kind: "biography", title: "William H. Herndon & Jesse W. Weik, Herndon's Lincoln (1889) — Lincoln's own law partner's firsthand account of his temperament, self-education, and law practice" }, { id: "src_al_goodwin", kind: "biography", title: "Doris Kearns Goodwin, Team of Rivals: The Political Genius of Abraham Lincoln (2005) — cabinet formation and wartime decision-making, drawn from diaries/letters of Seward, Chase, Welles, Stanton" }, { id: "src_al_donald", kind: "biography", title: "David Herbert Donald, Lincoln (1995)" }, { id: "src_al_collected_works", kind: "archive", title: "Roy P. Basler, ed., The Collected Works of Abraham Lincoln — Lincoln's own letters, speeches, and public documents" }, { id: "src_al_wikipedia", kind: "wikipedia", title: "Abraham Lincoln", url: "https://en.wikipedia.org/wiki/Abraham_Lincoln" }],
+    sources: [
+      { id: "src_al_herndon", kind: "biography", title: "William H. Herndon & Jesse W. Weik, Herndon's Lincoln (1889) — Lincoln's own law partner's firsthand account of his temperament, self-education, and law practice" }, { id: "src_al_goodwin", kind: "biography", title: "Doris Kearns Goodwin, Team of Rivals: The Political Genius of Abraham Lincoln (2005) — cabinet formation and wartime decision-making, drawn from diaries/letters of Seward, Chase, Welles, Stanton" }, { id: "src_al_donald", kind: "biography", title: "David Herbert Donald, Lincoln (1995)" }, { id: "src_al_collected_works", kind: "archive", title: "Roy P. Basler, ed., The Collected Works of Abraham Lincoln — Lincoln's own letters, speeches, and public documents" }, { id: "src_al_wikipedia", kind: "wikipedia", title: "Abraham Lincoln", url: "https://en.wikipedia.org/wiki/Abraham_Lincoln" },
+      { id: "src_lincoln_1864_interview", kind: "archive", title: "Lincoln in conversation with Wisconsin politicians, August 1864 (Project MUSE excerpt)", url: "https://muse.jhu.edu/books/9780823248117/9780823248117-147.pdf" },
+      { id: "src_al_greeley_1862", kind: "archive", title: "Lincoln to Horace Greeley, August 22, 1862 (Abraham Lincoln Online)", url: "https://www.abrahamlincolnonline.org/lincoln/speeches/greeley.htm" },
+    ],
     rows: {
       // Documented sustained self-education with almost no formal schooling — borrowed and re-read a small set of books (the Bible, Aesop, Weems's Washington, Shakespeare), and as an adult took up Euclid's geometry specifically to sharpen his own reasoning, per his own account and Herndon's firsthand record.
       curiosity: [78, 0.72, "d", "A"],
@@ -126,7 +130,12 @@ const seeds: PersonSeed[] = [
       kind: "historical_depiction",
       
     },
-    sources: [{ id: "src_ah_chernow", kind: "biography", title: "Ron Chernow, Alexander Hamilton (2004)" }, { id: "src_ah_papers", kind: "archive", title: "Harold C. Syrett et al., eds., The Papers of Alexander Hamilton — his own correspondence, published essays, and the Reynolds Pamphlet" }, { id: "src_ah_federalist", kind: "archive", title: "The Federalist Papers (Hamilton's 51 of 85 essays, published under \"Publius\")" }, { id: "src_ah_wikipedia", kind: "wikipedia", title: "Alexander Hamilton", url: "https://en.wikipedia.org/wiki/Alexander_Hamilton" }],
+    sources: [
+      { id: "src_ah_chernow", kind: "biography", title: "Ron Chernow, Alexander Hamilton (2004)" }, { id: "src_ah_papers", kind: "archive", title: "Harold C. Syrett et al., eds., The Papers of Alexander Hamilton — his own correspondence, published essays, and the Reynolds Pamphlet" }, { id: "src_ah_federalist", kind: "archive", title: "The Federalist Papers (Hamilton's 51 of 85 essays, published under \"Publius\")" }, { id: "src_ah_wikipedia", kind: "wikipedia", title: "Alexander Hamilton", url: "https://en.wikipedia.org/wiki/Alexander_Hamilton" },
+      { id: "src_ah_federalist_wikipedia", kind: "wikipedia", title: "The Federalist Papers", url: "https://en.wikipedia.org/wiki/The_Federalist_Papers" },
+      { id: "src_ah_founders_july_1781", kind: "archive", title: "Founders Online, National Archives (US) — Alexander Hamilton to Elizabeth Hamilton, 10 July 1781", url: "https://founders.archives.gov/documents/Hamilton/01-02-02-1178" },
+      { id: "src_ah_loc_federalist", kind: "institution", title: "Library of Congress — Federalist Papers: Primary Documents in American History", url: "https://guides.loc.gov/federalist-papers/full-text" },
+    ],
     rows: {
       // Documented self-directed reading as a teenage clerk in the Caribbean before any formal education, then rapid, largely self-taught mastery of law, economics, and constitutional theory sufficient to design the entire federal financial system from first principles — a sustained pattern across distinct fields, not one subject.
       curiosity: [72, 0.58, "s", "A"],
@@ -202,7 +211,13 @@ const seeds: PersonSeed[] = [
       kind: "historical_depiction",
       
     },
-    sources: [{ id: "src_e1_starkey", kind: "biography", title: "David Starkey, Elizabeth: The Struggle for the Throne (2000)" }, { id: "src_e1_collected_works", kind: "archive", title: "Leah S. Marcus, Janel Mueller, Mary Beth Rose, eds., Elizabeth I: Collected Works — her own speeches, letters, and poems" }, { id: "src_e1_somerset", kind: "biography", title: "Anne Somerset, Elizabeth I (1991)" }, { id: "src_e1_wikipedia", kind: "wikipedia", title: "Elizabeth I", url: "https://en.wikipedia.org/wiki/Elizabeth_I" }],
+    sources: [
+      { id: "src_e1_starkey", kind: "biography", title: "David Starkey, Elizabeth: The Struggle for the Throne (2000)" }, { id: "src_e1_collected_works", kind: "archive", title: "Leah S. Marcus, Janel Mueller, Mary Beth Rose, eds., Elizabeth I: Collected Works — her own speeches, letters, and poems" }, { id: "src_e1_somerset", kind: "biography", title: "Anne Somerset, Elizabeth I (1991)" }, { id: "src_e1_wikipedia", kind: "wikipedia", title: "Elizabeth I", url: "https://en.wikipedia.org/wiki/Elizabeth_I" },
+      { id: "src_elizabeth_hop_1559", kind: "institution", title: "The History of Parliament — Elizabeth I, the 'estate of marriage', and the 1559 Parliament", url: "https://historyofparliament.com/2021/03/23/elizabeth-i-the-estate-of-marriage-and-the-1559-parliament/" },
+      { id: "src_elizabeth_wikipedia", kind: "wikipedia", title: "Elizabeth I", url: "https://en.wikipedia.org/wiki/Elizabeth_I" },
+      { id: "src_e1_tilbury_text", kind: "archive", title: "Elizabeth I, speech at Tilbury, 1588 (Internet Modern History Sourcebook, Fordham University)", url: "https://sourcebooks.fordham.edu/mod/1588elizabeth.asp" },
+      { id: "src_e1_tide_letter", kind: "archive", title: "Letter from Elizabeth to Queen Mary, 1554 (The National Archives, UK)", url: "https://www.nationalarchives.gov.uk/education/resources/elizabeth-monarchy/letter-from-elizabeth-to-queen-mary/" },
+    ],
     rows: {
       // Documented as fluent in multiple languages (Latin, French, Italian, some Greek) through a sustained humanist education continued by her own choice well past the point required of a monarch, corroborated by her tutor Roger Ascham's own surviving accounts of her study habits.
       curiosity: [68, 0.55, "s", "A"],
@@ -276,7 +291,10 @@ const seeds: PersonSeed[] = [
       attribution: "1923 U.S. passport photograph",
       
     },
-    sources: [{ id: "src_eh_reynolds", kind: "biography", title: "Michael Reynolds, The Hemingway biography series (The Young Hemingway, Hemingway: The Paris Years, etc.)" }, { id: "src_eh_letters", kind: "archive", title: "Sandra Spanier et al., eds., The Letters of Ernest Hemingway (Cambridge University Press)" }, { id: "src_eh_movable_feast", kind: "archive", title: "Ernest Hemingway, A Moveable Feast (posthumous memoir) — read critically alongside independent biography" }, { id: "src_eh_wikipedia", kind: "wikipedia", title: "Ernest Hemingway", url: "https://en.wikipedia.org/wiki/Ernest_Hemingway" }],
+    sources: [
+      { id: "src_eh_reynolds", kind: "biography", title: "Michael Reynolds, The Hemingway biography series (The Young Hemingway, Hemingway: The Paris Years, etc.)" }, { id: "src_eh_letters", kind: "archive", title: "Sandra Spanier et al., eds., The Letters of Ernest Hemingway (Cambridge University Press)" }, { id: "src_eh_movable_feast", kind: "archive", title: "Ernest Hemingway, A Moveable Feast (posthumous memoir) — read critically alongside independent biography" }, { id: "src_eh_wikipedia", kind: "wikipedia", title: "Ernest Hemingway", url: "https://en.wikipedia.org/wiki/Ernest_Hemingway" },
+      { id: "src_eh_paris_review", kind: "archive", title: "Ernest Hemingway, The Art of Fiction No. 21, The Paris Review (1958)", url: "https://www.theparisreview.org/interviews/4825/the-art-of-fiction-no-21-ernest-hemingway" },
+    ],
     rows: {
       // Documented sustained engagement with bullfighting, deep-sea fishing, and big-game hunting as subjects he researched in real technical depth (Death in the Afternoon's bullfighting detail is documented as drawing on years of firsthand study) — genuine but narrower than a general intellectual curiosity, hence inference-level.
       curiosity: [62, 0.48, "i", "N"],
@@ -573,7 +591,13 @@ const seeds: PersonSeed[] = [
       attribution: "Bundesarchiv, Bild 146-2005-0057, 31 August 1890",
       
     },
-    sources: [{ id: "src_ob_steinberg", kind: "biography", title: "Jonathan Steinberg, Bismarck: A Life (2011)" }, { id: "src_ob_memoirs", kind: "archive", title: "Otto von Bismarck, Gedanken und Erinnerungen (Reflections and Reminiscences, his own memoirs, dictated 1890s) — read critically alongside independent biography" }, { id: "src_ob_taylor", kind: "biography", title: "A. J. P. Taylor, Bismarck: The Man and the Statesman (1955)" }, { id: "src_ob_wikipedia", kind: "wikipedia", title: "Otto von Bismarck", url: "https://en.wikipedia.org/wiki/Otto_von_Bismarck" }],
+    sources: [
+      { id: "src_ob_steinberg", kind: "biography", title: "Jonathan Steinberg, Bismarck: A Life (2011)" }, { id: "src_ob_memoirs", kind: "archive", title: "Otto von Bismarck, Gedanken und Erinnerungen (Reflections and Reminiscences, his own memoirs, dictated 1890s) — read critically alongside independent biography" }, { id: "src_ob_taylor", kind: "biography", title: "A. J. P. Taylor, Bismarck: The Man and the Statesman (1955)" }, { id: "src_ob_wikipedia", kind: "wikipedia", title: "Otto von Bismarck", url: "https://en.wikipedia.org/wiki/Otto_von_Bismarck" },
+      { id: "src_ob_kissingen_wikipedia", kind: "wikipedia", title: "Kissingen Dictation", url: "https://en.wikipedia.org/wiki/Kissingen_Dictation" },
+      { id: "src_ob_bpb_1878", kind: "institution", title: "Federal Agency for Civic Education (bpb) — The Berlin Congress of 1878 (in German)", url: "https://www.bpb.de/shop/zeitschriften/apuz/archiv/531010/der-berliner-kongress-1878-sicherheit-und-zusammenarbeit-in-europa-vor-100-jahren/" },
+      { id: "src_ob_ghdi_indemnity", kind: "archive", title: "German History in Documents and Images — Bismarck's speech on the Indemnity Bill (1866)", url: "https://germanhistorydocs.org/en/forging-an-empire-bismarckian-germany-1866-1890/bismarck-s-speech-on-the-prussian-indemnity-bill-september-1-1866-text-of-the-prussian-indemnity-law-september-14-1866" },
+      { id: "src_ob_resignation_1890", kind: "archive", title: "Bismarck's Letter of Resignation, March 18, 1890 (German History in Documents and Images)", url: "https://germanhistorydocs.org/en/forging-an-empire-bismarckian-germany-1866-1890/bismarck-s-letter-of-resignation-march-18-1890" },
+    ],
     rows: {
       // The three wars of unification (against Denmark, Austria, France) are documented by independent diplomatic historians as each engineered through specific, deliberately sequenced diplomatic isolation of the target state beforehand — a repeatable analytical method attested across three separate campaigns, not a single success.
       analytical_rigor: [82, 0.7, "d", "A"],
@@ -649,7 +673,7 @@ const seeds: PersonSeed[] = [
       attribution: "Ricard Canals, 1904, Paris",
       
     },
-    sources: [{ id: "src_pp_richardson", kind: "biography", title: "John Richardson, A Life of Picasso (4 volumes, 1991-2021)" }, { id: "src_pp_gilot", kind: "biography", title: "Françoise Gilot & Carlton Lake, Life with Picasso (1964) — a former partner's own firsthand account" }, { id: "src_pp_stein", kind: "archive", title: "Gertrude Stein, correspondence and memoir accounts of Picasso during the early Cubist period" }, { id: "src_pp_wikipedia", kind: "wikipedia", title: "Pablo Picasso", url: "https://en.wikipedia.org/wiki/Pablo_Picasso" }],
+    sources: [{ id: "src_pp_richardson", kind: "biography", title: "John Richardson, A Life of Picasso (4 volumes, 1991-2021)" }, { id: "src_pp_gilot", kind: "biography", title: "Françoise Gilot & Carlton Lake, Life with Picasso (1964) — a former partner's own firsthand account" }, { id: "src_pp_stein", kind: "archive", title: "Gertrude Stein, correspondence and memoir accounts of Picasso during the early Cubist period" }, { id: "src_pp_wikipedia", kind: "wikipedia", title: "Pablo Picasso", url: "https://en.wikipedia.org/wiki/Pablo_Picasso" }, { id: "src_pp_pbs_demoiselles", kind: "archive", title: "Culture Shock: Les Demoiselles d'Avignon (PBS)", url: "https://www.pbs.org/wgbh/cultureshock/flashpoints/visualarts/picasso.html" }],
     rows: {
       // Documented sustained engagement with African and Iberian sculpture, printmaking, ceramics, and stage design across his career (not only painting), each a genuinely new technical domain he took up seriously and produced substantial work in, per Richardson's documented catalogue of his output.
       curiosity: [72, 0.58, "s", "A"],
@@ -799,7 +823,13 @@ const seeds: PersonSeed[] = [
       attribution: "Pach Bros., New York — Library of Congress",
       
     },
-    sources: [{ id: "src_tr_morris_rise", kind: "biography", title: "Edmund Morris, The Rise of Theodore Roosevelt (1979)" }, { id: "src_tr_morris_tr", kind: "biography", title: "Edmund Morris, Theodore Rex (2001)" }, { id: "src_tr_autobiography", kind: "archive", title: "Theodore Roosevelt, An Autobiography (1913) — his own account, read critically alongside independent biography" }, { id: "src_tr_letters", kind: "archive", title: "Elting E. Morison, ed., The Letters of Theodore Roosevelt" }, { id: "src_tr_wikipedia", kind: "wikipedia", title: "Theodore Roosevelt", url: "https://en.wikipedia.org/wiki/Theodore_Roosevelt" }],
+    sources: [
+      { id: "src_tr_morris_rise", kind: "biography", title: "Edmund Morris, The Rise of Theodore Roosevelt (1979)" }, { id: "src_tr_morris_tr", kind: "biography", title: "Edmund Morris, Theodore Rex (2001)" }, { id: "src_tr_autobiography", kind: "archive", title: "Theodore Roosevelt, An Autobiography (1913) — his own account, read critically alongside independent biography" }, { id: "src_tr_letters", kind: "archive", title: "Elting E. Morison, ed., The Letters of Theodore Roosevelt" }, { id: "src_tr_wikipedia", kind: "wikipedia", title: "Theodore Roosevelt", url: "https://en.wikipedia.org/wiki/Theodore_Roosevelt" },
+      { id: "src_troosevelt_wikipedia", kind: "wikipedia", title: "Theodore Roosevelt", url: "https://en.wikipedia.org/wiki/Theodore_Roosevelt" },
+      { id: "src_troosevelt_nps_conservation", kind: "institution", title: "US National Park Service — Theodore Roosevelt and Conservation", url: "https://www.nps.gov/thro/learn/historyculture/theodore-roosevelt-and-conservation.htm" },
+      { id: "src_tr_rough_riders_text", kind: "archive", title: "Theodore Roosevelt, The Rough Riders (Project Gutenberg)", url: "https://www.gutenberg.org/cache/epub/13000/pg13000-images.html" },
+      { id: "src_tr_whha", kind: "archive", title: "Theodore Roosevelt (White House Historical Association)", url: "https://www.whitehousehistory.org/bios/theodore-roosevelt" },
+    ],
     rows: {
       // Kept detailed naturalist field journals from childhood through his final African and Amazon expeditions, personally collected and catalogued specimens for the Smithsonian, and authored serious ornithological notes alongside his political writing — a documented, lifelong pattern, not a single interest.
       curiosity: [85, 0.75, "d", "A"],

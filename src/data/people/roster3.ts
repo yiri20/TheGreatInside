@@ -33,7 +33,14 @@ const seeds: PersonSeed[] = [
     tagIds: ["independent", "theorist", "nonconformist"],
     archetypeIds: ["scientific_explorer", "independent_creator"],
     externalIdentity: { wikidataId: "Q937" },
-    sources: [{ id: "src_einstein_wikipedia", kind: "wikipedia", title: "Albert Einstein", url: "https://en.wikipedia.org/wiki/Albert_Einstein" }, { id: "src_einstein_isaacson", kind: "biography", title: "Walter Isaacson, Einstein: His Life and Universe (2007)" }],
+    sources: [
+      { id: "src_einstein_wikipedia", kind: "wikipedia", title: "Albert Einstein", url: "https://en.wikipedia.org/wiki/Albert_Einstein" }, { id: "src_einstein_isaacson", kind: "biography", title: "Walter Isaacson, Einstein: His Life and Universe (2007)" },
+      { id: "src_einstein_russell_manifesto_wikipedia", kind: "wikipedia", title: "Russell–Einstein Manifesto", url: "https://en.wikipedia.org/wiki/Russell%E2%80%93Einstein_Manifesto" },
+      { id: "src_einstein_pugwash_manifesto", kind: "archive", title: "Pugwash Conferences — The Russell-Einstein Manifesto (9 July 1955)", url: "https://pugwash.org/1955/07/09/statement-manifesto/" },
+      { id: "src_einstein_pugwash_about", kind: "institution", title: "Pugwash Conferences — About Pugwash", url: "https://pugwash.org/about/" },
+      { id: "src_einstein_aip_1905", kind: "archive", title: "Einstein: The Great Works, 1905 (American Institute of Physics)", url: "https://history.aip.org/exhibits/einstein/great1.htm" },
+      { id: "src_einstein_aip_early", kind: "archive", title: "Einstein: Formative Years (American Institute of Physics)", url: "https://history.aip.org/exhibits/einstein/early1.htm" },
+    ],
     // Verified 2026-08 via a direct fetch of the Commons file page: Underwood
     // & Underwood, New York, April 1921. Public domain (published before
     // 1931, no renewal).
@@ -111,7 +118,16 @@ const seeds: PersonSeed[] = [
     tagIds: ["patient", "systematic_thinker", "cross_disciplinary"],
     archetypeIds: ["scientific_explorer", "scholarly_specialist"],
     externalIdentity: { wikidataId: "Q1035" },
-    sources: [{ id: "src_darwin_wikipedia", kind: "wikipedia", title: "Charles Darwin", url: "https://en.wikipedia.org/wiki/Charles_Darwin" }, { id: "src_darwin_correspondence", kind: "archive", title: "Darwin Correspondence Project" }, { id: "src_darwin_browne", kind: "biography", title: "Janet Browne, Charles Darwin: A Biography (1995-2002)" }],
+    sources: [
+      { id: "src_darwin_wikipedia", kind: "wikipedia", title: "Charles Darwin", url: "https://en.wikipedia.org/wiki/Charles_Darwin" }, { id: "src_darwin_correspondence", kind: "archive", title: "Darwin Correspondence Project" }, { id: "src_darwin_browne", kind: "biography", title: "Janet Browne, Charles Darwin: A Biography (1995-2002)" },
+      { id: "src_darwin_worms_cambridge", kind: "institution", title: "Christ's College, Cambridge — Darwin and worms", url: "https://darwin200.christs.cam.ac.uk/worms" },
+      { id: "src_darwin_letters_project", kind: "archive", title: "Darwin Correspondence Project — Darwin's scientific networks", url: "https://www.darwinproject.ac.uk/learning/universities/letters-primary-source/scientific-networks" },
+      { id: "src_darwin_vegetable_mould", kind: "archive", title: "Charles Darwin, The Formation of Vegetable Mould (1881, Project Gutenberg)", url: "https://www.gutenberg.org/cache/epub/2355/pg2355-images.html" },
+      { id: "src_darwin_autobiography", kind: "archive", title: "Charles Darwin, The Autobiography (Project Gutenberg)", url: "https://www.gutenberg.org/cache/epub/2010/pg2010-images.html" },
+      { id: "src_darwin_origin_text", kind: "archive", title: "Charles Darwin, On the Origin of Species (Project Gutenberg)", url: "https://www.gutenberg.org/cache/epub/1228/pg1228-images.html" },
+      { id: "src_darwin_letter_729", kind: "archive", title: "Darwin to J. D. Hooker, 11 January 1844 (Darwin Correspondence Project, letter 729)", url: "https://www.darwinproject.ac.uk/letter/DCP-LETT-729.xml" },
+      { id: "src_darwin_oxford_1860", kind: "archive", title: "British Association meeting 1860 (Darwin Correspondence Project)", url: "https://www.darwinproject.ac.uk/british-association-meeting-1860" },
+    ],
     // Verified 2026-08 via a direct fetch of the Commons file page:
     // photograph by Julia Margaret Cameron, 1869. Public domain (artist
     // died 1879).
@@ -217,7 +233,12 @@ const seeds: PersonSeed[] = [
       licenseUrl: "https://commons.wikimedia.org/wiki/File:Shakleton_by_Hurley,_1916.jpg",
       attribution: "Frank Hurley, 1916 — the expedition's own official photographer; cropped by this project from the full mounted print to remove the card mount and signature",
     },
-    sources: [{ id: "src_shackleton_wikipedia", kind: "wikipedia", title: "Ernest Shackleton", url: "https://en.wikipedia.org/wiki/Ernest_Shackleton" }, { id: "src_shackleton_lansing", kind: "biography", title: "Alfred Lansing, Endurance: Shackleton's Incredible Voyage (1959)" }],
+    sources: [
+      { id: "src_shackleton_wikipedia", kind: "wikipedia", title: "Ernest Shackleton", url: "https://en.wikipedia.org/wiki/Ernest_Shackleton" },
+      { id: "src_shackleton_rmg", kind: "institution", title: "Royal Museums Greenwich — Shackleton's search for the South Pole", url: "https://www.rmg.co.uk/stories/maritime-history/south-pole-exploration-sir-ernest-shackleton" },
+      { id: "src_shackleton_ukaht", kind: "institution", title: "UK Antarctic Heritage Trust — 16 interesting facts about Ernest Shackleton", url: "https://ukaht.org/latest-news/interesting-facts-about-ernest-shackleton/" }, { id: "src_shackleton_lansing", kind: "biography", title: "Alfred Lansing, Endurance: Shackleton's Incredible Voyage (1959)" },
+      { id: "src_shackleton_south", kind: "archive", title: "Ernest Shackleton, South (1919, Project Gutenberg)", url: "https://www.gutenberg.org/cache/epub/5199/pg5199-images.html" },
+    ],
     rows: {
       // Led the 1914-1917 Imperial Trans-Antarctic Expedition, keeping all 28 crew members alive for nearly two years after their ship Endurance was crushed by pack ice — one of the most extensively documented leadership case studies in exploration history, corroborated by multiple crew members' own diaries.
       leadership_drive: [94, 0.85, "d", "A"],
@@ -303,7 +324,8 @@ const seeds: PersonSeed[] = [
       licenseUrl: "https://commons.wikimedia.org/wiki/File:Frederick_Douglass_(circa_1879).jpg",
       attribution: "George Kendall Warren, circa 1879, US National Archives (NAID 558770), Public Domain",
     },
-    sources: [{ id: "src_douglass_wikipedia", kind: "wikipedia", title: "Frederick Douglass", url: "https://en.wikipedia.org/wiki/Frederick_Douglass" }, { id: "src_douglass_narrative", kind: "archive", title: "Frederick Douglass, Narrative of the Life of Frederick Douglass, an American Slave (1845)" }, { id: "src_douglass_blight", kind: "biography", title: "David Blight, Frederick Douglass: Prophet of Freedom (2018)" }],
+    sources: [{ id: "src_douglass_wikipedia", kind: "wikipedia", title: "Frederick Douglass", url: "https://en.wikipedia.org/wiki/Frederick_Douglass" },
+      { id: "src_douglass_bondage", kind: "archive", title: "Frederick Douglass, My Bondage and My Freedom (1855, Project Gutenberg)", url: "https://www.gutenberg.org/cache/epub/202/pg202-images.html" }, { id: "src_douglass_narrative", kind: "archive", title: "Frederick Douglass, Narrative of the Life of Frederick Douglass, an American Slave (1845)" }, { id: "src_douglass_blight", kind: "biography", title: "David Blight, Frederick Douglass: Prophet of Freedom (2018)" }, { id: "src_douglass_nps_bio", kind: "archive", title: "Frederick Douglass (US National Park Service)", url: "https://www.nps.gov/frdo/learn/historyculture/frederickdouglass.htm" }],
     rows: {
       // Documented in his own narrative: taught himself to read as an enslaved child by trading bread for reading lessons from poor white children and by studying discarded newspapers, in direct defiance of laws prohibiting it.
       curiosity: [88, 0.78, "d", "A"],
@@ -387,7 +409,14 @@ const seeds: PersonSeed[] = [
       licenseUrl: "https://commons.wikimedia.org/wiki/File:Justus_Sustermans_-_Portrait_of_Galileo_Galilei,_1636.jpg",
       attribution: "Painted by Justus Sustermans, 1636, National Maritime Museum, Greenwich, Public Domain",
     },
-    sources: [{ id: "src_galileo_wikipedia", kind: "wikipedia", title: "Galileo Galilei", url: "https://en.wikipedia.org/wiki/Galileo_Galilei" }, { id: "src_galileo_drake", kind: "biography", title: "Stillman Drake, Galileo at Work: His Scientific Biography (1978)" }],
+    sources: [
+      { id: "src_galileo_wikipedia", kind: "wikipedia", title: "Galileo Galilei", url: "https://en.wikipedia.org/wiki/Galileo_Galilei" },
+      { id: "src_galileo_ebsco_dialogue", kind: "institution", title: "EBSCO Research Starters — Galileo's Dialogue Concerning the Two Chief World Systems", url: "https://www.ebsco.com/research-starters/astronomy-and-astrophysics/galileos-dialogue-concerning-two-chief-world-systems/" }, { id: "src_galileo_drake", kind: "biography", title: "Stillman Drake, Galileo at Work: His Scientific Biography (1978)" },
+      { id: "src_galileo_oxford_nuncius", kind: "institution", title: "University of Oxford, Cabinet — Sidereus Nuncius, 1610", url: "https://www.cabinet.ox.ac.uk/node/6002" },
+      { id: "src_galileo_sep", kind: "institution", title: "Stanford Encyclopedia of Philosophy — Galileo Galilei", url: "https://plato.stanford.edu/entries/galileo/" },
+      { id: "src_galileo_jhup_two_sciences", kind: "institution", title: "Johns Hopkins University Press — Reading Galileo: Scribal Technologies and the Two New Sciences", url: "https://www.press.jhu.edu/books/title/11633/reading-galileo" },
+      { id: "src_galileo_sidereal_messenger", kind: "archive", title: "Galileo Galilei, The Sidereal Messenger (1610, trans. E. S. Carlos, Project Gutenberg)", url: "https://www.gutenberg.org/cache/epub/46036/pg46036-images.html" },
+    ],
     rows: {
       // On hearing secondhand reports of a Dutch spyglass, built and improved his own within months and immediately turned it skyward rather than only toward the terrestrial/military uses it was marketed for — documented, specific instance.
       curiosity: [88, 0.75, "d", "A"],
@@ -483,7 +512,8 @@ const seeds: PersonSeed[] = [
       licenseUrl: "https://commons.wikimedia.org/wiki/File:Hildegard_von_Bingen.jpg",
       attribution: "Illumination from the Rupertsberg Codex of the Liber Scivias, c. 1175 — a traditional depiction, not a lifetime likeness, showing Hildegard receiving a vision and dictating to her scribe Volmar, Public Domain",
     },
-    sources: [{ id: "src_hildegard_wikipedia", kind: "wikipedia", title: "Hildegard of Bingen", url: "https://en.wikipedia.org/wiki/Hildegard_of_Bingen" }, { id: "src_hildegard_correspondence", kind: "archive", title: "The Letters of Hildegard of Bingen (surviving correspondence with popes, emperors, and bishops)" }, { id: "src_hildegard_worldhistory", kind: "institution", title: "World History Encyclopedia — Hildegard of Bingen" }],
+    sources: [{ id: "src_hildegard_wikipedia", kind: "wikipedia", title: "Hildegard of Bingen", url: "https://en.wikipedia.org/wiki/Hildegard_of_Bingen" },
+      { id: "src_hildegard_stanford_text", kind: "institution", title: "Stanford University — Hildegard of Bingen: life and works", url: "https://bartholomew.stanford.edu/authors/hildegardtext.html" }, { id: "src_hildegard_correspondence", kind: "archive", title: "The Letters of Hildegard of Bingen (surviving correspondence with popes, emperors, and bishops)" }, { id: "src_hildegard_worldhistory", kind: "institution", title: "World History Encyclopedia — Hildegard of Bingen" }],
     rows: {
       // Authored Physica and Causae et Curae, systematic surviving texts cataloguing plants, animals, stones, and their medicinal uses — the works themselves are the direct documented evidence.
       curiosity: [78, 0.6, "d", "A"],
@@ -589,7 +619,12 @@ const seeds: PersonSeed[] = [
       licenseUrl: "https://commons.wikimedia.org/wiki/File:Avicenna_Bust,_left_profile_(cropped).jpg",
       attribution: "U.S. National Library of Medicine — painted profile portrait, colorized halftone reproduction dated 1952 (not a lifetime likeness)",
     },
-    sources: [{ id: "src_ibnsina_wikipedia", kind: "wikipedia", title: "Avicenna", url: "https://en.wikipedia.org/wiki/Avicenna" }, { id: "src_ibnsina_autobiography", kind: "archive", title: "Ibn Sina's autobiography (dictated to his student al-Juzjani)" }, { id: "src_ibnsina_sep", kind: "institution", title: "Stanford Encyclopedia of Philosophy — Ibn Sina" }],
+    sources: [
+      { id: "src_ibnsina_wikipedia", kind: "wikipedia", title: "Avicenna", url: "https://en.wikipedia.org/wiki/Avicenna" }, { id: "src_ibnsina_autobiography", kind: "archive", title: "Ibn Sina's autobiography (dictated to his student al-Juzjani)" }, { id: "src_ibnsina_sep", kind: "institution", title: "Stanford Encyclopedia of Philosophy — Ibn Sina" },
+      { id: "src_ibnsina_mactutor", kind: "institution", title: "MacTutor, University of St Andrews — Avicenna (Ibn Sina)", url: "https://mathshistory.st-andrews.ac.uk/Biographies/Avicenna/" },
+      { id: "src_ibnsina_sep_web", kind: "institution", title: "Stanford Encyclopedia of Philosophy — Ibn Sina (online entry)", url: "https://plato.stanford.edu/entries/ibn-sina/" },
+      { id: "src_ibnsina_iep", kind: "institution", title: "Avicenna (Internet Encyclopedia of Philosophy)", url: "https://iep.utm.edu/avicenna" },
+    ],
     rows: {
       // His own dictated autobiography describes mastering logic, physics, mathematics, and medicine in sequence as a teenager, unprompted, before beginning formal study of Aristotelian metaphysics — a self-reported but historically treated-as-reliable primary account; medieval sourcing caps confidence.
       curiosity: [82, 0.62, "s", "A"],
@@ -650,7 +685,10 @@ const seeds: PersonSeed[] = [
     tagIds: ["polymath", "systematic_thinker", "prolific"],
     archetypeIds: ["scientific_explorer", "scholarly_specialist"],
     externalIdentity: { wikidataId: "Q935" },
-    sources: [{ id: "src_newton_wikipedia", kind: "wikipedia", title: "Isaac Newton", url: "https://en.wikipedia.org/wiki/Isaac_Newton" }, { id: "src_newton_westfall", kind: "biography", title: "Richard S. Westfall, Never at Rest: A Biography of Isaac Newton (1980)" }, { id: "src_newton_royalsociety", kind: "institution", title: "The Royal Society — Isaac Newton biography" }],
+    sources: [
+      { id: "src_newton_wikipedia", kind: "wikipedia", title: "Isaac Newton", url: "https://en.wikipedia.org/wiki/Isaac_Newton" }, { id: "src_newton_westfall", kind: "biography", title: "Richard S. Westfall, Never at Rest: A Biography of Isaac Newton (1980)" }, { id: "src_newton_royalsociety", kind: "institution", title: "The Royal Society — Isaac Newton biography" },
+      { id: "src_newton_principia_book3", kind: "archive", title: "Isaac Newton, The Mathematical Principles of Natural Philosophy, Book III, Proposition IV (trans. Andrew Motte, 1846 edition, Wikisource)", url: "https://en.wikisource.org/wiki/The_Mathematical_Principles_of_Natural_Philosophy_(1846)/BookIII-Prop1" },
+    ],
     // Verified 2026-08 via a direct fetch of the Commons file page: Godfrey
     // Kneller, 1702, National Portrait Gallery London (NPG 2881). Public
     // domain (artist died 1723).
@@ -835,7 +873,7 @@ const seeds: PersonSeed[] = [
       licenseUrl: "https://commons.wikimedia.org/wiki/File:Martin_Luther_King_Jr_NYWTS.jpg",
       attribution: "Dick DeMarsico, 1964 — Library of Congress, New York World-Telegram & Sun Collection",
     },
-    sources: [{ id: "src_mlk_wikipedia", kind: "wikipedia", title: "Martin Luther King Jr.", url: "https://en.wikipedia.org/wiki/Martin_Luther_King_Jr." }, { id: "src_mlk_institute", kind: "institution", title: "The Martin Luther King, Jr. Research and Education Institute, Stanford University" }, { id: "src_mlk_branch", kind: "biography", title: "Taylor Branch, Parting the Waters: America in the King Years 1954-63 (1988)" }],
+    sources: [{ id: "src_mlk_wikipedia", kind: "wikipedia", title: "Martin Luther King Jr.", url: "https://en.wikipedia.org/wiki/Martin_Luther_King_Jr." }, { id: "src_mlk_institute", kind: "institution", title: "The Martin Luther King, Jr. Research and Education Institute, Stanford University" }, { id: "src_mlk_branch", kind: "biography", title: "Taylor Branch, Parting the Waters: America in the King Years 1954-63 (1988)" }, { id: "src_mlk_stanford_nonviolence", kind: "institution", title: "Nonviolence (Martin Luther King, Jr. Research and Education Institute, Stanford)", url: "https://kinginstitute.stanford.edu/encyclopedia/nonviolence" }],
     rows: {
       // The 1963 'I Have a Dream' address and sustained public oratory across a 13-year public career are among the most extensively documented rhetorical achievements of the 20th century, corroborated across independent archives.
       persuasiveness: [94, 0.82, "d", "A"],
@@ -924,7 +962,9 @@ const seeds: PersonSeed[] = [
       licenseUrl: "https://commons.wikimedia.org/wiki/File:Rabindranath_Tagore_in_1909.jpg",
       attribution: "Generalstabens litografiska anstalt, 1909, published in Les Prix Nobel 1913 (1914), Public Domain",
     },
-    sources: [{ id: "src_tagore_wikipedia", kind: "wikipedia", title: "Rabindranath Tagore", url: "https://en.wikipedia.org/wiki/Rabindranath_Tagore" }, { id: "src_tagore_nobel", kind: "award_body", title: "The Nobel Prize — Rabindranath Tagore, Literature 1913" }],
+    sources: [{ id: "src_tagore_wikipedia", kind: "wikipedia", title: "Rabindranath Tagore", url: "https://en.wikipedia.org/wiki/Rabindranath_Tagore" },
+      { id: "src_tagore_nobel_bio", kind: "award_body", title: "The Nobel Prize — Rabindranath Tagore, biographical", url: "https://www.nobelprize.org/prizes/literature/1913/tagore/biographical/" },
+      { id: "src_tagore_artic", kind: "institution", title: "Art Institute of Chicago — The Last Harvest: Paintings of Rabindranath Tagore, early works", url: "https://archive.artic.edu/tagore/early-works" }, { id: "src_tagore_nobel", kind: "award_body", title: "The Nobel Prize — Rabindranath Tagore, Literature 1913" }],
     rows: {
       // Produced thousands of poems and songs, novels, plays, and (later in life) paintings — the 1913 Nobel Prize in Literature for Gitanjali is a documented, independently-verified recognition of a specific body of original work.
       creative_originality: [90, 0.78, "d", "A"],
@@ -1007,7 +1047,11 @@ const seeds: PersonSeed[] = [
       attribution: "Carlo Crivelli, Saint Thomas Aquinas, 1476, National Gallery, London (NG788.9) — a later idealized/devotional depiction, painted approximately two centuries after Aquinas's death, not a lifetime likeness",
       kind: "historical_depiction",
     },
-    sources: [{ id: "src_aquinas_wikipedia", kind: "wikipedia", title: "Thomas Aquinas", url: "https://en.wikipedia.org/wiki/Thomas_Aquinas" }, { id: "src_aquinas_sep", kind: "institution", title: "Stanford Encyclopedia of Philosophy — Thomas Aquinas" }],
+    sources: [
+      { id: "src_aquinas_wikipedia", kind: "wikipedia", title: "Thomas Aquinas", url: "https://en.wikipedia.org/wiki/Thomas_Aquinas" },
+      { id: "src_aquinas_summa_text", kind: "archive", title: "Thomas Aquinas, Summa Theologiae I, question 2 (New Advent)", url: "https://www.newadvent.org/summa/1002.htm" }, { id: "src_aquinas_sep", kind: "institution", title: "Stanford Encyclopedia of Philosophy — Thomas Aquinas" },
+      { id: "src_aquinas_sep_web", kind: "institution", title: "Stanford Encyclopedia of Philosophy — Thomas Aquinas (online entry)", url: "https://plato.stanford.edu/entries/aquinas/" },
+    ],
     rows: {
       // The Summa Theologica's question-objection-response structure, applied across thousands of individual articles, is directly documented in the surviving text's own organization — a specific, sustained methodology, not a single instance.
       analytical_rigor: [92, 0.8, "d", "A"],
@@ -1156,7 +1200,8 @@ const seeds: PersonSeed[] = [
     tagIds: ["sustained_excellence", "independent", "self_taught"],
     archetypeIds: ["creative_creator", "social_influencer"],
     externalIdentity: { wikidataId: "Q1110560" },
-    sources: [{ id: "src_ummkulthum_wikipedia", kind: "wikipedia", title: "Umm Kulthum", url: "https://en.wikipedia.org/wiki/Umm_Kulthum" }, { id: "src_ummkulthum_britannica", kind: "institution", title: "Encyclopaedia Britannica — Umm Kulthum" }],
+    sources: [{ id: "src_ummkulthum_wikipedia", kind: "wikipedia", title: "Umm Kulthum", url: "https://en.wikipedia.org/wiki/Umm_Kulthum" },
+      { id: "src_ummkulthum_harvard_magazine", kind: "press", title: "Harvard Magazine — Umm Kulthum Ibrahim, by Virginia Danielson (1997)", url: "https://www.harvardmagazine.com/1997/07/umm-kulthum-ibrahim" }, { id: "src_ummkulthum_britannica", kind: "institution", title: "Encyclopaedia Britannica — Umm Kulthum" }],
     rows: {
       // Documented rigorous vocal training from childhood (initially disguised as a boy to perform religious recitations, per multiple biographical accounts), continuing to refine technique across a roughly 50-year performing career.
       mastery_orientation: [92, 0.78, "d", "A"],
@@ -1242,7 +1287,9 @@ const seeds: PersonSeed[] = [
       licenseUrl: "https://commons.wikimedia.org/wiki/File:Vincent_van_Gogh_-_Self-Portrait_-_Google_Art_Project.jpg",
       attribution: "Vincent van Gogh, self-portrait, 1889, Musée d'Orsay, Paris, Public Domain",
     },
-    sources: [{ id: "src_vangogh_wikipedia", kind: "wikipedia", title: "Vincent van Gogh", url: "https://en.wikipedia.org/wiki/Vincent_van_Gogh" }, { id: "src_vangogh_letters", kind: "archive", title: "Van Gogh Museum — Vincent van Gogh: The Letters (complete surviving correspondence)" }, { id: "src_vangogh_naifeh", kind: "biography", title: "Steven Naifeh and Gregory White Smith, Van Gogh: The Life (2011)" }, { id: "src_vangogh_museum_death", kind: "institution", title: "Van Gogh Museum — Vincent's Death", url: "https://www.vangoghmuseum.nl/en/art-and-stories/stories/all-stories/vincents-death" }, { id: "src_vangogh_death_wiki", kind: "wikipedia", title: "Death of Vincent van Gogh", url: "https://en.wikipedia.org/wiki/Death_of_Vincent_van_Gogh" }],
+    sources: [{ id: "src_vangogh_wikipedia", kind: "wikipedia", title: "Vincent van Gogh", url: "https://en.wikipedia.org/wiki/Vincent_van_Gogh" },
+      { id: "src_vangogh_museum_search", kind: "institution", title: "Van Gogh Museum — Vincent van Gogh's Search for His Purpose in Life: 1873–1881", url: "https://www.vangoghmuseum.nl/en/art-and-stories/vincents-life-1853-1890/looking-for-a-direction" },
+      { id: "src_vangogh_museum_first_steps", kind: "institution", title: "Van Gogh Museum — First Steps as an Artist", url: "https://www.vangoghmuseum.nl/en/art-and-stories/vincents-life-1853-1890/first-steps-as-an-artist" }, { id: "src_vangogh_letters", kind: "archive", title: "Van Gogh Museum — Vincent van Gogh: The Letters (complete surviving correspondence)" }, { id: "src_vangogh_naifeh", kind: "biography", title: "Steven Naifeh and Gregory White Smith, Van Gogh: The Life (2011)" }, { id: "src_vangogh_museum_death", kind: "institution", title: "Van Gogh Museum — Vincent's Death", url: "https://www.vangoghmuseum.nl/en/art-and-stories/stories/all-stories/vincents-death" }, { id: "src_vangogh_death_wiki", kind: "wikipedia", title: "Death of Vincent van Gogh", url: "https://en.wikipedia.org/wiki/Death_of_Vincent_van_Gogh" }, { id: "src_vangogh_museum_south", kind: "archive", title: "South of France, 1888-1889 (Van Gogh Museum)", url: "https://www.vangoghmuseum.nl/en/art-and-stories/vincents-life-1853-1890/south-of-france" }],
     rows: {
       // Nearly 900 surviving letters, mostly to his brother Theo, directly document his deliberate reasoning about color relationships, composition, and technique alongside a body of over 2,000 surviving works — an unusually direct, first-person documentary record.
       aesthetic_sensitivity: [94, 0.85, "d", "A"],
@@ -1328,7 +1375,16 @@ const seeds: PersonSeed[] = [
       licenseUrl: "https://commons.wikimedia.org/wiki/File:Wilbur_Wright-crop.jpg",
       attribution: "Library of Congress, Prints and Photographs Division, 1905, Public Domain",
     },
-    sources: [{ id: "src_wright_wikipedia", kind: "wikipedia", title: "Wilbur Wright", url: "https://en.wikipedia.org/wiki/Wilbur_Wright" }, { id: "src_wright_mccullough", kind: "biography", title: "David McCullough, The Wright Brothers (2015)" }],
+    sources: [
+      { id: "src_wright_wikipedia", kind: "wikipedia", title: "Wilbur Wright", url: "https://en.wikipedia.org/wiki/Wilbur_Wright" }, { id: "src_wright_mccullough", kind: "biography", title: "David McCullough, The Wright Brothers (2015)" },
+      { id: "src_wright_early_history", kind: "archive", title: "Orville and Wilbur Wright, The Early History of the Airplane (Project Gutenberg)", url: "https://gutenberg.org/cache/epub/25420/pg25420-images.html" },
+      { id: "src_wright_flyer3_wikipedia", kind: "wikipedia", title: "Wright Flyer III", url: "https://en.wikipedia.org/wiki/Wright_Flyer_III" },
+      { id: "src_wright_nps_huffman", kind: "institution", title: "US National Park Service — Huffman Prairie Flying Field", url: "https://www.nps.gov/daav/learn/historyculture/huffman-prairie-flying-field.htm" },
+      { id: "src_wright_nasm_lemans", kind: "institution", title: "Smithsonian National Air and Space Museum — On This Day: Wilbur Wright Flies in Europe", url: "https://airandspace.si.edu/stories/editorial/day-wilbur-wright-flies-europe" },
+      { id: "src_wright_henry_ford", kind: "institution", title: "The Henry Ford — The Wrights: Wowing the World", url: "https://www.thehenryford.org/collections/explore/sets/detail/the-wrights-wowing-the-world" },
+      { id: "src_wright_centennial_1908", kind: "institution", title: "US Centennial of Flight Commission — Chronology, 1908", url: "https://www.centennialofflight.net/chrono/1908.htm" },
+      { id: "src_wright_brothers_wikipedia", kind: "wikipedia", title: "Wright brothers", url: "https://en.wikipedia.org/wiki/Wright_brothers" },
+    ],
     rows: {
       // Identified specific, quantified errors in Otto Lilienthal's previously-published aerodynamic lift tables through their own systematic testing, and corrected them — documented via the brothers' own technical notes and correspondence.
       analytical_rigor: [84, 0.7, "d", "A"],

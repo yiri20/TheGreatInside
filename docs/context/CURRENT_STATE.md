@@ -5,18 +5,23 @@ figures here. Re-run the tool if a task depends on an exact number. Overwrite
 values in this file; do not append session notes (history goes to
 `docs/archive/` or `docs/checkpoints/`).
 
-Last verified: **2026-12-23**, on `main` at `1c431ee`.
+Last verified: **2026-12-27**, at the release of RC1 (PR #107).
 
 ## Production
 
 - `main` is production. Vercel deploys it automatically to
   `https://thegreatinside.com`.
-- Latest checked app release: launch readiness (PR #105, merge `1c431ee`;
-  `docs/checkpoints/launch-readiness.md`). Before it: anonymous daily counts
-  (PR #104) and UX Phase 1 and the match-first Results order (PRs #101, #103;
-  `docs/checkpoints/ux-phase-1.md`). Latest roster: Roster74 (PR #91, `139cbed`).
-- Content and beta readiness (Phase 3B) is on `fix/content-beta-readiness`, not
-  merged (`docs/checkpoints/content-beta-readiness.md`).
+- Latest app release: **Release Candidate 1** (PR #107, 2026-12-27): new Landing page,
+  story-led Results, sharing pictures, growth themes, Deep Inside sample and own report
+  (`docs/checkpoints/release-candidate-1.md`; live checks in reports issue 22). To go
+  back: promote `800d70a` in Vercel and leave migration 0006 in place.
+  Before it: content and beta readiness (PR #106, `800d70a`). Latest roster:
+  Roster74 (PR #91, `139cbed`).
+- Beta: set up on 2026-12-24, then paused by the owner until the enhancement
+  roadmap is done; no invitations sent (`docs/checkpoints/beta-round-1.md`).
+- **RC1 went out without the owner's hand checks** (their decision, 2026-12-27). Real
+  phones, Safari, real screen readers, printing and native Korean reading are
+  unverified; the list is in `docs/checkpoints/release-candidate-1.md`.
 - **Standing merge blocker: none.** (The former one, mobile quiz Likert
   wrapping, is fixed and guarded by `e2e/quizLikert.spec.ts`.)
 
@@ -62,20 +67,24 @@ Owner's decisions:
 - Held candidates and unpublished complexity notes are listed in each
   `docs/checkpoints/rosterNN.md`.
 - **Measurement**: the site keeps anonymous daily totals
-  (`docs/reference/anonymous-counts.md`). First reading after four weeks or 100
+  (`docs/reference/anonymous-counts.md`): 27 actions since RC1. Landing and Results
+  changed on 2026-12-27, so days before and after are not one series. First reading after four weeks or 100
   quiz starts, whichever is later. Vercel Web Analytics (PRs #27, #48) was
   closed unmerged by owner decision.
-- Vercel Deployment Storage read 7.71 of 10 GB on 2026-12-23, before later
-  builds of about 0.62 GB each.
+- **Decided 2026-12-26**: Deep Inside stays free during the beta; no new moments about
+  living people; Greatness Potential is shown as Profile Pattern Index / 성향 패턴 지표.
+- Vercel Deployment Storage read 3.05 of 10 GB on 2026-12-27, before RC1's last two builds. Each build adds about
+  0.62 GB; do not push above 8.5 GB.
 
 Known debt and limits:
 
 - One dead source link has no known copy (Pablo Neruda, ASK Rare Books).
-- Safari and a real sign-in, save and delete have not been tested.
+- Safari and a real sign-in, save and delete have not been tested. Android was
+  checked only on a virtual phone (`docs/checkpoints/beta-round-1.md`).
 - No Oceania region value exists, which blocks Oceania nationals.
 - Results' match explorer does not keep filters in the URL.
-- The Directory's full list takes longer to finish redrawing than before
-  batching (about 1.1-1.7 s against 0.2-0.4 s at 4x CPU, by PR #94's measure).
+- Compare's person search ignores text typed before the page is ready, until the next letter.
+- The Directory's full list redraws more slowly since batching (PR #94).
 - No real screen reader or physical phone has been used.
 - Smaller production gaps: `docs/checkpoints/production.md`.
 
@@ -123,28 +132,19 @@ its scores are in production.
 
 ## Test baseline
 
-2026-12-23, on `fix/content-beta-readiness`:
+2026-12-27, RC1 (PR #107):
 
-- `tsc --noEmit` clean; Vitest **11,638 / 11,638** (114 files).
-- `next build --webpack` clean, 2,047 static pages.
-- Playwright **1,127 / 1,127** in three shards of 3 workers. With the default 11 workers,
-  three quiz-completion tests in `interestAreaMatching.spec.ts` time out on this
-  machine, on unchanged `main` too.
+- `tsc --noEmit` clean; Vitest **11,683 / 11,683** (120 files); build clean, 2,095 pages.
+- Playwright, Chromium, three shards of 3 workers: 1,178 / 1,178. Firefox 229 / 229,
+  WebKit 228 / 228 (`playwright.browsers.config.ts`).
 
 What to run for which change: [`TESTING.md`](TESTING.md).
 
-## Next checkpoint
-
-The 1,000-person scale checkpoint is done
-(`docs/checkpoints/1000-person-performance.md`, **EXPANSION_GREEN**). Its first
-two follow-ups, performance/accessibility and the matching-pool diagnostic, are
-done. The portrait-rights points above remain, before any monetization. No further
-expansion is scheduled. UX Phase 1 left a short list of owner's decisions and
-untested areas in `docs/checkpoints/ux-phase-1.md`.
+The portrait-rights points above remain, before any monetization. No further expansion is
+scheduled. Owner's decisions from UX Phase 1: `docs/checkpoints/ux-phase-1.md`.
 
 ## History
 
-Everything this file used to hold, including per-roster notes, older branch
-rows, the old Product section and earlier test baselines:
+Everything this file used to hold:
 [`current-state-history-through-2026-12.md`](../archive/current-state-history-through-2026-12.md).
 Open it only for a named historical question.

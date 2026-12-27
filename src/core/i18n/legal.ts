@@ -42,7 +42,7 @@ const CONTACT_EMAIL = "thegreatinside.web@gmail.com";
 export const PRIVACY_POLICY: Record<"en-US" | "ko-KR", LegalDocument> = {
   "en-US": {
     title: "Privacy Policy",
-    lastUpdated: "Last updated: December 24, 2026",
+    lastUpdated: "Last updated: December 26, 2026",
     intro: [
       `The Great Inside ("the site," "we," "us") is a small, independent project that lets you take a quiz and compare your answers to historical and contemporary people using a deterministic algorithm — no AI generates your results. This page explains, in plain language, what information the site actually collects, stores, and shares, based on how the product works today.`,
       `Questions about this policy, or a request about your data: ${CONTACT_EMAIL}`,
@@ -73,7 +73,7 @@ export const PRIVACY_POLICY: Record<"en-US" | "ko-KR", LegalDocument> = {
       {
         heading: "Anonymous usage counts",
         paragraphs: [
-          "To learn where the site is confusing, we count a few actions: the kind of page a visit starts on; opening, starting, continuing and finishing the quiz, and reaching each of its sections; using the areas of the results page, its explorer, and the profiles and comparisons opened from it; pressing a share button; and going on to the quiz from a result someone shared. We also count visits from a browser that already holds a result. Each action adds one to a total for that day, split only by language and by whether the browser window is phone-width or wider. We look at the width of the window, not at which device you use.",
+          "To learn where the site is confusing, we count a few actions: the kind of page a visit starts on; opening, starting, continuing and finishing the quiz, and reaching each of its sections; using the areas of the results page, its explorer, and the profiles and comparisons opened from it; pressing a share button; going on to the quiz from a result someone shared; making, saving or sharing a picture of your result; opening a growth theme; and opening or printing your own Deep Inside report. We do not count which theme you opened or what your report said. We also count visits from a browser that already holds a result. Each action adds one to a total for that day, split only by language and by whether the browser window is phone-width or wider. We look at the width of the window, not at which device you use.",
           "These counts do not include your answers, your result or its link, who you matched with or looked at, your IP address, or anything else that identifies you. For usage counting, the daily totals are all we keep; they are stored in our own database and are not shared with anyone. If your browser sends a Global Privacy Control or Do Not Track signal, we count nothing. This section is only about counting: what your browser holds, what a results link contains and what is saved when you sign in are described in the other sections.",
         ],
       },
@@ -89,7 +89,7 @@ export const PRIVACY_POLICY: Record<"en-US" | "ko-KR", LegalDocument> = {
         paragraphs: [
           "The Great Inside uses a small number of cookies and browser-storage entries, none for advertising or cross-site tracking:",
           "A cookie remembering your language preference (English or Korean), kept for about a year. A short-lived cookie (a few minutes) used only during the Google sign-in process, holding the address of the page you were on so you can return to it afterward. If you sign in, Supabase sets its own session cookies to keep you signed in between visits, governed by Supabase's standard authentication behavior.",
-          "A few browser-storage entries (not cookies) hold your in-progress quiz answers, the token of the last result you viewed, and a short list of results you've completed in this browser, which are saved to your account if you sign in afterward. Unfinished answers stay on your device. A result token leaves your device when you open a results or comparison page, because it is part of the page address, or when the result is saved to your account.",
+          "A few browser-storage entries (not cookies) hold your in-progress quiz answers, the token of the last result you viewed, and a short list of results you've completed in this browser, which are saved to your account if you sign in afterward. Unfinished answers stay on your device. A result token leaves your device when you open a results or comparison page, because it is part of the page address; when you open your own Deep Inside report, which our server builds from it and does not store; or when the result is saved to your account.",
         ],
       },
       {
@@ -125,7 +125,7 @@ export const PRIVACY_POLICY: Record<"en-US" | "ko-KR", LegalDocument> = {
   },
   "ko-KR": {
     title: "개인정보처리방침",
-    lastUpdated: "최종 업데이트: 2026년 12월 24일",
+    lastUpdated: "최종 업데이트: 2026년 12월 26일",
     intro: [
       `The Great Inside("이 사이트", "저희")는 설문에 답하면 결정론적 알고리즘으로 여러분의 답변을 역사 속 인물 및 동시대 인물들과 비교해 주는 작은 독립 프로젝트입니다. 결과를 만드는 과정에는 AI가 사용되지 않습니다. 이 페이지는 현재 서비스가 실제로 어떤 정보를 수집·저장·공유하는지 쉬운 말로 설명합니다.`,
       `이 방침에 대한 문의나 개인정보 관련 요청: ${CONTACT_EMAIL}`,
@@ -156,7 +156,7 @@ export const PRIVACY_POLICY: Record<"en-US" | "ko-KR", LegalDocument> = {
       {
         heading: "익명 이용 집계",
         paragraphs: [
-          "사이트의 어느 부분이 불편한지 알기 위해 몇 가지 행동의 횟수를 셉니다. 방문이 시작된 페이지의 유형, 설문을 열거나 시작하거나 이어서 하거나 완료한 횟수와 각 섹션에 도달한 횟수, 결과 페이지의 각 영역과 탐색 기능의 사용, 결과 페이지에서 연 프로필과 비교, 공유 버튼 누르기, 그리고 다른 사람이 공유한 결과를 보고 설문으로 이동한 횟수입니다. 이전 결과가 남아 있는 브라우저로 다시 방문한 횟수도 셉니다. 각 행동은 그날의 합계에 1을 더할 뿐이며, 합계는 언어와 브라우저 창의 너비(휴대전화 너비 또는 그보다 넓은 너비)로만 나뉩니다. 창의 너비만 확인하며 어떤 기기인지는 확인하지 않습니다.",
+          "사이트의 어느 부분이 불편한지 알기 위해 몇 가지 행동의 횟수를 셉니다. 방문이 시작된 페이지의 유형, 설문을 열거나 시작하거나 이어서 하거나 완료한 횟수와 각 섹션에 도달한 횟수, 결과 페이지의 각 영역과 탐색 기능의 사용, 결과 페이지에서 연 프로필과 비교, 공유 버튼 누르기, 다른 사람이 공유한 결과를 보고 설문으로 이동하기, 결과 이미지를 만들거나 저장하거나 공유하기, 성장 주제 열기, 내 Deep Inside 보고서를 열거나 인쇄한 횟수입니다. 어떤 주제를 열었는지, 보고서에 어떤 내용이 있었는지는 세지 않습니다. 이전 결과가 남아 있는 브라우저로 다시 방문한 횟수도 셉니다. 각 행동은 그날의 합계에 1을 더할 뿐이며, 합계는 언어와 브라우저 창의 너비(휴대전화 너비 또는 그보다 넓은 너비)로만 나뉩니다. 창의 너비만 확인하며 어떤 기기인지는 확인하지 않습니다.",
           "이 집계에는 답변, 결과와 결과 링크, 매칭되거나 살펴본 인물, IP 주소, 그 밖에 본인을 식별할 수 있는 정보가 포함되지 않습니다. 이용 집계를 위해 보관하는 것은 일별 합계뿐이며, 자체 데이터베이스에 보관하고 누구와도 공유하지 않습니다. 브라우저가 Global Privacy Control 또는 Do Not Track 신호를 보내면 아무것도 세지 않습니다. 이 항목은 집계에 관한 설명입니다. 브라우저에 남는 정보, 결과 링크에 담기는 정보, 로그인했을 때 저장되는 정보는 다른 항목에서 설명합니다.",
         ],
       },
@@ -172,7 +172,7 @@ export const PRIVACY_POLICY: Record<"en-US" | "ko-KR", LegalDocument> = {
         paragraphs: [
           "The Great Inside는 소수의 쿠키와 브라우저 저장 항목을 사용하며, 광고나 사이트 간 추적 목적은 전혀 없습니다:",
           "언어 설정(한국어/영어)을 약 1년간 기억하는 쿠키. Google 로그인 과정에서만 사용되는 짧은 수명(몇 분)의 쿠키로, 로그인 후 원래 페이지로 돌아갈 수 있도록 보고 있던 페이지의 주소를 담습니다. 로그인하면 Supabase가 자체 세션 쿠키를 설정해 방문 사이에 로그인 상태를 유지합니다 — 이는 Supabase의 표준 인증 방식을 따릅니다.",
-          "몇 가지 브라우저 저장 항목(쿠키 아님)은 진행 중인 설문 답변, 마지막으로 본 결과의 토큰, 이 브라우저에서 완료한 결과의 짧은 목록(이후 로그인하면 계정에 저장됨)을 담고 있습니다. 완료하지 않은 답변은 기기에만 남아 있습니다. 결과 토큰은 결과 페이지나 비교 페이지를 열 때(페이지 주소에 포함되어 있으므로), 또는 결과가 계정에 저장될 때 기기 밖으로 전송됩니다.",
+          "몇 가지 브라우저 저장 항목(쿠키 아님)은 진행 중인 설문 답변, 마지막으로 본 결과의 토큰, 이 브라우저에서 완료한 결과의 짧은 목록(이후 로그인하면 계정에 저장됨)을 담고 있습니다. 완료하지 않은 답변은 기기에만 남아 있습니다. 결과 토큰은 결과 페이지나 비교 페이지를 열 때(페이지 주소에 포함되어 있으므로), 내 Deep Inside 보고서를 열 때(저희 서버가 토큰으로 보고서를 만들며 저장하지 않습니다), 또는 결과가 계정에 저장될 때 기기 밖으로 전송됩니다.",
         ],
       },
       {
@@ -209,7 +209,7 @@ export const PRIVACY_POLICY: Record<"en-US" | "ko-KR", LegalDocument> = {
 export const TERMS_OF_SERVICE: Record<"en-US" | "ko-KR", LegalDocument> = {
   "en-US": {
     title: "Terms of Service",
-    lastUpdated: "Last updated: December 23, 2026",
+    lastUpdated: "Last updated: December 26, 2026",
     intro: [
       "By using The Great Inside, you agree to these terms. If you don't agree, please don't use the site.",
     ],
@@ -217,7 +217,7 @@ export const TERMS_OF_SERVICE: Record<"en-US" | "ko-KR", LegalDocument> = {
       {
         heading: "What The Great Inside is",
         paragraphs: [
-          `The Great Inside is an entertainment and self-reflection tool. You answer a quiz, and a deterministic algorithm — no generative AI in this path — compares your answers to a curated set of historical and contemporary people, producing a "Greatness Potential" score, trait comparisons, and match suggestions.`,
+          `The Great Inside is an entertainment and self-reflection tool. You answer a quiz, and a deterministic algorithm — no generative AI in this path — compares your answers to a curated set of historical and contemporary people, producing a "Profile Pattern Index", trait comparisons, and match suggestions.`,
         ],
       },
       {
@@ -288,13 +288,13 @@ export const TERMS_OF_SERVICE: Record<"en-US" | "ko-KR", LegalDocument> = {
   },
   "ko-KR": {
     title: "이용약관",
-    lastUpdated: "최종 업데이트: 2026년 12월 23일",
+    lastUpdated: "최종 업데이트: 2026년 12월 26일",
     intro: ["The Great Inside를 이용하시면 이 약관에 동의하는 것으로 간주됩니다. 동의하지 않으시면 사이트를 이용하지 말아 주세요."],
     sections: [
       {
         heading: "The Great Inside란",
         paragraphs: [
-          `The Great Inside는 오락 및 자기 성찰을 위한 도구입니다. 설문에 답하면 결정론적 알고리즘(이 과정에는 생성형 AI가 사용되지 않습니다)이 여러분의 답변을 엄선된 역사 속·동시대 인물들과 비교하여 "Greatness Potential" 점수, 특성 비교, 매칭 결과를 만들어냅니다.`,
+          `The Great Inside는 오락 및 자기 성찰을 위한 도구입니다. 설문에 답하면 결정론적 알고리즘(이 과정에는 생성형 AI가 사용되지 않습니다)이 여러분의 답변을 엄선된 역사 속·동시대 인물들과 비교하여 "성향 패턴 지표", 특성 비교, 매칭 결과를 만들어냅니다.`,
         ],
       },
       {

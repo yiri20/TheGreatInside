@@ -7,6 +7,7 @@ corepack pnpm@10 exec tsc --noEmit                       # typecheck
 corepack pnpm@10 exec vitest run                          # unit/integration tests
 corepack pnpm@10 exec next build --webpack                # production build (must use --webpack, see reference/architecture.md)
 corepack pnpm@10 exec playwright test                     # browser E2E — needs a build/dev server, see e2e/ configs
+corepack pnpm@10 exec playwright test -c playwright.browsers.config.ts  # visitor journeys in Firefox and WebKit
 corepack pnpm@10 exec tsx src/dev/simulate.ts 10000 quiz   # matching/greatness distribution + #1-domination check
 corepack pnpm@10 exec tsx src/dev/diagnose.ts              # quiz bank coverage diagnostics
 corepack pnpm@10 exec tsx src/dev/i18n-audit.ts            # Korean translation coverage report
@@ -37,6 +38,11 @@ explicitly why it can't be automated, what was already checked, and what
 minimal action/evidence is needed back.
 
 ## Known durable flakes / gotchas
+
+- **Whole-visit scripts must wait for each quiz screen to change.** A forced click sent while the quiz turns into
+  Results lands on whatever is there and can close a growth theme. Copy `answerQuiz` in `e2e/wholeVisit.spec.ts`.
+- **The full browser suite** runs best as three shards of 3 workers against one production server on port 3177. More
+  at once causes time-limit failures that are not defects.
 
 - Playwright specs using a hardcoded `encodeResultToken(...)` fixture can
   break after a roster change, since the token's *branch outcome* (e.g.

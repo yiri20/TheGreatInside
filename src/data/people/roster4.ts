@@ -197,7 +197,8 @@ const seeds: PersonSeed[] = [
     tagIds: ["overcame_adversity", "founder", "self_taught"],
     archetypeIds: ["scholarly_specialist"],
     externalIdentity: { wikidataId: "Q7099" },
-    sources: [{ id: "src_noether_wikipedia", kind: "wikipedia", title: "Emmy Noether", url: "https://en.wikipedia.org/wiki/Emmy_Noether" }, { id: "src_noether_einstein", kind: "press", title: "Albert Einstein, letter to The New York Times on Emmy Noether's death (1935)" }],
+    sources: [{ id: "src_noether_wikipedia", kind: "wikipedia", title: "Emmy Noether", url: "https://en.wikipedia.org/wiki/Emmy_Noether" },
+      { id: "src_noether_mactutor", kind: "institution", title: "MacTutor, University of St Andrews — Emmy Noether", url: "https://mathshistory.st-andrews.ac.uk/Biographies/Noether_Emmy/" }, { id: "src_noether_einstein", kind: "press", title: "Albert Einstein, letter to The New York Times on Emmy Noether's death (1935)" }],
     // Verified 2026-08 via a direct fetch of the Commons file page:
     // photographer unknown, before 1910. Public domain (published before
     // 1931; life+70 years expired).
@@ -418,7 +419,8 @@ const seeds: PersonSeed[] = [
       licenseUrl: "https://commons.wikimedia.org/wiki/File:Commodore_Grace_M._Hopper,_USN_(covered).jpg",
       attribution: "Photograph by James S. Davis, U.S. Navy, 1984, Public Domain",
     },
-    sources: [{ id: "src_hopper_wikipedia", kind: "wikipedia", title: "Grace Hopper", url: "https://en.wikipedia.org/wiki/Grace_Hopper" }, { id: "src_hopper_beyer", kind: "biography", title: "Kurt W. Beyer, Grace Hopper and the Invention of the Information Age (2009)" }],
+    sources: [{ id: "src_hopper_wikipedia", kind: "wikipedia", title: "Grace Hopper", url: "https://en.wikipedia.org/wiki/Grace_Hopper" },
+      { id: "src_hopper_yale", kind: "institution", title: "Yale University — Biography of Grace Murray Hopper", url: "https://president.yale.edu/biography-grace-murray-hopper" }, { id: "src_hopper_beyer", kind: "biography", title: "Kurt W. Beyer, Grace Hopper and the Invention of the Information Age (2009)" }],
     rows: {
       // Led development of the first compiler (A-0) and the concept of machine-independent programming languages, directly leading to COBOL — documented via the patent and publication record of these specific technical contributions.
       creative_originality: [86, 0.72, "d", "A"],
@@ -504,7 +506,10 @@ const seeds: PersonSeed[] = [
       licenseUrl: "https://commons.wikimedia.org/wiki/File:Immanuel_Kant_portrait_c1790.jpg",
       attribution: "Unknown painter, possibly Elisabeth von Stägemann (Anton Graff school), circa 1790, Public Domain",
     },
-    sources: [{ id: "src_kant_wikipedia", kind: "wikipedia", title: "Immanuel Kant", url: "https://en.wikipedia.org/wiki/Immanuel_Kant" }, { id: "src_kant_sep", kind: "institution", title: "Stanford Encyclopedia of Philosophy — Immanuel Kant" }, { id: "src_kant_kuehn", kind: "biography", title: "Manfred Kuehn, Kant: A Biography (2001)" }],
+    sources: [
+      { id: "src_kant_wikipedia", kind: "wikipedia", title: "Immanuel Kant", url: "https://en.wikipedia.org/wiki/Immanuel_Kant" }, { id: "src_kant_sep", kind: "institution", title: "Stanford Encyclopedia of Philosophy — Immanuel Kant" }, { id: "src_kant_kuehn", kind: "biography", title: "Manfred Kuehn, Kant: A Biography (2001)" },
+      { id: "src_kant_sep_web", kind: "institution", title: "Stanford Encyclopedia of Philosophy — Immanuel Kant (online entry)", url: "https://plato.stanford.edu/entries/kant/" },
+    ],
     rows: {
       // The Critique of Pure Reason builds an extraordinarily systematic, tightly argued philosophical framework, directly observable in the text's own structure and widely regarded by the Stanford Encyclopedia of Philosophy as among the most rigorous in the Western canon.
       analytical_rigor: [92, 0.78, "d", "A"],
@@ -753,7 +758,14 @@ const seeds: PersonSeed[] = [
       licenseUrl: "https://commons.wikimedia.org/wiki/File:Niels_Bohr_-_LOC_-_ggbain_-_35303.jpg",
       attribution: "Bain News Service, c. 1910 — George Grantham Bain Collection, Library of Congress Prints and Photographs Division",
     },
-    sources: [{ id: "src_bohr_wikipedia", kind: "wikipedia", title: "Niels Bohr", url: "https://en.wikipedia.org/wiki/Niels_Bohr" }, { id: "src_bohr_nobel", kind: "award_body", title: "The Nobel Prize — Niels Bohr, Physics 1922" }, { id: "src_bohr_pais", kind: "biography", title: "Abraham Pais, Niels Bohr's Times (1991)" }],
+    sources: [
+      { id: "src_bohr_wikipedia", kind: "wikipedia", title: "Niels Bohr", url: "https://en.wikipedia.org/wiki/Niels_Bohr" },
+      { id: "src_bohr_ahf_exodus", kind: "institution", title: "Atomic Heritage Foundation, National Museum of Nuclear Science & History — Scientific Exodus", url: "https://ahf.nuclearmuseum.org/ahf/history/scientific-exodus/" }, { id: "src_bohr_nobel", kind: "award_body", title: "The Nobel Prize — Niels Bohr, Physics 1922" }, { id: "src_bohr_pais", kind: "biography", title: "Abraham Pais, Niels Bohr's Times (1991)" },
+      { id: "src_bohr_photon_box", kind: "archive", title: "H. Nikolic, \"EPR before EPR: a 1930 Einstein-Bohr thought experiment revisited\" (2012)", url: "https://arxiv.org/abs/1203.1139" },
+      { id: "src_bohr_discussion_einstein", kind: "archive", title: "Niels Bohr, Discussions with Einstein on Epistemological Problems in Atomic Physics (1949)", url: "https://www.marxists.org/reference/subject/philosophy/works/dk/bohr.htm" },
+      { id: "src_bohr_nobel_bio", kind: "institution", title: "The Nobel Prize — Niels Bohr, biographical", url: "https://www.nobelprize.org/prizes/physics/1922/bohr/biographical/" },
+      { id: "src_bohr_memo_1944", kind: "archive", title: "Niels Bohr's Memorandum to President Roosevelt, July 1944 (atomicarchive.com)", url: "https://www.atomicarchive.com/resources/documents/manhattan-project/bohr-memo.html" },
+    ],
     rows: {
       // The Bohr model of the atom and the later Copenhagen interpretation of quantum mechanics required building a coherent conceptual framework that reconciled classical and quantum phenomena, documented via his Nobel-cited work and Pais's detailed intellectual biography.
       systems_abstraction: [88, 0.72, "d", "A"],
@@ -916,7 +928,12 @@ const seeds: PersonSeed[] = [
       licenseUrl: "https://commons.wikimedia.org/wiki/File:Sim%C3%B3n_Bol%C3%ADvar_by_Jos%C3%A9_Gil_de_Castro.jpg",
       attribution: "Painted by José Gil de Castro, circa 1823-1825, Lima Art Museum, Public Domain",
     },
-    sources: [{ id: "src_bolivar_wikipedia", kind: "wikipedia", title: "Simón Bolívar", url: "https://en.wikipedia.org/wiki/Sim%C3%B3n_Bol%C3%ADvar" }, { id: "src_bolivar_lynch", kind: "biography", title: "John Lynch, Simón Bolívar: A Life (2006)" }],
+    sources: [
+      { id: "src_bolivar_wikipedia", kind: "wikipedia", title: "Simón Bolívar", url: "https://en.wikipedia.org/wiki/Sim%C3%B3n_Bol%C3%ADvar" }, { id: "src_bolivar_lynch", kind: "biography", title: "John Lynch, Simón Bolívar: A Life (2006)" },
+      { id: "src_bolivar_new_granada_wikipedia", kind: "wikipedia", title: "Bolívar's campaign to liberate New Granada", url: "https://en.wikipedia.org/wiki/Bol%C3%ADvar%27s_campaign_to_liberate_New_Granada" },
+      { id: "src_bolivar_loc_boyaca", kind: "institution", title: "Library of Congress — The Bicentennial of the Battle of Boyacá", url: "https://blogs.loc.gov/international-collections/2019/07/the-bicentennial-of-the-battle-of-boyac/" },
+      { id: "src_bolivar_radio_nacional", kind: "press", title: "Radio Nacional de Colombia — the crossing of the Páramo de Pisba (in Spanish)", url: "https://www.radionacional.co/cultura/por-que-fue-tan-heroico-el-paso-del-ejercito-libertador-por-el-paramo-de-pisba" },
+    ],
     rows: {
       // Led independence campaigns across present-day Venezuela, Colombia, Ecuador, Peru, and Bolivia and served as President of Gran Colombia — documented across the extensive military and political record of the era.
       leadership_drive: [92, 0.72, "d", "A"],
@@ -1085,7 +1102,7 @@ const seeds: PersonSeed[] = [
       attribution: "Miguel Cabrera, c.1750, Museo Nacional de Historia, Castillo de Chapultepec, Mexico City — a posthumous portrait painted approximately 55 years after Sor Juana's death, not a lifetime likeness",
       kind: "historical_depiction",
     },
-    sources: [{ id: "src_sorjuana_wikipedia", kind: "wikipedia", title: "Sor Juana Inés de la Cruz", url: "https://en.wikipedia.org/wiki/Sor_Juana_In%C3%A9s_de_la_Cruz" }, { id: "src_sorjuana_respuesta", kind: "archive", title: "La Respuesta a Sor Filotea de la Cruz (1691)" }, { id: "src_sorjuana_paz", kind: "biography", title: "Octavio Paz, Sor Juana, or, The Traps of Faith (1988)" }],
+    sources: [{ id: "src_sorjuana_wikipedia", kind: "wikipedia", title: "Sor Juana Inés de la Cruz", url: "https://en.wikipedia.org/wiki/Sor_Juana_In%C3%A9s_de_la_Cruz" }, { id: "src_sorjuana_respuesta", kind: "archive", title: "La Respuesta a Sor Filotea de la Cruz (1691)" }, { id: "src_sorjuana_paz", kind: "biography", title: "Octavio Paz, Sor Juana, or, The Traps of Faith (1988)" }, { id: "src_sorjuana_poets", kind: "archive", title: "Sor Juana Inés de la Cruz (Academy of American Poets)", url: "https://poets.org/poet/sor-juana-ines-de-la-cruz" }, { id: "src_sorjuana_reply_enc", kind: "institution", title: "Reply to Sor Philotea (Encyclopedia.com)", url: "https://www.encyclopedia.com/arts/culture-magazines/reply-sor-philotea" }],
     rows: {
       // Documented (including in her own account) to have taught herself to read as a small child, learned Latin in a small number of lessons, and assembled one of the largest private libraries in colonial Spanish America (~4,000 volumes).
       curiosity: [92, 0.75, "d", "A"],

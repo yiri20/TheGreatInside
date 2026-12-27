@@ -1,44 +1,58 @@
+import { Fragment, type ReactNode } from "react";
 import { notFound } from "next/navigation";
 import type { Metadata } from "next";
 import { ATTRIBUTES, ATTRIBUTES_BY_FACET, FACETS } from "@core/attributes/attributes";
-import { LAUNCH_LOCALES, type Locale } from "@core/types";
+import { LAUNCH_LOCALES, type Locale, type Person } from "@core/types";
 import { personDisplayName, t, type MessageKey } from "@core/i18n/index";
+import { editorialText } from "@core/i18n/editorial";
 import { QUIZ } from "@core/quiz/bank";
 import { scoreQuiz } from "@core/quiz/scoring";
+import { growthTheme, GROWTH_THEME_IDS } from "@data/mentors";
 import { SEED_PEOPLE } from "@data/people/seed";
 import { computeResultView } from "@core/results/resultView";
-import { attributeName, renderComparison } from "@core/interpretation/rules";
-import type { TraitComparison } from "@core/types";
+import {
+  momentSources,
+  nearTies,
+  selectGrowthThemes,
+  selectMatchStory,
+  selectOwnPattern,
+  type MatchStory,
+  type TraitStory,
+} from "@core/results/storySelection";
+import { bandForScore } from "@core/interpretation/development";
+import { growthPlan, growthPlanText, mentorPair, resolveMentors } from "@core/growth/growthThemes";
+import { attributeName } from "@core/interpretation/rules";
+import { helpsWhenKey, selectDoNotCopy } from "@core/interpretation/targetComparison";
 import { PROFESSION_CATEGORIES } from "@core/people/directoryTaxonomy";
 import { parseInterestScope, selectInterestMatch, type InterestScope } from "@core/matching/interestScope";
 import type { RankedMatch } from "@core/matching/similarity";
 import { toMatchExplorerEntries } from "@core/matching/matchExplorer";
 import { NOINDEX_FOLLOW } from "@lib/seo";
+import { buildShareCard } from "@core/sharing/shareCard";
 import { siteUrl } from "@lib/env";
+import { CANONICAL_HOST } from "@lib/canonicalHost";
 import { readResultToken } from "@lib/results/readResultToken";
 import {
   Button,
-  Card,
   Cluster,
   ComparisonBar,
   ConfidenceIndicator,
-  Display,
-  Divider,
+  EvidenceMoment,
   Eyebrow,
   formatLifespan,
   formatMatch,
   formatPotential,
   Grid,
+  GrowthPlanCard,
   Heading,
   IdentityHero,
-  Numeric,
+  initialsFromName,
   PersonCard,
-  Rail,
   ScoreBar,
   ShareButton,
+  ShareCardButton,
   Stack,
   Text,
-  TraitCard,
   TraitChip,
 } from "@ui/index";
 import { MatchExplorer } from "./MatchExplorer";
@@ -95,56 +109,94 @@ function occupationLabel(locale: Locale, occupationId: string | undefined): stri
   return occupationId ? t(locale, `occupation.${occupationId}` as MessageKey) : undefined;
 }
 
-/** Compact, deterministic one-line explanation for the closest match: the
- *  single closest-scoring shared trait, phrased with the SAME template
- *  machinery every other trait comparison in the product uses. */
-function closestMatchExplanation(locale: Locale, closestTraits: readonly TraitComparison[], personName: string): string | undefined {
-  const top = closestTraits[0];
-  return top ? renderComparison(locale, top, personName) : undefined;
+const storyLine = (locale: Locale, story: TraitStory) =>
+  t(locale, "story.both", { phrase: t(locale, `story.phrase.${story.comparison.attributeId}.${story.side}` as MessageKey) });
+
+function Moment({ locale, person, story }: { locale: Locale; person: Person; story: TraitStory }) {
+  if (!story.moment) return <Text tone="muted">{t(locale, "story.no_moment")}</Text>;
+  return (
+    <EvidenceMoment
+      locale={locale}
+      person={personDisplayName(locale, person)}
+      text={editorialText(locale, story.moment.textKey)!}
+      sources={momentSources(person, story.moment)}
+    />
+  );
+}
+
+/** A moment waiting a tap away. The first screen has already told one in full. */
+function FoldedMoment({ locale, person, story }: { locale: Locale; person: Person; story: TraitStory }) {
+  return (
+    <details className="tgi-fold">
+      <summary>{t(locale, "story.evidence_label", { person: personDisplayName(locale, person) })}</summary>
+      <div className="tgi-details-body">
+        <Moment locale={locale} person={person} story={story} />
+      </div>
+    </details>
+  );
+}
+
+function StoryBar({ locale, story, name }: { locale: Locale; story: TraitStory; name: string }) {
+  return (
+    <ComparisonBar
+      label={attributeName(locale, story.comparison.attributeId)}
+      userScore={story.comparison.userScore}
+      personScore={story.comparison.personScore}
+      personName={name}
+      locale={locale}
+    />
+  );
 }
 
 /**
- * One "closest match" spotlight card — used for both the plain global
- * closest match (scope "all", unchanged from before this feature existed)
- * and the interest-area match when a category is selected. `showFullComparison`
- * is deliberately independent of which card this is visually: the
- * `#comparison` deep-dive section further down the page is ALWAYS built
- * from the true global closest match (per this feature's own rule that
- * deeper result sections stay on the global computation), so only whichever
- * card actually represents that person should link to it. `showShare`
- * likewise attaches the one Share action to whichever card is rendered
- * first/primary for the current view, never duplicated across both cards.
+ * The match, one reason for it and the moment behind that reason. Used for the
+ * global closest match and, when the visitor picked an area, for the closest
+ * match in that area. `showShare` keeps the one Share action on whichever is
+ * shown first.
  */
-function ClosestMatchCard({
+function FeaturedMatch({
   locale,
   r,
   scope,
   match,
+  story,
   heading,
-  showFullComparison,
-  showShare,
+  cardHeading,
+  first,
+  ties,
   note,
 }: {
   locale: Locale;
   r: string;
   scope: InterestScope;
   match: RankedMatch;
+  story: MatchStory;
   heading: string;
-  showFullComparison: boolean;
-  showShare: boolean;
+  /** The same heading as the visitor would say it, for the picture they can save. */
+  cardHeading: string;
+  /** The page's own heading and its Share action belong to the first match only. */
+  first: boolean;
+  ties: readonly RankedMatch[];
   note?: string;
 }) {
-  const name = personDisplayName(locale, match.person);
+  const { person } = match;
+  const name = personDisplayName(locale, person);
+  const { lead } = story;
+  const token = encodeURIComponent(r);
   return (
-    <Stack gap={4}>
-      <Heading level={2}>{heading}</Heading>
-      <Card variant="feature">
-        <Stack gap={4}>
-          <IdentityHero name={name} {...(match.person.portrait ? { portraitUrl: match.person.portrait.url } : {})}>
-            <Stack gap={2}>
-              <Heading level={3} className="tgi-person-name">{name}</Heading>
+    <section className="tgi-stack tgi-stack--4">
+      <Heading level={first ? 1 : 2} visualLevel={3}>
+        {heading}
+      </Heading>
+      <div className="tgi-match">
+        <Stack gap={4} className="tgi-match__who">
+          <IdentityHero name={name} portraitWidth="7rem" {...(person.portrait ? { portraitUrl: person.portrait.url } : {})}>
+            <Stack gap={1}>
+              <Heading level={first ? 2 : 3} visualLevel={1} className="tgi-person-name">
+                {name}
+              </Heading>
               <Text tone="muted">
-                {[occupationLabel(locale, match.person.occupationIds[0]), t(locale, `era.${match.person.era}` as MessageKey)]
+                {[occupationLabel(locale, person.occupationIds[0]), formatLifespan(person.birthYear, person.deathYear, person.isLiving)]
                   .filter(Boolean)
                   .join(" · ")}
               </Text>
@@ -154,42 +206,104 @@ function ClosestMatchCard({
               </div>
             </Stack>
           </IdentityHero>
-          {(() => {
-            const line = closestMatchExplanation(locale, match.closestTraits, name);
-            return line ? <Text tone="secondary">{line}</Text> : null;
-          })()}
+          {lead ? (
+            <Stack gap={2}>
+              {story.leadIsOrdinary ? null : <p className="tgi-match__reason">{storyLine(locale, lead)}</p>}
+              <Text tone="secondary">
+                {story.leadIsOrdinary
+                  ? t(locale, "story.lead.ordinary", { trait: attributeName(locale, lead.comparison.attributeId) })
+                  : t(locale, lead.moment ? "story.lead.moment" : "story.lead.none", { person: name })}
+              </Text>
+            </Stack>
+          ) : null}
+        </Stack>
+        {lead ? (
+          <Stack gap={4} className="tgi-match__why">
+            <StoryBar locale={locale} story={lead} name={name} />
+            {lead.moment ? <Moment locale={locale} person={person} story={lead} /> : null}
+          </Stack>
+        ) : null}
+        <Stack gap={3} className="tgi-match__act">
           <Cluster gap={3}>
+            <Button href={`/${locale}/compare/${person.slug}?r=${token}`}>{t(locale, "results.cta.full_comparison")}</Button>
             <Button
-              href={
-                match.closestTraits[0]
-                  ? `/${locale}/people/${match.person.slug}?why=match&trait=${match.closestTraits[0].attributeId}`
-                  : `/${locale}/people/${match.person.slug}`
-              }
+              variant="quiet"
+              href={`/${locale}/people/${person.slug}${lead ? `?why=match&trait=${lead.comparison.attributeId}` : ""}`}
             >
               {t(locale, "results.cta.view_profile")}
             </Button>
-            {showFullComparison ? (
-              <Button variant="secondary" href={`#comparison`}>
-                {t(locale, "results.cta.full_comparison")}
-              </Button>
-            ) : null}
-            <Button variant="quiet" href={`/${locale}/compare/${match.person.slug}?r=${encodeURIComponent(r)}`}>
-              {t(locale, "compare.cta.from_results", { person: name })}
-            </Button>
-            {showShare ? (
-              <ShareButton
-                locale={locale}
-                label={t(locale, "share.results.label")}
-                shareTitle={t(locale, "meta.results.title")}
-                url={`${siteUrl()}${resultsUrl(locale, r, scope)}`}
-              />
-            ) : null}
           </Cluster>
+          {/* Two ways to share, the private one first. The picture's props are
+              the finished card and the public page: never the result token. */}
+          {first ? (
+            <>
+              <div>
+                <ShareCardButton
+                  locale={locale}
+                  content={buildShareCard({
+                    locale,
+                    person,
+                    story,
+                    heading: cardHeading,
+                    occupation: occupationLabel(locale, person.occupationIds[0]),
+                    lifespan: formatLifespan(person.birthYear, person.deathYear, person.isLiving),
+                    match: formatMatch(match.overallMatch),
+                  })}
+                  profileUrl={`${siteUrl()}/${locale}/people/${person.slug}`}
+                  siteHost={CANONICAL_HOST}
+                />
+              </div>
+              <Stack gap={1}>
+                <Text tone="muted">{t(locale, "share.disclosure.results")}</Text>
+                <div>
+                  <ShareButton
+                    locale={locale}
+                    label={t(locale, "share.results.label")}
+                    shareTitle={t(locale, "meta.results.title")}
+                    url={`${siteUrl()}${resultsUrl(locale, r, scope)}`}
+                  />
+                </div>
+              </Stack>
+            </>
+          ) : null}
+          {ties.length > 0 ? (
+            <Text tone="secondary">
+              {t(locale, "story.near_tie")}{" "}
+              {ties.map((m, i) => (
+                <span key={m.personId}>
+                  {i > 0 ? ", " : ""}
+                  <a href={`/${locale}/compare/${m.person.slug}?r=${token}`}>{personDisplayName(locale, m.person)}</a>
+                </span>
+              ))}
+            </Text>
+          ) : null}
           {note ? <Text tone="secondary">{note}</Text> : null}
-          {showShare ? <Text tone="muted">{t(locale, "share.disclosure.results")}</Text> : null}
         </Stack>
-      </Card>
-    </Stack>
+      </div>
+    </section>
+  );
+}
+
+function PersonRow({ locale, r, match, label }: { locale: Locale; r: string; match: RankedMatch; label?: string }) {
+  const { person } = match;
+  const name = personDisplayName(locale, person);
+  return (
+    <a className="tgi-person-row" href={`/${locale}/compare/${person.slug}?r=${encodeURIComponent(r)}`}>
+      {person.portrait ? (
+        // eslint-disable-next-line @next/next/no-img-element -- same licence-attributed portraits as PersonCard
+        <img className="tgi-person-row__img" src={person.portrait.url} alt="" loading="lazy" />
+      ) : (
+        <span className="tgi-person-row__img" aria-hidden="true">
+          {initialsFromName(name)}
+        </span>
+      )}
+      <span>
+        {label ? <span className="tgi-person-row__meta">{label}</span> : null}
+        <span className="tgi-person-row__name">{name}</span>
+        <span className="tgi-person-row__meta">{occupationLabel(locale, person.occupationIds[0])}</span>
+      </span>
+      <span className="tgi-personcard__match-value tgi-numeric">{formatMatch(match.overallMatch)}</span>
+    </a>
   );
 }
 
@@ -263,11 +377,8 @@ export default async function ResultsPage({
     completedAt: new Date(0).toISOString(),
   });
 
-  // Shared with buildResultSnapshot.ts (Phase 10C) — see resultView.ts's own
-  // doc comment for why this is now ONE orchestration both callers use,
-  // rather than two independently-written call sequences that merely
-  // happened to agree.
-  const { results, greatness, signature, highlights, resultArchetype, advantage } = computeResultView(user, SEED_PEOPLE);
+  // Shared with buildResultSnapshot.ts, so a saved result and this page never disagree.
+  const { results, greatness, highlights } = computeResultView(user, SEED_PEOPLE);
   const closest = results.closest;
   const peopleById = new Map(SEED_PEOPLE.map((p) => [p.id, p]));
 
@@ -275,581 +386,369 @@ export default async function ResultsPage({
   // already-computed, already-honest `results.ranked` — never a second
   // matching calculation. See core/matching/interestScope.ts.
   const interestCategory = PROFESSION_CATEGORIES.find((c) => c.id === interestScope);
-  const interestMatch = selectInterestMatch(results.ranked, interestScope);
+  const interestMatch = interestCategory ? selectInterestMatch(results.ranked, interestScope) : undefined;
   const interestIsGlobalClosest = Boolean(interestMatch && closest && interestMatch.personId === closest.personId);
+  const areaMatch = interestIsGlobalClosest ? undefined : interestMatch;
 
-  return (
-    <main className="tgi-container" style={{ paddingTop: "3rem", paddingBottom: "6rem" }}>
-      {/* Stage 7E: mirrors this valid, successfully-decoded token to
-          localStorage so a later visit to any person page can offer
-          "Compare yourself with this person" — see SaveLastResult.tsx and
-          CompareCta.tsx. Written but never rendered anywhere at Phase 7's
-          provisional checkpoint; this is that wiring. Invisible, no layout
-          effect. */}
-      <SaveLastResult token={r!} />
-      <SharedResultNotice locale={locale} token={r!} />
-      <Stack gap={7}>
-        {/* ================================================ 1. closest match */}
-        {/* The match is what the site promises, so it comes before the score. On a
-            phone it used to start about one and a half screens down. */}
-        {/* Interest-area viewing preference (optional): when a category is
-            selected, the category match is surfaced first, with the true
-            global closest match always shown too (never hidden) unless it's
-            literally the same person — see ClosestMatchCard's own doc
-            comment and core/matching/interestScope.ts for the "viewing
-            preference only, never an input into scoring" rule. */}
-        <Stack gap={5} as="section">
-          <Stack gap={3}>
-            <Eyebrow>{t(locale, "site.name")}</Eyebrow>
-            <Display>{t(locale, "results.hero.title")}</Display>
+  // Everything below only chooses what to say about a finished match; see storySelection.ts.
+  const story = closest ? selectMatchStory(user, closest.person) : undefined;
+  const closestName = closest ? personDisplayName(locale, closest.person) : "";
+  const used = new Set(
+    story
+      ? [story.lead, ...story.shared, story.personFurther, story.userFurther].flatMap((s) => (s ? [s.comparison.attributeId] : []))
+      : [],
+  );
+  const ownPattern = selectOwnPattern(user, used);
+  const dontCopy = closest ? selectDoNotCopy(closest.person, user.scores, 1)[0] : undefined;
+  const themes = selectGrowthThemes(user, story?.personFurther?.comparison.attributeId, GROWTH_THEME_IDS);
+  // Each theme shows people the visitor has not met yet on this page, where it can.
+  const met = new Set(closest ? [closest.person.slug] : []);
+  const growth = themes.map((id) => {
+    const mentors = mentorPair(resolveMentors(growthTheme(id)!, SEED_PEOPLE), met);
+    if (mentors[0]) met.add(mentors[0].person.slug);
+    return { id, mentors };
+  });
+  const others = [
+    ...results.ranked
+      .filter((m) => m.personId !== closest?.personId && m.personId !== results.unexpected?.personId)
+      .slice(0, results.unexpected ? 2 : 3)
+      .map((match) => ({ match, label: undefined as string | undefined })),
+    ...(results.unexpected ? [{ match: results.unexpected, label: t(locale, "label.unexpected_match") }] : []),
+  ];
+
+  const chapters: { key: string; heading: string; body: ReactNode; after?: ReactNode }[] = [];
+  if (closest && story) {
+    if (story.shared.length > 0) {
+      chapters.push({
+        key: "share",
+        heading: t(locale, "results.share.heading", { person: closestName }),
+        body: (
+          <Stack gap={4}>
+            <Text tone="secondary">{t(locale, "results.share.intro", { person: closestName })}</Text>
+            <div className="tgi-pair">
+              {story.shared.map((s, i) => (
+                <Stack gap={3} key={s.comparison.attributeId}>
+                  <StoryBar locale={locale} story={s} name={closestName} />
+                  <Text tone="secondary">{storyLine(locale, s)}</Text>
+                  {i === 0 && s.moment ? <FoldedMoment locale={locale} person={closest.person} story={s} /> : null}
+                </Stack>
+              ))}
+            </div>
           </Stack>
-          {closest ? (
-            <>
-              {interestScope !== "all" && interestCategory ? (
-                interestMatch ? (
-                  <>
-                    <ClosestMatchCard
-                      locale={locale}
-                      r={r!}
-                      scope={interestScope}
-                      match={interestMatch}
-                      heading={t(locale, "results.interest_heading", { category: t(locale, interestCategory.labelKey) })}
-                      showFullComparison={interestIsGlobalClosest}
-                      showShare={true}
-                      {...(interestIsGlobalClosest ? { note: t(locale, "results.interest_duplicate_note") } : {})}
-                    />
-                    {!interestIsGlobalClosest ? (
-                      <ClosestMatchCard
-                        locale={locale}
-                        r={r!}
-                        scope={interestScope}
-                        match={closest}
-                        heading={t(locale, "results.interest_heading_global")}
-                        showFullComparison={true}
-                        showShare={false}
-                      />
-                    ) : null}
-                  </>
+        ),
+      });
+    }
+    chapters.push({
+      key: "differ",
+      heading: t(locale, "results.differ.heading"),
+      body: (
+        <Stack gap={5}>
+          <div className="tgi-pair">
+            {story.personFurther ? (
+              <Stack gap={3}>
+                <Heading level={3}>{t(locale, "results.comparison.person_higher", { person: closestName })}</Heading>
+                <StoryBar locale={locale} story={story.personFurther} name={closestName} />
+                {story.personFurther.moment ? (
+                  <FoldedMoment locale={locale} person={closest.person} story={story.personFurther} />
                 ) : (
-                  // No ranked person belongs to this category for this user's
-                  // own result (should be rare given healthy category pools) —
-                  // fall back to the honest global closest rather than
-                  // fabricate a category result.
-                  <ClosestMatchCard
-                    locale={locale}
-                    r={r!}
-                    scope={interestScope}
-                    match={closest}
-                    heading={t(locale, "label.closest_match")}
-                    showFullComparison={true}
-                    showShare={true}
-                  />
-                )
-              ) : (
-                <ClosestMatchCard
-                  locale={locale}
-                  r={r!}
-                  scope={interestScope}
-                  match={closest}
-                  heading={t(locale, "label.closest_match")}
-                  showFullComparison={true}
-                  showShare={true}
-                />
-              )}
-              {/* Under the match it changes, so the match itself comes first. */}
-              <InterestScopeSwitcher locale={locale} r={r!} current={interestScope} />
-            </>
+                  <Moment locale={locale} person={closest.person} story={story.personFurther} />
+                )}
+              </Stack>
+            ) : null}
+            {story.userFurther ? (
+              <Stack gap={3}>
+                <Heading level={3}>{t(locale, "label.your_advantage")}</Heading>
+                <StoryBar locale={locale} story={story.userFurther} name={closestName} />
+                <Text tone="secondary">{t(locale, helpsWhenKey(story.userFurther.comparison.attributeId) as MessageKey)}</Text>
+              </Stack>
+            ) : null}
+          </div>
+          {dontCopy ? (
+            <details className="tgi-fold">
+              <summary>{t(locale, "compare.section.dont_copy")}</summary>
+              <Text tone="secondary" className="tgi-details-body">
+                {t(locale, (dontCopy.tradeoffKey ?? dontCopy.key) as MessageKey, {
+                  trait: dontCopy.attributeId ? attributeName(locale, dontCopy.attributeId) : "",
+                  person: closestName,
+                  score: Math.round(dontCopy.score ?? 0),
+                })}
+              </Text>
+            </details>
+          ) : null}
+          {results.opposite ? (
+            <Text tone="muted">
+              <a href={`/${locale}/compare/${results.opposite.person.slug}?r=${encodeURIComponent(r!)}`}>
+                {t(locale, "results.differ.opposite", { person: personDisplayName(locale, results.opposite.person) })}
+              </a>
+            </Text>
           ) : null}
         </Stack>
-
-        <Divider />
-
-        {/* ============================================================ 2. greatness potential */}
-        {/* Phase 10D-3: at >=1280px the score/band identity pairs with the
-            archetype interpretation + explainer as a restrained secondary
-            column (same `.tgi-rail--tight` pattern Landing/Person already
-            use), instead of the whole thing sitting alone in a 40rem column
-            with nothing beside it. Below 1280px, `Rail` collapses and this
-            renders in the exact same top-to-bottom order as before. The
-            archetype callout is deliberately NOT a Card here — tried as a
-            plain accent-rule note first (typography/spacing, per the
-            project's anti-AI-template principle), confirmed sufficient by
-            screenshot inspection; see CLAUDE.md's Phase 10D-3 section for
-            the reasoning if this is ever reconsidered. */}
-        <section>
-          <Rail
-            className="tgi-rail--tight"
-            primary={
-              <Stack gap={2}>
-                <Heading level={2}>{t(locale, "label.greatness_potential")}</Heading>
-                <div className="tgi-hero-score">
-                  <Numeric>
-                    <span className="tgi-hero-score__value">{formatPotential(greatness.score)}</span>
-                  </Numeric>
-                </div>
-                <Text tone="muted">{t(locale, `greatness.band.${greatness.bandId}` as MessageKey)}</Text>
-              </Stack>
-            }
-            secondary={
-              <Stack gap={4}>
-                {resultArchetype ? (
-                  <div
-                    style={{
-                      borderLeft: "3px solid var(--tgi-accent)",
-                      paddingLeft: "var(--tgi-space-4)",
-                    }}
-                  >
-                    <Stack gap={1}>
-                      <Text tone="secondary">
-                        <strong>{t(locale, `archetype_result.${resultArchetype}` as MessageKey)}</strong>
-                      </Text>
-                      <Text tone="muted">{t(locale, `archetype_result.${resultArchetype}.body` as MessageKey)}</Text>
-                    </Stack>
-                  </div>
-                ) : null}
-                <Text tone="muted">{t(locale, "result.greatness.explainer")}</Text>
-              </Stack>
-            }
-          />
-        </section>
-
-        {/* Phase 10C: signed-out save-to-account CTA. After the closest match
-            and Greatness Potential, before the deeper match sections below —
-            per the approved design. Never gates any result; renders
-            alongside the full page regardless of sign-in state. */}
-        <div className="tgi-measure-stack">
-          <SignInCta locale={locale} resultToken={r!} />
+      ),
+      // Signed-out visitors can save here: after everything about their match, before the rest.
+      after: <SignInCta locale={locale} resultToken={r!} />,
+    });
+  }
+  chapters.push({
+    key: "pattern",
+    heading: t(locale, "results.pattern.heading"),
+    body: (
+      <Stack gap={5}>
+        <div className="tgi-pair">
+          {ownPattern.map((d) => (
+            <Stack gap={2} key={d.attributeId}>
+              <p className="tgi-match__reason">
+                {t(locale, "story.you", { phrase: t(locale, `story.phrase.${d.attributeId}.${d.z >= 0 ? "high" : "low"}` as MessageKey) })}
+              </p>
+              <ScoreBar label={attributeName(locale, d.attributeId)} score={d.score} locale={locale} />
+            </Stack>
+          ))}
         </div>
-
-        {/* ==================================== 3/4. unexpected + opposite */}
-        {/* Phase 10D-3: `Card` here previously had no width constraint, so
-            the single PersonCard inside it filled the whole container
-            (measured 1148px wide at 1920px before the width-cap fix) and
-            its 4:5 portrait/placeholder aspect-ratio scaled into a
-            1435px-tall block — the same defect class as Person's Opposite
-            Profile bug. `PersonCard`/`Card` themselves are unchanged; only
-            this page's own wrapper caps each card, so Person/Compare/the
-            directory are unaffected.
-
-            Follow-up (same stage, after visual review): once both cards
-            were individually capped at ≥1280px, each left a large unused
-            region beside it — Unexpected Match and Opposite Profile are
-            semantic peers (both single-person spotlight moments), so they
-            now pair into one shared row via `.tgi-results-spotlight-pair`
-            ONLY when BOTH are real matches. Each card stays capped at its
-            own 24rem width inside the pair — the row uses `minmax(0,24rem)`
-            tracks, never `1fr`, specifically so pairing them never stretches
-            either card to fill a column. Below 1280px this class does
-            nothing, so both sections stack in their original order.
-
-            When Unexpected has no real match (the "no unexpected match"
-            empty state), it is NOT paired with Opposite Profile — pairing a
-            short empty-state message against a full PersonCard would be
-            exactly the "awkward empty half-column" the review flagged.
-            Opposite Profile instead renders as the same controlled single
-            spotlight it already was before pairing existed. */}
-        {(() => {
-          const unexpectedBlock = (
-            <Stack gap={4} as="section">
-              <Heading level={2}>{t(locale, "label.unexpected_match")}</Heading>
-              {results.unexpected ? (
-                <div style={{ maxWidth: "24rem" }}>
-                  <Card>
-                    <Stack gap={3}>
-                      <PersonCard
-                        name={personDisplayName(locale, results.unexpected.person)}
-                        {...(results.unexpected.person.occupationIds[0]
-                          ? { subtitle: t(locale, `occupation.${results.unexpected.person.occupationIds[0]}` as MessageKey) }
-                          : {})}
-                        lifespan={formatLifespan(
-                          results.unexpected.person.birthYear,
-                          results.unexpected.person.deathYear,
-                          results.unexpected.person.isLiving,
-                        )}
-                        href={`/${locale}/people/${results.unexpected.person.slug}`}
-                        match={results.unexpected.overallMatch}
-                        locale={locale}
-                        {...(results.unexpected.person.portrait
-                          ? { portraitUrl: results.unexpected.person.portrait.url }
-                          : {})}
-                      />
-                      <Text tone="secondary">{t(locale, "result.unexpected.framing")}</Text>
-                    </Stack>
-                  </Card>
-                </div>
-              ) : (
-                <Card variant="sunken" className="tgi-measure-stack">
-                  <Stack gap={2}>
-                    <Text tone="secondary">{t(locale, "results.unexpected.none.title")}</Text>
-                    <Text tone="muted">{t(locale, "results.unexpected.none.body")}</Text>
-                  </Stack>
-                </Card>
-              )}
-            </Stack>
-          );
-
-          const oppositeBlock = results.opposite ? (
-            <Stack gap={4} as="section">
-              <Heading level={2}>{t(locale, "label.opposite_profile")}</Heading>
-              <div style={{ maxWidth: "24rem" }}>
-                <Card>
-                  <Stack gap={3}>
-                    <PersonCard
-                      name={personDisplayName(locale, results.opposite.person)}
-                      {...(results.opposite.person.occupationIds[0]
-                        ? { subtitle: t(locale, `occupation.${results.opposite.person.occupationIds[0]}` as MessageKey) }
-                        : {})}
-                      lifespan={formatLifespan(
-                        results.opposite.person.birthYear,
-                        results.opposite.person.deathYear,
-                        results.opposite.person.isLiving,
-                      )}
-                      href={`/${locale}/people/${results.opposite.person.slug}`}
-                      match={results.opposite.overallMatch}
-                      locale={locale}
-                      {...(results.opposite.person.portrait ? { portraitUrl: results.opposite.person.portrait.url } : {})}
-                    />
-                    <Text tone="muted">{t(locale, "result.opposite.framing")}</Text>
-                  </Stack>
-                </Card>
-              </div>
-            </Stack>
-          ) : null;
-
-          if (results.unexpected && oppositeBlock) {
-            return (
-              <div className="tgi-results-spotlight-pair">
-                {unexpectedBlock}
-                {oppositeBlock}
-              </div>
-            );
-          }
-          return (
-            <>
-              {unexpectedBlock}
-              {oppositeBlock}
-            </>
-          );
-        })()}
-
-        <Divider />
-
-        {/* ======================================= 5/6. signature + dual-edged */}
-        {/* Phase 10D-3: these are two peer TraitCards (same component, same
-            visual weight), not a primary/secondary relationship — deliberately
-            NOT `Rail` (whose secondary column is capped narrow specifically to
-            look subordinate) but a small Results-scoped equal-width pairing,
-            `.tgi-results-trait-pair`, active only at >=1280px and only when
-            BOTH sections exist. When only one exists, it falls through to the
-            exact original single `.tgi-measure-stack` treatment — already a
-            controlled width, so there is no "empty second column" or
-            "stretched card" case to guard against; the absent branch simply
-            never enters the paired layout. Below 1280px both branches render
-            identically to the pre-10D-3 stacked flow. */}
-        {(() => {
-          const dualEdged = greatness.dualEdgedContributors[0];
-          const signatureBlock = signature ? (
-            <Stack gap={3} className="tgi-measure-stack" as="section">
-              <Heading level={2}>{t(locale, "label.signature_trait")}</Heading>
-              <TraitCard
-                label={attributeName(locale, signature.attributeId)}
-                score={signature.score}
-                impact="neutral"
-                confidence={user.confidence[signature.attributeId]}
-                locale={locale}
-                context={`${t(locale, "results.signature_trait.explain", {
-                  refMean: Math.round(ATTRIBUTES[signature.attributeId].reference.mean),
-                  score: Math.round(signature.score),
-                })} ${t(locale, "results.signature_trait.not_inherently_positive")}`}
-              />
-            </Stack>
-          ) : null;
-          const dualEdgedBlock = dualEdged ? (
-            <Stack gap={3} className="tgi-measure-stack" as="section">
-              <Heading level={2}>{t(locale, "label.dual_edged_trait")}</Heading>
-              <TraitCard
-                label={attributeName(locale, dualEdged.attributeId)}
-                score={dualEdged.score}
-                impact="dual_edged"
-                confidence={user.confidence[dualEdged.attributeId]}
-                locale={locale}
-                edge={t(locale, "results.dual_edged.powerful_when")}
-                cost={t(locale, "results.dual_edged.watch_for")}
-              />
-            </Stack>
-          ) : null;
-
-          if (signatureBlock && dualEdgedBlock) {
-            return (
-              <div className="tgi-results-trait-pair">
-                {signatureBlock}
-                {dualEdgedBlock}
-              </div>
-            );
-          }
-          return (
-            <>
-              {signatureBlock}
-              {dualEdgedBlock}
-            </>
-          );
-        })()}
-
-        <Divider />
-
-        {/* ============================================= 7. category matches */}
-        {/* Phase 10D-3 mobile follow-up: `.tgi-results-discovery-grid`
-            switches to 2 columns below 480px (see components.css) — at
-            390px the default `Grid min="14rem"` auto-fit collapses to 1
-            column, and with 7 cards that measured 4271px tall on its own
-            (of a 13242px total page height for the neutral fixture). All
-            person metadata (name/subtitle/lifespan/match%) is preserved;
-            only the column count and internal card padding change. `Grid`
-            itself is untouched — this is a page-scoped modifier class, so
-            Person/Compare/the directory's use of `Grid` is unaffected. */}
-        <Stack gap={4} as="section">
-          <Heading level={2}>{t(locale, "results.section.category_matches")}</Heading>
-          <Text tone="muted">{t(locale, "results.section.category_matches.intro")}</Text>
-          <Grid min="14rem" className="tgi-results-discovery-grid">
-            {FACETS.map((facet) => {
-              const cm = results.categoryMatches.find((c) => c.facet === facet);
-              const p = cm ? peopleById.get(cm.personId) : undefined;
-              if (!cm || !p) return null;
-              return (
-                <PersonCard
-                  key={facet}
-                  name={personDisplayName(locale, p)}
-                  subtitle={t(locale, `facet.match.${facet}` as MessageKey)}
-                  href={`/${locale}/people/${p.slug}`}
-                  match={cm.match}
-                  locale={locale}
-                  {...(p.portrait ? { portraitUrl: p.portrait.url } : {})}
-                />
-              );
-            })}
-          </Grid>
+        <Stack gap={1}>
+          <Heading level={3}>{t(locale, "label.greatness_potential")}</Heading>
+          <p className="tgi-potential tgi-numeric">{formatPotential(greatness.score)}</p>
+          <Text tone="secondary">{t(locale, `greatness.band.${greatness.bandId}` as MessageKey)}</Text>
+          <Text tone="muted">{t(locale, "result.greatness.short")}</Text>
         </Stack>
-
-        <Divider />
-
-        {/* ================================================= 8. trait profile */}
-        <Stack gap={4} as="section">
-          <Heading level={2}>{t(locale, "results.section.trait_profile")}</Heading>
-          <Text tone="muted">{t(locale, "results.section.trait_profile.intro")}</Text>
-
-          <Stack gap={3}>
-            <Heading level={3}>{t(locale, "results.trait_profile.highlights")}</Heading>
+        <details className="tgi-fold">
+          <summary>{t(locale, "results.trait_profile.all")}</summary>
+          <Stack gap={6} className="tgi-details-body">
+            <Text tone="muted">{t(locale, "results.section.trait_profile.intro")}</Text>
             <Cluster gap={2}>
               {highlights.map((h) => (
                 <TraitChip key={h.attributeId} label={attributeName(locale, h.attributeId)} score={h.score} locale={locale} />
               ))}
             </Cluster>
-          </Stack>
-
-          <details>
-            <summary>
-              <Text tone="secondary">{t(locale, "results.trait_profile.all")}</Text>
-            </summary>
-            <Stack gap={6} className="tgi-details-body">
-              {FACETS.map((facet) => {
-                const ids = [...ATTRIBUTES_BY_FACET[facet]].sort((a, b) => {
-                  const za = Math.abs((user.scores[a] - ATTRIBUTES[a].reference.mean) / ATTRIBUTES[a].reference.sd);
-                  const zb = Math.abs((user.scores[b] - ATTRIBUTES[b].reference.mean) / ATTRIBUTES[b].reference.sd);
-                  return zb - za;
-                });
-                return (
-                  <Stack gap={3} key={facet}>
-                    <Heading level={3}>{t(locale, `facet.${facet}` as MessageKey)}</Heading>
-                    <Stack gap={3}>
-                      {ids.map((id) => (
-                        <ScoreBar
-                          key={id}
-                          label={attributeName(locale, id)}
-                          score={user.scores[id]}
-                          locale={locale}
-                          trailing={<ConfidenceIndicator confidence={user.confidence[id]} locale={locale} showLabel={false} />}
-                        />
-                      ))}
-                    </Stack>
-                  </Stack>
-                );
-              })}
-            </Stack>
-          </details>
-        </Stack>
-
-        <Divider />
-
-        {/* ======================================== 9. closest-match comparison */}
-        {/* Phase 10D-3: `#comparison` (linked from the closest-match card's
-            "See Full Comparison" button) stays on the outermost wrapper,
-            unchanged. Below the wide breakpoint, `.tgi-measure-stack` on
-            each block keeps every part of this section centered exactly as
-            before, in the same source order as before. At >=1280px, You
-            Both pairs with Your Advantage (when it exists) via the same
-            equal-weight `.tgi-results-trait-pair`... actually these two are
-            NOT peers (You Both is the primary comparison, Your Advantage is
-            a shorter supporting note), so this reuses `Rail` instead —
-            `.tgi-rail--tight`, same as the hero. When Your Advantage is
-            absent, You Both renders alone at its normal controlled width;
-            no empty rail is ever created. Where You Differ becomes its own
-            wider section afterward — it already lays out two columns
-            internally (`Grid`) and benefits from the extra room a capped
-            measure-stack was denying it. This reorders Your Advantage to
-            sit right after You Both instead of last — a deliberate editorial
-            grouping ("what you share, where you lead" before the more
-            detailed differences), applied at every width since a real DOM
-            reorder can't be conditional on viewport without either
-            duplicating content or faking it with CSS `order` (which this
-            project's Rail contract already rules out). */}
-        {closest ? (
-          <div id="comparison">
-          <Stack gap={5} as="section">
-            <Heading level={2}>{t(locale, "results.section.comparison", { person: personDisplayName(locale, closest.person) })}</Heading>
-
-            {(() => {
-              const youBothBlock =
-                closest.closestTraits.length > 0 ? (
-                  <Stack gap={3} className="tgi-measure-stack">
-                    <Heading level={3}>{t(locale, "label.you_both")}</Heading>
-                    <Stack gap={4}>
-                      {closest.closestTraits.slice(0, 4).map((c) => (
-                        <ComparisonBar
-                          key={c.attributeId}
-                          label={attributeName(locale, c.attributeId)}
-                          userScore={c.userScore}
-                          personScore={c.personScore}
-                          personName={personDisplayName(locale, closest.person)}
-                          locale={locale}
-                        />
-                      ))}
-                    </Stack>
-                  </Stack>
-                ) : null;
-
-              const advantageBlock =
-                advantage.length > 0 ? (
-                  <Stack gap={3} className="tgi-measure-stack">
-                    <Heading level={3}>{t(locale, "label.your_advantage")}</Heading>
-                    <Stack gap={2}>
-                      {advantage.map((c) => (
-                        <Text tone="secondary" key={c.attributeId}>
-                          {t(locale, "tpl.advantage_intro", {
-                            trait: attributeName(locale, c.attributeId),
-                            person: personDisplayName(locale, closest.person),
-                          })}
-                        </Text>
-                      ))}
-                    </Stack>
-                  </Stack>
-                ) : null;
-
-              if (youBothBlock && advantageBlock) {
-                return <Rail className="tgi-rail--tight" primary={youBothBlock} secondary={advantageBlock} />;
-              }
+            {FACETS.map((facet) => {
+              const ids = [...ATTRIBUTES_BY_FACET[facet]].sort((a, b) => {
+                const za = Math.abs((user.scores[a] - ATTRIBUTES[a].reference.mean) / ATTRIBUTES[a].reference.sd);
+                const zb = Math.abs((user.scores[b] - ATTRIBUTES[b].reference.mean) / ATTRIBUTES[b].reference.sd);
+                return zb - za;
+              });
               return (
-                <>
-                  {youBothBlock}
-                  {advantageBlock}
-                </>
+                <Stack gap={3} key={facet}>
+                  <Heading level={3}>{t(locale, `facet.${facet}` as MessageKey)}</Heading>
+                  {ids.map((id) => (
+                    <ScoreBar
+                      key={id}
+                      label={attributeName(locale, id)}
+                      score={user.scores[id]}
+                      locale={locale}
+                      trailing={<ConfidenceIndicator confidence={user.confidence[id]} locale={locale} showLabel={false} />}
+                    />
+                  ))}
+                </Stack>
               );
-            })()}
-
-            {closest.userHigherTraits.length > 0 || closest.personHigherTraits.length > 0 ? (
-              <Stack gap={4}>
-                <Heading level={3}>{t(locale, "label.where_you_differ")}</Heading>
-                <Grid min="18rem">
-                  {closest.userHigherTraits.length > 0 ? (
-                    <Stack gap={3}>
-                      <Text tone="secondary">{t(locale, "results.comparison.user_higher")}</Text>
-                      <Stack gap={4}>
-                        {closest.userHigherTraits.slice(0, 3).map((c) => (
-                          <ComparisonBar
-                            key={c.attributeId}
-                            label={attributeName(locale, c.attributeId)}
-                            userScore={c.userScore}
-                            personScore={c.personScore}
-                            personName={personDisplayName(locale, closest.person)}
-                            locale={locale}
-                          />
-                        ))}
-                      </Stack>
-                    </Stack>
-                  ) : null}
-                  {closest.personHigherTraits.length > 0 ? (
-                    <Stack gap={3}>
-                      <Text tone="secondary">
-                        {t(locale, "results.comparison.person_higher", { person: personDisplayName(locale, closest.person) })}
-                      </Text>
-                      <Stack gap={4}>
-                        {closest.personHigherTraits.slice(0, 3).map((c) => (
-                          <ComparisonBar
-                            key={c.attributeId}
-                            label={attributeName(locale, c.attributeId)}
-                            userScore={c.userScore}
-                            personScore={c.personScore}
-                            personName={personDisplayName(locale, closest.person)}
-                            locale={locale}
-                          />
-                        ))}
-                      </Stack>
-                    </Stack>
-                  ) : null}
-                </Grid>
-                <Text tone="muted">{t(locale, "results.comparison.reassurance")}</Text>
-              </Stack>
-            ) : null}
+            })}
           </Stack>
+        </details>
+      </Stack>
+    ),
+  });
+  if (closest) {
+    chapters.push({
+      key: "others",
+      heading: t(locale, "results.others.heading"),
+      body: (
+        <Stack gap={4}>
+          <div>
+            {others.map(({ match, label }) => (
+              <PersonRow key={match.personId} locale={locale} r={r!} match={match} {...(label ? { label } : {})} />
+            ))}
           </div>
-        ) : null}
-
-        <Divider />
-
-        {/* ============================================ 10. explore your matches */}
-        {/* The whole eligible ranking, filterable. Only the compact projection
-            crosses to the browser — see core/matching/matchExplorer.ts. */}
-        {closest ? (
-          <MatchExplorer
-            key={interestScope}
-            locale={locale}
-            token={r!}
-            entries={toMatchExplorerEntries(results.ranked)}
-            initialScope={interestScope}
-          />
-        ) : null}
-
-        <Divider />
-
-        {/* ============================================== 11. how calculated */}
-        <Stack gap={3} className="tgi-measure-stack" as="section">
-          <details>
-            <summary>
-              <Heading level={3} className="tgi-inline-heading">
-                {t(locale, "results.method.toggle")}
-              </Heading>
-            </summary>
-            <Stack gap={3} className="tgi-details-body">
-              <Text tone="secondary">{t(locale, "results.method.intro")}</Text>
-              <Stack gap={2} as="ul">
-                <li>
-                  <Text tone="secondary">{t(locale, "results.method.step1")}</Text>
-                </li>
-                <li>
-                  <Text tone="secondary">{t(locale, "results.method.step2")}</Text>
-                </li>
-                <li>
-                  <Text tone="secondary">{t(locale, "results.method.step3")}</Text>
-                </li>
-                <li>
-                  <Text tone="secondary">{t(locale, "results.method.step4")}</Text>
-                </li>
-                <li>
-                  <Text tone="secondary">{t(locale, "results.method.step5")}</Text>
-                </li>
+          <div>
+            <details className="tgi-fold" open={interestScope !== "all"}>
+              <summary>{t(locale, "results.interest_switcher_label")}</summary>
+              <div className="tgi-details-body">
+                <InterestScopeSwitcher locale={locale} r={r!} current={interestScope} />
+              </div>
+            </details>
+            <details className="tgi-fold">
+              <summary>{t(locale, "results.section.category_matches")}</summary>
+              <Stack gap={4} className="tgi-details-body">
+                <Text tone="muted">{t(locale, "results.section.category_matches.intro")}</Text>
+                <Grid min="14rem" className="tgi-results-discovery-grid">
+                  {FACETS.map((facet) => {
+                    const cm = results.categoryMatches.find((c) => c.facet === facet);
+                    const p = cm ? peopleById.get(cm.personId) : undefined;
+                    if (!cm || !p) return null;
+                    return (
+                      <PersonCard
+                        key={facet}
+                        name={personDisplayName(locale, p)}
+                        subtitle={t(locale, `facet.match.${facet}` as MessageKey)}
+                        href={`/${locale}/people/${p.slug}`}
+                        match={cm.match}
+                        locale={locale}
+                        {...(p.portrait ? { portraitUrl: p.portrait.url } : {})}
+                      />
+                    );
+                  })}
+                </Grid>
               </Stack>
-            </Stack>
-          </details>
+            </details>
+            {/* The whole eligible ranking, filterable. Only the compact projection
+                crosses to the browser — see core/matching/matchExplorer.ts. Open
+                when the visitor has already asked for an area. */}
+            <details className="tgi-fold" open={interestScope !== "all"}>
+              <summary>{t(locale, "results.others.explore", { count: results.ranked.length })}</summary>
+              <div className="tgi-details-body">
+                <MatchExplorer
+                  key={interestScope}
+                  locale={locale}
+                  token={r!}
+                  entries={toMatchExplorerEntries(results.ranked)}
+                  initialScope={interestScope}
+                />
+              </div>
+            </details>
+          </div>
         </Stack>
+      ),
+    });
+  }
+  if (themes.length > 0) {
+    chapters.push({
+      key: "growth",
+      heading: t(locale, "results.growth.heading"),
+      body: (
+        <Stack gap={3}>
+          <Text tone="secondary">{t(locale, "results.growth.intro")}</Text>
+          <div>
+            {growth.map(({ id, mentors: [mentor, another] }) => {
+              const plan = growthPlan(locale, id, bandForScore(user.scores[id]));
+              return (
+                <details className="tgi-fold" key={id}>
+                  <summary>{attributeName(locale, id)}</summary>
+                  <Stack gap={3} className="tgi-details-body">
+                    {mentor ? (
+                      <EvidenceMoment
+                        locale={locale}
+                        person={personDisplayName(locale, mentor.person)}
+                        text={editorialText(locale, mentor.moment.textKey)!}
+                        sources={momentSources(mentor.person, mentor.moment)}
+                      />
+                    ) : null}
+                    <Heading level={3}>{t(locale, "results.growth.try")}</Heading>
+                    <GrowthPlanCard
+                      locale={locale}
+                      plan={plan}
+                      copyText={growthPlanText(locale, id, plan, `${siteUrl()}/${locale}/grow/${id}`)}
+                    />
+                    {another ? (
+                      <Text tone="secondary">
+                        {t(locale, "growth.else")}{" "}
+                        <a href={`/${locale}/people/${another.person.slug}`}>{personDisplayName(locale, another.person)}</a>
+                      </Text>
+                    ) : null}
+                    <a href={`/${locale}/grow/${id}`}>{t(locale, "growth.more")}</a>
+                  </Stack>
+                </details>
+              );
+            })}
+          </div>
+          <a href={`/${locale}/grow`}>{t(locale, "growth.all")}</a>
+        </Stack>
+      ),
+    });
+  }
+  // The match itself is chapter one.
+  const total = chapters.length + 1;
+
+  return (
+    <main className="tgi-container tgi-results">
+      {/* Remembers this result in the browser, so a person page can offer a
+          comparison later — see SaveLastResult.tsx. Renders nothing. */}
+      <SaveLastResult token={r!} />
+      <SharedResultNotice locale={locale} token={r!} />
+      <Stack gap={7}>
+        {closest && story ? (
+          <>
+            {/* A chosen area shows its own closest match first; the overall
+                closest match always follows unless it is the same person. */}
+            {areaMatch && interestCategory ? (
+              <FeaturedMatch
+                locale={locale}
+                r={r!}
+                scope={interestScope}
+                match={areaMatch}
+                story={selectMatchStory(user, areaMatch.person)}
+                heading={t(locale, "results.interest_heading", { category: t(locale, interestCategory.labelKey) })}
+                cardHeading={t(locale, "share.card.heading_area", { category: t(locale, interestCategory.labelKey) })}
+                first
+                ties={[]}
+              />
+            ) : null}
+            <FeaturedMatch
+              locale={locale}
+              r={r!}
+              scope={interestScope}
+              match={closest}
+              story={story}
+              heading={
+                areaMatch
+                  ? t(locale, "results.interest_heading_global")
+                  : interestIsGlobalClosest && interestCategory
+                    ? t(locale, "results.interest_heading", { category: t(locale, interestCategory.labelKey) })
+                    : t(locale, "results.story.heading")
+              }
+              cardHeading={t(locale, "share.card.heading")}
+              first={!areaMatch}
+              ties={nearTies(results.ranked).slice(0, 3)}
+              {...(interestIsGlobalClosest ? { note: t(locale, "results.interest_duplicate_note") } : {})}
+            />
+          </>
+        ) : (
+          <Heading level={1}>{t(locale, "results.hero.title")}</Heading>
+        )}
+
+        {chapters.map((c, i) => (
+          <Fragment key={c.key}>
+            <section className="tgi-chapter" id={c.key === "differ" ? "comparison" : undefined} aria-labelledby={`chapter-${c.key}`}>
+              <div>
+                <p className="tgi-chapter__n">{t(locale, "results.chapter", { n: i + 2, total })}</p>
+                <Heading level={2} id={`chapter-${c.key}`}>
+                  {c.heading}
+                </Heading>
+              </div>
+              {c.body}
+            </section>
+            {c.after}
+          </Fragment>
+        ))}
+
+        {/* The links carry no result: the report page reads it from this browser. */}
+        <section className="tgi-deep-cta" aria-labelledby="deep-inside">
+          <Stack gap={3}>
+            <Eyebrow>Deep Inside</Eyebrow>
+            <Heading level={2} id="deep-inside">
+              {t(locale, "results.deep.heading")}
+            </Heading>
+            <Text tone="secondary">{t(locale, "results.deep.body")}</Text>
+            <Cluster gap={3}>
+              <Button href={`/${locale}/deep-inside/mine`}>{t(locale, "results.deep.open")}</Button>
+              <Button variant="quiet" href={`/${locale}/deep-inside`}>
+                {t(locale, "results.deep_sample")}
+              </Button>
+            </Cluster>
+          </Stack>
+        </section>
+
+        <details className="tgi-fold">
+          <summary>{t(locale, "results.method.toggle")}</summary>
+          <Stack gap={3} className="tgi-details-body tgi-measure-stack">
+            <Text tone="secondary">{t(locale, "results.method.intro")}</Text>
+            <Stack gap={2} as="ul">
+              {([1, 2, 3, 4, 5] as const).map((n) => (
+                <li key={n}>
+                  <Text tone="secondary">{t(locale, `results.method.step${n}`)}</Text>
+                </li>
+              ))}
+            </Stack>
+            <Text tone="secondary">
+              {t(locale, "result.greatness.explainer")} {t(locale, "result.greatness.how")}
+            </Text>
+          </Stack>
+        </details>
 
         <Cluster gap={3}>
           <Button variant="secondary" href={`/${locale}/quiz`}>

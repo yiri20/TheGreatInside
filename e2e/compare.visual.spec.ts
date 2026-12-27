@@ -233,9 +233,13 @@ for (const [name, fixture] of Object.entries({ closeFranklin: FIXTURES.closeFran
 test("compare: TargetSwitcher search still works and produces correct comparison links", async ({ page }) => {
   await page.goto(url("en-US", FIXTURES.closeFranklin));
   const input = page.getByPlaceholder("Search for another person");
-  await input.fill("Curie");
   const result = page.locator("a", { hasText: "Marie Curie" });
-  await expect(result).toBeVisible();
+  // Typing only counts once the page has started; WebKit is slower to start.
+  await expect(async () => {
+    await input.fill("");
+    await input.fill("Curie");
+    await expect(result).toBeVisible({ timeout: 1000 });
+  }).toPass();
   const href = await result.getAttribute("href");
   expect(href).toContain("/compare/marie-curie");
   expect(href).toContain("r=");

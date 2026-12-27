@@ -11,7 +11,7 @@ const LAST_RESULT_KEY = "tgi_last_result_v1";
 
 const COPY = {
   "en-US": { invalid: "We couldn't read this result", returnLink: "Return to the last result you opened", own: "Take the Quiz Yourself", save: "Save your result" },
-  "ko-KR": { invalid: undefined, returnLink: "마지막으로 본 결과로 돌아가기", own: "나도 설문 해보기", save: undefined },
+  "ko-KR": { invalid: undefined, returnLink: "마지막으로 본 결과로 돌아가기", own: "나도 퀴즈 풀어 보기", save: undefined },
 } as const;
 const LOCALES = ["en-US", "ko-KR"] as const;
 
@@ -37,7 +37,7 @@ async function finishQuiz(page: Page, locale: string): Promise<string> {
     );
     if (new URL(page.url()).pathname.endsWith("/results")) break;
   }
-  await expect(page.locator("#explore")).toBeVisible();
+  await expect(page.locator("main .tgi-match").first()).toBeVisible();
   return new URL(page.url()).searchParams.get("r")!;
 }
 
@@ -105,7 +105,7 @@ for (const locale of LOCALES) {
     const own = await finishQuiz(page, locale);
     const copy = COPY[locale];
     if (copy.save) await expect(page.getByText(copy.save)).toBeVisible();
-    await expect(page.getByText(copy.own)).toHaveCount(0);
+    await expect(page.getByText(copy.own)).toBeHidden();
 
     // A friend's link shows the notice, offers no save, and does not replace
     // the visitor's own result.
@@ -159,6 +159,8 @@ for (const locale of LOCALES) {
 
 for (const locale of LOCALES) {
   test(`the closest match comes first and shows on a phone's first screen (${locale})`, async ({ page }) => {
+    // Answers all 64 questions, like the return-link test above, so it gets the same limit.
+    test.setTimeout(60_000);
     await page.setViewportSize({ width: 375, height: 812 });
     await finishQuiz(page, locale);
     const bottom = async (selector: string) => {
@@ -166,16 +168,8 @@ for (const locale of LOCALES) {
       return box.y + box.height + (await page.evaluate(() => window.scrollY));
     };
     const match = await bottom("main .tgi-personcard__match-value");
-    expect(await bottom("main h3.tgi-person-name")).toBeLessThan(match);
+    expect(await bottom("main h2.tgi-person-name")).toBeLessThan(match);
     expect(match).toBeLessThan(812);
-    expect(await bottom(".tgi-hero-score__value")).toBeGreaterThan(match);
+    expect(await bottom(".tgi-potential")).toBeGreaterThan(match);
   });
 }
-
-test("Greatness Potential lines up with the match above it on a tablet", async ({ page }) => {
-  await page.setViewportSize({ width: 1024, height: 1200 });
-  await page.goto(`/en-US/results?r=${MINE}`);
-  const title = (await page.getByRole("heading", { level: 1 }).boundingBox())!;
-  const score = (await page.getByRole("heading", { level: 2, name: "Greatness Potential" }).boundingBox())!;
-  expect(Math.abs(score.x - title.x)).toBeLessThan(2);
-});

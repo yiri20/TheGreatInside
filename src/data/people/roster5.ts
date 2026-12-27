@@ -50,7 +50,16 @@ const seeds: PersonSeed[] = [
       licenseUrl: "https://commons.wikimedia.org/wiki/File:Aristotle_Altemps_Inv8575.jpg",
       attribution: "Roman marble bust (Palazzo Altemps), copy of a lost Greek bronze by Lysippos (c. 330 BCE); photograph by Jastrow, 2006",
     },
-    sources: [{ id: "src_aristotle_wikipedia", kind: "wikipedia", title: "Aristotle", url: "https://en.wikipedia.org/wiki/Aristotle" }, { id: "src_aristotle_sep", kind: "institution", title: "Stanford Encyclopedia of Philosophy — Aristotle" }, { id: "src_aristotle_corpus", kind: "archive", title: "The surviving Aristotelian corpus (Physics, Metaphysics, Nicomachean Ethics, Politics, Poetics, biological treatises)" }],
+    sources: [
+      { id: "src_aristotle_wikipedia", kind: "wikipedia", title: "Aristotle", url: "https://en.wikipedia.org/wiki/Aristotle" }, { id: "src_aristotle_sep", kind: "institution", title: "Stanford Encyclopedia of Philosophy — Aristotle" }, { id: "src_aristotle_corpus", kind: "archive", title: "The surviving Aristotelian corpus (Physics, Metaphysics, Nicomachean Ethics, Politics, Poetics, biological treatises)" },
+      { id: "src_aristotle_history_animals", kind: "archive", title: "Aristotle, History of Animals, Book VI (trans. D'Arcy Thompson)", url: "https://www.ellopos.net/elpenor/greek-texts/ancient-greece/aristotle/history-animals-b.asp?pg=47" },
+      { id: "src_aristotle_history_animals_mit", kind: "archive", title: "Aristotle, History of Animals, Book VI (Internet Classics Archive, MIT)", url: "https://classics.mit.edu/Aristotle/history_anim.6.vi.html" },
+      { id: "src_aristotle_sep_web", kind: "institution", title: "Stanford Encyclopedia of Philosophy — Aristotle (online entry)", url: "https://plato.stanford.edu/entries/aristotle/" },
+      { id: "src_aristotle_constitutions_wikipedia", kind: "wikipedia", title: "Constitution of the Athenians (Aristotle)", url: "https://en.wikipedia.org/wiki/Constitution_of_the_Athenians_(Aristotle)" },
+      { id: "src_aristotle_bl_papyrus", kind: "archive", title: "British Library — Papyrus 131, Aristotle's Constitution of the Athenians", url: "https://searcharchives.bl.uk/catalog/040-002104511" },
+      { id: "src_aristotle_sep_logic", kind: "institution", title: "Aristotle's Logic (Stanford Encyclopedia of Philosophy)", url: "https://plato.stanford.edu/entries/aristotle-logic/" },
+      { id: "src_aristotle_sep_biology", kind: "institution", title: "Aristotle's Biology (Stanford Encyclopedia of Philosophy)", url: "https://plato.stanford.edu/entries/aristotle-biology/" },
+    ],
     rows: {
       // Developed comprehensive, internally cross-referenced systems spanning logic, physics, metaphysics, ethics, politics, and biology — a documented, unparalleled scope of systematic categorization directly observable in the surviving corpus itself.
       systems_abstraction: [92, 0.78, "d", "A"],
@@ -204,7 +213,9 @@ const seeds: PersonSeed[] = [
       licenseUrl: "https://commons.wikimedia.org/wiki/File:Henry_Inman_-_Sequoyah_-_Google_Art_Project.jpg",
       attribution: "Henry Inman, c. 1830, after a lost original by Charles Bird King — National Portrait Gallery, Smithsonian Institution",
     },
-    sources: [{ id: "src_sequoyah_wikipedia", kind: "wikipedia", title: "Sequoyah", url: "https://en.wikipedia.org/wiki/Sequoyah" }, { id: "src_sequoyah_cherokee_nation", kind: "institution", title: "Cherokee Nation — Sequoyah and the Cherokee Syllabary" }],
+    sources: [{ id: "src_sequoyah_wikipedia", kind: "wikipedia", title: "Sequoyah", url: "https://en.wikipedia.org/wiki/Sequoyah" },
+      { id: "src_sequoyah_nps_language", kind: "institution", title: "US National Park Service — Cherokee Language", url: "https://www.nps.gov/kemo/learn/historyculture/cherokeelanguage.htm" },
+      { id: "src_sequoyah_history", kind: "press", title: "HISTORY — How a Cherokee Leader Ensured His People's Language Survived", url: "https://www.history.com/articles/cherokee-sequoyah-written-language" }, { id: "src_sequoyah_cherokee_nation", kind: "institution", title: "Cherokee Nation — Sequoyah and the Cherokee Syllabary" }],
     rows: {
       // Single-handedly created the Cherokee syllabary (a complete 85-character writing system for the Cherokee language) despite being unable to read English or any other existing script, an extraordinarily well-documented and historically rare individual feat — one of very few instances in history of a single person independently devising a functional writing system.
       creative_originality: [92, 0.68, "d", "A"],

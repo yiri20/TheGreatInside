@@ -123,7 +123,7 @@ export function formatMatch(match: number): string {
   return `${Math.round(clampScore(match))}%`;
 }
 
-/** Greatness Potential is always "N / 100" — never a percentage. See CLAUDE.md. */
+/** The Profile Pattern Index is always "N / 100" — never a percentage. See CLAUDE.md. */
 export function formatPotential(score: number): string {
   return `${Math.round(clampScore(score))} / 100`;
 }

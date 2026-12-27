@@ -73,7 +73,9 @@ are inferred, not certain.
 [`docs/checkpoints/roster.md`](../checkpoints/roster.md) for current
 roster numbers under this rule.
 
-## Greatness Potential — `greatness_v1` (`src/core/greatness/`)
+## Profile Pattern Index — `greatness_v1` (`src/core/greatness/`)
+
+Called "Greatness Potential" until 2026-12; code ids, versions and saved results keep that name.
 
 Entertainment-oriented, never a probability (no control group exists).
 Displayed as `N / 100`, never a percentage.

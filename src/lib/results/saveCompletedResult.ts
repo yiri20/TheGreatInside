@@ -219,15 +219,13 @@ export async function saveCompletedResult(
     // Retained permanently (not stripped with the rest of the Stage 9D
     // debugging instrumentation): a real DB-write failure here — RLS,
     // FK, schema drift — is genuinely worth being able to diagnose without
-    // re-adding logging from scratch. Sanitized: code/message/details/hint
-    // only (Postgrest's real error shape, never credentials), and only a
-    // short token fingerprint (prefix + length), never the full token, the
-    // row values, or any quiz answer.
-    console.error(`[saveCompletedResult] upsert failed for ${canonicalToken.slice(0, 12)}…(${canonicalToken.length} chars):`, {
+    // re-adding logging from scratch. Only the error code and the name of the
+    // rule that failed: every character of a token after its version is an
+    // answer, and Postgres repeats whole rows, token and account id included,
+    // in `message` and `details`.
+    console.error("[saveCompletedResult] upsert failed:", {
       code: error.code,
-      message: error.message,
-      details: error.details,
-      hint: error.hint,
+      constraint: /constraint "([\w.]+)"/.exec(error.message)?.[1],
     });
     return { ok: false, reason: "db_error", detail: error.message };
   }

@@ -72,7 +72,7 @@ const seeds: PersonSeed[] = [
       attribution: "Andrea di Bonaiuto, fresco, 1366 — photograph by Sailko (CC BY 3.0); locally hosted image is a cropped derivative of the photograph isolating Averroes; later traditional depiction, not a lifetime likeness",
       kind: "historical_depiction",
     },
-    sources: [{ id: "src_averroes_wikipedia", kind: "wikipedia", title: "Averroes", url: "https://en.wikipedia.org/wiki/Averroes" }, { id: "src_averroes_sep", kind: "institution", title: "Stanford Encyclopedia of Philosophy — Ibn Rushd [Averroes]" }],
+    sources: [{ id: "src_averroes_wikipedia", kind: "wikipedia", title: "Averroes", url: "https://en.wikipedia.org/wiki/Averroes" }, { id: "src_averroes_sep", kind: "institution", title: "Stanford Encyclopedia of Philosophy — Ibn Rushd [Averroes]" }, { id: "src_averroes_tahafut_text", kind: "archive", title: "Averroes, The Incoherence of the Incoherence, trans. Simon van den Bergh (muslimphilosophy.com)", url: "https://www.muslimphilosophy.com/ir/tt/index.html" }, { id: "src_averroes_sep_web", kind: "institution", title: "Ibn Rushd [Averroes] (Stanford Encyclopedia of Philosophy)", url: "https://plato.stanford.edu/entries/ibn-rushd/" }],
     rows: {
       // Produced systematic long, middle, and short commentaries on nearly the entire Aristotelian corpus, a documented, multi-tiered analytical methodology directly observable in the surviving texts.
       analytical_rigor: [84, 0.62, "d", "A"],
@@ -166,7 +166,12 @@ const seeds: PersonSeed[] = [
       licenseUrl: "https://commons.wikimedia.org/wiki/File:Sir_CV_Raman.JPG",
       attribution: "Nobel Lectures, Physics 1922–1941, Elsevier Publishing Company, Amsterdam, 1965 — © The Nobel Foundation, 1930",
     },
-    sources: [{ id: "src_raman_wikipedia", kind: "wikipedia", title: "C. V. Raman", url: "https://en.wikipedia.org/wiki/C._V._Raman" }, { id: "src_raman_nobel", kind: "award_body", title: "The Nobel Prize — C.V. Raman, Physics 1930" }],
+    sources: [
+      { id: "src_raman_wikipedia", kind: "wikipedia", title: "C. V. Raman", url: "https://en.wikipedia.org/wiki/C._V._Raman" },
+      { id: "src_raman_acs", kind: "institution", title: "American Chemical Society — The Raman Effect (historic landmark)", url: "https://www.acs.org/education/whatischemistry/landmarks/ramaneffect.html" }, { id: "src_raman_nobel", kind: "award_body", title: "The Nobel Prize — C.V. Raman, Physics 1930" },
+      { id: "src_raman_aps", kind: "institution", title: "American Physical Society — This Month in Physics History: Raman scattering discovered", url: "https://www.aps.org/publications/apsnews/200902/physicshistory.cfm" },
+      { id: "src_raman_nobel_bio", kind: "institution", title: "The Nobel Prize — Sir Chandrasekhara Venkata Raman, biographical", url: "https://www.nobelprize.org/prizes/physics/1930/raman/biographical/" },
+    ],
     rows: {
       // Documented to have pursued serious original physics research (on the physics of musical instruments) as a side interest while working full-time in the Indian Finance Department, before formally entering physics as a career — self-directed inquiry with no institutional requirement.
       curiosity: [84, 0.68, "d", "A"],
@@ -324,7 +329,14 @@ const seeds: PersonSeed[] = [
       licenseUrl: "https://commons.wikimedia.org/wiki/File:Katherine_Johnson_at_NASA,_in_1966.jpg",
       attribution: "NASA, 1966; restored by Adam Cuerden",
     },
-    sources: [{ id: "src_johnson_wikipedia", kind: "wikipedia", title: "Katherine Johnson", url: "https://en.wikipedia.org/wiki/Katherine_Johnson" }, { id: "src_johnson_nasa", kind: "institution", title: "NASA — Katherine Johnson biography and oral history" }, { id: "src_johnson_shetterly", kind: "biography", title: "Margot Lee Shetterly, Hidden Figures (2016)" }],
+    sources: [
+      { id: "src_johnson_wikipedia", kind: "wikipedia", title: "Katherine Johnson", url: "https://en.wikipedia.org/wiki/Katherine_Johnson" },
+      { id: "src_johnson_nasa_lifetime", kind: "institution", title: "NASA — Katherine Johnson: A Lifetime of STEM", url: "https://www.nasa.gov/learning-resources/katherine-johnson-a-lifetime-of-stem/" },
+      { id: "src_johnson_mactutor", kind: "institution", title: "MacTutor, University of St Andrews — Katherine Johnson", url: "https://mathshistory.st-andrews.ac.uk/Biographies/Johnson_Katherine/" }, { id: "src_johnson_nasa", kind: "institution", title: "NASA — Katherine Johnson biography and oral history" }, { id: "src_johnson_shetterly", kind: "biography", title: "Margot Lee Shetterly, Hidden Figures (2016)" },
+      { id: "src_johnson_space_com", kind: "press", title: "Space.com — When Did John Glenn Ask for \"the Girl\" to Check the Numbers?", url: "https://www.space.com/35218-hidden-figures-when-did-john-glenn-ask-for-the-girl-to-check-the-numbers.html" },
+      { id: "src_johnson_nasa_bio", kind: "institution", title: "NASA — Katherine Johnson biography", url: "https://www.nasa.gov/centers-and-facilities/langley/katherine-johnson-biography/" },
+      { id: "src_johnson_nasa_people", kind: "archive", title: "Katherine G. Johnson (NASA)", url: "https://www.nasa.gov/people-of-nasa/katherine-g-johnson" },
+    ],
     rows: {
       // Hand-calculated the trajectory for Alan Shepard's 1961 flight and verified John Glenn's 1962 orbital trajectory by request of Glenn himself before he would fly — documented, specific, historically verified calculations with real mission consequences.
       analytical_rigor: [90, 0.75, "d", "A"],
@@ -405,7 +417,13 @@ const seeds: PersonSeed[] = [
       licenseUrl: "https://commons.wikimedia.org/wiki/File:Maimonides_crop1.jpg",
       attribution: "Modern statue (not a lifetime likeness)",
     },
-    sources: [{ id: "src_maimonides_wikipedia", kind: "wikipedia", title: "Maimonides", url: "https://en.wikipedia.org/wiki/Maimonides" }, { id: "src_maimonides_sep", kind: "institution", title: "Stanford Encyclopedia of Philosophy — Maimonides" }],
+    sources: [
+      { id: "src_maimonides_wikipedia", kind: "wikipedia", title: "Maimonides", url: "https://en.wikipedia.org/wiki/Maimonides" },
+      { id: "src_maimonides_sefaria_mitzvot", kind: "archive", title: "Maimonides, Sefer HaMitzvot, with its fourteen principles (Sefaria)", url: "https://www.sefaria.org/Sefer_HaMitzvot" }, { id: "src_maimonides_sep", kind: "institution", title: "Stanford Encyclopedia of Philosophy — Maimonides" },
+      { id: "src_maimonides_stanford_text", kind: "institution", title: "Stanford University — Maimonides: life and works", url: "https://bartholomew.stanford.edu/authors/maimonidestext.html" },
+      { id: "src_maimonides_guide_text", kind: "archive", title: "Maimonides, The Guide for the Perplexed (trans. M. Friedländer, Project Gutenberg)", url: "https://www.gutenberg.org/cache/epub/73584/pg73584-images.html" },
+      { id: "src_maimonides_sep_web", kind: "institution", title: "Stanford Encyclopedia of Philosophy — Maimonides (online entry)", url: "https://plato.stanford.edu/entries/maimonides/" },
+    ],
     rows: {
       // The Mishneh Torah systematically organizes the entire body of Jewish religious law into one coherent, topically structured code — a documented, unprecedented organizational undertaking directly observable in the surviving text.
       systems_abstraction: [88, 0.65, "d", "A"],
@@ -560,7 +578,7 @@ const seeds: PersonSeed[] = [
       licenseUrl: "https://commons.wikimedia.org/wiki/File:Michelangelo-Buonarroti1.jpg",
       attribution: "Jacopino del Conte, c.1535, Casa Buonarroti, Florence — painted from life",
     },
-    sources: [{ id: "src_michelangelo_wikipedia", kind: "wikipedia", title: "Michelangelo", url: "https://en.wikipedia.org/wiki/Michelangelo" }, { id: "src_michelangelo_vasari", kind: "biography", title: "Giorgio Vasari, Lives of the Most Excellent Painters, Sculptors, and Architects (1550/1568) -- the only artist Vasari included while still alive, the longest biography in the collection" }],
+    sources: [{ id: "src_michelangelo_wikipedia", kind: "wikipedia", title: "Michelangelo", url: "https://en.wikipedia.org/wiki/Michelangelo" }, { id: "src_michelangelo_vasari", kind: "biography", title: "Giorgio Vasari, Lives of the Most Excellent Painters, Sculptors, and Architects (1550/1568) -- the only artist Vasari included while still alive, the longest biography in the collection", url: "https://www.gutenberg.org/ebooks/32362" }],
     rows: {
       // Vasari's biography (written and revised while Michelangelo was alive, with his direct knowledge) documents repeated, extensive reworking of major commissions -- e.g. abandoning and restarting multiple Pieta and tomb sculptures -- to standards he alone judged sufficient.
       perfectionism: [92, 0.7, "d", "A"],
@@ -639,7 +657,10 @@ const seeds: PersonSeed[] = [
       licenseUrl: "https://commons.wikimedia.org/wiki/File:Butler_signing_portrait.jpg",
       attribution: "Photograph by Nikolas Coukouma, 2006-02-27, CC BY 2.5",
     },
-    sources: [{ id: "src_butler_wikipedia", kind: "wikipedia", title: "Octavia E. Butler", url: "https://en.wikipedia.org/wiki/Octavia_E._Butler" }, { id: "src_butler_huntington", kind: "archive", title: "The Huntington Library — Octavia E. Butler Papers (notebooks, journals, correspondence)" }, { id: "src_butler_macfound", kind: "award_body", title: "MacArthur Foundation — Octavia Butler, Class of 1995", url: "https://www.macfound.org/fellows/class-of-1995/octavia-butler" }, { id: "src_butler_nasa", kind: "institution", title: "NASA — Welcome to Octavia E. Butler Landing", url: "https://science.nasa.gov/resource/welcome-to-octavia-e-butler-landing/" }, { id: "src_butler_smithsonian", kind: "press", title: "Smithsonian Magazine — \"The Pioneering Sci-Fi Writer Octavia E. Butler Joins a Pantheon of Celebrated Futurists\"", url: "https://www.smithsonianmag.com/smithsonian-institution/pioneering-sci-fi-writer-octavia-e-butler-joins-pantheon-celebrated-futurists-180978255/" }],
+    sources: [
+      { id: "src_butler_wikipedia", kind: "wikipedia", title: "Octavia E. Butler", url: "https://en.wikipedia.org/wiki/Octavia_E._Butler" }, { id: "src_butler_huntington", kind: "archive", title: "The Huntington Library — Octavia E. Butler Papers (notebooks, journals, correspondence)" }, { id: "src_butler_macfound", kind: "award_body", title: "MacArthur Foundation — Octavia Butler, Class of 1995", url: "https://www.macfound.org/fellows/class-of-1995/octavia-butler" }, { id: "src_butler_nasa", kind: "institution", title: "NASA — Welcome to Octavia E. Butler Landing", url: "https://science.nasa.gov/resource/welcome-to-octavia-e-butler-landing/" }, { id: "src_butler_smithsonian", kind: "press", title: "Smithsonian Magazine — \"The Pioneering Sci-Fi Writer Octavia E. Butler Joins a Pantheon of Celebrated Futurists\"", url: "https://www.smithsonianmag.com/smithsonian-institution/pioneering-sci-fi-writer-octavia-e-butler-joins-pantheon-celebrated-futurists-180978255/" },
+      { id: "src_butler_huntington_page", kind: "institution", title: "The Huntington Library, Octavia E. Butler", url: "https://www.huntington.org/octavia-butler" },
+    ],
     rows: {
       // Her surviving personal notebooks, held at the Huntington Library, document a sustained daily writing routine maintained through years of rejection before her first sale, corroborated directly from her own archived working papers, not secondhand characterization.
       discipline: [86, 0.72, "d", "A"],
@@ -722,7 +743,9 @@ const seeds: PersonSeed[] = [
       licenseUrl: "https://commons.wikimedia.org/wiki/File:Susan_B._Anthony_by_Frances_Benjamin_Johnston.jpg",
       attribution: "Frances Benjamin Johnston, circa 1900, Public Domain (published before 1931)",
     },
-    sources: [{ id: "src_anthony_wikipedia", kind: "wikipedia", title: "Susan B. Anthony", url: "https://en.wikipedia.org/wiki/Susan_B._Anthony" }, { id: "src_anthony_nps", kind: "institution", title: "US National Park Service -- Susan B. Anthony", url: "https://www.nps.gov/people/susan-b-anthony.htm" }],
+    sources: [{ id: "src_anthony_wikipedia", kind: "wikipedia", title: "Susan B. Anthony", url: "https://en.wikipedia.org/wiki/Susan_B._Anthony" },
+      { id: "src_anthony_museum", kind: "institution", title: "National Susan B. Anthony Museum & House — Her Life", url: "https://susanb.org/her-life/" },
+      { id: "src_anthony_rochester", kind: "institution", title: "University of Rochester — Susan B. Anthony and Elizabeth Cady Stanton", url: "https://rbscp.lib.rochester.edu/exhibits/show/womens-rights-movement/anthony-and-stanton" }, { id: "src_anthony_nps", kind: "institution", title: "US National Park Service -- Susan B. Anthony", url: "https://www.nps.gov/people/susan-b-anthony.htm" }],
     rows: {
       // Deliberately registered to vote and cast an illegal ballot in the 1872 presidential election specifically to force a legal test case, resulting in her arrest and prosecution -- a specific, well-documented act of calculated legal risk-taking, not a spontaneous act.
       risk_tolerance: [85, 0.7, "d", "A"],

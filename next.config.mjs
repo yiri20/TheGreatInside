@@ -32,6 +32,15 @@ const nextConfig = {
     },
   },
 
+  // The address of Results and Compare contains the visitor's answers. Without
+  // this, the browser repeats that address in the Referer header of later
+  // requests to this site. It is sent for every page, not only those two: the
+  // quiz opens Results without loading a new document, and the browser then
+  // keeps the rule of the page it started from. The site's name alone is enough.
+  async headers() {
+    return [{ source: "/:path*", headers: [{ key: "Referrer-Policy", value: "strict-origin" }] }];
+  },
+
   // Stage B: `src/lib/og/font.ts` reads the OG-only Noto Serif KR subset via
   // `readFile(join(process.cwd(), "assets/og/..."))` — a runtime-constructed
   // path, not a static `import`/`require`, so Next's build-time file tracer

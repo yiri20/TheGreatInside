@@ -924,7 +924,8 @@ fieldset.tgi-likert {
 @media (max-width: 640px) {
   .tgi-likert__options { gap: var(--tgi-space-1); }
   .tgi-likert__label { width: 2.25rem; height: 2.25rem; }
-  .tgi-likert__input { inset: -0.125rem; width: auto; height: auto; }
+  /* A stated size: Safari keeps a radio at 12px when width is `auto`. */
+  .tgi-likert__input { inset: -0.125rem; width: calc(100% + 0.25rem); height: calc(100% + 0.25rem); appearance: none; }
 }
 
 .tgi-quiz-progress { display: flex; flex-direction: column; gap: var(--tgi-space-2); }
@@ -993,6 +994,18 @@ details > summary > .tgi-text {
 .tgi-shared-notice {
   margin-bottom: var(--tgi-space-6);
 }
+.tgi-shared-notice[hidden] {
+  display: none;
+}
+.tgi-shared-notice__row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--tgi-space-3) var(--tgi-space-5);
+}
+.tgi-shared-notice__row > .tgi-text { flex: 0 1 38rem; }
+.tgi-shared-notice__row > .tgi-button { flex: none; }
 
 /* Their Stack would stretch the button and centre its label. */
 .tgi-directory-result-link,
@@ -1479,7 +1492,7 @@ details > summary > .tgi-text {
    boldest thing on the page — this is a size trim, not a demotion. */
 @media (max-width: 1279px) {
   .tgi-landing-headline {
-    font-size: 3.125rem;
+    font-size: clamp(2.25rem, 10vw, 3.125rem);
   }
 }
 
@@ -1525,26 +1538,6 @@ details > summary > .tgi-text {
      out to the full measure-stack width — including the primary button,
      which must stay exactly as sized as it always has been. */
   align-items: flex-start;
-}
-
-/* 3. "How It Works": at >=1280px this class does nothing, so the sunken
-   card treatment in the wide-desktop secondary rail is pixel-identical to
-   the already-approved composition. Below 1280px it reads as an editorial
-   note instead of a UI card echoing the two buttons above it — background/
-   border/shadow/radius/padding all stripped, a quiet top rule stands in
-   for the card boundary. Two classes on the selector (not one) so this
-   reliably wins over BOTH .tgi-card and .tgi-card--sunken regardless of
-   source order, rather than relying on a specificity tie-break. */
-@media (max-width: 1279px) {
-  .tgi-card.tgi-landing-howitworks {
-    background: transparent;
-    border: 0;
-    box-shadow: none;
-    border-radius: 0;
-    padding: 0;
-    padding-top: var(--tgi-space-4);
-    border-top: var(--tgi-border-width) solid var(--tgi-rule);
-  }
 }
 
 .tgi-identity-hero {
@@ -1610,7 +1603,8 @@ details > summary > .tgi-text {
    sized by content, and min-width:0 is what lets the name/heading wrap
    properly instead of forcing the row wider than its container. */
 .tgi-identity-hero__info {
-  flex: 1 1 16rem;
+  /* Small enough for a name beside an 8rem portrait on a phone. */
+  flex: 1 1 11rem;
   min-width: 0;
 }
 
@@ -1860,4 +1854,327 @@ details > summary > .tgi-text {
 }
 @media (min-width: 1200px) {
   .tgi-explorer__grid.tgi-grid { grid-template-columns: repeat(6, minmax(0, 1fr)); }
+}
+
+/* ------------------------------------------------------- sourced moments
+   A thin rule, the fact in the reading face, and its source right below. */
+.tgi-moment {
+  margin: 0;
+  padding-top: var(--tgi-space-3);
+  border-top: var(--tgi-border-width) solid var(--tgi-ink);
+  max-width: 40rem;
+}
+.tgi-moment__label {
+  margin: 0;
+  font-size: var(--tgi-text-sm);
+  font-weight: var(--tgi-weight-semibold);
+  color: var(--tgi-accent);
+}
+.tgi-moment__text {
+  margin: var(--tgi-space-1) 0 0;
+  font-family: var(--tgi-font-display);
+  font-size: var(--tgi-text-md);
+  line-height: var(--tgi-leading-normal);
+  color: var(--tgi-ink);
+}
+.tgi-moment__note {
+  margin: var(--tgi-space-2) 0 0;
+  color: var(--tgi-ink-secondary);
+}
+.tgi-moment__sources {
+  margin-top: var(--tgi-space-2);
+  font-size: var(--tgi-text-sm);
+  color: var(--tgi-ink-muted);
+}
+.tgi-moment__source { display: block; overflow-wrap: anywhere; }
+.tgi-moment__source a { color: inherit; }
+
+/* ------------------------------------------------------- results chapters
+   Phone: heading above content. From 1024px the heading keeps its own column,
+   so a long page can be scanned down the left edge. Source order is the
+   reading order at every width. */
+.tgi-chapter {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: var(--tgi-space-4);
+  padding-top: var(--tgi-space-5);
+  border-top: var(--tgi-border-width) solid var(--tgi-rule);
+}
+.tgi-chapter__n {
+  margin: 0;
+  font-size: var(--tgi-text-sm);
+  color: var(--tgi-ink-muted);
+}
+@media (min-width: 1024px) {
+  .tgi-chapter {
+    grid-template-columns: 17rem minmax(0, 1fr);
+    column-gap: var(--tgi-space-7);
+    padding-top: var(--tgi-space-6);
+  }
+}
+
+.tgi-match {
+  display: grid;
+  gap: var(--tgi-space-4);
+}
+.tgi-match__reason {
+  margin: 0;
+  font-family: var(--tgi-font-display);
+  font-size: var(--tgi-text-lg);
+  line-height: var(--tgi-leading-snug);
+  max-width: 28em;
+}
+/* The person comes first: a portrait large enough to meet someone in. One crop
+   for every picture keeps the page still while it loads. */
+.tgi-match .tgi-identity-hero { gap: var(--tgi-space-4); align-items: end; }
+.tgi-match .tgi-identity-hero__portrait { width: 9rem; }
+.tgi-match .tgi-identity-hero__info { flex-basis: 9.5rem; }
+.tgi-match .tgi-identity-hero__info .tgi-person-name { overflow-wrap: anywhere; }
+.tgi-match .tgi-identity-hero__img {
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+  object-position: 50% 15%;
+  box-shadow: var(--tgi-shadow-raised);
+}
+@media (min-width: 768px) {
+  .tgi-match .tgi-identity-hero { gap: var(--tgi-space-5); }
+  .tgi-match .tgi-identity-hero__portrait { width: 13rem; }
+}
+@media (min-width: 1280px) {
+  .tgi-match .tgi-identity-hero__portrait { width: 15rem; }
+}
+.tgi-deep-cta {
+  padding: var(--tgi-space-5) var(--tgi-space-4);
+  background: var(--tgi-accent-soft);
+  border-radius: var(--tgi-radius-lg);
+}
+@media (min-width: 768px) {
+  .tgi-deep-cta { padding: var(--tgi-space-6); }
+}
+:lang(ko) .tgi-deep-cta .tgi-text { word-break: keep-all; }
+:lang(ko) .tgi-match__reason { word-break: keep-all; line-height: 1.5; }
+:lang(ko) .tgi-moment__text { word-break: keep-all; }
+@media (min-width: 1024px) {
+  .tgi-match {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    grid-template-areas: "who why" "act why";
+    grid-template-rows: auto 1fr;
+    column-gap: var(--tgi-space-8);
+  }
+  .tgi-match__who { grid-area: who; }
+  .tgi-match__why { grid-area: why; }
+  .tgi-match__act { grid-area: act; }
+}
+.tgi-pair { display: grid; gap: var(--tgi-space-6); }
+@media (min-width: 768px) {
+  .tgi-pair { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+/* A person as one line: for lists where the match matters more than the picture. */
+.tgi-person-row {
+  display: grid;
+  grid-template-columns: 3.25rem minmax(0, 1fr) auto;
+  gap: var(--tgi-space-3);
+  align-items: center;
+  padding-block: var(--tgi-space-3);
+  border-bottom: var(--tgi-border-width) solid var(--tgi-rule);
+  color: inherit;
+  text-decoration: none;
+}
+.tgi-person-row:hover .tgi-person-row__name { text-decoration: underline; }
+.tgi-person-row:focus-visible { outline: none; box-shadow: var(--tgi-focus-ring); }
+.tgi-person-row__img {
+  width: 3.25rem;
+  height: 4rem;
+  object-fit: cover;
+  object-position: 50% 15%;
+  border-radius: var(--tgi-radius-sm);
+  background: var(--tgi-surface-sunken);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--tgi-font-display);
+  color: var(--tgi-ink-muted);
+}
+.tgi-person-row__name { display: block; font-family: var(--tgi-font-display); font-size: var(--tgi-text-md); }
+.tgi-person-row__meta { display: block; font-size: var(--tgi-text-sm); color: var(--tgi-ink-muted); }
+
+/* A folded block whose summary is a tap target of its own. */
+.tgi-fold { border-bottom: var(--tgi-border-width) solid var(--tgi-rule); }
+.tgi-fold > summary { padding-block: var(--tgi-space-3); min-height: 2.75rem; font-weight: var(--tgi-weight-medium); }
+.tgi-fold > .tgi-details-body { padding-block: var(--tgi-space-3) var(--tgi-space-5); }
+/* The fold is already titled with the label. */
+.tgi-pair .tgi-fold .tgi-moment__label { display: none; }
+.tgi-results { padding-top: var(--tgi-space-6); padding-bottom: var(--tgi-space-9); }
+.tgi-potential { margin: 0; font-family: var(--tgi-font-display); font-size: var(--tgi-text-xl); color: var(--tgi-ink); }
+
+/* ---------------------------------------------------------------- landing */
+.tgi-landing { padding-top: var(--tgi-space-6); padding-bottom: var(--tgi-space-9); display: grid; gap: var(--tgi-space-7); }
+.tgi-landing-hero { display: grid; gap: var(--tgi-space-6); align-items: start; }
+.tgi-landing-lede { font-size: var(--tgi-text-md); max-width: 34rem; }
+.tgi-landing-example {
+  padding: var(--tgi-space-5);
+  background: var(--tgi-surface);
+  border: var(--tgi-border-width) solid var(--tgi-rule);
+  border-radius: var(--tgi-radius-md);
+}
+.tgi-landing-example__name { margin: 0; font-family: var(--tgi-font-display); font-size: var(--tgi-text-xl); line-height: var(--tgi-leading-tight); }
+.tgi-landing-point { margin: 0; font-size: var(--tgi-text-md); line-height: var(--tgi-leading-normal); color: var(--tgi-ink-secondary); max-width: 40rem; }
+.tgi-landing-point strong { color: var(--tgi-ink); }
+.tgi-landing-people { padding-top: var(--tgi-space-5); border-top: var(--tgi-border-width) solid var(--tgi-rule); }
+.tgi-landing-people__list { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--tgi-space-4); }
+.tgi-landing-people__list a { display: block; color: inherit; text-decoration: none; font-size: var(--tgi-text-md); }
+.tgi-landing-people__list a:hover span { text-decoration: underline; }
+.tgi-landing-people__list a:focus-visible { outline: none; box-shadow: var(--tgi-focus-ring); }
+.tgi-landing-people__list img { display: block; width: 100%; aspect-ratio: 7 / 8; object-fit: cover; object-position: 50% 20%; margin-bottom: var(--tgi-space-2); background: var(--tgi-surface-sunken); }
+@media (max-width: 767.98px) {
+  .tgi-landing-people__list li:nth-child(5) { display: none; }
+}
+@media (min-width: 768px) {
+  .tgi-landing-people__list { grid-template-columns: repeat(5, minmax(0, 1fr)); }
+}
+@media (min-width: 1024px) {
+  .tgi-landing { padding-top: var(--tgi-space-8); gap: var(--tgi-space-8); }
+  .tgi-landing-hero { grid-template-columns: minmax(0, 1fr) minmax(0, 30rem); gap: var(--tgi-space-8); }
+}
+:lang(ko) .tgi-landing-headline, :lang(ko) .tgi-landing-lede, :lang(ko) .tgi-landing-point, :lang(ko) .tgi-landing-people__list { word-break: keep-all; }
+
+/* ------------------------------------------------------------ share cards */
+.tgi-card-dialog {
+  width: min(56rem, calc(100vw - 2 * var(--tgi-space-4)));
+  max-width: none;
+  max-height: calc(100dvh - 2 * var(--tgi-space-4));
+  padding: 0;
+  overflow-y: auto;
+  color: var(--tgi-ink);
+  background: var(--tgi-surface);
+  border: var(--tgi-border-width) solid var(--tgi-rule-strong);
+  border-radius: var(--tgi-radius-md);
+}
+.tgi-card-dialog::backdrop { background: var(--tgi-scrim-strong); }
+.tgi-card-dialog__body { display: grid; gap: var(--tgi-space-5); padding: var(--tgi-space-5); }
+.tgi-card-dialog__preview { display: grid; place-items: center; min-height: 12rem; }
+.tgi-card-dialog__preview img {
+  display: block;
+  width: auto;
+  height: auto;
+  max-width: 100%;
+  max-height: 46vh;
+  border: var(--tgi-border-width) solid var(--tgi-rule);
+}
+.tgi-card-choice { min-width: 0; margin: 0; padding: 0; border: 0; }
+.tgi-card-choice legend { padding: 0; font-size: var(--tgi-text-sm); color: var(--tgi-ink-muted); }
+.tgi-card-choice__row { display: flex; flex-wrap: wrap; column-gap: var(--tgi-space-5); }
+.tgi-card-choice label, .tgi-card-check { display: inline-flex; align-items: center; gap: var(--tgi-space-2); min-height: 2.75rem; cursor: pointer; }
+.tgi-card-choice input, .tgi-card-check input { width: 1.125rem; height: 1.125rem; margin: 0; accent-color: var(--tgi-accent); }
+@media (min-width: 768px) {
+  .tgi-card-dialog__body { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); align-items: center; padding: var(--tgi-space-6); }
+  .tgi-card-dialog__preview img { max-height: 70vh; }
+}
+
+/* --------------------------------------------------------- growth themes */
+.tgi-plan { display: grid; gap: var(--tgi-space-4); max-width: 40rem; }
+.tgi-plan__steps { margin: 0; display: grid; gap: var(--tgi-space-3); }
+.tgi-plan__steps dt { font-size: var(--tgi-text-sm); color: var(--tgi-ink-muted); }
+.tgi-plan__steps dd { margin: 0; font-size: var(--tgi-text-md); line-height: var(--tgi-leading-normal); }
+.tgi-plan__caution { margin: 0; color: var(--tgi-ink-secondary); }
+.tgi-plan__copy { display: flex; flex-wrap: wrap; align-items: center; gap: var(--tgi-space-3); }
+.tgi-plan__feedback { font-size: var(--tgi-text-sm); }
+.tgi-theme-list { list-style: none; margin: 0; padding: 0; display: grid; column-gap: var(--tgi-space-6); }
+.tgi-theme-list a { display: block; padding-block: var(--tgi-space-3); border-bottom: var(--tgi-border-width) solid var(--tgi-rule); color: inherit; text-decoration: none; }
+.tgi-theme-list a:hover .tgi-theme-list__name { text-decoration: underline; }
+.tgi-theme-list a:focus-visible { outline: none; box-shadow: var(--tgi-focus-ring); }
+.tgi-theme-list__name { display: block; font-family: var(--tgi-font-display); font-size: var(--tgi-text-md); }
+.tgi-theme-list__idea { display: block; font-size: var(--tgi-text-sm); color: var(--tgi-ink-secondary); }
+:lang(ko) .tgi-theme-list__idea, :lang(ko) .tgi-plan__steps dd { word-break: keep-all; }
+@media (min-width: 768px) {
+  .tgi-theme-list { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+/* ------------------------------------------------- Deep Inside (long report) */
+.tgi-report__body { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--tgi-space-4); max-width: 42rem; }
+.tgi-report__body .tgi-text { line-height: var(--tgi-leading-normal); }
+.tgi-report__heading { margin-top: var(--tgi-space-4); }
+.tgi-report__trait, .tgi-report__compare { display: grid; gap: var(--tgi-space-2); }
+.tgi-report__body > .tgi-identity-hero:not(:first-child) { margin-top: var(--tgi-space-4); }
+.tgi-report__notice {
+  display: grid;
+  gap: var(--tgi-space-2);
+  margin: 0;
+  max-width: 42rem;
+  padding: var(--tgi-space-4);
+  background: var(--tgi-surface);
+  border: var(--tgi-border-width) solid var(--tgi-rule);
+  border-radius: var(--tgi-radius-md);
+}
+.tgi-report__faces {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: var(--tgi-space-3);
+  max-width: 30rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  font-family: var(--tgi-font-display);
+  font-size: var(--tgi-text-sm);
+  line-height: var(--tgi-leading-snug);
+}
+.tgi-report__faces img, .tgi-report__faces span {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  aspect-ratio: 4 / 5;
+  margin-bottom: var(--tgi-space-2);
+  object-fit: cover;
+  object-position: 50% 15%;
+  border-radius: var(--tgi-radius-md);
+  background: var(--tgi-surface-sunken);
+  color: var(--tgi-ink-muted);
+  font-size: var(--tgi-text-xl);
+}
+:lang(ko) .tgi-report__faces { word-break: keep-all; }
+.tgi-report__contents ol { margin: var(--tgi-space-3) 0 0; padding-inline-start: var(--tgi-space-5); }
+.tgi-report__contents a { display: inline-block; padding-block: var(--tgi-space-2); }
+.tgi-report__tables { display: grid; gap: var(--tgi-space-5); }
+.tgi-report__table { width: 100%; border-collapse: collapse; font-size: var(--tgi-text-sm); }
+.tgi-report__table caption { padding-bottom: var(--tgi-space-2); text-align: start; font-weight: var(--tgi-weight-medium); }
+.tgi-report__table th, .tgi-report__table td {
+  padding: var(--tgi-space-2) var(--tgi-space-2) var(--tgi-space-2) 0;
+  border-top: var(--tgi-border-width) solid var(--tgi-rule);
+  text-align: start;
+  font-weight: inherit;
+  overflow-wrap: anywhere;
+}
+.tgi-report__table td { color: var(--tgi-ink-secondary); }
+.tgi-report__table td:last-child { width: 3rem; padding-inline-end: 0; text-align: end; }
+.tgi-report__cite { display: inline-block; padding-inline: 0.15em; font-size: var(--tgi-text-sm); }
+.tgi-report__sources { margin: 0; padding-inline-start: var(--tgi-space-5); display: grid; gap: var(--tgi-space-3); font-size: var(--tgi-text-sm); overflow-wrap: anywhere; }
+.tgi-report__sources li:target { background: var(--tgi-surface); }
+:lang(ko) .tgi-report__body .tgi-text, :lang(ko) .tgi-report__notice { word-break: keep-all; }
+
+@media print {
+  @page { margin: 18mm 16mm; }
+  /* Page numbers, in browsers that can print them. */
+  @page report { @bottom-center { content: counter(page); font-size: 9pt; } }
+  .tgi-report { page: report; }
+  .tgi-root { background: none; }
+  .tgi-root:has(.tgi-report) > :not(main) { display: none; }
+  .tgi-report__screen { display: none; }
+  .tgi-report { max-width: none; padding: 0; }
+  /* Browsers keep headings with their text only in block layout, not in grid or flex. */
+  .tgi-report > .tgi-stack, .tgi-report .tgi-chapter, .tgi-report__body { display: block; max-width: none; }
+  .tgi-report > .tgi-stack > * + * { margin-top: var(--tgi-space-6); }
+  .tgi-report__body { margin-top: var(--tgi-space-4); }
+  .tgi-report__body > * { margin-block: 0 var(--tgi-space-4); }
+  .tgi-report__body > .tgi-report__heading { margin-top: var(--tgi-space-5); }
+  .tgi-report__faces { max-width: 9cm; }
+  .tgi-report__tables { grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: var(--tgi-space-6); }
+  .tgi-report a { color: inherit; text-decoration: none; }
+  .tgi-report__sources a[href^="http"]::after { content: " (" attr(href) ")"; }
+  .tgi-report .tgi-heading, .tgi-report .tgi-chapter__n, .tgi-report .tgi-identity-hero { break-after: avoid; }
+  .tgi-report__trait, .tgi-report__compare, .tgi-report__table, .tgi-report__plan > div, .tgi-report__sources li,
+  .tgi-report .tgi-moment, .tgi-report__notice { break-inside: avoid; }
+  .tgi-report p { orphans: 3; widows: 3; }
+  .tgi-report .tgi-compare, .tgi-report .tgi-identity-hero { print-color-adjust: exact; -webkit-print-color-adjust: exact; }
 }

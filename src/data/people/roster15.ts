@@ -50,7 +50,13 @@ const seeds: PersonSeed[] = [
       attribution: "Dmitry Levitzky, c. 1780",
       
     },
-    sources: [{ id: "src_cg_memoirs", kind: "archive", title: "Catherine the Great, The Memoirs of Catherine the Great (written across her life, various manuscript sections, first published in edited form 1859) — her own account, read critically alongside independent biography" }, { id: "src_cg_montefiore", kind: "biography", title: "Simon Sebag Montefiore, Catherine the Great and Potemkin (2000)" }, { id: "src_cg_massie", kind: "biography", title: "Robert K. Massie, Catherine the Great: Portrait of a Woman (2011)" }, { id: "src_cg_wikipedia", kind: "wikipedia", title: "Catherine the Great", url: "https://en.wikipedia.org/wiki/Catherine_the_Great" }],
+    sources: [
+      { id: "src_cg_memoirs", kind: "archive", title: "Catherine the Great, The Memoirs of Catherine the Great (written across her life, various manuscript sections, first published in edited form 1859) — her own account, read critically alongside independent biography" }, { id: "src_cg_montefiore", kind: "biography", title: "Simon Sebag Montefiore, Catherine the Great and Potemkin (2000)" }, { id: "src_cg_massie", kind: "biography", title: "Robert K. Massie, Catherine the Great: Portrait of a Woman (2011)" }, { id: "src_cg_wikipedia", kind: "wikipedia", title: "Catherine the Great", url: "https://en.wikipedia.org/wiki/Catherine_the_Great" },
+      { id: "src_cg_nypl", kind: "institution", title: "New York Public Library — Russia Engages the World: Catherine and the Enlightenment", url: "http://web-static.nypl.org/exhibitions/russia/history4/enlightened.html" },
+      { id: "src_cg_dict_montesquieu", kind: "institution", title: "Dictionnaire Montesquieu, ENS de Lyon — Catherine II", url: "https://dictionnaire-montesquieu.ens-lyon.fr/en/article/1377669577/en/" },
+      { id: "src_cg_cdc_dimsdale", kind: "institution", title: "CDC, Emerging Infectious Diseases — Catherine the Great and Thomas Dimsdale (2022)", url: "https://wwwnc.cdc.gov/eid/article/28/10/AC-2810_article" },
+      { id: "src_cg_nakaz_wikipedia", kind: "wikipedia", title: "Nakaz", url: "https://en.wikipedia.org/wiki/Nakaz" },
+    ],
     rows: {
       // Documented, sustained correspondence with Voltaire and Diderot across decades on philosophy and Enlightenment ideas, and personal patronage of specific scientific and cultural institutions (the Hermitage's founding collection, the Smolny Institute), corroborated independently by the surviving correspondence itself.
       curiosity: [78, 0.62, "d", "A"],
@@ -273,7 +279,11 @@ const seeds: PersonSeed[] = [
       attribution: "Charles Ray, U.S. Army Signal Corps, War Department -- Library of Congress",
       
     },
-    sources: [{ id: "src_md_riva", kind: "biography", title: "Maria Riva, Marlene Dietrich (1992) — written by her own daughter, a firsthand but not neutral account, read critically alongside independent biography" }, { id: "src_md_bach", kind: "biography", title: "Steven Bach, Marlene Dietrich: Life and Legend (1992)" }, { id: "src_md_letters", kind: "archive", title: "Marlene Dietrich's USO tour correspondence and wartime broadcast scripts (US National Archives / Marlene Dietrich Collection Berlin)" }, { id: "src_md_wikipedia", kind: "wikipedia", title: "Marlene Dietrich", url: "https://en.wikipedia.org/wiki/Marlene_Dietrich" }],
+    sources: [
+      { id: "src_md_riva", kind: "biography", title: "Maria Riva, Marlene Dietrich (1992) — written by her own daughter, a firsthand but not neutral account, read critically alongside independent biography" }, { id: "src_md_bach", kind: "biography", title: "Steven Bach, Marlene Dietrich: Life and Legend (1992)" }, { id: "src_md_letters", kind: "archive", title: "Marlene Dietrich's USO tour correspondence and wartime broadcast scripts (US National Archives / Marlene Dietrich Collection Berlin)" }, { id: "src_md_wikipedia", kind: "wikipedia", title: "Marlene Dietrich", url: "https://en.wikipedia.org/wiki/Marlene_Dietrich" },
+      { id: "src_md_cia_singing", kind: "institution", title: "Central Intelligence Agency — Marlene Dietrich: Singing for a Cause", url: "https://www.cia.gov/stories/story/marlene-dietrich-singing-for-a-cause" },
+      { id: "src_md_lemo", kind: "archive", title: "Marlene Dietrich, 1901-1992 (Deutsches Historisches Museum, LeMO)", url: "https://www.dhm.de/lemo/biografie/marlene-dietrich" },
+    ],
     rows: {
       // Documented formal training in violin before an injury ended that path and she moved to acting, and a later documented interest in practical wartime engineering (she trained on and demonstrated the Bulova wartime device, the M2 mine detector, on USO tours) — genuine but narrower evidence, scored at inference level.
       curiosity: [58, 0.42, "i", "N"],
@@ -572,7 +582,17 @@ const seeds: PersonSeed[] = [
       attribution: "Official portrait, Collection of the Supreme Court of the United States (U.S. federal government work)",
       
     },
-    sources: [{ id: "src_rbg_denotorious", kind: "biography", title: "Irin Carmon & Shana Knizhnik, Notorious RBG: The Life and Times of Ruth Bader Ginsburg (2015)" }, { id: "src_rbg_hirshman", kind: "biography", title: "Linda Hirshman, Sisters in Law: How Sandra Day O'Connor and Ruth Bader Ginsburg Went to the Supreme Court and Changed the World (2015)" }, { id: "src_rbg_own_writing", kind: "archive", title: "Ruth Bader Ginsburg, My Own Words (2016, co-edited essay/speech collection) — her own writing, read alongside independent biography" }, { id: "src_rbg_wikipedia", kind: "wikipedia", title: "Ruth Bader Ginsburg", url: "https://en.wikipedia.org/wiki/Ruth_Bader_Ginsburg" }],
+    sources: [
+      { id: "src_rbg_denotorious", kind: "biography", title: "Irin Carmon & Shana Knizhnik, Notorious RBG: The Life and Times of Ruth Bader Ginsburg (2015)" }, { id: "src_rbg_hirshman", kind: "biography", title: "Linda Hirshman, Sisters in Law: How Sandra Day O'Connor and Ruth Bader Ginsburg Went to the Supreme Court and Changed the World (2015)" }, { id: "src_rbg_own_writing", kind: "archive", title: "Ruth Bader Ginsburg, My Own Words (2016, co-edited essay/speech collection) — her own writing, read alongside independent biography" }, { id: "src_rbg_wikipedia", kind: "wikipedia", title: "Ruth Bader Ginsburg", url: "https://en.wikipedia.org/wiki/Ruth_Bader_Ginsburg" },
+      { id: "src_rbg_columbia_law", kind: "institution", title: "Columbia Law School — In Memoriam: Ruth Bader Ginsburg '59", url: "https://www.law.columbia.edu/news/archive/memoriam-ruth-bader-ginsburg-59" },
+      { id: "src_rbg_schs_advocate", kind: "institution", title: "Supreme Court Historical Society — Ruth Bader Ginsburg as an Advocate", url: "https://civics.supremecourthistory.org/article/ruth-bader-ginsburg-as-an-advocate/" },
+      { id: "src_rbg_bar_resolutions", kind: "archive", title: "Supreme Court Bar — Resolutions honoring Justice Ginsburg (2023)", url: "https://www.supremecourt.gov/about/barmemorials/Resolutions_of_the_Supreme_Court_Bar_Honoring_RBG_031723.pdf" },
+      { id: "src_rbg_ledbetter_wikipedia", kind: "wikipedia", title: "Ledbetter v. Goodyear Tire & Rubber Co.", url: "https://en.wikipedia.org/wiki/Ledbetter_v._Goodyear_Tire_%26_Rubber_Co." },
+      { id: "src_rbg_ledbetter_dissent", kind: "archive", title: "Ledbetter v. Goodyear — Ginsburg, J., dissenting (Cornell Legal Information Institute)", url: "https://www.law.cornell.edu/supct/html/05-1074.ZD.html" },
+      { id: "src_rbg_yale_advocacy", kind: "institution", title: "Cary Franklin, \"Justice Ginsburg's Advocacy and the Future of Equal Protection\" (Yale Law Journal)", url: "https://yalelawjournal.org/article/justice-ginsburgs-advocacy-and-the-future-of-equal-protection" },
+      { id: "src_rbg_wlu_cases", kind: "archive", title: "Washington and Lee University Law Library: cases argued by Ruth Bader Ginsburg", url: "https://libguides.wlu.edu/law/RBG/arguments" },
+      { id: "src_rbg_aclu_tribute", kind: "archive", title: "ACLU: Tribute, The Legacy of Ruth Bader Ginsburg and WRP Staff (2006)", url: "https://www.aclu.org/documents/tribute-legacy-ruth-bader-ginsburg-and-wrp-staff" },
+    ],
     rows: {
       // Designed and executed a deliberate, sequenced litigation strategy at the ACLU Women's Rights Project in the 1970s, choosing specific plaintiffs (including male plaintiffs, e.g. Moritz v. Commissioner) to build sex-discrimination precedent incrementally — a documented, systematic legal method, not case-by-case improvisation.
       analytical_rigor: [82, 0.68, "d", "A"],

@@ -116,7 +116,8 @@ const seeds: PersonSeed[] = [
     tagIds: ["endured_imprisonment", "leader"],
     archetypeIds: ["social_influencer", "organizational_leader"],
     externalIdentity: { wikidataId: "Q102870" },
-    sources: [{ id: "src_tubman_wikipedia", kind: "wikipedia", title: "Harriet Tubman", url: "https://en.wikipedia.org/wiki/Harriet_Tubman" }, { id: "src_tubman_bradford", kind: "biography", title: "Sarah H. Bradford, Harriet, the Moses of Her People (1886/1901), the only biography authorized by Tubman in her lifetime, based on Tubman's own interviews" }],
+    sources: [{ id: "src_tubman_wikipedia", kind: "wikipedia", title: "Harriet Tubman", url: "https://en.wikipedia.org/wiki/Harriet_Tubman" },
+      { id: "src_tubman_nps", kind: "institution", title: "US National Park Service — Harriet Tubman", url: "https://www.nps.gov/hatu/learn/historyculture/htubman.htm" }, { id: "src_tubman_bradford", kind: "biography", title: "Sarah H. Bradford, Harriet, the Moses of Her People (1886/1901), the only biography authorized by Tubman in her lifetime, based on Tubman's own interviews" }],
     // Verified 2026-08 via a direct fetch of the Commons file page: a
     // carte-de-visite by Benjamin F. Powelson, Auburn NY, c. 1868-69. Public
     // domain (photographer died 1885; published before 1931).

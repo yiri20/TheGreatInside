@@ -49,7 +49,7 @@ async function finishQuiz(page: Page): Promise<string> {
     );
     if (new URL(page.url()).pathname.endsWith("/results")) break;
   }
-  await expect(page.locator("#explore")).toBeVisible();
+  await expect(page.locator("main .tgi-match").first()).toBeVisible();
   return new URL(page.url()).searchParams.get("r")!;
 }
 
@@ -63,6 +63,7 @@ test("a whole visit sends only action, language and screen, each step once", asy
   await page.waitForURL("**/quiz");
   await page.waitForLoadState("load");
   const token = await finishQuiz(page);
+  await page.locator("details:has(#explore) > summary").click();
   await page.locator("#explore input[type=radio]").nth(2).check({ force: true });
   await page.locator("#explore input[type=radio]").nth(1).check({ force: true });
   await page.locator(".tgi-share button").first().click();
@@ -128,6 +129,54 @@ test("leaving in section 3 and coming back does not count a section twice", asyn
     .toEqual(["visit_other", "quiz_opened", "quiz_started", "quiz_section_2", "quiz_section_3", "quiz_resumed"]);
 });
 
+test("a picture, a theme and the visitor's own report count once each, and say nothing more", async ({ context, page, baseURL }) => {
+  test.setTimeout(60_000);
+  await page.addInitScript(() => (window.print = () => undefined));
+  const { sent, origin, events } = await live(context, baseURL!);
+  await page.goto(`${origin}/en-US/results?r=${FRIENDS}`);
+  for (let i = 0; i < 2; i++) {
+    await page.locator(".tgi-card-open").click();
+    await expect(page.locator(".tgi-card-dialog__preview img")).toBeVisible({ timeout: 15_000 });
+    await Promise.all([page.waitForEvent("download"), page.locator("a.tgi-card-keep").click()]);
+    await page.keyboard.press("Escape");
+    await expect(page.locator(".tgi-card-dialog")).toBeHidden();
+  }
+  await page.locator("main details:has(a[href*='/grow/'])").first().locator("> summary").click();
+  await page.locator("main details[open] a[href*='/grow/']").first().click();
+  await page.waitForURL("**/grow/*");
+  const theme = new URL(page.url()).pathname.split("/").pop()!;
+  await expect.poll(events).toContain("growth_theme_opened");
+  await page.reload();
+  await page.goto(`${origin}/en-US/deep-inside/mine`, { referer: `${origin}/en-US` });
+  await expect(page.locator("main .tgi-chapter")).toHaveCount(10, { timeout: 15_000 });
+  await expect.poll(events).toContain("deep_report_opened");
+  await page.locator(".tgi-report-print").click();
+  await expect.poll(events).toContain("deep_report_printed");
+  await page.reload();
+  await expect(page.locator("main .tgi-chapter")).toHaveCount(10, { timeout: 15_000 });
+  // The sample is not the visitor's own report.
+  await page.goto(`${origin}/en-US/deep-inside`, { referer: `${origin}/en-US` });
+  await page.locator(".tgi-report-print").click();
+  await page.waitForTimeout(500);
+
+  expect(events()).toEqual([
+    "visit_shared_result",
+    "card_opened",
+    "card_saved",
+    "growth_theme_opened",
+    "deep_report_opened",
+    "deep_report_printed",
+  ]);
+  for (const { body, headers } of sent) {
+    expect(Object.keys(JSON.parse(body) as object).sort()).toEqual(["event", "locale", "screen"]);
+    expect(headers.referer).toBeUndefined();
+    expect(headers.cookie).toBeUndefined();
+    const all = JSON.stringify({ body, headers });
+    expect(all).not.toContain(FRIENDS.slice(8, 30));
+    expect(all).not.toContain(theme);
+  }
+});
+
 test("a friend's link, then a return visit", async ({ context, page, baseURL }) => {
   const { origin, events } = await live(context, baseURL!);
   await page.goto(`${origin}/en-US/results?r=${FRIENDS}`);
@@ -158,6 +207,10 @@ for (const [name, signals] of [
     await expect(page.locator(".tgi-quiz-questions")).toBeVisible();
     await page.goto(`${origin}/en-US/results?r=${FRIENDS}`);
     await page.locator(".tgi-share button").first().click();
+    await page.locator(".tgi-card-open").click();
+    await page.goto(`${origin}/en-US/grow/curiosity`);
+    await page.goto(`${origin}/en-US/deep-inside/mine`);
+    await expect(page.locator("main .tgi-chapter")).toHaveCount(10, { timeout: 15_000 });
     await page.waitForTimeout(500);
     expect(sent).toEqual([]);
   });
