@@ -448,6 +448,7 @@ export const ko: Partial<Record<MessageKey, string>> & Partial<Record<PersonName
   "compare.section.facets": "영역별 유사도",
   "compare.section.detailed": "특성별 상세 비교",
   "compare.gap": "차이 {gap}",
+  "compare.barSpoken": "{label}. {you} {youScore}점, {person} {personScore}점, 100점 만점.",
 
   "compare.facets.intro": "{person}와(과) 각 영역에서 얼마나 비슷한 성향을 보이는지를 나타냅니다 — 그 영역에서의 능력이나 우수함을 뜻하지 않습니다.",
 

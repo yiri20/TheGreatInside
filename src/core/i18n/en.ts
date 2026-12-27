@@ -414,6 +414,7 @@ export const en = {
   "compare.section.facets": "Facet Similarity",
   "compare.section.detailed": "Detailed Trait Comparison",
   "compare.gap": "Gap {gap}",
+  "compare.barSpoken": "{label}. {you} {youScore}, {person} {personScore}, out of 100.",
 
   "compare.facets.intro":
     "How closely your profile aligns with {person} within each category — not a measure of your ability or quality in that area.",

@@ -183,6 +183,18 @@ describe("accessible data display", () => {
     expect(html).toContain('class="tgi-compare__legend" aria-hidden="true"');
   });
 
+  it("speaks the comparison in Korean on Korean pages", () => {
+    const html = render(ComparisonBar, {
+      label: "협업",
+      userScore: 82,
+      personScore: 48,
+      personName: "스티브 잡스",
+      locale: "ko-KR",
+    });
+    expect(html).toContain('aria-label="협업. 나 82점, 스티브 잡스 48점, 100점 만점."');
+    expect(html).not.toContain("out of 100");
+  });
+
   it("gives the confidence pips a text alternative", () => {
     const html = render(ConfidenceIndicator, { confidence: 0.9, locale: "en-US" });
     expect(html).toContain('role="img"');
