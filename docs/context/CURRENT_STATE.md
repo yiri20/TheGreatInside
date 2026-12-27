@@ -5,24 +5,23 @@ figures here. Re-run the tool if a task depends on an exact number. Overwrite
 values in this file; do not append session notes (history goes to
 `docs/archive/` or `docs/checkpoints/`).
 
-Last verified: **2026-12-26**, on `docs/beta-round-1` (local). `main` is at `800d70a`.
+Last verified: **2026-12-27**, at the release of RC1 (PR #107).
 
 ## Production
 
 - `main` is production. Vercel deploys it automatically to
   `https://thegreatinside.com`.
-- Latest checked app release: content and beta readiness (PR #106, merge
-  `800d70a`, live 2026-12-24 06:59 UTC; `docs/checkpoints/content-beta-readiness.md`).
-  Before it: launch readiness (PR #105, `1c431ee`), anonymous daily counts (PR
-  #104, `3a630ec`), UX Phase 1 and the match-first Results order (PRs #101,
-  #103). Latest roster: Roster74 (PR #91, `139cbed`).
+- Latest app release: **Release Candidate 1** (PR #107, 2026-12-27): new Landing page,
+  story-led Results, sharing pictures, growth themes, Deep Inside sample and own report
+  (`docs/checkpoints/release-candidate-1.md`; live checks in reports issue 22). To go
+  back: promote `800d70a` in Vercel and leave migration 0006 in place.
+  Before it: content and beta readiness (PR #106, `800d70a`). Latest roster:
+  Roster74 (PR #91, `139cbed`).
 - Beta: set up on 2026-12-24, then paused by the owner until the enhancement
   roadmap is done; no invitations sent (`docs/checkpoints/beta-round-1.md`).
-- Built, not released, on `docs/beta-round-1`: the new Landing page and
-  story-led Results (`docs/checkpoints/landing-and-results-story.md`), then
-  sharing cards, growth themes and Deep Inside, sample and own report
-  (`docs/checkpoints/sharing-mentors-deep-inside.md`). Packaged with fixes as **Release
-  Candidate 1**; release steps and manual checks: `docs/checkpoints/release-candidate-1.md`.
+- **RC1 went out without the owner's hand checks** (their decision, 2026-12-27). Real
+  phones, Safari, real screen readers, printing and native Korean reading are
+  unverified; the list is in `docs/checkpoints/release-candidate-1.md`.
 - **Standing merge blocker: none.** (The former one, mobile quiz Likert
   wrapping, is fixed and guarded by `e2e/quizLikert.spec.ts`.)
 
@@ -68,13 +67,13 @@ Owner's decisions:
 - Held candidates and unpublished complexity notes are listed in each
   `docs/checkpoints/rosterNN.md`.
 - **Measurement**: the site keeps anonymous daily totals
-  (`docs/reference/anonymous-counts.md`): 22 actions live, 27 with RC1 (migration
-  0006 ran 2026-12-26). First reading after four weeks or 100
+  (`docs/reference/anonymous-counts.md`): 27 actions since RC1. Landing and Results
+  changed on 2026-12-27, so days before and after are not one series. First reading after four weeks or 100
   quiz starts, whichever is later. Vercel Web Analytics (PRs #27, #48) was
   closed unmerged by owner decision.
 - **Decided 2026-12-26**: Deep Inside stays free during the beta; no new moments about
   living people; Greatness Potential is shown as Profile Pattern Index / 성향 패턴 지표.
-- Vercel Deployment Storage read 2.44 of 10 GB on 2026-12-26. Each build adds about
+- Vercel Deployment Storage read 3.05 of 10 GB on 2026-12-27, before RC1's last two builds. Each build adds about
   0.62 GB; do not push above 8.5 GB.
 
 Known debt and limits:
@@ -84,6 +83,7 @@ Known debt and limits:
   checked only on a virtual phone (`docs/checkpoints/beta-round-1.md`).
 - No Oceania region value exists, which blocks Oceania nationals.
 - Results' match explorer does not keep filters in the URL.
+- Compare's person search ignores text typed before the page is ready, until the next letter.
 - The Directory's full list redraws more slowly since batching (PR #94).
 - No real screen reader or physical phone has been used.
 - Smaller production gaps: `docs/checkpoints/production.md`.
@@ -132,9 +132,9 @@ its scores are in production.
 
 ## Test baseline
 
-2026-12-26, RC1 on `docs/beta-round-1` (local, unreleased):
+2026-12-27, RC1 (PR #107):
 
-- `tsc --noEmit` clean; Vitest **11,682 / 11,682** (120 files); build clean, 2,095 pages.
+- `tsc --noEmit` clean; Vitest **11,683 / 11,683** (120 files); build clean, 2,095 pages.
 - Playwright, Chromium, three shards of 3 workers: 1,178 / 1,178. Firefox 229 / 229,
   WebKit 228 / 228 (`playwright.browsers.config.ts`).
 

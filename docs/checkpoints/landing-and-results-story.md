@@ -1,6 +1,6 @@
 # Landing page and story-led Results (Phases 4B and 4C)
 
-Built 2026-12-24 on `docs/beta-round-1`. **Local only: not pushed, not merged, not live.**
+Built 2026-12-24 on `docs/beta-round-1`. Released with [Release Candidate 1](release-candidate-1.md), PR #107.
 
 ## What changed
 

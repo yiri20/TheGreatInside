@@ -1,6 +1,6 @@
 # Sharing cards, growth themes and Deep Inside (Phases 4D to 4G)
 
-Built 2026-12-25 on `docs/beta-round-1`. **Local only: not pushed, not merged, not live.**
+Built 2026-12-25 on `docs/beta-round-1`. Released with [Release Candidate 1](release-candidate-1.md), PR #107.
 Follows [Landing and story-led Results](landing-and-results-story.md).
 
 ## What changed

@@ -159,6 +159,8 @@ for (const locale of LOCALES) {
 
 for (const locale of LOCALES) {
   test(`the closest match comes first and shows on a phone's first screen (${locale})`, async ({ page }) => {
+    // Answers all 64 questions, like the return-link test above, so it gets the same limit.
+    test.setTimeout(60_000);
     await page.setViewportSize({ width: 375, height: 812 });
     await finishQuiz(page, locale);
     const bottom = async (selector: string) => {

@@ -1,7 +1,8 @@
 # Release Candidate 1
 
-Prepared 2026-12-26 on `docs/beta-round-1`, from `main` at `800d70a`. The owner started the release the same
-day: migration 0006 has run and the branch is up for review. **Not merged, not live.** Beta invitations stay
+Prepared 2026-12-26 on `docs/beta-round-1`, from `main` at `800d70a`. Migration 0006 ran that day. On
+2026-12-27 the owner chose to release through PR #107 **without the hand checks below, so everything in that list
+is unverified**. The checks of the live site and the release time are in reports issue 22. Beta invitations stay
 paused.
 
 ## What it contains
@@ -38,25 +39,25 @@ it. The privacy policy says that the address is sent.
 
 ## Release order
 
-Each step needs the owner's go-ahead.
-
 1. Done 2026-12-26: `db/checks/0006_rehearsal.sql` in the Supabase SQL editor, "REHEARSAL PASSED".
 2. Done 2026-12-26: `db/migrations/0006_daily_counts_five_more.sql`. The rule holds 27 names, the 22 stored rows
    did not change, and the public role still cannot read the table.
-3. Push the branch once and open one pull request. Check the preview and CI.
-4. Merge. Vercel publishes `main`.
+3. Done 2026-12-26: branch pushed, PR #107 opened, preview checked.
+4. Merge, approved by the owner on 2026-12-27. Vercel publishes `main`.
 5. Check the live site: both languages, one full quiz, Results, a picture, a theme, the own report, the
    `Referrer-Policy` header, the privacy date, sign-in, and that the new counts arrive.
 6. Note the release time. Landing and Results change, so daily counts before and after are not one series.
 
-Storage: 2.44 of 10 GB on 2026-12-26. A push and a merge add about 1.24 GB.
+Storage: 3.05 of 10 GB on 2026-12-27, before the last push and the merge, which add about 1.24 GB.
 
 **Going back**: promote the previous deployment (`800d70a`) in Vercel, or revert the merge. Leave migration 0006 in
 place: the old app works with it. Saved results are not affected in either direction.
 
 ## For the owner to check by hand
 
-About 40 minutes on the preview, once it exists. Use a test account, not your own saved results.
+**None of this was done before the release.** Automatic tests do not replace it. About 40 minutes on the live
+site. Use a test account, not your own saved results. Sign-in and shared links could not be tested on the preview:
+both lead to the live site.
 
 **iPhone (Safari) and an Android phone (Chrome)**
 - [ ] Take the quiz in Korean, leave halfway, come back, and finish.
@@ -90,7 +91,9 @@ that cannot be finished, or text that is false or insulting. Other points can wa
 
 ## Tests
 
-The app was built once, at `f8dc1ef`. `d17b6cf` changes two test files, and the commit after it only documents.
+This table is for the build at `f8dc1ef`. Afterwards only the spoken label of the comparison bars changed, which
+ended in English on Korean pages (`3ed7ccb`). That build was tested in full again on 2026-12-27; results are in
+reports issue 22.
 
 | Check | Result |
 |---|---|
