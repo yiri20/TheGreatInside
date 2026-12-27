@@ -19,7 +19,7 @@ const CANDIDATES = [
     attributionSnippet: "H. J. Myers",
     achievementSnippetEn: "Blackwell's Island",
     koName: "넬리 블라이",
-    koAchievementSnippet: "블랙웰스 아일랜드",
+    koAchievementSnippet: "블랙웰스섬",
     matchEligible: true,
   },
   {
